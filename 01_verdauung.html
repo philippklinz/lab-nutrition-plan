@@ -1,0 +1,775 @@
+<!doctype html>
+<!-- Generated from templates/ and locales/. Edit the sources, then run node tools/render-overview.mjs. -->
+<html lang="de" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wähle ein Organ in der Zeichnung oder folge dem Bissen Schritt für Schritt.">
+  <meta name="theme-color" content="#0b1d23">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Verdauung – Labor 01 – Ernährung</title>
+  <link rel="alternate" hreflang="de" href="01_verdauung.html">
+  <link rel="alternate" hreflang="en" href="01_digestion.html">
+  <link rel="icon" type="image/svg+xml" href="assets/nutrition-mark.svg">
+  <script src="overview.js"></script>
+  <link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="digestion.css">
+  <script defer src="digestion.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="masthead" data-theme="dark">
+    <div class="wrap toolbar">
+      <a class="brand" href="index.html#digestion" data-local>
+        <img src="assets/nutrition-mark.svg" width="44" height="44" alt="">
+        <strong>Ernährung</strong>
+      </a>
+      <details class="language">
+        <summary class="mo-btn"><span class="mo-sr-only">Sprache wählen</span>Deutsch</summary>
+        <nav aria-label="Sprache wählen">
+          <a href="01_verdauung.html" lang="de" hreflang="de" aria-current="page">Deutsch</a>
+          <a href="01_digestion.html" lang="en" hreflang="en">English</a>
+        </nav>
+      </details>
+      <button class="mo-btn theme" type="button" aria-label="Dunkle Darstellung" title="Dunkle Darstellung" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="digestion" tabindex="-1">
+    <div class="wrap">
+      <div class="lab-intro">
+        <div class="lab-nav">
+          <p class="label">Labor 01 / Verdauung</p>
+          <a data-local href="index.html#digestion">Zur Übersicht</a>
+        </div>
+        <h1>Was passiert mit einem Bissen <em>Brot?</em></h1>
+        <p>Wähle ein Organ in der Zeichnung oder folge dem Bissen Schritt für Schritt.</p>
+      </div>
+      <noscript><p>Alle Organe sind unter der Grafik beschrieben. Die Beschriftungen führen direkt zum jeweiligen Abschnitt.</p></noscript>
+      <div class="explorer">
+        <section class="atlas" data-theme="dark" aria-labelledby="map-title">
+          <div class="map-bar">
+            <h2 id="map-title">Verdauungssystem</h2>
+            <button type="button" class="mo-btn toggle-labels" aria-pressed="true" hidden>
+              <svg width="20" height="16" viewBox="0 0 20 16" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true">
+                <path d="M1 8Q10 -4 19 8Q10 20 1 8Z"/><circle cx="10" cy="8" r="3"/>
+              </svg>
+              Beschriftung
+            </button>
+            <label class="picker" hidden>
+              <span class="mo-sr-only">Organ wählen</span>
+              <select aria-label="Organ wählen">
+                <optgroup label="Nahrungsweg"><option value="mouth">Mundhöhle</option>
+<option value="pharynx">Rachen</option>
+<option value="oesophagus">Speiseröhre</option>
+<option value="stomach">Magen</option>
+<option value="small">Dünndarm</option>
+<option value="large">Dickdarm</option>
+<option value="rectum">Mastdarm und After</option></optgroup>
+                <optgroup label="Unterstützende Organe"><option value="salivary">Speicheldrüsen</option>
+<option value="liver">Leber</option>
+<option value="gallbladder">Gallenblase</option>
+<option value="pancreas">Bauchspeicheldrüse</option></optgroup>
+              </select>
+            </label>
+          </div>
+          <p class="mo-sr-only">Kopf im Profil und Rumpf von vorn. Die Beschriftungen führen zu den einzelnen Organen.</p>
+          <div class="plot">
+            <div class="map-frame">
+              <svg class="anatomy" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 570" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <!-- One drawing coordinate system for the locator and all enlarged views.
+       Head in left-facing profile, trunk in anterior view. -->
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#456c77" stop-opacity=".37"/>
+      <stop offset=".58" stop-color="#36585e" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#527981" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="teal" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#b6f5e3"/><stop offset=".3" stop-color="#61ccc0"/>
+      <stop offset=".75" stop-color="#329596"/><stop offset="1" stop-color="#156374"/>
+    </linearGradient>
+    <linearGradient id="pipe">
+      <stop stop-color="#257680"/><stop offset=".34" stop-color="#90e2d4"/>
+      <stop offset=".66" stop-color="#51b8b2"/><stop offset="1" stop-color="#24737c"/>
+    </linearGradient>
+    <linearGradient id="amber" x1=".07" y1="0" x2=".67" y2="1">
+      <stop stop-color="#ffe4a0"/><stop offset=".37" stop-color="#f0b765"/>
+      <stop offset=".76" stop-color="#c88143"/><stop offset="1" stop-color="#925135"/>
+    </linearGradient>
+    <linearGradient id="olive" x2=".85" y2=".6">
+      <stop stop-color="#fff3ba"/><stop offset=".45" stop-color="#c8c95b"/><stop offset="1" stop-color="#99852e"/>
+    </linearGradient>
+    <linearGradient id="organ-light" x1=".28" y1="0" x2=".65" y2="1">
+      <stop stop-color="#dffff0" stop-opacity=".7"/><stop offset=".48" stop-color="#dffff0" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#073c48" stop-opacity=".24"/>
+    </linearGradient>
+    <g id="outline" stroke="#71989f" stroke-width="1.25">
+      <path fill="url(#glass)" d="M167 544Q174 482 181 425L177 352Q173 287 168 241C164 204 173 182 199 169C218 160 252 157 275 146C290 138 294 126 293 115L277 116C270 116 267 113 267 106L269 98L264 94L266 89L263 86L265 78L256 76Q253 74 256 70L267 54C270 48 265 48 269 39C277 17 300 10 324 12C357 13 379 35 378 65C378 86 367 99 354 111Q348 127 360 142C376 156 416 158 440 169C472 181 477 213 471 246L463 350L458 424Q465 478 473 544"/>
+      <path fill="#13262e" fill-opacity=".72" d="M210 219Q206 249 211 272C218 306 221 358 221 380Q222 412 208 447L197 489L195 555M430 219Q434 249 429 272C422 306 419 358 419 380Q418 412 432 447L443 489L445 555"/>
+      <path d="M269 57Q278 51 287 57M272 60Q279 63 283 59M267 78L273 79M267 88L279 88M294 115Q313 113 330 96M335 68C344 55 357 67 349 81C346 88 340 90 339 85M341 70Q349 64 345 74L341 79"/>
+      <g opacity=".55">
+        <path d="M222 182Q250 165 306 187L315 190M418 182Q390 165 334 187L325 190M300 119Q297 154 315 184M345 112Q343 154 325 184"/>
+        <path d="M219 288Q236 242 291 255Q317 266 337 258Q392 239 420 288" stroke-dasharray="3 5"/>
+        <path d="M218 450C244 461 268 486 282 516L310 546M422 450C396 461 372 486 358 516L330 546"/>
+        <path d="M221 224Q260 198 308 218M222 244Q260 216 306 236M224 264Q263 234 306 252M419 224Q380 198 332 218M418 244Q380 216 334 236M416 264Q377 234 334 252" opacity=".5"/>
+      </g>
+    </g>
+
+    <!-- Mouth, pharynx and upper gastrointestinal tract. -->
+    <g id="shape-mouth" stroke="#a8f4e3" stroke-width=".7">
+      <path fill="#0c454f" d="M267 86C275 81 282 76 294 77Q307 77 310 85L309 96L301 100L276 95L268 91Z"/>
+      <path fill="url(#teal)" d="M268 85Q271 81 277 80Q294 73 306 80L311 85L308 88L304 83Q291 79 277 84L268 88Z"/>
+      <path fill="url(#teal)" d="M273 91Q280 89 289 87C299 85 308 91 308 97L302 104L276 98L272 95Z"/>
+      <path fill="#ecf8e9" stroke="#315765" stroke-width=".35" d="M272 85Q275 83 277 83L277 87Q275 89 273 89Q272 89 272 85ZM278 83L282 82Q284 87 278 87ZM273 91Q275 89 277 90L279 94L275 95Z"/>
+      <path d="M283 93Q296 88 303 96M285 80L297 79" stroke="#e0fff5" stroke-width=".5"/>
+    </g>
+    <g id="shape-salivary" stroke="#ffe8aa" stroke-width=".7">
+      <path fill="url(#amber)" d="M324 65Q330 60 334 67L337 77Q337 85 329 89L321 95Q316 96 317 90L319 83Q315 80 319 75Z"/>
+      <path fill="url(#amber)" d="M300 106Q306 100 316 98Q323 100 318 105Q309 113 302 111Z"/>
+      <path fill="url(#amber)" d="M282 99Q287 96 296 99Q302 103 296 104L284 103Z"/>
+      <path stroke="#fddc98" stroke-width="1.2" d="M327 78C314 76 303 80 297 83M310 105Q296 109 286 98"/>
+      <path d="M328 70L327 78L321 86M324 77L323 73M330 77L332 73M314 102L311 105" stroke="#9e612e" stroke-width=".6"/>
+    </g>
+    <g id="shape-pharynx" stroke="#baf1df" stroke-width=".8">
+      <path d="M304 61L318 65C316 79 314 87 320 96L325 120H313L310 106L303 100Q312 94 310 85Z" fill="url(#teal)"/>
+      <path d="M308 67Q317 84 313 98L318 118" stroke="#22757b" stroke-width="1.4"/>
+      <path d="M306 110L304 103Q310 105 311 111" fill="#9cafaf" stroke="#c5dbd9"/>
+    </g>
+    <g id="shape-oesophagus" stroke="#93e0d1" stroke-width="1">
+      <path fill="url(#pipe)" d="M313 118C313 149 310 185 315 205Q321 232 316 254Q314 271 326 283L337 277Q325 264 329 250C333 230 328 215 326 201Q321 180 325 118Z"/>
+      <path d="M316 121Q313 179 318 204Q324 234 319 253Q317 266 328 279" stroke="#f2ffe1" stroke-width="1.1" opacity=".55"/>
+      <path d="M313 128Q318 131 324 128M312 138Q319 141 324 138M313 151Q318 154 323 151M313 164Q318 167 323 164M314 178Q318 181 323 178M314 191Q319 194 325 191M317 206Q322 208 326 205M319 219Q324 220 328 217M319 234Q325 236 330 233M318 249Q326 252 329 250M318 262Q322 263 328 260M322 276L332 270" stroke="#15555d" stroke-width=".85" opacity=".6"/>
+    </g>
+    <g id="shape-stomach" stroke="#a4ebd8" stroke-width="1.2">
+      <path fill="url(#teal)" d="M323 279L332 271Q337 276 345 277C365 250 402 260 403 295C403 330 378 354 349 353C328 353 324 335 306 341L301 329Q318 324 333 329C348 332 356 313 346 300Q333 288 323 279Z"/>
+      <path fill="url(#organ-light)" stroke="none" d="M346 277Q379 253 392 284C379 270 363 279 360 292L353 310C354 287 339 291 327 278Z"/>
+      <g stroke="#166776" opacity=".7">
+        <path d="M349 338C384 338 396 294 380 280M359 335Q383 304 369 289M330 335Q361 355 381 331M315 330L316 338M310 332L312 339"/>
+      </g>
+      <path d="M365 270Q384 267 394 284M399 298Q395 322 379 335" stroke="#dcfff2"/>
+    </g>
+    <g id="shape-liver" stroke="#ffda91" stroke-width="1.1">
+      <path fill="url(#amber)" d="M230 322C218 286 249 254 286 259L320 269Q338 276 359 274Q355 292 329 302C307 310 293 305 277 315L243 329Q232 335 230 322Z"/>
+      <path fill="#ffe5ae" opacity=".32" stroke="none" d="M234 296Q244 254 289 264L309 270Q266 266 234 296Z"/>
+      <path d="M235 325Q275 304 296 303Q336 301 351 282M298 264Q302 286 293 305" stroke="#a85a32"/>
+      <path d="M301 265Q306 285 297 303M237 295Q248 269 274 265" stroke="#ffe5b6"/>
+    </g>
+    <g id="shape-gallbladder">
+      <path stroke="#7c7536" stroke-width="4" d="M279 305L289 313L299 304M289 313L289 328Q286 343 296 353M288 328L277 321"/>
+      <path stroke="#f3e49d" stroke-width="1.8" d="M279 305L289 313L299 304M289 313L289 328Q286 343 296 353M288 328L277 321"/>
+      <path fill="url(#olive)" stroke="#ffedac" stroke-width="1" d="M278 317Q268 313 260 322C250 334 264 339 271 332Q274 324 282 323Z"/>
+      <path d="M261 330Q265 321 274 320" stroke="#ffffbc"/>
+    </g>
+    <g id="shape-pancreas" stroke="#ffdf94" stroke-width="1">
+      <path fill="url(#amber)" d="M297 362Q296 345 308 345Q315 342 321 349Q328 348 334 353Q352 350 361 351Q375 345 379 348Q393 338 397 345C402 353 386 361 379 360Q368 366 361 365Q353 371 343 367L324 366Q320 377 311 373Q303 378 297 369Z"/>
+      <g stroke="#a66235" stroke-width=".85">
+        <path d="M304 350L311 358L307 370M316 350L312 359L317 370M329 352L333 360L330 365M349 354L345 360L352 366M366 354L365 358L369 363M380 350L380 355L384 358"/>
+      </g>
+      <path stroke="#fff1bc" stroke-width="1.8" d="M291 357Q301 355 310 360C325 357 351 366 391 348"/>
+    </g>
+    <!-- Intestinal loops are compressed to show the course, not their length. -->
+    <path id="duodenum" d="M305 336C278 333 278 377 304 380Q320 381 327 370L342 392"/>
+    <path id="loops" d="M342 392C345 404 374 391 375 409C376 425 351 427 336 419C319 410 308 420 288 407C269 394 252 411 269 426C282 437 302 425 320 434C338 443 345 444 361 440C384 434 385 467 362 467C341 467 326 452 310 454C293 456 285 442 271 448C256 455 266 473 284 472C316 469 328 486 355 485C369 484 365 499 349 500C326 503 313 488 291 490Q269 491 242 474"/>
+    <g id="shape-small">
+      <g stroke="#103e4a" stroke-width="18"><use href="#duodenum"/><use href="#loops"/></g>
+      <g stroke="#60bcb3" stroke-width="15"><use href="#duodenum"/><use href="#loops"/></g>
+      <g stroke="#98dbca" stroke-width="6.8" transform="translate(-1 -2)"><use href="#duodenum"/><use href="#loops"/></g>
+      <g stroke="#e1fff6" stroke-width="1.7" opacity=".65" transform="translate(-1 -3)"><use href="#duodenum"/><use href="#loops"/></g>
+      <path stroke="#307e7e" stroke-width="1" opacity=".8" d="M279 358Q285 360 291 358M292 370L286 379M319 375L325 382M368 401Q363 404 364 410M321 410Q323 416 320 422M294 425Q296 431 294 437M348 437Q346 443 349 449M357 460Q354 466 355 473M289 446Q286 451 284 457M305 469Q301 474 302 481M328 490Q324 495 325 501"/>
+    </g>
+    <path id="colon" d="M238 484C234 458 239 425 236 401C234 374 243 365 263 372C302 387 333 400 379 378C396 370 409 375 405 395C399 430 410 454 398 481C391 499 379 514 358 509C340 504 320 505 320 522"/>
+    <g id="shape-large">
+      <path d="M237 487Q224 498 238 508" stroke="#5db5ad" stroke-width="6"/>
+      <use href="#colon" stroke="#102e39" stroke-width="30"/>
+      <use href="#colon" stroke="#459a99" stroke-width="26"/>
+      <use href="#colon" stroke="#70bfb3" stroke-width="20" stroke-dasharray="1 15"/>
+      <use href="#colon" transform="translate(-3 -3)" stroke="#beefdb" stroke-width="9" stroke-dasharray="1 15"/>
+      <use href="#colon" transform="translate(-2 -3)" stroke="#9bdfcb" stroke-width="4"/>
+    </g>
+    <g id="shape-rectum" stroke="#9dd7c7" stroke-width="1">
+      <path fill="url(#pipe)" d="M310 518Q310 523 308 533Q306 542 315 548L315 557H325L325 548Q334 542 332 533L330 518Z"/>
+      <path d="M312 526Q320 529 330 526M311 536Q319 540 330 536M315 548H325M315 552H325" stroke="#1c6266"/>
+    </g>
+  </defs>
+  <use href="#outline"/>
+  <g id="organs">
+    <use href="#shape-oesophagus" class="organ" data-organ="oesophagus"/>
+    <use href="#shape-pharynx" class="organ" data-organ="pharynx"/>
+    <use href="#shape-mouth" class="organ" data-organ="mouth"/>
+    <use href="#shape-salivary" class="organ" data-organ="salivary"/>
+    <use href="#shape-small" class="organ" data-organ="small"/>
+    <use href="#shape-large" class="organ" data-organ="large"/>
+    <use href="#shape-rectum" class="organ" data-organ="rectum"/>
+    <use href="#shape-pancreas" class="organ" data-organ="pancreas"/>
+    <use href="#shape-stomach" class="organ" data-organ="stomach"/>
+    <use href="#shape-liver" class="organ" data-organ="liver"/>
+    <use href="#shape-gallbladder" class="organ" data-organ="gallbladder"/>
+  </g>
+<g class="guide" data-organ="mouth">
+      <path d="M176 63H258L283 88"/>
+      <circle cx="283" cy="88" r="3.7"/>
+    </g>
+<g class="guide" data-organ="pharynx">
+      <path d="M464 127H342L316 101"/>
+      <circle cx="316" cy="101" r="3.7"/>
+    </g>
+<g class="guide" data-organ="oesophagus">
+      <path d="M176 183H312L319 190"/>
+      <circle cx="319" cy="190" r="3.7"/>
+    </g>
+<g class="guide" data-organ="stomach">
+      <path d="M464 266H403L376 293"/>
+      <circle cx="376" cy="293" r="3.7"/>
+    </g>
+<g class="guide" data-organ="small">
+      <path d="M464 438H354L350 442"/>
+      <circle cx="350" cy="442" r="3.7"/>
+    </g>
+<g class="guide" data-organ="large">
+      <path d="M176 411H223L237 425"/>
+      <circle cx="237" cy="425" r="3.7"/>
+    </g>
+<g class="guide" data-organ="rectum">
+      <path d="M176 523H308L320 535"/>
+      <circle cx="320" cy="535" r="3.7"/>
+    </g>
+<g class="guide" data-organ="salivary">
+      <path d="M464 56H349L327 78"/>
+      <circle cx="327" cy="78" r="3.7"/>
+    </g>
+<g class="guide" data-organ="liver">
+      <path d="M176 246H216L255 285"/>
+      <circle cx="255" cy="285" r="3.7"/>
+    </g>
+<g class="guide" data-organ="gallbladder">
+      <path d="M176 323H263L265 325"/>
+      <circle cx="265" cy="325" r="3.7"/>
+    </g>
+<g class="guide" data-organ="pancreas">
+      <path d="M464 346H363L350 359"/>
+      <circle cx="350" cy="359" r="3.7"/>
+    </g></svg>
+<a href="#mouth" data-organ="mouth" class="pin left" style="top:11.053%">Mundhöhle</a>
+<a href="#pharynx" data-organ="pharynx" class="pin right" style="top:22.281%">Rachen</a>
+<a href="#oesophagus" data-organ="oesophagus" class="pin left" style="top:32.105%">Speiseröhre</a>
+<a href="#stomach" data-organ="stomach" class="pin right" style="top:46.667%">Magen</a>
+<a href="#small" data-organ="small" class="pin right" style="top:76.842%">Dünndarm</a>
+<a href="#large" data-organ="large" class="pin left" style="top:72.105%">Dickdarm</a>
+<a href="#rectum" data-organ="rectum" class="pin left" style="top:91.754%">Mastdarm und After</a>
+<a href="#salivary" data-organ="salivary" class="pin right" style="top:9.825%">Speicheldrüsen</a>
+<a href="#liver" data-organ="liver" class="pin left" style="top:43.158%">Leber</a>
+<a href="#gallbladder" data-organ="gallbladder" class="pin left" style="top:56.667%">Gallenblase</a>
+<a href="#pancreas" data-organ="pancreas" class="pin right" style="top:60.702%">Bauchspeicheldrüse</a>
+            </div>
+          </div>
+          <div class="legend">
+            <span>Nahrungsweg</span>
+            <span>Unterstützende Organe</span>
+          </div>
+        </section>
+        <div class="portraits">
+          <article id="mouth" class="portrait" aria-labelledby="name-mouth">
+    <div class="portrait-heading">
+      <p class="label">Nahrungsweg · 1 von 7</p>
+      <h2 tabindex="-1" id="name-mouth">Mundhöhle</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(4.65) translate(-289 -90)">
+        <g opacity=".23"><use href="#outline"/><use href="#shape-pharynx"/></g>
+        <use href="#shape-mouth"/>
+      </g>
+      <g class="annotation">
+      <path d="M167 69L144 46H14"/>
+      <circle cx="167" cy="69" r="3.5"/>
+      <text class="part-label" x="14" y="38" text-anchor="start">Zähne</text>
+      <text class="part-number" x="14" y="56" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M265 37L273 45H450"/>
+      <circle cx="265" cy="37" r="3.5"/>
+      <text class="part-label" x="450" y="37" text-anchor="end">Gaumen</text>
+      <text class="part-number" x="450" y="55" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M255 107L288 140H450"/>
+      <circle cx="255" cy="107" r="3.5"/>
+      <text class="part-label" x="450" y="132" text-anchor="end">Zunge</text>
+      <text class="part-number" x="450" y="150" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Zähne</li><li>Gaumen</li><li>Zunge</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Die Zähne zerteilen das Brot. Die Zunge bewegt die Stücke zwischen den Zahnreihen, mischt sie mit Speichel und formt daraus einen weichen Bissen.</p>
+      <h3>Warum kann Brot beim Kauen süßlich schmecken?</h3>
+      <p>Das Enzym Amylase im Speichel spaltet die langen Stärkeketten im Brot in kürzere Stücke. Dabei entsteht unter anderem der Zucker Maltose.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      
+      <a class="mo-btn mo-btn-primary" href="#pharynx">Weiter · Rachen</a>
+    </nav>
+  </article>
+<article id="pharynx" class="portrait" aria-labelledby="name-pharynx">
+    <div class="portrait-heading">
+      <p class="label">Nahrungsweg · 2 von 7</p>
+      <h2 tabindex="-1" id="name-pharynx">Rachen</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(2.45) translate(-313 -90)">
+        <g opacity=".23"><use href="#outline"/><use href="#shape-mouth"/><use href="#shape-oesophagus"/></g>
+        <use href="#shape-pharynx"/>
+      </g>
+      <g class="annotation">
+      <path d="M217 73L194 50H14"/>
+      <circle cx="217" cy="73" r="3.5"/>
+      <text class="part-label" x="14" y="42" text-anchor="start">Gaumensegel</text>
+      <text class="part-number" x="14" y="60" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M232 93L262 63H450"/>
+      <circle cx="232" cy="93" r="3.5"/>
+      <text class="part-label" x="450" y="55" text-anchor="end">Rachen</text>
+      <text class="part-number" x="450" y="73" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M217 130L202 145H14"/>
+      <circle cx="217" cy="130" r="3.5"/>
+      <text class="part-label" x="14" y="137" text-anchor="start">Kehldeckel</text>
+      <text class="part-number" x="14" y="155" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Gaumensegel</li><li>Rachen</li><li>Kehldeckel</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Die Zunge schiebt den Bissen nach hinten. Im Rachen kreuzen sich die Wege von Luft und Nahrung. Beim Schlucken arbeiten hier mehrere Muskeln zusammen.</p>
+      <h3>Wie findet der Bissen den richtigen Weg?</h3>
+      <p>Das Gaumensegel verschließt den Weg zur Nase. Der Kehlkopf hebt sich und sein Eingang schließt sich. Der Bissen kann in die Speiseröhre gleiten.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      <a class="mo-btn" href="#mouth">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#oesophagus">Weiter · Speiseröhre</a>
+    </nav>
+  </article>
+<article id="oesophagus" class="portrait" aria-labelledby="name-oesophagus">
+    <div class="portrait-heading">
+      <p class="label">Nahrungsweg · 3 von 7</p>
+      <h2 tabindex="-1" id="name-oesophagus">Speiseröhre</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(0.91) translate(-321 -200)">
+        <g opacity=".23"><use href="#shape-pharynx"/><use href="#shape-stomach"/></g>
+        <use href="#shape-oesophagus"/>
+      </g>
+      <g class="annotation">
+      <path d="M230 17L247 34H450"/>
+      <circle cx="230" cy="17" r="3.5"/>
+      <text class="part-label" x="450" y="26" text-anchor="end">Vom Rachen</text>
+      <text class="part-number" x="450" y="44" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M233 96L233 96H14"/>
+      <circle cx="233" cy="96" r="3.5"/>
+      <text class="part-label" x="14" y="88" text-anchor="start">Muskelwand</text>
+      <text class="part-number" x="14" y="106" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M238 157L240 155H450"/>
+      <circle cx="238" cy="157" r="3.5"/>
+      <text class="part-label" x="450" y="147" text-anchor="end">Zum Magen</text>
+      <text class="part-number" x="450" y="165" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Vom Rachen</li><li>Muskelwand</li><li>Zum Magen</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Die Speiseröhre führt vom Rachen durch den Brustkorb und das Zwerchfell zum Magen. In ihrer Wand liegen Muskeln, die den Bissen vorwärtsbewegen.</p>
+      <h3>Wie kommt das Brot im Liegen zum Magen?</h3>
+      <p>Hinter dem Bissen zieht sich die Muskelschicht zusammen, vor ihm entspannt sie sich. Diese wandernde Bewegung heißt Peristaltik.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      <a class="mo-btn" href="#pharynx">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#stomach">Weiter · Magen</a>
+    </nav>
+  </article>
+<article id="stomach" class="portrait" aria-labelledby="name-stomach">
+    <div class="portrait-heading">
+      <p class="label">Nahrungsweg · 4 von 7</p>
+      <h2 tabindex="-1" id="name-stomach">Magen</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(1.65) translate(-352 -308)">
+        <g opacity=".23"><use href="#shape-oesophagus"/></g>
+        <use href="#shape-stomach"/>
+      </g>
+      <g class="annotation">
+      <path d="M206 48L203 51H14"/>
+      <circle cx="206" cy="48" r="3.5"/>
+      <text class="part-label" x="14" y="43" text-anchor="start">Eingang</text>
+      <text class="part-number" x="14" y="61" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M263 24L276 37H450"/>
+      <circle cx="263" cy="24" r="3.5"/>
+      <text class="part-label" x="450" y="29" text-anchor="end">Magengewölbe</text>
+      <text class="part-number" x="450" y="47" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M164 133L149 148H14"/>
+      <circle cx="164" cy="133" r="3.5"/>
+      <text class="part-label" x="14" y="140" text-anchor="start">Pförtner</text>
+      <text class="part-number" x="14" y="158" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Eingang</li><li>Magengewölbe</li><li>Pförtner</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Der Magen liegt überwiegend im linken Oberbauch. Seine Muskelwand mischt den Bissen mit Magensaft. Die Säure schafft Bedingungen, unter denen das Enzym Pepsin Eiweiße im Brot spalten kann.</p>
+      <h3>Warum gelangt der Bissen portionsweise weiter?</h3>
+      <p>Am Ausgang des Magens sitzt ein ringförmiger Muskel, der Pförtner. Er öffnet sich immer wieder und lässt kleine Mengen in den Zwölffingerdarm gelangen.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      <a class="mo-btn" href="#oesophagus">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#small">Weiter · Dünndarm</a>
+    </nav>
+  </article>
+<article id="small" class="portrait" aria-labelledby="name-small">
+    <div class="portrait-heading">
+      <p class="label">Nahrungsweg · 5 von 7</p>
+      <h2 tabindex="-1" id="name-small">Dünndarm</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(0.9) translate(-310 -417)">
+        <g opacity=".23"></g>
+        <use href="#shape-small"/>
+      </g>
+      <g class="annotation">
+      <path d="M210 36L206 40H14"/>
+      <circle cx="210" cy="36" r="3.5"/>
+      <text class="part-label" x="14" y="32" text-anchor="start">Zwölffingerdarm</text>
+      <text class="part-number" x="14" y="50" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M268 111L293 86H450"/>
+      <circle cx="268" cy="111" r="3.5"/>
+      <text class="part-label" x="450" y="78" text-anchor="end">Darmschlingen</text>
+      <text class="part-number" x="450" y="96" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M182 146L178 150H14"/>
+      <circle cx="182" cy="146" r="3.5"/>
+      <text class="part-label" x="14" y="142" text-anchor="start">Zum Dickdarm</text>
+      <text class="part-number" x="14" y="160" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Zwölffingerdarm</li><li>Darmschlingen</li><li>Zum Dickdarm</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Im Zwölffingerdarm treffen der Mageninhalt, Galle und der Verdauungssaft der Bauchspeicheldrüse aufeinander. Weiter unten liegt der Dünndarm in vielen Schlingen. Seine gefaltete Innenwand bietet viel Fläche für die Aufnahme von Nährstoffen.</p>
+      <h3>Wie gelangt der Zucker aus dem Brot ins Blut?</h3>
+      <p>Enzyme spalten verdauliche Stärke schrittweise bis zu einzelnen Glukosemolekülen. Diese gelangen durch die Zellen der Darmwand ins Blut und über die Pfortader zur Leber.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      <a class="mo-btn" href="#stomach">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#large">Weiter · Dickdarm</a>
+    </nav>
+  </article>
+<article id="large" class="portrait" aria-labelledby="name-large">
+    <div class="portrait-heading">
+      <p class="label">Nahrungsweg · 6 von 7</p>
+      <h2 tabindex="-1" id="name-large">Dickdarm</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(0.89) translate(-320 -443)">
+        <g opacity=".23"><use href="#shape-rectum"/></g>
+        <use href="#shape-large"/>
+      </g>
+      <g class="annotation">
+      <path d="M157 121L137 141H14"/>
+      <circle cx="157" cy="121" r="3.5"/>
+      <text class="part-label" x="14" y="133" text-anchor="start">Blinddarm</text>
+      <text class="part-number" x="14" y="151" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M242 38L245 41H450"/>
+      <circle cx="242" cy="38" r="3.5"/>
+      <text class="part-label" x="450" y="33" text-anchor="end">Querdarm</text>
+      <text class="part-number" x="450" y="51" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M239 148L240 149H450"/>
+      <circle cx="239" cy="148" r="3.5"/>
+      <text class="part-label" x="450" y="141" text-anchor="end">Zum Mastdarm</text>
+      <text class="part-number" x="450" y="159" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Blinddarm</li><li>Querdarm</li><li>Zum Mastdarm</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Im rechten Unterbauch mündet der Dünndarm in den Anfang des Dickdarms. Dieser umrahmt die Dünndarmschlingen und nimmt weiteres Wasser und Salze auf.</p>
+      <h3>Was bleibt von einem Vollkornbrot übrig?</h3>
+      <p>Ein Teil der Ballaststoffe erreicht den Dickdarm. Darmbakterien können einige davon verwerten. Dabei entstehen unter anderem kurzkettige Fettsäuren, die die Darmwand aufnehmen kann.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      <a class="mo-btn" href="#small">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#rectum">Weiter · Mastdarm und After</a>
+    </nav>
+  </article>
+<article id="rectum" class="portrait" aria-labelledby="name-rectum">
+    <div class="portrait-heading">
+      <p class="label">Nahrungsweg · 7 von 7</p>
+      <h2 tabindex="-1" id="name-rectum">Mastdarm und After</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(3.5) translate(-320 -537)">
+        <g opacity=".23"><use href="#shape-large"/></g>
+        <use href="#shape-rectum"/>
+      </g>
+      <g class="annotation">
+      <path d="M236 22L248 34H450"/>
+      <circle cx="236" cy="22" r="3.5"/>
+      <text class="part-label" x="450" y="26" text-anchor="end">Vom Dickdarm</text>
+      <text class="part-number" x="450" y="44" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M222 81L212 91H14"/>
+      <circle cx="222" cy="81" r="3.5"/>
+      <text class="part-label" x="14" y="83" text-anchor="start">Mastdarm</text>
+      <text class="part-number" x="14" y="101" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M232 144L238 150H450"/>
+      <circle cx="232" cy="144" r="3.5"/>
+      <text class="part-label" x="450" y="142" text-anchor="end">Analkanal</text>
+      <text class="part-number" x="450" y="160" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Vom Dickdarm</li><li>Mastdarm</li><li>Analkanal</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Der Mastdarm ist der letzte Abschnitt des Dickdarms. Er liegt im Becken und geht in den Analkanal über. Schließmuskeln regulieren die Entleerung.</p>
+      <h3>Woran bemerkt der Körper, dass der Mastdarm gefüllt ist?</h3>
+      <p>Wenn sich die Wand dehnt, melden Nerven die Füllung. Am Ende des Nahrungswegs sind die meisten verwertbaren Nährstoffe bereits aufgenommen.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      <a class="mo-btn" href="#large">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#mouth">Zum Anfang</a>
+    </nav>
+  </article>
+<article id="salivary" class="portrait" aria-labelledby="name-salivary">
+    <div class="portrait-heading">
+      <p class="label">Unterstützendes Organ</p>
+      <h2 tabindex="-1" id="name-salivary">Speicheldrüsen</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(2.85) translate(-310 -87)">
+        <g opacity=".23"><use href="#outline"/><use href="#shape-mouth"/></g>
+        <use href="#shape-salivary"/>
+      </g>
+      <g class="annotation">
+      <path d="M280 51L287 44H450"/>
+      <circle cx="280" cy="51" r="3.5"/>
+      <text class="part-label" x="450" y="36" text-anchor="end">Ohrspeicheldrüse</text>
+      <text class="part-number" x="450" y="54" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M172 128L157 143H14"/>
+      <circle cx="172" cy="128" r="3.5"/>
+      <text class="part-label" x="14" y="135" text-anchor="start">Unterzungendrüse</text>
+      <text class="part-number" x="14" y="153" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M235 139L250 154H450"/>
+      <circle cx="235" cy="139" r="3.5"/>
+      <text class="part-label" x="450" y="146" text-anchor="end">Unterkieferdrüse</text>
+      <text class="part-number" x="450" y="164" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Ohrspeicheldrüse</li><li>Unterzungendrüse</li><li>Unterkieferdrüse</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Drei große Drüsenpaare liegen vor den Ohren, unter der Zunge und unter dem Unterkiefer. Durch feine Gänge geben sie ihren Speichel in die Mundhöhle ab.</p>
+      <h3>Was macht Speichel mit trockenem Brot?</h3>
+      <p>Er befeuchtet die Krümel, sodass die Zunge sie zu einem Bissen formen kann. Mit der Amylase liefert er auch das erste Enzym für den Abbau von Stärke.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      
+      <a class="mo-btn mo-btn-primary" href="#mouth">Zur Station · Mundhöhle</a>
+    </nav>
+  </article>
+<article id="liver" class="portrait" aria-labelledby="name-liver">
+    <div class="portrait-heading">
+      <p class="label">Unterstützendes Organ</p>
+      <h2 tabindex="-1" id="name-liver">Leber</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(1.58) translate(-293 -296)">
+        <g opacity=".23"></g>
+        <use href="#shape-liver"/>
+      </g>
+      <g class="annotation">
+      <path d="M186 63L163 40H14"/>
+      <circle cx="186" cy="63" r="3.5"/>
+      <text class="part-label" x="14" y="32" text-anchor="start">Rechter Lappen</text>
+      <text class="part-number" x="14" y="50" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M286 74L302 58H450"/>
+      <circle cx="286" cy="74" r="3.5"/>
+      <text class="part-label" x="450" y="50" text-anchor="end">Linker Lappen</text>
+      <text class="part-number" x="450" y="68" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M189 123L160 152H14"/>
+      <circle cx="189" cy="123" r="3.5"/>
+      <text class="part-label" x="14" y="144" text-anchor="start">Leberunterrand</text>
+      <text class="part-number" x="14" y="162" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Rechter Lappen</li><li>Linker Lappen</li><li>Leberunterrand</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Die Leber liegt größtenteils im rechten Oberbauch unter dem Zwerchfell. Sie bildet Galle, die durch die Gallenwege in die Gallenblase oder direkt in den Dünndarm fließt.</p>
+      <h3>Wie kommt ein Bestandteil des Brots zur Leber?</h3>
+      <p>Nach der Aufnahme im Dünndarm erreicht Glukose die Leber mit dem Blut der Pfortader. Die Leber kann einen Teil davon als Glykogen speichern.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      
+      <a class="mo-btn mo-btn-primary" href="#small">Zur Station · Dünndarm</a>
+    </nav>
+  </article>
+<article id="gallbladder" class="portrait" aria-labelledby="name-gallbladder">
+    <div class="portrait-heading">
+      <p class="label">Unterstützendes Organ</p>
+      <h2 tabindex="-1" id="name-gallbladder">Gallenblase</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(2.85) translate(-278 -328)">
+        <g opacity=".23"></g>
+        <use href="#shape-gallbladder"/>
+      </g>
+      <g class="annotation">
+      <path d="M198 82L194 78H14"/>
+      <circle cx="198" cy="82" r="3.5"/>
+      <text class="part-label" x="14" y="70" text-anchor="start">Gallenblase</text>
+      <text class="part-number" x="14" y="88" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M263 65L284 44H450"/>
+      <circle cx="263" cy="65" r="3.5"/>
+      <text class="part-label" x="450" y="36" text-anchor="end">Gallengang</text>
+      <text class="part-number" x="450" y="54" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M275 148L283 156H450"/>
+      <circle cx="275" cy="148" r="3.5"/>
+      <text class="part-label" x="450" y="148" text-anchor="end">Zum Dünndarm</text>
+      <text class="part-number" x="450" y="166" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Gallenblase</li><li>Gallengang</li><li>Zum Dünndarm</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Die Gallenblase liegt an der Unterseite der Leber. Sie speichert einen Teil der Galle und entzieht ihr Wasser. Bei Bedarf zieht sie sich zusammen und gibt Galle in den Gallengang ab.</p>
+      <h3>Was ändert sich bei einem Brot mit Butter?</h3>
+      <p>Im Dünndarm helfen Gallensalze dabei, das Fett in kleine Tröpfchen zu verteilen. So haben die fettspaltenden Enzyme mehr Oberfläche, an der sie arbeiten können.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      
+      <a class="mo-btn mo-btn-primary" href="#small">Zur Station · Dünndarm</a>
+    </nav>
+  </article>
+<article id="pancreas" class="portrait" aria-labelledby="name-pancreas">
+    <div class="portrait-heading">
+      <p class="label">Unterstützendes Organ</p>
+      <h2 tabindex="-1" id="name-pancreas">Bauchspeicheldrüse</h2>
+    </div>
+    <figure class="inset" data-theme="dark">
+    <svg viewBox="0 0 464 176" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="translate(232 88) scale(1.94) translate(-347 -359)">
+        <g opacity=".23"></g>
+        <use href="#shape-pancreas"/>
+      </g>
+      <g class="annotation">
+      <path d="M160 98L118 141H14"/>
+      <circle cx="160" cy="98" r="3.5"/>
+      <text class="part-label" x="14" y="133" text-anchor="start">Kopf</text>
+      <text class="part-number" x="14" y="151" text-anchor="middle">1</text>
+    </g>
+<g class="annotation">
+      <path d="M234 90L276 147H450"/>
+      <circle cx="234" cy="90" r="3.5"/>
+      <text class="part-label" x="450" y="139" text-anchor="end">Drüsengang</text>
+      <text class="part-number" x="450" y="157" text-anchor="middle">2</text>
+    </g>
+<g class="annotation">
+      <path d="M310 69L330 49H450"/>
+      <circle cx="310" cy="69" r="3.5"/>
+      <text class="part-label" x="450" y="41" text-anchor="end">Schwanz</text>
+      <text class="part-number" x="450" y="59" text-anchor="middle">3</text>
+    </g>
+    </svg>
+    <figcaption><ol><li>Kopf</li><li>Drüsengang</li><li>Schwanz</li></ol></figcaption>
+  </figure>
+    <div class="explanation">
+      <p>Die Bauchspeicheldrüse liegt quer hinter dem Magen. Ihr breiter Kopf liegt in der Biegung des Zwölffingerdarms. Dorthin leitet ein Gang den Verdauungssaft.</p>
+      <h3>Was passiert mit der restlichen Stärke?</h3>
+      <p>Amylase aus der Bauchspeicheldrüse setzt im Dünndarm die Spaltung fort. Hydrogencarbonat im Verdauungssaft hilft, die Säure aus dem Magen zu neutralisieren.</p>
+    </div>
+    <nav class="step-controls" aria-label="Nahrungsweg">
+      
+      <a class="mo-btn mo-btn-primary" href="#small">Zur Station · Dünndarm</a>
+    </nav>
+  </article>
+        </div>
+      </div>
+      <div class="notes">
+        <details>
+          <summary>So liest du die Zeichnung</summary>
+          <p>Der Kopf ist im Profil dargestellt, der Rumpf von vorn. Die rechte Körperseite liegt im Bild links. Die Organe sind vereinfacht und zur besseren Sicht teilweise versetzt. Die Darmschlingen stehen beispielhaft für einen viel längeren Weg.</p>
+          <p>Die sieben Stationen zeigen den Weg durch den Verdauungstrakt. Vier weitere Organe liefern oder speichern Verdauungssäfte. Der Bissen selbst gelangt nie in diese Organe.</p>
+          <p>Die Ausschnitte sind unterschiedlich stark vergrößert. Die Schritte zeigen eine Reihenfolge, keine Zeitdauer.</p>
+        </details>
+        <details>
+          <summary>Quellen und Vertiefung</summary>
+          <ul>
+            <li><a href="https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works" lang="en">NIDDK · Your Digestive System &amp; How It Works</a></li>
+            <li><a href="https://www.gesundheit.gv.at/krankheiten/verdauung/info/mund-speiseroehre.html" lang="de">Gesundheitsportal Österreich · Mund und Speiseröhre</a></li>
+            <li><a href="https://www.gesundheitsinformation.de/wie-funktioniert-der-magen.html" lang="de">IQWiG · Magen</a>,
+                <a href="https://www.gesundheitsinformation.de/wie-funktioniert-der-darm.html" lang="de">Darm</a>,
+                <a href="https://www.gesundheitsinformation.de/wie-funktioniert-die-darmentleerung.html" lang="de">Darmentleerung</a></li>
+            <li><a href="https://www.gesundheitsinformation.de/wie-funktioniert-die-leber.html" lang="de">IQWiG · Leber</a>,
+                <a href="https://www.gesundheitsinformation.de/wie-funktioniert-die-gallenblase.html" lang="de">Gallenblase</a>,
+                <a href="https://www.gesundheitsinformation.de/wie-funktioniert-die-bauchspeicheldruese.html" lang="de">Bauchspeicheldrüse</a></li>
+            <li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus" lang="en">OpenStax · The Mouth, Pharynx, and Esophagus</a></li>
+            <li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look" lang="en">OpenStax · Chemical Digestion and Absorption</a></li>
+            <li><a href="https://doi.org/10.3934/microbiol.2024016" lang="en">Flint, Louis &amp; Duncan (2024) · Microbial fermentation in the human colon</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </main>
+  <footer data-theme="dark">
+    <div class="wrap toolbar">
+      <span>Ernährung / 01 Verdauung</span>
+      <a href="https://github.com/philippklinz/lab-nutrition-plan">Quellcode</a>
+      <a href="#top">Nach oben</a>
+    </div>
+  </footer>
+</body>
+</html>

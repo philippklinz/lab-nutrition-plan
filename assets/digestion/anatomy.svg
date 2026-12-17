@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 570" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <!-- One drawing coordinate system for the locator and all enlarged views.
+       Head in left-facing profile, trunk in anterior view. -->
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#456c77" stop-opacity=".37"/>
+      <stop offset=".58" stop-color="#36585e" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#527981" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="teal" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#b6f5e3"/><stop offset=".3" stop-color="#61ccc0"/>
+      <stop offset=".75" stop-color="#329596"/><stop offset="1" stop-color="#156374"/>
+    </linearGradient>
+    <linearGradient id="pipe">
+      <stop stop-color="#257680"/><stop offset=".34" stop-color="#90e2d4"/>
+      <stop offset=".66" stop-color="#51b8b2"/><stop offset="1" stop-color="#24737c"/>
+    </linearGradient>
+    <linearGradient id="amber" x1=".07" y1="0" x2=".67" y2="1">
+      <stop stop-color="#ffe4a0"/><stop offset=".37" stop-color="#f0b765"/>
+      <stop offset=".76" stop-color="#c88143"/><stop offset="1" stop-color="#925135"/>
+    </linearGradient>
+    <linearGradient id="olive" x2=".85" y2=".6">
+      <stop stop-color="#fff3ba"/><stop offset=".45" stop-color="#c8c95b"/><stop offset="1" stop-color="#99852e"/>
+    </linearGradient>
+    <linearGradient id="organ-light" x1=".28" y1="0" x2=".65" y2="1">
+      <stop stop-color="#dffff0" stop-opacity=".7"/><stop offset=".48" stop-color="#dffff0" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#073c48" stop-opacity=".24"/>
+    </linearGradient>
+    <g id="outline" stroke="#71989f" stroke-width="1.25">
+      <path fill="url(#glass)" d="M167 544Q174 482 181 425L177 352Q173 287 168 241C164 204 173 182 199 169C218 160 252 157 275 146C290 138 294 126 293 115L277 116C270 116 267 113 267 106L269 98L264 94L266 89L263 86L265 78L256 76Q253 74 256 70L267 54C270 48 265 48 269 39C277 17 300 10 324 12C357 13 379 35 378 65C378 86 367 99 354 111Q348 127 360 142C376 156 416 158 440 169C472 181 477 213 471 246L463 350L458 424Q465 478 473 544"/>
+      <path fill="#13262e" fill-opacity=".72" d="M210 219Q206 249 211 272C218 306 221 358 221 380Q222 412 208 447L197 489L195 555M430 219Q434 249 429 272C422 306 419 358 419 380Q418 412 432 447L443 489L445 555"/>
+      <path d="M269 57Q278 51 287 57M272 60Q279 63 283 59M267 78L273 79M267 88L279 88M294 115Q313 113 330 96M335 68C344 55 357 67 349 81C346 88 340 90 339 85M341 70Q349 64 345 74L341 79"/>
+      <g opacity=".55">
+        <path d="M222 182Q250 165 306 187L315 190M418 182Q390 165 334 187L325 190M300 119Q297 154 315 184M345 112Q343 154 325 184"/>
+        <path d="M219 288Q236 242 291 255Q317 266 337 258Q392 239 420 288" stroke-dasharray="3 5"/>
+        <path d="M218 450C244 461 268 486 282 516L310 546M422 450C396 461 372 486 358 516L330 546"/>
+        <path d="M221 224Q260 198 308 218M222 244Q260 216 306 236M224 264Q263 234 306 252M419 224Q380 198 332 218M418 244Q380 216 334 236M416 264Q377 234 334 252" opacity=".5"/>
+      </g>
+    </g>
+
+    <!-- Mouth, pharynx and upper gastrointestinal tract. -->
+    <g id="shape-mouth" stroke="#a8f4e3" stroke-width=".7">
+      <path fill="#0c454f" d="M267 86C275 81 282 76 294 77Q307 77 310 85L309 96L301 100L276 95L268 91Z"/>
+      <path fill="url(#teal)" d="M268 85Q271 81 277 80Q294 73 306 80L311 85L308 88L304 83Q291 79 277 84L268 88Z"/>
+      <path fill="url(#teal)" d="M273 91Q280 89 289 87C299 85 308 91 308 97L302 104L276 98L272 95Z"/>
+      <path fill="#ecf8e9" stroke="#315765" stroke-width=".35" d="M272 85Q275 83 277 83L277 87Q275 89 273 89Q272 89 272 85ZM278 83L282 82Q284 87 278 87ZM273 91Q275 89 277 90L279 94L275 95Z"/>
+      <path d="M283 93Q296 88 303 96M285 80L297 79" stroke="#e0fff5" stroke-width=".5"/>
+    </g>
+    <g id="shape-salivary" stroke="#ffe8aa" stroke-width=".7">
+      <path fill="url(#amber)" d="M324 65Q330 60 334 67L337 77Q337 85 329 89L321 95Q316 96 317 90L319 83Q315 80 319 75Z"/>
+      <path fill="url(#amber)" d="M300 106Q306 100 316 98Q323 100 318 105Q309 113 302 111Z"/>
+      <path fill="url(#amber)" d="M282 99Q287 96 296 99Q302 103 296 104L284 103Z"/>
+      <path stroke="#fddc98" stroke-width="1.2" d="M327 78C314 76 303 80 297 83M310 105Q296 109 286 98"/>
+      <path d="M328 70L327 78L321 86M324 77L323 73M330 77L332 73M314 102L311 105" stroke="#9e612e" stroke-width=".6"/>
+    </g>
+    <g id="shape-pharynx" stroke="#baf1df" stroke-width=".8">
+      <path d="M304 61L318 65C316 79 314 87 320 96L325 120H313L310 106L303 100Q312 94 310 85Z" fill="url(#teal)"/>
+      <path d="M308 67Q317 84 313 98L318 118" stroke="#22757b" stroke-width="1.4"/>
+      <path d="M306 110L304 103Q310 105 311 111" fill="#9cafaf" stroke="#c5dbd9"/>
+    </g>
+    <g id="shape-oesophagus" stroke="#93e0d1" stroke-width="1">
+      <path fill="url(#pipe)" d="M313 118C313 149 310 185 315 205Q321 232 316 254Q314 271 326 283L337 277Q325 264 329 250C333 230 328 215 326 201Q321 180 325 118Z"/>
+      <path d="M316 121Q313 179 318 204Q324 234 319 253Q317 266 328 279" stroke="#f2ffe1" stroke-width="1.1" opacity=".55"/>
+      <path d="M313 128Q318 131 324 128M312 138Q319 141 324 138M313 151Q318 154 323 151M313 164Q318 167 323 164M314 178Q318 181 323 178M314 191Q319 194 325 191M317 206Q322 208 326 205M319 219Q324 220 328 217M319 234Q325 236 330 233M318 249Q326 252 329 250M318 262Q322 263 328 260M322 276L332 270" stroke="#15555d" stroke-width=".85" opacity=".6"/>
+    </g>
+    <g id="shape-stomach" stroke="#a4ebd8" stroke-width="1.2">
+      <path fill="url(#teal)" d="M323 279L332 271Q337 276 345 277C365 250 402 260 403 295C403 330 378 354 349 353C328 353 324 335 306 341L301 329Q318 324 333 329C348 332 356 313 346 300Q333 288 323 279Z"/>
+      <path fill="url(#organ-light)" stroke="none" d="M346 277Q379 253 392 284C379 270 363 279 360 292L353 310C354 287 339 291 327 278Z"/>
+      <g stroke="#166776" opacity=".7">
+        <path d="M349 338C384 338 396 294 380 280M359 335Q383 304 369 289M330 335Q361 355 381 331M315 330L316 338M310 332L312 339"/>
+      </g>
+      <path d="M365 270Q384 267 394 284M399 298Q395 322 379 335" stroke="#dcfff2"/>
+    </g>
+    <g id="shape-liver" stroke="#ffda91" stroke-width="1.1">
+      <path fill="url(#amber)" d="M230 322C218 286 249 254 286 259L320 269Q338 276 359 274Q355 292 329 302C307 310 293 305 277 315L243 329Q232 335 230 322Z"/>
+      <path fill="#ffe5ae" opacity=".32" stroke="none" d="M234 296Q244 254 289 264L309 270Q266 266 234 296Z"/>
+      <path d="M235 325Q275 304 296 303Q336 301 351 282M298 264Q302 286 293 305" stroke="#a85a32"/>
+      <path d="M301 265Q306 285 297 303M237 295Q248 269 274 265" stroke="#ffe5b6"/>
+    </g>
+    <g id="shape-gallbladder">
+      <path stroke="#7c7536" stroke-width="4" d="M279 305L289 313L299 304M289 313L289 328Q286 343 296 353M288 328L277 321"/>
+      <path stroke="#f3e49d" stroke-width="1.8" d="M279 305L289 313L299 304M289 313L289 328Q286 343 296 353M288 328L277 321"/>
+      <path fill="url(#olive)" stroke="#ffedac" stroke-width="1" d="M278 317Q268 313 260 322C250 334 264 339 271 332Q274 324 282 323Z"/>
+      <path d="M261 330Q265 321 274 320" stroke="#ffffbc"/>
+    </g>
+    <g id="shape-pancreas" stroke="#ffdf94" stroke-width="1">
+      <path fill="url(#amber)" d="M297 362Q296 345 308 345Q315 342 321 349Q328 348 334 353Q352 350 361 351Q375 345 379 348Q393 338 397 345C402 353 386 361 379 360Q368 366 361 365Q353 371 343 367L324 366Q320 377 311 373Q303 378 297 369Z"/>
+      <g stroke="#a66235" stroke-width=".85">
+        <path d="M304 350L311 358L307 370M316 350L312 359L317 370M329 352L333 360L330 365M349 354L345 360L352 366M366 354L365 358L369 363M380 350L380 355L384 358"/>
+      </g>
+      <path stroke="#fff1bc" stroke-width="1.8" d="M291 357Q301 355 310 360C325 357 351 366 391 348"/>
+    </g>
+    <!-- Intestinal loops are compressed to show the course, not their length. -->
+    <path id="duodenum" d="M305 336C278 333 278 377 304 380Q320 381 327 370L342 392"/>
+    <path id="loops" d="M342 392C345 404 374 391 375 409C376 425 351 427 336 419C319 410 308 420 288 407C269 394 252 411 269 426C282 437 302 425 320 434C338 443 345 444 361 440C384 434 385 467 362 467C341 467 326 452 310 454C293 456 285 442 271 448C256 455 266 473 284 472C316 469 328 486 355 485C369 484 365 499 349 500C326 503 313 488 291 490Q269 491 242 474"/>
+    <g id="shape-small">
+      <g stroke="#103e4a" stroke-width="18"><use href="#duodenum"/><use href="#loops"/></g>
+      <g stroke="#60bcb3" stroke-width="15"><use href="#duodenum"/><use href="#loops"/></g>
+      <g stroke="#98dbca" stroke-width="6.8" transform="translate(-1 -2)"><use href="#duodenum"/><use href="#loops"/></g>
+      <g stroke="#e1fff6" stroke-width="1.7" opacity=".65" transform="translate(-1 -3)"><use href="#duodenum"/><use href="#loops"/></g>
+      <path stroke="#307e7e" stroke-width="1" opacity=".8" d="M279 358Q285 360 291 358M292 370L286 379M319 375L325 382M368 401Q363 404 364 410M321 410Q323 416 320 422M294 425Q296 431 294 437M348 437Q346 443 349 449M357 460Q354 466 355 473M289 446Q286 451 284 457M305 469Q301 474 302 481M328 490Q324 495 325 501"/>
+    </g>
+    <path id="colon" d="M238 484C234 458 239 425 236 401C234 374 243 365 263 372C302 387 333 400 379 378C396 370 409 375 405 395C399 430 410 454 398 481C391 499 379 514 358 509C340 504 320 505 320 522"/>
+    <g id="shape-large">
+      <path d="M237 487Q224 498 238 508" stroke="#5db5ad" stroke-width="6"/>
+      <use href="#colon" stroke="#102e39" stroke-width="30"/>
+      <use href="#colon" stroke="#459a99" stroke-width="26"/>
+      <use href="#colon" stroke="#70bfb3" stroke-width="20" stroke-dasharray="1 15"/>
+      <use href="#colon" transform="translate(-3 -3)" stroke="#beefdb" stroke-width="9" stroke-dasharray="1 15"/>
+      <use href="#colon" transform="translate(-2 -3)" stroke="#9bdfcb" stroke-width="4"/>
+    </g>
+    <g id="shape-rectum" stroke="#9dd7c7" stroke-width="1">
+      <path fill="url(#pipe)" d="M310 518Q310 523 308 533Q306 542 315 548L315 557H325L325 548Q334 542 332 533L330 518Z"/>
+      <path d="M312 526Q320 529 330 526M311 536Q319 540 330 536M315 548H325M315 552H325" stroke="#1c6266"/>
+    </g>
+  </defs>
+  <use href="#outline"/>
+  <g id="organs">
+    <use href="#shape-oesophagus"/>
+    <use href="#shape-pharynx"/>
+    <use href="#shape-mouth"/>
+    <use href="#shape-salivary"/>
+    <use href="#shape-small"/>
+    <use href="#shape-large"/>
+    <use href="#shape-rectum"/>
+    <use href="#shape-pancreas"/>
+    <use href="#shape-stomach"/>
+    <use href="#shape-liver"/>
+    <use href="#shape-gallbladder"/>
+  </g>
+</svg>

@@ -1,0 +1,150 @@
+{
+  "title": "Digestion – Lab 01 – Nutrition",
+  "back": "Lab overview",
+  "label": "Lab 01 / Digestion",
+  "headline": "What happens to a bite of",
+  "accent": "bread?",
+  "intro": "Choose an organ in the drawing or follow the bite one step at a time.",
+  "map": "Digestive system",
+  "mapDescription": "The head is shown in profile and the torso from the front. Select a label to explore an organ.",
+  "labels": "Labels",
+  "choose": "Choose an organ",
+  "route": "Food pathway",
+  "support": "Accessory organs",
+  "helper": "Accessory organ",
+  "previous": "Back",
+  "next": "Next",
+  "start": "Start again",
+  "return": "Return to",
+  "position": "of",
+  "noScript": "All organ descriptions follow the diagram. Select a label to jump to the corresponding section.",
+  "footer": "Nutrition / 01 Digestion",
+  "read": "Reading the diagram",
+  "orientation": "The head is shown in profile and the torso from the front. The right side of the body is on your left. The shapes and positions are simplified to make the organs visible. The intestinal loops represent a much longer passage.",
+  "meaning": "Seven stops trace the path through the digestive tract. Four additional organs supply or store digestive juices. The bite itself never enters these organs.",
+  "scale": "The close-ups use different scales. The steps show the order of events, not their duration.",
+  "sources": "Sources and further reading",
+  "organs": {
+    "mouth": {
+      "name": "Mouth",
+      "parts": [
+        "Teeth",
+        "Palate",
+        "Tongue"
+      ],
+      "text": "Your teeth break up the bread. Your tongue moves the pieces between your teeth, mixes them with saliva and shapes them into a soft mass ready to swallow.",
+      "question": "Why can bread taste sweet as you chew?",
+      "answer": "An enzyme in saliva called amylase breaks the long chains of starch in bread into smaller pieces. One of these is a sugar called maltose."
+    },
+    "pharynx": {
+      "name": "Pharynx",
+      "parts": [
+        "Soft palate",
+        "Pharynx",
+        "Epiglottis"
+      ],
+      "text": "Your tongue pushes the bite towards the back of your mouth. Food and air share a passage in the pharynx. Several muscles work together here when you swallow.",
+      "question": "What directs the food into the right passage?",
+      "answer": "The soft palate blocks the passage to the nose. The voice box moves up and its entrance closes. The food can now pass into the oesophagus."
+    },
+    "oesophagus": {
+      "name": "Oesophagus",
+      "parts": [
+        "From pharynx",
+        "Muscle wall",
+        "To stomach"
+      ],
+      "text": "The oesophagus runs from the pharynx through the chest and diaphragm to the stomach. Muscles in its wall move the food along.",
+      "question": "How does bread reach the stomach even when you lie down?",
+      "answer": "Muscles behind the bite contract while those ahead relax. This travelling wave of muscle activity is called peristalsis."
+    },
+    "stomach": {
+      "name": "Stomach",
+      "parts": [
+        "Entrance",
+        "Fundus",
+        "Pylorus"
+      ],
+      "text": "Most of the stomach sits in the upper left abdomen. Its muscular wall mixes the bite with gastric juice. The acidic environment allows an enzyme called pepsin to break down proteins in bread.",
+      "question": "Why does food leave the stomach in small portions?",
+      "answer": "A ring of muscle called the pyloric sphincter controls the exit. It opens at intervals to let small amounts pass into the first part of the small intestine, the duodenum."
+    },
+    "small": {
+      "name": "Small intestine",
+      "parts": [
+        "Duodenum",
+        "Intestinal loops",
+        "To large intestine"
+      ],
+      "text": "In the duodenum, food from the stomach mixes with bile and pancreatic juice. The rest of the small intestine forms many loops. Its folded lining provides a large surface for absorbing nutrients.",
+      "question": "How does sugar from bread enter the blood?",
+      "answer": "Enzymes break digestible starch down into individual glucose molecules. These pass through cells in the intestinal lining into the bloodstream. The portal vein carries them to the liver."
+    },
+    "large": {
+      "name": "Large intestine",
+      "parts": [
+        "Caecum",
+        "Transverse colon",
+        "To rectum"
+      ],
+      "text": "The small intestine meets the large intestine in the lower right abdomen. The large intestine frames the loops of the small intestine and absorbs more water and salts.",
+      "question": "What is left of a bite of wholegrain bread?",
+      "answer": "Some fibre reaches the large intestine. Gut bacteria can use some of it to produce short-chain fatty acids, which the intestinal lining can absorb."
+    },
+    "rectum": {
+      "name": "Rectum and anus",
+      "parts": [
+        "From colon",
+        "Rectum",
+        "Anal canal"
+      ],
+      "text": "The rectum is the last part of the large intestine. It sits in the pelvis and leads to the anal canal. Rings of muscle help control emptying.",
+      "question": "How does the body sense that the rectum is full?",
+      "answer": "Nerves detect the stretching of the rectal wall. By the end of the food pathway, most of the available nutrients have already been absorbed."
+    },
+    "salivary": {
+      "name": "Salivary glands",
+      "parts": [
+        "Parotid gland",
+        "Sublingual gland",
+        "Submandibular gland"
+      ],
+      "text": "Three large pairs of glands sit in front of the ears, beneath the tongue and below the lower jaw. Small ducts carry saliva from the glands into the mouth.",
+      "question": "How does saliva change dry bread?",
+      "answer": "Saliva moistens the crumbs so the tongue can bring them together. It also supplies amylase, the first enzyme that acts on starch."
+    },
+    "liver": {
+      "name": "Liver",
+      "parts": [
+        "Right lobe",
+        "Left lobe",
+        "Lower margin"
+      ],
+      "text": "Most of the liver sits in the upper right abdomen below the diaphragm. It makes bile, which flows through ducts to the gallbladder or directly into the small intestine.",
+      "question": "How can part of the bread reach the liver?",
+      "answer": "Once glucose is absorbed in the small intestine, blood in the portal vein carries it to the liver. The liver can store some of this glucose as glycogen."
+    },
+    "gallbladder": {
+      "name": "Gallbladder",
+      "parts": [
+        "Gallbladder",
+        "Bile duct",
+        "To small intestine"
+      ],
+      "text": "The gallbladder lies underneath the liver. It stores some of the bile and concentrates it by removing water. When needed, the gallbladder contracts and releases bile into the bile duct.",
+      "question": "What changes when you butter the bread?",
+      "answer": "Bile salts in the small intestine help disperse fat into small droplets. This gives fat-digesting enzymes more surface to work on."
+    },
+    "pancreas": {
+      "name": "Pancreas",
+      "parts": [
+        "Head",
+        "Pancreatic duct",
+        "Tail"
+      ],
+      "text": "The pancreas lies across the upper abdomen behind the stomach. Its broad head sits in the curve of the duodenum. A duct carries pancreatic juice into the duodenum.",
+      "question": "What happens to the remaining starch?",
+      "answer": "Pancreatic amylase continues the breakdown of starch in the small intestine. Bicarbonate in pancreatic juice helps neutralise acid from the stomach."
+    }
+  }
+}

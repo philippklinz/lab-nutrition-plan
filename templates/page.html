@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- Generated from templates/ and locales/. Edit the sources, then run node tools/render-overview.mjs. -->
+<html lang="{{lang}}" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#0b1d23">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{title}}</title>
+  <link rel="alternate" hreflang="de" href="{{dePage}}">
+  <link rel="alternate" hreflang="en" href="{{enPage}}">
+  <link rel="icon" type="image/svg+xml" href="assets/nutrition-mark.svg">
+  <script src="overview.js"></script>
+  <link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+  <link rel="stylesheet" href="overview.css">{{extras}}
+</head>
+<body>
+  <a class="skip" href="#main">{{skip}}</a>
+  <header class="masthead" data-theme="dark">
+    <div class="wrap toolbar">
+      <a class="brand" href="{{home}}" data-local>
+        <img src="assets/nutrition-mark.svg" width="44" height="44" alt="">
+        <strong>{{name}}</strong>
+      </a>
+      <details class="language">
+        <summary class="mo-btn"><span class="mo-sr-only">{{language}}</span>{{currentLanguage}}</summary>
+        <nav aria-label="{{language}}">
+          {{languages}}
+        </nav>
+      </details>
+      <button class="mo-btn theme" type="button" aria-label="{{theme}}" title="{{theme}}" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+{{content}}  <footer data-theme="dark">
+    <div class="wrap toolbar">
+      <span>{{footer}}</span>
+      <a href="https://github.com/philippklinz/lab-nutrition-plan">{{source}}</a>
+      <a href="#top">{{top}}</a>
+    </div>
+  </footer>
+</body>
+</html>

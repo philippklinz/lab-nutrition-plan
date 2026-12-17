@@ -22,7 +22,7 @@
   "caption": "Schematischer Längsschnitt durch einen Apfel mit Schale, Fruchtfleisch und Kerngehäuse.",
   "partOne": "01 / Grundlagen",
   "science": "Ernährung verstehen",
-  "note": "Elf geplante Unterlabore untersuchen, wie der Körper Nahrung verarbeitet und welche Nährstoffe er braucht.",
+  "note": "Folge einem Bissen Brot durch den Körper. Zehn weitere Themen zu Stoffwechsel und Nährstoffen sind in Planung.",
   "display": "Darstellung der Lernthemen",
   "grid": "Raster",
   "list": "Liste",
@@ -86,5 +86,7 @@
       "Nahrungsplanung",
       "Wie decken verschiedene Gerichte über mehrere Tage den Energie- und Nährstoffbedarf? Welche Zutaten und Mengen gehören für diesen Zeitraum auf die Einkaufsliste?"
     ]
-  ]
+  ],
+  "available": "Interaktiv",
+  "openLab": "Labor öffnen"
 }

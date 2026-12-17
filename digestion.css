@@ -1,0 +1,216 @@
+/* Digestion atlas. Keep the two drawings on the same dark ground in both themes. */
+.lab-intro { padding-block: 1.25rem 1.6rem; }
+.lab-nav, .map-bar, .legend, .step-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+.lab-nav .label { margin: 0; }
+.lab-nav a {
+  display: inline-flex;
+  min-height: var(--mo-control-height);
+  align-items: center;
+  font-size: .9375rem;
+  font-weight: 700;
+}
+.lab-intro h1 {
+  margin: .25rem 0 .75rem;
+  font-size: clamp(2.15rem, 3.8vw, 3.65rem);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.lab-intro > p { margin: 0; color: var(--mo-muted); max-width: none; font-size: 1.0625rem; }
+.explorer {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  border: 1px solid var(--mo-border-strong);
+  background: var(--mo-surface);
+}
+.atlas {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #10191d;
+  color: var(--mo-text);
+  --route: #7de1d0;
+  --accessory: #f3bf78;
+}
+.map-bar, .legend {
+  padding: .5rem 1.25rem;
+  background: var(--mo-rail);
+}
+.map-bar { border-bottom: 1px solid var(--mo-border); }
+.map-bar h2 { font-size: 1.0625rem; letter-spacing: 0; }
+.map-bar .toggle-labels { padding-inline: .75rem; }
+.toggle-labels[aria-pressed="true"] { color: var(--mo-accent-active); }
+.toggle-labels[aria-pressed="false"] svg { opacity: .6; }
+.picker { display: none; }
+.legend {
+  justify-content: center;
+  gap: .5rem 1.6rem;
+  min-height: 3rem;
+  border-top: 1px solid var(--mo-border);
+  font-size: .875rem;
+}
+.legend span { display: inline-flex; gap: .55rem; align-items: center; }
+.legend span::before { content: ""; width: .75rem; height: .75rem; background: var(--route); }
+.legend span + span::before { background: var(--accessory); }
+.plot, .inset {
+  background-color: #101e24;
+  background-image: linear-gradient(#84bdb911 1px, transparent 1px), linear-gradient(90deg, #84bdb911 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: center;
+}
+.plot { display: grid; place-items: center; flex: 1; overflow: hidden; }
+.map-frame { position: relative; width: min(100%, 41rem); aspect-ratio: 640/570; }
+.anatomy { display: block; width: 100%; }
+.interactive .organ, .interactive .guide { cursor: pointer; }
+.organ.selected, .interactive .organ:hover {
+  filter: brightness(1.15) drop-shadow(0 0 2px #cffff9) drop-shadow(0 0 7px #64e6da99);
+}
+.guide { stroke: #94acb1; stroke-width: 1.2; }
+.guide circle, .annotation circle { fill: #102832; stroke: #dcfcf8; stroke-width: 1.7; }
+.guide.selected { stroke: var(--mo-accent-active); stroke-width: 2; }
+.guide.selected circle { fill: #fff; stroke: #007e77; stroke-width: 3; }
+.pin {
+  position: absolute;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  min-height: var(--mo-control-height);
+  max-width: 28%;
+  padding: .42rem .65rem;
+  text-shadow: 0 1px 3px #101e24;
+  font-size: clamp(.875rem, 1.15vw, 1rem);
+  line-height: 1.2;
+  color: var(--mo-rail-text);
+  text-decoration: none;
+  font-weight: 700;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+.pin.left { right: 72%; text-align: right; }
+.pin.right { left: 72%; }
+.pin:hover { color: var(--mo-accent-active); background: var(--mo-surface-2); }
+.pin.selected { color: #0b2729; background: var(--mo-accent); text-shadow: none; }
+.unlabelled .pin:not(:focus-visible), .unlabelled .guide:not(.selected) { opacity: 0; pointer-events: none; }
+.unlabelled .guide path { display: none; }
+
+/* An enlargement always uses the same SVG geometry as the selected organ. */
+.portraits { min-width: 0; }
+.portrait {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  --inset: clamp(1.125rem, 2vw, 2rem);
+  padding: var(--inset);
+}
+.portrait-heading { padding-bottom: 1.125rem; }
+.portrait-heading p { margin-bottom: .35rem; }
+.portrait h2 {
+  font-size: clamp(1.8rem, 2.5vw, 2.35rem);
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.inset { margin: 0; border: 1px solid var(--mo-border); container-type: inline-size; }
+.inset svg { display: block; width: 100%; max-height: 12.25rem; }
+.inset ol {
+  margin: 0;
+  padding: .5rem .75rem .5rem 2rem;
+  background: var(--mo-rail);
+  color: var(--mo-text);
+  font-size: .9375rem;
+}
+.inset li::marker { font: 700 .9375rem var(--mo-mono); color: var(--mo-accent-active); }
+.annotation path { stroke: #94bfbc; stroke-width: 1; }
+.annotation text {
+  fill: #e0f2f2;
+  stroke: #101e24;
+  stroke-width: 4;
+  paint-order: stroke;
+  font: 14px var(--mo-mono);
+}
+.part-label { display: none; }
+.annotation .part-number { font-size: 30px; font-weight: 700; fill: var(--mo-accent-active); stroke-width: 10; }
+@container (min-width: 25rem) {
+  .part-label { display: block; }
+  .part-number { display: none; }
+  .inset figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+.explanation { padding-block: 1.125rem 1.25rem; }
+.explanation p { margin: 0; line-height: 1.55; }
+.explanation h3 { margin: 1.05rem 0 .4rem; font-size: 1.125rem; line-height: 1.32; }
+.explanation h3 + p { color: var(--mo-muted); }
+.step-controls { border-top: 1px solid var(--mo-border); padding-top: 1rem; margin-top: auto; }
+.step-controls a { white-space: normal; text-align: center; }
+.step-controls .mo-btn-primary { margin-left: auto; }
+[data-theme="dark"] .portrait {
+  --mo-button-bg: var(--mo-accent);
+  --mo-button-hover: var(--mo-accent-active);
+  --mo-on-accent: var(--mo-bg);
+  --mo-on-accent-hover: var(--mo-bg);
+}
+.notes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 1.5rem;
+  margin-block: 1.5rem 3rem;
+}
+.notes details { border-block: 1px solid var(--mo-border-strong); }
+.notes summary { padding-block: 1rem; font-weight: 700; cursor: pointer; }
+.notes summary::marker { color: var(--mo-accent); }
+.notes p, .notes ul { margin-bottom: 1.25rem; }
+.notes li + li { margin-top: .75rem; }
+.explorer:not(.interactive) .portrait { height: auto; border-top: 1px solid var(--mo-border); }
+.explorer:not(.interactive) .atlas { align-self: start; }
+
+@media (max-width: 67rem) {
+  .explorer { grid-template-columns: minmax(0, 1fr); }
+  .map-frame { width: min(100%, 38rem); }
+  .portrait { display: grid; height: auto; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 1.5rem; }
+  .portrait-heading, .step-controls { grid-column: 1 / -1; }
+  .explanation { padding-top: 0; }
+  .inset { align-self: start; margin-bottom: 1rem; }
+}
+@media (max-width: 52rem) {
+  .notes { grid-template-columns: 1fr; gap: 0; }
+  .notes details + details { border-top: 0; }
+  .portrait { display: flex; }
+  .inset { align-self: stretch; }
+}
+@media (max-width: 38rem) {
+  .lab-intro { padding: .875rem 0 1.25rem; }
+  .lab-intro > p { font-size: 1rem; }
+  .map-bar { padding: .6rem .875rem; gap: .5rem; }
+  .toggle-labels { display: none; }
+  .picker { display: block; width: 100%; }
+  .picker select {
+    display: block;
+    font-size: 1rem;
+    color: var(--mo-text);
+    background-color: var(--mo-surface);
+    border: 1px solid var(--mo-control-border);
+    width: 100%;
+    padding: .5rem;
+    min-height: var(--mo-control-height);
+  }
+  .interactive .map-frame { width: min(100%, 27rem); aspect-ratio: 1; }
+  .interactive .anatomy { height: 100%; }
+  .guide path, .guide:not(.selected), .interactive .pin { display: none; }
+  .legend { font-size: .8125rem; gap: .2rem .8rem; padding: .6rem .4rem; }
+  .explorer:not(.interactive) .map-frame { display: grid; aspect-ratio: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .anatomy { grid-column: 1 / -1; }
+  .map-frame .pin { position: static; transform: none; max-width: none; text-align: left; }
+  .portrait { --inset: 1rem; }
+  .step-controls { gap: .5rem; }
+  .step-controls .mo-btn { flex: 1 1 auto; padding-inline: .5rem; }
+}
+@media (forced-colors: active) {
+  .pin.selected, .toggle-labels[aria-pressed="true"] { outline: 2px solid Highlight; }
+  .plot svg, .inset svg { forced-color-adjust: none; }
+}
