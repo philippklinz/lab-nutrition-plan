@@ -1,39 +1,6 @@
-// Lab 02 · Chapter navigation and the eight investigations around the cell model.
+// Lab 02 · The eight investigations around the cell model.
 (() => {
   'use strict';
-  const navigation = document.querySelector('.chapter-nav');
-  const menu = navigation.querySelector('details');
-  const menuButton = menu.querySelector('summary');
-  const links = [...navigation.querySelectorAll('.directory a')];
-  const sections = links.map(a => document.querySelector(a.hash));
-  const position = navigation.querySelector('.reading-position');
-  let active;
-  function indicateChapter() {
-    const limit = navigation.offsetHeight + Math.max(50, innerHeight * .1);
-    const index = Math.max(0, sections.findLastIndex(section => section.getBoundingClientRect().top <= limit));
-    if (active === index) return;
-    active = index;
-    position.textContent = links[index].textContent;
-    for (const link of navigation.querySelectorAll('a')) {
-      if (link.hash === links[index].hash) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
-    }
-  }
-  window.addEventListener('scroll', indicateChapter, { passive: true });
-  window.addEventListener('resize', indicateChapter);
-  document.addEventListener('click', event => {
-    if (!menuButton.contains(event.target)) menu.open = false;
-  });
-  navigation.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && menu.open) {
-      menu.open = false;
-      menuButton.focus();
-    }
-  });
-  navigation.addEventListener('focusout', event => {
-    if (event.relatedTarget && !navigation.contains(event.relatedTarget)) menu.open = false;
-  });
-
   function select(stage, index) {
     stage.dataset.selection = index;
     for (const button of stage.querySelectorAll('[data-view]')) {
@@ -129,5 +96,4 @@
     select(stage, 0);
     if (stage.dataset.topic === 'balance') countAtoms(stage);
   }
-  indicateChapter();
 })();

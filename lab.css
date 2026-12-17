@@ -1,20 +1,5 @@
-/* Shared navigation, headings, reading controls and notes for the labs. */
-.lab-intro { padding-block: 1.25rem 1.6rem; }
-.lab-nav, .step-controls {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: .75rem;
-}
-.lab-nav .label { margin: 0; }
-.lab-nav a {
-  display: inline-flex;
-  min-height: var(--mo-control-height);
-  align-items: center;
-  font-size: .9375rem;
-  font-weight: 700;
-}
+/* Shared openings, chapter rhythm, reading controls and notes. */
+.digestion .lab-intro { padding-block: 1.25rem 1.6rem; }
 .lab-intro h1 {
   margin: .25rem 0 .75rem;
   font-size: clamp(2.15rem, 3.8vw, 3.65rem);
@@ -22,8 +7,59 @@
   letter-spacing: -.045em;
   text-wrap: balance;
 }
-.lab-intro > p { margin: 0; color: var(--mo-muted); max-width: none; font-size: 1.0625rem; }
-.step-controls { border-top: 1px solid var(--mo-border); padding-top: 1rem; margin-top: auto; }
+.lab-intro > p:not(.label) { margin: 0; color: var(--mo-muted); max-width: none; font-size: 1.0625rem; }
+.lab-cover { color: var(--mo-text); background: #0b1c22; }
+.cover-layout {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, .94fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 5vw, 4.5rem);
+  padding-block: clamp(2.2rem, 4.6vw, 4.25rem);
+}
+.lab-cover h1 {
+  margin: 0 0 1.3rem;
+  font-size: clamp(2.35rem, 4.85vw, 4.6rem);
+  line-height: 1.03;
+  letter-spacing: -.055em;
+}
+.lab-cover .lab-intro > p:not(.label) { color: var(--mo-text); max-width: 46ch; font-size: clamp(1.085rem, 1.45vw, 1.25rem); }
+.chapters { padding-bottom: 4rem; }
+.chapter { padding-top: clamp(2.6rem, 4.6vw, 4.25rem); }
+.chapter + .chapter { margin-top: 3rem; border-top: 1px solid var(--mo-border-strong); }
+/* A keyboard jump should mark the heading without framing the entire experiment. */
+.chapter:focus-visible { outline: none !important; }
+.chapter:focus-visible .chapter-text .label {
+  justify-self: start;
+  outline: 2px solid var(--mo-focus);
+  outline-offset: .25rem;
+}
+.chapter-text {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .94fr);
+  column-gap: clamp(2rem, 5vw, 5rem);
+  margin-bottom: 1.8rem;
+  overflow-wrap: anywhere;
+}
+.chapter-text .label, .chapter-text h2 { grid-column: 1 / -1; }
+.chapter-text h2 {
+  max-width: 40ch;
+  font-size: clamp(2rem, 3.35vw, 3.25rem);
+  text-wrap: balance;
+  margin-bottom: 1.25rem;
+}
+.chapter-text > p:not(.label) { margin: 0; font-size: 1.0625rem; line-height: 1.62; }
+.chapter-text > p.question { font-size: 1.1875rem; line-height: 1.52; color: var(--mo-text-strong); }
+
+.step-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem;
+  border-top: 1px solid var(--mo-border);
+  padding-top: 1rem;
+  margin-top: auto;
+}
 .step-controls a { white-space: normal; text-align: center; }
 .step-controls .mo-btn-primary { margin-left: auto; }
 [data-theme="dark"] .step-controls {
@@ -45,13 +81,25 @@
 .notes p, .notes ul { margin-bottom: 1.25rem; }
 .notes li + li { margin-top: .75rem; }
 
+@media (max-width: 60rem) {
+  .chapter-text { grid-template-columns: minmax(0, 1fr); }
+  .chapter-text p + p { padding-top: .85rem; }
+}
 @media (max-width: 52rem) {
   .notes { grid-template-columns: 1fr; gap: 0; }
   .notes details + details { border-top: 0; }
 }
+@media (max-width: 47rem) {
+  .cover-layout { grid-template-columns: minmax(0, 1fr); padding-block: 1.7rem; }
+  .lab-cover h1 { margin-bottom: 1rem; font-size: clamp(2.25rem, 9.5vw, 3.65rem); }
+  .lab-cover .lab-intro > p:not(.label) { max-width: none; }
+  .chapter { padding-top: 2rem; }
+  .chapter + .chapter { margin-top: 1.75rem; }
+  .chapter-text > p.question { font-size: 1.125rem; }
+}
 @media (max-width: 38rem) {
-  .lab-intro { padding: .875rem 0 1.25rem; }
-  .lab-intro > p { font-size: 1rem; }
+  .digestion .lab-intro { padding: .875rem 0 1.25rem; }
+  .lab-intro > p:not(.label) { font-size: 1rem; }
   .step-controls { gap: .5rem; }
   .step-controls .mo-btn { flex: 1 1 auto; padding-inline: .5rem; }
 }

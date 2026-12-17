@@ -1,0 +1,40 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const read = file => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+const pages = [
+  ['index.html', '01_verdauung.html', '02_stoffwechsel.html', '03_energiehaushalt.html'],
+  ['en.html', '01_digestion.html', '02_metabolism.html', '03_energy.html']
+];
+const topics = ['', 'digestion', 'metabolism', 'energy'];
+
+for (const edition of pages) {
+  for (const [lab, file] of edition.entries()) {
+    const html = read(file);
+    const header = html.match(/<header\b[\s\S]+?<\/header>/)[0];
+    const main = html.match(/<main\b[\s\S]+?<\/main>/)[0];
+    test(`${file} · one masthead, a home link and only relevant controls`, () => {
+      const home = lab ? edition[0] + '#' + topics[lab] : '#top';
+      assert.match(header, /class="brand"/);
+      assert.ok(header.includes(`href="${home}"`));
+      assert.ok(header.includes('class="language"') && header.includes('class="mo-btn theme"'));
+      assert.equal(header.includes('class="chapter-menu"'), lab > 1);
+      assert.doesNotMatch(main, /class="(?:lab-nav|chapter-nav|chapter-menu|contents|bridge)"/);
+      if (lab) assert.match(main, /<p class="label">[^<]+<\/p>\s*<h1>/);
+    });
+
+    if (lab < 2) continue;
+    test(`${file} · menu and text share every chapter in reading order`, () => {
+      const chapters = [...main.matchAll(/<section class="chapter" id="([^"]+)"[^>]*>\s*<div class="chapter-text">\s*<p class="label">(\d+) \/ ([^<]+)<\/p>/g)];
+      const entries = [...header.matchAll(/<a href="#([^"]+)"><b>(\d+)<\/b> <span>([^<]+)<\/span>/g)];
+      assert.equal(chapters.length, 9);
+      assert.deepEqual(entries.map(row => row.slice(1)), chapters.map(row => row.slice(1)));
+      // In-page shortcuts can skip ahead or go back, but must not duplicate the next heading.
+      for (const [i, chapter] of chapters.entries()) {
+        const previous = chapters[i - 1]?.index ?? 0;
+        assert.ok(!main.slice(previous, chapter.index).includes(`href="#${chapter[1]}"`), chapter[1]);
+      }
+    });
+  }
+}

@@ -18,6 +18,12 @@ work without JavaScript.
 The eight remaining science topics, food explorer and meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
+The nutrition mark returns to the current lab’s entry in the overview.
+Labs 02 and 03 share a chapter menu in the masthead. The menu follows the
+current chapter while scrolling and shows the full list on demand. The
+content keeps the full page width. On smaller screens the button keeps
+the chapter number and the menu still lists every title.
+
 ## Lab 01 · Digestion
 
 Follow a bite of bread through seven stations or select any organ in the drawing.
@@ -77,12 +83,18 @@ intake or weight prediction. Chapter 09 lists the sources and model limits.
 - The [overview](templates/overview.html), [digestion](templates/digestion.html),
   [metabolism](templates/metabolism.html) and [energy](templates/energy.html) templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
+- [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
+  chapter openings from the same IDs and short titles. Shared presentation
+  lives in [overview.css](overview.css) and [lab.css](lab.css). The header
+  behaviour lives in [overview.js](overview.js). Use real links for relevant
+  cross-references and let adjacent chapters follow each other in the text.
+  Run `node --test` for the navigation, metabolism and energy checks.
 - Overview illustrations follow the symbol order in [assets/topics.svg](assets/topics.svg).
   All organ views reuse the paths in [anatomy.svg](assets/digestion/anatomy.svg).
   Edit their positions, annotations and route in [tools/digestion.mjs](tools/digestion.mjs).
 - Edit the metabolism chapters in [tools/metabolism-chapters.mjs](tools/metabolism-chapters.mjs)
   and diagrams in [tools/metabolism-figures.mjs](tools/metabolism-figures.mjs).
-  [metabolism-chapters.js](metabolism-chapters.js) handles the eight new investigations.
+  [metabolism-chapters.js](metabolism-chapters.js) handles the six illustrated topics and two interactive exercises.
   The original labels, detail windows, stations and presets live in
   [tools/metabolism.mjs](tools/metabolism.mjs). Run `node --test tests/metabolism.test.mjs`
   to check the reading path, station links and controls in both languages.
