@@ -40,6 +40,9 @@ function render(edition, page) {
   <link rel="stylesheet" href="lab.css">
   <link rel="stylesheet" href="${page}.css">${page === 'energy' ? '\n  <script defer src="energy-model.js"></script>' : ''}
   <script defer src="${page}.js"></script>` : '';
+  if (page === 'metabolism') fields.extras += `
+  <link rel="stylesheet" href="metabolism-chapters.css">
+  <script defer src="metabolism-chapters.js"></script>`;
   fields.currentLanguage = edition.label;
   fields.languages = editions.map(item => {
     const current = item === edition ? ' aria-current="page"' : '';

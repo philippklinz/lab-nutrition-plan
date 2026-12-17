@@ -23,6 +23,7 @@
 
   const bench = document.querySelector('.workbench');
   const menu = document.querySelector('.modes');
+  const chapterBar = document.querySelector('.chapter-nav');
   const diagram = bench.querySelector('.diagram');
   const picker = bench.querySelector('.picker');
   const selector = picker.querySelector('select');
@@ -129,6 +130,11 @@
     const panel = show(key);
     const experiment = panel.id === 'experiment';
     remember(experiment ? 'experiment-' + settingsCode() : panel.id);
+    if (source.hasAttribute('data-muscle-link')) {
+      menu.scrollIntoView({ block: 'start' });
+      panel.querySelector('h2').focus({ preventScroll: true });
+      return;
+    }
     const step = source.closest('.step-controls');
     const onMap = diagram.contains(source);
     if (step || onMap) panel.querySelector('h2').focus({ preventScroll: true });
@@ -136,14 +142,14 @@
     if (stacked && (step || onMap) && !experiment) {
       panel.scrollIntoView({ block: 'start' });
     } else if ((experiment && bench.getBoundingClientRect().bottom > window.innerHeight)
-        || (menu.getBoundingClientRect().top < 0 && source !== selector)) {
+        || (menu.getBoundingClientRect().top < chapterBar.offsetHeight && source !== selector)) {
       menu.scrollIntoView({ block: 'start' });
     }
   }
 
   document.querySelector('.metabolism').addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.button !== 0) return;
-    const target = event.target.closest('.modes a, .step-controls a, [data-station], [data-site], [data-flow]');
+    const target = event.target.closest('[data-muscle-link], .modes a, .step-controls a, [data-station], [data-site], [data-flow]');
     if (!target) return;
     const { mode } = bench.dataset;
     let key = target.dataset.station;
@@ -180,8 +186,14 @@
   motion.hidden = false;
   bench.querySelector('.settings').hidden = false;
   bench.classList.add('interactive');
-  show(location.hash.slice(1));
-  window.addEventListener('hashchange', () => {
-    if (!['#main', '#top'].includes(location.hash)) show(location.hash.slice(1));
-  });
+  // Chapter jumps leave the selected muscle station and the experiment intact.
+  function followStation() {
+    const key = location.hash.slice(1);
+    if (!panels.has(key) && !/^experiment-[012]{4}$/.test(key)) return;
+    show(key);
+    menu.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }
+  show('capillary');
+  window.addEventListener('hashchange', followStation);
+  window.addEventListener('load', followStation, { once: true });
 })();

@@ -3,9 +3,9 @@
   "label": "Lab 02 / Metabolism",
   "footer": "Nutrition / 02 Metabolism",
   "back": "Lab overview",
-  "headline": "What does a muscle cell do with",
-  "accent": "glucose?",
-  "intro": "Digestion has broken the starch in bread down into glucose. Follow this sugar as a muscle fibre takes it up, uses it or stores it.",
+  "headline": "What is",
+  "accent": "metabolism?",
+  "intro": "A slice of bread can help you climb a flight of stairs. Some of its carbon will leave your body in your breath. What connects these two events?",
   "views": "Lab views",
   "cell": "Cell structure",
   "pathways": "Pathways",
@@ -153,5 +153,384 @@
   "scope": "The controls represent a snapshot. The examples are illustrative combinations. Arrows and labels show tendencies based on simplified rules. The starting store level is an input and does not change over time. At rest with sufficient supply and insulin signalling, the model favours storage. During intense work it assumes breakdown while reserves last. Uncertain means the direction is unclear. The model omits other fuels such as fatty acids, blood flow and training effects.",
   "try": "Try this. Choose “Before breakfast” and increase only muscle activity. Compare uptake with “After a meal”. Then watch what changes when the store is empty.",
   "example": "After a meal, a resting muscle fibre can build glycogen. During intense work it needs more ATP and can draw on existing reserves.",
-  "sources": "Sources and further reading"
+  "sources": "Sources and further reading",
+  "book": {
+    "start": "Start with bread",
+    "skip": "Go to the muscle cell",
+    "contents": "Chapters",
+    "caption": "Following carbon",
+    "figureLabels": [
+      "Bread",
+      "Glucose",
+      "Exhaled air"
+    ],
+    "guide": "Try it",
+    "more": "Revisit",
+    "noScript": "All chapters and explanations are available to read. Enable JavaScript to change views and run the experiments.",
+    "read": "Further reading",
+    "cross": [
+      "Digestion in the small intestine",
+      "The glucose molecule",
+      "Transporting nutrients",
+      "ATP and ADP",
+      "Breaking down and building up",
+      "Stores over the day",
+      "Experiment after a meal",
+      "Energy balance in Lab 03"
+    ],
+    "dayLabels": [
+      "Time",
+      "Example day",
+      "Meal",
+      "At rest",
+      "Walking",
+      "This fictional day includes meals at 08:00, 13:00 and 19:00. Transitions are simplified. The chart does not represent measured hormone levels."
+    ],
+    "move": "Walking increases ATP demand. Muscle can take up more glucose from blood. Depending on the workload, it also uses its own stores and fatty acids. Contraction can stimulate glucose uptake even with a weak insulin signal.",
+    "atoms": [
+      "Oxygen molecules",
+      "Before",
+      "After",
+      "Carbon",
+      "Hydrogen",
+      "Oxygen",
+      "Balanced. The number of atoms of each element is the same on both sides.",
+      "O atoms missing on the left",
+      "Excess O atoms on the left",
+      "The dots count atoms. They do not represent bonds or individual trajectories."
+    ],
+    "figures": [
+      [
+        "Food",
+        "Oxygen",
+        "Exhaled air",
+        "Heat",
+        "Work",
+        "Stores",
+        "Synthesis"
+      ],
+      [
+        "Sugar units",
+        "Amino acids",
+        "Fatty acids",
+        "Water",
+        "Vitamins",
+        "Minerals"
+      ],
+      [
+        "Crumb",
+        "Starch granule",
+        "Chain segment",
+        "Glucose"
+      ],
+      [
+        "Small intestine",
+        "Liver",
+        "Lymph",
+        "Circulation",
+        "Muscle",
+        "Fat tissue",
+        "Pancreas",
+        "Portal vein"
+      ],
+      [
+        "Rebuild",
+        "Work",
+        "Phosphate",
+        "Energy from breakdown",
+        "Cellular work and heat"
+      ],
+      [],
+      [
+        "Glucose",
+        "Fatty acid",
+        "Amino acid",
+        "Pyruvate",
+        "Acetyl-CoA",
+        "Citrate cycle",
+        "Urea",
+        "Protein",
+        "Electron carriers",
+        "Respiratory chain",
+        "Carbon skeleton"
+      ]
+    ],
+    "chapters": [
+      {
+        "short": "Breakdown and synthesis",
+        "title": "What changes inside the body?",
+        "lead": "Metabolism is the sum of all the chemical reactions in your body. To see what that means, follow a bite of bread. Digestion breaks the starch in it down into small sugar units. What happens to them next?",
+        "body": "A cell is a small unit of the body enclosed by a membrane. A muscle cell can join sugar units together for storage or break them down as you climb the stairs. In both cases the bonds between atoms change. The same atoms can become part of different substances.",
+        "task": "Switch perspectives. What enters and leaves the body? What changes inside it? Which processes require energy?",
+        "views": [
+          [
+            "Exchange",
+            "The body is an open system",
+            "Food and oxygen enter. Carbon dioxide, water and other substances leave. The body also gives off heat and can do work on its surroundings. The diagram shows a selection of these transfers."
+          ],
+          [
+            "Breakdown",
+            "Catabolism makes energy available",
+            "A muscle cell can break sugar down in steps. Complete breakdown with oxygen produces carbon dioxide and water. Cells can use some of the energy released to enable movement. Some is released immediately as heat."
+          ],
+          [
+            "Synthesis",
+            "Anabolism requires energy",
+            "A cell can join many small sugar units into a large storage molecule. Other building blocks form muscle proteins. The cell needs energy for this work, which the breakdown of nutrients can provide."
+          ]
+        ],
+        "insight": [
+          "Is transport in the blood a chemical reaction?",
+          "Imagine a sugar molecule travelling from intestine to liver. Its location can change while its structure stays the same. When the liver joins sugar units into a storage molecule, a new substance forms. Transport and chemical change work together. Breakdown and synthesis occur simultaneously in the body."
+        ],
+        "next": "Which building blocks does bread provide?"
+      },
+      {
+        "short": "Nutrients",
+        "title": "What is in a bite of bread?",
+        "lead": "Bread contains mainly starch and water, along with protein and some fat. What a cell can do with each substance depends on its chemical structure.",
+        "body": "An atom is a single unit of a chemical element such as carbon. Atoms joined together can form a molecule. Many molecules in food are so large that digestion must break them into smaller units. Some other substances can be absorbed directly.",
+        "task": "Compare what is in the food, what the intestine absorbs and how the body uses it. The symbols represent selected examples.",
+        "views": [
+          [
+            "Carbohydrates",
+            "Starch contains many sugar units",
+            "Cereals and potatoes store carbohydrate as starch. Digestion releases glucose, a simple sugar. The body can break glucose down or store it. This makes the starch in bread a source of sugar units."
+          ],
+          [
+            "Protein",
+            "A chain in a particular order",
+            "Grain supplies much of the protein in bread. The intestine takes up single amino acids and short chains of them. The body builds its own proteins from amino acids, including muscle components and digestive enzymes. The sequence influences shape and function."
+          ],
+          [
+            "Fat",
+            "Three long chains on a small frame",
+            "A typical dietary fat molecule contains glycerol and three fatty acids. Digestion usually removes two fatty acids. Cells in the intestine reassemble the components into fats. The body stores fat, obtains energy from fatty acids and uses them to build cell membranes."
+          ],
+          [
+            "Water",
+            "A solvent and a reactant",
+            "Water is absorbed as water. Many substances dissolve in it and travel through the blood. When starch is split, the reaction actually consumes water. This kind of reaction is called hydrolysis."
+          ],
+          [
+            "Vitamins",
+            "Small quantities with specific jobs",
+            "Vitamins are organic compounds we need in small amounts. The body uses vitamin B1 to make a helper for enzymes involved in glucose breakdown. The vitamin itself supplies no dietary energy."
+          ],
+          [
+            "Minerals",
+            "Charged particles and solid structures",
+            "Minerals such as sodium enter the body as electrically charged particles called ions. Sodium and potassium help nerves and muscles generate electrical signals. Calcium also forms part of bones. Minerals supply no energy."
+          ]
+        ],
+        "insight": [
+          "Why does some of the bread never become glucose?",
+          "Cellulose, a type of fibre, also consists of glucose units. The bonds between them differ from those in starch. We lack the enzyme that splits those bonds. Much of the fibre reaches the large intestine where bacteria can process some of it."
+        ],
+        "next": "How do we get a single sugar molecule from starch?"
+      },
+      {
+        "short": "Bread to glucose",
+        "title": "Why can bread taste sweeter as you chew?",
+        "lead": "Starch in flour comes from tiny granules in grain cells. Many of these swell with water during baking. When you chew bread, the crumb mixes with saliva and the starch starts to change chemically.",
+        "body": "Amylase helps this happen. It is an enzyme, a molecule that speeds up a particular chemical reaction. Like scissors that cut only at certain points, amylase splits some bonds in starch. It produces shorter chains and the sweet double sugar maltose.",
+        "task": "Zoom in through four steps. In the last view, find the sixth carbon atom.",
+        "views": [
+          [
+            "Bread",
+            "From a slice to the crumb",
+            "The holes in bread are pockets of gas. The walls between them contain a mixture of water, starch and protein. A starch granule is much smaller than a visible hole."
+          ],
+          [
+            "Granule",
+            "Many chains packed together",
+            "A starch granule contains many molecules. Amylose consists mainly of long, unbranched chains of glucose units. Amylopectin also has side branches. The diagram shows a granule before baking."
+          ],
+          [
+            "Chain",
+            "Splitting long chains into shorter pieces",
+            "Each hexagon represents a linked glucose unit. After salivary amylase starts the process, pancreatic amylase continues it in the small intestine. Enzymes on the intestinal cell surface split the remaining pieces into individual glucose molecules. The intestine can now absorb the simple sugar."
+          ],
+          [
+            "Glucose",
+            "C₆H₁₂O₆ is the molecular formula",
+            "Glucose, also known as dextrose, is a simple sugar. Its molecular formula is C₆H₁₂O₆. One molecule contains six carbon (C), twelve hydrogen (H) and six oxygen (O) atoms. In this form, five C atoms and one O form the ring. The sixth C is in the side group CH₂OH. Most hydrogen atoms bound to carbon are omitted from this drawing."
+          ]
+        ],
+        "insight": [
+          "Why break starch apart only to build chains again?",
+          "Long starch chains cannot cross the intestinal wall intact. Individual glucose molecules can be absorbed, distributed in the blood and processed where needed. Liver and muscle build glycogen from them. This highly branched store has many ends where enzymes can add or remove units simultaneously."
+        ],
+        "next": "Where do the building blocks go after absorption?"
+      },
+      {
+        "short": "Transport",
+        "title": "Who gets the glucose?",
+        "lead": "Tiny blood vessels called capillaries lie just beyond the intestinal lining. This is where glucose starts its journey towards muscle. It passes through the liver first.",
+        "body": "Blood distributes substances. Whether cells take them up, use them or release them depends partly on hormones. These messengers travel through the blood. A cell needs a matching receptor to respond to a particular signal.",
+        "task": "Follow two nutrients, then compare their routes with the two signals from the pancreas. The arrows combine several transport steps.",
+        "views": [
+          [
+            "Glucose",
+            "First stop, the liver",
+            "The portal vein carries nutrient-rich blood from the intestine to the liver. The liver can store glucose or let it pass on. Some reaches muscle capillaries through the heart and the circulation. Most absorbed amino acids also reach the liver first."
+          ],
+          [
+            "Dietary fat",
+            "A detour through lymph",
+            "Intestinal cells package most long-chain dietary fats into particles called chylomicrons. These enter lymph, the fluid in a separate system of vessels that drains into the bloodstream. Muscle and fat tissue can then take up fatty acids from the particles."
+          ],
+          [
+            "Insulin",
+            "Storing nutrients after a meal",
+            "When blood glucose rises after eating bread, certain cells in the pancreas release more insulin. This signal helps muscle and fat cells take up glucose. In the liver it favours glycogen synthesis and reduces glucose release."
+          ],
+          [
+            "Glucagon",
+            "Providing glucose between meals",
+            "As blood glucose falls, the pancreas can release more glucagon. It acts mainly on the liver, which can break glycogen down and make new glucose. Glucose is released into the blood. Skeletal muscle mainly breaks down its glycogen for its own use."
+          ]
+        ],
+        "insight": [
+          "Can muscle take up glucose with little insulin?",
+          "Yes. Muscle contraction activates a second signalling pathway that brings additional transport proteins to the cell surface. In chapter 06, keep the insulin signal weak and increase only muscle activity."
+        ],
+        "next": "What does muscle gain by breaking sugar down?"
+      },
+      {
+        "short": "Energy and ATP",
+        "title": "How does a chemical reaction power a step?",
+        "lead": "Muscle needs energy with every step. Even a resting cell works, for example pumping charged particles across its membrane. How can it use energy from food breakdown for these specific tasks?",
+        "body": "Breaking chemical bonds takes energy. Forming new bonds releases energy. The complete breakdown of glucose with oxygen releases energy overall. Enzymes allow it to proceed in small steps. Each enzyme lowers the energy barrier for a specific reaction.",
+        "task": "Follow an energy carrier around its cycle. Switch between making ATP and using it in muscle. Where does oxygen come in?",
+        "views": [
+          [
+            "Make ATP",
+            "The cell invests energy",
+            "ATP stands for adenosine triphosphate. The three circles represent its phosphate groups. A cell can add a phosphate to ADP, which has two. This needs energy, which can come from breaking down glucose or fatty acids in steps."
+          ],
+          [
+            "Use ATP",
+            "The cell couples a reaction to work",
+            "ATP reacts with water to form ADP and free phosphate. The overall reaction releases usable energy. A muscle protein called myosin changes shape during this cycle. Repeated cycles slide protein filaments past each other. ADP and phosphate are available again."
+          ],
+          [
+            "Oxygen",
+            "Why we breathe while walking",
+            "In small cellular structures called mitochondria, electrically charged particles called electrons pass along a chain of proteins. Energy released in this process helps regenerate ATP. Oxygen accepts electrons at the end and combines with hydrogen ions to form water. Without this final step the chain would stop."
+          ]
+        ],
+        "insight": [
+          "Does glucose turn into ATP?",
+          "Follow the matter and the energy separately. The cell reassembles ATP from ADP and phosphate. Glucose breakdown can power this reaction. Once glucose is fully broken down, its carbon eventually leaves as carbon dioxide. A little ATP can be made before oxygen is involved, as you will see in glycolysis."
+        ],
+        "next": "Where does this take place in a muscle cell?"
+      },
+      {
+        "short": "The muscle cell",
+        "title": "What does a muscle cell do with glucose?",
+        "lead": "We have reached the capillary from chapter 04. The yellow hexagons represent glucose from the bread. The muscle cell below can store glucose units or use energy from breakdown to make ATP.",
+        "body": "Explore cell structure first. Follow the pathways, then compare resting muscle after a meal with working muscle in the experiment. Keep track of glucose uptake, ATP demand and glycogen stores separately.",
+        "insight": [
+          "What did the muscle show us?",
+          "Higher ATP demand need not mean that all the extra fuel comes from blood glucose. The muscle fibre can draw on its own glycogen. Other fuels are also available. Their pathways lie beyond the part of the picture we have explored so far."
+        ],
+        "next": "Where do glucose, fatty acids and amino acids meet?"
+      },
+      {
+        "short": "Metabolic network",
+        "title": "Does every nutrient have its own pathway?",
+        "lead": "The muscle cell introduced the first stage of glucose breakdown. In glycolysis a six-carbon glucose molecule yields two molecules of pyruvate with three carbons each. Beyond this point the paths of different nutrients intersect.",
+        "body": "One carbon leaves pyruvate as carbon dioxide. The remaining two-carbon group attaches to a helper molecule called coenzyme A. This forms acetyl-CoA. Fatty acids can provide the same two-carbon group. The citrate cycle, a series of chemical reactions, processes these groups further.",
+        "task": "Choose a starting substance. Find the first step it shares with the previous pathway. The arrows show selected reactions across the body. Several organs may be involved.",
+        "views": [
+          [
+            "Glucose",
+            "Via pyruvate to a pair of carbons",
+            "Each glucose yields two molecules of pyruvate and then two of acetyl-CoA. As breakdown proceeds, carrier molecules pick up electrons. They deliver them to the respiratory chain. The diagram shows one example of this transfer at the citrate cycle."
+          ],
+          [
+            "Fatty acid",
+            "A different entry point",
+            "A typical even-chain fatty acid is shortened two carbon atoms at a time. This is called beta oxidation. It produces acetyl-CoA and loaded electron carriers. The fatty acid bypasses glycolysis. Glycerol from the original fat molecule can follow other pathways."
+          ],
+          [
+            "Amino acid",
+            "Where does nitrogen go?",
+            "Amino acids can become new proteins. During breakdown the body removes or transfers the part containing nitrogen. The liver converts excess nitrogen mainly into urea, which the kidneys excrete. The remaining carbon skeleton can enter at different points depending on the amino acid. The highlighted branches are alternatives."
+          ]
+        ],
+        "insight": [
+          "Why is the citrate cycle a circle?",
+          "A two-carbon group joins a four-carbon compound to make six-carbon citrate. Each turn releases two carbon atoms as CO₂ and regenerates a four-carbon compound. The carbon atoms released need not come from the most recent two-carbon group to enter."
+        ],
+        "next": "Which pathways are more active right now?"
+      },
+      {
+        "short": "A day in the body",
+        "title": "What happens between meals?",
+        "lead": "Step back from the cell. Large amounts of glucose arrive from the intestine only some of the time. Cells need energy around the clock. One key role of the liver is to maintain supply across these gaps.",
+        "body": "As the supply of sugar from the intestine declines, the insulin signal usually weakens. The liver breaks down more glycogen and makes new glucose from lactate, glycerol or certain amino acids. This synthesis is called gluconeogenesis. Many tissues can also shift towards using more fatty acids.",
+        "task": "Move the clock from breakfast to night. Keep the time fixed and compare rest with walking. What changes through muscle activity alone?",
+        "views": [
+          [
+            "Night",
+            "How the body supplies fuel at night",
+            "Several hours have passed since the last meal. The liver supplies glucose from glycogen and makes new glucose. Resting muscle can obtain much of its energy from fatty acids."
+          ],
+          [
+            "Before breakfast",
+            "Little glucose arrives from the intestine",
+            "Some liver glycogen has been used overnight. The liver continues to make glucose. Red blood cells rely on glucose because they lack mitochondria and obtain energy from glycolysis."
+          ],
+          [
+            "After a meal",
+            "Glucose enters the blood from the intestine",
+            "After a meal containing bread, the insulin signal usually increases. The liver reduces its own glucose output. Both liver and muscle can build glycogen. How much they store depends partly on how full their stores already are."
+          ],
+          [
+            "Between meals",
+            "The liver bridges the gap",
+            "Supply from digestion falls. The liver again provides more of the glucose in the blood. Fat tissue can release fatty acids. The body continues to use a mixture of fuels."
+          ]
+        ],
+        "insight": [
+          "What if the gap between meals gets longer?",
+          "Liver glycogen is finite. As the gap grows, newly made glucose accounts for a larger share of the supply. During prolonged fasting the liver uses products of fat breakdown to make more ketone bodies, a fuel for some tissues. The timing and extent depend partly on prior meals and activity."
+        ],
+        "next": "Where do the atoms go when a store is used?"
+      },
+      {
+        "short": "Matter and breath",
+        "title": "How does bread end up in your breath?",
+        "lead": "Return to our original question. A carbon atom from starch was part of a glucose molecule. After glycolysis it is in one of the two pyruvate molecules. It may be released as CO₂ during conversion to acetyl-CoA or in later turns of the citrate cycle.",
+        "body": "Carbon dioxide travels from cells into blood. The blood carries most of it in a chemically altered form called bicarbonate. In the lungs, bicarbonate forms CO₂ again. It passes into tiny air sacs and leaves when you breathe out. The timing depends partly on how long the carbon was in storage.",
+        "task": "One glucose molecule is broken down completely. The products are given. How many oxygen molecules make the counts for every element equal on both sides?",
+        "views": [
+          [
+            "Carbon",
+            "Six carbon atoms remain six",
+            "On the left, glucose carries all six carbon atoms. On the right six CO₂ molecules each contain one C. The carbon count is independent of the amount of inhaled oxygen."
+          ],
+          [
+            "Hydrogen",
+            "Twelve hydrogen atoms remain twelve",
+            "Each of the six water molecules contains two H atoms. The overall equation combines many steps that make and consume water. It describes the net amount."
+          ],
+          [
+            "Oxygen",
+            "Include the oxygen already in glucose",
+            "On the right, CO₂ contains twelve O atoms and water six more. Glucose supplies six. The other twelve arrive in pairs as six O₂ molecules. This is a count of atoms. In the respiratory chain oxygen is reduced to water."
+          ]
+        ],
+        "insight": [
+          "Where is the energy in the equation?",
+          "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O is the balanced net equation. It counts substances. To explain a step, we also consider the energy difference between the starting substances and products. Some of the released energy enables ATP regeneration. Metabolism also releases heat. We can now ask how much energy is transferred in a given time."
+        ],
+        "next": "How do we measure energy and power in joules and watts?"
+      }
+    ],
+    "zoom": "Enlarge diagram",
+    "openExample": "Open an example in the cell experiment"
+  }
 }

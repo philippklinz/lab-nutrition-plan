@@ -1,13 +1,28 @@
   <main id="main" class="metabolism" tabindex="-1">
-    <div class="wrap">
-      <div class="lab-intro">
+    <div class="metabolism-cover" data-theme="dark">
+      <div class="wrap">
         <div class="lab-nav">
           <p class="label">{{label}}</p>
           <a data-local href="{{home}}">{{back}}</a>
         </div>
-        <h1>{{headline}} <em>{{accent}}</em></h1>
-        <p>{{intro}}</p>
+        <div class="cover-layout">
+          <div>
+            <h1>{{headline}} <em>{{accent}}</em></h1>
+            <p>{{intro}}</p>
+            <div class="chapter-start"><a href="#metabolism">{{start}} ↓</a><a href="#muscle">{{skipCell}} ↘</a></div>
+          </div>
+          <a class="carbon-trail" href="#balance" aria-label="{{caption}}">
+            <span class="label">{{caption}}</span>
+            {{coverArt}}
+          </a>
+        </div>
       </div>
+    </div>
+    {{chaptersNav}}
+    <div class="wrap chapters">
+      <noscript><p>{{readingNote}}</p></noscript>
+      {{beforeCell}}
+      {{cellHeading}}
       <nav class="modes" aria-label="{{views}}">
         <a data-mode="cell" href="#capillary">{{cell}}</a>
         <a data-mode="pathways" href="#uptake">{{pathways}}</a>
@@ -85,5 +100,7 @@
           </ul>
         </details>
       </div>
+      {{cellEnding}}
+      {{afterCell}}
     </div>
   </main>

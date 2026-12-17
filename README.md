@@ -32,11 +32,19 @@ With JavaScript disabled, the labels link to all eleven sections in a single doc
 
 ## Lab 02 · Metabolism
 
-Follow glucose from a capillary into a skeletal muscle fibre. Seven structures
-and six pathways share one [longitudinal section](assets/metabolism/muscle.svg).
-Select a label, follow the reading sequence, or expand the optional explanations
-of molecular structure, the citric acid cycle and oxidative phosphorylation.
-The links and explanations work offline and without JavaScript.
+Nine chapters follow a bite of bread from starch to the carbon dioxide in a breath.
+Start with [breakdown and synthesis](02_metabolism.html#metabolism), compare
+nutrients, zoom in on glucose and explore how blood, hormones and ATP connect
+digestion to muscle work.
+
+[Chapter 06](02_metabolism.html#muscle) contains the original muscle lab.
+Seven structures and six pathways share one [longitudinal section](assets/metabolism/muscle.svg).
+Each station points back to the relevant explanation. The final chapters connect
+other fuels to those pathways, compare rest and walking on an illustrative
+[day](02_metabolism.html#day) and [balance the atoms](02_metabolism.html#balance)
+in glucose oxidation. The day links to settings in the muscle experiment.
+Its example meal times and phases are illustrative. All nine chapters and
+their explanations can be read offline without JavaScript.
 
 The [experiment](02_metabolism.html#experiment) has five example situations.
 Each of four independent controls has three positions. A URL fragment such as
@@ -72,8 +80,12 @@ intake or weight prediction. Chapter 09 lists the sources and model limits.
 - Overview illustrations follow the symbol order in [assets/topics.svg](assets/topics.svg).
   All organ views reuse the paths in [anatomy.svg](assets/digestion/anatomy.svg).
   Edit their positions, annotations and route in [tools/digestion.mjs](tools/digestion.mjs).
-- Set muscle diagram labels, detail windows, station order and presets in
-  [tools/metabolism.mjs](tools/metabolism.mjs). The labs share [lab.css](lab.css).
+- Edit the metabolism chapters in [tools/metabolism-chapters.mjs](tools/metabolism-chapters.mjs)
+  and diagrams in [tools/metabolism-figures.mjs](tools/metabolism-figures.mjs).
+  [metabolism-chapters.js](metabolism-chapters.js) handles the eight new investigations.
+  The original labels, detail windows, stations and presets live in
+  [tools/metabolism.mjs](tools/metabolism.mjs). Run `node --test tests/metabolism.test.mjs`
+  to check the reading path, station links and controls in both languages.
 - Edit the chapter structure in [tools/energy.mjs](tools/energy.mjs) and the
   shared numerical model in [energy-model.js](energy-model.js). Run
   `node --test tests/energy.test.cjs` to validate the calculations.
