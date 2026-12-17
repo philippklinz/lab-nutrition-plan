@@ -1,0 +1,157 @@
+{
+  "title": "Metabolism – Lab 02 – Nutrition",
+  "label": "Lab 02 / Metabolism",
+  "footer": "Nutrition / 02 Metabolism",
+  "back": "Lab overview",
+  "headline": "What does a muscle cell do with",
+  "accent": "glucose?",
+  "intro": "Digestion has broken the starch in bread down into glucose. Follow this sugar as a muscle fibre takes it up, uses it or stores it.",
+  "views": "Lab views",
+  "cell": "Cell structure",
+  "pathways": "Pathways",
+  "experiment": "Experiment",
+  "basics": "Basics",
+  "mechanisms": "Mechanisms",
+  "section": "Skeletal muscle cell",
+  "pause": "Pause",
+  "play": "Play",
+  "pick": "Choose a station",
+  "sugar": "Glucose and its products",
+  "energy": "ATP for muscle work",
+  "sceneDescription": "A blood capillary runs across the top. Transporters move glucose into the muscle cell. Glucose can enter glycogen stores or help produce ATP. The myofibrils at the bottom use ATP.",
+  "noScript": "All explanations and an example follow the drawing. The adjustable controls require JavaScript.",
+  "previous": "Back",
+  "next": "Next",
+  "position": "of",
+  "depth": "A closer look",
+  "content": {
+    "capillary": {
+      "name": "Blood capillary",
+      "text": "A muscle fibre is a long muscle cell. This tiny blood vessel runs alongside it. Blood brings oxygen and a simple sugar called glucose close to the cell.",
+      "question": "How does the sugar from bread get here?",
+      "answer": "Glucose travels from the small intestine to the liver through the portal vein. Some of it reaches the muscle through the circulation and crosses the capillary wall into the fluid between cells.",
+      "details": [["The glucose molecule", "Glucose is a simple sugar with six carbon atoms. In water, most molecules form rings. In the α form shown here, five carbons and an oxygen form the ring. The sixth carbon belongs to the CH₂OH group."]]
+    },
+    "membrane": {
+      "name": "Cell membrane",
+      "text": "The membrane around the muscle fibre separates the inside of the cell from its surroundings. Many different proteins are embedded in this thin layer.",
+      "question": "Why does glucose need a transporter?",
+      "answer": "The core of the membrane repels water. Glucose dissolves easily in water and has difficulty crossing this region on its own. A transport protein helps it through.",
+      "details": [["The lipid bilayer", "The membrane of a muscle fibre is called the sarcolemma. Its phospholipids have water-loving heads and water-repelling tails. The heads face the fluid on either side while the tails face one another inside the membrane."]]
+    },
+    "glut4": {
+      "name": "GLUT4 transporter",
+      "text": "GLUT4 is a protein that carries glucose from one side of the cell membrane to the other. The muscle cell can change the number of these transporters at its surface.",
+      "question": "What do eating and exercise have in common?",
+      "answer": "The hormone insulin sends a signal after a meal. Muscle contraction also sends a signal. Both bring more GLUT4 to the surface through different pathways.",
+      "details": [["Transport without directly consuming ATP", "GLUT4 binds glucose, changes shape and releases it on the other side. The net movement follows the concentration gradient. This transport step does not directly consume the energy carrier ATP. Moving the transporters to the membrane does require energy."]]
+    },
+    "cytosol": {
+      "name": "Cytoplasm",
+      "text": "A watery fluid called the cytosol fills the gaps between structures inside the muscle fibre. This is where the cell starts processing glucose.",
+      "question": "Where do the paths of glucose diverge?",
+      "answer": "An enzyme adds a phosphate group to glucose. Enzymes are molecules that speed up reactions. The cell can break down the product further or add it to its sugar reserves.",
+      "details": [["Glucose 6-phosphate", "The enzyme hexokinase transfers a phosphate group from ATP to the sixth carbon of glucose. The resulting glucose 6-phosphate cannot leave the cell through GLUT4."]]
+    },
+    "glycogen": {
+      "name": "Glycogen stores",
+      "text": "Glycogen consists of many linked glucose units. The muscle fibre keeps it in small, branched particles between the structures that do the work.",
+      "question": "Why store fuel inside the muscle?",
+      "answer": "When you hurry up a flight of stairs, your muscle can draw on its own reserves. At the same time it continues to take up glucose from the blood.",
+      "details": [["Why so many branches?", "In a chain, glucose units link through carbon atoms 1 and 4. Branches form through links between carbons 1 and 6. The many free chain ends allow several enzymes to add or remove units simultaneously."]]
+    },
+    "mitochondria": {
+      "name": "Mitochondria",
+      "text": "These structures use oxygen and fuels such as the breakdown products of glucose to make ATP. ATP is a molecule that provides energy for processes in the cell.",
+      "question": "Why is the inner membrane folded?",
+      "answer": "Folds provide a large surface in a small space. This surface holds the proteins of the electron transport chain and ATP synthase, the enzyme that makes ATP.",
+      "details": [["Two membranes and a matrix", "The outer membrane surrounds the mitochondrion. The folded inner membrane separates the space between the membranes from the matrix. Most reactions of the citric acid cycle take place in this innermost fluid."]]
+    },
+    "fibrils": {
+      "name": "Myofibrils",
+      "text": "Many parallel myofibrils run through the muscle fibre. Their repeating sections give skeletal muscle its characteristic stripes.",
+      "question": "What moves when you take a step?",
+      "answer": "Fine protein filaments of actin and myosin slide past each other. This can shorten each section of a myofibril. Myosin needs ATP for each new cycle.",
+      "details": [["The myosin cycle", "A section between two boundary lines is called a sarcomere. When ATP binds to a myosin head, the head releases actin. Splitting ATP primes the head. Once it binds to actin again, the release of phosphate can trigger a force-generating stroke."]]
+    },
+    "uptake": {
+      "name": "Glucose uptake",
+      "text": "Metabolism includes the chemical reactions that build up and break down substances in a cell. We follow glucose from the moment it enters a muscle fibre.",
+      "steps": ["Glucose outside", "GLUT4", "Glucose inside"],
+      "question": "What can increase uptake?",
+      "answer": "Insulin and muscle activity can bring more GLUT4 to the surface. The actual flow of glucose into the fibre also depends on the supply outside the cell.",
+      "details": [["Insulin and contraction", "Insulin binds to a receptor on the cell surface. A series of signals causes tiny sacs containing GLUT4 to fuse with the cell membrane. Muscle activity can stimulate this movement even when the insulin signal is weak."]]
+    },
+    "glycolysis": {
+      "name": "Glycolysis",
+      "text": "In the cytosol, enzymes split one molecule of glucose into two smaller molecules called pyruvate. The cell gains some ATP along the way.",
+      "steps": ["Glucose · 6 C", "2 × pyruvate · 3 C each"],
+      "question": "How much ATP does the cell gain?",
+      "answer": "Starting with free glucose, the cell invests two ATP and produces four. The net gain is two ATP. Glycolysis itself requires no oxygen.",
+      "details": [["Electrons and lactate", "During this process a helper molecule called NAD⁺ accepts electrons. Two NADH form per glucose. Converting pyruvate to lactate regenerates NAD⁺ for glycolysis. This can also happen when oxygen is available."]]
+    },
+    "respiration": {
+      "name": "Cellular respiration",
+      "text": "Once pyruvate enters a mitochondrion, it can be broken down further. With oxygen, the cell gains substantially more ATP than it gets from glycolysis alone.",
+      "steps": ["Pyruvate", "Acetyl-CoA", "Citric acid cycle"],
+      "question": "Where does the cell use oxygen?",
+      "answer": "Oxygen accepts electrons at the end of the electron transport chain and combines with hydrogen ions to form water. The ion gradient built up by the chain powers ATP production.",
+      "details": [
+        ["Citric acid cycle", "Pyruvate has three carbons. It loses CO₂, leaving a two-carbon group. Bound to a helper called coenzyme A, this forms acetyl-CoA.", "The two-carbon group joins oxaloacetate (4 C) to form citrate (6 C). Each turn produces two CO₂, three NADH, one FADH₂ and one GTP or ATP. Oxaloacetate is regenerated. NADH and FADH₂ carry high-energy electrons onwards."],
+        ["Electron transport and ATP synthase", "Protein complexes in the inner membrane pass electrons along to oxygen. Some complexes use the energy released to pump hydrogen ions out of the matrix into the space between the membranes.", "These ions flow back through ATP synthase. This flow drives the formation of ATP from ADP and phosphate. The coupled process is called oxidative phosphorylation."]
+      ]
+    },
+    "work": {
+      "name": "ATP and muscle work",
+      "text": "ATP stands for adenosine triphosphate. The cell couples its breakdown to work such as the motion of the myosin heads in a myofibril.",
+      "steps": ["ATP + water", "ADP + phosphate"],
+      "question": "Why must the muscle keep making ATP?",
+      "answer": "The cell stores very little ATP. When demand rises suddenly, phosphocreatine helps replenish ATP at first. Glycolysis and cellular respiration continually supply energy to make more.",
+      "details": [["The structure of ATP", "ATP contains the base adenine, the sugar ribose and three phosphate groups. Removing the outer phosphate group produces adenosine diphosphate (ADP). The cell needs energy to combine ADP with phosphate again."]]
+    },
+    "build": {
+      "name": "Glycogen synthesis",
+      "text": "After a meal, the muscle fibre can add some of the glucose it takes up to its stores. This formation of glycogen is called glycogenesis.",
+      "steps": ["Glucose 6-phosphate", "UDP-glucose", "Glycogen"],
+      "question": "What is anabolism?",
+      "answer": "Anabolism refers to pathways that build substances. Here the muscle cell spends energy to assemble small building blocks into a large, branched molecule.",
+      "details": [["Activating glucose", "Glucose 6-phosphate first becomes glucose 1-phosphate. The cell spends energy to link it to a carrier. The enzyme glycogen synthase transfers a unit from this activated form, UDP-glucose, onto the growing chain."]]
+    },
+    "release": {
+      "name": "Glycogen breakdown",
+      "text": "During vigorous muscle activity, enzymes release glucose units from the reserve. This breakdown of glycogen is called glycogenolysis.",
+      "steps": ["Glycogen", "Glucose 1-phosphate", "Glycolysis"],
+      "question": "What is catabolism?",
+      "answer": "Catabolic pathways break substances down. Here they supply smaller molecules that the muscle can use to make ATP. At the same time glucose can continue to enter from the blood.",
+      "details": [["A local reserve", "Glycogen phosphorylase mainly releases glucose 1-phosphate. This becomes glucose 6-phosphate for glycolysis. Unlike the liver, skeletal muscle lacks the glucose 6-phosphatase needed to release this as free glucose into the blood."]]
+    }
+  },
+  "experimentTitle": "What changes in the muscle?",
+  "situation": "Situation",
+  "presets": ["Before breakfast", "After a meal", "Walking after a meal", "Intense exercise", "Recovery with carbohydrates"],
+  "custom": "Custom settings",
+  "controls": {
+    "glucose": ["Glucose supply", "low", "moderate", "high"],
+    "insulin": ["Insulin signal", "weak", "moderate", "strong"],
+    "activity": ["Muscle activity", "at rest", "light", "intense"],
+    "stock": ["Glycogen stores", "empty", "partly full", "full"]
+  },
+  "results": {
+    "uptake": ["Glucose uptake", "low", "moderate", "elevated", "strong"],
+    "demand": ["ATP demand", "baseline", "elevated", "high"],
+    "reserve": ["Glycogen", "building", "breaking down", "uncertain", "full", "empty"]
+  },
+  "findings": {
+    "uptake": ["A weak insulin signal at rest brings few extra transporters to the membrane.", "Insulin brings more GLUT4 to the cell surface.", "The active fibre can take up more glucose even with a weak insulin signal.", "Insulin and muscle activity promote uptake through different signals."],
+    "lowSupply": "The limited glucose supply restricts entry.",
+    "reserve": ["At rest, the cell can store some glucose as glycogen.", "The muscle also draws on glycogen stores to produce ATP.", "These settings do not give a clear direction for the change in stores.", "The model store is full, leaving no room for further storage.", "The empty model store cannot supply any more glucose units. ATP demand remains."]
+  },
+  "qualitative": "Qualitative model",
+  "reset": "Reset",
+  "guide": "How the model works",
+  "diagramNote": "The drawing shows a magnified lengthwise section of a muscle fibre. Structures are shown at different scales. Each arrow summarises several reactions. The learning views show possible routes. Thicker arrows in the experiment indicate greater use of a route. The turquoise arrow represents ATP demand for muscle work. The model does not determine whether this demand is met.",
+  "scope": "The controls represent a snapshot. The examples are illustrative combinations. Arrows and labels show tendencies based on simplified rules. The starting store level is an input and does not change over time. At rest with sufficient supply and insulin signalling, the model favours storage. During intense work it assumes breakdown while reserves last. Uncertain means the direction is unclear. The model omits other fuels such as fatty acids, blood flow and training effects.",
+  "try": "Try this. Choose “Before breakfast” and increase only muscle activity. Compare uptake with “After a meal”. Then watch what changes when the store is empty.",
+  "example": "After a meal, a resting muscle fibre can build glycogen. During intense work it needs more ATP and can draw on existing reserves.",
+  "sources": "Sources and further reading"
+}

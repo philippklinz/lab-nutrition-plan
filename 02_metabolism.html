@@ -1,0 +1,668 @@
+<!doctype html>
+<!-- Generated from templates/ and locales/. Edit the sources, then run node tools/render-overview.mjs. -->
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Digestion has broken the starch in bread down into glucose. Follow this sugar as a muscle fibre takes it up, uses it or stores it.">
+  <meta name="theme-color" content="#0b1d23">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Metabolism – Lab 02 – Nutrition</title>
+  <link rel="alternate" hreflang="de" href="02_stoffwechsel.html">
+  <link rel="alternate" hreflang="en" href="02_metabolism.html">
+  <link rel="icon" type="image/svg+xml" href="assets/nutrition-mark.svg">
+  <script src="overview.js"></script>
+  <link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="metabolism.css">
+  <script defer src="metabolism.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead" data-theme="dark">
+    <div class="wrap toolbar">
+      <a class="brand" href="en.html#metabolism" data-local>
+        <img src="assets/nutrition-mark.svg" width="44" height="44" alt="">
+        <strong>Nutrition</strong>
+      </a>
+      <details class="language">
+        <summary class="mo-btn"><span class="mo-sr-only">Choose language</span>English</summary>
+        <nav aria-label="Choose language">
+          <a href="02_stoffwechsel.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="02_metabolism.html" lang="en" hreflang="en" aria-current="page">English</a>
+        </nav>
+      </details>
+      <button class="mo-btn theme" type="button" aria-label="Dark mode" title="Dark mode" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="metabolism" tabindex="-1">
+    <div class="wrap">
+      <div class="lab-intro">
+        <div class="lab-nav">
+          <p class="label">Lab 02 / Metabolism</p>
+          <a data-local href="en.html#metabolism">Lab overview</a>
+        </div>
+        <h1>What does a muscle cell do with <em>glucose?</em></h1>
+        <p>Digestion has broken the starch in bread down into glucose. Follow this sugar as a muscle fibre takes it up, uses it or stores it.</p>
+      </div>
+      <nav class="modes" aria-label="Lab views">
+        <a data-mode="cell" href="#capillary">Cell structure</a>
+        <a data-mode="pathways" href="#uptake">Pathways</a>
+        <a data-mode="experiment" href="#experiment">Experiment</a>
+      </nav>
+      <noscript><p>All explanations and an example follow the drawing. The adjustable controls require JavaScript.</p></noscript>
+      <div class="workbench" data-mode="cell">
+        <section class="scene" data-theme="dark" aria-labelledby="section-title">
+          <div class="scene-bar">
+            <h2 id="section-title">Skeletal muscle cell</h2>
+            <button type="button" class="mo-btn motion" data-play="Play" data-pause="Pause" hidden>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path class="stop-bars" d="M3 2h3v12H3zM10 2h3v12h-3z"/><path class="triangle" d="M3 1L15 8L3 15Z"/>
+              </svg>
+              <span>Pause</span>
+            </button>
+          </div>
+          <div class="field">
+            <div class="diagram">
+              <svg class="section-art" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Longitudinal section. Coordinates are also used by the detail windows. -->
+  <defs>
+    <linearGradient id="lumen" x2="0" y2="1">
+      <stop stop-color="#25678a"/><stop offset=".2" stop-color="#183d59"/>
+      <stop offset=".7" stop-color="#16354f"/><stop offset="1" stop-color="#357295"/>
+    </linearGradient>
+    <linearGradient id="sarcoplasm" x2="0" y2="1">
+      <stop stop-color="#2b777c" stop-opacity=".42"/><stop offset=".5" stop-color="#18464f" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#347076" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="carrier" x2=".85" y2=".6">
+      <stop stop-color="#eee3ff"/><stop offset=".32" stop-color="#c1abff"/>
+      <stop offset=".72" stop-color="#835eae"/><stop offset="1" stop-color="#412f64"/>
+    </linearGradient>
+    <radialGradient id="gold" cx=".35" cy=".27" r=".8">
+      <stop stop-color="#ffedb9"/><stop offset=".45" stop-color="#ffbe56"/><stop offset="1" stop-color="#b35b23"/>
+    </radialGradient>
+    <linearGradient id="matrix" x2=".2" y2="1">
+      <stop stop-color="#b7fbde"/><stop offset=".2" stop-color="#54ccbd"/>
+      <stop offset=".68" stop-color="#1b8c90"/><stop offset="1" stop-color="#105057"/>
+    </linearGradient>
+    <linearGradient id="bundle" x2="0" y2="1">
+      <stop stop-color="#305c6b"/><stop offset=".25" stop-color="#87bdc6"/>
+      <stop offset=".6" stop-color="#418398"/><stop offset="1" stop-color="#183847"/>
+    </linearGradient>
+    <pattern id="bilayer" patternUnits="userSpaceOnUse" width="13" height="38" y="130">
+      <path d="M4 5L4 10L2 15L5 18M9 5L8 10L10 15L9 18M4 33L3 28L6 24L4 20M9 33L9 25L10 21" stroke="#61aaa7" stroke-width="1.7"/>
+      <g fill="url(#matrix)" stroke="#82e2d4" stroke-width=".8">
+        <circle cx="6" cy="5.5" r="4.7"/><circle cx="6" cy="32.5" r="4.7"/>
+      </g>
+    </pattern>
+    <pattern id="striations" width="118" height="38" patternUnits="userSpaceOnUse">
+      <path fill="#142e3b" opacity=".58" d="M22 0H96V38H22Z"/>
+      <path d="M2 0V38M55 0V38M63 0V38" stroke="#102535" stroke-width="3"/>
+      <path d="M5 0V38M59 0V38M23 0V38M94 0V38" stroke="#a4d5d9" stroke-width="1.6"/>
+      <path d="M0 5H118M0 11H118M0 17H118M0 23H118M0 29H118M0 35H118" stroke="#cdf7fa" opacity=".6" stroke-width="1"/>
+    </pattern>
+    <pattern id="granules" width="97" height="81" patternUnits="userSpaceOnUse" fill="#b9ece2">
+      <circle cx="14" cy="29" r="1.3"/><circle cx="69" cy="64" r="1.7"/>
+      <circle cx="45" cy="17" r=".9"/><circle cx="85" cy="8" r="1"/>
+      <path d="M23 61l7 -3l3 4" stroke="#60989c" stroke-width="1.5" fill="none"/>
+    </pattern>
+    <path id="sugar" d="M-9 0L-4.5 -8H4.5L9 0L4.5 8H-4.5Z" fill="url(#gold)" stroke="#ffdf91" stroke-width="1.5"/>
+    <g id="gate">
+      <path d="M-16 -23C-34 -21 -16 -4 -21 11C-27 30 -9 36 -7 18Q-2 2 -7 -12Q-8 -25 -16 -23Z" fill="url(#carrier)" stroke="#ddc9ff" stroke-width="1.5"/>
+      <path d="M13 -27C30 -31 26 -9 21 3C18 13 29 24 16 28C5 32 7 11 5 -1Q3 -20 13 -27Z" fill="url(#carrier)" stroke="#dfcaff" stroke-width="1.5"/>
+      <path d="M-17 -17Q-10 -2 -15 20M15 -22Q9 -5 16 19" stroke="#f8eaff" stroke-width="2" opacity=".65"/>
+    </g>
+    <g id="chain">
+      <path d="M0 0L18 -2L34 -10L52 -9M18 -2L27 12L43 17" stroke="#eaa457" stroke-width="4"/>
+      <g fill="url(#gold)" stroke="#ffdc8d">
+        <circle r="6"/><circle cx="18" cy="-2" r="6"/><circle cx="34" cy="-10" r="6"/>
+        <circle cx="52" cy="-9" r="6"/><circle cx="27" cy="12" r="6"/><circle cx="43" cy="17" r="6"/>
+      </g>
+    </g>
+    <g id="reservoir">
+      <path d="M0 0L16 -17L38 -26M16 -17L2 -31M0 0L-26 -21M0 0L-24 13L-45 26M0 0L14 17L29 37M14 17L40 10" stroke="#f4b956" stroke-width="5"/>
+      <use href="#chain" transform="translate(-18 -12) rotate(195)"/>
+      <use href="#chain" transform="translate(7 -5) rotate(-32)"/>
+      <use href="#chain" transform="translate(-13 9) rotate(142)"/>
+      <use href="#chain" transform="translate(13 15) rotate(25)"/>
+      <circle r="10" fill="url(#gold)" stroke="#ffe3a2"/>
+      <g class="outer-chain">
+        <use href="#chain" transform="translate(-19 -20) rotate(-112) scale(.8)"/>
+        <use href="#chain" transform="translate(2 -31) rotate(-70) scale(.7)"/>
+        <use href="#chain" transform="translate(40 10) rotate(-11) scale(.72)"/>
+        <use href="#chain" transform="translate(15 21) rotate(75) scale(.78)"/>
+        <use href="#chain" transform="translate(-24 13) rotate(99) scale(.75)"/>
+        <use href="#chain" transform="translate(-56 0) rotate(153) scale(.59)"/>
+      </g>
+    </g>
+    <g id="mito-body">
+      <path d="M-117 6C-118 -29 -82 -48 -42 -44C-11 -41 -4 -24 39 -33C75 -41 115 -30 116 5C117 43 79 53 42 46C-2 37 -16 24 -57 39C-87 50 -116 36 -117 6Z" fill="url(#matrix)" stroke="#baf8df" stroke-width="2.3"/>
+      <path d="M-109 5C-109 -23 -80 -39 -43 -35C-8 -31 2 -16 38 -25C75 -34 107 -24 107 6C105 38 76 43 43 37C1 29 -15 14 -58 31C-86 41 -108 29 -109 5Z" fill="#0b525c" stroke="#d4fff0" stroke-width="2"/>
+      <path d="M-94 -21C-81 -15 -97 7 -85 13S-72 -15 -66 -33M-62 31C-60 9 -67 -17 -53 -17C-41 -17 -49 5 -39 24M-33 -33C-36 -14 -38 4 -26 6C-16 7 -17 -9 -12 -27M-10 21C-7 11 -10 -12 1 -11C11 -10 3 12 13 26M26 -22C22 -4 15 11 27 12S39 -10 47 -26M41 36C51 19 43 -5 56 -6S62 23 71 40M75 -26C72 -6 71 15 83 16S88 1 101 -10" stroke="#66d5bf" stroke-width="7"/>
+      <path d="M-103 10L-99 14M-72 18L-70 18M-43 -27L-42 -24M14 -10L12 -7M54 20L55 22M94 13L92 17" stroke="#c3ffe4" stroke-width="3" opacity=".8"/>
+    </g>
+    <g id="fibre">
+      <rect width="720" height="35" fill="url(#bundle)" stroke="#7ab5bd"/>
+      <rect width="720" height="35" fill="url(#striations)" opacity=".8"/>
+    </g>
+    <marker id="gold-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#ffc16a"/>
+    </marker>
+    <marker id="mint-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#8affe3"/>
+    </marker>
+  </defs>
+
+  <g id="muscle-section">
+    <g data-site="capillary">
+      <path d="M0 38H720V101H0Z" fill="url(#lumen)" stroke="#7bb6d7" stroke-width="2"/>
+      <path d="M0 43H720M0 96H720" stroke="#8accec" opacity=".65"/>
+      <path d="M48 61L63 70L48 79M61 61L76 70L61 79M391 61L406 70L391 79M404 61L419 70L404 79M654 61L669 70L654 79M667 61L682 70L667 79" stroke="#99c7e9" stroke-width="3"/>
+      <use href="#sugar" x="287" y="66"/>
+      <g class="medium-supply">
+        <use href="#sugar" x="125" y="60"/><use href="#sugar" x="479" y="77"/>
+      </g>
+      <g class="high-supply">
+        <use href="#sugar" x="215" y="79"/><use href="#sugar" x="595" y="57"/>
+      </g>
+    </g>
+    <g data-site="cytosol">
+      <path d="M0 149H720V510H0Z" fill="url(#sarcoplasm)"/>
+      <path d="M0 169H720V510H0Z" fill="url(#granules)" opacity=".3"/>
+    </g>
+    <g data-site="membrane">
+      <path d="M0 130H720V168H0Z" fill="#14373e"/>
+      <path d="M0 130H720V168H0Z" fill="url(#bilayer)"/>
+    </g>
+    <g data-site="glut4">
+      <use href="#gate" transform="translate(287 149)"/>
+      <use class="extra-gate" href="#gate" transform="translate(455 149) scale(.92)"/>
+    </g>
+    <g data-site="glycogen">
+      <use href="#reservoir" transform="translate(547 278)"/>
+    </g>
+    <g data-site="mitochondria">
+      <use href="#mito-body" transform="translate(177 340) rotate(-10)"/>
+      <use href="#mito-body" transform="translate(657 393) rotate(-18) scale(.45)" opacity=".52"/>
+    </g>
+    <g data-site="fibrils">
+      <use href="#fibre" y="429"/><use href="#fibre" y="471"/>
+    </g>
+  </g>
+  <!-- Arrows indicate routes through several reactions, never stoichiometry. -->
+  <g id="traffic" stroke-width="3" stroke="#ffc16a">
+    <g class="stream" data-flow="uptake">
+      <path d="M287 81V227" marker-end="url(#gold-arrow)"/>
+    </g>
+    <use href="#sugar" transform="translate(287 247) scale(1.45)"/>
+    <g class="stream" data-flow="build">
+      <path d="M308 242C353 221 407 222 458 251" marker-end="url(#gold-arrow)"/>
+    </g>
+    <g class="stream" data-flow="release">
+      <path d="M454 286C399 280 363 273 308 253" marker-end="url(#gold-arrow)"/>
+    </g>
+    <g class="stream" data-flow="glycolysis">
+      <path d="M269 253Q222 266 204 296" marker-end="url(#gold-arrow)"/>
+    </g>
+    <g class="stream" data-flow="work" stroke="#8affe3">
+      <path d="M293 340C366 327 419 363 422 417" marker-end="url(#mint-arrow)"/>
+      <g transform="translate(372 351)" fill="#164a4c" stroke-width="1.6">
+        <circle r="23"/><text y="6" text-anchor="middle" fill="#b7ffea" stroke="none" font-family="sans-serif" font-size="18" font-weight="bold">ATP</text>
+      </g>
+    </g>
+  </g>
+<g data-group="cell" data-station="capillary" class="leader">
+        <path d="M42 28H178L213 63"/>
+        <circle cx="213" cy="63" r="4"/>
+      </g>
+<g data-group="cell" data-station="membrane" class="leader">
+        <path d="M678 115H585L554 146"/>
+        <circle cx="554" cy="146" r="4"/>
+      </g>
+<g data-group="cell" data-station="glut4" class="leader">
+        <path d="M42 190H234L272 152"/>
+        <circle cx="272" cy="152" r="4"/>
+      </g>
+<g data-group="cell" data-station="cytosol" class="leader">
+        <path d="M678 200H396L396 200"/>
+        <circle cx="396" cy="200" r="4"/>
+      </g>
+<g data-group="cell" data-station="glycogen" class="leader">
+        <path d="M678 365H587L545 308"/>
+        <circle cx="545" cy="308" r="4"/>
+      </g>
+<g data-group="cell" data-station="mitochondria" class="leader">
+        <path d="M42 276H115L151 312"/>
+        <circle cx="151" cy="312" r="4"/>
+      </g>
+<g data-group="cell" data-station="fibrils" class="leader">
+        <path d="M678 473H498L475 450"/>
+        <circle cx="475" cy="450" r="4"/>
+      </g>
+<g data-group="pathways" data-station="uptake" class="leader">
+        <path d="M42 113H281L287 107"/>
+        <circle cx="287" cy="107" r="4"/>
+      </g>
+<g data-group="pathways" data-station="glycolysis" class="leader">
+        <path d="M42 234H213L244 265"/>
+        <circle cx="244" cy="265" r="4"/>
+      </g>
+<g data-group="pathways" data-station="respiration" class="leader">
+        <path d="M42 404H139L181 352"/>
+        <circle cx="181" cy="352" r="4"/>
+      </g>
+<g data-group="pathways" data-station="work" class="leader">
+        <path d="M678 446H458L416 391"/>
+        <circle cx="416" cy="391" r="4"/>
+      </g>
+<g data-group="pathways" data-station="build" class="leader">
+        <path d="M678 190H443L401 233"/>
+        <circle cx="401" cy="233" r="4"/>
+      </g>
+<g data-group="pathways" data-station="release" class="leader">
+        <path d="M678 363H445L403 279"/>
+        <circle cx="403" cy="279" r="4"/>
+      </g></svg>
+
+              <a href="#capillary" data-group="cell" data-station="capillary" data-target="capillary" class="tag left" style="top:5.490%" aria-label="Blood capillary">
+        <span class="tag-name">Blood capillary</span><span class="tag-number">1</span>
+      </a>
+<a href="#membrane" data-group="cell" data-station="membrane" data-target="membrane" class="tag right" style="top:22.549%" aria-label="Cell membrane">
+        <span class="tag-name">Cell membrane</span><span class="tag-number">2</span>
+      </a>
+<a href="#glut4" data-group="cell" data-station="glut4" data-target="glut4" class="tag left" style="top:37.255%" aria-label="GLUT4 transporter">
+        <span class="tag-name">GLUT4 transporter</span><span class="tag-number">3</span>
+      </a>
+<a href="#cytosol" data-group="cell" data-station="cytosol" data-target="cytosol" class="tag right" style="top:39.216%" aria-label="Cytoplasm">
+        <span class="tag-name">Cytoplasm</span><span class="tag-number">4</span>
+      </a>
+<a href="#glycogen" data-group="cell" data-station="glycogen" data-target="glycogen" class="tag right" style="top:71.569%" aria-label="Glycogen stores">
+        <span class="tag-name">Glycogen stores</span><span class="tag-number">5</span>
+      </a>
+<a href="#mitochondria" data-group="cell" data-station="mitochondria" data-target="mitochondria" class="tag left" style="top:54.118%" aria-label="Mitochondria">
+        <span class="tag-name">Mitochondria</span><span class="tag-number">6</span>
+      </a>
+<a href="#fibrils" data-group="cell" data-station="fibrils" data-target="fibrils" class="tag right" style="top:92.745%" aria-label="Myofibrils">
+        <span class="tag-name">Myofibrils</span><span class="tag-number">7</span>
+      </a>
+<a href="#uptake" data-group="pathways" data-station="uptake" data-target="glut4" class="tag left" style="top:22.157%" aria-label="Glucose uptake">
+        <span class="tag-name">Glucose uptake</span><span class="tag-number">1</span>
+      </a>
+<a href="#glycolysis" data-group="pathways" data-station="glycolysis" data-target="cytosol" class="tag left" style="top:45.882%" aria-label="Glycolysis">
+        <span class="tag-name">Glycolysis</span><span class="tag-number">2</span>
+      </a>
+<a href="#respiration" data-group="pathways" data-station="respiration" data-target="mitochondria" class="tag left" style="top:79.216%" aria-label="Cellular respiration">
+        <span class="tag-name">Cellular respiration</span><span class="tag-number">3</span>
+      </a>
+<a href="#work" data-group="pathways" data-station="work" data-target="fibrils" class="tag right" style="top:87.451%" aria-label="ATP and muscle work">
+        <span class="tag-name">ATP and muscle work</span><span class="tag-number">4</span>
+      </a>
+<a href="#build" data-group="pathways" data-station="build" data-target="glycogen" class="tag right" style="top:37.255%" aria-label="Glycogen synthesis">
+        <span class="tag-name">Glycogen synthesis</span><span class="tag-number">5</span>
+      </a>
+<a href="#release" data-group="pathways" data-station="release" data-target="glycogen" class="tag right" style="top:71.176%" aria-label="Glycogen breakdown">
+        <span class="tag-name">Glycogen breakdown</span><span class="tag-number">6</span>
+      </a>
+            </div>
+          </div>
+          <div class="key">
+            <span>Glucose and its products</span><span>ATP for muscle work</span>
+          </div>
+          <label class="picker" hidden>
+            <span class="mo-sr-only">Choose a station</span>
+            <select><optgroup label="Cell structure"><option value="capillary">1 · Blood capillary</option><option value="membrane">2 · Cell membrane</option><option value="glut4">3 · GLUT4 transporter</option><option value="cytosol">4 · Cytoplasm</option><option value="glycogen">5 · Glycogen stores</option><option value="mitochondria">6 · Mitochondria</option><option value="fibrils">7 · Myofibrils</option></optgroup>
+<optgroup label="Pathways"><option value="uptake">1 · Glucose uptake</option><option value="glycolysis">2 · Glycolysis</option><option value="respiration">3 · Cellular respiration</option><option value="work">4 · ATP and muscle work</option><option value="build">5 · Glycogen synthesis</option><option value="release">6 · Glycogen breakdown</option></optgroup></select>
+          </label>
+          <div class="response" aria-live="polite" aria-atomic="true" hidden>
+            <div>Glucose uptake<strong data-result="uptake"><span hidden>low</span><span hidden>moderate</span><span hidden>elevated</span><span hidden>strong</span></strong></div>
+<div>ATP demand<strong data-result="demand"><span hidden>baseline</span><span hidden>elevated</span><span hidden>high</span></strong></div>
+<div>Glycogen<strong data-result="reserve"><span hidden>building</span><span hidden>breaking down</span><span hidden>uncertain</span><span hidden>full</span><span hidden>empty</span></strong></div>
+          </div>
+          <p class="mo-sr-only">A blood capillary runs across the top. Transporters move glucose into the muscle cell. Glucose can enter glycogen stores or help produce ATP. The myofibrils at the bottom use ATP.</p>
+        </section>
+        <div class="reader">
+          <article id="capillary" data-lesson="cell" aria-labelledby="name-capillary">
+    <p class="label">Basics · 1 of 7</p>
+    <h2 tabindex="-1" id="name-capillary">Blood capillary</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="99 30 242 76" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>A muscle fibre is a long muscle cell. This tiny blood vessel runs alongside it. Blood brings oxygen and a simple sugar called glucose close to the cell.</p>
+    <h3>How does the sugar from bread get here?</h3>
+    <p class="answer">Glucose travels from the small intestine to the liver through the portal vein. Some of it reaches the muscle through the circulation and crosses the capillary wall into the fluid between cells.</p>
+    <details class="deeper">
+    <summary>A closer look · The glucose molecule</summary>
+    <img src="assets/metabolism/glucose.svg" width="360" height="174" alt="α-D-Glucose · C₆H₁₂O₆">
+    <p>Glucose is a simple sugar with six carbon atoms. In water, most molecules form rings. In the α form shown here, five carbons and an oxygen form the ring. The sixth carbon belongs to the CH₂OH group.</p>
+  </details>
+    <nav class="step-controls" aria-label="Cell structure">
+      
+      <a class="mo-btn mo-btn-primary" href="#membrane">Next · Cell membrane</a>
+    </nav>
+  </article>
+<article id="membrane" data-lesson="cell" aria-labelledby="name-membrane">
+    <p class="label">Basics · 2 of 7</p>
+    <h2 tabindex="-1" id="name-membrane">Cell membrane</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="481 127 141 44" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>The membrane around the muscle fibre separates the inside of the cell from its surroundings. Many different proteins are embedded in this thin layer.</p>
+    <h3>Why does glucose need a transporter?</h3>
+    <p class="answer">The core of the membrane repels water. Glucose dissolves easily in water and has difficulty crossing this region on its own. A transport protein helps it through.</p>
+    <details class="deeper">
+    <summary>A closer look · The lipid bilayer</summary>
+    
+    <p>The membrane of a muscle fibre is called the sarcolemma. Its phospholipids have water-loving heads and water-repelling tails. The heads face the fluid on either side while the tails face one another inside the membrane.</p>
+  </details>
+    <nav class="step-controls" aria-label="Cell structure">
+      <a class="mo-btn" href="#capillary">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#glut4">Next · GLUT4 transporter</a>
+    </nav>
+  </article>
+<article id="glut4" data-lesson="cell" aria-labelledby="name-glut4">
+    <p class="label">Basics · 3 of 7</p>
+    <h2 tabindex="-1" id="name-glut4">GLUT4 transporter</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="169 112 236 74" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>GLUT4 is a protein that carries glucose from one side of the cell membrane to the other. The muscle cell can change the number of these transporters at its surface.</p>
+    <h3>What do eating and exercise have in common?</h3>
+    <p class="answer">The hormone insulin sends a signal after a meal. Muscle contraction also sends a signal. Both bring more GLUT4 to the surface through different pathways.</p>
+    <details class="deeper">
+    <summary>A closer look · Transport without directly consuming ATP</summary>
+    
+    <p>GLUT4 binds glucose, changes shape and releases it on the other side. The net movement follows the concentration gradient. This transport step does not directly consume the energy carrier ATP. Moving the transporters to the membrane does require energy.</p>
+  </details>
+    <nav class="step-controls" aria-label="Cell structure">
+      <a class="mo-btn" href="#membrane">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#cytosol">Next · Cytoplasm</a>
+    </nav>
+  </article>
+<article id="cytosol" data-lesson="cell" aria-labelledby="name-cytosol">
+    <p class="label">Basics · 4 of 7</p>
+    <h2 tabindex="-1" id="name-cytosol">Cytoplasm</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="152 133 438 138" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        <use href="#traffic"/>
+      </svg>
+    </div>
+    <p>A watery fluid called the cytosol fills the gaps between structures inside the muscle fibre. This is where the cell starts processing glucose.</p>
+    <h3>Where do the paths of glucose diverge?</h3>
+    <p class="answer">An enzyme adds a phosphate group to glucose. Enzymes are molecules that speed up reactions. The cell can break down the product further or add it to its sugar reserves.</p>
+    <details class="deeper">
+    <summary>A closer look · Glucose 6-phosphate</summary>
+    
+    <p>The enzyme hexokinase transfers a phosphate group from ATP to the sixth carbon of glucose. The resulting glucose 6-phosphate cannot leave the cell through GLUT4.</p>
+  </details>
+    <nav class="step-controls" aria-label="Cell structure">
+      <a class="mo-btn" href="#glut4">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#glycogen">Next · Glycogen stores</a>
+    </nav>
+  </article>
+<article id="glycogen" data-lesson="cell" aria-labelledby="name-glycogen">
+    <p class="label">Basics · 5 of 7</p>
+    <h2 tabindex="-1" id="name-glycogen">Glycogen stores</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="305 201 480 151" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>Glycogen consists of many linked glucose units. The muscle fibre keeps it in small, branched particles between the structures that do the work.</p>
+    <h3>Why store fuel inside the muscle?</h3>
+    <p class="answer">When you hurry up a flight of stairs, your muscle can draw on its own reserves. At the same time it continues to take up glucose from the blood.</p>
+    <details class="deeper">
+    <summary>A closer look · Why so many branches?</summary>
+    
+    <p>In a chain, glucose units link through carbon atoms 1 and 4. Branches form through links between carbons 1 and 6. The many free chain ends allow several enzymes to add or remove units simultaneously.</p>
+  </details>
+    <nav class="step-controls" aria-label="Cell structure">
+      <a class="mo-btn" href="#cytosol">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#mitochondria">Next · Mitochondria</a>
+    </nav>
+  </article>
+<article id="mitochondria" data-lesson="cell" aria-labelledby="name-mitochondria">
+    <p class="label">Basics · 6 of 7</p>
+    <h2 tabindex="-1" id="name-mitochondria">Mitochondria</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="-21 278 396 125" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>These structures use oxygen and fuels such as the breakdown products of glucose to make ATP. ATP is a molecule that provides energy for processes in the cell.</p>
+    <h3>Why is the inner membrane folded?</h3>
+    <p class="answer">Folds provide a large surface in a small space. This surface holds the proteins of the electron transport chain and ATP synthase, the enzyme that makes ATP.</p>
+    <details class="deeper">
+    <summary>A closer look · Two membranes and a matrix</summary>
+    
+    <p>The outer membrane surrounds the mitochondrion. The folded inner membrane separates the space between the membranes from the matrix. Most reactions of the citric acid cycle take place in this innermost fluid.</p>
+  </details>
+    <nav class="step-controls" aria-label="Cell structure">
+      <a class="mo-btn" href="#glycogen">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#fibrils">Next · Myofibrils</a>
+    </nav>
+  </article>
+<article id="fibrils" data-lesson="cell" aria-labelledby="name-fibrils">
+    <p class="label">Basics · 7 of 7</p>
+    <h2 tabindex="-1" id="name-fibrils">Myofibrils</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="164 422 275 87" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>Many parallel myofibrils run through the muscle fibre. Their repeating sections give skeletal muscle its characteristic stripes.</p>
+    <h3>What moves when you take a step?</h3>
+    <p class="answer">Fine protein filaments of actin and myosin slide past each other. This can shorten each section of a myofibril. Myosin needs ATP for each new cycle.</p>
+    <details class="deeper">
+    <summary>A closer look · The myosin cycle</summary>
+    
+    <p>A section between two boundary lines is called a sarcomere. When ATP binds to a myosin head, the head releases actin. Splitting ATP primes the head. Once it binds to actin again, the release of phosphate can trigger a force-generating stroke.</p>
+  </details>
+    <nav class="step-controls" aria-label="Cell structure">
+      <a class="mo-btn" href="#mitochondria">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#uptake">Pathways</a>
+    </nav>
+  </article>
+<article id="uptake" data-lesson="pathways" aria-labelledby="name-uptake">
+    <p class="label">Mechanisms · 1 of 6</p>
+    <h2 tabindex="-1" id="name-uptake">Glucose uptake</h2>
+    <ol class="reaction" data-theme="dark"><li>Glucose outside</li><li>GLUT4</li><li>Glucose inside</li></ol>
+    <p>Metabolism includes the chemical reactions that build up and break down substances in a cell. We follow glucose from the moment it enters a muscle fibre.</p>
+    <h3>What can increase uptake?</h3>
+    <p class="answer">Insulin and muscle activity can bring more GLUT4 to the surface. The actual flow of glucose into the fibre also depends on the supply outside the cell.</p>
+    <details class="deeper">
+    <summary>A closer look · Insulin and contraction</summary>
+    
+    <p>Insulin binds to a receptor on the cell surface. A series of signals causes tiny sacs containing GLUT4 to fuse with the cell membrane. Muscle activity can stimulate this movement even when the insulin signal is weak.</p>
+  </details>
+    <nav class="step-controls" aria-label="Pathways">
+      <a class="mo-btn" href="#fibrils">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#glycolysis">Next · Glycolysis</a>
+    </nav>
+  </article>
+<article id="glycolysis" data-lesson="pathways" aria-labelledby="name-glycolysis">
+    <p class="label">Mechanisms · 2 of 6</p>
+    <h2 tabindex="-1" id="name-glycolysis">Glycolysis</h2>
+    <ol class="reaction" data-theme="dark"><li>Glucose · 6 C</li><li>2 × pyruvate · 3 C each</li></ol>
+    <p>In the cytosol, enzymes split one molecule of glucose into two smaller molecules called pyruvate. The cell gains some ATP along the way.</p>
+    <h3>How much ATP does the cell gain?</h3>
+    <p class="answer">Starting with free glucose, the cell invests two ATP and produces four. The net gain is two ATP. Glycolysis itself requires no oxygen.</p>
+    <details class="deeper">
+    <summary>A closer look · Electrons and lactate</summary>
+    
+    <p>During this process a helper molecule called NAD⁺ accepts electrons. Two NADH form per glucose. Converting pyruvate to lactate regenerates NAD⁺ for glycolysis. This can also happen when oxygen is available.</p>
+  </details>
+    <nav class="step-controls" aria-label="Pathways">
+      <a class="mo-btn" href="#uptake">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#respiration">Next · Cellular respiration</a>
+    </nav>
+  </article>
+<article id="respiration" data-lesson="pathways" aria-labelledby="name-respiration">
+    <p class="label">Mechanisms · 3 of 6</p>
+    <h2 tabindex="-1" id="name-respiration">Cellular respiration</h2>
+    <ol class="reaction" data-theme="dark"><li>Pyruvate</li><li>Acetyl-CoA</li><li>Citric acid cycle</li></ol>
+    <p>Once pyruvate enters a mitochondrion, it can be broken down further. With oxygen, the cell gains substantially more ATP than it gets from glycolysis alone.</p>
+    <h3>Where does the cell use oxygen?</h3>
+    <p class="answer">Oxygen accepts electrons at the end of the electron transport chain and combines with hydrogen ions to form water. The ion gradient built up by the chain powers ATP production.</p>
+    <details class="deeper">
+    <summary>A closer look · Citric acid cycle</summary>
+    
+    <p>Pyruvate has three carbons. It loses CO₂, leaving a two-carbon group. Bound to a helper called coenzyme A, this forms acetyl-CoA.</p>
+<p>The two-carbon group joins oxaloacetate (4 C) to form citrate (6 C). Each turn produces two CO₂, three NADH, one FADH₂ and one GTP or ATP. Oxaloacetate is regenerated. NADH and FADH₂ carry high-energy electrons onwards.</p>
+  </details>
+<details class="deeper">
+    <summary>A closer look · Electron transport and ATP synthase</summary>
+    
+    <p>Protein complexes in the inner membrane pass electrons along to oxygen. Some complexes use the energy released to pump hydrogen ions out of the matrix into the space between the membranes.</p>
+<p>These ions flow back through ATP synthase. This flow drives the formation of ATP from ADP and phosphate. The coupled process is called oxidative phosphorylation.</p>
+  </details>
+    <nav class="step-controls" aria-label="Pathways">
+      <a class="mo-btn" href="#glycolysis">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#work">Next · ATP and muscle work</a>
+    </nav>
+  </article>
+<article id="work" data-lesson="pathways" aria-labelledby="name-work">
+    <p class="label">Mechanisms · 4 of 6</p>
+    <h2 tabindex="-1" id="name-work">ATP and muscle work</h2>
+    <ol class="reaction" data-theme="dark"><li>ATP + water</li><li>ADP + phosphate</li></ol>
+    <p>ATP stands for adenosine triphosphate. The cell couples its breakdown to work such as the motion of the myosin heads in a myofibril.</p>
+    <h3>Why must the muscle keep making ATP?</h3>
+    <p class="answer">The cell stores very little ATP. When demand rises suddenly, phosphocreatine helps replenish ATP at first. Glycolysis and cellular respiration continually supply energy to make more.</p>
+    <details class="deeper">
+    <summary>A closer look · The structure of ATP</summary>
+    
+    <p>ATP contains the base adenine, the sugar ribose and three phosphate groups. Removing the outer phosphate group produces adenosine diphosphate (ADP). The cell needs energy to combine ADP with phosphate again.</p>
+  </details>
+    <nav class="step-controls" aria-label="Pathways">
+      <a class="mo-btn" href="#respiration">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#build">Next · Glycogen synthesis</a>
+    </nav>
+  </article>
+<article id="build" data-lesson="pathways" aria-labelledby="name-build">
+    <p class="label">Mechanisms · 5 of 6</p>
+    <h2 tabindex="-1" id="name-build">Glycogen synthesis</h2>
+    <ol class="reaction" data-theme="dark"><li>Glucose 6-phosphate</li><li>UDP-glucose</li><li>Glycogen</li></ol>
+    <p>After a meal, the muscle fibre can add some of the glucose it takes up to its stores. This formation of glycogen is called glycogenesis.</p>
+    <h3>What is anabolism?</h3>
+    <p class="answer">Anabolism refers to pathways that build substances. Here the muscle cell spends energy to assemble small building blocks into a large, branched molecule.</p>
+    <details class="deeper">
+    <summary>A closer look · Activating glucose</summary>
+    
+    <p>Glucose 6-phosphate first becomes glucose 1-phosphate. The cell spends energy to link it to a carrier. The enzyme glycogen synthase transfers a unit from this activated form, UDP-glucose, onto the growing chain.</p>
+  </details>
+    <nav class="step-controls" aria-label="Pathways">
+      <a class="mo-btn" href="#work">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#release">Next · Glycogen breakdown</a>
+    </nav>
+  </article>
+<article id="release" data-lesson="pathways" aria-labelledby="name-release">
+    <p class="label">Mechanisms · 6 of 6</p>
+    <h2 tabindex="-1" id="name-release">Glycogen breakdown</h2>
+    <ol class="reaction" data-theme="dark"><li>Glycogen</li><li>Glucose 1-phosphate</li><li>Glycolysis</li></ol>
+    <p>During vigorous muscle activity, enzymes release glucose units from the reserve. This breakdown of glycogen is called glycogenolysis.</p>
+    <h3>What is catabolism?</h3>
+    <p class="answer">Catabolic pathways break substances down. Here they supply smaller molecules that the muscle can use to make ATP. At the same time glucose can continue to enter from the blood.</p>
+    <details class="deeper">
+    <summary>A closer look · A local reserve</summary>
+    
+    <p>Glycogen phosphorylase mainly releases glucose 1-phosphate. This becomes glucose 6-phosphate for glycolysis. Unlike the liver, skeletal muscle lacks the glucose 6-phosphatase needed to release this as free glucose into the blood.</p>
+  </details>
+    <nav class="step-controls" aria-label="Pathways">
+      <a class="mo-btn" href="#build">Back</a>
+      <a class="mo-btn mo-btn-primary" href="#experiment">Experiment</a>
+    </nav>
+  </article>
+          <section id="experiment" aria-labelledby="experiment-heading">
+            <h2 id="experiment-heading" tabindex="-1">What changes in the muscle?</h2>
+            <div class="settings" hidden>
+              <label class="preset">Situation
+                <select><option value="1001">Before breakfast</option><option value="2201" selected>After a meal</option><option value="2211">Walking after a meal</option><option value="1021">Intense exercise</option><option value="2100">Recovery with carbohydrates</option><option value="" disabled>Custom settings</option></select>
+              </label>
+              <div class="dials"><div class="dial">
+      <label for="dial-glucose">Glucose supply</label>
+      <output for="dial-glucose"><span data-level="0" hidden>low</span><span data-level="1" hidden>moderate</span><span data-level="2" hidden>high</span></output>
+      <input id="dial-glucose" name="glucose" type="range" min="0" max="2" step="1" value="2">
+    </div>
+<div class="dial">
+      <label for="dial-insulin">Insulin signal</label>
+      <output for="dial-insulin"><span data-level="0" hidden>weak</span><span data-level="1" hidden>moderate</span><span data-level="2" hidden>strong</span></output>
+      <input id="dial-insulin" name="insulin" type="range" min="0" max="2" step="1" value="2">
+    </div>
+<div class="dial">
+      <label for="dial-activity">Muscle activity</label>
+      <output for="dial-activity"><span data-level="0" hidden>at rest</span><span data-level="1" hidden>light</span><span data-level="2" hidden>intense</span></output>
+      <input id="dial-activity" name="activity" type="range" min="0" max="2" step="1" value="0">
+    </div>
+<div class="dial">
+      <label for="dial-stock">Glycogen stores</label>
+      <output for="dial-stock"><span data-level="0" hidden>empty</span><span data-level="1" hidden>partly full</span><span data-level="2" hidden>full</span></output>
+      <input id="dial-stock" name="stock" type="range" min="0" max="2" step="1" value="1">
+    </div></div>
+              <div class="finding" aria-live="polite" aria-atomic="true">
+                <p data-finding="uptake"><span hidden>A weak insulin signal at rest brings few extra transporters to the membrane.</span> <span hidden>Insulin brings more GLUT4 to the cell surface.</span> <span hidden>The active fibre can take up more glucose even with a weak insulin signal.</span> <span hidden>Insulin and muscle activity promote uptake through different signals.</span>
+      <span class="limited" hidden>The limited glucose supply restricts entry.</span>
+    </p>
+<p data-finding="reserve"><span hidden>At rest, the cell can store some glucose as glycogen.</span> <span hidden>The muscle also draws on glycogen stores to produce ATP.</span> <span hidden>These settings do not give a clear direction for the change in stores.</span> <span hidden>The model store is full, leaving no room for further storage.</span> <span hidden>The empty model store cannot supply any more glucose units. ATP demand remains.</span>
+      
+    </p>
+              </div>
+              <div class="reset-row">
+                <span>Qualitative model</span>
+                <button type="button" class="mo-btn reset">Reset</button>
+              </div>
+            </div>
+            <noscript><p>After a meal, a resting muscle fibre can build glycogen. During intense work it needs more ATP and can draw on existing reserves.</p></noscript>
+          </section>
+        </div>
+      </div>
+      <div class="notes">
+        <details>
+          <summary>How the model works</summary>
+          <p>The drawing shows a magnified lengthwise section of a muscle fibre. Structures are shown at different scales. Each arrow summarises several reactions. The learning views show possible routes. Thicker arrows in the experiment indicate greater use of a route. The turquoise arrow represents ATP demand for muscle work. The model does not determine whether this demand is met.</p>
+          <p>The controls represent a snapshot. The examples are illustrative combinations. Arrows and labels show tendencies based on simplified rules. The starting store level is an input and does not change over time. At rest with sufficient supply and insulin signalling, the model favours storage. During intense work it assumes breakdown while reserves last. Uncertain means the direction is unclear. The model omits other fuels such as fatty acids, blood flow and training effects.</p>
+          <p>Try this. Choose “Before breakfast” and increase only muscle activity. Compare uptake with “After a meal”. Then watch what changes when the store is empty.</p>
+        </details>
+        <details>
+          <summary>Sources and further reading</summary>
+          <ul lang="en">
+            <li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle">OpenStax · Skeletal Muscle</a> ·
+              <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation">Muscle Fiber Contraction and Relaxation</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/40173020/">Richter, Bilan &amp; Klip (2025) · Muscle glucose uptake</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/25969463/">Bradley et al. (2015) · GLUT4 in human skeletal muscle</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/22199166/">Jensen &amp; Richter (2012) · Glucose and glycogen metabolism during and after exercise</a></li>
+            <li><a href="https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis">OpenStax · Polysaccharides and Their Synthesis</a></li>
+            <li><a href="https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism">OpenStax · Carbohydrate Metabolism</a></li>
+            <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK9885/">Cooper · The Mechanism of Oxidative Phosphorylation</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </main>
+  <footer data-theme="dark">
+    <div class="wrap toolbar">
+      <span>Nutrition / 02 Metabolism</span>
+      <a href="https://github.com/philippklinz/lab-nutrition-plan">Source</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

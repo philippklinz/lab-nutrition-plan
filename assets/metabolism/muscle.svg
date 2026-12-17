@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Longitudinal section. Coordinates are also used by the detail windows. -->
+  <defs>
+    <linearGradient id="lumen" x2="0" y2="1">
+      <stop stop-color="#25678a"/><stop offset=".2" stop-color="#183d59"/>
+      <stop offset=".7" stop-color="#16354f"/><stop offset="1" stop-color="#357295"/>
+    </linearGradient>
+    <linearGradient id="sarcoplasm" x2="0" y2="1">
+      <stop stop-color="#2b777c" stop-opacity=".42"/><stop offset=".5" stop-color="#18464f" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#347076" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="carrier" x2=".85" y2=".6">
+      <stop stop-color="#eee3ff"/><stop offset=".32" stop-color="#c1abff"/>
+      <stop offset=".72" stop-color="#835eae"/><stop offset="1" stop-color="#412f64"/>
+    </linearGradient>
+    <radialGradient id="gold" cx=".35" cy=".27" r=".8">
+      <stop stop-color="#ffedb9"/><stop offset=".45" stop-color="#ffbe56"/><stop offset="1" stop-color="#b35b23"/>
+    </radialGradient>
+    <linearGradient id="matrix" x2=".2" y2="1">
+      <stop stop-color="#b7fbde"/><stop offset=".2" stop-color="#54ccbd"/>
+      <stop offset=".68" stop-color="#1b8c90"/><stop offset="1" stop-color="#105057"/>
+    </linearGradient>
+    <linearGradient id="bundle" x2="0" y2="1">
+      <stop stop-color="#305c6b"/><stop offset=".25" stop-color="#87bdc6"/>
+      <stop offset=".6" stop-color="#418398"/><stop offset="1" stop-color="#183847"/>
+    </linearGradient>
+    <pattern id="bilayer" patternUnits="userSpaceOnUse" width="13" height="38" y="130">
+      <path d="M4 5L4 10L2 15L5 18M9 5L8 10L10 15L9 18M4 33L3 28L6 24L4 20M9 33L9 25L10 21" stroke="#61aaa7" stroke-width="1.7"/>
+      <g fill="url(#matrix)" stroke="#82e2d4" stroke-width=".8">
+        <circle cx="6" cy="5.5" r="4.7"/><circle cx="6" cy="32.5" r="4.7"/>
+      </g>
+    </pattern>
+    <pattern id="striations" width="118" height="38" patternUnits="userSpaceOnUse">
+      <path fill="#142e3b" opacity=".58" d="M22 0H96V38H22Z"/>
+      <path d="M2 0V38M55 0V38M63 0V38" stroke="#102535" stroke-width="3"/>
+      <path d="M5 0V38M59 0V38M23 0V38M94 0V38" stroke="#a4d5d9" stroke-width="1.6"/>
+      <path d="M0 5H118M0 11H118M0 17H118M0 23H118M0 29H118M0 35H118" stroke="#cdf7fa" opacity=".6" stroke-width="1"/>
+    </pattern>
+    <pattern id="granules" width="97" height="81" patternUnits="userSpaceOnUse" fill="#b9ece2">
+      <circle cx="14" cy="29" r="1.3"/><circle cx="69" cy="64" r="1.7"/>
+      <circle cx="45" cy="17" r=".9"/><circle cx="85" cy="8" r="1"/>
+      <path d="M23 61l7 -3l3 4" stroke="#60989c" stroke-width="1.5" fill="none"/>
+    </pattern>
+    <path id="sugar" d="M-9 0L-4.5 -8H4.5L9 0L4.5 8H-4.5Z" fill="url(#gold)" stroke="#ffdf91" stroke-width="1.5"/>
+    <g id="gate">
+      <path d="M-16 -23C-34 -21 -16 -4 -21 11C-27 30 -9 36 -7 18Q-2 2 -7 -12Q-8 -25 -16 -23Z" fill="url(#carrier)" stroke="#ddc9ff" stroke-width="1.5"/>
+      <path d="M13 -27C30 -31 26 -9 21 3C18 13 29 24 16 28C5 32 7 11 5 -1Q3 -20 13 -27Z" fill="url(#carrier)" stroke="#dfcaff" stroke-width="1.5"/>
+      <path d="M-17 -17Q-10 -2 -15 20M15 -22Q9 -5 16 19" stroke="#f8eaff" stroke-width="2" opacity=".65"/>
+    </g>
+    <g id="chain">
+      <path d="M0 0L18 -2L34 -10L52 -9M18 -2L27 12L43 17" stroke="#eaa457" stroke-width="4"/>
+      <g fill="url(#gold)" stroke="#ffdc8d">
+        <circle r="6"/><circle cx="18" cy="-2" r="6"/><circle cx="34" cy="-10" r="6"/>
+        <circle cx="52" cy="-9" r="6"/><circle cx="27" cy="12" r="6"/><circle cx="43" cy="17" r="6"/>
+      </g>
+    </g>
+    <g id="reservoir">
+      <path d="M0 0L16 -17L38 -26M16 -17L2 -31M0 0L-26 -21M0 0L-24 13L-45 26M0 0L14 17L29 37M14 17L40 10" stroke="#f4b956" stroke-width="5"/>
+      <use href="#chain" transform="translate(-18 -12) rotate(195)"/>
+      <use href="#chain" transform="translate(7 -5) rotate(-32)"/>
+      <use href="#chain" transform="translate(-13 9) rotate(142)"/>
+      <use href="#chain" transform="translate(13 15) rotate(25)"/>
+      <circle r="10" fill="url(#gold)" stroke="#ffe3a2"/>
+      <g class="outer-chain">
+        <use href="#chain" transform="translate(-19 -20) rotate(-112) scale(.8)"/>
+        <use href="#chain" transform="translate(2 -31) rotate(-70) scale(.7)"/>
+        <use href="#chain" transform="translate(40 10) rotate(-11) scale(.72)"/>
+        <use href="#chain" transform="translate(15 21) rotate(75) scale(.78)"/>
+        <use href="#chain" transform="translate(-24 13) rotate(99) scale(.75)"/>
+        <use href="#chain" transform="translate(-56 0) rotate(153) scale(.59)"/>
+      </g>
+    </g>
+    <g id="mito-body">
+      <path d="M-117 6C-118 -29 -82 -48 -42 -44C-11 -41 -4 -24 39 -33C75 -41 115 -30 116 5C117 43 79 53 42 46C-2 37 -16 24 -57 39C-87 50 -116 36 -117 6Z" fill="url(#matrix)" stroke="#baf8df" stroke-width="2.3"/>
+      <path d="M-109 5C-109 -23 -80 -39 -43 -35C-8 -31 2 -16 38 -25C75 -34 107 -24 107 6C105 38 76 43 43 37C1 29 -15 14 -58 31C-86 41 -108 29 -109 5Z" fill="#0b525c" stroke="#d4fff0" stroke-width="2"/>
+      <path d="M-94 -21C-81 -15 -97 7 -85 13S-72 -15 -66 -33M-62 31C-60 9 -67 -17 -53 -17C-41 -17 -49 5 -39 24M-33 -33C-36 -14 -38 4 -26 6C-16 7 -17 -9 -12 -27M-10 21C-7 11 -10 -12 1 -11C11 -10 3 12 13 26M26 -22C22 -4 15 11 27 12S39 -10 47 -26M41 36C51 19 43 -5 56 -6S62 23 71 40M75 -26C72 -6 71 15 83 16S88 1 101 -10" stroke="#66d5bf" stroke-width="7"/>
+      <path d="M-103 10L-99 14M-72 18L-70 18M-43 -27L-42 -24M14 -10L12 -7M54 20L55 22M94 13L92 17" stroke="#c3ffe4" stroke-width="3" opacity=".8"/>
+    </g>
+    <g id="fibre">
+      <rect width="720" height="35" fill="url(#bundle)" stroke="#7ab5bd"/>
+      <rect width="720" height="35" fill="url(#striations)" opacity=".8"/>
+    </g>
+    <marker id="gold-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#ffc16a"/>
+    </marker>
+    <marker id="mint-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#8affe3"/>
+    </marker>
+  </defs>
+
+  <g id="muscle-section">
+    <g data-site="capillary">
+      <path d="M0 38H720V101H0Z" fill="url(#lumen)" stroke="#7bb6d7" stroke-width="2"/>
+      <path d="M0 43H720M0 96H720" stroke="#8accec" opacity=".65"/>
+      <path d="M48 61L63 70L48 79M61 61L76 70L61 79M391 61L406 70L391 79M404 61L419 70L404 79M654 61L669 70L654 79M667 61L682 70L667 79" stroke="#99c7e9" stroke-width="3"/>
+      <use href="#sugar" x="287" y="66"/>
+      <g class="medium-supply">
+        <use href="#sugar" x="125" y="60"/><use href="#sugar" x="479" y="77"/>
+      </g>
+      <g class="high-supply">
+        <use href="#sugar" x="215" y="79"/><use href="#sugar" x="595" y="57"/>
+      </g>
+    </g>
+    <g data-site="cytosol">
+      <path d="M0 149H720V510H0Z" fill="url(#sarcoplasm)"/>
+      <path d="M0 169H720V510H0Z" fill="url(#granules)" opacity=".3"/>
+    </g>
+    <g data-site="membrane">
+      <path d="M0 130H720V168H0Z" fill="#14373e"/>
+      <path d="M0 130H720V168H0Z" fill="url(#bilayer)"/>
+    </g>
+    <g data-site="glut4">
+      <use href="#gate" transform="translate(287 149)"/>
+      <use class="extra-gate" href="#gate" transform="translate(455 149) scale(.92)"/>
+    </g>
+    <g data-site="glycogen">
+      <use href="#reservoir" transform="translate(547 278)"/>
+    </g>
+    <g data-site="mitochondria">
+      <use href="#mito-body" transform="translate(177 340) rotate(-10)"/>
+      <use href="#mito-body" transform="translate(657 393) rotate(-18) scale(.45)" opacity=".52"/>
+    </g>
+    <g data-site="fibrils">
+      <use href="#fibre" y="429"/><use href="#fibre" y="471"/>
+    </g>
+  </g>
+  <!-- Arrows indicate routes through several reactions, never stoichiometry. -->
+  <g id="traffic" stroke-width="3" stroke="#ffc16a">
+    <g class="stream" data-flow="uptake">
+      <path d="M287 81V227" marker-end="url(#gold-arrow)"/>
+    </g>
+    <use href="#sugar" transform="translate(287 247) scale(1.45)"/>
+    <g class="stream" data-flow="build">
+      <path d="M308 242C353 221 407 222 458 251" marker-end="url(#gold-arrow)"/>
+    </g>
+    <g class="stream" data-flow="release">
+      <path d="M454 286C399 280 363 273 308 253" marker-end="url(#gold-arrow)"/>
+    </g>
+    <g class="stream" data-flow="glycolysis">
+      <path d="M269 253Q222 266 204 296" marker-end="url(#gold-arrow)"/>
+    </g>
+    <g class="stream" data-flow="work" stroke="#8affe3">
+      <path d="M293 340C366 327 419 363 422 417" marker-end="url(#mint-arrow)"/>
+      <g transform="translate(372 351)" fill="#164a4c" stroke-width="1.6">
+        <circle r="23"/><text y="6" text-anchor="middle" fill="#b7ffea" stroke="none" font-family="sans-serif" font-size="18" font-weight="bold">ATP</text>
+      </g>
+    </g>
+  </g>
+</svg>

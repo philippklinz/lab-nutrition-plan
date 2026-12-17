@@ -1,22 +1,25 @@
 // Editorial helper. The checked-in HTML needs no build or runtime data fetch.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { digestionFields } from './digestion.mjs';
+import { metabolismFields } from './metabolism.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
 const shell = read('templates/page.html');
-const templates = {
-  overview: read('templates/overview.html'),
-  digestion: read('templates/digestion.html')
-};
+const labs = { digestion: digestionFields, metabolism: metabolismFields };
+const pages = ['overview', ...Object.keys(labs)];
 const symbols = read('assets/topics.svg');
 const illustrations = [...symbols.matchAll(/<symbol id="([a-z]+)"[^>]*>([\s\S]*?)<\/symbol>/g)];
 const editions = [
-  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html' },
-  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html' }
+  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html' },
+  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html' }
 ];
 
 function escape(value) {
+  if (Array.isArray(value)) return value.map(escape);
+  if (typeof value === 'object') {
+    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, escape(item)]));
+  }
   return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 }
 
@@ -25,34 +28,26 @@ function render(edition, page) {
   if (copy.lang !== edition.lang || topics.length !== illustrations.length || topics.length !== 13) {
     throw new Error(`Check language, topic count and artwork for ${edition.lang}`);
   }
-  const lab = page === 'digestion';
-  const extra = lab ? JSON.parse(read(`locales/digestion.${edition.lang}.json`)) : {};
-  const { organs, ...strings } = { ...copy, ...extra };
-  const fields = Object.fromEntries(Object.entries(strings).map(([key, value]) => [key, escape(value)]));
+  const lab = Object.hasOwn(labs, page);
+  const extra = lab ? JSON.parse(read(`locales/${page}.${edition.lang}.json`)) : {};
+  const fields = escape({ ...copy, ...extra });
   fields.description = lab ? fields.intro : fields.note + ' ' + fields.toolsNote;
-  fields.home = lab ? edition.overview + '#digestion' : '#top';
+  fields.home = lab ? edition.overview + '#' + page : '#top';
   fields.dePage = editions[0][page];
   fields.enPage = editions[1][page];
-  fields.extras = lab ? '\n  <link rel="stylesheet" href="digestion.css">\n  <script defer src="digestion.js"></script>' : '';
+  fields.extras = lab ? `
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="${page}.css">
+  <script defer src="${page}.js"></script>` : '';
   fields.currentLanguage = edition.label;
   fields.languages = editions.map(item => {
     const current = item === edition ? ' aria-current="page"' : '';
     return `<a href="${item[page]}" lang="${item.lang}" hreflang="${item.lang}"${current}>${item.label}</a>`;
   }).join('\n          ');
 
-  if (lab) {
-    for (const organ of Object.values(organs)) {
-      for (const [key, value] of Object.entries(organ)) {
-        organ[key] = Array.isArray(value) ? value.map(escape) : escape(value);
-      }
-    }
-    Object.assign(fields, digestionFields({ ...fields, organs }));
-  } else {
-    Object.assign(fields, overviewFields(edition, fields, topics));
-  }
-
-  return shell.replace('{{content}}', templates[page]).replace(/{{(\w+)}}/g, (_, key) => {
-    if (!Object.hasOwn(fields, key)) throw new Error(`Missing translation for ${key}`);
+  Object.assign(fields, lab ? labs[page](fields) : overviewFields(edition, fields, topics));
+  return shell.replace('{{content}}', read(`templates/${page}.html`)).replace(/{{(\w+)}}/g, (_, key) => {
+    if (typeof fields[key] !== 'string') throw new Error(`Missing translation for ${key}`);
     return fields[key];
   });
 }
@@ -61,9 +56,9 @@ function overviewFields(edition, fields, topics) {
   const entries = topics.map(([title, question], index) => {
     const [, id, artwork] = illustrations[index];
     const number = String(index + 1).padStart(2, '0');
-    const lab = id === 'digestion';
+    const lab = Object.hasOwn(labs, id);
     const link = lab
-      ? `<a class="open-lab" data-local href="${edition.digestion}">${fields.openLab}</a>`
+      ? `<a class="open-lab" data-local href="${edition[id]}">${fields.openLab}</a>`
       : '';
     return `<article class="topic" id="${id}">
             <div class="meta">Lab ${number}<span>${lab ? fields.available : fields.status}</span></div>
@@ -84,7 +79,7 @@ function overviewFields(edition, fields, topics) {
 }
 
 for (const edition of editions) {
-  for (const page of Object.keys(templates)) {
+  for (const page of pages) {
     const html = render(edition, page);
     const file = edition[page];
     if (process.argv.includes('--check')) {
