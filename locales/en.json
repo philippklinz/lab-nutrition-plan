@@ -1,0 +1,90 @@
+{
+  "lang": "en",
+  "name": "Nutrition",
+  "title": "Nutrition – Lab overview",
+  "skip": "Skip to content",
+  "language": "Choose language",
+  "theme": "Dark mode",
+  "eyebrow": "Biology / Human nutrition",
+  "headline": "How does",
+  "beforeAccent": "",
+  "accent": "metabolism",
+  "afterAccent": " work?",
+  "lead": "How does human nutrition work?",
+  "intro": "From the first bite to a single cell. Explore how the body processes food, releases energy and builds the substances it needs. Discover what makes up the foods we eat and the principles of a balanced diet.",
+  "primary": "Browse topics",
+  "secondary": "Compare and plan",
+  "figure": "Fig. 01 / Apple",
+  "view": "Longitudinal section",
+  "skin": "Skin",
+  "flesh": "Flesh",
+  "core": "Core",
+  "caption": "Schematic longitudinal section of an apple showing the skin, flesh and core.",
+  "partOne": "01 / Foundations",
+  "science": "Understanding nutrition",
+  "note": "Eleven planned labs explore how the body processes food and which nutrients it needs.",
+  "display": "Topic layout",
+  "grid": "Grid",
+  "list": "List",
+  "status": "Planned",
+  "partTwo": "02 / Application",
+  "tools": "From food to a meal plan",
+  "toolsNote": "Two further labs will relate the nutrients in individual foods to nutritional needs over several days.",
+  "source": "Source",
+  "top": "Back to top",
+  "footer": "Nutrition / Lab overview",
+  "topics": [
+    [
+      "Digestion",
+      "How do teeth, stomach acid and enzymes break down a bite of bread? Where does the body absorb the building blocks?"
+    ],
+    [
+      "Metabolism",
+      "What does a muscle cell do with glucose? When does it use the sugar straight away and when does it store it?"
+    ],
+    [
+      "Energy balance",
+      "Why does the body use energy even during sleep? How do movement and daily activities affect energy needs?"
+    ],
+    [
+      "Carbohydrates",
+      "What connects the sugar in an apple with the starch in a potato? How do their molecules differ?"
+    ],
+    [
+      "Fats",
+      "What makes a fatty acid unsaturated? How does molecular structure help explain why a fat is solid or liquid?"
+    ],
+    [
+      "Proteins",
+      "How does a chain of amino acids become a protein? How does its three-dimensional shape affect its function?"
+    ],
+    [
+      "Vitamins",
+      "Why can the body store some vitamins longer than others? What difference does it make whether they dissolve in water or fat?"
+    ],
+    [
+      "Minerals and trace elements",
+      "How does iron help transport oxygen? What do bones and muscles need calcium for?"
+    ],
+    [
+      "Fibre and the gut microbiome",
+      "What happens to the fibre in an apple when it reaches the large intestine? What do bacteria make from it?"
+    ],
+    [
+      "Water and electrolytes",
+      "What does the body lose through sweat? How do the kidneys regulate the balance of water and salts?"
+    ],
+    [
+      "Nutrient requirements",
+      "How are reference values for daily intake established? What can they tell us about the needs of one person?"
+    ],
+    [
+      "Food explorer",
+      "Which pulses provide the most protein? How do the rankings change when we compare them per 100 grams, per serving or per 100 kilocalories?"
+    ],
+    [
+      "Meal planning",
+      "How can different dishes meet energy and nutrient needs over several days? What ingredients and quantities go on the shopping list for that period?"
+    ]
+  ]
+}

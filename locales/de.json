@@ -1,0 +1,90 @@
+{
+  "lang": "de",
+  "name": "Ernährung",
+  "title": "Ernährung – Laborübersicht",
+  "skip": "Zum Inhalt",
+  "language": "Sprache wählen",
+  "theme": "Dunkle Darstellung",
+  "eyebrow": "Biologie / Menschliche Ernährung",
+  "headline": "Wie funktioniert",
+  "beforeAccent": "der ",
+  "accent": "Metabolismus?",
+  "afterAccent": "",
+  "lead": "Wie funktioniert menschliche Ernährung?",
+  "intro": "Vom ersten Bissen bis zur einzelnen Zelle. Untersuche, wie unser Körper Nahrung verarbeitet, Energie gewinnt und körpereigene Substanzen aufbaut. Entdecke die Zusammensetzung unserer Lebensmittel und die Grundlagen einer ausgewogenen Ernährung.",
+  "primary": "Lernthemen ansehen",
+  "secondary": "Vergleich und Planung",
+  "figure": "Abb. 01 / Apfel",
+  "view": "Längsschnitt",
+  "skin": "Schale",
+  "flesh": "Fruchtfleisch",
+  "core": "Kerngehäuse",
+  "caption": "Schematischer Längsschnitt durch einen Apfel mit Schale, Fruchtfleisch und Kerngehäuse.",
+  "partOne": "01 / Grundlagen",
+  "science": "Ernährung verstehen",
+  "note": "Elf geplante Unterlabore untersuchen, wie der Körper Nahrung verarbeitet und welche Nährstoffe er braucht.",
+  "display": "Darstellung der Lernthemen",
+  "grid": "Raster",
+  "list": "Liste",
+  "status": "In Planung",
+  "partTwo": "02 / Anwendung",
+  "tools": "Vom Lebensmittel zum Plan",
+  "toolsNote": "Zwei weitere Unterlabore verbinden die Nährwerte einzelner Lebensmittel mit dem Bedarf über mehrere Tage.",
+  "source": "Quellcode",
+  "top": "Nach oben",
+  "footer": "Ernährung / Laborübersicht",
+  "topics": [
+    [
+      "Verdauung",
+      "Wie zerlegen Zähne, Magensäure und Enzyme einen Bissen Brot? Wo nimmt der Körper die einzelnen Bausteine auf?"
+    ],
+    [
+      "Stoffwechsel",
+      "Was macht eine Muskelzelle mit Glukose? Wann nutzt sie den Zucker direkt und wann legt sie einen Vorrat an?"
+    ],
+    [
+      "Energiehaushalt",
+      "Warum verbraucht der Körper auch im Schlaf Energie? Wie verändern Bewegung und Alltag den Energiebedarf?"
+    ],
+    [
+      "Kohlenhydrate",
+      "Was verbindet den Zucker im Apfel mit der Stärke in einer Kartoffel? Wie unterscheiden sich ihre Moleküle?"
+    ],
+    [
+      "Fette",
+      "Was bedeutet „ungesättigt“ bei einer Fettsäure? Wie hängt der Aufbau der Moleküle damit zusammen, ob ein Fett fest oder flüssig ist?"
+    ],
+    [
+      "Proteine",
+      "Wie entsteht aus einer Kette von Aminosäuren ein Protein? Was hat seine räumliche Form mit seiner Aufgabe zu tun?"
+    ],
+    [
+      "Vitamine",
+      "Warum kann der Körper manche Vitamine länger speichern als andere? Welche Rolle spielt ihre Löslichkeit in Wasser oder Fett?"
+    ],
+    [
+      "Mineralstoffe und Spurenelemente",
+      "Was hat Eisen mit dem Sauerstofftransport zu tun? Wofür brauchen Muskeln und Knochen Calcium?"
+    ],
+    [
+      "Ballaststoffe und Darmmikrobiom",
+      "Was geschieht mit den Fasern eines Apfels im Dickdarm? Welche Stoffe bilden die Bakterien dort?"
+    ],
+    [
+      "Wasser und Elektrolyte",
+      "Was verliert der Körper beim Schwitzen? Wie regeln die Nieren den Wasser- und Salzhaushalt?"
+    ],
+    [
+      "Nährstoffbedarf",
+      "Wie entstehen Referenzwerte für die tägliche Zufuhr? Was sagen sie über den Bedarf eines einzelnen Menschen aus?"
+    ],
+    [
+      "Lebensmittel-Explorer",
+      "Welche Hülsenfrüchte liefern am meisten Eiweiß? Wie ändert sich die Rangfolge, wenn wir pro 100 Gramm, pro Portion oder pro 100 Kilokalorien vergleichen?"
+    ],
+    [
+      "Nahrungsplanung",
+      "Wie decken verschiedene Gerichte über mehrere Tage den Energie- und Nährstoffbedarf? Welche Zutaten und Mengen gehören für diesen Zeitraum auf die Einkaufsliste?"
+    ]
+  ]
+}
