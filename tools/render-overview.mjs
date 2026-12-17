@@ -2,18 +2,19 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { digestionFields } from './digestion.mjs';
 import { metabolismFields } from './metabolism.mjs';
+import { carbohydrateFields } from './carbohydrates.mjs';
 import { energyFields } from './energy.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
 const shell = read('templates/page.html');
-const labs = { digestion: digestionFields, metabolism: metabolismFields, energy: energyFields };
+const labs = { digestion: digestionFields, metabolism: metabolismFields, energy: energyFields, carbohydrates: carbohydrateFields };
 const pages = ['overview', ...Object.keys(labs)];
 const symbols = read('assets/topics.svg');
 const illustrations = [...symbols.matchAll(/<symbol id="([a-z]+)"[^>]*>([\s\S]*?)<\/symbol>/g)];
 const editions = [
-  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html' },
-  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html' }
+  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html' },
+  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html' }
 ];
 
 function escape(value) {
@@ -40,7 +41,7 @@ function render(edition, page) {
   fields.enPage = editions[1][page];
   fields.extras = lab ? `
   <link rel="stylesheet" href="lab.css">
-  <link rel="stylesheet" href="${page}.css">${page === 'energy' ? '\n  <script defer src="energy-model.js"></script>' : ''}
+  <link rel="stylesheet" href="${page}.css">${['energy', 'carbohydrates'].includes(page) ? `\n  <script defer src="${page}-model.js"></script>` : ''}
   <script defer src="${page}.js"></script>` : '';
   if (page === 'metabolism') fields.extras += `
   <link rel="stylesheet" href="metabolism-chapters.css">

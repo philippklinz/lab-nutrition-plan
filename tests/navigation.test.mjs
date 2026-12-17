@@ -4,10 +4,10 @@ import { readFileSync } from 'node:fs';
 
 const read = file => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const pages = [
-  ['index.html', '01_verdauung.html', '02_stoffwechsel.html', '03_energiehaushalt.html'],
-  ['en.html', '01_digestion.html', '02_metabolism.html', '03_energy.html']
+  ['index.html', '01_verdauung.html', '02_stoffwechsel.html', '03_energiehaushalt.html', '04_kohlenhydrate.html'],
+  ['en.html', '01_digestion.html', '02_metabolism.html', '03_energy.html', '04_carbohydrates.html']
 ];
-const topics = ['', 'digestion', 'metabolism', 'energy'];
+const topics = ['', 'digestion', 'metabolism', 'energy', 'carbohydrates'];
 
 for (const edition of pages) {
   for (const [lab, file] of edition.entries()) {
