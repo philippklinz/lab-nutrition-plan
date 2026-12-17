@@ -1,28 +1,11 @@
 /* Digestion atlas. Keep the two drawings on the same dark ground in both themes. */
-.lab-intro { padding-block: 1.25rem 1.6rem; }
-.lab-nav, .map-bar, .legend, .step-controls {
+.map-bar, .legend {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: .75rem;
 }
-.lab-nav .label { margin: 0; }
-.lab-nav a {
-  display: inline-flex;
-  min-height: var(--mo-control-height);
-  align-items: center;
-  font-size: .9375rem;
-  font-weight: 700;
-}
-.lab-intro h1 {
-  margin: .25rem 0 .75rem;
-  font-size: clamp(2.15rem, 3.8vw, 3.65rem);
-  line-height: 1.1;
-  letter-spacing: -.045em;
-  text-wrap: balance;
-}
-.lab-intro > p { margin: 0; color: var(--mo-muted); max-width: none; font-size: 1.0625rem; }
 .explorer {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
@@ -145,27 +128,6 @@
 .explanation p { margin: 0; line-height: 1.55; }
 .explanation h3 { margin: 1.05rem 0 .4rem; font-size: 1.125rem; line-height: 1.32; }
 .explanation h3 + p { color: var(--mo-muted); }
-.step-controls { border-top: 1px solid var(--mo-border); padding-top: 1rem; margin-top: auto; }
-.step-controls a { white-space: normal; text-align: center; }
-.step-controls .mo-btn-primary { margin-left: auto; }
-[data-theme="dark"] .portrait {
-  --mo-button-bg: var(--mo-accent);
-  --mo-button-hover: var(--mo-accent-active);
-  --mo-on-accent: var(--mo-bg);
-  --mo-on-accent-hover: var(--mo-bg);
-}
-.notes {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: start;
-  gap: 1.5rem;
-  margin-block: 1.5rem 3rem;
-}
-.notes details { border-block: 1px solid var(--mo-border-strong); }
-.notes summary { padding-block: 1rem; font-weight: 700; cursor: pointer; }
-.notes summary::marker { color: var(--mo-accent); }
-.notes p, .notes ul { margin-bottom: 1.25rem; }
-.notes li + li { margin-top: .75rem; }
 .explorer:not(.interactive) .portrait { height: auto; border-top: 1px solid var(--mo-border); }
 .explorer:not(.interactive) .atlas { align-self: start; }
 
@@ -178,14 +140,10 @@
   .inset { align-self: start; margin-bottom: 1rem; }
 }
 @media (max-width: 52rem) {
-  .notes { grid-template-columns: 1fr; gap: 0; }
-  .notes details + details { border-top: 0; }
   .portrait { display: flex; }
   .inset { align-self: stretch; }
 }
 @media (max-width: 38rem) {
-  .lab-intro { padding: .875rem 0 1.25rem; }
-  .lab-intro > p { font-size: 1rem; }
   .map-bar { padding: .6rem .875rem; gap: .5rem; }
   .toggle-labels { display: none; }
   .picker { display: block; width: 100%; }
@@ -207,8 +165,6 @@
   .anatomy { grid-column: 1 / -1; }
   .map-frame .pin { position: static; transform: none; max-width: none; text-align: left; }
   .portrait { --inset: 1rem; }
-  .step-controls { gap: .5rem; }
-  .step-controls .mo-btn { flex: 1 1 auto; padding-inline: .5rem; }
 }
 @media (forced-colors: active) {
   .pin.selected, .toggle-labels[aria-pressed="true"] { outline: 2px solid Highlight; }

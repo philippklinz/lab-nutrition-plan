@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 174" fill="none" stroke="#ffd088" stroke-width="2.5" stroke-linecap="round">
+  <!-- Haworth projection of alpha-D-glucopyranose. Carbon-bound H omitted. -->
+  <path d="M259 82L228 51M207 46H141L101 82L141 119H219L259 82"/>
+  <path d="M141 119H219" stroke-width="7"/>
+  <path d="M101 82L141 120M219 120L259 82" stroke-width="4"/>
+  <path d="M259 82V113M219 119V146M141 119V83M101 82V113M141 46V23"/>
+  <g fill="#eafff8" stroke="none" font-family="sans-serif" font-size="16" text-anchor="middle">
+    <text x="219" y="52">O</text>
+    <text x="259" y="132">OH</text>
+    <text x="219" y="164">OH</text>
+    <text x="141" y="77">OH</text>
+    <text x="101" y="132">OH</text>
+    <text x="141" y="18">CH₂OH</text>
+  </g>
+  <g fill="#8ce5dc" stroke="none" font-size="13" font-family="monospace">
+    <text x="268" y="84">1</text><text x="229" y="132">2</text>
+    <text x="125" y="132">3</text><text x="86" y="84">4</text>
+    <text x="126" y="43">5</text><text x="103" y="18">6</text>
+  </g>
+</svg>

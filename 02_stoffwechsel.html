@@ -1,0 +1,668 @@
+<!doctype html>
+<!-- Generated from templates/ and locales/. Edit the sources, then run node tools/render-overview.mjs. -->
+<html lang="de" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aus der Stärke im Brot ist Glukose entstanden. Verfolge, wie eine Muskelfaser diesen Zucker aufnimmt, nutzt oder speichert.">
+  <meta name="theme-color" content="#0b1d23">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Stoffwechsel – Labor 02 – Ernährung</title>
+  <link rel="alternate" hreflang="de" href="02_stoffwechsel.html">
+  <link rel="alternate" hreflang="en" href="02_metabolism.html">
+  <link rel="icon" type="image/svg+xml" href="assets/nutrition-mark.svg">
+  <script src="overview.js"></script>
+  <link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="metabolism.css">
+  <script defer src="metabolism.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="masthead" data-theme="dark">
+    <div class="wrap toolbar">
+      <a class="brand" href="index.html#metabolism" data-local>
+        <img src="assets/nutrition-mark.svg" width="44" height="44" alt="">
+        <strong>Ernährung</strong>
+      </a>
+      <details class="language">
+        <summary class="mo-btn"><span class="mo-sr-only">Sprache wählen</span>Deutsch</summary>
+        <nav aria-label="Sprache wählen">
+          <a href="02_stoffwechsel.html" lang="de" hreflang="de" aria-current="page">Deutsch</a>
+          <a href="02_metabolism.html" lang="en" hreflang="en">English</a>
+        </nav>
+      </details>
+      <button class="mo-btn theme" type="button" aria-label="Dunkle Darstellung" title="Dunkle Darstellung" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="metabolism" tabindex="-1">
+    <div class="wrap">
+      <div class="lab-intro">
+        <div class="lab-nav">
+          <p class="label">Labor 02 / Stoffwechsel</p>
+          <a data-local href="index.html#metabolism">Zur Übersicht</a>
+        </div>
+        <h1>Was macht eine Muskelzelle mit <em>Glukose?</em></h1>
+        <p>Aus der Stärke im Brot ist Glukose entstanden. Verfolge, wie eine Muskelfaser diesen Zucker aufnimmt, nutzt oder speichert.</p>
+      </div>
+      <nav class="modes" aria-label="Laborbereiche">
+        <a data-mode="cell" href="#capillary">Zellaufbau</a>
+        <a data-mode="pathways" href="#uptake">Stoffwechselwege</a>
+        <a data-mode="experiment" href="#experiment">Experiment</a>
+      </nav>
+      <noscript><p>Alle Erklärungen und ein Beispiel folgen unter der Zeichnung. Für die veränderbaren Regler brauchst du JavaScript.</p></noscript>
+      <div class="workbench" data-mode="cell">
+        <section class="scene" data-theme="dark" aria-labelledby="section-title">
+          <div class="scene-bar">
+            <h2 id="section-title">Skelettmuskelzelle</h2>
+            <button type="button" class="mo-btn motion" data-play="Abspielen" data-pause="Pause" hidden>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path class="stop-bars" d="M3 2h3v12H3zM10 2h3v12h-3z"/><path class="triangle" d="M3 1L15 8L3 15Z"/>
+              </svg>
+              <span>Pause</span>
+            </button>
+          </div>
+          <div class="field">
+            <div class="diagram">
+              <svg class="section-art" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Longitudinal section. Coordinates are also used by the detail windows. -->
+  <defs>
+    <linearGradient id="lumen" x2="0" y2="1">
+      <stop stop-color="#25678a"/><stop offset=".2" stop-color="#183d59"/>
+      <stop offset=".7" stop-color="#16354f"/><stop offset="1" stop-color="#357295"/>
+    </linearGradient>
+    <linearGradient id="sarcoplasm" x2="0" y2="1">
+      <stop stop-color="#2b777c" stop-opacity=".42"/><stop offset=".5" stop-color="#18464f" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#347076" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="carrier" x2=".85" y2=".6">
+      <stop stop-color="#eee3ff"/><stop offset=".32" stop-color="#c1abff"/>
+      <stop offset=".72" stop-color="#835eae"/><stop offset="1" stop-color="#412f64"/>
+    </linearGradient>
+    <radialGradient id="gold" cx=".35" cy=".27" r=".8">
+      <stop stop-color="#ffedb9"/><stop offset=".45" stop-color="#ffbe56"/><stop offset="1" stop-color="#b35b23"/>
+    </radialGradient>
+    <linearGradient id="matrix" x2=".2" y2="1">
+      <stop stop-color="#b7fbde"/><stop offset=".2" stop-color="#54ccbd"/>
+      <stop offset=".68" stop-color="#1b8c90"/><stop offset="1" stop-color="#105057"/>
+    </linearGradient>
+    <linearGradient id="bundle" x2="0" y2="1">
+      <stop stop-color="#305c6b"/><stop offset=".25" stop-color="#87bdc6"/>
+      <stop offset=".6" stop-color="#418398"/><stop offset="1" stop-color="#183847"/>
+    </linearGradient>
+    <pattern id="bilayer" patternUnits="userSpaceOnUse" width="13" height="38" y="130">
+      <path d="M4 5L4 10L2 15L5 18M9 5L8 10L10 15L9 18M4 33L3 28L6 24L4 20M9 33L9 25L10 21" stroke="#61aaa7" stroke-width="1.7"/>
+      <g fill="url(#matrix)" stroke="#82e2d4" stroke-width=".8">
+        <circle cx="6" cy="5.5" r="4.7"/><circle cx="6" cy="32.5" r="4.7"/>
+      </g>
+    </pattern>
+    <pattern id="striations" width="118" height="38" patternUnits="userSpaceOnUse">
+      <path fill="#142e3b" opacity=".58" d="M22 0H96V38H22Z"/>
+      <path d="M2 0V38M55 0V38M63 0V38" stroke="#102535" stroke-width="3"/>
+      <path d="M5 0V38M59 0V38M23 0V38M94 0V38" stroke="#a4d5d9" stroke-width="1.6"/>
+      <path d="M0 5H118M0 11H118M0 17H118M0 23H118M0 29H118M0 35H118" stroke="#cdf7fa" opacity=".6" stroke-width="1"/>
+    </pattern>
+    <pattern id="granules" width="97" height="81" patternUnits="userSpaceOnUse" fill="#b9ece2">
+      <circle cx="14" cy="29" r="1.3"/><circle cx="69" cy="64" r="1.7"/>
+      <circle cx="45" cy="17" r=".9"/><circle cx="85" cy="8" r="1"/>
+      <path d="M23 61l7 -3l3 4" stroke="#60989c" stroke-width="1.5" fill="none"/>
+    </pattern>
+    <path id="sugar" d="M-9 0L-4.5 -8H4.5L9 0L4.5 8H-4.5Z" fill="url(#gold)" stroke="#ffdf91" stroke-width="1.5"/>
+    <g id="gate">
+      <path d="M-16 -23C-34 -21 -16 -4 -21 11C-27 30 -9 36 -7 18Q-2 2 -7 -12Q-8 -25 -16 -23Z" fill="url(#carrier)" stroke="#ddc9ff" stroke-width="1.5"/>
+      <path d="M13 -27C30 -31 26 -9 21 3C18 13 29 24 16 28C5 32 7 11 5 -1Q3 -20 13 -27Z" fill="url(#carrier)" stroke="#dfcaff" stroke-width="1.5"/>
+      <path d="M-17 -17Q-10 -2 -15 20M15 -22Q9 -5 16 19" stroke="#f8eaff" stroke-width="2" opacity=".65"/>
+    </g>
+    <g id="chain">
+      <path d="M0 0L18 -2L34 -10L52 -9M18 -2L27 12L43 17" stroke="#eaa457" stroke-width="4"/>
+      <g fill="url(#gold)" stroke="#ffdc8d">
+        <circle r="6"/><circle cx="18" cy="-2" r="6"/><circle cx="34" cy="-10" r="6"/>
+        <circle cx="52" cy="-9" r="6"/><circle cx="27" cy="12" r="6"/><circle cx="43" cy="17" r="6"/>
+      </g>
+    </g>
+    <g id="reservoir">
+      <path d="M0 0L16 -17L38 -26M16 -17L2 -31M0 0L-26 -21M0 0L-24 13L-45 26M0 0L14 17L29 37M14 17L40 10" stroke="#f4b956" stroke-width="5"/>
+      <use href="#chain" transform="translate(-18 -12) rotate(195)"/>
+      <use href="#chain" transform="translate(7 -5) rotate(-32)"/>
+      <use href="#chain" transform="translate(-13 9) rotate(142)"/>
+      <use href="#chain" transform="translate(13 15) rotate(25)"/>
+      <circle r="10" fill="url(#gold)" stroke="#ffe3a2"/>
+      <g class="outer-chain">
+        <use href="#chain" transform="translate(-19 -20) rotate(-112) scale(.8)"/>
+        <use href="#chain" transform="translate(2 -31) rotate(-70) scale(.7)"/>
+        <use href="#chain" transform="translate(40 10) rotate(-11) scale(.72)"/>
+        <use href="#chain" transform="translate(15 21) rotate(75) scale(.78)"/>
+        <use href="#chain" transform="translate(-24 13) rotate(99) scale(.75)"/>
+        <use href="#chain" transform="translate(-56 0) rotate(153) scale(.59)"/>
+      </g>
+    </g>
+    <g id="mito-body">
+      <path d="M-117 6C-118 -29 -82 -48 -42 -44C-11 -41 -4 -24 39 -33C75 -41 115 -30 116 5C117 43 79 53 42 46C-2 37 -16 24 -57 39C-87 50 -116 36 -117 6Z" fill="url(#matrix)" stroke="#baf8df" stroke-width="2.3"/>
+      <path d="M-109 5C-109 -23 -80 -39 -43 -35C-8 -31 2 -16 38 -25C75 -34 107 -24 107 6C105 38 76 43 43 37C1 29 -15 14 -58 31C-86 41 -108 29 -109 5Z" fill="#0b525c" stroke="#d4fff0" stroke-width="2"/>
+      <path d="M-94 -21C-81 -15 -97 7 -85 13S-72 -15 -66 -33M-62 31C-60 9 -67 -17 -53 -17C-41 -17 -49 5 -39 24M-33 -33C-36 -14 -38 4 -26 6C-16 7 -17 -9 -12 -27M-10 21C-7 11 -10 -12 1 -11C11 -10 3 12 13 26M26 -22C22 -4 15 11 27 12S39 -10 47 -26M41 36C51 19 43 -5 56 -6S62 23 71 40M75 -26C72 -6 71 15 83 16S88 1 101 -10" stroke="#66d5bf" stroke-width="7"/>
+      <path d="M-103 10L-99 14M-72 18L-70 18M-43 -27L-42 -24M14 -10L12 -7M54 20L55 22M94 13L92 17" stroke="#c3ffe4" stroke-width="3" opacity=".8"/>
+    </g>
+    <g id="fibre">
+      <rect width="720" height="35" fill="url(#bundle)" stroke="#7ab5bd"/>
+      <rect width="720" height="35" fill="url(#striations)" opacity=".8"/>
+    </g>
+    <marker id="gold-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#ffc16a"/>
+    </marker>
+    <marker id="mint-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#8affe3"/>
+    </marker>
+  </defs>
+
+  <g id="muscle-section">
+    <g data-site="capillary">
+      <path d="M0 38H720V101H0Z" fill="url(#lumen)" stroke="#7bb6d7" stroke-width="2"/>
+      <path d="M0 43H720M0 96H720" stroke="#8accec" opacity=".65"/>
+      <path d="M48 61L63 70L48 79M61 61L76 70L61 79M391 61L406 70L391 79M404 61L419 70L404 79M654 61L669 70L654 79M667 61L682 70L667 79" stroke="#99c7e9" stroke-width="3"/>
+      <use href="#sugar" x="287" y="66"/>
+      <g class="medium-supply">
+        <use href="#sugar" x="125" y="60"/><use href="#sugar" x="479" y="77"/>
+      </g>
+      <g class="high-supply">
+        <use href="#sugar" x="215" y="79"/><use href="#sugar" x="595" y="57"/>
+      </g>
+    </g>
+    <g data-site="cytosol">
+      <path d="M0 149H720V510H0Z" fill="url(#sarcoplasm)"/>
+      <path d="M0 169H720V510H0Z" fill="url(#granules)" opacity=".3"/>
+    </g>
+    <g data-site="membrane">
+      <path d="M0 130H720V168H0Z" fill="#14373e"/>
+      <path d="M0 130H720V168H0Z" fill="url(#bilayer)"/>
+    </g>
+    <g data-site="glut4">
+      <use href="#gate" transform="translate(287 149)"/>
+      <use class="extra-gate" href="#gate" transform="translate(455 149) scale(.92)"/>
+    </g>
+    <g data-site="glycogen">
+      <use href="#reservoir" transform="translate(547 278)"/>
+    </g>
+    <g data-site="mitochondria">
+      <use href="#mito-body" transform="translate(177 340) rotate(-10)"/>
+      <use href="#mito-body" transform="translate(657 393) rotate(-18) scale(.45)" opacity=".52"/>
+    </g>
+    <g data-site="fibrils">
+      <use href="#fibre" y="429"/><use href="#fibre" y="471"/>
+    </g>
+  </g>
+  <!-- Arrows indicate routes through several reactions, never stoichiometry. -->
+  <g id="traffic" stroke-width="3" stroke="#ffc16a">
+    <g class="stream" data-flow="uptake">
+      <path d="M287 81V227" marker-end="url(#gold-arrow)"/>
+    </g>
+    <use href="#sugar" transform="translate(287 247) scale(1.45)"/>
+    <g class="stream" data-flow="build">
+      <path d="M308 242C353 221 407 222 458 251" marker-end="url(#gold-arrow)"/>
+    </g>
+    <g class="stream" data-flow="release">
+      <path d="M454 286C399 280 363 273 308 253" marker-end="url(#gold-arrow)"/>
+    </g>
+    <g class="stream" data-flow="glycolysis">
+      <path d="M269 253Q222 266 204 296" marker-end="url(#gold-arrow)"/>
+    </g>
+    <g class="stream" data-flow="work" stroke="#8affe3">
+      <path d="M293 340C366 327 419 363 422 417" marker-end="url(#mint-arrow)"/>
+      <g transform="translate(372 351)" fill="#164a4c" stroke-width="1.6">
+        <circle r="23"/><text y="6" text-anchor="middle" fill="#b7ffea" stroke="none" font-family="sans-serif" font-size="18" font-weight="bold">ATP</text>
+      </g>
+    </g>
+  </g>
+<g data-group="cell" data-station="capillary" class="leader">
+        <path d="M42 28H178L213 63"/>
+        <circle cx="213" cy="63" r="4"/>
+      </g>
+<g data-group="cell" data-station="membrane" class="leader">
+        <path d="M678 115H585L554 146"/>
+        <circle cx="554" cy="146" r="4"/>
+      </g>
+<g data-group="cell" data-station="glut4" class="leader">
+        <path d="M42 190H234L272 152"/>
+        <circle cx="272" cy="152" r="4"/>
+      </g>
+<g data-group="cell" data-station="cytosol" class="leader">
+        <path d="M678 200H396L396 200"/>
+        <circle cx="396" cy="200" r="4"/>
+      </g>
+<g data-group="cell" data-station="glycogen" class="leader">
+        <path d="M678 365H587L545 308"/>
+        <circle cx="545" cy="308" r="4"/>
+      </g>
+<g data-group="cell" data-station="mitochondria" class="leader">
+        <path d="M42 276H115L151 312"/>
+        <circle cx="151" cy="312" r="4"/>
+      </g>
+<g data-group="cell" data-station="fibrils" class="leader">
+        <path d="M678 473H498L475 450"/>
+        <circle cx="475" cy="450" r="4"/>
+      </g>
+<g data-group="pathways" data-station="uptake" class="leader">
+        <path d="M42 113H281L287 107"/>
+        <circle cx="287" cy="107" r="4"/>
+      </g>
+<g data-group="pathways" data-station="glycolysis" class="leader">
+        <path d="M42 234H213L244 265"/>
+        <circle cx="244" cy="265" r="4"/>
+      </g>
+<g data-group="pathways" data-station="respiration" class="leader">
+        <path d="M42 404H139L181 352"/>
+        <circle cx="181" cy="352" r="4"/>
+      </g>
+<g data-group="pathways" data-station="work" class="leader">
+        <path d="M678 446H458L416 391"/>
+        <circle cx="416" cy="391" r="4"/>
+      </g>
+<g data-group="pathways" data-station="build" class="leader">
+        <path d="M678 190H443L401 233"/>
+        <circle cx="401" cy="233" r="4"/>
+      </g>
+<g data-group="pathways" data-station="release" class="leader">
+        <path d="M678 363H445L403 279"/>
+        <circle cx="403" cy="279" r="4"/>
+      </g></svg>
+
+              <a href="#capillary" data-group="cell" data-station="capillary" data-target="capillary" class="tag left" style="top:5.490%" aria-label="Blutkapillare">
+        <span class="tag-name">Blutkapillare</span><span class="tag-number">1</span>
+      </a>
+<a href="#membrane" data-group="cell" data-station="membrane" data-target="membrane" class="tag right" style="top:22.549%" aria-label="Zellmembran">
+        <span class="tag-name">Zellmembran</span><span class="tag-number">2</span>
+      </a>
+<a href="#glut4" data-group="cell" data-station="glut4" data-target="glut4" class="tag left" style="top:37.255%" aria-label="Transporter GLUT4">
+        <span class="tag-name">Transporter GLUT4</span><span class="tag-number">3</span>
+      </a>
+<a href="#cytosol" data-group="cell" data-station="cytosol" data-target="cytosol" class="tag right" style="top:39.216%" aria-label="Zellplasma">
+        <span class="tag-name">Zellplasma</span><span class="tag-number">4</span>
+      </a>
+<a href="#glycogen" data-group="cell" data-station="glycogen" data-target="glycogen" class="tag right" style="top:71.569%" aria-label="Glykogenspeicher">
+        <span class="tag-name">Glykogenspeicher</span><span class="tag-number">5</span>
+      </a>
+<a href="#mitochondria" data-group="cell" data-station="mitochondria" data-target="mitochondria" class="tag left" style="top:54.118%" aria-label="Mitochondrien">
+        <span class="tag-name">Mitochondrien</span><span class="tag-number">6</span>
+      </a>
+<a href="#fibrils" data-group="cell" data-station="fibrils" data-target="fibrils" class="tag right" style="top:92.745%" aria-label="Muskelfibrillen">
+        <span class="tag-name">Muskelfibrillen</span><span class="tag-number">7</span>
+      </a>
+<a href="#uptake" data-group="pathways" data-station="uptake" data-target="glut4" class="tag left" style="top:22.157%" aria-label="Glukoseaufnahme">
+        <span class="tag-name">Glukoseaufnahme</span><span class="tag-number">1</span>
+      </a>
+<a href="#glycolysis" data-group="pathways" data-station="glycolysis" data-target="cytosol" class="tag left" style="top:45.882%" aria-label="Glykolyse">
+        <span class="tag-name">Glykolyse</span><span class="tag-number">2</span>
+      </a>
+<a href="#respiration" data-group="pathways" data-station="respiration" data-target="mitochondria" class="tag left" style="top:79.216%" aria-label="Zellatmung">
+        <span class="tag-name">Zellatmung</span><span class="tag-number">3</span>
+      </a>
+<a href="#work" data-group="pathways" data-station="work" data-target="fibrils" class="tag right" style="top:87.451%" aria-label="ATP und Muskelarbeit">
+        <span class="tag-name">ATP und Muskelarbeit</span><span class="tag-number">4</span>
+      </a>
+<a href="#build" data-group="pathways" data-station="build" data-target="glycogen" class="tag right" style="top:37.255%" aria-label="Glykogenaufbau">
+        <span class="tag-name">Glykogenaufbau</span><span class="tag-number">5</span>
+      </a>
+<a href="#release" data-group="pathways" data-station="release" data-target="glycogen" class="tag right" style="top:71.176%" aria-label="Glykogenabbau">
+        <span class="tag-name">Glykogenabbau</span><span class="tag-number">6</span>
+      </a>
+            </div>
+          </div>
+          <div class="key">
+            <span>Glukose und Folgeprodukte</span><span>ATP für Muskelarbeit</span>
+          </div>
+          <label class="picker" hidden>
+            <span class="mo-sr-only">Station auswählen</span>
+            <select><optgroup label="Zellaufbau"><option value="capillary">1 · Blutkapillare</option><option value="membrane">2 · Zellmembran</option><option value="glut4">3 · Transporter GLUT4</option><option value="cytosol">4 · Zellplasma</option><option value="glycogen">5 · Glykogenspeicher</option><option value="mitochondria">6 · Mitochondrien</option><option value="fibrils">7 · Muskelfibrillen</option></optgroup>
+<optgroup label="Stoffwechselwege"><option value="uptake">1 · Glukoseaufnahme</option><option value="glycolysis">2 · Glykolyse</option><option value="respiration">3 · Zellatmung</option><option value="work">4 · ATP und Muskelarbeit</option><option value="build">5 · Glykogenaufbau</option><option value="release">6 · Glykogenabbau</option></optgroup></select>
+          </label>
+          <div class="response" aria-live="polite" aria-atomic="true" hidden>
+            <div>Glukoseaufnahme<strong data-result="uptake"><span hidden>gering</span><span hidden>mäßig</span><span hidden>erhöht</span><span hidden>stark</span></strong></div>
+<div>ATP-Bedarf<strong data-result="demand"><span hidden>Grundbedarf</span><span hidden>erhöht</span><span hidden>hoch</span></strong></div>
+<div>Glykogen<strong data-result="reserve"><span hidden>Aufbau</span><span hidden>Abbau</span><span hidden>offen</span><span hidden>voll</span><span hidden>leer</span></strong></div>
+          </div>
+          <p class="mo-sr-only">Oben verläuft eine Blutkapillare. Glukose gelangt über Transporter in die Muskelzelle. Dort verzweigt sich ihr Weg zum Glykogenspeicher und zur Energiegewinnung. Die Muskelfibrillen unten nutzen ATP.</p>
+        </section>
+        <div class="reader">
+          <article id="capillary" data-lesson="cell" aria-labelledby="name-capillary">
+    <p class="label">Grundlagen · 1 von 7</p>
+    <h2 tabindex="-1" id="name-capillary">Blutkapillare</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="99 30 242 76" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>Eine Muskelfaser ist eine lange Muskelzelle. Neben ihr verläuft dieses feine Blutgefäß. Das Blut bringt Sauerstoff und Glukose, auch Traubenzucker genannt, bis dicht an die Zelle.</p>
+    <h3>Wie kommt der Zucker aus dem Brot hierher?</h3>
+    <p class="answer">Die Glukose gelangt aus dem Dünndarm zuerst über die Pfortader zur Leber. Ein Teil erreicht über den Körperkreislauf den Muskel und tritt durch die Kapillarwand in die Flüssigkeit zwischen den Zellen über.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Glukose als Molekül</summary>
+    <img src="assets/metabolism/glucose.svg" width="360" height="174" alt="α-D-Glucose · C₆H₁₂O₆">
+    <p>Glukose ist ein Einfachzucker mit sechs Kohlenstoffatomen. In Wasser bildet sie überwiegend Ringe. In der gezeigten α-Form bilden fünf Kohlenstoffatome und ein Sauerstoffatom den Ring. Das sechste Kohlenstoffatom gehört zur Gruppe CH₂OH.</p>
+  </details>
+    <nav class="step-controls" aria-label="Zellaufbau">
+      
+      <a class="mo-btn mo-btn-primary" href="#membrane">Weiter · Zellmembran</a>
+    </nav>
+  </article>
+<article id="membrane" data-lesson="cell" aria-labelledby="name-membrane">
+    <p class="label">Grundlagen · 2 von 7</p>
+    <h2 tabindex="-1" id="name-membrane">Zellmembran</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="481 127 141 44" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>Die Hülle der Muskelfaser trennt das Zellinnere von seiner Umgebung. In diese dünne Schicht sind viele verschiedene Eiweiße eingebaut.</p>
+    <h3>Warum braucht Glukose einen eigenen Transporter?</h3>
+    <p class="answer">Der innere Bereich der Membran ist wasserabweisend. Glukose löst sich gut in Wasser und kommt durch diesen Bereich allein kaum hindurch. Ein Transporteiweiß hilft ihr dabei.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Die doppelte Lipidschicht</summary>
+    
+    <p>Die Membran der Muskelfaser heißt Sarkolemm. Ihre Phospholipide besitzen einen wasserliebenden Kopf und wasserabweisende Schwänze. Die Köpfe zeigen zur wässrigen Umgebung auf beiden Seiten, die Schwänze liegen einander im Inneren gegenüber.</p>
+  </details>
+    <nav class="step-controls" aria-label="Zellaufbau">
+      <a class="mo-btn" href="#capillary">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#glut4">Weiter · Transporter GLUT4</a>
+    </nav>
+  </article>
+<article id="glut4" data-lesson="cell" aria-labelledby="name-glut4">
+    <p class="label">Grundlagen · 3 von 7</p>
+    <h2 tabindex="-1" id="name-glut4">Transporter GLUT4</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="169 112 236 74" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>GLUT4 ist ein Eiweiß, das Glukose von einer Seite der Zellmembran auf die andere befördert. Die Muskelzelle kann die Zahl dieser Transporter an ihrer Oberfläche verändern.</p>
+    <h3>Was haben eine Mahlzeit und Bewegung gemeinsam?</h3>
+    <p class="answer">Nach dem Essen wirkt das Hormon Insulin als Signal. Auch das Zusammenziehen des Muskels gibt ein Signal. Über verschiedene Wege bringen beide mehr GLUT4 an die Oberfläche.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Transport ohne direkten ATP-Verbrauch</summary>
+    
+    <p>GLUT4 bindet Glukose, ändert seine Form und gibt den Zucker auf der anderen Seite frei. Der Nettotransport folgt dem Konzentrationsgefälle. Der einzelne Transportvorgang braucht keinen direkten Einsatz des Energieträgers ATP. Der Einbau der Transporter in die Membran kostet die Zelle dagegen Energie.</p>
+  </details>
+    <nav class="step-controls" aria-label="Zellaufbau">
+      <a class="mo-btn" href="#membrane">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#cytosol">Weiter · Zellplasma</a>
+    </nav>
+  </article>
+<article id="cytosol" data-lesson="cell" aria-labelledby="name-cytosol">
+    <p class="label">Grundlagen · 4 von 7</p>
+    <h2 tabindex="-1" id="name-cytosol">Zellplasma</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="152 133 438 138" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        <use href="#traffic"/>
+      </svg>
+    </div>
+    <p>Zwischen den Strukturen der Muskelfaser liegt eine wässrige Flüssigkeit, das Zytosol. Hier beginnt die Verarbeitung der aufgenommenen Glukose.</p>
+    <h3>Wo verzweigt sich der Weg der Glukose?</h3>
+    <p class="answer">Ein Enzym hängt eine Phosphatgruppe an die Glukose. Enzyme sind Moleküle, die Reaktionen beschleunigen. Das Produkt kann die Zelle weiter abbauen oder in ihren Zuckervorrat einbauen.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Glukose-6-phosphat</summary>
+    
+    <p>Das Enzym Hexokinase überträgt eine Phosphatgruppe von ATP auf das sechste Kohlenstoffatom der Glukose. Das entstandene Glukose-6-phosphat kann die Zelle über GLUT4 nicht wieder verlassen.</p>
+  </details>
+    <nav class="step-controls" aria-label="Zellaufbau">
+      <a class="mo-btn" href="#glut4">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#glycogen">Weiter · Glykogenspeicher</a>
+    </nav>
+  </article>
+<article id="glycogen" data-lesson="cell" aria-labelledby="name-glycogen">
+    <p class="label">Grundlagen · 5 von 7</p>
+    <h2 tabindex="-1" id="name-glycogen">Glykogenspeicher</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="305 201 480 151" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>Glykogen besteht aus vielen verknüpften Glukosebausteinen. Die Muskelfaser lagert es in kleinen, verzweigten Teilchen direkt zwischen ihren Arbeitsstrukturen.</p>
+    <h3>Was nützt ein Vorrat direkt im Muskel?</h3>
+    <p class="answer">Wenn du rasch die Stiegen hinaufgehst, kann der Muskel auf seinen eigenen Vorrat zurückgreifen. Gleichzeitig nimmt er weiter Glukose aus dem Blut auf.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Warum so viele Äste?</summary>
+    
+    <p>In einer Kette verbinden sich Glukosebausteine über ihre Kohlenstoffatome 1 und 4. An Verzweigungen entsteht eine Bindung zwischen 1 und 6. Die vielen freien Kettenenden erlauben mehreren Enzymen, gleichzeitig Bausteine hinzuzufügen oder abzutrennen.</p>
+  </details>
+    <nav class="step-controls" aria-label="Zellaufbau">
+      <a class="mo-btn" href="#cytosol">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#mitochondria">Weiter · Mitochondrien</a>
+    </nav>
+  </article>
+<article id="mitochondria" data-lesson="cell" aria-labelledby="name-mitochondria">
+    <p class="label">Grundlagen · 6 von 7</p>
+    <h2 tabindex="-1" id="name-mitochondria">Mitochondrien</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="-21 278 396 125" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>Diese Zellbestandteile nutzen unter anderem Abbauprodukte der Glukose und Sauerstoff, um ATP zu bilden. ATP ist ein Molekül, das Energie für Vorgänge in der Zelle bereitstellt.</p>
+    <h3>Warum ist die innere Membran gefaltet?</h3>
+    <p class="answer">Die Falten schaffen auf kleinem Raum viel Oberfläche. Dort sitzen die Eiweiße der Atmungskette und die ATP-Synthase, das Enzym, das ATP herstellt.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Zwei Membranen und eine Matrix</summary>
+    
+    <p>Die äußere Membran umgibt das Mitochondrium. Die gefaltete innere Membran trennt den Raum zwischen den Membranen von der Matrix. In dieser innersten Flüssigkeit laufen die meisten Reaktionen des Citratzyklus ab.</p>
+  </details>
+    <nav class="step-controls" aria-label="Zellaufbau">
+      <a class="mo-btn" href="#glycogen">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#fibrils">Weiter · Muskelfibrillen</a>
+    </nav>
+  </article>
+<article id="fibrils" data-lesson="cell" aria-labelledby="name-fibrils">
+    <p class="label">Grundlagen · 7 von 7</p>
+    <h2 tabindex="-1" id="name-fibrils">Muskelfibrillen</h2>
+    <div class="detail-window" data-theme="dark">
+      <svg viewBox="164 422 275 87" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <use href="#muscle-section"/>
+        
+      </svg>
+    </div>
+    <p>Durch die Muskelfaser verlaufen viele parallele Fibrillen. Ihre sich wiederholenden Abschnitte erzeugen die typische Querstreifung des Skelettmuskels.</p>
+    <h3>Was bewegt sich bei einem Schritt?</h3>
+    <p class="answer">Feine Eiweißfäden aus Aktin und Myosin gleiten aneinander vorbei. Dabei können sich die Abschnitte der Fibrille verkürzen. Für jeden neuen Arbeitszyklus braucht Myosin ATP.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Der Arbeitszyklus von Myosin</summary>
+    
+    <p>Ein Abschnitt zwischen zwei Begrenzungslinien heißt Sarkomer. Bindet ATP an den Myosinkopf, löst sich dieser vom Aktin. Die Spaltung von ATP spannt den Kopf vor. Nach erneuter Bindung an Aktin kann der Kopf beim Freisetzen von Phosphat Kraft erzeugen.</p>
+  </details>
+    <nav class="step-controls" aria-label="Zellaufbau">
+      <a class="mo-btn" href="#mitochondria">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#uptake">Stoffwechselwege</a>
+    </nav>
+  </article>
+<article id="uptake" data-lesson="pathways" aria-labelledby="name-uptake">
+    <p class="label">Mechanismen · 1 von 6</p>
+    <h2 tabindex="-1" id="name-uptake">Glukoseaufnahme</h2>
+    <ol class="reaction" data-theme="dark"><li>Glukose außen</li><li>GLUT4</li><li>Glukose innen</li></ol>
+    <p>Stoffwechsel umfasst die chemischen Reaktionen, mit denen eine Zelle Stoffe aufbaut und abbaut. Wir verfolgen die Glukose ab ihrem Eintritt in die Muskelfaser.</p>
+    <h3>Wie lässt sich die Aufnahme erhöhen?</h3>
+    <p class="answer">Insulin und Muskelarbeit können mehr GLUT4 an die Oberfläche bringen. Wie viel Glukose tatsächlich einströmt, hängt auch vom Angebot außerhalb der Zelle ab.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Insulin und Kontraktion</summary>
+    
+    <p>Insulin bindet außen an ein Rezeptoreiweiß. Eine Folge von Signalen bewirkt, dass kleine Bläschen mit GLUT4 mit der Zellmembran verschmelzen. Muskelarbeit kann diesen Transport auch bei schwachem Insulinsignal anregen.</p>
+  </details>
+    <nav class="step-controls" aria-label="Stoffwechselwege">
+      <a class="mo-btn" href="#fibrils">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#glycolysis">Weiter · Glykolyse</a>
+    </nav>
+  </article>
+<article id="glycolysis" data-lesson="pathways" aria-labelledby="name-glycolysis">
+    <p class="label">Mechanismen · 2 von 6</p>
+    <h2 tabindex="-1" id="name-glycolysis">Glykolyse</h2>
+    <ol class="reaction" data-theme="dark"><li>Glukose · 6 C</li><li>2 × Pyruvat · je 3 C</li></ol>
+    <p>Im Zytosol spalten Enzyme eine Glukose in zwei kleinere Moleküle, die Pyruvat heißen. Dabei gewinnt die Zelle bereits etwas ATP.</p>
+    <h3>Wie viel ATP bleibt dabei übrig?</h3>
+    <p class="answer">Für eine freie Glukose setzt die Zelle zuerst zwei ATP ein und bildet später vier. Das ergibt netto zwei ATP. Die Glykolyse braucht selbst keinen Sauerstoff.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Elektronen und Laktat</summary>
+    
+    <p>Beim Abbau nimmt ein Hilfsmolekül namens NAD⁺ Elektronen auf. Pro Glukose entstehen zwei NADH. Wird Pyruvat zu Laktat umgewandelt, entsteht wieder NAD⁺ für die Glykolyse. Das kann auch bei vorhandenem Sauerstoff geschehen.</p>
+  </details>
+    <nav class="step-controls" aria-label="Stoffwechselwege">
+      <a class="mo-btn" href="#uptake">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#respiration">Weiter · Zellatmung</a>
+    </nav>
+  </article>
+<article id="respiration" data-lesson="pathways" aria-labelledby="name-respiration">
+    <p class="label">Mechanismen · 3 von 6</p>
+    <h2 tabindex="-1" id="name-respiration">Zellatmung</h2>
+    <ol class="reaction" data-theme="dark"><li>Pyruvat</li><li>Acetyl-CoA</li><li>Citratzyklus</li></ol>
+    <p>Gelangt Pyruvat ins Mitochondrium, kann die Zelle es weiter abbauen. Mit Sauerstoff gewinnt sie dabei deutlich mehr ATP als in der Glykolyse allein.</p>
+    <h3>Wo wird der Sauerstoff gebraucht?</h3>
+    <p class="answer">Am Ende der Atmungskette nimmt Sauerstoff Elektronen auf. Zusammen mit Wasserstoffionen entsteht Wasser. Die Atmungskette verteilt Wasserstoffionen ungleich auf beide Seiten der inneren Membran. Dieser Unterschied treibt die Bildung von ATP an.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Citratzyklus</summary>
+    
+    <p>Aus Pyruvat mit drei Kohlenstoffatomen entsteht unter Abgabe von CO₂ eine Gruppe mit zwei Kohlenstoffatomen. Gebunden an das Hilfsmolekül Coenzym A heißt sie Acetyl-CoA.</p>
+<p>Die Zweiergruppe verbindet sich mit Oxalacetat (4 C) zu Citrat (6 C). Über mehrere Reaktionen entstehen pro Runde zwei CO₂, drei NADH, ein FADH₂ und ein GTP oder ATP. Oxalacetat entsteht erneut. NADH und FADH₂ tragen energiereiche Elektronen weiter.</p>
+  </details>
+<details class="deeper">
+    <summary>Vertiefung · Atmungskette und ATP-Synthase</summary>
+    
+    <p>Eiweißkomplexe in der inneren Membran reichen Elektronen bis zum Sauerstoff weiter. Einige nutzen die frei werdende Energie, um Wasserstoffionen aus der Matrix in den Raum zwischen den Membranen zu pumpen.</p>
+<p>Die Ionen strömen durch die ATP-Synthase zurück. Dieser Fluss treibt die Verbindung von ADP und Phosphat zu ATP an. Das Zusammenspiel heißt oxidative Phosphorylierung.</p>
+  </details>
+    <nav class="step-controls" aria-label="Stoffwechselwege">
+      <a class="mo-btn" href="#glycolysis">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#work">Weiter · ATP und Muskelarbeit</a>
+    </nav>
+  </article>
+<article id="work" data-lesson="pathways" aria-labelledby="name-work">
+    <p class="label">Mechanismen · 4 von 6</p>
+    <h2 tabindex="-1" id="name-work">ATP und Muskelarbeit</h2>
+    <ol class="reaction" data-theme="dark"><li>ATP + Wasser</li><li>ADP + Phosphat</li></ol>
+    <p>ATP steht für Adenosintriphosphat. Die Zelle koppelt seine Spaltung an Arbeit, etwa die Bewegung der Myosinköpfe in einer Muskelfibrille.</p>
+    <h3>Warum muss der Muskel laufend ATP nachbilden?</h3>
+    <p class="answer">Sein Vorrat an ATP ist klein. Bei einem schnellen Anstieg des Bedarfs hilft zunächst auch Kreatinphosphat. Glykolyse und Zellatmung liefern fortlaufend Energie für die Neubildung von ATP.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Aufbau von ATP</summary>
+    
+    <p>ATP enthält die Base Adenin, den Zucker Ribose und drei Phosphatgruppen. Bei der Abspaltung der äußeren Phosphatgruppe entsteht Adenosindiphosphat (ADP). Die Zelle kann es wieder mit Phosphat verbinden. Dafür ist Energie nötig.</p>
+  </details>
+    <nav class="step-controls" aria-label="Stoffwechselwege">
+      <a class="mo-btn" href="#respiration">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#build">Weiter · Glykogenaufbau</a>
+    </nav>
+  </article>
+<article id="build" data-lesson="pathways" aria-labelledby="name-build">
+    <p class="label">Mechanismen · 5 von 6</p>
+    <h2 tabindex="-1" id="name-build">Glykogenaufbau</h2>
+    <ol class="reaction" data-theme="dark"><li>Glukose-6-phosphat</li><li>UDP-Glukose</li><li>Glykogen</li></ol>
+    <p>Nach einer Mahlzeit kann die Muskelfaser aufgenommene Glukose in ihren Vorrat einbauen. Dieser Aufbau von Glykogen heißt Glykogenese.</p>
+    <h3>Was bedeutet Anabolismus?</h3>
+    <p class="answer">So nennt man aufbauende Stoffwechselwege. Die Muskelzelle setzt Energie ein, um aus kleinen Bausteinen ein großes, verzweigtes Molekül aufzubauen.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Aktivierung der Glukose</summary>
+    
+    <p>Aus Glukose-6-phosphat entsteht zunächst Glukose-1-phosphat. Die Zelle koppelt es unter Energieaufwand an einen Träger. Aus dieser aktivierten Form, der UDP-Glukose, überträgt die Glykogensynthase einen Baustein auf die wachsende Kette.</p>
+  </details>
+    <nav class="step-controls" aria-label="Stoffwechselwege">
+      <a class="mo-btn" href="#work">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#release">Weiter · Glykogenabbau</a>
+    </nav>
+  </article>
+<article id="release" data-lesson="pathways" aria-labelledby="name-release">
+    <p class="label">Mechanismen · 6 von 6</p>
+    <h2 tabindex="-1" id="name-release">Glykogenabbau</h2>
+    <ol class="reaction" data-theme="dark"><li>Glykogen</li><li>Glukose-1-phosphat</li><li>Glykolyse</li></ol>
+    <p>Bei kräftiger Muskelarbeit lösen Enzyme Glukosebausteine aus dem Vorrat. Diesen Abbau von Glykogen nennt man Glykogenolyse.</p>
+    <h3>Was bedeutet Katabolismus?</h3>
+    <p class="answer">Das sind abbauende Stoffwechselwege. Hier liefert der Abbau kleinere Moleküle, die der Muskel für die ATP-Bildung nutzen kann. Gleichzeitig kann weiterhin Glukose aus dem Blut einströmen.</p>
+    <details class="deeper">
+    <summary>Vertiefung · Ein lokaler Vorrat</summary>
+    
+    <p>Die Glykogenphosphorylase setzt überwiegend Glukose-1-phosphat frei. Daraus entsteht Glukose-6-phosphat für die Glykolyse. Dem Skelettmuskel fehlt die nötige Glukose-6-Phosphatase, um daraus wie die Leber freie Glukose für das Blut bereitzustellen.</p>
+  </details>
+    <nav class="step-controls" aria-label="Stoffwechselwege">
+      <a class="mo-btn" href="#build">Zurück</a>
+      <a class="mo-btn mo-btn-primary" href="#experiment">Experiment</a>
+    </nav>
+  </article>
+          <section id="experiment" aria-labelledby="experiment-heading">
+            <h2 id="experiment-heading" tabindex="-1">Was ändert sich im Muskel?</h2>
+            <div class="settings" hidden>
+              <label class="preset">Situation
+                <select><option value="1001">Vor dem Frühstück</option><option value="2201" selected>Nach einer Mahlzeit</option><option value="2211">Spaziergang nach dem Essen</option><option value="1021">Intensive Anstrengung</option><option value="2100">Erholung mit Kohlenhydraten</option><option value="" disabled>Eigene Einstellung</option></select>
+              </label>
+              <div class="dials"><div class="dial">
+      <label for="dial-glucose">Glukoseangebot</label>
+      <output for="dial-glucose"><span data-level="0" hidden>gering</span><span data-level="1" hidden>mittel</span><span data-level="2" hidden>hoch</span></output>
+      <input id="dial-glucose" name="glucose" type="range" min="0" max="2" step="1" value="2">
+    </div>
+<div class="dial">
+      <label for="dial-insulin">Insulinsignal</label>
+      <output for="dial-insulin"><span data-level="0" hidden>schwach</span><span data-level="1" hidden>mittel</span><span data-level="2" hidden>stark</span></output>
+      <input id="dial-insulin" name="insulin" type="range" min="0" max="2" step="1" value="2">
+    </div>
+<div class="dial">
+      <label for="dial-activity">Muskelaktivität</label>
+      <output for="dial-activity"><span data-level="0" hidden>Ruhe</span><span data-level="1" hidden>leicht</span><span data-level="2" hidden>intensiv</span></output>
+      <input id="dial-activity" name="activity" type="range" min="0" max="2" step="1" value="0">
+    </div>
+<div class="dial">
+      <label for="dial-stock">Glykogenspeicher</label>
+      <output for="dial-stock"><span data-level="0" hidden>leer</span><span data-level="1" hidden>teilgefüllt</span><span data-level="2" hidden>voll</span></output>
+      <input id="dial-stock" name="stock" type="range" min="0" max="2" step="1" value="1">
+    </div></div>
+              <div class="finding" aria-live="polite" aria-atomic="true">
+                <p data-finding="uptake"><span hidden>Das schwache Insulinsignal in Ruhe bringt wenige zusätzliche Transporter an die Membran.</span> <span hidden>Insulin bringt mehr GLUT4 an die Zelloberfläche.</span> <span hidden>Die arbeitende Muskelfaser kann auch bei schwachem Insulinsignal mehr Glukose aufnehmen.</span> <span hidden>Insulin und Muskelarbeit fördern die Aufnahme über verschiedene Signalwege.</span>
+      <span class="limited" hidden>Das geringe Glukoseangebot begrenzt den Einstrom.</span>
+    </p>
+<p data-finding="reserve"><span hidden>In Ruhe kann die Zelle einen Teil der Glukose als Glykogen speichern.</span> <span hidden>Der Muskel greift für die ATP-Bildung auch auf seinen Glykogenvorrat zurück.</span> <span hidden>Aus diesen Einstellungen lässt sich keine eindeutige Richtung für den Vorrat ableiten.</span> <span hidden>Der volle Modellspeicher lässt keinen weiteren Aufbau zu.</span> <span hidden>Der leere Modellspeicher kann keine Bausteine mehr liefern. Der ATP-Bedarf bleibt bestehen.</span>
+      
+    </p>
+              </div>
+              <div class="reset-row">
+                <span>Qualitatives Modell</span>
+                <button type="button" class="mo-btn reset">Zurücksetzen</button>
+              </div>
+            </div>
+            <noscript><p>Nach einer Mahlzeit kann die ruhende Muskelfaser Glykogen aufbauen. Bei intensiver Belastung steigt ihr ATP-Bedarf und sie kann auf vorhandenes Glykogen zurückgreifen.</p></noscript>
+          </section>
+        </div>
+      </div>
+      <div class="notes">
+        <details>
+          <summary>So funktioniert das Modell</summary>
+          <p>Die Zeichnung zeigt einen stark vergrößerten Ausschnitt einer Muskelfaser im Längsschnitt. Die Strukturen sind unterschiedlich stark vergrößert. Die Pfeile fassen mehrere Reaktionen zusammen. In den Lernansichten siehst du die möglichen Wege. Im Experiment betonen dickere Pfeile die stärker genutzten Wege. Der türkise Pfeil zeigt den ATP-Bedarf für Muskelarbeit. Ob dieser Bedarf gedeckt ist, berechnet das Modell nicht.</p>
+          <p>Die Regler stellen eine Momentaufnahme dar. Die Beispiele sind frei gewählte Kombinationen. Pfeile und Begriffe zeigen Tendenzen nach vereinfachten Regeln. Der Füllstand ist eine Vorgabe und läuft mit der Zeit nicht weiter. Bei ausreichendem Angebot und Insulinsignal zeigt das Modell in Ruhe einen Aufbau an. Bei intensiver Arbeit geht es von Abbau aus, solange ein Vorrat vorhanden ist. „Offen“ bedeutet, dass die Richtung unklar ist. Andere Energieträger wie Fettsäuren, Durchblutung und Trainingseinflüsse bleiben außen vor.</p>
+          <p>Probier es aus. Wähle „Vor dem Frühstück“ und erhöhe nur die Muskelaktivität. Vergleiche die Aufnahme mit „Nach einer Mahlzeit“. Beobachte danach, was bei einem leeren Speicher passiert.</p>
+        </details>
+        <details>
+          <summary>Quellen und Vertiefung</summary>
+          <ul lang="en">
+            <li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle">OpenStax · Skeletal Muscle</a> ·
+              <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation">Muscle Fiber Contraction and Relaxation</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/40173020/">Richter, Bilan &amp; Klip (2025) · Muscle glucose uptake</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/25969463/">Bradley et al. (2015) · GLUT4 in human skeletal muscle</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/22199166/">Jensen &amp; Richter (2012) · Glucose and glycogen metabolism during and after exercise</a></li>
+            <li><a href="https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis">OpenStax · Polysaccharides and Their Synthesis</a></li>
+            <li><a href="https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism">OpenStax · Carbohydrate Metabolism</a></li>
+            <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK9885/">Cooper · The Mechanism of Oxidative Phosphorylation</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </main>
+  <footer data-theme="dark">
+    <div class="wrap toolbar">
+      <span>Ernährung / 02 Stoffwechsel</span>
+      <a href="https://github.com/philippklinz/lab-nutrition-plan">Quellcode</a>
+      <a href="#top">Nach oben</a>
+    </div>
+  </footer>
+</body>
+</html>

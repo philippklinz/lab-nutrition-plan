@@ -9,8 +9,12 @@ Both editions work directly from disk and on a static host. All fonts, CSS,
 scripts and illustrations are local. The language menu and section links
 work without JavaScript.
 
-**Lab 01** is available in [German](01_verdauung.html) and [English](01_digestion.html).
-The ten remaining science topics, food explorer and meal planner are planned.
+| Lab | Deutsch | English |
+| --- | --- | --- |
+| 01 | [Verdauung](01_verdauung.html) | [Digestion](01_digestion.html) |
+| 02 | [Stoffwechsel](02_stoffwechsel.html) | [Metabolism](02_metabolism.html) |
+
+The nine remaining science topics, food explorer and meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 ## Lab 01 · Digestion
@@ -25,15 +29,36 @@ The selected organ has a linkable URL fragment, e.g. [the stomach](01_digestion.
 On narrow screens a grouped selector replaces the labels around the drawing.
 With JavaScript disabled, the labels link to all eleven sections in a single document.
 
+## Lab 02 · Metabolism
+
+Follow glucose from a capillary into a skeletal muscle fibre. Seven structures
+and six pathways share one [longitudinal section](assets/metabolism/muscle.svg).
+Select a label, follow the reading sequence, or expand the optional explanations
+of molecular structure, the citric acid cycle and oxidative phosphorylation.
+The links and explanations work offline and without JavaScript.
+
+The [experiment](02_metabolism.html#experiment) has five example situations.
+Each of four independent controls has three positions. A URL fragment such as
+`#experiment-1021` encodes glucose supply, insulin signal, activity and initial
+glycogen stores in that order. JavaScript updates the view and the explanation
+when a control changes. Animation can be paused and starts paused for reduced motion.
+
+The [model](metabolism.js) illustrates qualitative relationships. The presets
+and ordinal responses are teaching choices. Store level is a fixed input and
+the arrow for ATP demand does not predict energy supply. The model makes no
+estimates of concentrations, metabolic rates, elapsed time or personal needs.
+
 ## Editing
 
-- Edit the [overview](templates/overview.html) and [digestion](templates/digestion.html)
-  templates inside the [shared page](templates/page.html). Each language has
-  separate overview and digestion copy in [locales](locales/).
+- The [overview](templates/overview.html), [digestion](templates/digestion.html)
+  and [metabolism](templates/metabolism.html) templates share a [page shell](templates/page.html).
+  Text for both languages lives in [locales](locales/).
 - Overview illustrations follow the symbol order in [assets/topics.svg](assets/topics.svg).
   All organ views reuse the paths in [anatomy.svg](assets/digestion/anatomy.svg).
   Edit their positions, annotations and route in [tools/digestion.mjs](tools/digestion.mjs).
-- Run `node tools/render-overview.mjs` to refresh all four HTML files and
+- Set muscle diagram labels, detail windows, station order and presets in
+  [tools/metabolism.mjs](tools/metabolism.mjs). Both labs share [lab.css](lab.css).
+- Run `node tools/render-overview.mjs` to refresh all six HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 
