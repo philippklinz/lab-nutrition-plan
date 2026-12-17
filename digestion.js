@@ -2,6 +2,7 @@
 // a single, reversible selection shared by the map, the menu and the reader.
 (() => {
   'use strict';
+  const masthead = document.querySelector('.masthead');
   const stage = document.querySelector('.explorer');
   const map = stage.querySelector('.map-frame');
   const labelButton = stage.querySelector('.toggle-labels');
@@ -41,7 +42,7 @@
     const stacked = panel.getBoundingClientRect().top >= map.getBoundingClientRect().bottom;
     if (stacked && source !== select) {
       panel.scrollIntoView({ block: 'start' });
-    } else if (step && panel.getBoundingClientRect().top < 0) {
+    } else if (step && panel.getBoundingClientRect().top < masthead.offsetHeight) {
       stage.scrollIntoView({ block: 'start' });
     }
   }

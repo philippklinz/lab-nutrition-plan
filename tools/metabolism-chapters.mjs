@@ -1,7 +1,7 @@
+import { chapterMenu, chapterNumber, chapterOpening } from './chapters.mjs';
 import * as art from './metabolism-figures.mjs';
 
 const ids = ['metabolism', 'nutrients', 'glucose', 'transport', 'atp', 'muscle', 'network', 'day', 'balance'];
-const digits = n => String(n).padStart(2, '0');
 const sources = [
   ['Basics of metabolic reactions', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8327831/'],
   ['NIDDK · Your digestive system and how it works', 'https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works'],
@@ -21,30 +21,8 @@ const sources = [
 ];
 const citations = [[0, 1], [1, 2, 3, 14], [4, 5, 6], [1, 7, 8, 12], [9, 10], [], [0, 10, 11], [6, 8, 12], [10, 13]];
 
-function contents(b) {
-  const links = b.chapters.map(({ short }, i) =>
-    `<a href="#${ids[i]}"><b>${digits(i + 1)}</b> ${short}</a>`);
-  return `<nav class="chapter-nav" aria-label="${b.contents}">
-    <div class="wrap">
-      <details>
-        <summary>${b.contents}</summary>
-        <div class="directory">${links.join('')}</div>
-      </details>
-      <span class="reading-position"></span>
-      <div class="quick">${b.chapters.map(({ short }, i) =>
-        `<a href="#${ids[i]}" title="${short}" aria-label="${digits(i + 1)} ${short}">${digits(i + 1)}</a>`).join('')}</div>
-    </div>
-  </nav>`;
-}
-
 function heading(row, i) {
-  return `<section class="chapter" id="${ids[i]}" aria-labelledby="chapter-title-${i + 1}">
-    <div class="chapter-text">
-      <p class="label">${digits(i + 1)} / ${row.short}</p>
-      <h2 id="chapter-title-${i + 1}">${row.title}</h2>
-      <p>${row.lead}</p>
-      <p>${row.body}</p>
-    </div>`;
+  return chapterOpening(ids[i], 'chapter-title-' + (i + 1), i, row);
 }
 
 function day(b) {
@@ -85,10 +63,12 @@ function atoms(b) {
   </div>`;
 }
 
-function stage(b, i) {
+function stage(c, i) {
+  const b = c.book;
   const row = b.chapters[i];
   const figures = [art.exchange, art.gallery, n => art.gallery(n, true), art.transport, art.coupling,
     null, art.network, () => day(b), () => atoms(b)];
+  const prompt = ['day', 'balance'].includes(ids[i]) ? c.tryIt : c.observe;
   const clock = ids[i] === 'day';
   const illustration = figures[i](b.figures[i]);
   const diagram = ['transport', 'network'].includes(ids[i])
@@ -102,7 +82,7 @@ function stage(b, i) {
   return `<div class="investigation" data-topic="${ids[i]}">
     <div class="illustration" data-theme="dark">${diagram}</div>
     <div class="discovery">
-      <p class="assignment"><strong>${b.guide}</strong> ${row.task}</p>
+      <p class="assignment"><strong>${prompt}</strong> ${row.task}</p>
       ${clock ? '' : `<div class="choices" hidden>${options.join('')}</div>`}
       <div id="${ids[i]}-result" aria-live="polite">${panels.join('')}
         ${clock ? `<p data-walking hidden>${b.move}</p>` : ''}
@@ -114,36 +94,38 @@ function stage(b, i) {
 
 function ending(c, i) {
   const b = c.book;
-  const { insight, next } = b.chapters[i];
+  const { insight } = b.chapters[i];
   const de = c.lang === 'de';
   const references = citations[i].map(index => {
     const [label, href] = sources[index];
     return `<li><a href="${href}">${label}</a></li>`;
   });
-  const related = [[0], [], [0], [1], [4], [1, 2, 3], [3], [6], [5, 4]][i];
+  const related = [[0], [], [0], [1], [4], [1, 2, 3], [3], [6], [5, 4, 7]][i];
   const hrefs = [de ? '01_verdauung.html#small' : '01_digestion.html#small',
-    '#glucose', '#transport', '#atp', '#metabolism', '#day', '#experiment'];
-  const destination = ids[i + 1] ? '#' + ids[i + 1] : de ? '03_energiehaushalt.html#power' : '03_energy.html#power';
+    '#glucose', '#transport', '#atp', '#metabolism', '#day', '#experiment',
+    de ? '03_energiehaushalt.html#power' : '03_energy.html#power'];
+  const links = related.map(k => {
+    const attribute = !hrefs[k].startsWith('#') ? ' data-local' : k === 6 ? ' data-muscle-link' : '';
+    return `<a${attribute} href="${hrefs[k]}">${b.cross[k]} ↗</a>`;
+  });
   return `<div class="connection"><div><h3>${insight[0]}</h3><p>${insight[1]}</p></div>
     <div class="crosslinks">
-      ${related.map(k => `<a ${k === 0 ? 'data-local' : k === 6 ? 'data-muscle-link' : ''} href="${hrefs[k]}">${b.cross[k]} ↗</a>`).join('')}
+      ${links.join('')}
       ${references.length ? `<details><summary>${b.read}</summary><ul>${references.join('')}</ul></details>` : ''}
     </div>
   </div>
-  <a class="bridge" ${i === 8 ? 'data-local' : ''} href="${destination}">
-    <b>${i === 8 ? b.cross[7] : digits(i + 2)}</b><span>${next}</span><span aria-hidden="true">→</span>
-  </a></section>`;
+  </section>`;
 }
 
 export function chapterFields(c) {
   const b = c.book;
   if (b.chapters.length !== ids.length) throw Error('Expected nine metabolism chapters');
   function section(row, i) {
-    return heading(row, i) + stage(b, i) + ending(c, i);
+    return heading(row, i) + stage(c, i) + ending(c, i);
   }
   return {
-    coverArt: art.frontispiece(b), start: b.start, skipCell: b.skip, caption: b.caption,
-    chaptersNav: contents(b), readingNote: b.noScript,
+    coverArt: art.frontispiece(b), skipCell: b.skip, caption: b.caption,
+    chapterMenu: chapterMenu(c, ids, b.chapters), readingNote: b.noScript,
     beforeCell: b.chapters.slice(0, 5).map(section).join('\n'),
     cellHeading: heading(b.chapters[5], 5), cellEnding: ending(c, 5),
     afterCell: b.chapters.slice(6).map((row, i) => section(row, i + 6)).join('\n')
@@ -159,5 +141,5 @@ export function recall(c, id) {
   const key = Object.keys(glossary).find(topic => glossary[topic].includes(id));
   if (!key) throw Error(`Missing reference chapter for ${id}`);
   const index = ids.indexOf(key);
-  return `<a class="recall" href="#${key}">${c.book.more} · ${digits(index + 1)} ${c.book.chapters[index].short}</a>`;
+  return `<a class="recall" href="#${key}">${c.book.more} · ${chapterNumber(index)} ${c.book.chapters[index].short}</a>`;
 }

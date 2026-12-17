@@ -34,6 +34,8 @@ function render(edition, page) {
   const fields = escape({ ...copy, ...extra });
   fields.description = lab ? fields.intro : fields.note + ' ' + fields.toolsNote;
   fields.home = lab ? edition.overview + '#' + page : '#top';
+  fields.brandLabel = lab ? fields.name + ' · ' + fields.back : fields.name;
+  fields.chapterMenu = '';
   fields.dePage = editions[0][page];
   fields.enPage = editions[1][page];
   fields.extras = lab ? `

@@ -23,7 +23,7 @@
 
   const bench = document.querySelector('.workbench');
   const menu = document.querySelector('.modes');
-  const chapterBar = document.querySelector('.chapter-nav');
+  const masthead = document.querySelector('.masthead');
   const diagram = bench.querySelector('.diagram');
   const picker = bench.querySelector('.picker');
   const selector = picker.querySelector('select');
@@ -142,7 +142,7 @@
     if (stacked && (step || onMap) && !experiment) {
       panel.scrollIntoView({ block: 'start' });
     } else if ((experiment && bench.getBoundingClientRect().bottom > window.innerHeight)
-        || (menu.getBoundingClientRect().top < chapterBar.offsetHeight && source !== selector)) {
+        || (menu.getBoundingClientRect().top < masthead.offsetHeight && source !== selector)) {
       menu.scrollIntoView({ block: 'start' });
     }
   }

@@ -155,16 +155,13 @@
   "example": "Nach einer Mahlzeit kann die ruhende Muskelfaser Glykogen aufbauen. Bei intensiver Belastung steigt ihr ATP-Bedarf und sie kann auf vorhandenes Glykogen zurückgreifen.",
   "sources": "Quellen und Vertiefung",
   "book": {
-    "start": "Beim Brot beginnen",
     "skip": "Direkt zur Muskelzelle",
-    "contents": "Kapitel",
     "caption": "Die Spur des Kohlenstoffs",
     "figureLabels": [
       "Brot",
       "Glukose",
       "Atemluft"
     ],
-    "guide": "Ausprobieren",
     "more": "Nachlesen",
     "noScript": "Du kannst alle Kapitel und Erklärungen lesen. Aktiviere JavaScript, um zwischen den Ansichten zu wechseln und die Versuche zu verändern.",
     "read": "Zum Weiterlesen",
@@ -282,15 +279,14 @@
         "insight": [
           "Ist der Transport im Blut schon eine chemische Reaktion?",
           "Stell dir ein Zuckermolekül vor, das vom Darm zur Leber gelangt. Wechselt es nur den Ort, bleibt seine chemische Struktur gleich. Verknüpft die Leber es mit anderen Zuckerbausteinen zu einem Vorrat, entsteht ein anderer Stoff. Transport und chemische Umwandlung greifen ineinander. Aufbau und Abbau laufen im Körper gleichzeitig ab."
-        ],
-        "next": "Welche Bausteine liefert das Brot überhaupt?"
+        ]
       },
       {
         "short": "Nährstoffe",
         "title": "Was steckt in einem Bissen Brot?",
         "lead": "Brot enthält vor allem Stärke und Wasser, dazu unter anderem Eiweiß und etwas Fett. Was die Zelle damit anfangen kann, hängt von der chemischen Struktur des jeweiligen Stoffes ab.",
         "body": "Ein Atom ist ein einzelner Baustein eines chemischen Elements, etwa Kohlenstoff. Mehrere miteinander verbundene Atome können ein Molekül bilden. Viele Moleküle in unserer Nahrung sind so groß, dass der Darm sie erst in kleinere Einheiten zerlegen muss. Andere Stoffe können direkt aufgenommen werden.",
-        "task": "Vergleiche, in welcher Form die Stoffe in der Nahrung vorkommen, was der Darm aufnimmt und wofür der Körper es nutzt. Die Symbole stehen für ausgewählte Beispiele.",
+        "task": "Vergleiche, in welcher Form die Nährstoffe im Brot vorkommen, was der Darm aufnimmt und wie der Körper die Bausteine nutzt. Die Symbole zeigen ausgewählte Beispiele.",
         "views": [
           [
             "Kohlenhydrate",
@@ -325,16 +321,15 @@
         ],
         "insight": [
           "Warum wird ein Teil des Brotes gar nicht zu Glukose?",
-          "Auch der Ballaststoff Cellulose besteht aus Glukosebausteinen. Sie sind anders miteinander verbunden als in Stärke. Uns fehlt das passende Enzym für diese Bindungen. Ballaststoffe gelangen daher weitgehend in den Dickdarm. Darmbakterien können einen Teil davon verarbeiten."
-        ],
-        "next": "Wie wird aus der Stärke ein einzelnes Zuckermolekül?"
+          "Auch der Ballaststoff Cellulose besteht aus Glukosebausteinen. Sie sind anders miteinander verbunden als in Stärke. Uns fehlt das passende Enzym für diese Bindungen. Ballaststoffe gelangen daher weitgehend in den Dickdarm. Darmbakterien können einen Teil davon verarbeiten. Wie wird aus der Stärke ein einzelnes Zuckermolekül?"
+        ]
       },
       {
         "short": "Vom Brot zur Glukose",
         "title": "Warum kann Brot beim Kauen süß werden?",
         "lead": "Die Stärke im Mehl stammt aus winzigen Körnern in den Zellen des Getreides. Beim Backen quellen viele dieser Körner mit Wasser auf. Beim Kauen vermischt sich die Brotkrume mit Speichel. Schon jetzt beginnt sich die Stärke chemisch zu verändern.",
         "body": "Dabei hilft Amylase. Sie ist ein Enzym, also ein Molekül, das eine bestimmte chemische Reaktion beschleunigt. Wie eine Schere, die nur an bestimmten Stellen schneidet, spaltet sie einige der Verbindungen in Stärke. Es entstehen kürzere Ketten und unter anderem der süß schmeckende Zweifachzucker Maltose.",
-        "task": "Vergrößere den Ausschnitt in vier Schritten. Achte beim letzten Schritt darauf, wo das sechste Kohlenstoffatom sitzt.",
+        "task": "Wechsle vom Brot über das Stärkekorn und die Kette bis zum Glukosemolekül. Wo sitzt das sechste Kohlenstoffatom?",
         "views": [
           [
             "Brot",
@@ -359,9 +354,8 @@
         ],
         "insight": [
           "Warum zerlegt der Körper Stärke, um wieder Ketten zu bauen?",
-          "Die langen Stärkeketten können die Darmwand nicht als solche passieren. Die einzelnen Glukosemoleküle lassen sich aufnehmen, im Blut verteilen und genau dort weiterverarbeiten, wo man sie braucht. Leber und Muskeln bauen daraus Glykogen auf. Diese stark verzweigte Speicherform bietet viele Enden, an denen gleichzeitig Bausteine angefügt oder abgelöst werden können."
-        ],
-        "next": "Welche Wege nehmen die Bausteine hinter der Darmwand?"
+          "Die langen Stärkeketten können die Darmwand nicht als solche passieren. Die einzelnen Glukosemoleküle lassen sich aufnehmen, im Blut verteilen und genau dort weiterverarbeiten, wo man sie braucht. Leber und Muskeln bauen daraus Glykogen auf. Diese stark verzweigte Speicherform bietet viele Enden, an denen gleichzeitig Bausteine angefügt oder abgelöst werden können. Welche Wege nehmen die Bausteine hinter der Darmwand?"
+        ]
       },
       {
         "short": "Verteilung im Körper",
@@ -394,8 +388,7 @@
         "insight": [
           "Kann der Muskel auch bei wenig Insulin Glukose aufnehmen?",
           "Ja. Sobald sich Muskelfasern zusammenziehen, löst das einen weiteren Signalweg aus. Auch er bringt zusätzliche Transportproteine in die Zellhülle. In Kapitel 06 kannst du im Experiment das Insulinsignal schwach lassen und allein die Muskelaktivität erhöhen."
-        ],
-        "next": "Was gewinnt der Muskel eigentlich beim Abbau von Zucker?"
+        ]
       },
       {
         "short": "Energie und ATP",
@@ -422,9 +415,8 @@
         ],
         "insight": [
           "Wird Glukose dabei zu ATP?",
-          "Verfolge Stoffe und Energie getrennt. Die Zelle setzt ADP und Phosphat wieder zu ATP zusammen. Die Energie dafür kann aus dem Abbau von Glukose stammen. Deren Kohlenstoffatome verlassen den Körper beim vollständigen Abbau letztlich als Kohlenstoffdioxid. Etwas ATP entsteht schon vor dem Einsatz von Sauerstoff, wie du gleich bei der Glykolyse sehen wirst."
-        ],
-        "next": "Wo spielen sich diese Vorgänge in einer echten Muskelzelle ab?"
+          "Verfolge Stoffe und Energie getrennt. Die Zelle setzt ADP und Phosphat wieder zu ATP zusammen. Die Energie dafür kann aus dem Abbau von Glukose stammen. Deren Kohlenstoffatome verlassen den Körper beim vollständigen Abbau letztlich als Kohlenstoffdioxid. Etwas ATP entsteht schon vor dem Einsatz von Sauerstoff, wie du gleich bei der Glykolyse sehen wirst. Wo spielen sich diese Vorgänge in einer echten Muskelzelle ab?"
+        ]
       },
       {
         "short": "Die Muskelzelle",
@@ -434,8 +426,7 @@
         "insight": [
           "Was haben wir am Muskel gelernt?",
           "Ein höherer Bedarf an ATP bedeutet nicht automatisch, dass mehr Glukose aus dem Blut kommen muss. Die Muskelfaser kann auf eigenes Glykogen zugreifen. Außerdem stehen ihr weitere Energieträger zur Verfügung. Diese anderen Wege lagen bisher außerhalb des Bildausschnitts."
-        ],
-        "next": "Wo treffen sich die Wege von Glukose, Fettsäuren und Aminosäuren?"
+        ]
       },
       {
         "short": "Stoffwechselnetz",
@@ -463,8 +454,7 @@
         "insight": [
           "Warum ist der Citratzyklus ein Kreis?",
           "Die Zweiergruppe verbindet sich mit einer Vierergruppe zu Citrat mit sechs Kohlenstoffatomen. Im Lauf einer Runde werden zwei Kohlenstoffatome als CO₂ abgegeben. Am Ende steht wieder eine Vierergruppe bereit. Die abgegebenen Atome müssen nicht aus der gerade eingespeisten Zweiergruppe stammen."
-        ],
-        "next": "Welche Wege werden gerade stärker genutzt?"
+        ]
       },
       {
         "short": "Ein Tag im Körper",
@@ -496,9 +486,8 @@
         ],
         "insight": [
           "Was ändert sich, wenn die Essenspause länger dauert?",
-          "Der Vorrat an Leberglykogen ist begrenzt. Mit fortschreitender Pause stammt ein größerer Anteil der bereitgestellten Glukose aus der Neubildung. Bei längerem Fasten bildet die Leber aus Fettabbauprodukten vermehrt Ketonkörper, die einige Gewebe als Energieträger nutzen können. Dauer und Ausmaß hängen unter anderem von der vorherigen Ernährung und der Bewegung ab."
-        ],
-        "next": "Wo bleiben die Atome, wenn ein Vorrat abgebaut wird?"
+          "Der Vorrat an Leberglykogen ist begrenzt. Mit fortschreitender Pause stammt ein größerer Anteil der bereitgestellten Glukose aus der Neubildung. Bei längerem Fasten bildet die Leber aus Fettabbauprodukten vermehrt Ketonkörper, die einige Gewebe als Energieträger nutzen können. Dauer und Ausmaß hängen unter anderem von der vorherigen Ernährung und der Bewegung ab. Wo bleiben die Atome, wenn ein Vorrat abgebaut wird?"
+        ]
       },
       {
         "short": "Materie und Atemluft",
@@ -526,8 +515,7 @@
         "insight": [
           "Wo steht die Energie in der Gleichung?",
           "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O ist die ausgeglichene Nettogleichung. Sie zählt Stoffe. Um zu erklären, was einen Schritt ermöglicht, betrachten wir zusätzlich die Energiedifferenz zwischen Ausgangsstoffen und Produkten. Ein Teil der frei werdenden Energie ermöglicht die Neubildung von ATP. Beim Stoffwechsel entsteht auch Wärme. Damit können wir nun fragen, wie viel Energie in einer bestimmten Zeit umgesetzt wird."
-        ],
-        "next": "Wie messen wir Energie und Leistung in Joule und Watt?"
+        ]
       }
     ],
     "zoom": "Grafik vergrößern",

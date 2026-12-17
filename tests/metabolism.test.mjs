@@ -13,12 +13,12 @@ for (const [lang, file, previous, next] of [
   ['en', '02_metabolism.html', '01_digestion.html', '03_energy.html']
 ]) {
   const html = read(file);
+  const prompts = JSON.parse(read(`locales/${lang}.json`));
   const { book } = JSON.parse(read(`locales/metabolism.${lang}.json`));
 
   test(`${lang} · nine chapters form a continuous reading path between labs 01 and 03`, () => {
     assert.deepEqual(values(html, /<section class="chapter" id="([^"]+)"/g), chapters);
-    assert.deepEqual(values(html, /class="bridge"[^>]*href="([^"]+)"/g),
-      [...chapters.slice(1).map(id => '#' + id), next + '#power']);
+    assert.ok(html.includes(`href="${next}#power"`));
     assert.ok(html.includes(`href="${previous}#small"`));
     const ids = values(html, /\sid="([^"]+)"/g);
     const targets = new Set(ids);
@@ -44,6 +44,8 @@ for (const [lang, file, previous, next] of [
     assert.deepEqual(stages.map(stage => stage[1]), chapters.filter(id => id !== 'muscle'));
     for (const [, id, markup] of stages) {
       const row = book.chapters[chapters.indexOf(id)];
+      const prompt = id === 'day' || id === 'balance' ? prompts.tryIt : prompts.observe;
+      assert.ok(markup.includes(`<strong>${prompt}</strong>`), id);
       assert.equal(values(markup, /data-explanation="(\d+)"/g).length, row.views.length);
       if (id !== 'day') assert.equal(values(markup, /data-view="(\d+)"/g).length, row.views.length);
       for (const [, heading] of row.views) assert.ok(markup.includes(heading), heading);

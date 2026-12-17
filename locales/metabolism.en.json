@@ -155,16 +155,13 @@
   "example": "After a meal, a resting muscle fibre can build glycogen. During intense work it needs more ATP and can draw on existing reserves.",
   "sources": "Sources and further reading",
   "book": {
-    "start": "Start with bread",
     "skip": "Go to the muscle cell",
-    "contents": "Chapters",
     "caption": "Following carbon",
     "figureLabels": [
       "Bread",
       "Glucose",
       "Exhaled air"
     ],
-    "guide": "Try it",
     "more": "Revisit",
     "noScript": "All chapters and explanations are available to read. Enable JavaScript to change views and run the experiments.",
     "read": "Further reading",
@@ -282,15 +279,14 @@
         "insight": [
           "Is transport in the blood a chemical reaction?",
           "Imagine a sugar molecule travelling from intestine to liver. Its location can change while its structure stays the same. When the liver joins sugar units into a storage molecule, a new substance forms. Transport and chemical change work together. Breakdown and synthesis occur simultaneously in the body."
-        ],
-        "next": "Which building blocks does bread provide?"
+        ]
       },
       {
         "short": "Nutrients",
         "title": "What is in a bite of bread?",
         "lead": "Bread contains mainly starch and water, along with protein and some fat. What a cell can do with each substance depends on its chemical structure.",
         "body": "An atom is a single unit of a chemical element such as carbon. Atoms joined together can form a molecule. Many molecules in food are so large that digestion must break them into smaller units. Some other substances can be absorbed directly.",
-        "task": "Compare what is in the food, what the intestine absorbs and how the body uses it. The symbols represent selected examples.",
+        "task": "Compare the forms of nutrients in bread, what the intestine absorbs and how the body uses those building blocks. The symbols show selected examples.",
         "views": [
           [
             "Carbohydrates",
@@ -325,16 +321,15 @@
         ],
         "insight": [
           "Why does some of the bread never become glucose?",
-          "Cellulose, a type of fibre, also consists of glucose units. The bonds between them differ from those in starch. We lack the enzyme that splits those bonds. Much of the fibre reaches the large intestine where bacteria can process some of it."
-        ],
-        "next": "How do we get a single sugar molecule from starch?"
+          "Cellulose, a type of fibre, also consists of glucose units. The bonds between them differ from those in starch. We lack the enzyme that splits those bonds. Much of the fibre reaches the large intestine where bacteria can process some of it. How do we get a single sugar molecule from starch?"
+        ]
       },
       {
         "short": "Bread to glucose",
         "title": "Why can bread taste sweeter as you chew?",
         "lead": "Starch in flour comes from tiny granules in grain cells. Many of these swell with water during baking. When you chew bread, the crumb mixes with saliva and the starch starts to change chemically.",
         "body": "Amylase helps this happen. It is an enzyme, a molecule that speeds up a particular chemical reaction. Like scissors that cut only at certain points, amylase splits some bonds in starch. It produces shorter chains and the sweet double sugar maltose.",
-        "task": "Zoom in through four steps. In the last view, find the sixth carbon atom.",
+        "task": "Follow the views from bread to a starch granule, a chain and a single glucose molecule. Where is the sixth carbon atom?",
         "views": [
           [
             "Bread",
@@ -359,9 +354,8 @@
         ],
         "insight": [
           "Why break starch apart only to build chains again?",
-          "Long starch chains cannot cross the intestinal wall intact. Individual glucose molecules can be absorbed, distributed in the blood and processed where needed. Liver and muscle build glycogen from them. This highly branched store has many ends where enzymes can add or remove units simultaneously."
-        ],
-        "next": "Where do the building blocks go after absorption?"
+          "Long starch chains cannot cross the intestinal wall intact. Individual glucose molecules can be absorbed, distributed in the blood and processed where needed. Liver and muscle build glycogen from them. This highly branched store has many ends where enzymes can add or remove units simultaneously. Where do the building blocks go after absorption?"
+        ]
       },
       {
         "short": "Transport",
@@ -394,8 +388,7 @@
         "insight": [
           "Can muscle take up glucose with little insulin?",
           "Yes. Muscle contraction activates a second signalling pathway that brings additional transport proteins to the cell surface. In chapter 06, keep the insulin signal weak and increase only muscle activity."
-        ],
-        "next": "What does muscle gain by breaking sugar down?"
+        ]
       },
       {
         "short": "Energy and ATP",
@@ -422,9 +415,8 @@
         ],
         "insight": [
           "Does glucose turn into ATP?",
-          "Follow the matter and the energy separately. The cell reassembles ATP from ADP and phosphate. Glucose breakdown can power this reaction. Once glucose is fully broken down, its carbon eventually leaves as carbon dioxide. A little ATP can be made before oxygen is involved, as you will see in glycolysis."
-        ],
-        "next": "Where does this take place in a muscle cell?"
+          "Follow the matter and the energy separately. The cell reassembles ATP from ADP and phosphate. Glucose breakdown can power this reaction. Once glucose is fully broken down, its carbon eventually leaves as carbon dioxide. A little ATP can be made before oxygen is involved, as you will see in glycolysis. Where does this take place in a muscle cell?"
+        ]
       },
       {
         "short": "The muscle cell",
@@ -434,8 +426,7 @@
         "insight": [
           "What did the muscle show us?",
           "Higher ATP demand need not mean that all the extra fuel comes from blood glucose. The muscle fibre can draw on its own glycogen. Other fuels are also available. Their pathways lie beyond the part of the picture we have explored so far."
-        ],
-        "next": "Where do glucose, fatty acids and amino acids meet?"
+        ]
       },
       {
         "short": "Metabolic network",
@@ -463,8 +454,7 @@
         "insight": [
           "Why is the citrate cycle a circle?",
           "A two-carbon group joins a four-carbon compound to make six-carbon citrate. Each turn releases two carbon atoms as CO₂ and regenerates a four-carbon compound. The carbon atoms released need not come from the most recent two-carbon group to enter."
-        ],
-        "next": "Which pathways are more active right now?"
+        ]
       },
       {
         "short": "A day in the body",
@@ -496,9 +486,8 @@
         ],
         "insight": [
           "What if the gap between meals gets longer?",
-          "Liver glycogen is finite. As the gap grows, newly made glucose accounts for a larger share of the supply. During prolonged fasting the liver uses products of fat breakdown to make more ketone bodies, a fuel for some tissues. The timing and extent depend partly on prior meals and activity."
-        ],
-        "next": "Where do the atoms go when a store is used?"
+          "Liver glycogen is finite. As the gap grows, newly made glucose accounts for a larger share of the supply. During prolonged fasting the liver uses products of fat breakdown to make more ketone bodies, a fuel for some tissues. The timing and extent depend partly on prior meals and activity. Where do the atoms go when a store is used?"
+        ]
       },
       {
         "short": "Matter and breath",
@@ -526,8 +515,7 @@
         "insight": [
           "Where is the energy in the equation?",
           "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O is the balanced net equation. It counts substances. To explain a step, we also consider the energy difference between the starting substances and products. Some of the released energy enables ATP regeneration. Metabolism also releases heat. We can now ask how much energy is transferred in a given time."
-        ],
-        "next": "How do we measure energy and power in joules and watts?"
+        ]
       }
     ],
     "zoom": "Enlarge diagram",

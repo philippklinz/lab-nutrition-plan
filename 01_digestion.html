@@ -20,20 +20,20 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead" data-theme="dark">
+  <header class="masthead">
     <div class="wrap toolbar">
-      <a class="brand" href="en.html#digestion" data-local>
+      <a class="brand" data-theme="dark" href="en.html#digestion" data-local aria-label="Nutrition · Lab overview">
         <img src="assets/nutrition-mark.svg" width="44" height="44" alt="">
         <strong>Nutrition</strong>
       </a>
-      <details class="language">
-        <summary class="mo-btn"><span class="mo-sr-only">Choose language</span>English</summary>
+      <details class="language" name="masthead" data-theme="dark">
+        <summary class="mo-btn"><span class="mo-sr-only">Choose language</span><span class="language-name">English</span><span class="language-code">en</span></summary>
         <nav aria-label="Choose language">
           <a href="01_verdauung.html" lang="de" hreflang="de">Deutsch</a>
           <a href="01_digestion.html" lang="en" hreflang="en" aria-current="page">English</a>
         </nav>
       </details>
-      <button class="mo-btn theme" type="button" aria-label="Dark mode" title="Dark mode" aria-pressed="false" hidden>
+      <button class="mo-btn theme" data-theme="dark" type="button" aria-label="Dark mode" title="Dark mode" aria-pressed="false" hidden>
         <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
           <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
           <path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/>
@@ -44,10 +44,7 @@
   <main id="main" class="digestion" tabindex="-1">
     <div class="wrap">
       <div class="lab-intro">
-        <div class="lab-nav">
-          <p class="label">Lab 01 / Digestion</p>
-          <a data-local href="en.html#digestion">Lab overview</a>
-        </div>
+        <p class="label">Lab 01 / Digestion</p>
         <h1>What happens to a bite of <em>bread?</em></h1>
         <p>Choose an organ in the drawing or follow the bite one step at a time.</p>
       </div>

@@ -11,8 +11,43 @@
   const getTheme = () => theme || (device.matches ? 'dark' : 'light');
   page.dataset.theme = getTheme();
 
+  // Keep the address of the last explicit jump intact while the reader scrolls.
+  function trackChapter(masthead, menu) {
+    const links = [...menu.querySelectorAll('nav a')];
+    const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+    const number = menu.querySelector('.chapter-position');
+    const name = menu.querySelector('.chapter-name');
+    const list = menu.querySelector('nav');
+    let active;
+    function update() {
+      const threshold = masthead.offsetHeight + Math.max(48, innerHeight * .1);
+      const index = Math.max(0, sections.findLastIndex(section =>
+        section.getBoundingClientRect().top <= threshold));
+      if (index === active) return;
+      links[active]?.removeAttribute('aria-current');
+      active = index;
+      const link = links[index];
+      link.setAttribute('aria-current', 'location');
+      number.textContent = ' ' + link.querySelector('b').textContent;
+      name.textContent = ' · ' + link.querySelector('span').textContent;
+    }
+    menu.addEventListener('toggle', () => {
+      if (!menu.open) return;
+      const current = links[active];
+      list.scrollTop = current.offsetTop - (list.clientHeight - current.offsetHeight) / 2;
+    });
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    window.addEventListener('pageshow', update);
+    const observer = new ResizeObserver(update);
+    for (const section of sections) observer.observe(section);
+    update();
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
-    const menu = document.querySelector('.language');
+    const masthead = document.querySelector('.masthead');
+    const language = masthead.querySelector('.language');
+    const chapters = masthead.querySelector('.chapter-menu');
     const toggle = document.querySelector('.theme');
     const layouts = document.querySelector('.switch');
     const catalog = document.querySelector('.learning .catalog');
@@ -57,19 +92,22 @@
       view = button.dataset.view;
       changePreference('view', view);
     });
-    menu.addEventListener('toggle', updateLinks);
-    menu.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && menu.open) {
-        menu.open = false;
-        menu.querySelector('summary').focus();
-      }
-    });
-    document.addEventListener('click', event => {
-      if (!menu.contains(event.target)) menu.open = false;
-    });
-    menu.addEventListener('focusout', event => {
-      if (event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open = false;
-    });
+    language.addEventListener('toggle', updateLinks);
+    for (const menu of masthead.querySelectorAll('details')) {
+      menu.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && menu.open) {
+          menu.open = false;
+          menu.querySelector('summary').focus();
+        }
+      });
+      document.addEventListener('click', event => {
+        if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false;
+      });
+      menu.addEventListener('focusout', event => {
+        if (event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open = false;
+      });
+    }
+    if (chapters) trackChapter(masthead, chapters);
     device.addEventListener('change', render);
     window.addEventListener('hashchange', updateLinks);
     render();

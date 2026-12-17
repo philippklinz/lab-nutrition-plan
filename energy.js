@@ -369,30 +369,4 @@
     }
   });
   document.querySelectorAll('.plot').forEach(svg => resize.observe(svg));
-
-  // Links remain ordinary anchors and work without the reading position indicator.
-  const contents = document.querySelector('.contents details');
-  const narrow = matchMedia('(max-width: 58rem)');
-  const links = [...contents.querySelectorAll('a')];
-  const sections = links.map(link => document.querySelector(link.hash));
-  let current;
-  function position() {
-    const index = Math.max(0, sections.findLastIndex(section =>
-      section.getBoundingClientRect().top <= Math.max(100, innerHeight * .2)));
-    if (current === index) return;
-    links[current]?.removeAttribute('aria-current');
-    links[index].setAttribute('aria-current', 'location');
-    document.querySelector('.current-topic').textContent = links[index].textContent;
-    current = index;
-  }
-  function layout() {
-    contents.open = !narrow.matches;
-    position();
-  }
-  contents.addEventListener('click', event => {
-    if (narrow.matches && event.target.closest('a')) contents.open = false;
-  });
-  narrow.addEventListener('change', layout);
-  window.addEventListener('scroll', position, { passive: true });
-  layout();
 })();

@@ -1,3 +1,4 @@
+import { chapterMenu, chapterOpening } from './chapters.mjs';
 import { readFileSync } from 'node:fs';
 import model from '../energy-model.js';
 
@@ -220,14 +221,13 @@ function reference(c, formulas) {
 export function energyFields(c) {
   const stages = [power, boundary, organs, rest, cycling, food, schedule, balance];
   const formulas = equations(c);
-  const toc = c.chapters.map(({ short }, i) =>
-    `<li><a href="#${ids[i]}"><b>${pad(i + 1)}</b> ${short}</a></li>`).join('');
   const articles = c.chapters.map((row, i) => {
     const id = ids[i];
+    const prompt = id === 'organs' ? c.observe : c.tryIt;
     const experiment = stages[i] && `<div class="equation rule">${formulas[i]}</div>
       <form class="experiment" data-lab="${id}" autocomplete="off" hidden>
         <div class="stage-head"><h3>${row.lab}</h3>${button('reset', c.reset)}</div>
-        <p class="task"><strong>${c.try}</strong> ${row.task}</p>
+        <p class="task"><strong>${prompt}</strong> ${row.task}</p>
         ${stages[i](c)}
         <details class="derivation">
           <summary>${c.showMath}</summary>
@@ -240,13 +240,12 @@ export function energyFields(c) {
       </form>
       <p>${row.after}</p>
       <div class="citations">${c.sources} ${citations[i].map(n => `<a href="#ref-${n}">[${n}]</a>`).join(' ')}</div>`;
-    return `<section class="chapter" id="${id}" aria-labelledby="heading-${id}">
-      <p class="label">${pad(i + 1)} / ${row.short}</p>
-      <h2 id="heading-${id}">${row.title}</h2>
-      <p class="question">${row.lead.replaceAll('η', '<i class="greek">η</i>')}</p>
-      <p>${row.body}</p>
+    const opening = chapterOpening(id, 'heading-' + id, i, {
+      ...row, lead: row.lead.replaceAll('η', '<i class="greek">η</i>')
+    });
+    return `${opening}
       ${experiment || reference(c, formulas)}
     </section>`;
   }).join('\n');
-  return { examplePower: String(Math.round(example.average)), skyline: skyline(c), toc, articles };
+  return { examplePower: String(Math.round(example.average)), skyline: skyline(c), chapterMenu: chapterMenu(c, ids, c.chapters), articles };
 }
