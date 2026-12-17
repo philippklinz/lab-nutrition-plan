@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aus der Stärke im Brot ist Glukose entstanden. Verfolge, wie eine Muskelfaser diesen Zucker aufnimmt, nutzt oder speichert.">
+  <meta name="description" content="Du isst ein Stück Brot und gehst später die Stiege hinauf. Ein Teil des Kohlenstoffs aus dem Brot verlässt deinen Körper mit der Atemluft. Wie hängt das zusammen?">
   <meta name="theme-color" content="#0b1d23">
   <meta name="robots" content="noindex, nofollow">
   <title>Stoffwechsel – Labor 02 – Ernährung</title>
@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="lab.css">
   <link rel="stylesheet" href="metabolism.css">
   <script defer src="metabolism.js"></script>
+  <link rel="stylesheet" href="metabolism-chapters.css">
+  <script defer src="metabolism-chapters.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt</a>
@@ -42,15 +44,362 @@
     </div>
   </header>
   <main id="main" class="metabolism" tabindex="-1">
-    <div class="wrap">
-      <div class="lab-intro">
+    <div class="metabolism-cover" data-theme="dark">
+      <div class="wrap">
         <div class="lab-nav">
           <p class="label">Labor 02 / Stoffwechsel</p>
           <a data-local href="index.html#metabolism">Zur Übersicht</a>
         </div>
-        <h1>Was macht eine Muskelzelle mit <em>Glukose?</em></h1>
-        <p>Aus der Stärke im Brot ist Glukose entstanden. Verfolge, wie eine Muskelfaser diesen Zucker aufnimmt, nutzt oder speichert.</p>
+        <div class="cover-layout">
+          <div>
+            <h1>Was ist eigentlich <em>Stoffwechsel?</em></h1>
+            <p>Du isst ein Stück Brot und gehst später die Stiege hinauf. Ein Teil des Kohlenstoffs aus dem Brot verlässt deinen Körper mit der Atemluft. Wie hängt das zusammen?</p>
+            <div class="chapter-start"><a href="#metabolism">Beim Brot beginnen ↓</a><a href="#muscle">Direkt zur Muskelzelle ↘</a></div>
+          </div>
+          <a class="carbon-trail" href="#balance" aria-label="Die Spur des Kohlenstoffs">
+            <span class="label">Die Spur des Kohlenstoffs</span>
+            <svg viewBox="0 0 620 294" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><defs>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+  <defs>
+    <linearGradient id="crust" x1=".2" y1="0" x2=".6" y2="1">
+      <stop stop-color="#f8c56d"/><stop offset=".36" stop-color="#bd7339"/>
+      <stop offset=".73" stop-color="#995327"/><stop offset="1" stop-color="#563221"/>
+    </linearGradient>
+    <linearGradient id="crumb" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#fff5c3"/><stop offset=".7" stop-color="#f4ce88"/><stop offset="1" stop-color="#d89c58"/>
+    </linearGradient>
+    <pattern id="pores" width="47" height="38" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)">
+      <g fill="#ab6732" fill-opacity=".72" stroke="#ffeab0" stroke-width=".8">
+        <ellipse cx="9" cy="8" rx="4" ry="3"/><ellipse cx="28" cy="19" rx="5" ry="4"/>
+        <ellipse cx="16" cy="29" rx="3" ry="4"/><circle cx="7" cy="20" r="2"/>
+        <path d="M37 3Q44 1 43 7T35 9Q32 5 37 3Z"/>
+        <circle cx="37" cy="32" r="2.6"/><circle cx="44" cy="24" r="1.8"/>
+        <circle cx="23" cy="5" r="2"/><circle cx="15" cy="16" r="1.6"/>
+      </g>
+    </pattern>
+    <path id="slice" d="M16 107C14 79 38 59 64 59C101 58 124 90 125 119L123 139Q123 147 115 147L31 143Q17 142 16 127Z"/>
+  </defs>
+  <g id="loaf" stroke-linejoin="round">
+    <path d="M13 131L9 99C9 62 70 21 117 15C163 9 205 39 210 82C214 110 190 135 126 152L30 149Z" fill="url(#crust)" stroke="#ffcd84" stroke-width="2"/>
+    <path d="M44 47Q64 21 103 41Q116 48 124 66Q103 43 83 44Q56 42 44 47ZM78 29Q113 5 146 41Q151 48 154 57Q128 23 78 29ZM123 18Q163 11 181 49Q154 22 123 18Z" fill="#754022"/>
+    <path d="M49 46Q94 38 120 64M85 28Q129 20 151 56M128 19Q161 22 179 48" stroke="#ffe2a2" stroke-width="3" fill="none"/>
+    <path d="M138 130Q180 115 201 95M143 117Q158 114 170 106" stroke="#f8b25e" fill="none" stroke-width="1.6"/>
+    <g fill="#ffdf91">
+      <ellipse cx="128" cy="72" rx="5" ry="2"/><ellipse cx="154" cy="68" rx="4" ry="2"/>
+      <ellipse cx="182" cy="62" rx="5" ry="2"/><ellipse cx="146" cy="84" rx="2" ry="3"/>
+      <ellipse cx="166" cy="87" rx="4" ry="2"/><ellipse cx="192" cy="80" rx="4" ry="2"/>
+      <ellipse cx="162" cy="50" rx="3" ry="2"/><ellipse cx="117" cy="38" rx="4" ry="2"/>
+      <ellipse cx="138" cy="95" rx="4" ry="2"/>
+    </g>
+    <use href="#slice" fill="url(#crumb)" stroke="#86491c" stroke-width="5"/>
+    <use href="#slice" fill="url(#pores)" stroke="#ffd889" stroke-width="2"/>
+  </g>
+</svg>
+
+    <marker id="way" viewBox="0 0 10 10" markerWidth="4.5" markerHeight="4.5" refX="8" refY="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5 0 10Z" fill="#70e7d2"/>
+    </marker>
+    <radialGradient id="oxygen-ball" cx=".35" cy=".2">
+      <stop stop-color="#f2ffff"/><stop offset=".45" stop-color="#8fdfda"/><stop offset="1" stop-color="#267b8a"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#3b6469" stroke-width="1">
+    <path d="M6 22H614M6 266H614M6 13V31M614 13V31M6 257V275M614 257V275"/>
+    <path d="M31 22v6M31 260v6"/><path d="M62 22v6M62 260v6"/><path d="M93 22v6M93 260v6"/><path d="M124 22v6M124 260v6"/><path d="M155 22v6M155 260v6"/><path d="M186 22v6M186 260v6"/><path d="M217 22v6M217 260v6"/><path d="M248 22v6M248 260v6"/><path d="M279 22v6M279 260v6"/><path d="M310 22v6M310 260v6"/><path d="M341 22v6M341 260v6"/><path d="M372 22v6M372 260v6"/><path d="M403 22v6M403 260v6"/><path d="M434 22v6M434 260v6"/><path d="M465 22v6M465 260v6"/><path d="M496 22v6M496 260v6"/><path d="M527 22v6M527 260v6"/><path d="M558 22v6M558 260v6"/><path d="M589 22v6M589 260v6"/>
+  </g>
+  <g transform="translate(4 56) scale(0.87)"><use href="#loaf"/></g>
+  <circle cx="69" cy="147" r="20" stroke="#fff4d8" stroke-width="2"/>
+  <path d="M84 133Q170 48 260 107" stroke="#ffcc78" stroke-width="2" stroke-dasharray="4 7"/>
+  <circle cx="312" cy="131" r="77" fill="#173440" stroke="#437078"/>
+  <path d="M312 45v16M312 201v16M226 131h16M382 131h16" stroke="#72b5b4"/>
+  <g stroke="#ffc574" stroke-width="5">
+    <path d="M270 131L291 97H333L354 131 333 165H291ZM291 97L273 70"/>
+  </g>
+  <circle cx="270" cy="131" r="10" fill="url(#gold)"/><circle cx="291" cy="97" r="10" fill="url(#gold)"/><circle cx="354" cy="131" r="10" fill="url(#gold)"/><circle cx="333" cy="165" r="10" fill="url(#gold)"/><circle cx="291" cy="165" r="10" fill="url(#gold)"/><circle cx="273" cy="70" r="10" fill="url(#gold)"/>
+  <circle cx="333" cy="97" r="10" fill="url(#oxygen-ball)"/>
+  <path d="M355 131H503" stroke="#ffc574" stroke-width="2" stroke-dasharray="4 7"/>
+  <g transform="translate(523 131) rotate(-25)">
+    <path d="M-55 -4H55M-55 4H55" stroke="#bfe7df" stroke-width="3"/>
+    <circle cx="-53" cy="0" r="25" fill="url(#oxygen-ball)"/><circle cx="0" cy="0" r="21" fill="url(#gold)"/><circle cx="53" cy="0" r="25" fill="url(#oxygen-ball)"/>
+  </g>
+  <text x="98" y="239" class="">Brot</text><text x="312" y="239" class="">Glukose</text><text x="523" y="239" class="">Atemluft</text>
+  </svg>
+          </a>
+        </div>
       </div>
+    </div>
+    <nav class="chapter-nav" aria-label="Kapitel">
+    <div class="wrap">
+      <details>
+        <summary>Kapitel</summary>
+        <div class="directory"><a href="#metabolism"><b>01</b> Abbau und Aufbau</a><a href="#nutrients"><b>02</b> Nährstoffe</a><a href="#glucose"><b>03</b> Vom Brot zur Glukose</a><a href="#transport"><b>04</b> Verteilung im Körper</a><a href="#atp"><b>05</b> Energie und ATP</a><a href="#muscle"><b>06</b> Die Muskelzelle</a><a href="#network"><b>07</b> Stoffwechselnetz</a><a href="#day"><b>08</b> Ein Tag im Körper</a><a href="#balance"><b>09</b> Materie und Atemluft</a></div>
+      </details>
+      <span class="reading-position"></span>
+      <div class="quick"><a href="#metabolism" title="Abbau und Aufbau" aria-label="01 Abbau und Aufbau">01</a><a href="#nutrients" title="Nährstoffe" aria-label="02 Nährstoffe">02</a><a href="#glucose" title="Vom Brot zur Glukose" aria-label="03 Vom Brot zur Glukose">03</a><a href="#transport" title="Verteilung im Körper" aria-label="04 Verteilung im Körper">04</a><a href="#atp" title="Energie und ATP" aria-label="05 Energie und ATP">05</a><a href="#muscle" title="Die Muskelzelle" aria-label="06 Die Muskelzelle">06</a><a href="#network" title="Stoffwechselnetz" aria-label="07 Stoffwechselnetz">07</a><a href="#day" title="Ein Tag im Körper" aria-label="08 Ein Tag im Körper">08</a><a href="#balance" title="Materie und Atemluft" aria-label="09 Materie und Atemluft">09</a></div>
+    </div>
+  </nav>
+    <div class="wrap chapters">
+      <noscript><p>Du kannst alle Kapitel und Erklärungen lesen. Aktiviere JavaScript, um zwischen den Ansichten zu wechseln und die Versuche zu verändern.</p></noscript>
+      <section class="chapter" id="metabolism" aria-labelledby="chapter-title-1">
+    <div class="chapter-text">
+      <p class="label">01 / Abbau und Aufbau</p>
+      <h2 id="chapter-title-1">Was verändert sich im Körper?</h2>
+      <p>Stoffwechsel, auch Metabolismus genannt, umfasst alle chemischen Reaktionen in deinem Körper. Was das bedeutet, lässt sich an einem Stück Brot verfolgen. Bei der Verdauung wird die Stärke darin in kleine Zuckerbausteine zerlegt. Was passiert mit ihnen?</p>
+      <p>Eine Zelle ist eine kleine, von einer Hülle umgebene Einheit des Körpers. Eine Muskelzelle kann Zuckerbausteine zu einem Vorrat verknüpfen oder sie abbauen, wenn du die Stiege hinaufgehst. In beiden Fällen verändern sich Bindungen zwischen Atomen. So entstehen aus denselben Atomen andere Stoffe.</p>
+    </div><div class="investigation" data-topic="metabolism">
+    <div class="illustration" data-theme="dark"><svg viewBox="0 0 470 369" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><svg x="100" y="12" width="270" height="340" viewBox="0 0 310 416">
+    <defs>
+    <linearGradient id="glass" x2="1" y2=".2">
+      <stop stop-color="#4f8895" stop-opacity=".47"/><stop offset=".5" stop-color="#3e7079" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#4e909c" stop-opacity=".43"/>
+    </linearGradient>
+    <linearGradient id="tissue" x2=".28" y2=".94">
+      <stop stop-color="#88f8db"/><stop offset="1" stop-color="#287d83"/>
+    </linearGradient>
+    <linearGradient id="highlight" x2=".28" y2=".94">
+      <stop stop-color="#ffeaac"/><stop offset=".55" stop-color="#efac58"/><stop offset="1" stop-color="#bd6540"/>
+    </linearGradient>
+    <path id="half" d="M155 8C136 8 123 20 123 42L125 53Q119 49 121 60Q122 69 128 70L131 81L140 91L139 103Q130 113 91 119Q69 123 66 149L62 192L50 234L46 258L27 322L18 340L15 359L20 378L28 385L33 379L39 358L38 345L47 325L73 269L77 251L88 221L97 172Q96 198 102 221Q111 254 98 290Q86 323 94 369L101 414H155Z"/>
+    <g id="arm">
+      <path d="M96 124Q66 130 72 170L91 151Q95 144 96 124ZM73 178Q86 157 89 167Q88 199 72 225Q58 228 73 178ZM59 238L71 230Q75 258 39 320L34 319Z"/>
+      <path d="M101 315Q109 300 119 311Q149 349 145 407L110 406Q84 342 101 315Z"/>
+      <path fill="none" d="M104 320Q98 354 121 400M111 325Q127 346 135 401M70 208L83 179M58 254L45 297" stroke="#bae8dc"/>
+    </g>
+    <path id="adipose" d="M105 231Q119 241 123 267L116 292L99 306Q112 261 105 231Z"/>
+    <path id="lung" d="M144 140Q139 124 120 140Q100 163 106 198Q116 192 137 192Q146 180 144 140Z"/>
+  </defs>
+  <g stroke="#75a0a9" stroke-width="1.25" fill="url(#glass)">
+    <use href="#half"/><use href="#half" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g stroke="#74a1ac" opacity=".58">
+    <path d="M126 54Q135 49 145 54M165 54Q175 49 184 54M152 69Q155 71 158 69M148 78H162M140 91Q155 102 170 91M98 125L143 130L155 135L167 130L212 125M103 284L155 315L207 284M155 314V357M103 205Q132 189 155 201Q178 189 207 205" />
+    <path d="M155 136V283" stroke-dasharray="3 7"/>
+    <path d="M119 130Q91 141 104 197M191 130Q219 141 206 197M131 102L148 125M179 102L162 125"/>
+  </g>
+  <g data-tissue="other">
+    <use href="#lung"/><use href="#lung" transform="translate(310 0) scale(-1 1)"/>
+    <path d="M155 108V148L135 167M155 148L174 167M127 271Q140 261 158 269T184 269L180 287Q149 297 129 285Z" fill="none" stroke-width="4"/>
+  </g>
+  <g data-tissue="muscle">
+    <use href="#arm"/><use href="#arm" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g data-tissue="fat">
+    <use href="#adipose"/><use href="#adipose" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g data-tissue="brain">
+    <path d="M155 19C144 13 135 22 134 27Q123 34 131 43Q136 50 146 46L155 49L164 46Q174 50 179 43Q187 34 176 27C175 22 166 13 155 19Z"/>
+    <path d="M155 19V48M134 27Q144 23 146 34M176 27Q166 23 164 34M131 42Q132 34 138 37M179 42Q178 34 172 37M146 46L149 40M164 46L161 40" fill="none" stroke="#276361"/>
+  </g>
+  <g data-tissue="heart">
+    <path d="M155 172Q146 164 152 156Q154 153 157 159L160 150Q156 142 165 142Q173 141 172 151L165 155L171 158C183 160 185 178 179 190Q157 184 155 172Z"/>
+    <path d="M160 163Q171 161 176 183M163 165L162 174" stroke="#215959" fill="none"/>
+  </g>
+  <g data-tissue="liver">
+    <path d="M110 225Q107 197 132 198L177 205Q174 215 147 217Q129 232 110 225Z"/>
+    <path d="M145 201Q148 209 144 217" stroke="#205a58"/>
+  </g>
+  <g data-tissue="kidneys">
+    <path d="M141 234Q132 225 126 237Q121 249 132 254Q141 256 141 248Q134 243 141 234ZM169 231Q178 222 184 234Q189 246 178 251Q169 253 169 245Q176 240 169 231Z"/>
+  </g>
+</svg>
+    <g data-lit="012"><text x="60" y="63" class="">Nahrung</text><g transform="translate(30 65) scale(0.25)"><use href="#loaf"/></g>
+      <path class="route-line" data-lit="012" d="M99 81H153L203 72" marker-end="url(#way)"/></g>
+    <g data-lit="01"><text x="62" y="163" class="">Sauerstoff</text><path class="route-line" data-lit="01" d="M27 180H144L193 151" marker-end="url(#way)"/>
+
+      <text x="391" y="48" class="">Atemluft</text><path class="route-line" data-lit="01" d="M266 71H439" marker-end="url(#way)"/>
+      <text x="407" y="159" class="">Wärme</text>
+      <path d="M369 181q8 -11 16 0t16 0t16 0t16 0M369 192q8 -11 16 0t16 0t16 0t16 0" stroke="#ffbf70" stroke-width="3"/>
+      <text x="405" y="304" class="">Arbeit</text><path class="route-line" data-lit="01" d="M280 314H438" marker-end="url(#way)"/></g>
+    <g data-lit="02"><text x="61" y="266" class="">Vorrat</text>
+      <path class="route-line" data-lit="02" d="M98 260H121L198 188" marker-end="url(#way)"/>
+      <text x="58" y="324" class="">Aufbau</text><path class="route-line" data-lit="02" d="M101 319H186" marker-end="url(#way)"/></g></svg></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Ausprobieren</strong> Wechsle die Perspektive. Was gelangt über die Körpergrenze, was wird im Körper verändert und wobei wird Energie benötigt?</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="metabolism-result">Austausch</button><button type="button" class="mo-btn" data-view="1" aria-controls="metabolism-result">Abbau</button><button type="button" class="mo-btn" data-view="2" aria-controls="metabolism-result">Aufbau</button></div>
+      <div id="metabolism-result" aria-live="polite"><div data-explanation="0"><h3>Der Körper ist ein offenes System</h3><p>Nahrung und Sauerstoff gelangen hinein. Kohlenstoffdioxid, Wasser und andere Stoffe gelangen hinaus. Außerdem gibt der Körper Wärme ab und kann Arbeit an seiner Umgebung verrichten. Die Zeichnung zeigt eine Auswahl dieser Flüsse.</p></div><div data-explanation="1"><h3>Katabolismus macht Energie verfügbar</h3><p>Eine Muskelzelle kann Zucker schrittweise in kleinere Moleküle zerlegen. Beim vollständigen Abbau mit Sauerstoff entstehen Kohlenstoffdioxid und Wasser. Einen Teil der frei werdenden Energie nutzt die Zelle, um Bewegung zu ermöglichen. Ein anderer Teil wird unmittelbar als Wärme frei.</p></div><div data-explanation="2"><h3>Anabolismus braucht Energie</h3><p>Aus vielen kleinen Zuckerbausteinen baut die Zelle ein großes Speichermolekül auf. Aus anderen Bausteinen entstehen etwa die Eiweiße des Muskels. Die Zelle braucht für diese Arbeiten Energie, die ihr unter anderem der Abbau von Nährstoffen liefert.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Ist der Transport im Blut schon eine chemische Reaktion?</h3><p>Stell dir ein Zuckermolekül vor, das vom Darm zur Leber gelangt. Wechselt es nur den Ort, bleibt seine chemische Struktur gleich. Verknüpft die Leber es mit anderen Zuckerbausteinen zu einem Vorrat, entsteht ein anderer Stoff. Transport und chemische Umwandlung greifen ineinander. Aufbau und Abbau laufen im Körper gleichzeitig ab.</p></div>
+    <div class="crosslinks">
+      <a data-local href="01_verdauung.html#small">Verdauung im Dünndarm ↗</a>
+      <details><summary>Zum Weiterlesen</summary><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8327831/">Basics of metabolic reactions</a></li><li><a href="https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works">NIDDK · Your digestive system and how it works</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#nutrients">
+    <b>02</b><span>Welche Bausteine liefert das Brot überhaupt?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="nutrients" aria-labelledby="chapter-title-2">
+    <div class="chapter-text">
+      <p class="label">02 / Nährstoffe</p>
+      <h2 id="chapter-title-2">Was steckt in einem Bissen Brot?</h2>
+      <p>Brot enthält vor allem Stärke und Wasser, dazu unter anderem Eiweiß und etwas Fett. Was die Zelle damit anfangen kann, hängt von der chemischen Struktur des jeweiligen Stoffes ab.</p>
+      <p>Ein Atom ist ein einzelner Baustein eines chemischen Elements, etwa Kohlenstoff. Mehrere miteinander verbundene Atome können ein Molekül bilden. Viele Moleküle in unserer Nahrung sind so groß, dass der Darm sie erst in kleinere Einheiten zerlegen muss. Andere Stoffe können direkt aufgenommen werden.</p>
+    </div><div class="investigation" data-topic="nutrients">
+    <div class="illustration" data-theme="dark"><svg viewBox="0 0 410 266" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><g data-frame="0">
+    <g transform="translate(60 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(110 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(160 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(210 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(260 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(310 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(360 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(186 81) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(236 81) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(286 81) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><text x="205" y="249" class="">Zuckerbausteine</text></g><g data-frame="1">
+    <path d="M35 137Q87 12 135 117T230 114T360 129" stroke="#739aa8" stroke-width="6"/><circle cx="35" cy="137" r="15" fill="#77ddc8"/><circle cx="55" cy="98" r="15" fill="#8cc3ed"/><circle cx="80" cy="80" r="15" fill="#cbb1f4"/><circle cx="110" cy="89" r="15" fill="url(#gold)"/><circle cx="135" cy="117" r="15" fill="#77ddc8"/><circle cx="153" cy="147" r="15" fill="#8cc3ed"/><circle cx="182" cy="166" r="15" fill="#cbb1f4"/><circle cx="211" cy="148" r="15" fill="url(#gold)"/><circle cx="230" cy="114" r="15" fill="#77ddc8"/><circle cx="249" cy="88" r="15" fill="#8cc3ed"/><circle cx="278" cy="67" r="15" fill="#cbb1f4"/><circle cx="313" cy="72" r="15" fill="url(#gold)"/><circle cx="337" cy="96" r="15" fill="#77ddc8"/><circle cx="360" cy="129" r="15" fill="#8cc3ed"/><text x="205" y="249" class="">Aminosäuren</text></g><g data-frame="2">
+    <path d="M73 52V178" stroke="#a9e3dd" stroke-width="13"/><g transform="translate(73 52) scale(1)"><path d="M0 0l24 -12 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14" stroke="#ffbf64" stroke-width="9"/></g><g transform="translate(73 115) scale(1)"><path d="M0 0l24 -12 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14" stroke="#ffbf64" stroke-width="9"/></g><g transform="translate(73 178) scale(1)"><path d="M0 0l24 -12 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14" stroke="#ffbf64" stroke-width="9"/></g><text x="205" y="249" class="">Fettsäuren</text></g><g data-frame="3">
+    <path d="M130 160L205 86 280 160" stroke="#85b5bd" stroke-width="8"/>
+        <circle cx="205" cy="86" r="45" fill="url(#oxygen-ball)"/><text x="205" y="92" class="ink">O</text>
+        <circle cx="130" cy="160" r="25" fill="#d6f1f3"/><text x="130" y="166" class="ink">H</text><circle cx="280" cy="160" r="25" fill="#d6f1f3"/><text x="280" y="166" class="ink">H</text><text x="205" y="249" class="">Wasser</text></g><g data-frame="4">
+    <path d="M104 79Q110 47 145 47H265Q300 47 306 79L313 140Q304 180 266 180H144Q106 180 97 140Z"
+        fill="#173b44" stroke="#77ddc8" stroke-width="3" stroke-dasharray="4 6"/><text x="205" y="133" class="vitamin">B₁</text><text x="205" y="249" class="">Vitamine</text></g><g data-frame="5">
+    <circle cx="81" cy="111" r="44" fill="#23525a"/><text x="81" y="119" class="ions">Na⁺</text><circle cx="205" cy="111" r="44" fill="#23525a"/><text x="205" y="119" class="ions">K⁺</text><circle cx="329" cy="111" r="44" fill="#23525a"/><text x="329" y="119" class="ions">Ca²⁺</text><text x="205" y="249" class="">Mineralstoffe</text></g></svg></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Ausprobieren</strong> Vergleiche, in welcher Form die Stoffe in der Nahrung vorkommen, was der Darm aufnimmt und wofür der Körper es nutzt. Die Symbole stehen für ausgewählte Beispiele.</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="nutrients-result">Kohlenhydrate</button><button type="button" class="mo-btn" data-view="1" aria-controls="nutrients-result">Eiweiß</button><button type="button" class="mo-btn" data-view="2" aria-controls="nutrients-result">Fett</button><button type="button" class="mo-btn" data-view="3" aria-controls="nutrients-result">Wasser</button><button type="button" class="mo-btn" data-view="4" aria-controls="nutrients-result">Vitamine</button><button type="button" class="mo-btn" data-view="5" aria-controls="nutrients-result">Mineralstoffe</button></div>
+      <div id="nutrients-result" aria-live="polite"><div data-explanation="0"><h3>Stärke besteht aus vielen Zuckerbausteinen</h3><p>Getreide und Kartoffeln speichern Kohlenhydrate als Stärke. Bei der Verdauung entsteht daraus Glukose, ein einzelnes Zuckermolekül. Der Körper kann Glukose abbauen oder speichern. Auch die Stärke im Brot ist also eine Quelle von Zuckerbausteinen.</p></div><div data-explanation="1"><h3>Eine Kette mit einer bestimmten Reihenfolge</h3><p>Proteine heißen auch Eiweiße. Im Brot stammen sie zum Beispiel aus dem Getreide. Der Darm nimmt einzelne Aminosäuren und kurze Ketten daraus auf. Aus Aminosäuren baut der Körper eigene Proteine, etwa Muskelbestandteile und Verdauungsenzyme. Die Reihenfolge beeinflusst Form und Funktion.</p></div><div data-explanation="2"><h3>Drei lange Ketten an einem kleinen Gerüst</h3><p>Ein typisches Nahrungsfett besteht aus Glycerin und drei Fettsäuren. Bei der Verdauung werden meist zwei Fettsäuren abgetrennt. Darmzellen setzen die Teile wieder zu Fett zusammen. Der Körper speichert Fett, gewinnt Energie aus Fettsäuren und nutzt sie auch für den Aufbau von Zellhüllen.</p></div><div data-explanation="3"><h3>Reaktionsraum und Reaktionspartner</h3><p>Wasser kann die Darmwand direkt passieren. Viele Stoffe lösen sich darin und gelangen so mit dem Blut zu den Zellen. Bei der Spaltung von Stärke wird Wasser sogar chemisch verbraucht. Solche Reaktionen heißen Hydrolysen.</p></div><div data-explanation="4"><h3>Kleine Mengen mit bestimmten Aufgaben</h3><p>Vitamine sind verschiedene organische Verbindungen, die wir in kleinen Mengen benötigen. Aus Vitamin B₁ bildet der Körper zum Beispiel einen Helfer für Enzyme, die beim Abbau von Glukose mitwirken. Das Vitamin selbst liefert dabei keine Nahrungsenergie.</p></div><div data-explanation="5"><h3>Geladene Teilchen und feste Strukturen</h3><p>Mineralstoffe wie Natrium gelangen als elektrisch geladene Teilchen, sogenannte Ionen, in den Körper. Natrium und Kalium helfen Nerven und Muskeln, elektrische Signale zu erzeugen. Calcium ist außerdem ein Baustein von Knochen. Mineralstoffe liefern keine Energie.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Warum wird ein Teil des Brotes gar nicht zu Glukose?</h3><p>Auch der Ballaststoff Cellulose besteht aus Glukosebausteinen. Sie sind anders miteinander verbunden als in Stärke. Uns fehlt das passende Enzym für diese Bindungen. Ballaststoffe gelangen daher weitgehend in den Dickdarm. Darmbakterien können einen Teil davon verarbeiten.</p></div>
+    <div class="crosslinks">
+      
+      <details><summary>Zum Weiterlesen</summary><ul><li><a href="https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works">NIDDK · Your digestive system and how it works</a></li><li><a href="https://www.gesundheit.gv.at/leben/ernaehrung/info/kohlenhydrate.html">Gesundheitsportal Österreich · Kohlenhydrate und Ballaststoffe</a></li><li><a href="https://www.gesundheit.gv.at/leben/ernaehrung/vitamine-mineralstoffe.html">Gesundheitsportal Österreich · Vitamine und Mineralstoffe</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK554545/">Biochemistry · Nutrients</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#glucose">
+    <b>03</b><span>Wie wird aus der Stärke ein einzelnes Zuckermolekül?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="glucose" aria-labelledby="chapter-title-3">
+    <div class="chapter-text">
+      <p class="label">03 / Vom Brot zur Glukose</p>
+      <h2 id="chapter-title-3">Warum kann Brot beim Kauen süß werden?</h2>
+      <p>Die Stärke im Mehl stammt aus winzigen Körnern in den Zellen des Getreides. Beim Backen quellen viele dieser Körner mit Wasser auf. Beim Kauen vermischt sich die Brotkrume mit Speichel. Schon jetzt beginnt sich die Stärke chemisch zu verändern.</p>
+      <p>Dabei hilft Amylase. Sie ist ein Enzym, also ein Molekül, das eine bestimmte chemische Reaktion beschleunigt. Wie eine Schere, die nur an bestimmten Stellen schneidet, spaltet sie einige der Verbindungen in Stärke. Es entstehen kürzere Ketten und unter anderem der süß schmeckende Zweifachzucker Maltose.</p>
+    </div><div class="investigation" data-topic="glucose">
+    <div class="illustration" data-theme="dark"><svg viewBox="0 0 410 266" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><g data-frame="0">
+    <g transform="translate(64 1) scale(1.28)"><use href="#loaf"/></g><text x="205" y="249" class="">Brotkrume</text></g><g data-frame="1">
+    <ellipse cx="189" cy="112" rx="12" ry="10"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="191" cy="112" rx="28" ry="20"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="193" cy="112" rx="44" ry="30"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="195" cy="112" rx="60" ry="40"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="197" cy="112" rx="76" ry="50"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="199" cy="112" rx="92" ry="60"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="201" cy="112" rx="108" ry="70"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="203" cy="112" rx="124" ry="80"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="205" cy="112" rx="140" ry="90"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><text x="205" y="249" class="">Stärkekorn</text></g><g data-frame="2">
+    <g transform="translate(48 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(98 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(148 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(216 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(266 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(316 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(366 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><path d="M183 73V164" stroke="#90ffee" stroke-dasharray="6 6" stroke-width="2"/><text x="205" y="249" class="">Kettenausschnitt</text></g><g data-frame="3">
+    <image href="assets/metabolism/glucose.svg" width="410" height="215"/><text x="205" y="249" class="">Glukose</text></g></svg></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Ausprobieren</strong> Vergrößere den Ausschnitt in vier Schritten. Achte beim letzten Schritt darauf, wo das sechste Kohlenstoffatom sitzt.</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="glucose-result">Brot</button><button type="button" class="mo-btn" data-view="1" aria-controls="glucose-result">Stärkekorn</button><button type="button" class="mo-btn" data-view="2" aria-controls="glucose-result">Kette</button><button type="button" class="mo-btn" data-view="3" aria-controls="glucose-result">Glukose</button></div>
+      <div id="glucose-result" aria-live="polite"><div data-explanation="0"><h3>Von der Scheibe zur Krume</h3><p>Die Poren im Brot sind Gasräume. In den Wänden zwischen den Poren steckt ein Gemisch aus Wasser, Stärke und Proteinen. Ein Stärkekorn ist viel kleiner als eine dieser sichtbaren Poren.</p></div><div data-explanation="1"><h3>Viele Ketten auf engstem Raum</h3><p>Ein Stärkekorn enthält sehr viele Moleküle. Amylose besteht überwiegend aus langen unverzweigten Ketten von Glukosebausteinen. Amylopektin besitzt zusätzlich Seitenäste. Hier siehst du ein schematisches Korn vor dem Backen.</p></div><div data-explanation="2"><h3>Aus langen Ketten werden kurze Stücke</h3><p>Jedes Sechseck steht für einen gebundenen Glukosebaustein. Nach der Speichelamylase setzt im Dünndarm Amylase aus der Bauchspeicheldrüse die Spaltung fort. Enzyme an der Oberfläche der Darmzellen zerlegen die verbliebenen Stücke in einzelne Glukosemoleküle. Erst jetzt kann der Darm sie als Einfachzucker aufnehmen.</p></div><div data-explanation="3"><h3>C₆H₁₂O₆ ist die Summenformel</h3><p>Glukose oder Traubenzucker ist ein Einfachzucker. Seine Summenformel lautet C₆H₁₂O₆. Ein Molekül enthält sechs Kohlenstoffatome (C), zwölf Wasserstoffatome (H) und sechs Sauerstoffatome (O). In der gezeigten Ringform bilden fünf C und ein O den Ring. Das sechste C steckt in der seitlichen Gruppe CH₂OH. An Kohlenstoff gebundene H sind in der Zeichnung weitgehend weggelassen.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Warum zerlegt der Körper Stärke, um wieder Ketten zu bauen?</h3><p>Die langen Stärkeketten können die Darmwand nicht als solche passieren. Die einzelnen Glukosemoleküle lassen sich aufnehmen, im Blut verteilen und genau dort weiterverarbeiten, wo man sie braucht. Leber und Muskeln bauen daraus Glykogen auf. Diese stark verzweigte Speicherform bietet viele Enden, an denen gleichzeitig Bausteine angefügt oder abgelöst werden können.</p></div>
+    <div class="crosslinks">
+      <a data-local href="01_verdauung.html#small">Verdauung im Dünndarm ↗</a>
+      <details><summary>Zum Weiterlesen</summary><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10710865/">Carbohydrates · Nordic Nutrition Recommendations 2023</a></li><li><a href="https://pubchem.ncbi.nlm.nih.gov/compound/D-Glucose">PubChem · D-Glucose</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4802397/">Glycogen metabolism in humans</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#transport">
+    <b>04</b><span>Welche Wege nehmen die Bausteine hinter der Darmwand?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="transport" aria-labelledby="chapter-title-4">
+    <div class="chapter-text">
+      <p class="label">04 / Verteilung im Körper</p>
+      <h2 id="chapter-title-4">Wer bekommt die Glukose?</h2>
+      <p>Hinter der Darmwand liegen winzige Blutgefäße, die Kapillaren. Hier beginnt für die Glukose der Weg zum Muskel. Das Blut aus dem Darm fließt dabei zuerst zur Leber.</p>
+      <p>Das Blut verteilt Stoffe. Welche Zellen sie aufnehmen, nutzen oder abgeben, hängt unter anderem von Hormonen ab. Das sind Botenstoffe, die über das Blut zu Zellen gelangen. Nur Zellen mit passender Empfangsstelle, dem Rezeptor, reagieren auf das jeweilige Signal.</p>
+    </div><div class="investigation" data-topic="transport">
+    <div class="illustration" data-theme="dark"><label class="zoom-label"><input type="checkbox" autocomplete="off"> Grafik vergrößern</label>
+       <div class="chart-scroll"><svg viewBox="0 0 464 385" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+    <path class="route-line" data-lit="0" d="M155 40H78V137" marker-end="url(#way)"/>
+    <text x="78" y="99" class="hint">Pfortader</text>
+    <path class="route-line" data-lit="1" d="M309 40H390V137" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="03" d="M78 184V252H148" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="1" d="M390 184V252H316" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="23" d="M232 183V229" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="23" d="M154 241L104 184" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="012" d="M201 274L109 334" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="12" d="M263 274L355 334" marker-end="url(#way)"/>
+    <g class="route-node" data-lit="01">
+  <rect x="155" y="21" width="154" height="38"/><text x="232" y="46" class="">Dünndarm</text></g>
+    <g class="route-node" data-lit="023">
+  <rect x="20.5" y="141" width="115" height="38"/><text x="78" y="166" class="">Leber</text></g>
+    <g class="route-node" data-lit="1">
+  <rect x="334" y="141" width="112" height="38"/><text x="390" y="166" class="">Lymphe</text></g>
+    <g class="route-node" data-lit="23">
+  <rect x="141.5" y="141" width="181" height="38"/><text x="232" y="166" class="">Bauchspeicheldrüse</text></g>
+    <g class="route-node" data-lit="0123">
+  <rect x="153.5" y="233" width="157" height="38"/><text x="232" y="258" class="">Blutkreislauf</text></g>
+    <g class="route-node" data-lit="012">
+  <rect x="21.5" y="338" width="151" height="38"/><text x="97" y="363" class="">Muskel</text></g>
+    <g class="route-node" data-lit="12">
+  <rect x="291.5" y="338" width="151" height="38"/><text x="367" y="363" class="">Fettgewebe</text></g></svg></div></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Ausprobieren</strong> Verfolge zuerst zwei Nährstoffe. Vergleiche ihre Wege dann mit den beiden Signalen aus der Bauchspeicheldrüse. Die Pfeile fassen mehrere Transportabschnitte zusammen.</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="transport-result">Glukose</button><button type="button" class="mo-btn" data-view="1" aria-controls="transport-result">Nahrungsfett</button><button type="button" class="mo-btn" data-view="2" aria-controls="transport-result">Insulin</button><button type="button" class="mo-btn" data-view="3" aria-controls="transport-result">Glukagon</button></div>
+      <div id="transport-result" aria-live="polite"><div data-explanation="0"><h3>Zuerst zur Leber</h3><p>Die Pfortader sammelt nährstoffreiches Blut aus dem Darm und führt es zur Leber. Die Leber kann Glukose speichern oder weitergeben. Über Herz und Kreislauf gelangt ein Teil bis zu den Kapillaren des Muskels. Auch die meisten aufgenommenen Aminosäuren erreichen zuerst die Leber.</p></div><div data-explanation="1"><h3>Ein Umweg über die Lymphe</h3><p>Für die meisten langkettigen Nahrungsfette schnüren Darmzellen kleine Transportpakete, die Chylomikronen. Sie gelangen zunächst in die Lymphe, die Flüssigkeit in einem eigenen Gefäßsystem. Dieses mündet in den Blutkreislauf. Dort können beispielsweise Muskeln und Fettgewebe Fettsäuren aus den Paketen aufnehmen.</p></div><div data-explanation="2"><h3>Nach dem Essen Vorräte anlegen</h3><p>Steigt der Glukosegehalt im Blut nach dem Brot, geben bestimmte Zellen der Bauchspeicheldrüse mehr Insulin ab. Das Signal erleichtert Muskel- und Fettzellen die Aufnahme von Glukose. In der Leber begünstigt es den Aufbau von Glykogen und bremst die Abgabe von Glukose.</p></div><div data-explanation="3"><h3>Zwischen Mahlzeiten Glukose bereitstellen</h3><p>Bei sinkendem Blutzucker kann die Bauchspeicheldrüse mehr Glukagon abgeben. Es wirkt vor allem an der Leber. Diese kann Glykogen abbauen und neue Glukose bilden. Die freigesetzte Glukose gelangt ins Blut. Der Skelettmuskel baut seinen Vorrat dagegen vor allem für sich selbst ab.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Kann der Muskel auch bei wenig Insulin Glukose aufnehmen?</h3><p>Ja. Sobald sich Muskelfasern zusammenziehen, löst das einen weiteren Signalweg aus. Auch er bringt zusätzliche Transportproteine in die Zellhülle. In Kapitel 06 kannst du im Experiment das Insulinsignal schwach lassen und allein die Muskelaktivität erhöhen.</p></div>
+    <div class="crosslinks">
+      <a  href="#glucose">Glukose als Molekül ↗</a>
+      <details><summary>Zum Weiterlesen</summary><ul><li><a href="https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works">NIDDK · Your digestive system and how it works</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7000543/">Intestinal lymphatics and lipid transport</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK279127/">Endotext · Glucagon physiology</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/">Hepatic glucose production</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#atp">
+    <b>05</b><span>Was gewinnt der Muskel eigentlich beim Abbau von Zucker?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="atp" aria-labelledby="chapter-title-5">
+    <div class="chapter-text">
+      <p class="label">05 / Energie und ATP</p>
+      <h2 id="chapter-title-5">Wie treibt eine Reaktion einen Schritt an?</h2>
+      <p>Ein Muskel braucht bei jedem Schritt Energie. Auch eine ruhende Zelle arbeitet. Sie pumpt beispielsweise geladene Teilchen durch ihre Hülle. Wie gelangt die Energie aus dem Abbau der Nahrung dorthin, wo die Zelle sie braucht?</p>
+      <p>Um chemische Bindungen zu lösen, braucht man Energie. Wenn neue Bindungen entstehen, wird Energie frei. Beim vollständigen Abbau von Glukose mit Sauerstoff wird in der Summe Energie frei. Enzyme erlauben den Ablauf in kleinen Schritten. Sie senken die Energiehürde für die jeweilige Reaktion.</p>
+    </div><div class="investigation" data-topic="atp">
+    <div class="illustration" data-theme="dark"><svg viewBox="0 0 430 298" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+    <text x="215" y="26" class="">Energie aus Abbau</text>
+    <path d="M172 104H260" stroke="#fdd892" stroke-width="4"/>
+    <g transform="translate(21 0) scale(1)"><circle cx="151" cy="104" r="17" fill="url(#gold)"/><text x="151" y="110" class="ink">P</text><circle cx="195" cy="104" r="17" fill="url(#gold)"/><text x="195" y="110" class="ink">P</text><circle cx="239" cy="104" r="17" fill="url(#gold)"/><text x="239" y="110" class="ink">P</text></g>
+    <text x="215" y="73" class="">ATP</text>
+    <g transform="translate(0 128) scale(1)"><path d="M151 104H194" stroke="#fdd892" stroke-width="4"/><circle cx="151" cy="104" r="17" fill="url(#gold)"/><text x="151" y="110" class="ink">P</text><circle cx="195" cy="104" r="17" fill="url(#gold)"/><text x="195" y="110" class="ink">P</text></g>
+    <circle cx="286" cy="232" r="17" fill="url(#gold)"/><text x="286" y="238" class="ink">P</text>
+    <text x="171" y="201" class="">ADP</text><text x="240" y="239" class="">+</text><text x="286" y="201" class="">Phosphat</text>
+    <path class="route-line" data-lit="02" d="M119 232C30 232 30 104 154 104" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="1" d="M278 104C393 104 393 232 308 232" marker-end="url(#way)"/>
+    <text x="76" y="169" class="hint">Neu bilden</text><text x="357" y="169" class="hint">Arbeit</text>
+    <text x="217" y="285" class="">Zellarbeit und Wärme</text></svg></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Ausprobieren</strong> Verfolge den Kreislauf eines Energieträgers. Wechsle zwischen der Neubildung von ATP und seinem Einsatz im Muskel. Wofür wird Sauerstoff gebraucht?</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="atp-result">ATP bilden</button><button type="button" class="mo-btn" data-view="1" aria-controls="atp-result">ATP einsetzen</button><button type="button" class="mo-btn" data-view="2" aria-controls="atp-result">Sauerstoff</button></div>
+      <div id="atp-result" aria-live="polite"><div data-explanation="0"><h3>Die Zelle investiert Energie</h3><p>ATP steht für Adenosintriphosphat. Die drei Kreise sind seine drei Phosphatgruppen. Die Zelle kann an ADP, das zwei davon trägt, ein weiteres Phosphat anfügen. Dafür braucht sie Energie. Diese kann aus dem schrittweisen Abbau von Glukose oder Fettsäuren stammen.</p></div><div data-explanation="1"><h3>Die Zelle koppelt die Reaktion an Arbeit</h3><p>Bei der Reaktion von ATP mit Wasser entstehen ADP und freies Phosphat. Insgesamt wird dabei nutzbare Energie frei. Im Muskel verändert ein Protein namens Myosin im Verlauf dieses Zyklus seine Form. Viele solcher Zyklen bewegen die Eiweißfäden im Muskel gegeneinander. ADP und Phosphat stehen danach wieder zur Verfügung.</p></div><div data-explanation="2"><h3>Warum wir beim Gehen atmen</h3><p>In den Mitochondrien, kleinen Strukturen der Zelle, durchlaufen elektrisch geladene Teilchen namens Elektronen eine Kette von Proteinen. Die dabei frei werdende Energie hilft, ATP neu zu bilden. Sauerstoff nimmt am Ende Elektronen auf und bildet mit Wasserstoffionen Wasser. Ohne diesen letzten Schritt käme die Kette zum Stillstand.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Wird Glukose dabei zu ATP?</h3><p>Verfolge Stoffe und Energie getrennt. Die Zelle setzt ADP und Phosphat wieder zu ATP zusammen. Die Energie dafür kann aus dem Abbau von Glukose stammen. Deren Kohlenstoffatome verlassen den Körper beim vollständigen Abbau letztlich als Kohlenstoffdioxid. Etwas ATP entsteht schon vor dem Einsatz von Sauerstoff, wie du gleich bei der Glykolyse sehen wirst.</p></div>
+    <div class="crosslinks">
+      <a  href="#metabolism">Abbau und Aufbau ↗</a>
+      <details><summary>Zum Weiterlesen</summary><ul><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK26838/">Alberts et al. · Catalysis and the use of energy by cells</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK26882/">Alberts et al. · How cells obtain energy from food</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#muscle">
+    <b>06</b><span>Wo spielen sich diese Vorgänge in einer echten Muskelzelle ab?</span><span aria-hidden="true">→</span>
+  </a></section>
+      <section class="chapter" id="muscle" aria-labelledby="chapter-title-6">
+    <div class="chapter-text">
+      <p class="label">06 / Die Muskelzelle</p>
+      <h2 id="chapter-title-6">Was macht eine Muskelzelle mit Glukose?</h2>
+      <p>Jetzt sind wir an der Blutkapillare aus Kapitel 04 angekommen. Die gelben Sechsecke sind die Glukose aus dem Brot. Die Muskelzelle darunter kann ihre Bausteine speichern oder die Energie aus ihrem Abbau nutzen, um ATP zu bilden.</p>
+      <p>Erkunde zuerst den Zellaufbau. Folge dann den Stoffwechselwegen und vergleiche im Experiment den ruhenden Muskel nach einer Mahlzeit mit einem arbeitenden Muskel. Beobachte dabei getrennt, wie sich die Aufnahme von Glukose, der Bedarf an ATP und der Vorrat an Glykogen verändern.</p>
+    </div>
       <nav class="modes" aria-label="Laborbereiche">
         <a data-mode="cell" href="#capillary">Zellaufbau</a>
         <a data-mode="pathways" href="#uptake">Stoffwechselwege</a>
@@ -345,6 +694,7 @@
     <img src="assets/metabolism/glucose.svg" width="360" height="174" alt="α-D-Glucose · C₆H₁₂O₆">
     <p>Glukose ist ein Einfachzucker mit sechs Kohlenstoffatomen. In Wasser bildet sie überwiegend Ringe. In der gezeigten α-Form bilden fünf Kohlenstoffatome und ein Sauerstoffatom den Ring. Das sechste Kohlenstoffatom gehört zur Gruppe CH₂OH.</p>
   </details>
+    <a class="recall" href="#glucose">Nachlesen · 03 Vom Brot zur Glukose</a>
     <nav class="step-controls" aria-label="Zellaufbau">
       
       <a class="mo-btn mo-btn-primary" href="#membrane">Weiter · Zellmembran</a>
@@ -367,6 +717,7 @@
     
     <p>Die Membran der Muskelfaser heißt Sarkolemm. Ihre Phospholipide besitzen einen wasserliebenden Kopf und wasserabweisende Schwänze. Die Köpfe zeigen zur wässrigen Umgebung auf beiden Seiten, die Schwänze liegen einander im Inneren gegenüber.</p>
   </details>
+    <a class="recall" href="#transport">Nachlesen · 04 Verteilung im Körper</a>
     <nav class="step-controls" aria-label="Zellaufbau">
       <a class="mo-btn" href="#capillary">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#glut4">Weiter · Transporter GLUT4</a>
@@ -389,6 +740,7 @@
     
     <p>GLUT4 bindet Glukose, ändert seine Form und gibt den Zucker auf der anderen Seite frei. Der Nettotransport folgt dem Konzentrationsgefälle. Der einzelne Transportvorgang braucht keinen direkten Einsatz des Energieträgers ATP. Der Einbau der Transporter in die Membran kostet die Zelle dagegen Energie.</p>
   </details>
+    <a class="recall" href="#transport">Nachlesen · 04 Verteilung im Körper</a>
     <nav class="step-controls" aria-label="Zellaufbau">
       <a class="mo-btn" href="#membrane">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#cytosol">Weiter · Zellplasma</a>
@@ -411,6 +763,7 @@
     
     <p>Das Enzym Hexokinase überträgt eine Phosphatgruppe von ATP auf das sechste Kohlenstoffatom der Glukose. Das entstandene Glukose-6-phosphat kann die Zelle über GLUT4 nicht wieder verlassen.</p>
   </details>
+    <a class="recall" href="#atp">Nachlesen · 05 Energie und ATP</a>
     <nav class="step-controls" aria-label="Zellaufbau">
       <a class="mo-btn" href="#glut4">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#glycogen">Weiter · Glykogenspeicher</a>
@@ -433,6 +786,7 @@
     
     <p>In einer Kette verbinden sich Glukosebausteine über ihre Kohlenstoffatome 1 und 4. An Verzweigungen entsteht eine Bindung zwischen 1 und 6. Die vielen freien Kettenenden erlauben mehreren Enzymen, gleichzeitig Bausteine hinzuzufügen oder abzutrennen.</p>
   </details>
+    <a class="recall" href="#glucose">Nachlesen · 03 Vom Brot zur Glukose</a>
     <nav class="step-controls" aria-label="Zellaufbau">
       <a class="mo-btn" href="#cytosol">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#mitochondria">Weiter · Mitochondrien</a>
@@ -455,6 +809,7 @@
     
     <p>Die äußere Membran umgibt das Mitochondrium. Die gefaltete innere Membran trennt den Raum zwischen den Membranen von der Matrix. In dieser innersten Flüssigkeit laufen die meisten Reaktionen des Citratzyklus ab.</p>
   </details>
+    <a class="recall" href="#atp">Nachlesen · 05 Energie und ATP</a>
     <nav class="step-controls" aria-label="Zellaufbau">
       <a class="mo-btn" href="#glycogen">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#fibrils">Weiter · Muskelfibrillen</a>
@@ -477,6 +832,7 @@
     
     <p>Ein Abschnitt zwischen zwei Begrenzungslinien heißt Sarkomer. Bindet ATP an den Myosinkopf, löst sich dieser vom Aktin. Die Spaltung von ATP spannt den Kopf vor. Nach erneuter Bindung an Aktin kann der Kopf beim Freisetzen von Phosphat Kraft erzeugen.</p>
   </details>
+    <a class="recall" href="#atp">Nachlesen · 05 Energie und ATP</a>
     <nav class="step-controls" aria-label="Zellaufbau">
       <a class="mo-btn" href="#mitochondria">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#uptake">Stoffwechselwege</a>
@@ -494,6 +850,7 @@
     
     <p>Insulin bindet außen an ein Rezeptoreiweiß. Eine Folge von Signalen bewirkt, dass kleine Bläschen mit GLUT4 mit der Zellmembran verschmelzen. Muskelarbeit kann diesen Transport auch bei schwachem Insulinsignal anregen.</p>
   </details>
+    <a class="recall" href="#transport">Nachlesen · 04 Verteilung im Körper</a>
     <nav class="step-controls" aria-label="Stoffwechselwege">
       <a class="mo-btn" href="#fibrils">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#glycolysis">Weiter · Glykolyse</a>
@@ -511,6 +868,7 @@
     
     <p>Beim Abbau nimmt ein Hilfsmolekül namens NAD⁺ Elektronen auf. Pro Glukose entstehen zwei NADH. Wird Pyruvat zu Laktat umgewandelt, entsteht wieder NAD⁺ für die Glykolyse. Das kann auch bei vorhandenem Sauerstoff geschehen.</p>
   </details>
+    <a class="recall" href="#glucose">Nachlesen · 03 Vom Brot zur Glukose</a>
     <nav class="step-controls" aria-label="Stoffwechselwege">
       <a class="mo-btn" href="#uptake">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#respiration">Weiter · Zellatmung</a>
@@ -535,6 +893,7 @@
     <p>Eiweißkomplexe in der inneren Membran reichen Elektronen bis zum Sauerstoff weiter. Einige nutzen die frei werdende Energie, um Wasserstoffionen aus der Matrix in den Raum zwischen den Membranen zu pumpen.</p>
 <p>Die Ionen strömen durch die ATP-Synthase zurück. Dieser Fluss treibt die Verbindung von ADP und Phosphat zu ATP an. Das Zusammenspiel heißt oxidative Phosphorylierung.</p>
   </details>
+    <a class="recall" href="#atp">Nachlesen · 05 Energie und ATP</a>
     <nav class="step-controls" aria-label="Stoffwechselwege">
       <a class="mo-btn" href="#glycolysis">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#work">Weiter · ATP und Muskelarbeit</a>
@@ -552,6 +911,7 @@
     
     <p>ATP enthält die Base Adenin, den Zucker Ribose und drei Phosphatgruppen. Bei der Abspaltung der äußeren Phosphatgruppe entsteht Adenosindiphosphat (ADP). Die Zelle kann es wieder mit Phosphat verbinden. Dafür ist Energie nötig.</p>
   </details>
+    <a class="recall" href="#atp">Nachlesen · 05 Energie und ATP</a>
     <nav class="step-controls" aria-label="Stoffwechselwege">
       <a class="mo-btn" href="#respiration">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#build">Weiter · Glykogenaufbau</a>
@@ -569,6 +929,7 @@
     
     <p>Aus Glukose-6-phosphat entsteht zunächst Glukose-1-phosphat. Die Zelle koppelt es unter Energieaufwand an einen Träger. Aus dieser aktivierten Form, der UDP-Glukose, überträgt die Glykogensynthase einen Baustein auf die wachsende Kette.</p>
   </details>
+    <a class="recall" href="#glucose">Nachlesen · 03 Vom Brot zur Glukose</a>
     <nav class="step-controls" aria-label="Stoffwechselwege">
       <a class="mo-btn" href="#work">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#release">Weiter · Glykogenabbau</a>
@@ -586,6 +947,7 @@
     
     <p>Die Glykogenphosphorylase setzt überwiegend Glukose-1-phosphat frei. Daraus entsteht Glukose-6-phosphat für die Glykolyse. Dem Skelettmuskel fehlt die nötige Glukose-6-Phosphatase, um daraus wie die Leber freie Glukose für das Blut bereitzustellen.</p>
   </details>
+    <a class="recall" href="#transport">Nachlesen · 04 Verteilung im Körper</a>
     <nav class="step-controls" aria-label="Stoffwechselwege">
       <a class="mo-btn" href="#build">Zurück</a>
       <a class="mo-btn mo-btn-primary" href="#experiment">Experiment</a>
@@ -655,6 +1017,157 @@
           </ul>
         </details>
       </div>
+      <div class="connection"><div><h3>Was haben wir am Muskel gelernt?</h3><p>Ein höherer Bedarf an ATP bedeutet nicht automatisch, dass mehr Glukose aus dem Blut kommen muss. Die Muskelfaser kann auf eigenes Glykogen zugreifen. Außerdem stehen ihr weitere Energieträger zur Verfügung. Diese anderen Wege lagen bisher außerhalb des Bildausschnitts.</p></div>
+    <div class="crosslinks">
+      <a  href="#glucose">Glukose als Molekül ↗</a><a  href="#transport">Nährstofftransport ↗</a><a  href="#atp">ATP und ADP ↗</a>
+      
+    </div>
+  </div>
+  <a class="bridge"  href="#network">
+    <b>07</b><span>Wo treffen sich die Wege von Glukose, Fettsäuren und Aminosäuren?</span><span aria-hidden="true">→</span>
+  </a></section>
+      <section class="chapter" id="network" aria-labelledby="chapter-title-7">
+    <div class="chapter-text">
+      <p class="label">07 / Stoffwechselnetz</p>
+      <h2 id="chapter-title-7">Gibt es einen eigenen Weg für jeden Nährstoff?</h2>
+      <p>Aus der Muskelzelle kennen wir den ersten Abschnitt des Zuckerabbaus. Bei der Glykolyse wird aus einem Molekül Glukose mit sechs Kohlenstoffatomen zweimal Pyruvat mit je drei. Hinter diesem Schritt kreuzen sich die Wege verschiedener Nährstoffe.</p>
+      <p>Von Pyruvat wird ein Kohlenstoffatom als Kohlenstoffdioxid abgespalten. Die Gruppe aus den übrigen beiden Kohlenstoffatomen bindet an ein Hilfsmolekül, das Coenzym A. Das Produkt heißt Acetyl-CoA. Diese Zweiergruppe lässt sich auch aus Fettsäuren gewinnen. Im Citratzyklus, einer Folge von Reaktionen, werden solche Gruppen weiterverarbeitet.</p>
+    </div><div class="investigation" data-topic="network">
+    <div class="illustration" data-theme="dark"><label class="zoom-label"><input type="checkbox" autocomplete="off"> Grafik vergrößern</label>
+       <div class="chart-scroll"><svg viewBox="0 0 530 458" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+    <path class="route-line" data-lit="0" d="M80 53V94" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="02" d="M80 138V201" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="1" d="M242 53V164L148 210" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M409 53V94" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M459 51H490V224H475" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M332 115H150" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M368 137L300 171L149 223" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M342 135L312 156V297H162" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="012" d="M80 246V274" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="012" d="M157 311L242 348" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="012" d="M304 393V413" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="012" d="M158 285H218" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M473 42H515V274H475" marker-end="url(#way)"/>
+    <g class="route-node" data-lit="0">
+  <rect x="12" y="12" width="136" height="38"/><text x="80" y="37" class="">Glukose</text></g>
+    <g class="route-node" data-lit="1">
+  <rect x="174" y="12" width="136" height="38"/><text x="242" y="37" class="">Fettsäure</text></g>
+    <g class="route-node" data-lit="2">
+  <rect x="341" y="12" width="136" height="38"/><text x="409" y="37" class="">Aminosäure</text></g>
+    <g class="route-node" data-lit="02">
+  <rect x="12" y="97" width="136" height="38"/><text x="80" y="122" class="">Pyruvat</text></g>
+    <g class="route-node" data-lit="012">
+  <rect x="12" y="205" width="136" height="38"/><text x="80" y="230" class="">Acetyl-CoA</text></g>
+    <g class="route-node" data-lit="2">
+  <rect x="345" y="205" width="128" height="38"/><text x="409" y="230" class="">Harnstoff</text></g>
+    <g class="route-node" data-lit="2">
+  <rect x="345" y="255" width="128" height="38"/><text x="409" y="280" class="">Protein</text></g>
+    <g class="route-node" data-lit="2">
+  <rect x="330.5" y="97" width="155" height="38"/><text x="408" y="122" class="">Kohlenstoffgerüst</text></g>
+    <g class="route-node" data-lit="012">
+      <ellipse cx="85" cy="297" rx="74" ry="25"/><text x="85" y="303" class="">Citratzyklus</text>
+    </g>
+    <text x="244" y="291" class="">CO₂</text>
+    <g class="route-node" data-lit="012">
+  <rect x="209" y="352" width="190" height="38"/><text x="304" y="377" class="">Elektronenträger</text></g>
+    <g class="route-node" data-lit="012">
+  <rect x="209" y="417" width="190" height="38"/><text x="304" y="442" class="">Atmungskette</text></g>
+    <text x="431" y="442" class="">ATP</text>
+    <path class="route-line" data-lit="012" d="M400 436H410" marker-end="url(#way)"/></svg></div></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Ausprobieren</strong> Wähle einen Ausgangsstoff. Suche den ersten gemeinsamen Abschnitt mit dem vorherigen Weg. Die Pfeile zeigen ausgewählte Reaktionen im Körper. Die beteiligten Organe können verschieden sein.</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="network-result">Glukose</button><button type="button" class="mo-btn" data-view="1" aria-controls="network-result">Fettsäure</button><button type="button" class="mo-btn" data-view="2" aria-controls="network-result">Aminosäure</button></div>
+      <div id="network-result" aria-live="polite"><div data-explanation="0"><h3>Über Pyruvat zur Zweiergruppe</h3><p>Pro Glukose entstehen zwei Pyruvatmoleküle und daraus zwei Moleküle Acetyl-CoA. Beim Abbau werden Elektronen auf Trägermoleküle übertragen. Diese geben die Elektronen an die Atmungskette weiter. Im Diagramm ist dieser Transfer stellvertretend am Citratzyklus eingezeichnet.</p></div><div data-explanation="1"><h3>Ein anderer Einstieg</h3><p>Eine typische geradzahlige Fettsäure wird schrittweise um je zwei Kohlenstoffatome verkürzt. Dies heißt Beta-Oxidation. Dabei entstehen Acetyl-CoA und beladene Elektronenträger. Die Fettsäure braucht dafür keine Glykolyse. Das Glycerin des ursprünglichen Fettmoleküls kann andere Wege nehmen.</p></div><div data-explanation="2"><h3>Was geschieht mit dem Stickstoff?</h3><p>Aus Aminosäuren können neue Proteine entstehen. Beim Abbau trennt der Körper den stickstoffhaltigen Teil ab oder überträgt ihn. Die Leber wandelt überschüssigen Stickstoff überwiegend in Harnstoff um, den die Nieren ausscheiden. Das übrige Kohlenstoffgerüst kann je nach Aminosäure an verschiedenen Stellen einsteigen. Die markierten Äste sind Alternativen.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Warum ist der Citratzyklus ein Kreis?</h3><p>Die Zweiergruppe verbindet sich mit einer Vierergruppe zu Citrat mit sechs Kohlenstoffatomen. Im Lauf einer Runde werden zwei Kohlenstoffatome als CO₂ abgegeben. Am Ende steht wieder eine Vierergruppe bereit. Die abgegebenen Atome müssen nicht aus der gerade eingespeisten Zweiergruppe stammen.</p></div>
+    <div class="crosslinks">
+      <a  href="#atp">ATP und ADP ↗</a>
+      <details><summary>Zum Weiterlesen</summary><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8327831/">Basics of metabolic reactions</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK26882/">Alberts et al. · How cells obtain energy from food</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK556047/">Biochemistry · Protein catabolism</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#day">
+    <b>08</b><span>Welche Wege werden gerade stärker genutzt?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="day" aria-labelledby="chapter-title-8">
+    <div class="chapter-text">
+      <p class="label">08 / Ein Tag im Körper</p>
+      <h2 id="chapter-title-8">Was passiert zwischen zwei Mahlzeiten?</h2>
+      <p>Zeit für einen Perspektivwechsel. Aus dem Darm kommt nur zeitweise viel Glukose ins Blut. Zellen verbrauchen aber rund um die Uhr Energie. Eine wichtige Aufgabe der Leber ist es, die Versorgung über diese Lücken hinweg aufrechtzuerhalten.</p>
+      <p>Sobald weniger Zucker aus dem Darm eintrifft, nimmt die Insulinwirkung meist ab. Die Leber baut dann vermehrt Glykogen ab und bildet auch neue Glukose, zum Beispiel aus Laktat, Glycerin oder bestimmten Aminosäuren. Diese Neubildung heißt Glukoneogenese. Zugleich können viele Gewebe stärker auf Fettsäuren zurückgreifen.</p>
+    </div><div class="investigation" data-topic="day">
+    <div class="illustration" data-theme="dark"><div class="clock">
+    <div class="clock-head"><label for="hour">Uhrzeit</label><output for="hour">08:00</output></div>
+    <div class="day-scale" aria-hidden="true"><span class="night"></span><span class="night"></span><span class="night"></span><span class="night"></span><span class="night"></span><span class="night"></span><span class="light"></span><span class="light"></span><span class="light meal">◆</span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light meal">◆</span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light meal">◆</span><span class="light"></span><span class="light"></span><span class="night"></span><span class="night"></span></div>
+    <div class="day-ticks" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+    <input id="hour" type="range" min="0" max="23" value="8" autocomplete="off" hidden>
+    <p class="day-key">Beispieltag &nbsp; · &nbsp; <span>◆</span> Mahlzeit</p>
+    <div class="walk-toggle" hidden>
+      <button type="button" class="mo-btn" data-walk="0">In Ruhe</button>
+      <button type="button" class="mo-btn" data-walk="1">Beim Gehen</button>
+    </div>
+    <p>Die Uhr steht für einen erfundenen Tagesablauf mit Mahlzeiten um 08, 13 und 19 Uhr. Die Übergänge sind vereinfacht. Die Grafik zeigt keine gemessenen Hormonspiegel.</p>
+  </div></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Ausprobieren</strong> Verschiebe die Uhr vom Frühstück in die Nacht. Halte anschließend die Zeit fest und vergleiche Ruhe mit Gehen. Was ändert sich durch Muskelarbeit allein?</p>
+      
+      <div id="day-result" aria-live="polite"><div data-explanation="0"><h3>Die Versorgung in der Nacht</h3><p>Die letzte Mahlzeit liegt einige Stunden zurück. Die Leber stellt Glukose aus ihrem Vorrat und durch Neubildung bereit. Ruhende Muskeln können einen großen Teil ihrer Energie aus Fettsäuren beziehen.</p></div><div data-explanation="1"><h3>Wenig Nachschub aus dem Darm</h3><p>Nach der Nacht ist ein Teil des Leberglykogens verbraucht. Die Leber bildet weiterhin Glukose neu. Rote Blutkörperchen sind darauf angewiesen, weil ihnen Mitochondrien fehlen und sie ihre Energie über die Glykolyse beziehen.</p></div><div data-explanation="2"><h3>Glukose gelangt aus dem Darm ins Blut</h3><p>Nach einer Mahlzeit mit Brot nimmt die Insulinwirkung meist zu. Die Leber drosselt ihre eigene Glukoseabgabe. Leber und Muskeln können Glykogen aufbauen. Wie viel sie tatsächlich speichern, hängt auch vom Füllstand ihrer Vorräte ab.</p></div><div data-explanation="3"><h3>Die Leber überbrückt die Pause</h3><p>Der Nachschub aus der Verdauung geht zurück. Die Leber trägt wieder mehr zur Versorgung des Blutes bei. Das Fettgewebe kann Fettsäuren bereitstellen. Auch in dieser Phase nutzt der Körper ein Gemisch aus verschiedenen Energieträgern.</p></div>
+        <p data-walking hidden>Beim Gehen steigt der ATP-Bedarf. Die Muskeln können mehr Glukose aus dem Blut aufnehmen und nutzen je nach Belastung auch eigene Vorräte und Fettsäuren. Muskelarbeit kann die Aufnahme selbst bei schwachem Insulinsignal fördern.</p>
+      </div>
+      <a class="example-link" data-muscle-link href="#experiment">Beispiel im Zellversuch öffnen ↗</a>
+    </div>
+  </div><div class="connection"><div><h3>Was ändert sich, wenn die Essenspause länger dauert?</h3><p>Der Vorrat an Leberglykogen ist begrenzt. Mit fortschreitender Pause stammt ein größerer Anteil der bereitgestellten Glukose aus der Neubildung. Bei längerem Fasten bildet die Leber aus Fettabbauprodukten vermehrt Ketonkörper, die einige Gewebe als Energieträger nutzen können. Dauer und Ausmaß hängen unter anderem von der vorherigen Ernährung und der Bewegung ab.</p></div>
+    <div class="crosslinks">
+      <a data-muscle-link href="#experiment">Zum Versuch nach einer Mahlzeit ↗</a>
+      <details><summary>Zum Weiterlesen</summary><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4802397/">Glycogen metabolism in humans</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK279127/">Endotext · Glucagon physiology</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/">Hepatic glucose production</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#balance">
+    <b>09</b><span>Wo bleiben die Atome, wenn ein Vorrat abgebaut wird?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="balance" aria-labelledby="chapter-title-9">
+    <div class="chapter-text">
+      <p class="label">09 / Materie und Atemluft</p>
+      <h2 id="chapter-title-9">Wie kommt das Brot in die Atemluft?</h2>
+      <p>Greifen wir die Frage vom Anfang wieder auf. Ein Kohlenstoffatom aus der Stärke war Teil eines Glukosemoleküls. Nach der Glykolyse steckt es zunächst in einem der beiden Pyruvatmoleküle. Es kann beim Übergang zu Acetyl-CoA oder erst in späteren Runden des Citratzyklus als CO₂ frei werden.</p>
+      <p>Das Kohlenstoffdioxid gelangt aus den Zellen ins Blut. Einen Großteil transportiert das Blut in chemisch veränderter Form als Hydrogencarbonat. In der Lunge entsteht daraus wieder CO₂. Es tritt in die Lungenbläschen über und kann dann ausgeatmet werden. Der Zeitpunkt hängt davon ab, wie lange der Baustein zuvor gespeichert war.</p>
+    </div><div class="investigation" data-topic="balance">
+    <div class="illustration" data-theme="dark"><div class="atom-board">
+    <div class="sum" dir="ltr">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + <span id="pairs">6</span> O<sub>2</sub> → 6 CO<sub>2</sub> + 6 H<sub>2</sub>O</div>
+    <div class="pair-control" hidden>
+      <label for="pairs-in">Sauerstoffmoleküle</label><output for="pairs-in"></output>
+      <input id="pairs-in" type="range" min="0" max="9" value="3" autocomplete="off">
+    </div>
+    <div class="counts" hidden>
+      <span></span><b>Vorher</b><b>Nachher</b>
+      <b title="Kohlenstoff">C</b>
+        <span data-before="0"></span><span data-after="0"></span><b title="Wasserstoff">H</b>
+        <span data-before="1"></span><span data-after="1"></span><b title="Sauerstoff">O</b>
+        <span data-before="2"></span><span data-after="2"></span>
+    </div>
+    <p class="comparison" aria-live="polite" data-even="Die Bilanz stimmt. Auf beiden Seiten stehen gleich viele Atome jedes Elements." data-low="Links fehlen noch O-Atome" data-high="Links sind O-Atome übrig"></p>
+    <p>Die Punkte zählen Atome. Sie zeigen keine Bindungen oder individuellen Flugbahnen.</p>
+  </div></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Ausprobieren</strong> Ein Molekül Glukose wird vollständig abgebaut. Die Produkte stehen fest. Wie viele Sauerstoffmoleküle brauchst du, damit von jeder Atomsorte auf beiden Seiten gleich viele vorhanden sind?</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="balance-result">Kohlenstoff</button><button type="button" class="mo-btn" data-view="1" aria-controls="balance-result">Wasserstoff</button><button type="button" class="mo-btn" data-view="2" aria-controls="balance-result">Sauerstoff</button></div>
+      <div id="balance-result" aria-live="polite"><div data-explanation="0"><h3>Sechs Kohlenstoffatome bleiben sechs</h3><p>Auf der linken Seite trägt das Glukosemolekül alle sechs C-Atome. Rechts gibt es sechs CO₂-Moleküle mit je einem C. Die Zahl der Kohlenstoffatome hängt nicht von der Menge des eingeatmeten Sauerstoffs ab.</p></div><div data-explanation="1"><h3>Zwölf Wasserstoffatome bleiben zwölf</h3><p>Jedes der sechs Wassermoleküle enthält zwei H-Atome. Die Gesamtgleichung fasst viele Teilschritte zusammen, bei denen Wasser gebildet und verbraucht wird. Sie beschreibt die Nettomenge.</p></div><div data-explanation="2"><h3>Zähle auch den Sauerstoff in der Glukose</h3><p>Rechts stecken zwölf O-Atome im CO₂ und sechs weitere im Wasser. Sechs bringt die Glukose bereits mit. Die übrigen zwölf kommen in Paaren als sechs O₂-Moleküle hinzu. Die Bilanz beschreibt Anzahlen. In der Atmungskette wird aufgenommener Sauerstoff zu Wasser reduziert.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Wo steht die Energie in der Gleichung?</h3><p>C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O ist die ausgeglichene Nettogleichung. Sie zählt Stoffe. Um zu erklären, was einen Schritt ermöglicht, betrachten wir zusätzlich die Energiedifferenz zwischen Ausgangsstoffen und Produkten. Ein Teil der frei werdenden Energie ermöglicht die Neubildung von ATP. Beim Stoffwechsel entsteht auch Wärme. Damit können wir nun fragen, wie viel Energie in einer bestimmten Zeit umgesetzt wird.</p></div>
+    <div class="crosslinks">
+      <a  href="#day">Vorräte im Tagesverlauf ↗</a><a  href="#metabolism">Abbau und Aufbau ↗</a>
+      <details><summary>Zum Weiterlesen</summary><ul><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK26882/">Alberts et al. · How cells obtain energy from food</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK532988/">Physiology · Carbon dioxide transport</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge" data-local href="03_energiehaushalt.html#power">
+    <b>Die Energiebilanz in Labor 03</b><span>Wie messen wir Energie und Leistung in Joule und Watt?</span><span aria-hidden="true">→</span>
+  </a></section>
     </div>
   </main>
   <footer data-theme="dark">

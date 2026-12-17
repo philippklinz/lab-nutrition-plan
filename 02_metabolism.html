@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Digestion has broken the starch in bread down into glucose. Follow this sugar as a muscle fibre takes it up, uses it or stores it.">
+  <meta name="description" content="A slice of bread can help you climb a flight of stairs. Some of its carbon will leave your body in your breath. What connects these two events?">
   <meta name="theme-color" content="#0b1d23">
   <meta name="robots" content="noindex, nofollow">
   <title>Metabolism – Lab 02 – Nutrition</title>
@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="lab.css">
   <link rel="stylesheet" href="metabolism.css">
   <script defer src="metabolism.js"></script>
+  <link rel="stylesheet" href="metabolism-chapters.css">
+  <script defer src="metabolism-chapters.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -42,15 +44,362 @@
     </div>
   </header>
   <main id="main" class="metabolism" tabindex="-1">
-    <div class="wrap">
-      <div class="lab-intro">
+    <div class="metabolism-cover" data-theme="dark">
+      <div class="wrap">
         <div class="lab-nav">
           <p class="label">Lab 02 / Metabolism</p>
           <a data-local href="en.html#metabolism">Lab overview</a>
         </div>
-        <h1>What does a muscle cell do with <em>glucose?</em></h1>
-        <p>Digestion has broken the starch in bread down into glucose. Follow this sugar as a muscle fibre takes it up, uses it or stores it.</p>
+        <div class="cover-layout">
+          <div>
+            <h1>What is <em>metabolism?</em></h1>
+            <p>A slice of bread can help you climb a flight of stairs. Some of its carbon will leave your body in your breath. What connects these two events?</p>
+            <div class="chapter-start"><a href="#metabolism">Start with bread ↓</a><a href="#muscle">Go to the muscle cell ↘</a></div>
+          </div>
+          <a class="carbon-trail" href="#balance" aria-label="Following carbon">
+            <span class="label">Following carbon</span>
+            <svg viewBox="0 0 620 294" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><defs>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+  <defs>
+    <linearGradient id="crust" x1=".2" y1="0" x2=".6" y2="1">
+      <stop stop-color="#f8c56d"/><stop offset=".36" stop-color="#bd7339"/>
+      <stop offset=".73" stop-color="#995327"/><stop offset="1" stop-color="#563221"/>
+    </linearGradient>
+    <linearGradient id="crumb" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#fff5c3"/><stop offset=".7" stop-color="#f4ce88"/><stop offset="1" stop-color="#d89c58"/>
+    </linearGradient>
+    <pattern id="pores" width="47" height="38" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)">
+      <g fill="#ab6732" fill-opacity=".72" stroke="#ffeab0" stroke-width=".8">
+        <ellipse cx="9" cy="8" rx="4" ry="3"/><ellipse cx="28" cy="19" rx="5" ry="4"/>
+        <ellipse cx="16" cy="29" rx="3" ry="4"/><circle cx="7" cy="20" r="2"/>
+        <path d="M37 3Q44 1 43 7T35 9Q32 5 37 3Z"/>
+        <circle cx="37" cy="32" r="2.6"/><circle cx="44" cy="24" r="1.8"/>
+        <circle cx="23" cy="5" r="2"/><circle cx="15" cy="16" r="1.6"/>
+      </g>
+    </pattern>
+    <path id="slice" d="M16 107C14 79 38 59 64 59C101 58 124 90 125 119L123 139Q123 147 115 147L31 143Q17 142 16 127Z"/>
+  </defs>
+  <g id="loaf" stroke-linejoin="round">
+    <path d="M13 131L9 99C9 62 70 21 117 15C163 9 205 39 210 82C214 110 190 135 126 152L30 149Z" fill="url(#crust)" stroke="#ffcd84" stroke-width="2"/>
+    <path d="M44 47Q64 21 103 41Q116 48 124 66Q103 43 83 44Q56 42 44 47ZM78 29Q113 5 146 41Q151 48 154 57Q128 23 78 29ZM123 18Q163 11 181 49Q154 22 123 18Z" fill="#754022"/>
+    <path d="M49 46Q94 38 120 64M85 28Q129 20 151 56M128 19Q161 22 179 48" stroke="#ffe2a2" stroke-width="3" fill="none"/>
+    <path d="M138 130Q180 115 201 95M143 117Q158 114 170 106" stroke="#f8b25e" fill="none" stroke-width="1.6"/>
+    <g fill="#ffdf91">
+      <ellipse cx="128" cy="72" rx="5" ry="2"/><ellipse cx="154" cy="68" rx="4" ry="2"/>
+      <ellipse cx="182" cy="62" rx="5" ry="2"/><ellipse cx="146" cy="84" rx="2" ry="3"/>
+      <ellipse cx="166" cy="87" rx="4" ry="2"/><ellipse cx="192" cy="80" rx="4" ry="2"/>
+      <ellipse cx="162" cy="50" rx="3" ry="2"/><ellipse cx="117" cy="38" rx="4" ry="2"/>
+      <ellipse cx="138" cy="95" rx="4" ry="2"/>
+    </g>
+    <use href="#slice" fill="url(#crumb)" stroke="#86491c" stroke-width="5"/>
+    <use href="#slice" fill="url(#pores)" stroke="#ffd889" stroke-width="2"/>
+  </g>
+</svg>
+
+    <marker id="way" viewBox="0 0 10 10" markerWidth="4.5" markerHeight="4.5" refX="8" refY="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5 0 10Z" fill="#70e7d2"/>
+    </marker>
+    <radialGradient id="oxygen-ball" cx=".35" cy=".2">
+      <stop stop-color="#f2ffff"/><stop offset=".45" stop-color="#8fdfda"/><stop offset="1" stop-color="#267b8a"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#3b6469" stroke-width="1">
+    <path d="M6 22H614M6 266H614M6 13V31M614 13V31M6 257V275M614 257V275"/>
+    <path d="M31 22v6M31 260v6"/><path d="M62 22v6M62 260v6"/><path d="M93 22v6M93 260v6"/><path d="M124 22v6M124 260v6"/><path d="M155 22v6M155 260v6"/><path d="M186 22v6M186 260v6"/><path d="M217 22v6M217 260v6"/><path d="M248 22v6M248 260v6"/><path d="M279 22v6M279 260v6"/><path d="M310 22v6M310 260v6"/><path d="M341 22v6M341 260v6"/><path d="M372 22v6M372 260v6"/><path d="M403 22v6M403 260v6"/><path d="M434 22v6M434 260v6"/><path d="M465 22v6M465 260v6"/><path d="M496 22v6M496 260v6"/><path d="M527 22v6M527 260v6"/><path d="M558 22v6M558 260v6"/><path d="M589 22v6M589 260v6"/>
+  </g>
+  <g transform="translate(4 56) scale(0.87)"><use href="#loaf"/></g>
+  <circle cx="69" cy="147" r="20" stroke="#fff4d8" stroke-width="2"/>
+  <path d="M84 133Q170 48 260 107" stroke="#ffcc78" stroke-width="2" stroke-dasharray="4 7"/>
+  <circle cx="312" cy="131" r="77" fill="#173440" stroke="#437078"/>
+  <path d="M312 45v16M312 201v16M226 131h16M382 131h16" stroke="#72b5b4"/>
+  <g stroke="#ffc574" stroke-width="5">
+    <path d="M270 131L291 97H333L354 131 333 165H291ZM291 97L273 70"/>
+  </g>
+  <circle cx="270" cy="131" r="10" fill="url(#gold)"/><circle cx="291" cy="97" r="10" fill="url(#gold)"/><circle cx="354" cy="131" r="10" fill="url(#gold)"/><circle cx="333" cy="165" r="10" fill="url(#gold)"/><circle cx="291" cy="165" r="10" fill="url(#gold)"/><circle cx="273" cy="70" r="10" fill="url(#gold)"/>
+  <circle cx="333" cy="97" r="10" fill="url(#oxygen-ball)"/>
+  <path d="M355 131H503" stroke="#ffc574" stroke-width="2" stroke-dasharray="4 7"/>
+  <g transform="translate(523 131) rotate(-25)">
+    <path d="M-55 -4H55M-55 4H55" stroke="#bfe7df" stroke-width="3"/>
+    <circle cx="-53" cy="0" r="25" fill="url(#oxygen-ball)"/><circle cx="0" cy="0" r="21" fill="url(#gold)"/><circle cx="53" cy="0" r="25" fill="url(#oxygen-ball)"/>
+  </g>
+  <text x="98" y="239" class="">Bread</text><text x="312" y="239" class="">Glucose</text><text x="523" y="239" class="">Exhaled air</text>
+  </svg>
+          </a>
+        </div>
       </div>
+    </div>
+    <nav class="chapter-nav" aria-label="Chapters">
+    <div class="wrap">
+      <details>
+        <summary>Chapters</summary>
+        <div class="directory"><a href="#metabolism"><b>01</b> Breakdown and synthesis</a><a href="#nutrients"><b>02</b> Nutrients</a><a href="#glucose"><b>03</b> Bread to glucose</a><a href="#transport"><b>04</b> Transport</a><a href="#atp"><b>05</b> Energy and ATP</a><a href="#muscle"><b>06</b> The muscle cell</a><a href="#network"><b>07</b> Metabolic network</a><a href="#day"><b>08</b> A day in the body</a><a href="#balance"><b>09</b> Matter and breath</a></div>
+      </details>
+      <span class="reading-position"></span>
+      <div class="quick"><a href="#metabolism" title="Breakdown and synthesis" aria-label="01 Breakdown and synthesis">01</a><a href="#nutrients" title="Nutrients" aria-label="02 Nutrients">02</a><a href="#glucose" title="Bread to glucose" aria-label="03 Bread to glucose">03</a><a href="#transport" title="Transport" aria-label="04 Transport">04</a><a href="#atp" title="Energy and ATP" aria-label="05 Energy and ATP">05</a><a href="#muscle" title="The muscle cell" aria-label="06 The muscle cell">06</a><a href="#network" title="Metabolic network" aria-label="07 Metabolic network">07</a><a href="#day" title="A day in the body" aria-label="08 A day in the body">08</a><a href="#balance" title="Matter and breath" aria-label="09 Matter and breath">09</a></div>
+    </div>
+  </nav>
+    <div class="wrap chapters">
+      <noscript><p>All chapters and explanations are available to read. Enable JavaScript to change views and run the experiments.</p></noscript>
+      <section class="chapter" id="metabolism" aria-labelledby="chapter-title-1">
+    <div class="chapter-text">
+      <p class="label">01 / Breakdown and synthesis</p>
+      <h2 id="chapter-title-1">What changes inside the body?</h2>
+      <p>Metabolism is the sum of all the chemical reactions in your body. To see what that means, follow a bite of bread. Digestion breaks the starch in it down into small sugar units. What happens to them next?</p>
+      <p>A cell is a small unit of the body enclosed by a membrane. A muscle cell can join sugar units together for storage or break them down as you climb the stairs. In both cases the bonds between atoms change. The same atoms can become part of different substances.</p>
+    </div><div class="investigation" data-topic="metabolism">
+    <div class="illustration" data-theme="dark"><svg viewBox="0 0 470 369" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><svg x="100" y="12" width="270" height="340" viewBox="0 0 310 416">
+    <defs>
+    <linearGradient id="glass" x2="1" y2=".2">
+      <stop stop-color="#4f8895" stop-opacity=".47"/><stop offset=".5" stop-color="#3e7079" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#4e909c" stop-opacity=".43"/>
+    </linearGradient>
+    <linearGradient id="tissue" x2=".28" y2=".94">
+      <stop stop-color="#88f8db"/><stop offset="1" stop-color="#287d83"/>
+    </linearGradient>
+    <linearGradient id="highlight" x2=".28" y2=".94">
+      <stop stop-color="#ffeaac"/><stop offset=".55" stop-color="#efac58"/><stop offset="1" stop-color="#bd6540"/>
+    </linearGradient>
+    <path id="half" d="M155 8C136 8 123 20 123 42L125 53Q119 49 121 60Q122 69 128 70L131 81L140 91L139 103Q130 113 91 119Q69 123 66 149L62 192L50 234L46 258L27 322L18 340L15 359L20 378L28 385L33 379L39 358L38 345L47 325L73 269L77 251L88 221L97 172Q96 198 102 221Q111 254 98 290Q86 323 94 369L101 414H155Z"/>
+    <g id="arm">
+      <path d="M96 124Q66 130 72 170L91 151Q95 144 96 124ZM73 178Q86 157 89 167Q88 199 72 225Q58 228 73 178ZM59 238L71 230Q75 258 39 320L34 319Z"/>
+      <path d="M101 315Q109 300 119 311Q149 349 145 407L110 406Q84 342 101 315Z"/>
+      <path fill="none" d="M104 320Q98 354 121 400M111 325Q127 346 135 401M70 208L83 179M58 254L45 297" stroke="#bae8dc"/>
+    </g>
+    <path id="adipose" d="M105 231Q119 241 123 267L116 292L99 306Q112 261 105 231Z"/>
+    <path id="lung" d="M144 140Q139 124 120 140Q100 163 106 198Q116 192 137 192Q146 180 144 140Z"/>
+  </defs>
+  <g stroke="#75a0a9" stroke-width="1.25" fill="url(#glass)">
+    <use href="#half"/><use href="#half" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g stroke="#74a1ac" opacity=".58">
+    <path d="M126 54Q135 49 145 54M165 54Q175 49 184 54M152 69Q155 71 158 69M148 78H162M140 91Q155 102 170 91M98 125L143 130L155 135L167 130L212 125M103 284L155 315L207 284M155 314V357M103 205Q132 189 155 201Q178 189 207 205" />
+    <path d="M155 136V283" stroke-dasharray="3 7"/>
+    <path d="M119 130Q91 141 104 197M191 130Q219 141 206 197M131 102L148 125M179 102L162 125"/>
+  </g>
+  <g data-tissue="other">
+    <use href="#lung"/><use href="#lung" transform="translate(310 0) scale(-1 1)"/>
+    <path d="M155 108V148L135 167M155 148L174 167M127 271Q140 261 158 269T184 269L180 287Q149 297 129 285Z" fill="none" stroke-width="4"/>
+  </g>
+  <g data-tissue="muscle">
+    <use href="#arm"/><use href="#arm" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g data-tissue="fat">
+    <use href="#adipose"/><use href="#adipose" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g data-tissue="brain">
+    <path d="M155 19C144 13 135 22 134 27Q123 34 131 43Q136 50 146 46L155 49L164 46Q174 50 179 43Q187 34 176 27C175 22 166 13 155 19Z"/>
+    <path d="M155 19V48M134 27Q144 23 146 34M176 27Q166 23 164 34M131 42Q132 34 138 37M179 42Q178 34 172 37M146 46L149 40M164 46L161 40" fill="none" stroke="#276361"/>
+  </g>
+  <g data-tissue="heart">
+    <path d="M155 172Q146 164 152 156Q154 153 157 159L160 150Q156 142 165 142Q173 141 172 151L165 155L171 158C183 160 185 178 179 190Q157 184 155 172Z"/>
+    <path d="M160 163Q171 161 176 183M163 165L162 174" stroke="#215959" fill="none"/>
+  </g>
+  <g data-tissue="liver">
+    <path d="M110 225Q107 197 132 198L177 205Q174 215 147 217Q129 232 110 225Z"/>
+    <path d="M145 201Q148 209 144 217" stroke="#205a58"/>
+  </g>
+  <g data-tissue="kidneys">
+    <path d="M141 234Q132 225 126 237Q121 249 132 254Q141 256 141 248Q134 243 141 234ZM169 231Q178 222 184 234Q189 246 178 251Q169 253 169 245Q176 240 169 231Z"/>
+  </g>
+</svg>
+    <g data-lit="012"><text x="60" y="63" class="">Food</text><g transform="translate(30 65) scale(0.25)"><use href="#loaf"/></g>
+      <path class="route-line" data-lit="012" d="M99 81H153L203 72" marker-end="url(#way)"/></g>
+    <g data-lit="01"><text x="62" y="163" class="">Oxygen</text><path class="route-line" data-lit="01" d="M27 180H144L193 151" marker-end="url(#way)"/>
+
+      <text x="391" y="48" class="">Exhaled air</text><path class="route-line" data-lit="01" d="M266 71H439" marker-end="url(#way)"/>
+      <text x="407" y="159" class="">Heat</text>
+      <path d="M369 181q8 -11 16 0t16 0t16 0t16 0M369 192q8 -11 16 0t16 0t16 0t16 0" stroke="#ffbf70" stroke-width="3"/>
+      <text x="405" y="304" class="">Work</text><path class="route-line" data-lit="01" d="M280 314H438" marker-end="url(#way)"/></g>
+    <g data-lit="02"><text x="61" y="266" class="">Stores</text>
+      <path class="route-line" data-lit="02" d="M98 260H121L198 188" marker-end="url(#way)"/>
+      <text x="58" y="324" class="">Synthesis</text><path class="route-line" data-lit="02" d="M101 319H186" marker-end="url(#way)"/></g></svg></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Try it</strong> Switch perspectives. What enters and leaves the body? What changes inside it? Which processes require energy?</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="metabolism-result">Exchange</button><button type="button" class="mo-btn" data-view="1" aria-controls="metabolism-result">Breakdown</button><button type="button" class="mo-btn" data-view="2" aria-controls="metabolism-result">Synthesis</button></div>
+      <div id="metabolism-result" aria-live="polite"><div data-explanation="0"><h3>The body is an open system</h3><p>Food and oxygen enter. Carbon dioxide, water and other substances leave. The body also gives off heat and can do work on its surroundings. The diagram shows a selection of these transfers.</p></div><div data-explanation="1"><h3>Catabolism makes energy available</h3><p>A muscle cell can break sugar down in steps. Complete breakdown with oxygen produces carbon dioxide and water. Cells can use some of the energy released to enable movement. Some is released immediately as heat.</p></div><div data-explanation="2"><h3>Anabolism requires energy</h3><p>A cell can join many small sugar units into a large storage molecule. Other building blocks form muscle proteins. The cell needs energy for this work, which the breakdown of nutrients can provide.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Is transport in the blood a chemical reaction?</h3><p>Imagine a sugar molecule travelling from intestine to liver. Its location can change while its structure stays the same. When the liver joins sugar units into a storage molecule, a new substance forms. Transport and chemical change work together. Breakdown and synthesis occur simultaneously in the body.</p></div>
+    <div class="crosslinks">
+      <a data-local href="01_digestion.html#small">Digestion in the small intestine ↗</a>
+      <details><summary>Further reading</summary><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8327831/">Basics of metabolic reactions</a></li><li><a href="https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works">NIDDK · Your digestive system and how it works</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#nutrients">
+    <b>02</b><span>Which building blocks does bread provide?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="nutrients" aria-labelledby="chapter-title-2">
+    <div class="chapter-text">
+      <p class="label">02 / Nutrients</p>
+      <h2 id="chapter-title-2">What is in a bite of bread?</h2>
+      <p>Bread contains mainly starch and water, along with protein and some fat. What a cell can do with each substance depends on its chemical structure.</p>
+      <p>An atom is a single unit of a chemical element such as carbon. Atoms joined together can form a molecule. Many molecules in food are so large that digestion must break them into smaller units. Some other substances can be absorbed directly.</p>
+    </div><div class="investigation" data-topic="nutrients">
+    <div class="illustration" data-theme="dark"><svg viewBox="0 0 410 266" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><g data-frame="0">
+    <g transform="translate(60 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(110 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(160 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(210 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(260 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(310 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(360 124) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(186 81) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(236 81) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(286 81) scale(1.35)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><text x="205" y="249" class="">Sugar units</text></g><g data-frame="1">
+    <path d="M35 137Q87 12 135 117T230 114T360 129" stroke="#739aa8" stroke-width="6"/><circle cx="35" cy="137" r="15" fill="#77ddc8"/><circle cx="55" cy="98" r="15" fill="#8cc3ed"/><circle cx="80" cy="80" r="15" fill="#cbb1f4"/><circle cx="110" cy="89" r="15" fill="url(#gold)"/><circle cx="135" cy="117" r="15" fill="#77ddc8"/><circle cx="153" cy="147" r="15" fill="#8cc3ed"/><circle cx="182" cy="166" r="15" fill="#cbb1f4"/><circle cx="211" cy="148" r="15" fill="url(#gold)"/><circle cx="230" cy="114" r="15" fill="#77ddc8"/><circle cx="249" cy="88" r="15" fill="#8cc3ed"/><circle cx="278" cy="67" r="15" fill="#cbb1f4"/><circle cx="313" cy="72" r="15" fill="url(#gold)"/><circle cx="337" cy="96" r="15" fill="#77ddc8"/><circle cx="360" cy="129" r="15" fill="#8cc3ed"/><text x="205" y="249" class="">Amino acids</text></g><g data-frame="2">
+    <path d="M73 52V178" stroke="#a9e3dd" stroke-width="13"/><g transform="translate(73 52) scale(1)"><path d="M0 0l24 -12 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14" stroke="#ffbf64" stroke-width="9"/></g><g transform="translate(73 115) scale(1)"><path d="M0 0l24 -12 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14" stroke="#ffbf64" stroke-width="9"/></g><g transform="translate(73 178) scale(1)"><path d="M0 0l24 -12 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14 23 14 23 -14" stroke="#ffbf64" stroke-width="9"/></g><text x="205" y="249" class="">Fatty acids</text></g><g data-frame="3">
+    <path d="M130 160L205 86 280 160" stroke="#85b5bd" stroke-width="8"/>
+        <circle cx="205" cy="86" r="45" fill="url(#oxygen-ball)"/><text x="205" y="92" class="ink">O</text>
+        <circle cx="130" cy="160" r="25" fill="#d6f1f3"/><text x="130" y="166" class="ink">H</text><circle cx="280" cy="160" r="25" fill="#d6f1f3"/><text x="280" y="166" class="ink">H</text><text x="205" y="249" class="">Water</text></g><g data-frame="4">
+    <path d="M104 79Q110 47 145 47H265Q300 47 306 79L313 140Q304 180 266 180H144Q106 180 97 140Z"
+        fill="#173b44" stroke="#77ddc8" stroke-width="3" stroke-dasharray="4 6"/><text x="205" y="133" class="vitamin">B₁</text><text x="205" y="249" class="">Vitamins</text></g><g data-frame="5">
+    <circle cx="81" cy="111" r="44" fill="#23525a"/><text x="81" y="119" class="ions">Na⁺</text><circle cx="205" cy="111" r="44" fill="#23525a"/><text x="205" y="119" class="ions">K⁺</text><circle cx="329" cy="111" r="44" fill="#23525a"/><text x="329" y="119" class="ions">Ca²⁺</text><text x="205" y="249" class="">Minerals</text></g></svg></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Try it</strong> Compare what is in the food, what the intestine absorbs and how the body uses it. The symbols represent selected examples.</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="nutrients-result">Carbohydrates</button><button type="button" class="mo-btn" data-view="1" aria-controls="nutrients-result">Protein</button><button type="button" class="mo-btn" data-view="2" aria-controls="nutrients-result">Fat</button><button type="button" class="mo-btn" data-view="3" aria-controls="nutrients-result">Water</button><button type="button" class="mo-btn" data-view="4" aria-controls="nutrients-result">Vitamins</button><button type="button" class="mo-btn" data-view="5" aria-controls="nutrients-result">Minerals</button></div>
+      <div id="nutrients-result" aria-live="polite"><div data-explanation="0"><h3>Starch contains many sugar units</h3><p>Cereals and potatoes store carbohydrate as starch. Digestion releases glucose, a simple sugar. The body can break glucose down or store it. This makes the starch in bread a source of sugar units.</p></div><div data-explanation="1"><h3>A chain in a particular order</h3><p>Grain supplies much of the protein in bread. The intestine takes up single amino acids and short chains of them. The body builds its own proteins from amino acids, including muscle components and digestive enzymes. The sequence influences shape and function.</p></div><div data-explanation="2"><h3>Three long chains on a small frame</h3><p>A typical dietary fat molecule contains glycerol and three fatty acids. Digestion usually removes two fatty acids. Cells in the intestine reassemble the components into fats. The body stores fat, obtains energy from fatty acids and uses them to build cell membranes.</p></div><div data-explanation="3"><h3>A solvent and a reactant</h3><p>Water is absorbed as water. Many substances dissolve in it and travel through the blood. When starch is split, the reaction actually consumes water. This kind of reaction is called hydrolysis.</p></div><div data-explanation="4"><h3>Small quantities with specific jobs</h3><p>Vitamins are organic compounds we need in small amounts. The body uses vitamin B1 to make a helper for enzymes involved in glucose breakdown. The vitamin itself supplies no dietary energy.</p></div><div data-explanation="5"><h3>Charged particles and solid structures</h3><p>Minerals such as sodium enter the body as electrically charged particles called ions. Sodium and potassium help nerves and muscles generate electrical signals. Calcium also forms part of bones. Minerals supply no energy.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Why does some of the bread never become glucose?</h3><p>Cellulose, a type of fibre, also consists of glucose units. The bonds between them differ from those in starch. We lack the enzyme that splits those bonds. Much of the fibre reaches the large intestine where bacteria can process some of it.</p></div>
+    <div class="crosslinks">
+      
+      <details><summary>Further reading</summary><ul><li><a href="https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works">NIDDK · Your digestive system and how it works</a></li><li><a href="https://www.gesundheit.gv.at/leben/ernaehrung/info/kohlenhydrate.html">Gesundheitsportal Österreich · Kohlenhydrate und Ballaststoffe</a></li><li><a href="https://www.gesundheit.gv.at/leben/ernaehrung/vitamine-mineralstoffe.html">Gesundheitsportal Österreich · Vitamine und Mineralstoffe</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK554545/">Biochemistry · Nutrients</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#glucose">
+    <b>03</b><span>How do we get a single sugar molecule from starch?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="glucose" aria-labelledby="chapter-title-3">
+    <div class="chapter-text">
+      <p class="label">03 / Bread to glucose</p>
+      <h2 id="chapter-title-3">Why can bread taste sweeter as you chew?</h2>
+      <p>Starch in flour comes from tiny granules in grain cells. Many of these swell with water during baking. When you chew bread, the crumb mixes with saliva and the starch starts to change chemically.</p>
+      <p>Amylase helps this happen. It is an enzyme, a molecule that speeds up a particular chemical reaction. Like scissors that cut only at certain points, amylase splits some bonds in starch. It produces shorter chains and the sweet double sugar maltose.</p>
+    </div><div class="investigation" data-topic="glucose">
+    <div class="illustration" data-theme="dark"><svg viewBox="0 0 410 266" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><g data-frame="0">
+    <g transform="translate(64 1) scale(1.28)"><use href="#loaf"/></g><text x="205" y="249" class="">Crumb</text></g><g data-frame="1">
+    <ellipse cx="189" cy="112" rx="12" ry="10"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="191" cy="112" rx="28" ry="20"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="193" cy="112" rx="44" ry="30"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="195" cy="112" rx="60" ry="40"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="197" cy="112" rx="76" ry="50"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="199" cy="112" rx="92" ry="60"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="201" cy="112" rx="108" ry="70"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="203" cy="112" rx="124" ry="80"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><ellipse cx="205" cy="112" rx="140" ry="90"
+    transform="rotate(-12 205 112)" stroke="#ffdc96" stroke-width="2" fill="#e2a858" fill-opacity=".08"/><text x="205" y="249" class="">Starch granule</text></g><g data-frame="2">
+    <g transform="translate(48 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(98 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(148 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(216 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(266 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(316 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><g transform="translate(366 116) scale(1.25)"><path d="M-9 -16H9L18 0 9 16H-9L-18 0Z" fill="url(#gold)" stroke="#ffe0a6" stroke-width="2"/></g><path d="M183 73V164" stroke="#90ffee" stroke-dasharray="6 6" stroke-width="2"/><text x="205" y="249" class="">Chain segment</text></g><g data-frame="3">
+    <image href="assets/metabolism/glucose.svg" width="410" height="215"/><text x="205" y="249" class="">Glucose</text></g></svg></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Try it</strong> Zoom in through four steps. In the last view, find the sixth carbon atom.</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="glucose-result">Bread</button><button type="button" class="mo-btn" data-view="1" aria-controls="glucose-result">Granule</button><button type="button" class="mo-btn" data-view="2" aria-controls="glucose-result">Chain</button><button type="button" class="mo-btn" data-view="3" aria-controls="glucose-result">Glucose</button></div>
+      <div id="glucose-result" aria-live="polite"><div data-explanation="0"><h3>From a slice to the crumb</h3><p>The holes in bread are pockets of gas. The walls between them contain a mixture of water, starch and protein. A starch granule is much smaller than a visible hole.</p></div><div data-explanation="1"><h3>Many chains packed together</h3><p>A starch granule contains many molecules. Amylose consists mainly of long, unbranched chains of glucose units. Amylopectin also has side branches. The diagram shows a granule before baking.</p></div><div data-explanation="2"><h3>Splitting long chains into shorter pieces</h3><p>Each hexagon represents a linked glucose unit. After salivary amylase starts the process, pancreatic amylase continues it in the small intestine. Enzymes on the intestinal cell surface split the remaining pieces into individual glucose molecules. The intestine can now absorb the simple sugar.</p></div><div data-explanation="3"><h3>C₆H₁₂O₆ is the molecular formula</h3><p>Glucose, also known as dextrose, is a simple sugar. Its molecular formula is C₆H₁₂O₆. One molecule contains six carbon (C), twelve hydrogen (H) and six oxygen (O) atoms. In this form, five C atoms and one O form the ring. The sixth C is in the side group CH₂OH. Most hydrogen atoms bound to carbon are omitted from this drawing.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Why break starch apart only to build chains again?</h3><p>Long starch chains cannot cross the intestinal wall intact. Individual glucose molecules can be absorbed, distributed in the blood and processed where needed. Liver and muscle build glycogen from them. This highly branched store has many ends where enzymes can add or remove units simultaneously.</p></div>
+    <div class="crosslinks">
+      <a data-local href="01_digestion.html#small">Digestion in the small intestine ↗</a>
+      <details><summary>Further reading</summary><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10710865/">Carbohydrates · Nordic Nutrition Recommendations 2023</a></li><li><a href="https://pubchem.ncbi.nlm.nih.gov/compound/D-Glucose">PubChem · D-Glucose</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4802397/">Glycogen metabolism in humans</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#transport">
+    <b>04</b><span>Where do the building blocks go after absorption?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="transport" aria-labelledby="chapter-title-4">
+    <div class="chapter-text">
+      <p class="label">04 / Transport</p>
+      <h2 id="chapter-title-4">Who gets the glucose?</h2>
+      <p>Tiny blood vessels called capillaries lie just beyond the intestinal lining. This is where glucose starts its journey towards muscle. It passes through the liver first.</p>
+      <p>Blood distributes substances. Whether cells take them up, use them or release them depends partly on hormones. These messengers travel through the blood. A cell needs a matching receptor to respond to a particular signal.</p>
+    </div><div class="investigation" data-topic="transport">
+    <div class="illustration" data-theme="dark"><label class="zoom-label"><input type="checkbox" autocomplete="off"> Enlarge diagram</label>
+       <div class="chart-scroll"><svg viewBox="0 0 464 385" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+    <path class="route-line" data-lit="0" d="M155 40H78V137" marker-end="url(#way)"/>
+    <text x="78" y="99" class="hint">Portal vein</text>
+    <path class="route-line" data-lit="1" d="M309 40H390V137" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="03" d="M78 184V252H148" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="1" d="M390 184V252H316" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="23" d="M232 183V229" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="23" d="M154 241L104 184" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="012" d="M201 274L109 334" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="12" d="M263 274L355 334" marker-end="url(#way)"/>
+    <g class="route-node" data-lit="01">
+  <rect x="155" y="21" width="154" height="38"/><text x="232" y="46" class="">Small intestine</text></g>
+    <g class="route-node" data-lit="023">
+  <rect x="20.5" y="141" width="115" height="38"/><text x="78" y="166" class="">Liver</text></g>
+    <g class="route-node" data-lit="1">
+  <rect x="334" y="141" width="112" height="38"/><text x="390" y="166" class="">Lymph</text></g>
+    <g class="route-node" data-lit="23">
+  <rect x="141.5" y="141" width="181" height="38"/><text x="232" y="166" class="">Pancreas</text></g>
+    <g class="route-node" data-lit="0123">
+  <rect x="153.5" y="233" width="157" height="38"/><text x="232" y="258" class="">Circulation</text></g>
+    <g class="route-node" data-lit="012">
+  <rect x="21.5" y="338" width="151" height="38"/><text x="97" y="363" class="">Muscle</text></g>
+    <g class="route-node" data-lit="12">
+  <rect x="291.5" y="338" width="151" height="38"/><text x="367" y="363" class="">Fat tissue</text></g></svg></div></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Try it</strong> Follow two nutrients, then compare their routes with the two signals from the pancreas. The arrows combine several transport steps.</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="transport-result">Glucose</button><button type="button" class="mo-btn" data-view="1" aria-controls="transport-result">Dietary fat</button><button type="button" class="mo-btn" data-view="2" aria-controls="transport-result">Insulin</button><button type="button" class="mo-btn" data-view="3" aria-controls="transport-result">Glucagon</button></div>
+      <div id="transport-result" aria-live="polite"><div data-explanation="0"><h3>First stop, the liver</h3><p>The portal vein carries nutrient-rich blood from the intestine to the liver. The liver can store glucose or let it pass on. Some reaches muscle capillaries through the heart and the circulation. Most absorbed amino acids also reach the liver first.</p></div><div data-explanation="1"><h3>A detour through lymph</h3><p>Intestinal cells package most long-chain dietary fats into particles called chylomicrons. These enter lymph, the fluid in a separate system of vessels that drains into the bloodstream. Muscle and fat tissue can then take up fatty acids from the particles.</p></div><div data-explanation="2"><h3>Storing nutrients after a meal</h3><p>When blood glucose rises after eating bread, certain cells in the pancreas release more insulin. This signal helps muscle and fat cells take up glucose. In the liver it favours glycogen synthesis and reduces glucose release.</p></div><div data-explanation="3"><h3>Providing glucose between meals</h3><p>As blood glucose falls, the pancreas can release more glucagon. It acts mainly on the liver, which can break glycogen down and make new glucose. Glucose is released into the blood. Skeletal muscle mainly breaks down its glycogen for its own use.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Can muscle take up glucose with little insulin?</h3><p>Yes. Muscle contraction activates a second signalling pathway that brings additional transport proteins to the cell surface. In chapter 06, keep the insulin signal weak and increase only muscle activity.</p></div>
+    <div class="crosslinks">
+      <a  href="#glucose">The glucose molecule ↗</a>
+      <details><summary>Further reading</summary><ul><li><a href="https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works">NIDDK · Your digestive system and how it works</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7000543/">Intestinal lymphatics and lipid transport</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK279127/">Endotext · Glucagon physiology</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/">Hepatic glucose production</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#atp">
+    <b>05</b><span>What does muscle gain by breaking sugar down?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="atp" aria-labelledby="chapter-title-5">
+    <div class="chapter-text">
+      <p class="label">05 / Energy and ATP</p>
+      <h2 id="chapter-title-5">How does a chemical reaction power a step?</h2>
+      <p>Muscle needs energy with every step. Even a resting cell works, for example pumping charged particles across its membrane. How can it use energy from food breakdown for these specific tasks?</p>
+      <p>Breaking chemical bonds takes energy. Forming new bonds releases energy. The complete breakdown of glucose with oxygen releases energy overall. Enzymes allow it to proceed in small steps. Each enzyme lowers the energy barrier for a specific reaction.</p>
+    </div><div class="investigation" data-topic="atp">
+    <div class="illustration" data-theme="dark"><svg viewBox="0 0 430 298" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+    <text x="215" y="26" class="">Energy from breakdown</text>
+    <path d="M172 104H260" stroke="#fdd892" stroke-width="4"/>
+    <g transform="translate(21 0) scale(1)"><circle cx="151" cy="104" r="17" fill="url(#gold)"/><text x="151" y="110" class="ink">P</text><circle cx="195" cy="104" r="17" fill="url(#gold)"/><text x="195" y="110" class="ink">P</text><circle cx="239" cy="104" r="17" fill="url(#gold)"/><text x="239" y="110" class="ink">P</text></g>
+    <text x="215" y="73" class="">ATP</text>
+    <g transform="translate(0 128) scale(1)"><path d="M151 104H194" stroke="#fdd892" stroke-width="4"/><circle cx="151" cy="104" r="17" fill="url(#gold)"/><text x="151" y="110" class="ink">P</text><circle cx="195" cy="104" r="17" fill="url(#gold)"/><text x="195" y="110" class="ink">P</text></g>
+    <circle cx="286" cy="232" r="17" fill="url(#gold)"/><text x="286" y="238" class="ink">P</text>
+    <text x="171" y="201" class="">ADP</text><text x="240" y="239" class="">+</text><text x="286" y="201" class="">Phosphate</text>
+    <path class="route-line" data-lit="02" d="M119 232C30 232 30 104 154 104" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="1" d="M278 104C393 104 393 232 308 232" marker-end="url(#way)"/>
+    <text x="76" y="169" class="hint">Rebuild</text><text x="357" y="169" class="hint">Work</text>
+    <text x="217" y="285" class="">Cellular work and heat</text></svg></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Try it</strong> Follow an energy carrier around its cycle. Switch between making ATP and using it in muscle. Where does oxygen come in?</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="atp-result">Make ATP</button><button type="button" class="mo-btn" data-view="1" aria-controls="atp-result">Use ATP</button><button type="button" class="mo-btn" data-view="2" aria-controls="atp-result">Oxygen</button></div>
+      <div id="atp-result" aria-live="polite"><div data-explanation="0"><h3>The cell invests energy</h3><p>ATP stands for adenosine triphosphate. The three circles represent its phosphate groups. A cell can add a phosphate to ADP, which has two. This needs energy, which can come from breaking down glucose or fatty acids in steps.</p></div><div data-explanation="1"><h3>The cell couples a reaction to work</h3><p>ATP reacts with water to form ADP and free phosphate. The overall reaction releases usable energy. A muscle protein called myosin changes shape during this cycle. Repeated cycles slide protein filaments past each other. ADP and phosphate are available again.</p></div><div data-explanation="2"><h3>Why we breathe while walking</h3><p>In small cellular structures called mitochondria, electrically charged particles called electrons pass along a chain of proteins. Energy released in this process helps regenerate ATP. Oxygen accepts electrons at the end and combines with hydrogen ions to form water. Without this final step the chain would stop.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Does glucose turn into ATP?</h3><p>Follow the matter and the energy separately. The cell reassembles ATP from ADP and phosphate. Glucose breakdown can power this reaction. Once glucose is fully broken down, its carbon eventually leaves as carbon dioxide. A little ATP can be made before oxygen is involved, as you will see in glycolysis.</p></div>
+    <div class="crosslinks">
+      <a  href="#metabolism">Breaking down and building up ↗</a>
+      <details><summary>Further reading</summary><ul><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK26838/">Alberts et al. · Catalysis and the use of energy by cells</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK26882/">Alberts et al. · How cells obtain energy from food</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#muscle">
+    <b>06</b><span>Where does this take place in a muscle cell?</span><span aria-hidden="true">→</span>
+  </a></section>
+      <section class="chapter" id="muscle" aria-labelledby="chapter-title-6">
+    <div class="chapter-text">
+      <p class="label">06 / The muscle cell</p>
+      <h2 id="chapter-title-6">What does a muscle cell do with glucose?</h2>
+      <p>We have reached the capillary from chapter 04. The yellow hexagons represent glucose from the bread. The muscle cell below can store glucose units or use energy from breakdown to make ATP.</p>
+      <p>Explore cell structure first. Follow the pathways, then compare resting muscle after a meal with working muscle in the experiment. Keep track of glucose uptake, ATP demand and glycogen stores separately.</p>
+    </div>
       <nav class="modes" aria-label="Lab views">
         <a data-mode="cell" href="#capillary">Cell structure</a>
         <a data-mode="pathways" href="#uptake">Pathways</a>
@@ -345,6 +694,7 @@
     <img src="assets/metabolism/glucose.svg" width="360" height="174" alt="α-D-Glucose · C₆H₁₂O₆">
     <p>Glucose is a simple sugar with six carbon atoms. In water, most molecules form rings. In the α form shown here, five carbons and an oxygen form the ring. The sixth carbon belongs to the CH₂OH group.</p>
   </details>
+    <a class="recall" href="#glucose">Revisit · 03 Bread to glucose</a>
     <nav class="step-controls" aria-label="Cell structure">
       
       <a class="mo-btn mo-btn-primary" href="#membrane">Next · Cell membrane</a>
@@ -367,6 +717,7 @@
     
     <p>The membrane of a muscle fibre is called the sarcolemma. Its phospholipids have water-loving heads and water-repelling tails. The heads face the fluid on either side while the tails face one another inside the membrane.</p>
   </details>
+    <a class="recall" href="#transport">Revisit · 04 Transport</a>
     <nav class="step-controls" aria-label="Cell structure">
       <a class="mo-btn" href="#capillary">Back</a>
       <a class="mo-btn mo-btn-primary" href="#glut4">Next · GLUT4 transporter</a>
@@ -389,6 +740,7 @@
     
     <p>GLUT4 binds glucose, changes shape and releases it on the other side. The net movement follows the concentration gradient. This transport step does not directly consume the energy carrier ATP. Moving the transporters to the membrane does require energy.</p>
   </details>
+    <a class="recall" href="#transport">Revisit · 04 Transport</a>
     <nav class="step-controls" aria-label="Cell structure">
       <a class="mo-btn" href="#membrane">Back</a>
       <a class="mo-btn mo-btn-primary" href="#cytosol">Next · Cytoplasm</a>
@@ -411,6 +763,7 @@
     
     <p>The enzyme hexokinase transfers a phosphate group from ATP to the sixth carbon of glucose. The resulting glucose 6-phosphate cannot leave the cell through GLUT4.</p>
   </details>
+    <a class="recall" href="#atp">Revisit · 05 Energy and ATP</a>
     <nav class="step-controls" aria-label="Cell structure">
       <a class="mo-btn" href="#glut4">Back</a>
       <a class="mo-btn mo-btn-primary" href="#glycogen">Next · Glycogen stores</a>
@@ -433,6 +786,7 @@
     
     <p>In a chain, glucose units link through carbon atoms 1 and 4. Branches form through links between carbons 1 and 6. The many free chain ends allow several enzymes to add or remove units simultaneously.</p>
   </details>
+    <a class="recall" href="#glucose">Revisit · 03 Bread to glucose</a>
     <nav class="step-controls" aria-label="Cell structure">
       <a class="mo-btn" href="#cytosol">Back</a>
       <a class="mo-btn mo-btn-primary" href="#mitochondria">Next · Mitochondria</a>
@@ -455,6 +809,7 @@
     
     <p>The outer membrane surrounds the mitochondrion. The folded inner membrane separates the space between the membranes from the matrix. Most reactions of the citric acid cycle take place in this innermost fluid.</p>
   </details>
+    <a class="recall" href="#atp">Revisit · 05 Energy and ATP</a>
     <nav class="step-controls" aria-label="Cell structure">
       <a class="mo-btn" href="#glycogen">Back</a>
       <a class="mo-btn mo-btn-primary" href="#fibrils">Next · Myofibrils</a>
@@ -477,6 +832,7 @@
     
     <p>A section between two boundary lines is called a sarcomere. When ATP binds to a myosin head, the head releases actin. Splitting ATP primes the head. Once it binds to actin again, the release of phosphate can trigger a force-generating stroke.</p>
   </details>
+    <a class="recall" href="#atp">Revisit · 05 Energy and ATP</a>
     <nav class="step-controls" aria-label="Cell structure">
       <a class="mo-btn" href="#mitochondria">Back</a>
       <a class="mo-btn mo-btn-primary" href="#uptake">Pathways</a>
@@ -494,6 +850,7 @@
     
     <p>Insulin binds to a receptor on the cell surface. A series of signals causes tiny sacs containing GLUT4 to fuse with the cell membrane. Muscle activity can stimulate this movement even when the insulin signal is weak.</p>
   </details>
+    <a class="recall" href="#transport">Revisit · 04 Transport</a>
     <nav class="step-controls" aria-label="Pathways">
       <a class="mo-btn" href="#fibrils">Back</a>
       <a class="mo-btn mo-btn-primary" href="#glycolysis">Next · Glycolysis</a>
@@ -511,6 +868,7 @@
     
     <p>During this process a helper molecule called NAD⁺ accepts electrons. Two NADH form per glucose. Converting pyruvate to lactate regenerates NAD⁺ for glycolysis. This can also happen when oxygen is available.</p>
   </details>
+    <a class="recall" href="#glucose">Revisit · 03 Bread to glucose</a>
     <nav class="step-controls" aria-label="Pathways">
       <a class="mo-btn" href="#uptake">Back</a>
       <a class="mo-btn mo-btn-primary" href="#respiration">Next · Cellular respiration</a>
@@ -535,6 +893,7 @@
     <p>Protein complexes in the inner membrane pass electrons along to oxygen. Some complexes use the energy released to pump hydrogen ions out of the matrix into the space between the membranes.</p>
 <p>These ions flow back through ATP synthase. This flow drives the formation of ATP from ADP and phosphate. The coupled process is called oxidative phosphorylation.</p>
   </details>
+    <a class="recall" href="#atp">Revisit · 05 Energy and ATP</a>
     <nav class="step-controls" aria-label="Pathways">
       <a class="mo-btn" href="#glycolysis">Back</a>
       <a class="mo-btn mo-btn-primary" href="#work">Next · ATP and muscle work</a>
@@ -552,6 +911,7 @@
     
     <p>ATP contains the base adenine, the sugar ribose and three phosphate groups. Removing the outer phosphate group produces adenosine diphosphate (ADP). The cell needs energy to combine ADP with phosphate again.</p>
   </details>
+    <a class="recall" href="#atp">Revisit · 05 Energy and ATP</a>
     <nav class="step-controls" aria-label="Pathways">
       <a class="mo-btn" href="#respiration">Back</a>
       <a class="mo-btn mo-btn-primary" href="#build">Next · Glycogen synthesis</a>
@@ -569,6 +929,7 @@
     
     <p>Glucose 6-phosphate first becomes glucose 1-phosphate. The cell spends energy to link it to a carrier. The enzyme glycogen synthase transfers a unit from this activated form, UDP-glucose, onto the growing chain.</p>
   </details>
+    <a class="recall" href="#glucose">Revisit · 03 Bread to glucose</a>
     <nav class="step-controls" aria-label="Pathways">
       <a class="mo-btn" href="#work">Back</a>
       <a class="mo-btn mo-btn-primary" href="#release">Next · Glycogen breakdown</a>
@@ -586,6 +947,7 @@
     
     <p>Glycogen phosphorylase mainly releases glucose 1-phosphate. This becomes glucose 6-phosphate for glycolysis. Unlike the liver, skeletal muscle lacks the glucose 6-phosphatase needed to release this as free glucose into the blood.</p>
   </details>
+    <a class="recall" href="#transport">Revisit · 04 Transport</a>
     <nav class="step-controls" aria-label="Pathways">
       <a class="mo-btn" href="#build">Back</a>
       <a class="mo-btn mo-btn-primary" href="#experiment">Experiment</a>
@@ -655,6 +1017,157 @@
           </ul>
         </details>
       </div>
+      <div class="connection"><div><h3>What did the muscle show us?</h3><p>Higher ATP demand need not mean that all the extra fuel comes from blood glucose. The muscle fibre can draw on its own glycogen. Other fuels are also available. Their pathways lie beyond the part of the picture we have explored so far.</p></div>
+    <div class="crosslinks">
+      <a  href="#glucose">The glucose molecule ↗</a><a  href="#transport">Transporting nutrients ↗</a><a  href="#atp">ATP and ADP ↗</a>
+      
+    </div>
+  </div>
+  <a class="bridge"  href="#network">
+    <b>07</b><span>Where do glucose, fatty acids and amino acids meet?</span><span aria-hidden="true">→</span>
+  </a></section>
+      <section class="chapter" id="network" aria-labelledby="chapter-title-7">
+    <div class="chapter-text">
+      <p class="label">07 / Metabolic network</p>
+      <h2 id="chapter-title-7">Does every nutrient have its own pathway?</h2>
+      <p>The muscle cell introduced the first stage of glucose breakdown. In glycolysis a six-carbon glucose molecule yields two molecules of pyruvate with three carbons each. Beyond this point the paths of different nutrients intersect.</p>
+      <p>One carbon leaves pyruvate as carbon dioxide. The remaining two-carbon group attaches to a helper molecule called coenzyme A. This forms acetyl-CoA. Fatty acids can provide the same two-carbon group. The citrate cycle, a series of chemical reactions, processes these groups further.</p>
+    </div><div class="investigation" data-topic="network">
+    <div class="illustration" data-theme="dark"><label class="zoom-label"><input type="checkbox" autocomplete="off"> Enlarge diagram</label>
+       <div class="chart-scroll"><svg viewBox="0 0 530 458" fill="none"
+  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+    <path class="route-line" data-lit="0" d="M80 53V94" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="02" d="M80 138V201" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="1" d="M242 53V164L148 210" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M409 53V94" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M459 51H490V224H475" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M332 115H150" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M368 137L300 171L149 223" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M342 135L312 156V297H162" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="012" d="M80 246V274" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="012" d="M157 311L242 348" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="012" d="M304 393V413" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="012" d="M158 285H218" marker-end="url(#way)"/>
+    <path class="route-line" data-lit="2" d="M473 42H515V274H475" marker-end="url(#way)"/>
+    <g class="route-node" data-lit="0">
+  <rect x="12" y="12" width="136" height="38"/><text x="80" y="37" class="">Glucose</text></g>
+    <g class="route-node" data-lit="1">
+  <rect x="174" y="12" width="136" height="38"/><text x="242" y="37" class="">Fatty acid</text></g>
+    <g class="route-node" data-lit="2">
+  <rect x="341" y="12" width="136" height="38"/><text x="409" y="37" class="">Amino acid</text></g>
+    <g class="route-node" data-lit="02">
+  <rect x="12" y="97" width="136" height="38"/><text x="80" y="122" class="">Pyruvate</text></g>
+    <g class="route-node" data-lit="012">
+  <rect x="12" y="205" width="136" height="38"/><text x="80" y="230" class="">Acetyl-CoA</text></g>
+    <g class="route-node" data-lit="2">
+  <rect x="345" y="205" width="128" height="38"/><text x="409" y="230" class="">Urea</text></g>
+    <g class="route-node" data-lit="2">
+  <rect x="345" y="255" width="128" height="38"/><text x="409" y="280" class="">Protein</text></g>
+    <g class="route-node" data-lit="2">
+  <rect x="330.5" y="97" width="155" height="38"/><text x="408" y="122" class="">Carbon skeleton</text></g>
+    <g class="route-node" data-lit="012">
+      <ellipse cx="85" cy="297" rx="74" ry="25"/><text x="85" y="303" class="">Citrate cycle</text>
+    </g>
+    <text x="244" y="291" class="">CO₂</text>
+    <g class="route-node" data-lit="012">
+  <rect x="209" y="352" width="190" height="38"/><text x="304" y="377" class="">Electron carriers</text></g>
+    <g class="route-node" data-lit="012">
+  <rect x="209" y="417" width="190" height="38"/><text x="304" y="442" class="">Respiratory chain</text></g>
+    <text x="431" y="442" class="">ATP</text>
+    <path class="route-line" data-lit="012" d="M400 436H410" marker-end="url(#way)"/></svg></div></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Try it</strong> Choose a starting substance. Find the first step it shares with the previous pathway. The arrows show selected reactions across the body. Several organs may be involved.</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="network-result">Glucose</button><button type="button" class="mo-btn" data-view="1" aria-controls="network-result">Fatty acid</button><button type="button" class="mo-btn" data-view="2" aria-controls="network-result">Amino acid</button></div>
+      <div id="network-result" aria-live="polite"><div data-explanation="0"><h3>Via pyruvate to a pair of carbons</h3><p>Each glucose yields two molecules of pyruvate and then two of acetyl-CoA. As breakdown proceeds, carrier molecules pick up electrons. They deliver them to the respiratory chain. The diagram shows one example of this transfer at the citrate cycle.</p></div><div data-explanation="1"><h3>A different entry point</h3><p>A typical even-chain fatty acid is shortened two carbon atoms at a time. This is called beta oxidation. It produces acetyl-CoA and loaded electron carriers. The fatty acid bypasses glycolysis. Glycerol from the original fat molecule can follow other pathways.</p></div><div data-explanation="2"><h3>Where does nitrogen go?</h3><p>Amino acids can become new proteins. During breakdown the body removes or transfers the part containing nitrogen. The liver converts excess nitrogen mainly into urea, which the kidneys excrete. The remaining carbon skeleton can enter at different points depending on the amino acid. The highlighted branches are alternatives.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Why is the citrate cycle a circle?</h3><p>A two-carbon group joins a four-carbon compound to make six-carbon citrate. Each turn releases two carbon atoms as CO₂ and regenerates a four-carbon compound. The carbon atoms released need not come from the most recent two-carbon group to enter.</p></div>
+    <div class="crosslinks">
+      <a  href="#atp">ATP and ADP ↗</a>
+      <details><summary>Further reading</summary><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8327831/">Basics of metabolic reactions</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK26882/">Alberts et al. · How cells obtain energy from food</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK556047/">Biochemistry · Protein catabolism</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#day">
+    <b>08</b><span>Which pathways are more active right now?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="day" aria-labelledby="chapter-title-8">
+    <div class="chapter-text">
+      <p class="label">08 / A day in the body</p>
+      <h2 id="chapter-title-8">What happens between meals?</h2>
+      <p>Step back from the cell. Large amounts of glucose arrive from the intestine only some of the time. Cells need energy around the clock. One key role of the liver is to maintain supply across these gaps.</p>
+      <p>As the supply of sugar from the intestine declines, the insulin signal usually weakens. The liver breaks down more glycogen and makes new glucose from lactate, glycerol or certain amino acids. This synthesis is called gluconeogenesis. Many tissues can also shift towards using more fatty acids.</p>
+    </div><div class="investigation" data-topic="day">
+    <div class="illustration" data-theme="dark"><div class="clock">
+    <div class="clock-head"><label for="hour">Time</label><output for="hour">08:00</output></div>
+    <div class="day-scale" aria-hidden="true"><span class="night"></span><span class="night"></span><span class="night"></span><span class="night"></span><span class="night"></span><span class="night"></span><span class="light"></span><span class="light"></span><span class="light meal">◆</span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light meal">◆</span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light meal">◆</span><span class="light"></span><span class="light"></span><span class="night"></span><span class="night"></span></div>
+    <div class="day-ticks" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+    <input id="hour" type="range" min="0" max="23" value="8" autocomplete="off" hidden>
+    <p class="day-key">Example day &nbsp; · &nbsp; <span>◆</span> Meal</p>
+    <div class="walk-toggle" hidden>
+      <button type="button" class="mo-btn" data-walk="0">At rest</button>
+      <button type="button" class="mo-btn" data-walk="1">Walking</button>
+    </div>
+    <p>This fictional day includes meals at 08:00, 13:00 and 19:00. Transitions are simplified. The chart does not represent measured hormone levels.</p>
+  </div></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Try it</strong> Move the clock from breakfast to night. Keep the time fixed and compare rest with walking. What changes through muscle activity alone?</p>
+      
+      <div id="day-result" aria-live="polite"><div data-explanation="0"><h3>How the body supplies fuel at night</h3><p>Several hours have passed since the last meal. The liver supplies glucose from glycogen and makes new glucose. Resting muscle can obtain much of its energy from fatty acids.</p></div><div data-explanation="1"><h3>Little glucose arrives from the intestine</h3><p>Some liver glycogen has been used overnight. The liver continues to make glucose. Red blood cells rely on glucose because they lack mitochondria and obtain energy from glycolysis.</p></div><div data-explanation="2"><h3>Glucose enters the blood from the intestine</h3><p>After a meal containing bread, the insulin signal usually increases. The liver reduces its own glucose output. Both liver and muscle can build glycogen. How much they store depends partly on how full their stores already are.</p></div><div data-explanation="3"><h3>The liver bridges the gap</h3><p>Supply from digestion falls. The liver again provides more of the glucose in the blood. Fat tissue can release fatty acids. The body continues to use a mixture of fuels.</p></div>
+        <p data-walking hidden>Walking increases ATP demand. Muscle can take up more glucose from blood. Depending on the workload, it also uses its own stores and fatty acids. Contraction can stimulate glucose uptake even with a weak insulin signal.</p>
+      </div>
+      <a class="example-link" data-muscle-link href="#experiment">Open an example in the cell experiment ↗</a>
+    </div>
+  </div><div class="connection"><div><h3>What if the gap between meals gets longer?</h3><p>Liver glycogen is finite. As the gap grows, newly made glucose accounts for a larger share of the supply. During prolonged fasting the liver uses products of fat breakdown to make more ketone bodies, a fuel for some tissues. The timing and extent depend partly on prior meals and activity.</p></div>
+    <div class="crosslinks">
+      <a data-muscle-link href="#experiment">Experiment after a meal ↗</a>
+      <details><summary>Further reading</summary><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4802397/">Glycogen metabolism in humans</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK279127/">Endotext · Glucagon physiology</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/">Hepatic glucose production</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge"  href="#balance">
+    <b>09</b><span>Where do the atoms go when a store is used?</span><span aria-hidden="true">→</span>
+  </a></section>
+<section class="chapter" id="balance" aria-labelledby="chapter-title-9">
+    <div class="chapter-text">
+      <p class="label">09 / Matter and breath</p>
+      <h2 id="chapter-title-9">How does bread end up in your breath?</h2>
+      <p>Return to our original question. A carbon atom from starch was part of a glucose molecule. After glycolysis it is in one of the two pyruvate molecules. It may be released as CO₂ during conversion to acetyl-CoA or in later turns of the citrate cycle.</p>
+      <p>Carbon dioxide travels from cells into blood. The blood carries most of it in a chemically altered form called bicarbonate. In the lungs, bicarbonate forms CO₂ again. It passes into tiny air sacs and leaves when you breathe out. The timing depends partly on how long the carbon was in storage.</p>
+    </div><div class="investigation" data-topic="balance">
+    <div class="illustration" data-theme="dark"><div class="atom-board">
+    <div class="sum" dir="ltr">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + <span id="pairs">6</span> O<sub>2</sub> → 6 CO<sub>2</sub> + 6 H<sub>2</sub>O</div>
+    <div class="pair-control" hidden>
+      <label for="pairs-in">Oxygen molecules</label><output for="pairs-in"></output>
+      <input id="pairs-in" type="range" min="0" max="9" value="3" autocomplete="off">
+    </div>
+    <div class="counts" hidden>
+      <span></span><b>Before</b><b>After</b>
+      <b title="Carbon">C</b>
+        <span data-before="0"></span><span data-after="0"></span><b title="Hydrogen">H</b>
+        <span data-before="1"></span><span data-after="1"></span><b title="Oxygen">O</b>
+        <span data-before="2"></span><span data-after="2"></span>
+    </div>
+    <p class="comparison" aria-live="polite" data-even="Balanced. The number of atoms of each element is the same on both sides." data-low="O atoms missing on the left" data-high="Excess O atoms on the left"></p>
+    <p>The dots count atoms. They do not represent bonds or individual trajectories.</p>
+  </div></div>
+    <div class="discovery">
+      <p class="assignment"><strong>Try it</strong> One glucose molecule is broken down completely. The products are given. How many oxygen molecules make the counts for every element equal on both sides?</p>
+      <div class="choices" hidden><button type="button" class="mo-btn" data-view="0" aria-controls="balance-result">Carbon</button><button type="button" class="mo-btn" data-view="1" aria-controls="balance-result">Hydrogen</button><button type="button" class="mo-btn" data-view="2" aria-controls="balance-result">Oxygen</button></div>
+      <div id="balance-result" aria-live="polite"><div data-explanation="0"><h3>Six carbon atoms remain six</h3><p>On the left, glucose carries all six carbon atoms. On the right six CO₂ molecules each contain one C. The carbon count is independent of the amount of inhaled oxygen.</p></div><div data-explanation="1"><h3>Twelve hydrogen atoms remain twelve</h3><p>Each of the six water molecules contains two H atoms. The overall equation combines many steps that make and consume water. It describes the net amount.</p></div><div data-explanation="2"><h3>Include the oxygen already in glucose</h3><p>On the right, CO₂ contains twelve O atoms and water six more. Glucose supplies six. The other twelve arrive in pairs as six O₂ molecules. This is a count of atoms. In the respiratory chain oxygen is reduced to water.</p></div>
+        
+      </div>
+      
+    </div>
+  </div><div class="connection"><div><h3>Where is the energy in the equation?</h3><p>C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O is the balanced net equation. It counts substances. To explain a step, we also consider the energy difference between the starting substances and products. Some of the released energy enables ATP regeneration. Metabolism also releases heat. We can now ask how much energy is transferred in a given time.</p></div>
+    <div class="crosslinks">
+      <a  href="#day">Stores over the day ↗</a><a  href="#metabolism">Breaking down and building up ↗</a>
+      <details><summary>Further reading</summary><ul><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK26882/">Alberts et al. · How cells obtain energy from food</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK532988/">Physiology · Carbon dioxide transport</a></li></ul></details>
+    </div>
+  </div>
+  <a class="bridge" data-local href="03_energy.html#power">
+    <b>Energy balance in Lab 03</b><span>How do we measure energy and power in joules and watts?</span><span aria-hidden="true">→</span>
+  </a></section>
     </div>
   </main>
   <footer data-theme="dark">

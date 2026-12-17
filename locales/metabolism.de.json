@@ -3,9 +3,9 @@
   "label": "Labor 02 / Stoffwechsel",
   "footer": "Ernährung / 02 Stoffwechsel",
   "back": "Zur Übersicht",
-  "headline": "Was macht eine Muskelzelle mit",
-  "accent": "Glukose?",
-  "intro": "Aus der Stärke im Brot ist Glukose entstanden. Verfolge, wie eine Muskelfaser diesen Zucker aufnimmt, nutzt oder speichert.",
+  "headline": "Was ist eigentlich",
+  "accent": "Stoffwechsel?",
+  "intro": "Du isst ein Stück Brot und gehst später die Stiege hinauf. Ein Teil des Kohlenstoffs aus dem Brot verlässt deinen Körper mit der Atemluft. Wie hängt das zusammen?",
   "views": "Laborbereiche",
   "cell": "Zellaufbau",
   "pathways": "Stoffwechselwege",
@@ -153,5 +153,384 @@
   "scope": "Die Regler stellen eine Momentaufnahme dar. Die Beispiele sind frei gewählte Kombinationen. Pfeile und Begriffe zeigen Tendenzen nach vereinfachten Regeln. Der Füllstand ist eine Vorgabe und läuft mit der Zeit nicht weiter. Bei ausreichendem Angebot und Insulinsignal zeigt das Modell in Ruhe einen Aufbau an. Bei intensiver Arbeit geht es von Abbau aus, solange ein Vorrat vorhanden ist. „Offen“ bedeutet, dass die Richtung unklar ist. Andere Energieträger wie Fettsäuren, Durchblutung und Trainingseinflüsse bleiben außen vor.",
   "try": "Probier es aus. Wähle „Vor dem Frühstück“ und erhöhe nur die Muskelaktivität. Vergleiche die Aufnahme mit „Nach einer Mahlzeit“. Beobachte danach, was bei einem leeren Speicher passiert.",
   "example": "Nach einer Mahlzeit kann die ruhende Muskelfaser Glykogen aufbauen. Bei intensiver Belastung steigt ihr ATP-Bedarf und sie kann auf vorhandenes Glykogen zurückgreifen.",
-  "sources": "Quellen und Vertiefung"
+  "sources": "Quellen und Vertiefung",
+  "book": {
+    "start": "Beim Brot beginnen",
+    "skip": "Direkt zur Muskelzelle",
+    "contents": "Kapitel",
+    "caption": "Die Spur des Kohlenstoffs",
+    "figureLabels": [
+      "Brot",
+      "Glukose",
+      "Atemluft"
+    ],
+    "guide": "Ausprobieren",
+    "more": "Nachlesen",
+    "noScript": "Du kannst alle Kapitel und Erklärungen lesen. Aktiviere JavaScript, um zwischen den Ansichten zu wechseln und die Versuche zu verändern.",
+    "read": "Zum Weiterlesen",
+    "cross": [
+      "Verdauung im Dünndarm",
+      "Glukose als Molekül",
+      "Nährstofftransport",
+      "ATP und ADP",
+      "Abbau und Aufbau",
+      "Vorräte im Tagesverlauf",
+      "Zum Versuch nach einer Mahlzeit",
+      "Die Energiebilanz in Labor 03"
+    ],
+    "dayLabels": [
+      "Uhrzeit",
+      "Beispieltag",
+      "Mahlzeit",
+      "In Ruhe",
+      "Beim Gehen",
+      "Die Uhr steht für einen erfundenen Tagesablauf mit Mahlzeiten um 08, 13 und 19 Uhr. Die Übergänge sind vereinfacht. Die Grafik zeigt keine gemessenen Hormonspiegel."
+    ],
+    "move": "Beim Gehen steigt der ATP-Bedarf. Die Muskeln können mehr Glukose aus dem Blut aufnehmen und nutzen je nach Belastung auch eigene Vorräte und Fettsäuren. Muskelarbeit kann die Aufnahme selbst bei schwachem Insulinsignal fördern.",
+    "atoms": [
+      "Sauerstoffmoleküle",
+      "Vorher",
+      "Nachher",
+      "Kohlenstoff",
+      "Wasserstoff",
+      "Sauerstoff",
+      "Die Bilanz stimmt. Auf beiden Seiten stehen gleich viele Atome jedes Elements.",
+      "Links fehlen noch O-Atome",
+      "Links sind O-Atome übrig",
+      "Die Punkte zählen Atome. Sie zeigen keine Bindungen oder individuellen Flugbahnen."
+    ],
+    "figures": [
+      [
+        "Nahrung",
+        "Sauerstoff",
+        "Atemluft",
+        "Wärme",
+        "Arbeit",
+        "Vorrat",
+        "Aufbau"
+      ],
+      [
+        "Zuckerbausteine",
+        "Aminosäuren",
+        "Fettsäuren",
+        "Wasser",
+        "Vitamine",
+        "Mineralstoffe"
+      ],
+      [
+        "Brotkrume",
+        "Stärkekorn",
+        "Kettenausschnitt",
+        "Glukose"
+      ],
+      [
+        "Dünndarm",
+        "Leber",
+        "Lymphe",
+        "Blutkreislauf",
+        "Muskel",
+        "Fettgewebe",
+        "Bauchspeicheldrüse",
+        "Pfortader"
+      ],
+      [
+        "Neu bilden",
+        "Arbeit",
+        "Phosphat",
+        "Energie aus Abbau",
+        "Zellarbeit und Wärme"
+      ],
+      [],
+      [
+        "Glukose",
+        "Fettsäure",
+        "Aminosäure",
+        "Pyruvat",
+        "Acetyl-CoA",
+        "Citratzyklus",
+        "Harnstoff",
+        "Protein",
+        "Elektronenträger",
+        "Atmungskette",
+        "Kohlenstoffgerüst"
+      ]
+    ],
+    "chapters": [
+      {
+        "short": "Abbau und Aufbau",
+        "title": "Was verändert sich im Körper?",
+        "lead": "Stoffwechsel, auch Metabolismus genannt, umfasst alle chemischen Reaktionen in deinem Körper. Was das bedeutet, lässt sich an einem Stück Brot verfolgen. Bei der Verdauung wird die Stärke darin in kleine Zuckerbausteine zerlegt. Was passiert mit ihnen?",
+        "body": "Eine Zelle ist eine kleine, von einer Hülle umgebene Einheit des Körpers. Eine Muskelzelle kann Zuckerbausteine zu einem Vorrat verknüpfen oder sie abbauen, wenn du die Stiege hinaufgehst. In beiden Fällen verändern sich Bindungen zwischen Atomen. So entstehen aus denselben Atomen andere Stoffe.",
+        "task": "Wechsle die Perspektive. Was gelangt über die Körpergrenze, was wird im Körper verändert und wobei wird Energie benötigt?",
+        "views": [
+          [
+            "Austausch",
+            "Der Körper ist ein offenes System",
+            "Nahrung und Sauerstoff gelangen hinein. Kohlenstoffdioxid, Wasser und andere Stoffe gelangen hinaus. Außerdem gibt der Körper Wärme ab und kann Arbeit an seiner Umgebung verrichten. Die Zeichnung zeigt eine Auswahl dieser Flüsse."
+          ],
+          [
+            "Abbau",
+            "Katabolismus macht Energie verfügbar",
+            "Eine Muskelzelle kann Zucker schrittweise in kleinere Moleküle zerlegen. Beim vollständigen Abbau mit Sauerstoff entstehen Kohlenstoffdioxid und Wasser. Einen Teil der frei werdenden Energie nutzt die Zelle, um Bewegung zu ermöglichen. Ein anderer Teil wird unmittelbar als Wärme frei."
+          ],
+          [
+            "Aufbau",
+            "Anabolismus braucht Energie",
+            "Aus vielen kleinen Zuckerbausteinen baut die Zelle ein großes Speichermolekül auf. Aus anderen Bausteinen entstehen etwa die Eiweiße des Muskels. Die Zelle braucht für diese Arbeiten Energie, die ihr unter anderem der Abbau von Nährstoffen liefert."
+          ]
+        ],
+        "insight": [
+          "Ist der Transport im Blut schon eine chemische Reaktion?",
+          "Stell dir ein Zuckermolekül vor, das vom Darm zur Leber gelangt. Wechselt es nur den Ort, bleibt seine chemische Struktur gleich. Verknüpft die Leber es mit anderen Zuckerbausteinen zu einem Vorrat, entsteht ein anderer Stoff. Transport und chemische Umwandlung greifen ineinander. Aufbau und Abbau laufen im Körper gleichzeitig ab."
+        ],
+        "next": "Welche Bausteine liefert das Brot überhaupt?"
+      },
+      {
+        "short": "Nährstoffe",
+        "title": "Was steckt in einem Bissen Brot?",
+        "lead": "Brot enthält vor allem Stärke und Wasser, dazu unter anderem Eiweiß und etwas Fett. Was die Zelle damit anfangen kann, hängt von der chemischen Struktur des jeweiligen Stoffes ab.",
+        "body": "Ein Atom ist ein einzelner Baustein eines chemischen Elements, etwa Kohlenstoff. Mehrere miteinander verbundene Atome können ein Molekül bilden. Viele Moleküle in unserer Nahrung sind so groß, dass der Darm sie erst in kleinere Einheiten zerlegen muss. Andere Stoffe können direkt aufgenommen werden.",
+        "task": "Vergleiche, in welcher Form die Stoffe in der Nahrung vorkommen, was der Darm aufnimmt und wofür der Körper es nutzt. Die Symbole stehen für ausgewählte Beispiele.",
+        "views": [
+          [
+            "Kohlenhydrate",
+            "Stärke besteht aus vielen Zuckerbausteinen",
+            "Getreide und Kartoffeln speichern Kohlenhydrate als Stärke. Bei der Verdauung entsteht daraus Glukose, ein einzelnes Zuckermolekül. Der Körper kann Glukose abbauen oder speichern. Auch die Stärke im Brot ist also eine Quelle von Zuckerbausteinen."
+          ],
+          [
+            "Eiweiß",
+            "Eine Kette mit einer bestimmten Reihenfolge",
+            "Proteine heißen auch Eiweiße. Im Brot stammen sie zum Beispiel aus dem Getreide. Der Darm nimmt einzelne Aminosäuren und kurze Ketten daraus auf. Aus Aminosäuren baut der Körper eigene Proteine, etwa Muskelbestandteile und Verdauungsenzyme. Die Reihenfolge beeinflusst Form und Funktion."
+          ],
+          [
+            "Fett",
+            "Drei lange Ketten an einem kleinen Gerüst",
+            "Ein typisches Nahrungsfett besteht aus Glycerin und drei Fettsäuren. Bei der Verdauung werden meist zwei Fettsäuren abgetrennt. Darmzellen setzen die Teile wieder zu Fett zusammen. Der Körper speichert Fett, gewinnt Energie aus Fettsäuren und nutzt sie auch für den Aufbau von Zellhüllen."
+          ],
+          [
+            "Wasser",
+            "Reaktionsraum und Reaktionspartner",
+            "Wasser kann die Darmwand direkt passieren. Viele Stoffe lösen sich darin und gelangen so mit dem Blut zu den Zellen. Bei der Spaltung von Stärke wird Wasser sogar chemisch verbraucht. Solche Reaktionen heißen Hydrolysen."
+          ],
+          [
+            "Vitamine",
+            "Kleine Mengen mit bestimmten Aufgaben",
+            "Vitamine sind verschiedene organische Verbindungen, die wir in kleinen Mengen benötigen. Aus Vitamin B₁ bildet der Körper zum Beispiel einen Helfer für Enzyme, die beim Abbau von Glukose mitwirken. Das Vitamin selbst liefert dabei keine Nahrungsenergie."
+          ],
+          [
+            "Mineralstoffe",
+            "Geladene Teilchen und feste Strukturen",
+            "Mineralstoffe wie Natrium gelangen als elektrisch geladene Teilchen, sogenannte Ionen, in den Körper. Natrium und Kalium helfen Nerven und Muskeln, elektrische Signale zu erzeugen. Calcium ist außerdem ein Baustein von Knochen. Mineralstoffe liefern keine Energie."
+          ]
+        ],
+        "insight": [
+          "Warum wird ein Teil des Brotes gar nicht zu Glukose?",
+          "Auch der Ballaststoff Cellulose besteht aus Glukosebausteinen. Sie sind anders miteinander verbunden als in Stärke. Uns fehlt das passende Enzym für diese Bindungen. Ballaststoffe gelangen daher weitgehend in den Dickdarm. Darmbakterien können einen Teil davon verarbeiten."
+        ],
+        "next": "Wie wird aus der Stärke ein einzelnes Zuckermolekül?"
+      },
+      {
+        "short": "Vom Brot zur Glukose",
+        "title": "Warum kann Brot beim Kauen süß werden?",
+        "lead": "Die Stärke im Mehl stammt aus winzigen Körnern in den Zellen des Getreides. Beim Backen quellen viele dieser Körner mit Wasser auf. Beim Kauen vermischt sich die Brotkrume mit Speichel. Schon jetzt beginnt sich die Stärke chemisch zu verändern.",
+        "body": "Dabei hilft Amylase. Sie ist ein Enzym, also ein Molekül, das eine bestimmte chemische Reaktion beschleunigt. Wie eine Schere, die nur an bestimmten Stellen schneidet, spaltet sie einige der Verbindungen in Stärke. Es entstehen kürzere Ketten und unter anderem der süß schmeckende Zweifachzucker Maltose.",
+        "task": "Vergrößere den Ausschnitt in vier Schritten. Achte beim letzten Schritt darauf, wo das sechste Kohlenstoffatom sitzt.",
+        "views": [
+          [
+            "Brot",
+            "Von der Scheibe zur Krume",
+            "Die Poren im Brot sind Gasräume. In den Wänden zwischen den Poren steckt ein Gemisch aus Wasser, Stärke und Proteinen. Ein Stärkekorn ist viel kleiner als eine dieser sichtbaren Poren."
+          ],
+          [
+            "Stärkekorn",
+            "Viele Ketten auf engstem Raum",
+            "Ein Stärkekorn enthält sehr viele Moleküle. Amylose besteht überwiegend aus langen unverzweigten Ketten von Glukosebausteinen. Amylopektin besitzt zusätzlich Seitenäste. Hier siehst du ein schematisches Korn vor dem Backen."
+          ],
+          [
+            "Kette",
+            "Aus langen Ketten werden kurze Stücke",
+            "Jedes Sechseck steht für einen gebundenen Glukosebaustein. Nach der Speichelamylase setzt im Dünndarm Amylase aus der Bauchspeicheldrüse die Spaltung fort. Enzyme an der Oberfläche der Darmzellen zerlegen die verbliebenen Stücke in einzelne Glukosemoleküle. Erst jetzt kann der Darm sie als Einfachzucker aufnehmen."
+          ],
+          [
+            "Glukose",
+            "C₆H₁₂O₆ ist die Summenformel",
+            "Glukose oder Traubenzucker ist ein Einfachzucker. Seine Summenformel lautet C₆H₁₂O₆. Ein Molekül enthält sechs Kohlenstoffatome (C), zwölf Wasserstoffatome (H) und sechs Sauerstoffatome (O). In der gezeigten Ringform bilden fünf C und ein O den Ring. Das sechste C steckt in der seitlichen Gruppe CH₂OH. An Kohlenstoff gebundene H sind in der Zeichnung weitgehend weggelassen."
+          ]
+        ],
+        "insight": [
+          "Warum zerlegt der Körper Stärke, um wieder Ketten zu bauen?",
+          "Die langen Stärkeketten können die Darmwand nicht als solche passieren. Die einzelnen Glukosemoleküle lassen sich aufnehmen, im Blut verteilen und genau dort weiterverarbeiten, wo man sie braucht. Leber und Muskeln bauen daraus Glykogen auf. Diese stark verzweigte Speicherform bietet viele Enden, an denen gleichzeitig Bausteine angefügt oder abgelöst werden können."
+        ],
+        "next": "Welche Wege nehmen die Bausteine hinter der Darmwand?"
+      },
+      {
+        "short": "Verteilung im Körper",
+        "title": "Wer bekommt die Glukose?",
+        "lead": "Hinter der Darmwand liegen winzige Blutgefäße, die Kapillaren. Hier beginnt für die Glukose der Weg zum Muskel. Das Blut aus dem Darm fließt dabei zuerst zur Leber.",
+        "body": "Das Blut verteilt Stoffe. Welche Zellen sie aufnehmen, nutzen oder abgeben, hängt unter anderem von Hormonen ab. Das sind Botenstoffe, die über das Blut zu Zellen gelangen. Nur Zellen mit passender Empfangsstelle, dem Rezeptor, reagieren auf das jeweilige Signal.",
+        "task": "Verfolge zuerst zwei Nährstoffe. Vergleiche ihre Wege dann mit den beiden Signalen aus der Bauchspeicheldrüse. Die Pfeile fassen mehrere Transportabschnitte zusammen.",
+        "views": [
+          [
+            "Glukose",
+            "Zuerst zur Leber",
+            "Die Pfortader sammelt nährstoffreiches Blut aus dem Darm und führt es zur Leber. Die Leber kann Glukose speichern oder weitergeben. Über Herz und Kreislauf gelangt ein Teil bis zu den Kapillaren des Muskels. Auch die meisten aufgenommenen Aminosäuren erreichen zuerst die Leber."
+          ],
+          [
+            "Nahrungsfett",
+            "Ein Umweg über die Lymphe",
+            "Für die meisten langkettigen Nahrungsfette schnüren Darmzellen kleine Transportpakete, die Chylomikronen. Sie gelangen zunächst in die Lymphe, die Flüssigkeit in einem eigenen Gefäßsystem. Dieses mündet in den Blutkreislauf. Dort können beispielsweise Muskeln und Fettgewebe Fettsäuren aus den Paketen aufnehmen."
+          ],
+          [
+            "Insulin",
+            "Nach dem Essen Vorräte anlegen",
+            "Steigt der Glukosegehalt im Blut nach dem Brot, geben bestimmte Zellen der Bauchspeicheldrüse mehr Insulin ab. Das Signal erleichtert Muskel- und Fettzellen die Aufnahme von Glukose. In der Leber begünstigt es den Aufbau von Glykogen und bremst die Abgabe von Glukose."
+          ],
+          [
+            "Glukagon",
+            "Zwischen Mahlzeiten Glukose bereitstellen",
+            "Bei sinkendem Blutzucker kann die Bauchspeicheldrüse mehr Glukagon abgeben. Es wirkt vor allem an der Leber. Diese kann Glykogen abbauen und neue Glukose bilden. Die freigesetzte Glukose gelangt ins Blut. Der Skelettmuskel baut seinen Vorrat dagegen vor allem für sich selbst ab."
+          ]
+        ],
+        "insight": [
+          "Kann der Muskel auch bei wenig Insulin Glukose aufnehmen?",
+          "Ja. Sobald sich Muskelfasern zusammenziehen, löst das einen weiteren Signalweg aus. Auch er bringt zusätzliche Transportproteine in die Zellhülle. In Kapitel 06 kannst du im Experiment das Insulinsignal schwach lassen und allein die Muskelaktivität erhöhen."
+        ],
+        "next": "Was gewinnt der Muskel eigentlich beim Abbau von Zucker?"
+      },
+      {
+        "short": "Energie und ATP",
+        "title": "Wie treibt eine Reaktion einen Schritt an?",
+        "lead": "Ein Muskel braucht bei jedem Schritt Energie. Auch eine ruhende Zelle arbeitet. Sie pumpt beispielsweise geladene Teilchen durch ihre Hülle. Wie gelangt die Energie aus dem Abbau der Nahrung dorthin, wo die Zelle sie braucht?",
+        "body": "Um chemische Bindungen zu lösen, braucht man Energie. Wenn neue Bindungen entstehen, wird Energie frei. Beim vollständigen Abbau von Glukose mit Sauerstoff wird in der Summe Energie frei. Enzyme erlauben den Ablauf in kleinen Schritten. Sie senken die Energiehürde für die jeweilige Reaktion.",
+        "task": "Verfolge den Kreislauf eines Energieträgers. Wechsle zwischen der Neubildung von ATP und seinem Einsatz im Muskel. Wofür wird Sauerstoff gebraucht?",
+        "views": [
+          [
+            "ATP bilden",
+            "Die Zelle investiert Energie",
+            "ATP steht für Adenosintriphosphat. Die drei Kreise sind seine drei Phosphatgruppen. Die Zelle kann an ADP, das zwei davon trägt, ein weiteres Phosphat anfügen. Dafür braucht sie Energie. Diese kann aus dem schrittweisen Abbau von Glukose oder Fettsäuren stammen."
+          ],
+          [
+            "ATP einsetzen",
+            "Die Zelle koppelt die Reaktion an Arbeit",
+            "Bei der Reaktion von ATP mit Wasser entstehen ADP und freies Phosphat. Insgesamt wird dabei nutzbare Energie frei. Im Muskel verändert ein Protein namens Myosin im Verlauf dieses Zyklus seine Form. Viele solcher Zyklen bewegen die Eiweißfäden im Muskel gegeneinander. ADP und Phosphat stehen danach wieder zur Verfügung."
+          ],
+          [
+            "Sauerstoff",
+            "Warum wir beim Gehen atmen",
+            "In den Mitochondrien, kleinen Strukturen der Zelle, durchlaufen elektrisch geladene Teilchen namens Elektronen eine Kette von Proteinen. Die dabei frei werdende Energie hilft, ATP neu zu bilden. Sauerstoff nimmt am Ende Elektronen auf und bildet mit Wasserstoffionen Wasser. Ohne diesen letzten Schritt käme die Kette zum Stillstand."
+          ]
+        ],
+        "insight": [
+          "Wird Glukose dabei zu ATP?",
+          "Verfolge Stoffe und Energie getrennt. Die Zelle setzt ADP und Phosphat wieder zu ATP zusammen. Die Energie dafür kann aus dem Abbau von Glukose stammen. Deren Kohlenstoffatome verlassen den Körper beim vollständigen Abbau letztlich als Kohlenstoffdioxid. Etwas ATP entsteht schon vor dem Einsatz von Sauerstoff, wie du gleich bei der Glykolyse sehen wirst."
+        ],
+        "next": "Wo spielen sich diese Vorgänge in einer echten Muskelzelle ab?"
+      },
+      {
+        "short": "Die Muskelzelle",
+        "title": "Was macht eine Muskelzelle mit Glukose?",
+        "lead": "Jetzt sind wir an der Blutkapillare aus Kapitel 04 angekommen. Die gelben Sechsecke sind die Glukose aus dem Brot. Die Muskelzelle darunter kann ihre Bausteine speichern oder die Energie aus ihrem Abbau nutzen, um ATP zu bilden.",
+        "body": "Erkunde zuerst den Zellaufbau. Folge dann den Stoffwechselwegen und vergleiche im Experiment den ruhenden Muskel nach einer Mahlzeit mit einem arbeitenden Muskel. Beobachte dabei getrennt, wie sich die Aufnahme von Glukose, der Bedarf an ATP und der Vorrat an Glykogen verändern.",
+        "insight": [
+          "Was haben wir am Muskel gelernt?",
+          "Ein höherer Bedarf an ATP bedeutet nicht automatisch, dass mehr Glukose aus dem Blut kommen muss. Die Muskelfaser kann auf eigenes Glykogen zugreifen. Außerdem stehen ihr weitere Energieträger zur Verfügung. Diese anderen Wege lagen bisher außerhalb des Bildausschnitts."
+        ],
+        "next": "Wo treffen sich die Wege von Glukose, Fettsäuren und Aminosäuren?"
+      },
+      {
+        "short": "Stoffwechselnetz",
+        "title": "Gibt es einen eigenen Weg für jeden Nährstoff?",
+        "lead": "Aus der Muskelzelle kennen wir den ersten Abschnitt des Zuckerabbaus. Bei der Glykolyse wird aus einem Molekül Glukose mit sechs Kohlenstoffatomen zweimal Pyruvat mit je drei. Hinter diesem Schritt kreuzen sich die Wege verschiedener Nährstoffe.",
+        "body": "Von Pyruvat wird ein Kohlenstoffatom als Kohlenstoffdioxid abgespalten. Die Gruppe aus den übrigen beiden Kohlenstoffatomen bindet an ein Hilfsmolekül, das Coenzym A. Das Produkt heißt Acetyl-CoA. Diese Zweiergruppe lässt sich auch aus Fettsäuren gewinnen. Im Citratzyklus, einer Folge von Reaktionen, werden solche Gruppen weiterverarbeitet.",
+        "task": "Wähle einen Ausgangsstoff. Suche den ersten gemeinsamen Abschnitt mit dem vorherigen Weg. Die Pfeile zeigen ausgewählte Reaktionen im Körper. Die beteiligten Organe können verschieden sein.",
+        "views": [
+          [
+            "Glukose",
+            "Über Pyruvat zur Zweiergruppe",
+            "Pro Glukose entstehen zwei Pyruvatmoleküle und daraus zwei Moleküle Acetyl-CoA. Beim Abbau werden Elektronen auf Trägermoleküle übertragen. Diese geben die Elektronen an die Atmungskette weiter. Im Diagramm ist dieser Transfer stellvertretend am Citratzyklus eingezeichnet."
+          ],
+          [
+            "Fettsäure",
+            "Ein anderer Einstieg",
+            "Eine typische geradzahlige Fettsäure wird schrittweise um je zwei Kohlenstoffatome verkürzt. Dies heißt Beta-Oxidation. Dabei entstehen Acetyl-CoA und beladene Elektronenträger. Die Fettsäure braucht dafür keine Glykolyse. Das Glycerin des ursprünglichen Fettmoleküls kann andere Wege nehmen."
+          ],
+          [
+            "Aminosäure",
+            "Was geschieht mit dem Stickstoff?",
+            "Aus Aminosäuren können neue Proteine entstehen. Beim Abbau trennt der Körper den stickstoffhaltigen Teil ab oder überträgt ihn. Die Leber wandelt überschüssigen Stickstoff überwiegend in Harnstoff um, den die Nieren ausscheiden. Das übrige Kohlenstoffgerüst kann je nach Aminosäure an verschiedenen Stellen einsteigen. Die markierten Äste sind Alternativen."
+          ]
+        ],
+        "insight": [
+          "Warum ist der Citratzyklus ein Kreis?",
+          "Die Zweiergruppe verbindet sich mit einer Vierergruppe zu Citrat mit sechs Kohlenstoffatomen. Im Lauf einer Runde werden zwei Kohlenstoffatome als CO₂ abgegeben. Am Ende steht wieder eine Vierergruppe bereit. Die abgegebenen Atome müssen nicht aus der gerade eingespeisten Zweiergruppe stammen."
+        ],
+        "next": "Welche Wege werden gerade stärker genutzt?"
+      },
+      {
+        "short": "Ein Tag im Körper",
+        "title": "Was passiert zwischen zwei Mahlzeiten?",
+        "lead": "Zeit für einen Perspektivwechsel. Aus dem Darm kommt nur zeitweise viel Glukose ins Blut. Zellen verbrauchen aber rund um die Uhr Energie. Eine wichtige Aufgabe der Leber ist es, die Versorgung über diese Lücken hinweg aufrechtzuerhalten.",
+        "body": "Sobald weniger Zucker aus dem Darm eintrifft, nimmt die Insulinwirkung meist ab. Die Leber baut dann vermehrt Glykogen ab und bildet auch neue Glukose, zum Beispiel aus Laktat, Glycerin oder bestimmten Aminosäuren. Diese Neubildung heißt Glukoneogenese. Zugleich können viele Gewebe stärker auf Fettsäuren zurückgreifen.",
+        "task": "Verschiebe die Uhr vom Frühstück in die Nacht. Halte anschließend die Zeit fest und vergleiche Ruhe mit Gehen. Was ändert sich durch Muskelarbeit allein?",
+        "views": [
+          [
+            "Nacht",
+            "Die Versorgung in der Nacht",
+            "Die letzte Mahlzeit liegt einige Stunden zurück. Die Leber stellt Glukose aus ihrem Vorrat und durch Neubildung bereit. Ruhende Muskeln können einen großen Teil ihrer Energie aus Fettsäuren beziehen."
+          ],
+          [
+            "Vor dem Frühstück",
+            "Wenig Nachschub aus dem Darm",
+            "Nach der Nacht ist ein Teil des Leberglykogens verbraucht. Die Leber bildet weiterhin Glukose neu. Rote Blutkörperchen sind darauf angewiesen, weil ihnen Mitochondrien fehlen und sie ihre Energie über die Glykolyse beziehen."
+          ],
+          [
+            "Nach einer Mahlzeit",
+            "Glukose gelangt aus dem Darm ins Blut",
+            "Nach einer Mahlzeit mit Brot nimmt die Insulinwirkung meist zu. Die Leber drosselt ihre eigene Glukoseabgabe. Leber und Muskeln können Glykogen aufbauen. Wie viel sie tatsächlich speichern, hängt auch vom Füllstand ihrer Vorräte ab."
+          ],
+          [
+            "Zwischen den Mahlzeiten",
+            "Die Leber überbrückt die Pause",
+            "Der Nachschub aus der Verdauung geht zurück. Die Leber trägt wieder mehr zur Versorgung des Blutes bei. Das Fettgewebe kann Fettsäuren bereitstellen. Auch in dieser Phase nutzt der Körper ein Gemisch aus verschiedenen Energieträgern."
+          ]
+        ],
+        "insight": [
+          "Was ändert sich, wenn die Essenspause länger dauert?",
+          "Der Vorrat an Leberglykogen ist begrenzt. Mit fortschreitender Pause stammt ein größerer Anteil der bereitgestellten Glukose aus der Neubildung. Bei längerem Fasten bildet die Leber aus Fettabbauprodukten vermehrt Ketonkörper, die einige Gewebe als Energieträger nutzen können. Dauer und Ausmaß hängen unter anderem von der vorherigen Ernährung und der Bewegung ab."
+        ],
+        "next": "Wo bleiben die Atome, wenn ein Vorrat abgebaut wird?"
+      },
+      {
+        "short": "Materie und Atemluft",
+        "title": "Wie kommt das Brot in die Atemluft?",
+        "lead": "Greifen wir die Frage vom Anfang wieder auf. Ein Kohlenstoffatom aus der Stärke war Teil eines Glukosemoleküls. Nach der Glykolyse steckt es zunächst in einem der beiden Pyruvatmoleküle. Es kann beim Übergang zu Acetyl-CoA oder erst in späteren Runden des Citratzyklus als CO₂ frei werden.",
+        "body": "Das Kohlenstoffdioxid gelangt aus den Zellen ins Blut. Einen Großteil transportiert das Blut in chemisch veränderter Form als Hydrogencarbonat. In der Lunge entsteht daraus wieder CO₂. Es tritt in die Lungenbläschen über und kann dann ausgeatmet werden. Der Zeitpunkt hängt davon ab, wie lange der Baustein zuvor gespeichert war.",
+        "task": "Ein Molekül Glukose wird vollständig abgebaut. Die Produkte stehen fest. Wie viele Sauerstoffmoleküle brauchst du, damit von jeder Atomsorte auf beiden Seiten gleich viele vorhanden sind?",
+        "views": [
+          [
+            "Kohlenstoff",
+            "Sechs Kohlenstoffatome bleiben sechs",
+            "Auf der linken Seite trägt das Glukosemolekül alle sechs C-Atome. Rechts gibt es sechs CO₂-Moleküle mit je einem C. Die Zahl der Kohlenstoffatome hängt nicht von der Menge des eingeatmeten Sauerstoffs ab."
+          ],
+          [
+            "Wasserstoff",
+            "Zwölf Wasserstoffatome bleiben zwölf",
+            "Jedes der sechs Wassermoleküle enthält zwei H-Atome. Die Gesamtgleichung fasst viele Teilschritte zusammen, bei denen Wasser gebildet und verbraucht wird. Sie beschreibt die Nettomenge."
+          ],
+          [
+            "Sauerstoff",
+            "Zähle auch den Sauerstoff in der Glukose",
+            "Rechts stecken zwölf O-Atome im CO₂ und sechs weitere im Wasser. Sechs bringt die Glukose bereits mit. Die übrigen zwölf kommen in Paaren als sechs O₂-Moleküle hinzu. Die Bilanz beschreibt Anzahlen. In der Atmungskette wird aufgenommener Sauerstoff zu Wasser reduziert."
+          ]
+        ],
+        "insight": [
+          "Wo steht die Energie in der Gleichung?",
+          "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O ist die ausgeglichene Nettogleichung. Sie zählt Stoffe. Um zu erklären, was einen Schritt ermöglicht, betrachten wir zusätzlich die Energiedifferenz zwischen Ausgangsstoffen und Produkten. Ein Teil der frei werdenden Energie ermöglicht die Neubildung von ATP. Beim Stoffwechsel entsteht auch Wärme. Damit können wir nun fragen, wie viel Energie in einer bestimmten Zeit umgesetzt wird."
+        ],
+        "next": "Wie messen wir Energie und Leistung in Joule und Watt?"
+      }
+    ],
+    "zoom": "Grafik vergrößern",
+    "openExample": "Beispiel im Zellversuch öffnen"
+  }
 }

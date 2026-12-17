@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+  <defs>
+    <linearGradient id="crust" x1=".2" y1="0" x2=".6" y2="1">
+      <stop stop-color="#f8c56d"/><stop offset=".36" stop-color="#bd7339"/>
+      <stop offset=".73" stop-color="#995327"/><stop offset="1" stop-color="#563221"/>
+    </linearGradient>
+    <linearGradient id="crumb" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#fff5c3"/><stop offset=".7" stop-color="#f4ce88"/><stop offset="1" stop-color="#d89c58"/>
+    </linearGradient>
+    <pattern id="pores" width="47" height="38" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)">
+      <g fill="#ab6732" fill-opacity=".72" stroke="#ffeab0" stroke-width=".8">
+        <ellipse cx="9" cy="8" rx="4" ry="3"/><ellipse cx="28" cy="19" rx="5" ry="4"/>
+        <ellipse cx="16" cy="29" rx="3" ry="4"/><circle cx="7" cy="20" r="2"/>
+        <path d="M37 3Q44 1 43 7T35 9Q32 5 37 3Z"/>
+        <circle cx="37" cy="32" r="2.6"/><circle cx="44" cy="24" r="1.8"/>
+        <circle cx="23" cy="5" r="2"/><circle cx="15" cy="16" r="1.6"/>
+      </g>
+    </pattern>
+    <path id="slice" d="M16 107C14 79 38 59 64 59C101 58 124 90 125 119L123 139Q123 147 115 147L31 143Q17 142 16 127Z"/>
+  </defs>
+  <g id="loaf" stroke-linejoin="round">
+    <path d="M13 131L9 99C9 62 70 21 117 15C163 9 205 39 210 82C214 110 190 135 126 152L30 149Z" fill="url(#crust)" stroke="#ffcd84" stroke-width="2"/>
+    <path d="M44 47Q64 21 103 41Q116 48 124 66Q103 43 83 44Q56 42 44 47ZM78 29Q113 5 146 41Q151 48 154 57Q128 23 78 29ZM123 18Q163 11 181 49Q154 22 123 18Z" fill="#754022"/>
+    <path d="M49 46Q94 38 120 64M85 28Q129 20 151 56M128 19Q161 22 179 48" stroke="#ffe2a2" stroke-width="3" fill="none"/>
+    <path d="M138 130Q180 115 201 95M143 117Q158 114 170 106" stroke="#f8b25e" fill="none" stroke-width="1.6"/>
+    <g fill="#ffdf91">
+      <ellipse cx="128" cy="72" rx="5" ry="2"/><ellipse cx="154" cy="68" rx="4" ry="2"/>
+      <ellipse cx="182" cy="62" rx="5" ry="2"/><ellipse cx="146" cy="84" rx="2" ry="3"/>
+      <ellipse cx="166" cy="87" rx="4" ry="2"/><ellipse cx="192" cy="80" rx="4" ry="2"/>
+      <ellipse cx="162" cy="50" rx="3" ry="2"/><ellipse cx="117" cy="38" rx="4" ry="2"/>
+      <ellipse cx="138" cy="95" rx="4" ry="2"/>
+    </g>
+    <use href="#slice" fill="url(#crumb)" stroke="#86491c" stroke-width="5"/>
+    <use href="#slice" fill="url(#pores)" stroke="#ffd889" stroke-width="2"/>
+  </g>
+</svg>

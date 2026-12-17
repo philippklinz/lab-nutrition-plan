@@ -1,3 +1,4 @@
+import { chapterFields, recall } from './metabolism-chapters.mjs';
 import { readFileSync } from 'node:fs';
 
 const muscle = readFileSync(new URL('../assets/metabolism/muscle.svg', import.meta.url), 'utf8');
@@ -93,6 +94,7 @@ function lesson(id, copy) {
     <h3>${item.question}</h3>
     <p class="answer">${item.answer}</p>
     ${depth}
+    ${recall(copy, id)}
     <nav class="step-controls" aria-label="${copy[mode]}">
       ${prev ? `<a class="mo-btn" href="#${prev}">${copy.previous}</a>` : ''}
       <a class="mo-btn mo-btn-primary" href="#${next}">${action}</a>
@@ -134,5 +136,5 @@ export function metabolismFields(copy) {
       throw new Error(`Incomplete metabolism station: ${id}`);
     }
   }
-  return { ...drawing(copy), ...experiment(copy), lessonsMarkup: stations.map(id => lesson(id, copy)).join('\n') };
+  return { ...chapterFields(copy), ...drawing(copy), ...experiment(copy), lessonsMarkup: stations.map(id => lesson(id, copy)).join('\n') };
 }
