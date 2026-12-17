@@ -22,7 +22,7 @@
   "caption": "Schematic longitudinal section of an apple showing the skin, flesh and core.",
   "partOne": "01 / Foundations",
   "science": "Understanding nutrition",
-  "note": "Eleven planned labs explore how the body processes food and which nutrients it needs.",
+  "note": "Follow a bite of bread through the body. Ten more topics on metabolism and nutrients are planned.",
   "display": "Topic layout",
   "grid": "Grid",
   "list": "List",
@@ -86,5 +86,7 @@
       "Meal planning",
       "How can different dishes meet energy and nutrient needs over several days? What ingredients and quantities go on the shopping list for that period?"
     ]
-  ]
+  ],
+  "available": "Interactive",
+  "openLab": "Open lab"
 }

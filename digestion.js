@@ -1,0 +1,77 @@
+// The text and SVGs are present without JavaScript. Enhance the links into
+// a single, reversible selection shared by the map, the menu and the reader.
+(() => {
+  'use strict';
+  const stage = document.querySelector('.explorer');
+  const map = stage.querySelector('.map-frame');
+  const labelButton = stage.querySelector('.toggle-labels');
+  const picker = stage.querySelector('.picker');
+  const select = picker.querySelector('select');
+  const portraits = new Map([...stage.querySelectorAll('.portrait')].map(node => [node.id, node]));
+  const marks = [...map.querySelectorAll('[data-organ]')];
+
+  function show(id, focusHeading = false) {
+    const current = portraits.get(id);
+    if (!current) return;
+    for (const article of portraits.values()) article.hidden = article !== current;
+    for (const mark of marks) {
+      const active = mark.dataset.organ === id;
+      mark.classList.toggle('selected', active);
+      if (mark.matches('a')) {
+        if (active) mark.setAttribute('aria-current', 'location');
+        else mark.removeAttribute('aria-current');
+      }
+    }
+    select.value = id;
+    if (focusHeading) current.querySelector('h2').focus({ preventScroll: true });
+  }
+
+  function choose(id, source) {
+    if (!portraits.has(id)) return;
+    if (location.hash !== '#' + id) {
+      try {
+        history.pushState(null, '', '#' + id);
+      } catch {
+        location.hash = id;
+      }
+    }
+    const step = source.closest('.step-controls');
+    show(id, !!step);
+    const panel = portraits.get(id);
+    const stacked = panel.getBoundingClientRect().top >= map.getBoundingClientRect().bottom;
+    if (stacked && source !== select) {
+      panel.scrollIntoView({ block: 'start' });
+    } else if (step && panel.getBoundingClientRect().top < 0) {
+      stage.scrollIntoView({ block: 'start' });
+    }
+  }
+
+  stage.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    const target = event.target.closest('[data-organ], .step-controls a');
+    if (!target) return;
+    event.preventDefault();
+    choose(target.dataset.organ || target.hash.slice(1), target);
+  });
+  select.addEventListener('change', () => choose(select.value, select));
+  labelButton.addEventListener('click', () => {
+    const off = map.classList.toggle('unlabelled');
+    labelButton.setAttribute('aria-pressed', String(!off));
+  });
+
+  function fromLocation() {
+    const id = location.hash.slice(1);
+    if (id === 'top' || id === 'main') return;
+    show(resolveOrgan(id));
+  }
+
+  function resolveOrgan(id) {
+    return portraits.has(id) ? id : 'mouth';
+  }
+
+  show(resolveOrgan(location.hash.slice(1)));
+  labelButton.hidden = false;
+  picker.hidden = false;
+  stage.classList.add('interactive');
+  window.addEventListener('hashchange', fromLocation);
+})();

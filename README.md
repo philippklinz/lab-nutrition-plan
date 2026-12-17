@@ -9,15 +9,31 @@ Both editions work directly from disk and on a static host. All fonts, CSS,
 scripts and illustrations are local. The language menu and section links
 work without JavaScript.
 
-Eleven scientific topics, the food explorer and meal planning are **planned**.
-Their cards present questions only. No sub-lab, data set or meal plan is included.
-The page uses no analytics, accounts, browser storage or personal profiles.
+**Lab 01** is available in [German](01_verdauung.html) and [English](01_digestion.html).
+The ten remaining science topics, food explorer and meal planner are planned.
+The site uses no analytics, accounts, browser storage or personal profiles.
+
+## Lab 01 · Digestion
+
+Follow a bite of bread through seven stations or select any organ in the drawing.
+Four supporting organs link back to the point where their secretions enter the
+food pathway. Each detail view includes an annotated enlargement, an explanation
+and a question about the bread. Reading notes and scientific sources follow the
+diagram. The drawing shows relative positions and sequence at simplified scales.
+
+The selected organ has a linkable URL fragment, e.g. [the stomach](01_digestion.html#stomach).
+On narrow screens a grouped selector replaces the labels around the drawing.
+With JavaScript disabled, the labels link to all eleven sections in a single document.
 
 ## Editing
 
-- Edit the text in [locales/de.json](locales/de.json) and [locales/en.json](locales/en.json).
-- Both editions use [one template](templates/overview.html) and the ordered SVG symbols in [assets/topics.svg](assets/topics.svg).
-- Run `node tools/render-overview.mjs` to refresh both HTML files and
+- Edit the [overview](templates/overview.html) and [digestion](templates/digestion.html)
+  templates inside the [shared page](templates/page.html). Each language has
+  separate overview and digestion copy in [locales](locales/).
+- Overview illustrations follow the symbol order in [assets/topics.svg](assets/topics.svg).
+  All organ views reuse the paths in [anatomy.svg](assets/digestion/anatomy.svg).
+  Edit their positions, annotations and route in [tools/digestion.mjs](tools/digestion.mjs).
+- Run `node tools/render-overview.mjs` to refresh all four HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 

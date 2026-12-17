@@ -167,6 +167,11 @@ h2 span { color: var(--mo-accent); }
 .blurb { padding: 1.25rem 1.25rem 1.5rem; overflow-wrap: anywhere; }
 h3 { font-size: 1.5rem; margin-bottom: .65rem; hyphens: auto; }
 .blurb p { margin: 0; color: var(--mo-muted); }
+.topic:has(.open-lab) { position: relative; border-color: var(--mo-accent); }
+.topic:has(.open-lab) .meta span { color: var(--mo-accent-active); border-color: currentColor; }
+.open-lab { display: inline-flex; min-height: var(--mo-control-height); align-items: center; font-weight: 700; }
+.open-lab::after { content: ""; position: absolute; inset: 0; }
+.open-lab:hover { text-decoration-thickness: 2px; }
 .application .catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .compact { grid-template-columns: 1fr; gap: 0; }
 .compact .topic { display: grid; grid-template-columns: 9rem 1fr; align-items: start; padding: 1rem; }

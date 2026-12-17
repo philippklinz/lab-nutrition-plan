@@ -1,4 +1,4 @@
-// The overview uses URL parameters only. No account or browser storage.
+// Local pages use URL parameters only. No account or browser storage.
 (() => {
   'use strict';
 
@@ -18,10 +18,10 @@
     const catalog = document.querySelector('.learning .catalog');
 
     function updateLinks() {
-      for (const link of menu.querySelectorAll('a')) {
+      for (const link of document.querySelectorAll('.language a, a[data-local]')) {
         const destination = new URL(link.href);
         destination.search = url.search;
-        destination.hash = location.hash;
+        if (link.hasAttribute('hreflang')) destination.hash = location.hash;
         link.href = destination.href;
       }
     }
@@ -29,8 +29,8 @@
     function render() {
       page.dataset.theme = getTheme();
       toggle.setAttribute('aria-pressed', String(getTheme() === 'dark'));
-      catalog.classList.toggle('compact', view === 'list');
-      for (const button of layouts.querySelectorAll('button')) {
+      catalog?.classList.toggle('compact', view === 'list');
+      for (const button of layouts?.querySelectorAll('button') ?? []) {
         button.setAttribute('aria-pressed', String(button.dataset.view === view));
       }
       updateLinks();
@@ -51,12 +51,13 @@
       theme = getTheme() === 'dark' ? 'light' : 'dark';
       changePreference('theme', theme);
     });
-    layouts.addEventListener('click', event => {
+    layouts?.addEventListener('click', event => {
       const button = event.target.closest('button');
       if (!button) return;
       view = button.dataset.view;
       changePreference('view', view);
     });
+    menu.addEventListener('toggle', updateLinks);
     menu.addEventListener('keydown', event => {
       if (event.key === 'Escape' && menu.open) {
         menu.open = false;
@@ -73,6 +74,6 @@
     window.addEventListener('hashchange', updateLinks);
     render();
     toggle.hidden = false;
-    layouts.hidden = false;
+    if (layouts) layouts.hidden = false;
   });
 })();

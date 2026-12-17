@@ -1,0 +1,150 @@
+{
+  "title": "Verdauung – Labor 01 – Ernährung",
+  "back": "Zur Übersicht",
+  "label": "Labor 01 / Verdauung",
+  "headline": "Was passiert mit einem Bissen",
+  "accent": "Brot?",
+  "intro": "Wähle ein Organ in der Zeichnung oder folge dem Bissen Schritt für Schritt.",
+  "map": "Verdauungssystem",
+  "mapDescription": "Kopf im Profil und Rumpf von vorn. Die Beschriftungen führen zu den einzelnen Organen.",
+  "labels": "Beschriftung",
+  "choose": "Organ wählen",
+  "route": "Nahrungsweg",
+  "support": "Unterstützende Organe",
+  "helper": "Unterstützendes Organ",
+  "previous": "Zurück",
+  "next": "Weiter",
+  "start": "Zum Anfang",
+  "return": "Zur Station",
+  "position": "von",
+  "noScript": "Alle Organe sind unter der Grafik beschrieben. Die Beschriftungen führen direkt zum jeweiligen Abschnitt.",
+  "footer": "Ernährung / 01 Verdauung",
+  "read": "So liest du die Zeichnung",
+  "orientation": "Der Kopf ist im Profil dargestellt, der Rumpf von vorn. Die rechte Körperseite liegt im Bild links. Die Organe sind vereinfacht und zur besseren Sicht teilweise versetzt. Die Darmschlingen stehen beispielhaft für einen viel längeren Weg.",
+  "meaning": "Die sieben Stationen zeigen den Weg durch den Verdauungstrakt. Vier weitere Organe liefern oder speichern Verdauungssäfte. Der Bissen selbst gelangt nie in diese Organe.",
+  "scale": "Die Ausschnitte sind unterschiedlich stark vergrößert. Die Schritte zeigen eine Reihenfolge, keine Zeitdauer.",
+  "sources": "Quellen und Vertiefung",
+  "organs": {
+    "mouth": {
+      "name": "Mundhöhle",
+      "parts": [
+        "Zähne",
+        "Gaumen",
+        "Zunge"
+      ],
+      "text": "Die Zähne zerteilen das Brot. Die Zunge bewegt die Stücke zwischen den Zahnreihen, mischt sie mit Speichel und formt daraus einen weichen Bissen.",
+      "question": "Warum kann Brot beim Kauen süßlich schmecken?",
+      "answer": "Das Enzym Amylase im Speichel spaltet die langen Stärkeketten im Brot in kürzere Stücke. Dabei entsteht unter anderem der Zucker Maltose."
+    },
+    "pharynx": {
+      "name": "Rachen",
+      "parts": [
+        "Gaumensegel",
+        "Rachen",
+        "Kehldeckel"
+      ],
+      "text": "Die Zunge schiebt den Bissen nach hinten. Im Rachen kreuzen sich die Wege von Luft und Nahrung. Beim Schlucken arbeiten hier mehrere Muskeln zusammen.",
+      "question": "Wie findet der Bissen den richtigen Weg?",
+      "answer": "Das Gaumensegel verschließt den Weg zur Nase. Der Kehlkopf hebt sich und sein Eingang schließt sich. Der Bissen kann in die Speiseröhre gleiten."
+    },
+    "oesophagus": {
+      "name": "Speiseröhre",
+      "parts": [
+        "Vom Rachen",
+        "Muskelwand",
+        "Zum Magen"
+      ],
+      "text": "Die Speiseröhre führt vom Rachen durch den Brustkorb und das Zwerchfell zum Magen. In ihrer Wand liegen Muskeln, die den Bissen vorwärtsbewegen.",
+      "question": "Wie kommt das Brot im Liegen zum Magen?",
+      "answer": "Hinter dem Bissen zieht sich die Muskelschicht zusammen, vor ihm entspannt sie sich. Diese wandernde Bewegung heißt Peristaltik."
+    },
+    "stomach": {
+      "name": "Magen",
+      "parts": [
+        "Eingang",
+        "Magengewölbe",
+        "Pförtner"
+      ],
+      "text": "Der Magen liegt überwiegend im linken Oberbauch. Seine Muskelwand mischt den Bissen mit Magensaft. Die Säure schafft Bedingungen, unter denen das Enzym Pepsin Eiweiße im Brot spalten kann.",
+      "question": "Warum gelangt der Bissen portionsweise weiter?",
+      "answer": "Am Ausgang des Magens sitzt ein ringförmiger Muskel, der Pförtner. Er öffnet sich immer wieder und lässt kleine Mengen in den Zwölffingerdarm gelangen."
+    },
+    "small": {
+      "name": "Dünndarm",
+      "parts": [
+        "Zwölffingerdarm",
+        "Darmschlingen",
+        "Zum Dickdarm"
+      ],
+      "text": "Im Zwölffingerdarm treffen der Mageninhalt, Galle und der Verdauungssaft der Bauchspeicheldrüse aufeinander. Weiter unten liegt der Dünndarm in vielen Schlingen. Seine gefaltete Innenwand bietet viel Fläche für die Aufnahme von Nährstoffen.",
+      "question": "Wie gelangt der Zucker aus dem Brot ins Blut?",
+      "answer": "Enzyme spalten verdauliche Stärke schrittweise bis zu einzelnen Glukosemolekülen. Diese gelangen durch die Zellen der Darmwand ins Blut und über die Pfortader zur Leber."
+    },
+    "large": {
+      "name": "Dickdarm",
+      "parts": [
+        "Blinddarm",
+        "Querdarm",
+        "Zum Mastdarm"
+      ],
+      "text": "Im rechten Unterbauch mündet der Dünndarm in den Anfang des Dickdarms. Dieser umrahmt die Dünndarmschlingen und nimmt weiteres Wasser und Salze auf.",
+      "question": "Was bleibt von einem Vollkornbrot übrig?",
+      "answer": "Ein Teil der Ballaststoffe erreicht den Dickdarm. Darmbakterien können einige davon verwerten. Dabei entstehen unter anderem kurzkettige Fettsäuren, die die Darmwand aufnehmen kann."
+    },
+    "rectum": {
+      "name": "Mastdarm und After",
+      "parts": [
+        "Vom Dickdarm",
+        "Mastdarm",
+        "Analkanal"
+      ],
+      "text": "Der Mastdarm ist der letzte Abschnitt des Dickdarms. Er liegt im Becken und geht in den Analkanal über. Schließmuskeln regulieren die Entleerung.",
+      "question": "Woran bemerkt der Körper, dass der Mastdarm gefüllt ist?",
+      "answer": "Wenn sich die Wand dehnt, melden Nerven die Füllung. Am Ende des Nahrungswegs sind die meisten verwertbaren Nährstoffe bereits aufgenommen."
+    },
+    "salivary": {
+      "name": "Speicheldrüsen",
+      "parts": [
+        "Ohrspeicheldrüse",
+        "Unterzungendrüse",
+        "Unterkieferdrüse"
+      ],
+      "text": "Drei große Drüsenpaare liegen vor den Ohren, unter der Zunge und unter dem Unterkiefer. Durch feine Gänge geben sie ihren Speichel in die Mundhöhle ab.",
+      "question": "Was macht Speichel mit trockenem Brot?",
+      "answer": "Er befeuchtet die Krümel, sodass die Zunge sie zu einem Bissen formen kann. Mit der Amylase liefert er auch das erste Enzym für den Abbau von Stärke."
+    },
+    "liver": {
+      "name": "Leber",
+      "parts": [
+        "Rechter Lappen",
+        "Linker Lappen",
+        "Leberunterrand"
+      ],
+      "text": "Die Leber liegt größtenteils im rechten Oberbauch unter dem Zwerchfell. Sie bildet Galle, die durch die Gallenwege in die Gallenblase oder direkt in den Dünndarm fließt.",
+      "question": "Wie kommt ein Bestandteil des Brots zur Leber?",
+      "answer": "Nach der Aufnahme im Dünndarm erreicht Glukose die Leber mit dem Blut der Pfortader. Die Leber kann einen Teil davon als Glykogen speichern."
+    },
+    "gallbladder": {
+      "name": "Gallenblase",
+      "parts": [
+        "Gallenblase",
+        "Gallengang",
+        "Zum Dünndarm"
+      ],
+      "text": "Die Gallenblase liegt an der Unterseite der Leber. Sie speichert einen Teil der Galle und entzieht ihr Wasser. Bei Bedarf zieht sie sich zusammen und gibt Galle in den Gallengang ab.",
+      "question": "Was ändert sich bei einem Brot mit Butter?",
+      "answer": "Im Dünndarm helfen Gallensalze dabei, das Fett in kleine Tröpfchen zu verteilen. So haben die fettspaltenden Enzyme mehr Oberfläche, an der sie arbeiten können."
+    },
+    "pancreas": {
+      "name": "Bauchspeicheldrüse",
+      "parts": [
+        "Kopf",
+        "Drüsengang",
+        "Schwanz"
+      ],
+      "text": "Die Bauchspeicheldrüse liegt quer hinter dem Magen. Ihr breiter Kopf liegt in der Biegung des Zwölffingerdarms. Dorthin leitet ein Gang den Verdauungssaft.",
+      "question": "Was passiert mit der restlichen Stärke?",
+      "answer": "Amylase aus der Bauchspeicheldrüse setzt im Dünndarm die Spaltung fort. Hydrogencarbonat im Verdauungssaft hilft, die Säure aus dem Magen zu neutralisieren."
+    }
+  }
+}
