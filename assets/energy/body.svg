@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 416" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <defs>
+    <linearGradient id="glass" x2="1" y2=".2">
+      <stop stop-color="#4f8895" stop-opacity=".47"/><stop offset=".5" stop-color="#3e7079" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#4e909c" stop-opacity=".43"/>
+    </linearGradient>
+    <linearGradient id="tissue" x2=".28" y2=".94">
+      <stop stop-color="#88f8db"/><stop offset="1" stop-color="#287d83"/>
+    </linearGradient>
+    <linearGradient id="highlight" x2=".28" y2=".94">
+      <stop stop-color="#ffeaac"/><stop offset=".55" stop-color="#efac58"/><stop offset="1" stop-color="#bd6540"/>
+    </linearGradient>
+    <path id="half" d="M155 8C136 8 123 20 123 42L125 53Q119 49 121 60Q122 69 128 70L131 81L140 91L139 103Q130 113 91 119Q69 123 66 149L62 192L50 234L46 258L27 322L18 340L15 359L20 378L28 385L33 379L39 358L38 345L47 325L73 269L77 251L88 221L97 172Q96 198 102 221Q111 254 98 290Q86 323 94 369L101 414H155Z"/>
+    <g id="arm">
+      <path d="M96 124Q66 130 72 170L91 151Q95 144 96 124ZM73 178Q86 157 89 167Q88 199 72 225Q58 228 73 178ZM59 238L71 230Q75 258 39 320L34 319Z"/>
+      <path d="M101 315Q109 300 119 311Q149 349 145 407L110 406Q84 342 101 315Z"/>
+      <path fill="none" d="M104 320Q98 354 121 400M111 325Q127 346 135 401M70 208L83 179M58 254L45 297" stroke="#bae8dc"/>
+    </g>
+    <path id="adipose" d="M105 231Q119 241 123 267L116 292L99 306Q112 261 105 231Z"/>
+    <path id="lung" d="M144 140Q139 124 120 140Q100 163 106 198Q116 192 137 192Q146 180 144 140Z"/>
+  </defs>
+  <g stroke="#75a0a9" stroke-width="1.25" fill="url(#glass)">
+    <use href="#half"/><use href="#half" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g stroke="#74a1ac" opacity=".58">
+    <path d="M126 54Q135 49 145 54M165 54Q175 49 184 54M152 69Q155 71 158 69M148 78H162M140 91Q155 102 170 91M98 125L143 130L155 135L167 130L212 125M103 284L155 315L207 284M155 314V357M103 205Q132 189 155 201Q178 189 207 205" />
+    <path d="M155 136V283" stroke-dasharray="3 7"/>
+    <path d="M119 130Q91 141 104 197M191 130Q219 141 206 197M131 102L148 125M179 102L162 125"/>
+  </g>
+  <g data-tissue="other">
+    <use href="#lung"/><use href="#lung" transform="translate(310 0) scale(-1 1)"/>
+    <path d="M155 108V148L135 167M155 148L174 167M127 271Q140 261 158 269T184 269L180 287Q149 297 129 285Z" fill="none" stroke-width="4"/>
+  </g>
+  <g data-tissue="muscle">
+    <use href="#arm"/><use href="#arm" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g data-tissue="fat">
+    <use href="#adipose"/><use href="#adipose" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g data-tissue="brain">
+    <path d="M155 19C144 13 135 22 134 27Q123 34 131 43Q136 50 146 46L155 49L164 46Q174 50 179 43Q187 34 176 27C175 22 166 13 155 19Z"/>
+    <path d="M155 19V48M134 27Q144 23 146 34M176 27Q166 23 164 34M131 42Q132 34 138 37M179 42Q178 34 172 37M146 46L149 40M164 46L161 40" fill="none" stroke="#276361"/>
+  </g>
+  <g data-tissue="heart">
+    <path d="M155 172Q146 164 152 156Q154 153 157 159L160 150Q156 142 165 142Q173 141 172 151L165 155L171 158C183 160 185 178 179 190Q157 184 155 172Z"/>
+    <path d="M160 163Q171 161 176 183M163 165L162 174" stroke="#215959" fill="none"/>
+  </g>
+  <g data-tissue="liver">
+    <path d="M110 225Q107 197 132 198L177 205Q174 215 147 217Q129 232 110 225Z"/>
+    <path d="M145 201Q148 209 144 217" stroke="#205a58"/>
+  </g>
+  <g data-tissue="kidneys">
+    <path d="M141 234Q132 225 126 237Q121 249 132 254Q141 256 141 248Q134 243 141 234ZM169 231Q178 222 184 234Q189 246 178 251Q169 253 169 245Q176 240 169 231Z"/>
+  </g>
+</svg>

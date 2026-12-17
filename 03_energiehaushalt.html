@@ -1,0 +1,490 @@
+<!doctype html>
+<!-- Generated from templates/ and locales/. Edit the sources, then run node tools/render-overview.mjs. -->
+<html lang="de" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Das Herz pumpt, die Atemmuskeln arbeiten und Zellen halten ihre inneren Bedingungen aufrecht. Wie viel Energie kostet das im Lauf eines Tages?">
+  <meta name="theme-color" content="#0b1d23">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Energiehaushalt – Labor 03 – Ernährung</title>
+  <link rel="alternate" hreflang="de" href="03_energiehaushalt.html">
+  <link rel="alternate" hreflang="en" href="03_energy.html">
+  <link rel="icon" type="image/svg+xml" href="assets/nutrition-mark.svg">
+  <script src="overview.js"></script>
+  <link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="energy.css">
+  <script defer src="energy-model.js"></script>
+  <script defer src="energy.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="masthead" data-theme="dark">
+    <div class="wrap toolbar">
+      <a class="brand" href="index.html#energy" data-local>
+        <img src="assets/nutrition-mark.svg" width="44" height="44" alt="">
+        <strong>Ernährung</strong>
+      </a>
+      <details class="language">
+        <summary class="mo-btn"><span class="mo-sr-only">Sprache wählen</span>Deutsch</summary>
+        <nav aria-label="Sprache wählen">
+          <a href="03_energiehaushalt.html" lang="de" hreflang="de" aria-current="page">Deutsch</a>
+          <a href="03_energy.html" lang="en" hreflang="en">English</a>
+        </nav>
+      </details>
+      <button class="mo-btn theme" type="button" aria-label="Dunkle Darstellung" title="Dunkle Darstellung" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="energy" tabindex="-1">
+    <div class="cover" data-theme="dark">
+      <div class="wrap">
+        <div class="lab-nav">
+          <p class="label">Labor 03 / Energiehaushalt</p>
+          <a data-local href="index.html#energy">Zur Übersicht</a>
+        </div>
+        <div class="spread">
+          <div class="opening">
+            <h1>Warum braucht der Körper auch im <em>Schlaf</em> Energie?</h1>
+            <p>Das Herz pumpt, die Atemmuskeln arbeiten und Zellen halten ihre inneren Bedingungen aufrecht. Wie viel Energie kostet das im Lauf eines Tages?</p>
+            <a class="jump" href="#power">Mit der Physik beginnen <span aria-hidden="true">↓</span></a>
+          </div>
+          <a class="preview" href="#schedule" aria-label="Zum Tagesexperiment">
+            <span class="preview-title">Ein Tag im Modell<span>Tagesmittel · 100 W</span></span>
+            <svg viewBox="0 0 606 304" aria-hidden="true" fill="none">
+    <defs>
+      <linearGradient id="twilight" x2="0" y2="1">
+        <stop stop-color="#1b5175" stop-opacity=".58"/><stop offset="1" stop-color="#1c617f" stop-opacity=".1"/>
+      </linearGradient>
+      <linearGradient id="under-curve" x2="0" y2="1">
+        <stop stop-color="#57e5cf" stop-opacity=".52"/><stop offset="1" stop-color="#3ad6cc" stop-opacity=".09"/>
+      </linearGradient>
+    </defs>
+    <path d="M54 24H230V264H54Z" fill="url(#twilight)"/>
+    <g stroke="#32515a"><path d="M54 264H582"/><text x="40" y="269" text-anchor="end">0</text><path d="M54 218.5H582"/><text x="40" y="223.5" text-anchor="end">50</text><path d="M54 173H582"/><text x="40" y="178" text-anchor="end">100</text><path d="M54 127.5H582"/><text x="40" y="132.5" text-anchor="end">150</text><path d="M54 82H582"/><text x="40" y="87" text-anchor="end">200</text><path d="M54 36.5H582"/><text x="40" y="41.5" text-anchor="end">250</text><path d="M54 24V264"/><text x="54" y="291" text-anchor="middle">00</text><path d="M142 24V264"/><text x="142" y="291" text-anchor="middle">04</text><path d="M230 24V264"/><text x="230" y="291" text-anchor="middle">08</text><path d="M318 24V264"/><text x="318" y="291" text-anchor="middle">12</text><path d="M406 24V264"/><text x="406" y="291" text-anchor="middle">16</text><path d="M494 24V264"/><text x="494" y="291" text-anchor="middle">20</text><path d="M582 24V264"/><text x="582" y="291" text-anchor="middle">24</text></g>
+    <path d="M54 264V203.46H230V124.76H241V173.19H252V173.19H340V136.87H351V179.24H362V173.19H450V70.27H472V94.49H494V136.87H505V173.19H516V179.24H571V124.76H582V264Z" fill="url(#under-curve)"/>
+    <path d="M54 264V203.46H230V124.76H241V173.19H252V173.19H340V136.87H351V179.24H362V173.19H450V70.27H472V94.49H494V136.87H505V173.19H516V179.24H571V124.76H582" stroke="#78e4d3" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M54 172.93832454988424H582" stroke="#ffc171" stroke-width="1.8" stroke-dasharray="6 6"/>
+    <g fill="#b0d7ec"><circle cx="72" cy="47" r="1.8"/><circle cx="199" cy="73" r="1"/><circle cx="184" cy="119" r="1"/><circle cx="96" cy="110" r="1.8"/><circle cx="170" cy="43" r="1"/><circle cx="85" cy="78" r="1"/><circle cx="210" cy="140" r="1.8"/><circle cx="63" cy="156" r="1"/><circle cx="144" cy="135" r="1"/><circle cx="110" cy="155" r="1.8"/><circle cx="191" cy="32" r="1"/></g>
+    <path d="M145 61A25 25 0 1 0 166 100A27 27 0 0 1 145 61Z" fill="#cfeefe"/>
+    <path d="M162 59V74M155 66H169" stroke="#e2fcff" stroke-width="2"/>
+    <g stroke="#ffd293" transform="translate(296 79)" stroke-width="2.8" stroke-linecap="round">
+      <circle r="16" fill="#e5aa54" fill-opacity=".26"/>
+      <path transform="rotate(0)" d="M0 -23V-30"/><path transform="rotate(30)" d="M0 -23V-30"/><path transform="rotate(60)" d="M0 -23V-30"/><path transform="rotate(90)" d="M0 -23V-30"/><path transform="rotate(120)" d="M0 -23V-30"/><path transform="rotate(150)" d="M0 -23V-30"/><path transform="rotate(180)" d="M0 -23V-30"/><path transform="rotate(210)" d="M0 -23V-30"/><path transform="rotate(240)" d="M0 -23V-30"/><path transform="rotate(270)" d="M0 -23V-30"/><path transform="rotate(300)" d="M0 -23V-30"/><path transform="rotate(330)" d="M0 -23V-30"/>
+    </g>
+    <text class="sky-label" x="142" y="137">Schlaf</text>
+    <text class="sky-label" x="296" y="137">Wachzeit</text>
+  </svg>
+            <span class="preview-foot"><span>Leistung in Watt</span><span>Zum Tagesexperiment ↘</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap book">
+      <nav class="contents" aria-label="Inhalt">
+        <details open>
+          <summary>Inhalt <span class="current-topic"></span></summary>
+          <ol><li><a href="#power"><b>01</b> Energie und Leistung</a></li><li><a href="#boundary"><b>02</b> Systemgrenzen</a></li><li><a href="#organs"><b>03</b> Organe und Gewebe</a></li><li><a href="#rest"><b>04</b> Grund- und Ruheumsatz</a></li><li><a href="#cycling"><b>05</b> Arbeit und Wirkungsgrad</a></li><li><a href="#food"><b>06</b> Verdauung und Wärme</a></li><li><a href="#schedule"><b>07</b> Der 24-Stunden-Tag</a></li><li><a href="#balance"><b>08</b> Bilanz und Speicher</a></li><li><a href="#reference"><b>09</b> Formeln und Quellen</a></li></ol>
+        </details>
+      </nav>
+      <div class="chapters">
+        <noscript><p>Alle Kapitel und Formeln sind lesbar. Für die veränderbaren Experimente aktiviere JavaScript.</p></noscript>
+        <section class="chapter" id="power" aria-labelledby="heading-power">
+      <p class="label">01 / Energie und Leistung</p>
+      <h2 id="heading-power">Was bedeutet ein Watt?</h2>
+      <p class="question">Stell dir zwei Geräte vor. Eines läuft acht Stunden mit 50 Watt, das andere nur eine Stunde mit 400 Watt. Welches braucht mehr Energie? Beide setzen 400 Wattstunden um. Die Leistung allein verrät dir noch nicht, wie viel Energie über die gesamte Zeit zusammenkommt.</p>
+      <p>Energie E messen wir in Joule. Die Leistung P beschreibt, wie schnell Energie umgesetzt wird. Ein Watt entspricht einem Joule pro Sekunde. Bei konstanter Leistung genügt eine Multiplikation mit der Zeit t. Im Diagramm steht die Breite für die Dauer, die Höhe für die Leistung und die Fläche für die Energie.</p>
+      <div class="equation rule"><span>1 W = 1 J/s</span><span><i>P</i> = <i>dE</i>/<i>dt</i></span><span><i>E</i> = <i>P</i> · <i>t</i> &nbsp; (<i>P</i> = const.)</span></div>
+      <form class="experiment" data-lab="power" autocomplete="off" hidden>
+        <div class="stage-head"><h3>Konstante Leistung</h3><button type="button" class="mo-btn" data-action="reset">Zurücksetzen</button></div>
+        <p class="task"><strong>Versuch</strong> Vergleiche 100 W über 24 Stunden mit 200 W über 12 Stunden. Was ändert sich an der Fläche?</p>
+        <div class="split"><div class="instrument" data-theme="dark"><svg class="plot" id="rectangle" role="img" aria-label="Leistung in Watt"></svg><dl class="stats"><div><dt>Fläche</dt><dd><span data-value="wh"></span></dd></div><div><dt>Umsatz</dt><dd><span data-value="kcal"></span></dd></div></dl></div><div class="knobs"><div class="adjust">
+  <label for="watts">Leistung</label><output for="watts"></output>
+  <input type="range" id="watts" min="0" max="500" step="5" value="100" data-unit="W">
+</div><div class="adjust">
+  <label for="hours">Dauer</label><output for="hours"></output>
+  <input type="range" id="hours" min="0.5" max="24" step="0.5" value="24" data-unit="h">
+</div><p class="equation"><span data-value="joules"></span></p></div></div><div class="converter"><h4>Energie umrechnen</h4>
+      <div class="fields"><label>Energiewert<input type="number" id="quantity" min="0" max="10000000000" step="any" value="1" required></label><label>Einheit<select id="unit"><option value="J">J</option><option value="kJ">kJ</option><option value="MJ">MJ</option><option value="Wh">Wh</option><option value="kWh">kWh</option><option value="kcal" selected>kcal</option></select></label></div>
+      <dl class="stats"><div><dt>J</dt><dd><span data-value="in-J"></span></dd></div><div><dt>kJ</dt><dd><span data-value="in-kJ"></span></dd></div><div><dt>MJ</dt><dd><span data-value="in-MJ"></span></dd></div><div><dt>Wh</dt><dd><span data-value="in-Wh"></span></dd></div><div><dt>kWh</dt><dd><span data-value="in-kWh"></span></dd></div><div><dt>kcal</dt><dd><span data-value="in-kcal"></span></dd></div></dl>
+    </div>
+        <details class="derivation">
+          <summary>Rechenweg und Einheiten</summary>
+          <div class="trace" data-trace="power"></div>
+        </details>
+        <details class="derivation">
+          <summary>Lösung mit den Ausgangswerten</summary>
+          <p>In beiden Fällen ist die Fläche 2 400 Wh groß. Bei doppelter Höhe reicht die halbe Breite. Die gleiche Energiemenge lässt sich als 2,4 kWh, 8,64 MJ oder rund 2 065 kcal ausdrücken. In Kapitel 07 begegnet uns fast derselbe Wert bei ständig wechselnder Leistung.</p>
+        </details>
+      </form>
+      <p>Die Kalorie stammt aus der Wärmelehre. Ursprünglich bezog sie sich auf die Energie zum Erwärmen von Wasser. Unterschiedliche Messbedingungen führten zu mehreren Definitionen. Hier gilt die thermochemische Kilokalorie mit exakt 4 184 Joule. Eine Kilokalorie entspricht 1 000 kleinen Kalorien. Auf Lebensmittelpackungen findest du meist kJ und kcal nebeneinander.</p>
+      <div class="citations">Quellen <a href="#ref-1">[1]</a> <a href="#ref-2">[2]</a></div>
+    </section>
+<section class="chapter" id="boundary" aria-labelledby="heading-boundary">
+      <p class="label">02 / Systemgrenzen</p>
+      <h2 id="heading-boundary">Wohin geht die Energie?</h2>
+      <p class="question">Ziehe gedanklich eine Grenze um den Körper. Nahrung liefert chemische Energie. Ein Teil kann die Grenze als mechanische Arbeit wieder verlassen, etwa wenn deine Beine ein Fahrrad antreiben. Wärme gelangt unter anderem über die Haut, die Atmung und das Verdunsten von Schweiß an die Umgebung.</p>
+      <p>Für die Rechnung verwenden wir die verwertbare Energie der Nahrung. Verluste über Ausscheidungen sind darin bereits berücksichtigt. Bei gleicher Körpertemperatur, Höhe und Geschwindigkeit am Anfang und Ende betrachten wir die verbleibende Differenz als Änderung der chemischen Speicher.</p>
+      <div class="equation rule"><span><i>ΔE</i> = <i>E</i><sub>zu</sub> − <i>W</i><sub>außen</sub> − <i>Q</i><sub>ab</sub></span></div>
+      <form class="experiment" data-lab="boundary" autocomplete="off" hidden>
+        <div class="stage-head"><h3>Energieflüsse über einen Tag</h3><button type="button" class="mo-btn" data-action="reset">Zurücksetzen</button></div>
+        <p class="task"><strong>Versuch</strong> Erhöhe die äußere Arbeit bei gleichbleibender Zufuhr und Wärmeabgabe. Woher stammt die zusätzliche Energie?</p>
+        <div class="split"><div class="instrument" data-theme="dark"><div id="exchange" data-gain="Speicheraufbau" data-loss="Speicherabbau" data-even="Ausgeglichen">
+    <div class="flow-in">Zufuhr<strong><span data-value="incoming"></span></strong></div>
+    <div class="flow-split" aria-hidden="true"><i></i><i></i></div>
+    <div class="flow-out"><div>Äußere Arbeit<strong><span data-value="external"></span></strong></div><div>Wärme<strong><span data-value="thermal"></span></strong></div></div>
+    <div class="flow-net"><span data-value="direction"></span><strong><span data-value="stored"></span></strong></div>
+  </div></div><div class="knobs"><div class="adjust">
+  <label for="supply">Zufuhr</label><output for="supply"></output>
+  <input type="range" id="supply" min="1000" max="4000" step="50" value="2400" data-unit="kcal">
+</div><div class="adjust">
+  <label for="external">Äußere Arbeit</label><output for="external"></output>
+  <input type="range" id="external" min="0" max="800" step="25" value="200" data-unit="kcal">
+</div><div class="adjust">
+  <label for="thermal">Wärme</label><output for="thermal"></output>
+  <input type="range" id="thermal" min="1000" max="3500" step="50" value="2200" data-unit="kcal">
+</div></div></div>
+        <details class="derivation">
+          <summary>Rechenweg und Einheiten</summary>
+          <div class="trace" data-trace="boundary"></div>
+        </details>
+        <details class="derivation">
+          <summary>Lösung mit den Ausgangswerten</summary>
+          <p>Bei 2 400 kcal Zufuhr und 2 200 kcal Wärmeabgabe bleiben 200 kcal für äußere Arbeit. Steigt die Arbeit auf 300 kcal, müssen 100 kcal aus den Speichern kommen. Sinkt gleichzeitig die Wärmeabgabe um 100 kcal, bleibt die Bilanz ausgeglichen.</p>
+        </details>
+      </form>
+      <p>Nach dem ersten Hauptsatz der Thermodynamik bleibt die Energie insgesamt erhalten. Die Systemgrenze entscheidet, was als Arbeit zählt. Beim Ergometer verlässt Energie über die Pedale den Körper. Zählst du auch das Gerät zum System, wird die Arbeit an seiner Bremse schließlich zu Wärme. Die Muskelarbeit des Herzens findet im Körper statt. Sie wird hier nicht ein zweites Mal als äußere Arbeit verbucht.</p>
+      <div class="citations">Quellen <a href="#ref-3">[3]</a> <a href="#ref-14">[14]</a></div>
+    </section>
+<section class="chapter" id="organs" aria-labelledby="heading-organs">
+      <p class="label">03 / Organe und Gewebe</p>
+      <h2 id="heading-organs">Was arbeitet im Schlaf weiter?</h2>
+      <p class="question">Auch eine ruhende Zelle verbraucht ATP. Sie pumpt beispielsweise Ionen durch ihre Membran und erneuert Eiweiße. Im Gehirn halten Nervenzellen elektrische Spannungsunterschiede aufrecht. Die Nieren holen laufend Stoffe aus der gefilterten Flüssigkeit zurück.</p>
+      <p>Für ein Organ ergeben sich zwei verschiedene Fragen. Wie hoch ist der Umsatz pro Kilogramm? Und welchen Beitrag leistet das ganze Organ? Um von der ersten zur zweiten Größe zu kommen, multiplizieren wir den spezifischen Ruheumsatz k mit der Masse m des Gewebes.</p>
+      <div class="equation rule"><span><i>E</i><sub>i</sub> = <i>k</i><sub>i</sub> · <i>m</i><sub>i</sub> · 1 d</span><span><i>E</i> = ∑ <i>E</i><sub>i</sub></span></div>
+      <form class="experiment" data-lab="organs" autocomplete="off" hidden>
+        <div class="stage-head"><h3>Ruheumsatz nach Gewebe</h3><button type="button" class="mo-btn" data-action="reset">Zurücksetzen</button></div>
+        <p class="task"><strong>Versuch</strong> Vergleiche Herz und Skelettmuskulatur. Wechsle zwischen dem Beitrag des gesamten Gewebes und dem Umsatz je Kilogramm.</p>
+        <div class="atlas"><div class="instrument" data-theme="dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 416" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <defs>
+    <linearGradient id="glass" x2="1" y2=".2">
+      <stop stop-color="#4f8895" stop-opacity=".47"/><stop offset=".5" stop-color="#3e7079" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#4e909c" stop-opacity=".43"/>
+    </linearGradient>
+    <linearGradient id="tissue" x2=".28" y2=".94">
+      <stop stop-color="#88f8db"/><stop offset="1" stop-color="#287d83"/>
+    </linearGradient>
+    <linearGradient id="highlight" x2=".28" y2=".94">
+      <stop stop-color="#ffeaac"/><stop offset=".55" stop-color="#efac58"/><stop offset="1" stop-color="#bd6540"/>
+    </linearGradient>
+    <path id="half" d="M155 8C136 8 123 20 123 42L125 53Q119 49 121 60Q122 69 128 70L131 81L140 91L139 103Q130 113 91 119Q69 123 66 149L62 192L50 234L46 258L27 322L18 340L15 359L20 378L28 385L33 379L39 358L38 345L47 325L73 269L77 251L88 221L97 172Q96 198 102 221Q111 254 98 290Q86 323 94 369L101 414H155Z"/>
+    <g id="arm">
+      <path d="M96 124Q66 130 72 170L91 151Q95 144 96 124ZM73 178Q86 157 89 167Q88 199 72 225Q58 228 73 178ZM59 238L71 230Q75 258 39 320L34 319Z"/>
+      <path d="M101 315Q109 300 119 311Q149 349 145 407L110 406Q84 342 101 315Z"/>
+      <path fill="none" d="M104 320Q98 354 121 400M111 325Q127 346 135 401M70 208L83 179M58 254L45 297" stroke="#bae8dc"/>
+    </g>
+    <path id="adipose" d="M105 231Q119 241 123 267L116 292L99 306Q112 261 105 231Z"/>
+    <path id="lung" d="M144 140Q139 124 120 140Q100 163 106 198Q116 192 137 192Q146 180 144 140Z"/>
+  </defs>
+  <g stroke="#75a0a9" stroke-width="1.25" fill="url(#glass)">
+    <use href="#half"/><use href="#half" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g stroke="#74a1ac" opacity=".58">
+    <path d="M126 54Q135 49 145 54M165 54Q175 49 184 54M152 69Q155 71 158 69M148 78H162M140 91Q155 102 170 91M98 125L143 130L155 135L167 130L212 125M103 284L155 315L207 284M155 314V357M103 205Q132 189 155 201Q178 189 207 205" />
+    <path d="M155 136V283" stroke-dasharray="3 7"/>
+    <path d="M119 130Q91 141 104 197M191 130Q219 141 206 197M131 102L148 125M179 102L162 125"/>
+  </g>
+  <g data-tissue="other">
+    <use href="#lung"/><use href="#lung" transform="translate(310 0) scale(-1 1)"/>
+    <path d="M155 108V148L135 167M155 148L174 167M127 271Q140 261 158 269T184 269L180 287Q149 297 129 285Z" fill="none" stroke-width="4"/>
+  </g>
+  <g data-tissue="muscle">
+    <use href="#arm"/><use href="#arm" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g data-tissue="fat">
+    <use href="#adipose"/><use href="#adipose" transform="translate(310 0) scale(-1 1)"/>
+  </g>
+  <g data-tissue="brain">
+    <path d="M155 19C144 13 135 22 134 27Q123 34 131 43Q136 50 146 46L155 49L164 46Q174 50 179 43Q187 34 176 27C175 22 166 13 155 19Z"/>
+    <path d="M155 19V48M134 27Q144 23 146 34M176 27Q166 23 164 34M131 42Q132 34 138 37M179 42Q178 34 172 37M146 46L149 40M164 46L161 40" fill="none" stroke="#276361"/>
+  </g>
+  <g data-tissue="heart">
+    <path d="M155 172Q146 164 152 156Q154 153 157 159L160 150Q156 142 165 142Q173 141 172 151L165 155L171 158C183 160 185 178 179 190Q157 184 155 172Z"/>
+    <path d="M160 163Q171 161 176 183M163 165L162 174" stroke="#215959" fill="none"/>
+  </g>
+  <g data-tissue="liver">
+    <path d="M110 225Q107 197 132 198L177 205Q174 215 147 217Q129 232 110 225Z"/>
+    <path d="M145 201Q148 209 144 217" stroke="#205a58"/>
+  </g>
+  <g data-tissue="kidneys">
+    <path d="M141 234Q132 225 126 237Q121 249 132 254Q141 256 141 248Q134 243 141 234ZM169 231Q178 222 184 234Q189 246 178 251Q169 253 169 245Q176 240 169 231Z"/>
+  </g>
+</svg>
+</div><div class="tissue-data">
+    <div class="choices"><button type="button" class="mo-btn" data-action="total">Gesamter Beitrag</button><button type="button" class="mo-btn" data-action="specific">Je Kilogramm</button></div>
+    <div class="ranking"><button type="button" data-organ="brain"><span>Gehirn</span><b><span data-value="rate-brain"></span></b>
+      <span class="track"><i data-bar="rate-brain"></i></span></button><button type="button" data-organ="heart"><span>Herz</span><b><span data-value="rate-heart"></span></b>
+      <span class="track"><i data-bar="rate-heart"></i></span></button><button type="button" data-organ="liver"><span>Leber</span><b><span data-value="rate-liver"></span></b>
+      <span class="track"><i data-bar="rate-liver"></i></span></button><button type="button" data-organ="kidneys"><span>Nieren</span><b><span data-value="rate-kidneys"></span></b>
+      <span class="track"><i data-bar="rate-kidneys"></i></span></button><button type="button" data-organ="muscle"><span>Skelettmuskulatur</span><b><span data-value="rate-muscle"></span></b>
+      <span class="track"><i data-bar="rate-muscle"></i></span></button><button type="button" data-organ="fat"><span>Fettgewebe</span><b><span data-value="rate-fat"></span></b>
+      <span class="track"><i data-bar="rate-fat"></i></span></button><button type="button" data-organ="other"><span>Übrige Gewebe</span><b><span data-value="rate-other"></span></b>
+      <span class="track"><i data-bar="rate-other"></i></span></button></div>
+    <div class="tissue-reading" aria-live="polite"><div data-about="brain" hidden><h4>Gehirn</h4><p>Das Gehirn braucht Energie für die Signalübertragung und für den Erhalt der Ionengradienten an den Nervenzellen.</p></div><div data-about="heart" hidden><h4>Herz</h4><p>Der Herzmuskel zieht sich auch im Schlaf regelmäßig zusammen. Schon eine kleine Gewebemasse hat hier einen hohen Umsatz.</p></div><div data-about="liver" hidden><h4>Leber</h4><p>Die Leber verarbeitet Nährstoffe, bildet Eiweiße und beteiligt sich daran, den Blutzucker zwischen den Mahlzeiten zu stabilisieren.</p></div><div data-about="kidneys" hidden><h4>Nieren</h4><p>Beide Nieren zusammen holen unter anderem Natrium aus der gefilterten Flüssigkeit zurück. Der aktive Transport benötigt Energie.</p></div><div data-about="muscle" hidden><h4>Skelettmuskulatur</h4><p>Pro Kilogramm ist der Ruheumsatz relativ niedrig. Durch ihre große Masse trägt die Muskulatur dennoch viel zur Gesamtsumme bei.</p></div><div data-about="fat" hidden><h4>Fettgewebe</h4><p>Fettgewebe speichert und mobilisiert Energie. Der hier gezeigte Wert beschreibt den laufenden Umsatz des Gewebes.</p></div><div data-about="other" hidden><h4>Übrige Gewebe</h4><p>Diese Sammelgruppe umfasst unter anderem Haut, Knochen, Lunge und Darm. Die Rate ist ein gemeinsamer Modellwert.</p></div></div>
+  </div></div><dl class="stats"><div><dt>Masse</dt><dd><span data-value="kg"></span></dd></div><div><dt>Spezifischer Umsatz</dt><dd><span data-value="specific"></span></dd></div><div><dt>Anteil</dt><dd><span data-value="share"></span></dd></div><div><dt>Summe des Beispiels</dt><dd><span data-value="tissueSum"></span></dd></div></dl>
+        <details class="derivation">
+          <summary>Rechenweg und Einheiten</summary>
+          <div class="trace" data-trace="organs"></div>
+        </details>
+        <details class="derivation">
+          <summary>Lösung mit den Ausgangswerten</summary>
+          <p>Das Herz setzt pro Kilogramm etwa 34-mal so viel Energie um wie die ruhende Skelettmuskulatur. Die Muskulatur wiegt in diesem Beispiel rund 87-mal so viel wie das Herz. Ihr gesamter Beitrag ist deshalb etwa zweieinhalbmal so groß.</p>
+        </details>
+      </form>
+      <p>Die Massen bilden zusammen einen fiktiven Körper von 65 kg. Die spezifischen Raten gehen auf Elia zurück und wurden unter anderem von Wang und Kollegen untersucht. Sie beschreiben Größenordnungen bei Erwachsenen in Ruhe. Der Schlafumsatz kann niedriger liegen. Diese feste Beispielrechnung bleibt unabhängig von der Modellperson im nächsten Kapitel.</p>
+      <div class="citations">Quellen <a href="#ref-4">[4]</a> <a href="#ref-12">[12]</a></div>
+    </section>
+<section class="chapter" id="rest" aria-labelledby="heading-rest">
+      <p class="label">04 / Grund- und Ruheumsatz</p>
+      <h2 id="heading-rest">Wie lässt sich der Grundumsatz bestimmen?</h2>
+      <p class="question">Für den Grundumsatz gelten strenge Messbedingungen. Die Person ist wach, nüchtern, liegt entspannt und muss weder gegen Kälte noch gegen Hitze anarbeiten. Der Ruheenergieverbrauch wird unter weniger strengen Bedingungen ermittelt. Beide Größen lassen sich auf 24 Stunden hochrechnen.</p>
+      <p>Bei direkter Kalorimetrie misst man die Wärmeabgabe. Bei indirekter Kalorimetrie misst man die Sauerstoffaufnahme und die Abgabe von Kohlendioxid. Mit Schätzformeln lässt sich eine Größenordnung auch ohne Messgerät bestimmen. Dazu verwenden wir hier zwei unterschiedliche Datensätze und Zielgrößen.</p>
+      <div class="equation rule"><span>GU = <i>a</i> · <i>m</i> + <i>b</i></span><span><i>P</i><sub>GU</sub> = GU · 4 184 J/kcal / (86 400 s/d)</span></div>
+      <form class="experiment" data-lab="rest" autocomplete="off" hidden>
+        <div class="stage-head"><h3>Fiktive Modellperson</h3><button type="button" class="mo-btn" data-action="reset">Zurücksetzen</button></div>
+        <p class="task"><strong>Versuch</strong> Ändere zuerst nur die Größe. Vergleiche dann das Ergebnis mit 29 und 30 Jahren. Welche Formel reagiert sprunghaft?</p>
+        <div class="split"><div class="knobs"><label>Geschlecht in der Formel<select id="sex"><option value="f" selected>weiblich</option><option value="m">männlich</option></select></label><div class="adjust">
+  <label for="age">Alter</label><output for="age"></output>
+  <input type="range" id="age" min="19" max="78" step="1" value="35" data-unit="Jahre">
+</div><div class="adjust">
+  <label for="mass">Masse</label><output for="mass"></output>
+  <input type="range" id="mass" min="45" max="120" step="1" value="65" data-unit="kg">
+</div><div class="adjust">
+  <label for="height">Körpergröße</label><output for="height"></output>
+  <input type="range" id="height" min="145" max="205" step="1" value="170" data-unit="cm">
+</div></div><div class="instrument" data-theme="dark"><div class="estimates">
+    <div><h4>Schofield</h4>Grundumsatz<strong><span data-value="basal"></span></strong><span data-value="basalW"></span></div>
+    <div><h4>Mifflin–St Jeor</h4>Ruheenergieverbrauch<strong><span data-value="resting"></span></strong><span data-value="restW"></span></div>
+  </div></div></div><p class="explain">Nur der Grundumsatz nach Schofield geht in Kapitel 07 und 08 ein. Die Einstellungen bleiben auf dieser Seite und werden beim Neuladen zurückgesetzt.</p>
+        <details class="derivation">
+          <summary>Rechenweg und Einheiten</summary>
+          <div class="trace" data-trace="rest"></div>
+        </details>
+        <details class="derivation">
+          <summary>Lösung mit den Ausgangswerten</summary>
+          <p>Bei 65 kg ergibt Schofield in der weiblichen Kategorie mit 29 Jahren rund 1 450 kcal pro Tag und mit 30 Jahren rund 1 374 kcal. Die Koeffizienten wechseln. Mifflin–St Jeor rechnet hier für jedes weitere Jahr mit 5 kcal pro Tag weniger. Die Größe geht mit 6,25 kcal pro Tag und Zentimeter ein.</p>
+        </details>
+      </form>
+      <p>Schofield verwendet Masse, Geschlecht und Altersgruppen. Der Sprung an einer Gruppengrenze entsteht in der Formel. Die vereinfachte Gleichung von Mifflin und St Jeor berücksichtigt zusätzlich die Körpergröße und rechnet mit einzelnen Lebensjahren. Die beiden historischen Gleichungen verwenden je zwei Geschlechtskategorien. Unterschiede in der Muskelmasse bei gleichem Gewicht bleiben unberücksichtigt. Einzelne Menschen können deutlich vom Schätzwert abweichen.</p>
+      <div class="citations">Quellen <a href="#ref-5">[5]</a> <a href="#ref-6">[6]</a> <a href="#ref-7">[7]</a> <a href="#ref-14">[14]</a></div>
+    </section>
+<section class="chapter" id="cycling" aria-labelledby="heading-cycling">
+      <p class="label">05 / Arbeit und Wirkungsgrad</p>
+      <h2 id="heading-cycling">Was kosten 100 Watt an den Pedalen?</h2>
+      <p class="question">Auf dem Ergometer zeigt die Anzeige die mechanische Leistung an der Kurbel. Gleichzeitig setzt der Körper chemische Energie um. Nur ein Teil davon gelangt über die Pedale ins Gerät. Das Verhältnis von äußerer Leistung zur gesamten Stoffwechselleistung heißt Bruttowirkungsgrad <i class="greek">η</i>.</p>
+      <p>Bei einem angenommenen Wirkungsgrad von 20 Prozent braucht der Körper für 100 Watt an der Kurbel insgesamt 500 Watt. Im vereinfachten stationären Fall werden die übrigen 400 Watt als Wärme frei. Der bereits enthaltene Ruheumsatz darf hier nicht nochmals addiert werden.</p>
+      <div class="equation rule"><span><i>η</i> = <i>P</i><sub>Kurbel</sub> / <i>P</i><sub>met</sub></span><span><i>P</i><sub>Wärme</sub> = (1 − <i>η</i>) · <i>P</i><sub>met</sub></span></div>
+      <form class="experiment" data-lab="cycling" autocomplete="off" hidden>
+        <div class="stage-head"><h3>Fahrradergometer</h3><button type="button" class="mo-btn" data-action="reset">Zurücksetzen</button></div>
+        <p class="task"><strong>Versuch</strong> Halte Leistung und Dauer fest. Ändere den Wirkungsgrad von 20 auf 25 Prozent. Wie viel weniger Energie muss der Körper umsetzen?</p>
+        <div class="split"><div class="instrument" data-theme="dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 260" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="metal" x2=".35" y2="1">
+      <stop stop-color="#79b5bb"/><stop offset=".45" stop-color="#28515c"/><stop offset="1" stop-color="#193039"/>
+    </linearGradient>
+    <pattern id="ribs" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0V6" stroke="#a9e3e7" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <path d="M28 234H406M48 241H100M326 241H378" stroke="#63919a"/>
+  <g stroke="#65939e" stroke-width="1" opacity=".62">
+    <path d="M305 57V241M193 118V241M144 36V234M281 67H374M43 166H365" stroke-dasharray="3 6"/>
+    <path d="M42 54H94M49 61V121M46 66L49 61L52 66M46 116L49 121L52 116M42 127H89"/>
+  </g>
+  <path d="M111 227L166 96M296 202L324 229M145 229H313" stroke="#648c95" stroke-width="10"/>
+  <path d="M77 229H152M278 229H355" stroke="#d0edeb" stroke-width="9"/>
+  <path d="M141 64L194 166L274 164L318 53" stroke="#7899a0" stroke-width="13"/>
+  <path d="M140 64L193 166L274 164L317 53" stroke="#d3ede6" stroke-width="3"/>
+  <path d="M105 50Q113 46 145 53L182 54Q188 65 159 67H121Q100 64 105 50Z" fill="url(#metal)" stroke="#bce9ea" stroke-width="2"/>
+  <path d="M322 53L347 36L362 15M321 51L300 33L299 19" stroke="#bde5de" stroke-width="7"/>
+  <path d="M311 32L337 19L343 33L317 46Z" fill="#194b52" stroke="#81eed7" stroke-width="2"/>
+  <circle cx="305" cy="166" r="52" stroke="#b4dce4" stroke-width="2" fill="url(#metal)"/>
+  <circle cx="305" cy="166" r="44" stroke="#92bbbf" fill="url(#ribs)" opacity=".55"/>
+  <circle cx="305" cy="166" r="34" fill="#132832" stroke="#527c87"/>
+  <path d="M194 131L305 150A16 16 0 1 1 305 182L194 201A35 35 0 1 1 194 131Z" fill="#14333d" stroke="#77c4be" stroke-width="2"/>
+  <path d="M194 140L305 157A9 9 0 1 1 305 175L194 192A26 26 0 1 1 194 140Z" stroke="#80efcf" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="194" cy="166" r="21" stroke="#81efdd" fill="url(#metal)"/>
+  <path d="M157 197L231 135" stroke="#bdebe3" stroke-width="6"/>
+  <path d="M148 197H166M222 135H240" stroke="#8affdf" stroke-width="7"/>
+  <circle cx="194" cy="166" r="6" fill="#142d34" stroke="#d0fff2" stroke-width="2"/>
+  <path d="M351 125A61 61 0 0 1 362 186M354 180L362 188L372 182" stroke="#85ebd5" stroke-width="3"/>
+  <g stroke="#ffc576" stroke-width="2.5">
+    <path d="M204 99Q215 88 204 77T204 55M228 96Q239 85 228 74T228 52M252 99Q263 88 252 77T252 55"/>
+  </g>
+</svg>
+<div class="proportions"><div><span>Kurbelleistung</span><strong><span data-value="crank"></span></strong><div class="track"><i data-bar="crank"></i></div></div><div><span>Wärme</span><strong><span data-value="waste"></span></strong><div class="track"><i data-bar="waste"></i></div></div></div></div><div class="knobs"><div class="adjust">
+  <label for="crank">Kurbelleistung</label><output for="crank"></output>
+  <input type="range" id="crank" min="50" max="300" step="5" value="100" data-unit="W">
+</div><div class="adjust">
+  <label for="efficiency">Wirkungsgrad</label><output for="efficiency"></output>
+  <input type="range" id="efficiency" min="15" max="25" step="1" value="20" data-unit="%">
+</div><div class="adjust">
+  <label for="minutes">Dauer</label><output for="minutes"></output>
+  <input type="range" id="minutes" min="5" max="120" step="5" value="30" data-unit="min">
+</div><dl class="stats"><div><dt>Stoffwechselleistung</dt><dd><span data-value="metabolic"></span></dd></div><div><dt>Energie der Fahrt</dt><dd><span data-value="ride"></span></dd></div></dl></div></div>
+        <details class="derivation">
+          <summary>Rechenweg und Einheiten</summary>
+          <div class="trace" data-trace="cycling"></div>
+        </details>
+        <details class="derivation">
+          <summary>Lösung mit den Ausgangswerten</summary>
+          <p>Bei 100 W an der Kurbel sinkt die Stoffwechselleistung von 500 W auf 400 W. In einer halben Stunde sind das 100 J/s mal 1 800 s, also 180 kJ oder rund 43 kcal weniger. Die an der Kurbel abgegebene Arbeit bleibt in beiden Fällen bei 180 kJ.</p>
+        </details>
+      </form>
+      <p>In Wirklichkeit hängen Wirkungsgrad und Wärmehaushalt unter anderem von Trittfrequenz, Belastung und Dauer ab. Ein Teil der Wärme kann zunächst die Körpertemperatur erhöhen. Der Regler ist eine Modellannahme. Die Ergometerfahrt ist ein eigener Versuch und verändert den Tagesablauf in Kapitel 07 nicht.</p>
+      <div class="citations">Quellen <a href="#ref-8">[8]</a></div>
+    </section>
+<section class="chapter" id="food" aria-labelledby="heading-food">
+      <p class="label">06 / Verdauung und Wärme</p>
+      <h2 id="heading-food">Warum steigt der Energieumsatz nach dem Essen?</h2>
+      <p class="question">Die Verdauungsorgane bewegen Nahrung und bilden Verdauungssäfte. Zellen transportieren die aufgenommenen Bausteine, bauen körpereigene Stoffe auf oder legen Vorräte an. Der zusätzliche Energieumsatz nach einer Mahlzeit heißt nahrungsinduzierte Thermogenese.</p>
+      <p>Die drei Makronährstoffe unterscheiden sich beim Energiegehalt und beim Aufwand der Verarbeitung. Für dieses Beispiel rechnen wir mit 4 kcal je Gramm verwertbarer Kohlenhydrate oder Protein und 9 kcal je Gramm Fett. Für die Verarbeitung verwenden wir grobe Bereiche von 5 bis 10 Prozent, 20 bis 30 Prozent und 0 bis 3 Prozent der jeweiligen Energie.</p>
+      <div class="equation rule"><span><i>E</i> = ∑ <i>m</i><sub>i</sub> · <i>e</i><sub>i</sub></span><span><i>E</i><sub>TEF</sub> ≈ ∑ <i>E</i><sub>i</sub> · <i>f</i><sub>i</sub></span></div>
+      <form class="experiment" data-lab="food" autocomplete="off" hidden>
+        <div class="stage-head"><h3>Drei Nährstoffe im Vergleich</h3><button type="button" class="mo-btn" data-action="reset">Zurücksetzen</button></div>
+        <p class="task"><strong>Versuch</strong> Vergleiche die beiden Beispiele mit jeweils 600 kcal. Welche Auswirkung hat der Austausch von Kohlenhydraten gegen Protein?</p>
+        <div class="split"><div class="knobs"><div class="choices"><button type="button" class="mo-btn" data-action="mix">Beispiel A</button><button type="button" class="mo-btn" data-action="rich">Beispiel B</button></div><div class="adjust">
+  <label for="carbs">Kohlenhydrate</label><output for="carbs"></output>
+  <input type="range" id="carbs" min="0" max="150" step="5" value="85" data-unit="g">
+</div><div class="adjust">
+  <label for="protein">Protein</label><output for="protein"></output>
+  <input type="range" id="protein" min="0" max="100" step="5" value="20" data-unit="g">
+</div><div class="adjust">
+  <label for="fat">Fett</label><output for="fat"></output>
+  <input type="range" id="fat" min="0" max="80" step="5" value="20" data-unit="g">
+</div></div><div class="instrument" data-theme="dark"><div class="proportions"><div><span>Kohlenhydrate</span><strong><span data-value="meal-carbs"></span></strong><div class="track"><i data-bar="meal-carbs"></i></div></div><div><span>Protein</span><strong><span data-value="meal-protein"></span></strong><div class="track"><i data-bar="meal-protein"></i></div></div><div><span>Fett</span><strong><span data-value="meal-fat"></span></strong><div class="track"><i data-bar="meal-fat"></i></div></div></div><dl class="stats"><div><dt>Energie der Mahlzeit</dt><dd><span data-value="meal"></span></dd></div><div><dt>Aufwand der Verarbeitung</dt><dd><span data-value="cost"></span></dd></div></dl></div></div>
+        <details class="derivation">
+          <summary>Rechenweg und Einheiten</summary>
+          <div class="trace" data-trace="food"></div>
+        </details>
+        <details class="derivation">
+          <summary>Lösung mit den Ausgangswerten</summary>
+          <p>In Beispiel B kommen 120 kcal mehr aus Protein und 120 kcal weniger aus Kohlenhydraten. Die Gesamtenergie bleibt gleich. Der geschätzte Aufwand steigt von 33 bis 63,4 kcal auf 51 bis 87,4 kcal. Die Bereiche überlappen sich.</p>
+        </details>
+      </form>
+      <p>In der Formel steht e für den Energiegehalt je Gramm und f für den Anteil, der bei der Verarbeitung umgesetzt wird. Die Spanne ergibt sich aus der Summe der unteren und oberen Annahmen. Sie ist kein statistisches Vertrauensintervall. Die tatsächliche Reaktion hängt auch von der Mahlzeit und der Person ab. Der Tagesansatz im nächsten Kapitel schätzt bereits den gesamten Umsatz. Diesen experimentellen Wert addieren wir dort nicht.</p>
+      <div class="citations">Quellen <a href="#ref-9">[9]</a> <a href="#ref-10">[10]</a> <a href="#ref-15">[15]</a></div>
+    </section>
+<section class="chapter" id="schedule" aria-labelledby="heading-schedule">
+      <p class="label">07 / Der 24-Stunden-Tag</p>
+      <h2 id="heading-schedule">Wie viel Energie steckt unter einer Kurve?</h2>
+      <p class="question">Im ersten Versuch war die Leistung konstant. Im Alltag ändert sie sich fortwährend. Wenn wir den Tag in kurze Zeitabschnitte zerlegen, können wir jeden Abschnitt als Rechteck darstellen und die Flächen addieren. Im Grenzfall immer feinerer Abschnitte führt das zur Integralrechnung.</p>
+      <p>Für den Modelltag setzen wir die Leistung in jedem Abschnitt auf ein Vielfaches der Grundumsatzleistung aus Kapitel 04. Dieses Verhältnis heißt PAR. Der nach Dauer gewichtete Mittelwert aller PAR-Werte ist der Aktivitätsgrad PAL. So lässt sich der Tagesumsatz auf zwei Wegen berechnen. Wir können die einzelnen Energien summieren oder den Grundumsatz mit dem PAL multiplizieren.</p>
+      <div class="equation rule"><span><i>E</i><sub>Tag</sub> = <span class="integral"><span>∫</span><sup>24 h</sup><sub>0</sub></span> <i>P</i>(<i>t</i>) <i>dt</i> ≈ ∑ <i>P</i><sub>i</sub> · <i>Δt</i><sub>i</sub></span><span>PAL = ∑ (PAR<sub>i</sub> · <i>Δt</i><sub>i</sub>) / 24 h</span><span><i>E</i><sub>Tag</sub> ≈ GU · PAL · 1 d</span></div>
+      <form class="experiment" data-lab="schedule" autocomplete="off" hidden>
+        <div class="stage-head"><h3>Ein Tag in 48 halben Stunden</h3><button type="button" class="mo-btn" data-action="reset">Zurücksetzen</button></div>
+        <p class="task"><strong>Versuch</strong> Ersetze 30 Minuten Schreibtischarbeit durch Gehen. Vergleiche den Mehrverbrauch mit dem ganzen Energieumsatz des Spaziergangs.</p>
+        <div class="day-board" data-theme="dark">
+    <div class="day-bar"><a href="#rest">Grundumsatz aus Kapitel 04</a> <strong><span data-value="baseDay"></span></strong></div>
+    <svg class="plot" id="timeline" role="img" aria-label="Leistung in Watt"></svg>
+    <dl class="stats"><div><dt>Tagesumsatz</dt><dd><span data-value="daily"></span></dd></div><div><dt>Tagesmittel</dt><dd><span data-value="mean"></span></dd></div><div><dt>PAL</dt><dd><span data-value="pal"></span></dd></div><div><dt>Zum Ausgangstag</dt><dd><span data-value="difference"></span></dd></div></dl>
+  </div>
+  <div class="edit-day">
+    <p>Wähle einen Abschnitt der Kurve oder stelle Anfang und Ende ein. Beim Übernehmen ersetzt die Tätigkeit genau diesen Zeitraum.</p>
+    <div class="fields">
+      <label>Von<select id="from"><option value="0">00:00</option><option value="1">00:30</option><option value="2">01:00</option><option value="3">01:30</option><option value="4">02:00</option><option value="5">02:30</option><option value="6">03:00</option><option value="7">03:30</option><option value="8">04:00</option><option value="9">04:30</option><option value="10">05:00</option><option value="11">05:30</option><option value="12">06:00</option><option value="13">06:30</option><option value="14">07:00</option><option value="15">07:30</option><option value="16">08:00</option><option value="17">08:30</option><option value="18" selected>09:00</option><option value="19">09:30</option><option value="20">10:00</option><option value="21">10:30</option><option value="22">11:00</option><option value="23">11:30</option><option value="24">12:00</option><option value="25">12:30</option><option value="26">13:00</option><option value="27">13:30</option><option value="28">14:00</option><option value="29">14:30</option><option value="30">15:00</option><option value="31">15:30</option><option value="32">16:00</option><option value="33">16:30</option><option value="34">17:00</option><option value="35">17:30</option><option value="36">18:00</option><option value="37">18:30</option><option value="38">19:00</option><option value="39">19:30</option><option value="40">20:00</option><option value="41">20:30</option><option value="42">21:00</option><option value="43">21:30</option><option value="44">22:00</option><option value="45">22:30</option><option value="46">23:00</option><option value="47">23:30</option></select></label>
+      <label>Bis<select id="until"><option value="1">00:30</option><option value="2">01:00</option><option value="3">01:30</option><option value="4">02:00</option><option value="5">02:30</option><option value="6">03:00</option><option value="7">03:30</option><option value="8">04:00</option><option value="9">04:30</option><option value="10">05:00</option><option value="11">05:30</option><option value="12">06:00</option><option value="13">06:30</option><option value="14">07:00</option><option value="15">07:30</option><option value="16">08:00</option><option value="17">08:30</option><option value="18">09:00</option><option value="19" selected>09:30</option><option value="20">10:00</option><option value="21">10:30</option><option value="22">11:00</option><option value="23">11:30</option><option value="24">12:00</option><option value="25">12:30</option><option value="26">13:00</option><option value="27">13:30</option><option value="28">14:00</option><option value="29">14:30</option><option value="30">15:00</option><option value="31">15:30</option><option value="32">16:00</option><option value="33">16:30</option><option value="34">17:00</option><option value="35">17:30</option><option value="36">18:00</option><option value="37">18:30</option><option value="38">19:00</option><option value="39">19:30</option><option value="40">20:00</option><option value="41">20:30</option><option value="42">21:00</option><option value="43">21:30</option><option value="44">22:00</option><option value="45">22:30</option><option value="46">23:00</option><option value="47">23:30</option><option value="48">24:00</option></select></label>
+      <label>Tätigkeit<select id="activity"><option value="sleep">Schlafen</option><option value="care">Körperpflege</option><option value="eat">Essen</option><option value="cook">Kochen</option><option value="desk">Schreibtisch</option><option value="chores">Hausarbeit</option><option value="walk" selected>Gehen</option><option value="leisure">Ruhige Freizeit</option></select></label>
+      <button type="button" class="mo-btn" data-action="apply">Übernehmen</button>
+    </div>
+    <div class="proposal" aria-live="polite" data-error="Das Ende muss nach dem Anfang liegen." data-applied="Zeitabschnitt geändert." data-forecast="Änderung beim Übernehmen"><span data-value="proposal"></span></div>
+    <details class="periods">
+      <summary>Zeitabschnitte und Einzelwerte</summary>
+      <table><thead><tr><th scope="col">Zeit</th><th scope="col">Tätigkeit</th><th scope="col">PAR</th><th scope="col">W</th><th scope="col">kcal</th></tr></thead>
+      <tbody id="period-rows" data-edit="Bearbeiten"></tbody></table>
+    </details>
+  </div>
+        <details class="derivation">
+          <summary>Rechenweg und Einheiten</summary>
+          <div class="trace" data-trace="schedule"></div>
+        </details>
+        <details class="derivation">
+          <summary>Lösung mit den Ausgangswerten</summary>
+          <p>In der Ausgangseinstellung fallen in einer halben Stunde am Schreibtisch rund 42,9 kcal an. Beim Gehen sind es 91,6 kcal. Die Differenz von 48,7 kcal ist die Fläche zwischen den beiden Stufen. Die Gesamtsumme des Tages wächst genau um diese Differenz.</p>
+        </details>
+      </form>
+      <p>Die Aktivitätsfaktoren stammen aus einem Rechenbeispiel der FAO, WHO und UNU für Gruppen von Erwachsenen. Schlaf wird darin näherungsweise mit dem Faktor 1 angesetzt. Die Stufen sind Mittelwerte für Tätigkeiten. Eine Messung am Körper würde auch innerhalb der einzelnen Abschnitte Schwankungen zeigen. Das Modell erfasst keine Veränderungen durch Tageszeit oder Reihenfolge gleich langer Tätigkeiten.</p>
+      <div class="citations">Quellen <a href="#ref-6">[6]</a></div>
+    </section>
+<section class="chapter" id="balance" aria-labelledby="heading-balance">
+      <p class="label">08 / Bilanz und Speicher</p>
+      <h2 id="heading-balance">Was bleibt nach mehreren Tagen?</h2>
+      <p class="question">Eine positive Bilanz bedeutet, dass mehr verwertbare Energie aufgenommen als umgesetzt wurde. Bei einer negativen Bilanz kommt der fehlende Anteil aus körpereigenen Vorräten. Für eine ausgeglichene Bilanz über mehrere Tage können sich einzelne Überschüsse und Defizite gegenseitig aufheben.</p>
+      <p>Leber und Muskeln speichern Kohlenhydrate als Glykogen. Fettgewebe kann über längere Zeit große Energiemengen aufnehmen. Mit Glykogen verändert sich auch die im Gewebe gebundene Wassermenge. Schon deshalb lässt sich eine Änderung des Körpergewichts nicht direkt aus einer kurzfristigen Energiesumme ablesen.</p>
+      <div class="equation rule"><span><i>ΔE</i> = ∑ (<i>E</i><sub>zu,i</sub> − <i>E</i><sub>Tag,i</sub>)</span></div>
+      <form class="experiment" data-lab="balance" autocomplete="off" hidden>
+        <div class="stage-head"><h3>Sieben Tage im Vergleich</h3><button type="button" class="mo-btn" data-action="reset">Zurücksetzen</button></div>
+        <p class="task"><strong>Versuch</strong> Gleiche zunächst alle Tage aus. Erhöhe dann die Zufuhr am ersten Tag um 200 kcal und senke sie am zweiten um denselben Betrag. Wann erreicht die Kurve wieder null?</p>
+        <div class="day-board" data-theme="dark">
+    <div class="day-bar"><a href="#schedule">Tagesumsatz</a><strong><span data-value="repeat"></span></strong></div>
+    <svg class="plot" id="week" role="img" aria-label="Kumulierte Bilanz"></svg>
+    <dl class="stats"><div><dt>Zufuhr</dt><dd><span data-value="sevenIn"></span></dd></div><div><dt>Umsatz</dt><dd><span data-value="sevenOut"></span></dd></div><div><dt>Nach sieben Tagen</dt><dd><span data-value="sevenNet"></span></dd></div></dl>
+  </div>
+  <div class="edit-week">
+    <div class="fields"><label>Für alle Tage (kcal)<input type="number" id="all-days" min="0" max="9000" step="any" value="2100" required></label>
+      <button type="button" class="mo-btn" data-action="uniform">Auf alle anwenden</button><button type="button" class="mo-btn" data-action="equal">Alle Tage ausgleichen</button></div>
+    <h4>Zufuhr pro Tag · kcal</h4>
+    <div class="week-inputs"><div><label>Tag 1<input type="number" id="day-0" min="0" max="9000" step="any" value="2100" required></label><span data-value="balance-0"></span></div><div><label>Tag 2<input type="number" id="day-1" min="0" max="9000" step="any" value="2100" required></label><span data-value="balance-1"></span></div><div><label>Tag 3<input type="number" id="day-2" min="0" max="9000" step="any" value="2100" required></label><span data-value="balance-2"></span></div><div><label>Tag 4<input type="number" id="day-3" min="0" max="9000" step="any" value="2100" required></label><span data-value="balance-3"></span></div><div><label>Tag 5<input type="number" id="day-4" min="0" max="9000" step="any" value="2100" required></label><span data-value="balance-4"></span></div><div><label>Tag 6<input type="number" id="day-5" min="0" max="9000" step="any" value="2100" required></label><span data-value="balance-5"></span></div><div><label>Tag 7<input type="number" id="day-6" min="0" max="9000" step="any" value="2100" required></label><span data-value="balance-6"></span></div></div>
+    <p class="explain">Bilanz · kcal &nbsp;·&nbsp; Rechnung mit ungerundeten Werten. Die Anzeige ist gerundet.</p>
+  </div>
+        <details class="derivation">
+          <summary>Rechenweg und Einheiten</summary>
+          <div class="trace" data-trace="balance"></div>
+        </details>
+        <details class="derivation">
+          <summary>Lösung mit den Ausgangswerten</summary>
+          <p>Am Ende von Tag 1 liegt die Kurve bei +200 kcal, nach Tag 2 wieder bei null. Die Höhe jedes Punkts fasst alle bisherigen Tage zusammen. Die Änderung von einem Punkt zum nächsten zeigt die Bilanz dieses einen Tages.</p>
+        </details>
+      </form>
+      <p>Für den Vergleich wiederholen wir den Modelltag aus Kapitel 07 siebenmal. Tatsächlich verändern sich Bewegung, Körperzusammensetzung und Energieumsatz. Auch Stoffwechselanpassungen können die Bilanz über längere Zeit verschieben. Die Kurve zeigt ausschließlich die rechnerische Änderung der gespeicherten Energie gegenüber dem Start.</p>
+      <div class="citations">Quellen <a href="#ref-3">[3]</a> <a href="#ref-11">[11]</a> <a href="#ref-13">[13]</a></div>
+    </section>
+<section class="chapter" id="reference" aria-labelledby="heading-reference">
+      <p class="label">09 / Formeln und Quellen</p>
+      <h2 id="heading-reference">Vom Watt zur Wochenbilanz</h2>
+      <p class="question">Ein Watt ist ein Joule pro Sekunde. Aus Leistung und Zeit wird Energie, aus vielen Zeitabschnitten der Tagesumsatz. Vergleichen wir ihn mit der verwertbaren Energie der Nahrung, erhalten wir die Änderung der Energiespeicher.</p>
+      <p>Die Umrechnung von Einheiten ist exakt. Für Organe, Aktivitätsfaktoren und Grundumsatz arbeiten wir mit empirischen Schätzungen. Ein präzises Rechenergebnis macht die zugrunde liegenden Annahmen nicht genauer.</p>
+      <h3>Formelsammlung</h3>
+    <dl class="formula-list"><div><dt><a href="#power">01 · Energie und Leistung</a></dt>
+       <dd class="equation"><span>1 W = 1 J/s</span><span><i>P</i> = <i>dE</i>/<i>dt</i></span><span><i>E</i> = <i>P</i> · <i>t</i> &nbsp; (<i>P</i> = const.)</span></dd></div><div><dt><a href="#boundary">02 · Systemgrenzen</a></dt>
+       <dd class="equation"><span><i>ΔE</i> = <i>E</i><sub>zu</sub> − <i>W</i><sub>außen</sub> − <i>Q</i><sub>ab</sub></span></dd></div><div><dt><a href="#organs">03 · Organe und Gewebe</a></dt>
+       <dd class="equation"><span><i>E</i><sub>i</sub> = <i>k</i><sub>i</sub> · <i>m</i><sub>i</sub> · 1 d</span><span><i>E</i> = ∑ <i>E</i><sub>i</sub></span></dd></div><div><dt><a href="#rest">04 · Grund- und Ruheumsatz</a></dt>
+       <dd class="equation"><span>GU = <i>a</i> · <i>m</i> + <i>b</i></span><span><i>P</i><sub>GU</sub> = GU · 4 184 J/kcal / (86 400 s/d)</span></dd></div><div><dt><a href="#cycling">05 · Arbeit und Wirkungsgrad</a></dt>
+       <dd class="equation"><span><i>η</i> = <i>P</i><sub>Kurbel</sub> / <i>P</i><sub>met</sub></span><span><i>P</i><sub>Wärme</sub> = (1 − <i>η</i>) · <i>P</i><sub>met</sub></span></dd></div><div><dt><a href="#food">06 · Verdauung und Wärme</a></dt>
+       <dd class="equation"><span><i>E</i> = ∑ <i>m</i><sub>i</sub> · <i>e</i><sub>i</sub></span><span><i>E</i><sub>TEF</sub> ≈ ∑ <i>E</i><sub>i</sub> · <i>f</i><sub>i</sub></span></dd></div><div><dt><a href="#schedule">07 · Der 24-Stunden-Tag</a></dt>
+       <dd class="equation"><span><i>E</i><sub>Tag</sub> = <span class="integral"><span>∫</span><sup>24 h</sup><sub>0</sub></span> <i>P</i>(<i>t</i>) <i>dt</i> ≈ ∑ <i>P</i><sub>i</sub> · <i>Δt</i><sub>i</sub></span><span>PAL = ∑ (PAR<sub>i</sub> · <i>Δt</i><sub>i</sub>) / 24 h</span><span><i>E</i><sub>Tag</sub> ≈ GU · PAL · 1 d</span></dd></div><div><dt><a href="#balance">08 · Bilanz und Speicher</a></dt>
+       <dd class="equation"><span><i>ΔE</i> = ∑ (<i>E</i><sub>zu,i</sub> − <i>E</i><sub>Tag,i</sub>)</span></dd></div></dl>
+    <h3>Glossar</h3>
+    <dl class="terms"><div><dt>d</dt><dd>Ein Tag mit 24 Stunden oder 86 400 Sekunden. Die Angabe kcal/d beschreibt eine mittlere Leistung.</dd></div><div><dt>TEF</dt><dd>Thermic effect of food. Energie, die der Körper für die Verarbeitung von Nahrung zusätzlich umsetzt.</dd></div><div><dt>ATP</dt><dd>Adenosintriphosphat. Die Zelle koppelt seine Spaltung an Prozesse, die Energie benötigen.</dd></div><div><dt>Grundumsatz (GU, BMR)</dt><dd>Energieumsatz unter standardisierten Bedingungen in wacher, nüchterner Ruhe.</dd></div><div><dt>Ruheenergieverbrauch (REE)</dt><dd>Energieumsatz in Ruhe bei weniger strengen Messbedingungen.</dd></div><div><dt>Leistungsumsatz</dt><dd>Zusätzlicher Energieaufwand durch körperliche Aktivität oberhalb des Ruhebedarfs.</dd></div><div><dt>Thermogenese</dt><dd>Wärmebildung im Körper. Nach einer Mahlzeit steigt der Umsatz für die Nährstoffverarbeitung.</dd></div><div><dt>PAR</dt><dd>Verhältnis der Leistung einer einzelnen Tätigkeit zur Grundumsatzleistung.</dd></div><div><dt>PAL</dt><dd>Verhältnis des gesamten Tagesumsatzes zum Grundumsatz desselben Zeitraums.</dd></div><div><dt>Wirkungsgrad</dt><dd>Anteil der zugeführten Energie, der als gewünschte äußere Arbeit abgegeben wird.</dd></div><div><dt>Energiebilanz</dt><dd>Verwertbare Energiezufuhr abzüglich Energieumsatz über denselben Zeitraum.</dd></div></dl>
+    <h3>Geltungsbereich</h3><p>Alle Beispiele dienen dem Lernen. Sie modellieren Erwachsene mit vereinfachten Annahmen. Aus den Ergebnissen lässt sich keine individuelle Ernährungsempfehlung ableiten.</p>
+    <h3>Literatur und Daten</h3>
+    <ol class="reading"><li id="ref-1"><a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf">NIST · Guide for the Use of the International System of Units, Appendix B</a></li><li id="ref-2"><a href="https://pubmed.ncbi.nlm.nih.gov/17116702/">Hargrove (2006) · History of the calorie in nutrition</a></li><li id="ref-3"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6003580/">The importance of energy balance</a></li><li id="ref-4"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2980962/">Wang et al. (2010) · Specific metabolic rates of major organs and tissues across adulthood</a></li><li id="ref-5"><a href="https://www.dge.de/gesunde-ernaehrung/faq/energiezufuhr/">DGE · FAQ Energiezufuhr</a></li><li id="ref-6"><a href="https://www.fao.org/4/y5686e/y5686e07.htm">FAO/WHO/UNU · Human energy requirements, tables 5.1 &amp; 5.2</a></li><li id="ref-7"><a href="https://pubmed.ncbi.nlm.nih.gov/2305711/">Mifflin et al. (1990) · A new predictive equation for resting energy expenditure</a></li><li id="ref-8"><a href="https://pubmed.ncbi.nlm.nih.gov/19229554/">Ettema &amp; Lorås (2009) · Efficiency in cycling</a></li><li id="ref-9"><a href="https://eur-lex.europa.eu/eli/reg/2011/1169/oj/eng">EU 1169/2011 · Annex XIV, conversion factors for energy</a></li><li id="ref-10"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC524030/">Westerterp (2004) · Diet induced thermogenesis</a></li><li id="ref-11"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9823884/">Muscle glycogen and hydration</a></li><li id="ref-12"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10710868/">Energy · Nordic Nutrition Recommendations 2023, scoping review</a></li><li id="ref-13"><a href="https://pubmed.ncbi.nlm.nih.gov/21872751/">Hall et al. (2011) · Quantification of the effect of energy imbalance on bodyweight</a></li><li id="ref-14"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5081410/">Analysis of energy metabolism in humans · Methods</a></li><li id="ref-15"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9408971/">Diet-induced thermogenesis · Nutrient ranges, section 4.1</a></li></ol>
+    </section>
+      </div>
+    </div>
+  </main>
+  <footer data-theme="dark">
+    <div class="wrap toolbar">
+      <span>Ernährung / 03 Energiehaushalt</span>
+      <a href="https://github.com/philippklinz/lab-nutrition-plan">Quellcode</a>
+      <a href="#top">Nach oben</a>
+    </div>
+  </footer>
+</body>
+</html>

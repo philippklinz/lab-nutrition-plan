@@ -1,0 +1,34 @@
+  <main id="main" class="energy" tabindex="-1">
+    <div class="cover" data-theme="dark">
+      <div class="wrap">
+        <div class="lab-nav">
+          <p class="label">{{label}}</p>
+          <a data-local href="{{home}}">{{back}}</a>
+        </div>
+        <div class="spread">
+          <div class="opening">
+            <h1>{{headline}} <em>{{accent}}</em>{{afterAccent}}</h1>
+            <p>{{intro}}</p>
+            <a class="jump" href="#power">{{begin}} <span aria-hidden="true">↓</span></a>
+          </div>
+          <a class="preview" href="#schedule" aria-label="{{toDay}}">
+            <span class="preview-title">{{overview}}<span>{{mean}} · {{examplePower}} W</span></span>
+            {{skyline}}
+            <span class="preview-foot"><span>{{powerAxis}}</span><span>{{toDay}} ↘</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap book">
+      <nav class="contents" aria-label="{{contents}}">
+        <details open>
+          <summary>{{contents}} <span class="current-topic"></span></summary>
+          <ol>{{toc}}</ol>
+        </details>
+      </nav>
+      <div class="chapters">
+        <noscript><p>{{noScript}}</p></noscript>
+        {{articles}}
+      </div>
+    </div>
+  </main>

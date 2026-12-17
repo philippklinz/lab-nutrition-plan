@@ -13,8 +13,9 @@ work without JavaScript.
 | --- | --- | --- |
 | 01 | [Verdauung](01_verdauung.html) | [Digestion](01_digestion.html) |
 | 02 | [Stoffwechsel](02_stoffwechsel.html) | [Metabolism](02_metabolism.html) |
+| 03 | [Energiehaushalt](03_energiehaushalt.html) | [Energy balance](03_energy.html) |
 
-The nine remaining science topics, food explorer and meal planner are planned.
+The eight remaining science topics, food explorer and meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 ## Lab 01 · Digestion
@@ -48,17 +49,35 @@ and ordinal responses are teaching choices. Store level is a fixed input and
 the arrow for ATP demand does not predict energy supply. The model makes no
 estimates of concentrations, metabolic rates, elapsed time or personal needs.
 
+## Lab 03 · Energy balance
+
+Nine linked chapters connect energy and power to heat, work, resting metabolism,
+food processing, a [24-hour profile](03_energy.html#schedule) and a seven-day
+balance. All chapter texts, formulae, the glossary and references are available
+offline without scripting. The eight interactive experiments use local scripts
+and SVG. Their inputs are temporary and do not enter links or browser storage.
+
+A fictional example in chapter 04 supplies the Schofield baseline for chapter 07.
+The day consists of 48 half-hour periods. Replacing an interval preserves the
+24-hour total. Chapter 08 repeats that day and sums the signed differences
+between intake and expenditure. The tissue, cycling and food examples are
+independent. The model teaches units and estimation and offers no personal
+intake or weight prediction. Chapter 09 lists the sources and model limits.
+
 ## Editing
 
-- The [overview](templates/overview.html), [digestion](templates/digestion.html)
-  and [metabolism](templates/metabolism.html) templates share a [page shell](templates/page.html).
+- The [overview](templates/overview.html), [digestion](templates/digestion.html),
+  [metabolism](templates/metabolism.html) and [energy](templates/energy.html) templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - Overview illustrations follow the symbol order in [assets/topics.svg](assets/topics.svg).
   All organ views reuse the paths in [anatomy.svg](assets/digestion/anatomy.svg).
   Edit their positions, annotations and route in [tools/digestion.mjs](tools/digestion.mjs).
 - Set muscle diagram labels, detail windows, station order and presets in
-  [tools/metabolism.mjs](tools/metabolism.mjs). Both labs share [lab.css](lab.css).
-- Run `node tools/render-overview.mjs` to refresh all six HTML files and
+  [tools/metabolism.mjs](tools/metabolism.mjs). The labs share [lab.css](lab.css).
+- Edit the chapter structure in [tools/energy.mjs](tools/energy.mjs) and the
+  shared numerical model in [energy-model.js](energy-model.js). Run
+  `node --test tests/energy.test.cjs` to validate the calculations.
+- Run `node tools/render-overview.mjs` to refresh all eight HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 
@@ -71,6 +90,8 @@ The emblems are visual identifiers, not chemical structure diagrams.
 The [Modern Objectivity stylesheet](vendor/modern-objectivity-overview/modern-objectivity.css)
 is the unchanged starter at revision `18a78bc5509bf8407600e87c19b5825fbc6cbf63`,
 as vendored by Early Earth. Its [GPL-2.0-only license](vendor/modern-objectivity-overview/LICENSE) is included.
-The local font manifest selects only the five Latin Liberation webfont files used here.
+The shared manifest includes five Latin Liberation webfonts. [energy.css](energy.css)
+also loads the Regular Latin and Math and Italic Greek subsets of Liberation Serif Web
+from [LiberationFontsWeb](https://github.com/philippklinz/LiberationFontsWeb/tree/991e89ba225875d100b5bc4048626e8b6ac93927).
 See [font authors](vendor/modern-objectivity-overview/fonts/liberation/AUTHORS)
 and the [SIL Open Font License](vendor/modern-objectivity-overview/fonts/liberation/LICENSE).
