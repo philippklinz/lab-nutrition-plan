@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 228">
+  <defs>
+    <linearGradient id="glass" x2="1" y2="0">
+      <stop stop-color="#afddeb" stop-opacity=".36"/>
+      <stop offset=".08" stop-color="#d7efff" stop-opacity=".06"/>
+      <stop offset=".69" stop-color="#81c6da" stop-opacity=".15"/>
+      <stop offset=".95" stop-color="#d6e5ec" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#29526a" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2=".32" y2="1">
+      <stop stop-color="#71dae1"/><stop offset=".24" stop-color="#2a98ad"/>
+      <stop offset=".7" stop-color="#12607e"/><stop offset="1" stop-color="#10344d"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1=".2" y1="0" x2=".62" y2="1">
+      <stop stop-color="#95ebce"/><stop offset=".38" stop-color="#42afaa"/>
+      <stop offset=".72" stop-color="#186269"/><stop offset="1" stop-color="#0e414e"/>
+    </linearGradient>
+    <radialGradient id="seed" cx=".35" cy=".2" r=".82">
+      <stop stop-color="#ffe4a3"/><stop offset=".28" stop-color="#ffab51"/>
+      <stop offset=".78" stop-color="#d66b32"/><stop offset="1" stop-color="#914227"/>
+    </radialGradient>
+    <g id="lentil">
+      <ellipse rx="12" ry="7.5" fill="#843921"/>
+      <ellipse cy="-2" rx="11.5" ry="6.8" fill="url(#seed)"/>
+      <path d="M-8 -4Q-4 -9 3 -6" fill="none" stroke="#ffe0a2" stroke-width="1.3"/>
+    </g>
+    <pattern id="heap" width="72" height="43" patternUnits="userSpaceOnUse">
+      <rect width="72" height="43" fill="#984328"/>
+      <use href="#lentil" transform="translate(11 9) rotate(-23)"/>
+      <use href="#lentil" transform="translate(36 8) rotate(12)"/>
+      <use href="#lentil" transform="translate(59 9) rotate(-18)"/>
+      <use href="#lentil" transform="translate(20 20) rotate(16)"/>
+      <use href="#lentil" transform="translate(47 22) rotate(-30)"/>
+      <use href="#lentil" transform="translate(68 22) rotate(28)"/>
+      <use href="#lentil" transform="translate(-4 22) rotate(28)"/>
+      <use href="#lentil" transform="translate(9 34) rotate(9)"/>
+      <use href="#lentil" transform="translate(31 34) rotate(-24)"/>
+      <use href="#lentil" transform="translate(55 36) rotate(7)"/>
+    </pattern>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g stroke="#c1e6f3" stroke-width="2.4">
+      <path d="M61 27L78 198C82 223 218 223 222 198L239 27" fill="url(#glass)"/>
+      <ellipse cx="150" cy="27" rx="89" ry="17" fill="url(#glass)"/>
+      <ellipse cx="150" cy="27" rx="83" ry="13" fill="none" stroke-width="1"/>
+      <path d="M71 68L83 193C85 211 215 211 217 193L229 68Z" fill="url(#water)" stroke="#74cdd7"/>
+      <ellipse cx="150" cy="68" rx="79" ry="15" fill="#66c5ce" stroke="#96e8e4"/>
+      <path d="M81 47L95 185M91 52L97 118M222 42L210 183" fill="none" stroke-width="5" opacity=".58"/>
+      <g fill="#328197" stroke-width="1.5">
+        <circle cx="126" cy="119" r="6"/><circle cx="175" cy="157" r="8"/><circle cx="194" cy="102" r="3"/>
+        <circle cx="161" cy="100" r="4"/><circle cx="117" cy="174" r="3"/><circle cx="134" cy="151" r="2"/>
+      </g>
+    </g>
+    <g stroke="#88d8c8" stroke-width="3">
+      <ellipse cx="458" cy="108" rx="144" ry="41" fill="#17575e"/>
+      <path d="M322 110Q355 80 385 70Q411 54 445 54Q486 46 528 69Q567 78 594 109Q555 159 454 155Q355 154 322 110Z" fill="url(#heap)" stroke="none"/>
+      <use href="#lentil" transform="translate(405 62) rotate(-10)" stroke="none"/>
+      <use href="#lentil" transform="translate(451 55) rotate(-4)" stroke="none"/>
+      <use href="#lentil" transform="translate(531 72) rotate(21)" stroke="none"/>
+      <use href="#lentil" transform="translate(384 90) rotate(40)" stroke="none"/>
+      <use href="#lentil" transform="translate(467 119) rotate(-15)" stroke="none"/>
+      <use href="#lentil" transform="translate(508 105) rotate(34)" stroke="none"/>
+      <path d="M400 190V206Q458 225 516 206V190" fill="#205764"/>
+      <path d="M314 108C330 154 586 154 602 108Q578 204 458 207Q338 204 314 108Z" fill="url(#bowl)"/>
+      <path d="M328 124C367 156 544 158 588 125M343 145Q361 170 388 177" fill="none" stroke="#bef6df"/>
+    </g>
+  </g>
+</svg>

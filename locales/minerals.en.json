@@ -1,0 +1,219 @@
+{
+  "title": "Minerals and trace elements – Lab 08 – Nutrition",
+  "label": "Lab 08 / Minerals and trace elements",
+  "back": "Back to overview",
+  "headline": "What is a dietary",
+  "accent": "mineral?",
+  "intro": "A glass of mineral water can supply calcium. A portion of lentils can supply iron. How does dissolved calcium become a solid part of a bone? How can one iron atom help carry oxygen?",
+  "descriptionArt": "A glass of mineral water and a bowl of lentils with the chemical symbols for calcium and iron.",
+  "calcium": "Calcium",
+  "iron": "Iron",
+  "path": "40 chapters · 3 final tests",
+  "jump": "Browse the elements",
+  "interpret": "Explain the result",
+  "parts": [
+    "From atoms to binding",
+    "Iron and oxygen",
+    "Bones and muscles",
+    "Trace elements",
+    "From a portion to a study"
+  ],
+  "testTitle": "How well do you understand minerals?",
+  "directory": {
+    "major": [
+      [
+        "calcium",
+        "Ca",
+        "Calcium"
+      ],
+      [
+        "phosphate",
+        "P",
+        "Phosphorus"
+      ],
+      [
+        "magnesium",
+        "Mg",
+        "Magnesium"
+      ],
+      [
+        "electrolytes",
+        "Na",
+        "Sodium"
+      ],
+      [
+        "electrolytes",
+        "K",
+        "Potassium"
+      ],
+      [
+        "electrolytes",
+        "Cl",
+        "Chloride"
+      ],
+      [
+        "molybdenum",
+        "S",
+        "Sulphur"
+      ]
+    ],
+    "trace": [
+      [
+        "release",
+        "Fe",
+        "Iron"
+      ],
+      [
+        "zinc",
+        "Zn",
+        "Zinc"
+      ],
+      [
+        "copper",
+        "Cu",
+        "Copper"
+      ],
+      [
+        "iodine",
+        "I",
+        "Iodine"
+      ],
+      [
+        "selenium",
+        "Se",
+        "Selenium"
+      ],
+      [
+        "manganese",
+        "Mn",
+        "Manganese"
+      ],
+      [
+        "molybdenum",
+        "Mo",
+        "Molybdenum"
+      ]
+    ],
+    "context": [
+      [
+        "fluoride",
+        "F",
+        "Fluoride"
+      ],
+      [
+        "boundaries",
+        "Cr",
+        "Chromium"
+      ],
+      [
+        "boundaries",
+        "Co",
+        "Cobalt"
+      ]
+    ]
+  },
+  "connections": {
+    "charge": [
+      [
+        "Lab 04 · Atoms and bonds",
+        "04_carbohydrates.html#atoms"
+      ]
+    ],
+    "binding": [
+      [
+        "Lab 06 · Protein binding sites",
+        "06_proteins.html#binding"
+      ]
+    ],
+    "release": [
+      [
+        "Lab 07 · Vitamin C and iron",
+        "07_vitamins.html#ascorbate"
+      ]
+    ],
+    "enterocyte": [
+      [
+        "Lab 01 · The gut wall",
+        "01_digestion.html#layers"
+      ]
+    ],
+    "haem": [
+      [
+        "Lab 06 · Assembly from subunits",
+        "06_proteins.html#assembly"
+      ]
+    ],
+    "affinity": [
+      [
+        "Lab 06 · Oxygen transport",
+        "06_proteins.html#transport"
+      ]
+    ],
+    "ferritin": [
+      [
+        "Lab 07 · Markers and nutritional status",
+        "07_vitamins.html#biomarkers"
+      ]
+    ],
+    "apatite": [
+      [
+        "Lab 07 · Vitamins in bone",
+        "07_vitamins.html#network"
+      ]
+    ],
+    "regulation": [
+      [
+        "Lab 07 · Vitamin D as a signal",
+        "07_vitamins.html#calciferol"
+      ]
+    ],
+    "muscle": [
+      [
+        "Lab 02 · The muscle cell",
+        "02_metabolism.html#muscle"
+      ]
+    ],
+    "magnesium": [
+      [
+        "Lab 02 · The role of ATP",
+        "02_metabolism.html#atp"
+      ]
+    ],
+    "copper": [
+      [
+        "Lab 02 · Electron transfer",
+        "02_metabolism.html#redox"
+      ]
+    ],
+    "boundaries": [
+      [
+        "Lab 07 · Vitamin B₁₂",
+        "07_vitamins.html#cobalamin"
+      ]
+    ],
+    "electrolytes": [
+      [
+        "Lab 01 · Sodium and glucose transport",
+        "01_digestion.html#sodium"
+      ]
+    ],
+    "isotope": [
+      [
+        "Lab 02 · Labelled atoms",
+        "02_metabolism.html#tracer"
+      ]
+    ],
+    "reference": [
+      [
+        "Lab 07 · Distribution of requirements",
+        "07_vitamins.html#reference"
+      ]
+    ],
+    "evidence": [
+      [
+        "Lab 07 · Time to an event",
+        "07_vitamins.html#evidence"
+      ]
+    ]
+  }
+}

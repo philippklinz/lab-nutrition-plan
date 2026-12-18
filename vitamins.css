@@ -1,43 +1,8 @@
-/* The vitamin directory and alternate views live inside the shared course plates. */
 .vitamin-cover text { fill: #e4f6fb; font-size: 22px; text-anchor: middle; }
 .vitamin-cover .gold { fill: var(--gold); }
 .vitamin-cover .mint { fill: var(--mint); }
 .vitamin-plate .dark { fill: #0e2028; }
 .vitamin-plate .purple { fill: var(--violet); }
-.vitamin-index-link {
-  display: inline-flex;
-  align-items: center;
-  font-weight: 700;
-  min-height: var(--mo-control-height);
-  margin-top: .6rem;
-}
-.vitamin-index { display: grid; gap: .75rem; }
-.vitamin-index h3 { font-size: 1.08rem; margin-bottom: .2rem; }
-.vitamin-index a {
-  display: grid;
-  grid-template-columns: 3rem minmax(0,1fr) 2em;
-  align-items: baseline;
-  padding-block: .65rem;
-  min-height: var(--mo-control-height);
-  text-decoration: none;
-  color: #e4f6fb;
-  font-weight: 400;
-  font-size: 1rem;
-}
-.vitamin-index a + a { border-top: 1px solid #37555c; }
-.vitamin-index a:is(:hover, :focus-visible) span { text-decoration: underline; }
-.vitamin-index b { color: var(--mint); font-size: 1.08rem; }
-.vitamin-index > div:last-child b { color: var(--gold); }
-.vitamin-index small { font: 700 .85rem var(--mo-mono); color: #b6d2d7; text-align: right; }
-.vitamin-views { display: flex; gap: .5rem; flex-wrap: wrap; }
-.vitamin-views button { flex: 1 1 auto; }
-.vitamin-views [aria-pressed="true"] { color: #0c3031; background: var(--mint); border-color: var(--mint); }
-.vitamin-plate [data-scene] p { color: #d3e6ee; line-height: 1.55; }
-.vitamin-plate [data-scene] svg { margin-bottom: .85rem; }
-@media (max-width: 60rem) {
-  .vitamin-cover { max-width: 34rem; margin-inline: auto; }
-}
 @media (max-width: 38rem) {
   .vitamin-cover text { font-size: 25px; }
-  .vitamin-plate .mo-btn { padding-inline: .5rem; }
 }

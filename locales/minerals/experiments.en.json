@@ -1,0 +1,247 @@
+{
+  "charge": {
+    "lost": "Electrons lost",
+    "electrons": "Electrons remaining",
+    "charge": "Net positive charges",
+    "task": "Start with a neutral iron atom. Go from Fe²⁺ to Fe³⁺ and back. Which particle must the ion take up to return?",
+    "solution": "The nucleus keeps all 26 protons. The electron count falls from 24 to 23. Taking up one electron brings it back to 24 and lowers the charge to +2."
+  },
+  "salts": {
+    "formula": "CaCl₂ formula units",
+    "calcium": "Calcium ions",
+    "chloride": "Chloride ions",
+    "positive": "Total charge of Ca²⁺",
+    "negative": "Total charge of Cl⁻",
+    "task": "Produce 15 ions in total. What is their net charge?",
+    "solution": "Each formula unit yields three ions. Five units yield five Ca²⁺ and ten Cl⁻. The charges +10 and −10 add up to zero."
+  },
+  "mole": {
+    "mass": "Mass of each sample",
+    "calcium": "Calcium",
+    "magnesium": "Magnesium",
+    "task": "Set 200 mg and then 400 mg. Does the ratio of particle counts change?",
+    "solution": "Both amounts double. The magnesium to calcium ratio stays at 40 ÷ 24.3 ≈ 1.65. The lighter kind of atom gives more particles for the same mass."
+  },
+  "fraction": {
+    "mass": "Mass of CaCO₃",
+    "calcium": "Calcium",
+    "remainder": "Carbon and oxygen",
+    "task": "What mass of pure calcium carbonate contains 300 mg of calcium?",
+    "solution": "About 40 mg of every 100 mg is calcium. Divide 300 mg by 0.40 to get a sample of 750 mg. C and O account for the other 450 mg."
+  },
+  "concentration": {
+    "added": "Water added",
+    "volume": "Total volume",
+    "concentration": "Ca²⁺ per litre",
+    "equivalents": "Positive charge from Ca²⁺",
+    "task": "Dilute to 1 mmol/L. What happens to the amount of calcium in the entire vessel?",
+    "solution": "Add 1.5 L to the initial 0.5 L. The 2 mmol now occupy 2 L. The concentration falls to a quarter of its starting value. All 2 mmol of calcium remain in the vessel."
+  },
+  "binding": {
+    "free": "Free concentration",
+    "percent": "Fraction occupied",
+    "occupied": "Mean occupied sites",
+    "vacant": "Mean vacant sites",
+    "task": "Raise the concentration from 2 to 4 and then to 6 µmol/L. Does each step add the same number of bonds?",
+    "solution": "Mean occupancy rises from six to eight and then to nine. The second step adds just one bond as fewer free sites remain."
+  },
+  "release": {
+    "freed": "Fraction released",
+    "fraction": "Of this, entering cells",
+    "available": "Accessible",
+    "entered": "Inside gut cells",
+    "left": "Outside cells",
+    "task": "Compare 60% and 25% with 30% and 50%. How do the two routes differ?",
+    "solution": "Of the initial 10 mg, first 6 mg and then just 3 mg become accessible. A quarter of 6 mg and half of 3 mg each give 1.5 mg. Transfer to blood remains unknown."
+  },
+  "enterocyte": {
+    "passed": "Fraction exported from 20 units",
+    "exported": "Exported to tissue",
+    "retained": "Still in the gut cell",
+    "outside": "In the gut lumen",
+    "task": "Set 75%. What percentage of the original 100 units reaches the tissue side?",
+    "solution": "Only 20 units entered the cell. Of these, 75% is 15 units or 15% of the starting amount. Five remain in the cell for now."
+  },
+  "hepcidin": {
+    "removed": "Transporters removed",
+    "active": "Transporters available",
+    "capacity": "Maximum export per interval",
+    "task": "Limit the cell to exporting at most eight units per interval. How many transporters must be lost?",
+    "solution": "Given enough iron, four active transporters move eight units in all. Six of the ten must be removed. This calculated capacity is an upper bound."
+  },
+  "transferrin": {
+    "bound": "Bound iron ions",
+    "vacant": "Vacant binding sites",
+    "saturation": "Transferrin saturation",
+    "task": "Set 50% saturation. How many of the twelve proteins carry at least one iron ion?",
+    "solution": "Twelve ions fill twelve of 24 sites. Six proteins could be full, or all twelve could each carry one ion. The diagram shows one possible arrangement."
+  },
+  "haem": {
+    "molecules": "Haemoglobin molecules",
+    "oxygen": "O₂ molecules offered",
+    "sites": "Binding sites",
+    "bound": "Bound O₂",
+    "free": "Free sites",
+    "spare": "Unused O₂",
+    "task": "Offer 18 oxygen molecules. How many whole haemoglobin molecules are needed to accommodate them all?",
+    "solution": "Four molecules offer 16 sites. Five offer 20, leaving two free. This counts capacity. More sites can remain vacant at equilibrium."
+  },
+  "affinity": {
+    "pressure": "Tissue pressure",
+    "half": "Half-saturation pressure P₅₀",
+    "loaded": "Saturation at 100 mmHg",
+    "remaining": "Tissue saturation",
+    "delivered": "Release in percentage points",
+    "task": "Keep P₅₀ at 26 mmHg and lower tissue pressure from 40 to 20 mmHg. How does release change?",
+    "solution": "Tissue saturation falls from about 77.0% to 32.4%. Starting from 97.8%, the difference increases from 20.8 to 65.3 percentage points. Differences are calculated before rounding."
+  },
+  "recycling": {
+    "reused": "Recycled internally",
+    "absorbed": "Absorbed from the gut",
+    "supply": "Combined inflow",
+    "change": "Whole-body change",
+    "task": "Halve recycling from 20 to 10 mg per day. Is the body still in balance at 1 mg absorbed?",
+    "solution": "The inflow falls from 21 to 11 mg per day. The body still gains 1 mg from outside and loses the same amount. Net balance stays at zero. Distribution within the body can still change."
+  },
+  "calcium": {
+    "percent": "Free ion fraction",
+    "free": "Free calcium",
+    "other": "Other calcium",
+    "task": "Lower the free fraction from 50% to 40%. What does a total calcium measurement detect?",
+    "solution": "Free concentration falls from 1.2 to 0.96 mmol/L while the other forms increase by 0.24 mmol/L. The total measurement gives 2.4 mmol/L in both samples."
+  },
+  "phosphate": {
+    "groups": "Amount of PO₄³⁻",
+    "mass": "Total phosphate",
+    "phosphorus": "Phosphorus",
+    "oxygen": "Oxygen",
+    "task": "What amount of phosphate provides 155 mg of phosphorus? What does all that phosphate weigh?",
+    "solution": "Each millimole provides 31 mg of phosphorus. Dividing 155 by 31 gives 5 mmol. Including four oxygen atoms per ion brings the mass to 5 × 95 = 475 mg."
+  },
+  "apatite": {
+    "calcium": "Calcium ions",
+    "phosphate": "Phosphate ions",
+    "units": "Whole formula units",
+    "caLeft": "Ca²⁺ left",
+    "pLeft": "PO₄³⁻ left",
+    "hydroxide": "OH⁻ incorporated",
+    "task": "Start with 30 Ca²⁺ and 24 phosphate ions. Add nine Ca²⁺, then one more. When can another unit form?",
+    "solution": "The six spare phosphate ions are enough already. Only 40 calcium ions give four complete groups of ten. They require a total of eight hydroxide ions."
+  },
+  "remodelling": {
+    "removed": "Removed",
+    "formed": "Deposited",
+    "change": "Net change",
+    "total": "Final stock",
+    "moved": "Sum of both flows",
+    "task": "Compare five units removed and five deposited with 15 each. Can you distinguish them by the final stock?",
+    "solution": "Both leave 1,000 units. The sum of deposition and removal rises from 10 to 30. Very different levels of activity can maintain a constant stock."
+  },
+  "regulation": {
+    "recovered": "Fraction reabsorbed",
+    "returned": "Returned to blood",
+    "lost": "Lost in urine",
+    "task": "Increase reabsorption from 98% to 99.5%. By what percentage does the loss fall?",
+    "solution": "Out of 100 units the loss falls from two to 0.5. The decrease of 1.5 relative to the original two is 75%."
+  },
+  "signal": {
+    "peak": "Peak concentration",
+    "factor": "Multiple of resting level",
+    "rise": "Absolute increase",
+    "task": "Find the peak for a fifteenfold rise. How far above the resting level is it?",
+    "solution": "15 × 0.1 µmol/L gives 1.5 µmol/L. Subtracting the resting level leaves 1.4 µmol/L. The factor is dimensionless and the difference has units."
+  },
+  "magnesium": {
+    "atp": "ATP molecules",
+    "ions": "Magnesium ions",
+    "pairs": "Mg–ATP pairs",
+    "spareAtp": "ATP without magnesium",
+    "spareMg": "Free Mg²⁺",
+    "task": "Start with eight ATP and five Mg²⁺. Which single change makes exactly three more pairs?",
+    "solution": "Raise the number of magnesium ions to eight. Adding ATP alone would have no effect because all five magnesium ions are already bound."
+  },
+  "zinc": {
+    "available": "Zinc ions offered",
+    "occupied": "Sites with zinc",
+    "vacant": "Sites without zinc",
+    "extra": "Spare zinc ions",
+    "task": "Increase the supply from six to twelve ions. Does the number of occupied enzymes double?",
+    "solution": "Two more enzymes can take up an ion. Four of the twelve ions remain. Actual reaction speed also depends on the supply of substrate."
+  },
+  "iodine": {
+    "four": "T₄ molecules",
+    "three": "T₃ molecules",
+    "inFour": "Iodine atoms in T₄",
+    "inThree": "Iodine atoms in T₃",
+    "total": "Total iodine atoms",
+    "task": "Allocate twelve iodine atoms first to T₄ alone and then to T₃ alone. How many molecules do you get?",
+    "solution": "Twelve divided by four gives three T₄. Twelve divided by three gives four T₃. The same number of iodine atoms can occur in different numbers of hormone molecules."
+  },
+  "selenium": {
+    "converted": "T₄ routed to T₃",
+    "active": "T₃ produced",
+    "reverse": "Reverse T₃ produced",
+    "released": "Iodide ions released",
+    "total": "Iodine atoms in all forms",
+    "task": "Route all six molecules first to T₃ and then to reverse T₃. Which count fails to distinguish the routes?",
+    "solution": "In both cases 18 iodine atoms remain bound and six are released. The position of the missing iodine atom matters for the effect."
+  },
+  "manganese": {
+    "radicals": "Superoxide particles",
+    "peroxide": "H₂O₂ molecules",
+    "oxygen": "O₂ molecules",
+    "left": "Superoxide left over",
+    "task": "Compare eleven and twelve superoxide particles. How many complete reactions are possible?",
+    "solution": "Eleven form five pairs with one particle left. The twelfth completes a sixth pair. This yields six H₂O₂ and six O₂ if enough H⁺ is available."
+  },
+  "molybdenum": {
+    "oxidised": "Sulphite ions converted",
+    "sulfite": "Sulphite ions left",
+    "sulfate": "Sulphate ions produced",
+    "electrons": "Electrons released",
+    "task": "How many of the eight sulphite ions can react if the partners can accept ten electrons altogether?",
+    "solution": "Each converted sulphite ion provides two electrons. Ten spaces allow five conversions. Three sulphite ions remain."
+  },
+  "electrolytes": {
+    "cycles": "Pump cycles",
+    "sodium": "Na⁺ out",
+    "potassium": "K⁺ in",
+    "net": "Net positive charges out",
+    "cost": "ATP molecules used",
+    "task": "Make the pump move 25 ions in total. What net charge moves outwards?",
+    "solution": "One cycle moves five ions in two directions. Five cycles move 15 Na⁺ out and 10 K⁺ in. The net movement is five positive elementary charges outwards."
+  },
+  "label": {
+    "mass": "Soup portion",
+    "salt": "Salt on label",
+    "sodium": "Sodium",
+    "task": "Find a portion with a salt equivalent of 1.2 g. How much sodium does it contain?",
+    "solution": "0.8 g per 100 g gives 1.2 g per 150 g. The EU conversion gives 1.2 ÷ 2.5 = 0.48 g of sodium or 480 mg."
+  },
+  "balance": {
+    "endogenous": "Endogenous calcium in faeces",
+    "urine": "Urinary loss",
+    "apparent": "Apparent absorption",
+    "real": "Absorbed from food",
+    "fraction": "Share of intake",
+    "net": "Daily balance",
+    "task": "Raise the endogenous contribution from 100 to 200 mg per day. Why does estimated absorption change while balance stays the same?",
+    "solution": "The 800 mg of faecal output now includes 600 instead of 700 mg from food. Absorption rises from 300 to 400 mg. The additional endogenous loss offsets this."
+  },
+  "isotope": {
+    "uptake": "Absorbed from the gut",
+    "recovery": "Share of circulating tracer recovered",
+    "oral": "Oral tracer in urine",
+    "vein": "Intravenous tracer in urine",
+    "ratio": "Reconstructed absorption",
+    "task": "Keep absorption at 30%. Double the recovered fraction from 10% to 20%. Is the estimate stable?",
+    "solution": "Recoveries rise to 0.6 mg and 0.4 mg. These represent 6% and 20% of the respective doses. Their ratio stays at 0.30 as long as both tracers are handled identically."
+  },
+  "population": {
+    "fifth": "Fifth urine sample",
+    "mean": "Mean",
+    "median": "Median",
+    "task": "Replace 170 with 470 µg/L and then with 50 µg/L. When does the middle of the ordered set change?",
+    "solution": "470 remains the largest value. The median stays at 110. At 50 the sample moves to the start. The sorted values are now 50, 60, 80, 110 and 130 with a median of 80 µg/L."
+  }
+}

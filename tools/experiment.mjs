@@ -29,3 +29,16 @@ export function experiment(c,id,prefix,model,draw) {
       <details class="${prefix}-solution"><summary>${c.interpret}</summary><p>${copy.solution}</p></details>`
   };
 }
+
+// Switching views changes the representation without changing model inputs.
+export function gallery(c,id,prefix,draw) {
+  const [instruction,labels,...views]=c.figures[id];
+  const buttons=views.map(([name],i)=>`<button type="button" class="mo-btn" data-view="${i}" aria-controls="scene-${id}-${i}">${name}</button>`);
+  const frames=views.map(([name,caption],i)=>
+    `<div data-scene="${i}" id="scene-${id}-${i}">
+      ${draw(labels,i)}<p><strong>${name}</strong> · ${caption}</p>
+    </div>`);
+  return {plate:`<figcaption><strong>${c.observe}</strong> ${instruction}</figcaption>
+    <div class="${prefix}-views" hidden>${buttons.join('')}</div>
+    ${frames.join('\n    ')}`};
+}

@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { courseFields } from './course.mjs';
 import { chapterNumber } from './chapters.mjs';
-import { experiment } from './experiment.mjs';
+import { experiment, gallery } from './experiment.mjs';
 import model from '../vitamins-model.js';
 import art from '../vitamins-charts.js';
 
@@ -167,21 +167,9 @@ const galleries={
   riboflavin:flavin, cobalamin:(t,i)=>sequence(t[i]), retinol:retinal,
   tocopherol:radical, evidence:trial
 };
-function gallery(c,id) {
-  const [instruction,labels,...views]=c.figures[id];
-  const buttons=views.map(([name],i)=>`<button type="button" class="mo-btn" data-view="${i}" aria-controls="scene-${id}-${i}">${name}</button>`);
-  const frames=views.map(([name,caption],i)=>
-    `<div data-scene="${i}" id="scene-${id}-${i}">
-      ${svg(galleries[id](labels,i,model.formatter(c.lang)))}<p><strong>${name}</strong> · ${caption}</p>
-    </div>`);
-  return {plate:`<figcaption><strong>${c.observe}</strong> ${instruction}</figcaption>
-    <div class="vitamin-views" hidden>${buttons.join('')}</div>
-    ${frames.join('\n    ')}`};
-}
-
 export function vitaminPlate(c,{id}) {
   if(id==='families') return directory(c);
-  if(galleries[id]) return gallery(c,id);
+  if(galleries[id]) return gallery(c,id,'vitamin',(labels,i)=>svg(galleries[id](labels,i,model.formatter(c.lang))));
   const labels=c.figures[id];
   const fixed=drawings[id](labels);
   const diagram=dynamic=>svg(fixed+(dynamic===undefined?'':`<g data-overlay>${dynamic}</g>`))+

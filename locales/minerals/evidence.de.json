@@ -1,0 +1,386 @@
+[
+  {
+    "id": "electrolytes",
+    "short": "Na⁺, K⁺ und Cl⁻",
+    "title": "Wie hält eine Zelle Natrium und Kalium auseinander?",
+    "lead": "Aus Kochsalz in der Suppe kommen Natriumionen (Na⁺) und Chloridionen (Cl⁻). Kartoffeln liefern unter anderem Kaliumionen (K⁺). Alle drei können im Wasser elektrische Ladung transportieren. In der Ernährung nennt man solche Mineralstoffe Elektrolyte.",
+    "body": "Rund um eine Muskelzelle findest du viel Na⁺ und Cl⁻. Im Zellinneren ist K⁺ viel stärker konzentriert als draußen. Wie kann dieser Unterschied bestehen bleiben, obwohl ständig Ionen durch die Zellmembran gelangen?",
+    "steps": [
+      [
+        "Zwei Kräfte an der Membran",
+        "Die fetthaltige Mitte der Membran lässt Ionen kaum hindurch. Bestimmte Eiweiße bilden Kanäle, durch die jeweils passende Ionen wandern. Ein Konzentrationsunterschied begünstigt den Weg von der höheren zur niedrigeren Konzentration. Zugleich zieht eine negative Ladung positive Ionen an. Bei K⁺ kann daher der Konzentrationsunterschied den Ausstrom begünstigen und die elektrische Kraft ihn bremsen."
+      ],
+      [
+        "Eine Pumpe arbeitet gegen das Gefälle",
+        "An der Innenseite bindet die Natrium-Kalium-Pumpe drei Na⁺. Bei der Spaltung eines ATP-Moleküls erhält die Pumpe eine Phosphatgruppe. Sie ändert ihre Form und gibt die Na⁺ nach außen ab. Dort binden zwei K⁺. Die Phosphatgruppe löst sich, die Pumpe kehrt zur Ausgangsform zurück und entlässt beide K⁺ nach innen."
+      ],
+      [
+        "Wo die Ladung bleibt",
+        "Pro Runde wandert netto eine positive Elementarladung nach außen. Wenige getrennte Ladungen unmittelbar an der Membran genügen für eine elektrische Spannung. Im restlichen Wasser gleichen sich positive und negative Ladungen nahezu aus. Dazu tragen außen vor allem Cl⁻, innen auch negativ geladene Eiweiße bei. Die Pumpe erhält die Konzentrationsunterschiede. Welche Kanäle offen sind, bestimmt die Spannung wesentlich mit."
+      ]
+    ],
+    "example": [
+      "Vier Runden",
+      "Die Pumpe transportiert 12 Na⁺ hinaus und 8 K⁺ hinein. Das sind 20 transportierte Ionen, aber nur 12 − 8 = 4 positive Ladungen netto nach außen. Sie hat dafür vier ATP gespalten."
+    ],
+    "check": [
+      "Gleichzeitig strömen vier Na⁺ durch einen Kanal hinein. Ist nach den vier Runden wieder alles wie vorher?",
+      "Die Ladungsbilanz ist jetzt null. Trotzdem sind acht Na⁺ weniger und acht K⁺ mehr in der Zelle. Gleiche Nettoladung erlaubt unterschiedliche Zusammensetzungen."
+    ],
+    "related": [
+      [
+        "Elektrostatik · Kondensator",
+        "Zwei leitende Flüssigkeiten und die isolierende Membran dazwischen können getrennte Ladungen speichern. Die Kapazität verknüpft die gespeicherte Ladung mit der Spannung."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · Transportproteine und Natrium-Kalium-Pumpe",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26896/"
+      ],
+      [
+        "Dijkstra et al. · Lokale Ladungstrennung und elektrische Neutralität",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6604918/"
+      ],
+      [
+        "EFSA · Chlorid in den Körperflüssigkeiten",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009052/"
+      ]
+    ]
+  },
+  {
+    "id": "label",
+    "short": "Salz auf dem Etikett",
+    "title": "Wie viel Natrium steckt hinter der Angabe „Salz“?",
+    "lead": "Auf einer Suppe steht in der Nährwerttabelle „Salz 0,8 g je 100 g“. Damit kannst du ausrechnen, wie viel Natrium du mit einer Schale isst. Wie viel Kochsalz in der Küche zugegeben wurde, bleibt offen.",
+    "body": "Für die Nährwertdeklaration in der EU zählt das gesamte Natrium. Dazu gehören das Natrium aus den Zutaten und das aus zugesetzten Verbindungen. Selbst Natrium aus Natron geht in die Rechnung ein, obwohl Natron kein Chlorid enthält.",
+    "steps": [
+      [
+        "Vom Natrium zum Salzäquivalent",
+        "Ein Salzäquivalent drückt die Natriummenge als vergleichbare Salzmenge aus. Die EU legt dafür den Faktor 2,5 fest. Multipliziere die Masse des Natriums mit 2,5, um die Angabe „Salz“ zu erhalten. Liest du die Tabelle in umgekehrter Richtung, teilst du durch 2,5. Beide Massen müssen dabei in derselben Einheit stehen."
+      ],
+      [
+        "Woher die Größenordnung kommt",
+        "Ein Millimol reines Natriumchlorid wiegt rund 58,44 mg. Davon entfallen 22,99 mg auf Natrium. Das Massenverhältnis 58,44 ÷ 22,99 ist ungefähr 2,54. Für die Nährwerttabelle gilt der festgelegte Faktor 2,5 auch dann, wenn das Natrium aus verschiedenen Quellen stammt."
+      ],
+      [
+        "Die Bezugsmenge mitlesen",
+        "Bei Mineralwasser findest du häufig einzelne Ionen in Milligramm pro Liter. Enthält ein Beispielwasser 160 mg Calcium und 40 mg Magnesium je Liter, liefert ein Viertelliter 40 mg Calcium und 10 mg Magnesium. Beide Ionen zählen beim Salzäquivalent der Suppe nicht mit."
+      ]
+    ],
+    "example": [
+      "Eine Schale mit 250 g",
+      "Die Portion wiegt 250 g, also das 2,5-Fache der Bezugsmenge von 100 g. Das ergibt 2,5 × 0,8 g = 2,0 g Salzäquivalent. Darin stecken rechnerisch 2,0 g ÷ 2,5 = 0,8 g oder 800 mg Natrium. Die beiden Faktoren 2,5 sind nur zufällig gleich."
+    ],
+    "check": [
+      "Du verdünnst die ganze Schale mit 150 g natriumfreiem Wasser. Wie ändern sich die Angabe je 100 g und die Natriummenge der ganzen Portion?",
+      "Die 2,0 g Salzäquivalent verteilen sich auf 400 g. Das ergibt 0,5 g je 100 g. In der gesamten Schale bleiben 800 mg Natrium."
+    ],
+    "related": [
+      [
+        "Mathematik · Dimensionsanalyse",
+        "Schreibe die Einheiten in jedem Rechenschritt mit. Dann siehst du, ob aus Milligramm pro Liter durch Multiplikation mit dem Volumen eine Masse wird."
+      ]
+    ],
+    "sources": [
+      [
+        "EU-Verordnung 1169/2011 · Artikel 32 und Anhang I Nr. 11",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011R1169"
+      ],
+      [
+        "Europäische Kommission · Gesamtnatrium bei der Berechnung des Salzgehalts",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52018XC0608(01)"
+      ]
+    ]
+  },
+  {
+    "id": "availability",
+    "short": "Spinat und Milch",
+    "title": "Liefert dieselbe Menge Calcium aus Spinat und Milch gleich viel für den Körper?",
+    "lead": "Eine chemische Analyse kann sämtliche Calciumatome in einer Portion erfassen. Der Darm erreicht davon nur einen Teil. Welche Rolle dabei die Umgebung der Atome spielt, lässt sich an zwei genau abgestimmten Mahlzeiten untersuchen.",
+    "body": "Die Stoffe und Strukturen, die einen Nährstoff im Lebensmittel umgeben, bilden seine Lebensmittelmatrix. Sie beeinflusst, wie viel Calcium sich bei der Verdauung löst und anschließend die Darmwand passieren kann.",
+    "steps": [
+      [
+        "Was das Calcium bindet",
+        "Spinat enthält viel Oxalat, ein negativ geladenes Ion. Mit Ca²⁺ bildet es schwer lösliches Calciumoxalat. Calcium, das in einem solchen Kristall gebunden bleibt, steht den Transportproteinen der Darmzellen nicht als freies Ion zur Verfügung. Auch Phytat, ein Phosphatspeicher vieler Samen, kann Calcium binden. Wie viel dadurch gebunden bleibt, hängt von der jeweiligen Mahlzeit ab."
+      ],
+      [
+        "Dieselben Menschen vergleichen",
+        "In einer Studie von Heaney und Kollegen erhielten 13 gesunde Erwachsene an getrennten Terminen jeweils 200 mg Calcium, einmal aus Spinat und einmal aus Milch. Die Reihenfolge wurde ausgelost. Bei diesem Überkreuzversuch dient jede Person als eigener Vergleich. Wer grundsätzlich viel Calcium aufnimmt, trägt so zu den Ergebnissen beider Lebensmittel bei."
+      ],
+      [
+        "Was die Forschenden gemessen haben",
+        "Eine erkennbare Form von Calcium markierte das Calcium der Mahlzeit. So ließ sich schätzen, welcher Anteil in den Körper gelangte. Dieser Anteil heißt fraktionelle Absorption. Bei allen 13 Personen war er für Milch höher. Die Gruppenmittel betrugen 27,6 % für Milch und 5,1 % für Spinat. Wie viel im Knochen blieb, erfasst diese Messung nicht."
+      ]
+    ],
+    "example": [
+      "Gleicher Gehalt, andere aufgenommene Menge",
+      "Aus den Mittelwerten folgen für die Milch 200 mg × 0,276 = 55,2 mg und für den Spinat 200 mg × 0,051 = 10,2 mg. Die Differenz beträgt 45 mg. Die Anteile unterscheiden sich um 27,6 − 5,1 = 22,5 Prozentpunkte."
+    ],
+    "check": [
+      "Kannst du für eine Portion Brokkoli mit 200 mg Calcium ebenfalls mit 10,2 mg rechnen, weil er wie Spinat ein grünes Gemüse ist?",
+      "Dafür bräuchtest du den Aufnahmeanteil für Brokkoli unter vergleichbaren Bedingungen. Sein Oxalatgehalt ist geringer. Die Farbe liefert keinen Umrechnungsfaktor."
+    ],
+    "related": [
+      [
+        "Versuchsplanung · Überkreuzversuch",
+        "Zufällige Reihenfolge und ausreichend Abstand zwischen den Mahlzeiten helfen, Einflüsse des ersten Versuchstermins auf den zweiten zu begrenzen."
+      ]
+    ],
+    "sources": [
+      [
+        "Heaney, Weaver und Recker · Vergleich von Spinat und Milch, 1988",
+        "https://pubmed.ncbi.nlm.nih.gov/3354496/"
+      ],
+      [
+        "NIH · Calciumaufnahme aus verschiedenen Lebensmitteln",
+        "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "balance",
+    "short": "Calciumbilanz",
+    "title": "Wieso können 30 % des Calciums in den Körper gelangen, obwohl die Bilanz null ist?",
+    "lead": "Stell dir einen Tag vor, an dem 1 000 mg Calcium mit dem Essen und Trinken in den Darm gelangen. Mit dem Stuhl gehen 800 mg ab. Die Differenz von 200 mg scheint zu verraten, wie viel Calcium die Darmwand passiert hat.",
+    "body": "Doch Calcium bewegt sich auch in Gegenrichtung. Mit Verdauungssäften gelangt körpereigenes Calcium in den Darm. Ein Teil davon kehrt ins Blut zurück, ein anderer Teil verlässt den Körper. Die folgenden Zahlen sind erfundene Tagesmittel über einen längeren Zeitraum.",
+    "steps": [
+      [
+        "Was die Differenz misst",
+        "Ziehst du die gesamte Menge im Stuhl von der Zufuhr ab, erhältst du die Nettoaufnahme über den Darm. In unserem Beispiel sind das 1 000 − 800 = 200 mg pro Tag. Bezogen auf die Zufuhr ergibt das eine scheinbare Absorption von 200 ÷ 1 000 = 20 %."
+      ],
+      [
+        "Welcher Anteil aus dem Essen stammt",
+        "Von den 800 mg im Stuhl stammen im Modell 100 mg aus dem Körper selbst. Solche Verluste heißen endogen. Nur 700 mg stammen also aus der Nahrung. Von den zugeführten 1 000 mg sind folglich 300 mg in den Körper gelangt. Die tatsächliche Absorption aus der Nahrung beträgt 30 %. Für diese Rechnung mussten wir die Herkunft der 100 mg kennen."
+      ],
+      [
+        "Welche Menge im Körper bleibt",
+        "Jetzt zählen alle Wege nach draußen. Zusätzlich zu den 800 mg im Stuhl gehen 150 mg mit dem Urin und 50 mg über die Haut verloren. Die Bilanz des ganzen Körpers beträgt 1 000 − 800 − 150 − 50 = 0 mg pro Tag. Sie lässt offen, wie viel Calcium gleichzeitig in Knochen eingebaut und wieder freigesetzt wird."
+      ]
+    ],
+    "example": [
+      "Zwei Wege zur gleichen Bilanz",
+      "Beginne mit den 300 mg, die aus der Nahrung aufgenommen wurden. Ziehe 100 mg endogenen Verlust, 150 mg im Urin und 50 mg über die Haut ab. Wieder bleiben 0 mg. Wer von den 200 mg Nettoaufnahme ausgeht, hat den endogenen Verlust bereits abgezogen."
+    ],
+    "check": [
+      "Bei einer unvollständigen Sammlung fehlen 40 mg Calcium aus dem Stuhl. Wie verschieben sich die errechnete Nettoaufnahme und die Gesamtbilanz?",
+      "Es werden nur 760 mg erfasst. Die Nettoaufnahme erscheint mit 240 mg zu hoch. Auch die Bilanz steigt rechnerisch um 40 mg. Ein Messfehler kann so einen Zuwachs vortäuschen."
+    ],
+    "related": [
+      [
+        "Messtechnik · Systematischer Fehler",
+        "Fehlt jeden Tag ein ähnlicher Teil der Probe, verschwindet die Verzerrung auch durch die Mittelung vieler Tage nicht."
+      ]
+    ],
+    "sources": [
+      [
+        "Calciumhaushalt · Nettoaufnahme und endogene Verluste",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5529228/"
+      ],
+      [
+        "Regulation von Calcium · Austausch zwischen Darm, Knochen und Niere",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4491294/"
+      ],
+      [
+        "EFSA · Bilanzstudien und Verluste über die Haut",
+        "https://doi.org/10.2903/j.efsa.2015.4101"
+      ]
+    ]
+  },
+  {
+    "id": "isotope",
+    "short": "Calcium markieren",
+    "title": "Wie lässt sich Calcium aus einer Mahlzeit im Körper wiedererkennen?",
+    "lead": "Nach dem Essen mischt sich neues Calcium mit dem Calcium, das bereits im Körper war. Wie lässt sich dann noch feststellen, welcher Anteil der Mahlzeit die Darmwand passiert hat?",
+    "body": "Alle Calciumkerne enthalten 20 Protonen. Die Zahl der elektrisch neutralen Neutronen kann sich unterscheiden. Solche Varianten desselben Elements heißen Isotope. Die hochgestellte Zahl zählt Protonen und Neutronen zusammen. ⁴⁴Ca hat deshalb 24 Neutronen, ⁴²Ca nur 22.",
+    "steps": [
+      [
+        "Eine Spur über die Masse verfolgen",
+        "Im Spinatversuch markierte radioaktives ⁴⁵Ca die Mahlzeit. Eine weitere Methode nutzt stattdessen die stabilen Isotope ⁴⁴Ca und ⁴²Ca. Sie kommen natürlich vor und zerfallen nicht radioaktiv. Erhöht man gezielt den Anteil einer Variante, lässt sich die zusätzliche Menge gegenüber einer Ausgangsprobe verfolgen. Eine solche Markierung heißt Tracer. Ein Massenspektrometer trennt Ionen nach dem Verhältnis von Masse zu Ladung. So lassen sich die beiden Varianten unterscheiden."
+      ],
+      [
+        "Warum eine zweite Spur nötig ist",
+        "Eine Markierung gelangt mit dem Essen über den Mund in den Darm, also oral. Eine andere gelangt direkt über eine Vene ins Blut, also intravenös. Forschende messen zum Beispiel über 24 Stunden, welche Anteile beider Markierungen im Urin wieder auftauchen. Die zweite Markierung zeigt, welchen Bruchteil des bereits ins Blut gelangten Calciums die Messung erfasst."
+      ],
+      [
+        "Was sich herauskürzt",
+        "Die Markierung im Essen muss das Nahrungscalcium zuverlässig abbilden. Nehmen wir an, beide Markierungen mischen sich nach dem Eintritt ins Blut vollständig und werden danach gleich behandelt. Dann entspricht der wiedergefundene Anteil aus der Mahlzeit dem aufgenommenen Anteil mal dem ausgeschiedenen Anteil. Teilt man durch den wiedergefundenen Anteil der intravenösen Markierung, fällt der gemeinsame Faktor weg. Eine zeitversetzte Ausscheidung kann diese Annahme verletzen."
+      ]
+    ],
+    "example": [
+      "Zwei verschieden große Ausgangsmengen",
+      "Im Rechenbeispiel finden sich von 10 mg Markierung im Essen 0,3 mg wieder, also 3 %. Von 2 mg über die Vene sind es 0,2 mg, also 10 %. Die geschätzte Absorption beträgt 0,03 ÷ 0,10 = 0,30 oder 30 %. Der direkte Vergleich 0,3 ÷ 0,2 würde die unterschiedlichen Ausgangsmengen übergehen."
+    ],
+    "check": [
+      "Eine zweite Messung erfasst von beiden Markierungen nur die Hälfte der bisherigen Mengen. Ändert sich die Schätzung?",
+      "Die Anteile sind jetzt 1,5 % und 5 %. Ihr Quotient bleibt 0,30. Das gilt, weil beide Anteile mit demselben Faktor verkleinert wurden."
+    ],
+    "related": [
+      [
+        "Analytische Chemie · Isotopenverhältnisse",
+        "Aus den natürlichen Anteilen und der gemessenen Verschiebung lässt sich die Menge einer zugesetzten Markierung bestimmen."
+      ]
+    ],
+    "sources": [
+      [
+        "Duale Isotopenmethode · Vergleich der wiedergefundenen Anteile",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640182/"
+      ],
+      [
+        "Messbeispiel · ⁴⁴Ca, ⁴²Ca und Massenspektrometrie",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3257682/"
+      ],
+      [
+        "Heaney et al. · Markierung der Mahlzeit mit ⁴⁵Ca",
+        "https://pubmed.ncbi.nlm.nih.gov/3354496/"
+      ]
+    ]
+  },
+  {
+    "id": "reference",
+    "short": "Referenzwerte",
+    "title": "Warum stehen für dieselbe Personengruppe mehrere Zinkwerte in einer Tabelle?",
+    "lead": "Phytat in Getreide und Hülsenfrüchten kann Zink im Darm binden. Steigt der Anteil des gebundenen Zinks, kann für dieselbe ins Blut gelangende Menge mehr Zink im Essen nötig sein.",
+    "body": "Ein Referenzwert für die Zufuhr beschreibt daher mehr als die Vorgänge in einer einzelnen Zelle. Um ihn zu lesen, musst du wissen, für welche Menschen er gilt, welche Ernährung die Berechnung voraussetzt und welche Frage der Wert beantwortet.",
+    "steps": [
+      [
+        "Von der Hälfte zur großen Mehrheit",
+        "Die Europäische Behörde für Lebensmittelsicherheit (EFSA) nennt die Zufuhr, die den Bedarf der Hälfte einer gesunden Vergleichsgruppe deckt, Durchschnittsbedarf (AR). Die Referenzzufuhr für die Bevölkerung (PRI) soll für fast alle in dieser Gruppe ausreichen, üblicherweise etwa 97,5 %. Wer darunter liegt, kann also durchaus genug aufnehmen."
+      ],
+      [
+        "Was bei fehlenden Daten möglich ist",
+        "Manchmal lässt sich der Durchschnittsbedarf nicht zuverlässig bestimmen. Dann kann die EFSA eine angemessene Zufuhr (AI) angeben, etwa anhand der beobachteten Zufuhr gut versorgter Gruppen. Welchen Anteil der Menschen ein bestimmter Wert unterhalb der AI abdeckt, lässt sich daraus nicht berechnen."
+      ],
+      [
+        "Wo die Sicherheitsfrage beginnt",
+        "Die tolerierbare obere Zufuhrmenge (UL) bezeichnet die höchste langfristige tägliche Zufuhr, bei der für die betrachtete Gruppe voraussichtlich kein gesundheitliches Risiko besteht. Für Eisen reichten der EFSA 2024 die Daten für einen UL nicht. Sie konnte für Erwachsene aber eine Gesamtzufuhr von 40 mg pro Tag als sicher einstufen. Dieser Wert sagt weder, dass man so viel braucht, noch, ab welcher Menge Schäden eintreten."
+      ]
+    ],
+    "example": [
+      "Eine Annahme ändert die Tabelle",
+      "Für erwachsene Frauen außerhalb von Schwangerschaft und Stillzeit nennt die EFSA bei 300 mg Phytat pro Tag eine PRI von 7,5 mg Zink pro Tag. Bei 1 200 mg Phytat sind es 12,7 mg. Die Differenz von 5,2 mg beschreibt den Unterschied zwischen zwei Annahmen zur Aufnahme im Darm."
+    ],
+    "check": [
+      "Zwei Gruppen essen durchschnittlich je 10 mg Zink pro Tag. Belegt der Vergleich mit den beiden PRI, in welcher Gruppe wie viele Menschen zu wenig Zink aufnehmen?",
+      "Nein. Die Mittelwerte verdecken die Verteilung der Zufuhr. Außerdem reicht der Vergleich mit einer PRI nicht aus, um die Verteilung des tatsächlichen Bedarfs zu kennen."
+    ],
+    "related": [
+      [
+        "Statistik · Verteilungen",
+        "Zwei Gruppen mit gleichem Mittelwert können sehr unterschiedliche Anteile oberhalb und unterhalb einer Schwelle haben."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Herleitung und Bedeutung von Referenzwerten",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "EFSA · Zinkbedarf bei unterschiedlicher Phytatzufuhr",
+        "https://doi.org/10.2903/j.efsa.2014.3844"
+      ],
+      [
+        "EFSA · Sichere Eisenaufnahme und Grenzen der Datenlage, 2024",
+        "https://www.efsa.europa.eu/en/plain-language-summary/scientific-opinion-tolerable-upper-intake-level-iron"
+      ]
+    ]
+  },
+  {
+    "id": "population",
+    "short": "Jod in einer Gruppe",
+    "title": "Was verrät eine Urinprobe über die Jodversorgung einer Bevölkerung?",
+    "lead": "Ein großer Teil des Jods aus der Nahrung verlässt den Körper über die Nieren. Eine einzelne Urinprobe spiegelt vor allem die jüngste Zufuhr und die Menge Wasser wider, in der das Jod gelöst ist.",
+    "body": "Angenommen, mit einer Probe werden 20 µg Jod ausgeschieden. Verteilen sie sich auf 0,1 L, beträgt die Konzentration 200 µg/L. Bei 0,2 L sind es nur noch 100 µg/L. Die ausgeschiedene Jodmenge ist dieselbe geblieben.",
+    "steps": [
+      [
+        "Warum viele Proben helfen",
+        "Bei derselben Person schwanken die Werte von Mahlzeit zu Mahlzeit und von Tag zu Tag. Untersucht man viele zufällig ausgewählte Menschen, können sich solche Schwankungen teilweise ausgleichen. Wählt man dagegen nur eine Schule aus einer Region aus, in der besonders oft Seefisch gegessen wird, kann auch eine große Stichprobe das ganze Land schlecht abbilden."
+      ],
+      [
+        "Der Wert in der Mitte",
+        "Sortiere die Konzentrationen nach ihrer Größe. Bei ungerader Anzahl ist der mittlere Messwert der Median. Bei gerader Anzahl nimmst du den Mittelwert der beiden mittleren Werte. Wie weit der höchste Wert über den anderen liegt, beeinflusst seine Position am Ende der Reihe nicht."
+      ],
+      [
+        "Für wen die Einteilung gilt",
+        "Die Weltgesundheitsorganisation (WHO) ordnet bei Schulkindern ab sechs Jahren einen Median von 100 bis 199 µg/L einer ausreichenden Jodzufuhr der untersuchten Bevölkerung zu. Dieser Bereich gilt für den Median einer geeigneten Stichprobe. Er erlaubt keine Diagnose für einzelne Kinder. Auch der Anteil der Einzelwerte unter 100 µg/L sagt dir nicht, wie viele Kinder dauerhaft zu wenig Jod bekommen."
+      ]
+    ],
+    "example": [
+      "Fünf erfundene Messwerte",
+      "Für 60, 80, 110, 130 und 170 µg/L ist 110 µg/L der dritte Wert und damit der Median. Ersetzt du 170 durch 470, bleibt die Mitte bei 110. Der Mittelwert steigt dagegen von 550 ÷ 5 = 110 auf 850 ÷ 5 = 170 µg/L. Fünf Werte veranschaulichen die Rechnung, für eine Bevölkerungsaussage wären sie viel zu wenig."
+    ],
+    "check": [
+      "Statt 170 steht in der ursprünglichen Reihe jetzt 70 µg/L. Bleibt der Median wieder gleich?",
+      "Nein. Neu sortiert erhältst du 60, 70, 80, 110, 130. Der geänderte Wert ist unter die bisherige Mitte gerutscht. Der neue Median beträgt 80 µg/L."
+    ],
+    "related": [
+      [
+        "Statistik · Stichprobenauswahl",
+        "Werden Schulen statt einzelner Kinder ausgewählt, muss die Auswertung berücksichtigen, dass Kinder derselben Schule etwa das gleiche Mittagessen erhalten können."
+      ]
+    ],
+    "sources": [
+      [
+        "WHO · Jodkonzentration im Urin von Schulkindern",
+        "https://www.who.int/data/nutrition/nlis/info/iodine-deficiency"
+      ],
+      [
+        "NIH · Aussagekraft einzelner Urinproben und großer Erhebungen",
+        "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "Salz und Schlaganfall",
+    "title": "Wie viel lässt sich aus einem Versuch mit verändertem Speisesalz schließen?",
+    "lead": "Was passiert, wenn Haushalte ein Viertel des Natriumchlorids im Speisesalz durch Kaliumchlorid ersetzen? Die Salt Substitute and Stroke Study (SSaSS) untersuchte, ob dabei weniger Schlaganfälle auftreten.",
+    "body": "In 600 Dörfern im ländlichen China nahmen 20 996 Menschen teil. Sie hatten bereits einen Schlaganfall erlitten oder waren mindestens 60 Jahre alt und hatten hohen Blutdruck. Damit untersuchte die Studie eine Gruppe mit erhöhtem Risiko.",
+    "steps": [
+      [
+        "Das Los entscheidet für ganze Dörfer",
+        "Je 300 Dörfer wurden per Zufall einer Gruppe zugeteilt. Die eine verwendete die Mischung aus 75 % Natriumchlorid und 25 % Kaliumchlorid nach Gewicht, die andere herkömmliches Salz. Eine solche Zuteilung ganzer Gruppen heißt Cluster-Randomisierung. Der Zufall hilft, andere Einflussfaktoren auf beide Seiten zu verteilen. Ausgewertet wurde nach ursprünglicher Zuteilung."
+      ],
+      [
+        "Wie die Zeit in die Rechnung eingeht",
+        "Eine Person, die ein Jahr lang beobachtet wird, trägt ein Personenjahr bei. Zwei Menschen mit je einem halben Jahr tragen zusammen genauso viel bei. Für die Rate teilst du die Anzahl der Ereignisse durch die gesamte Beobachtungszeit in Jahren und multiplizierst für die Angabe je 1 000 Personenjahre mit 1 000. Pro 1 000 Personenjahre traten mit der Mischung 29,14 Schlaganfälle auf, mit herkömmlichem Salz 33,65."
+      ],
+      [
+        "Wie unsicher ist das Verhältnis?",
+        "Menschen im selben Dorf teilen Lebensbedingungen. Wer sie wie unabhängig ausgeloste Einzelpersonen behandelt, kann die Unsicherheit unterschätzen. Ein Modell, das die Dörfer berücksichtigt, schätzte das Ratenverhältnis auf 0,86. Das 95-%-Konfidenzintervall reicht von 0,77 bis 0,96. Würde man solche Studien oft wiederholen, enthielten unter den Modellannahmen etwa 95 % der so berechneten Intervalle den wahren Wert. Hier liegt das gesamte Intervall unter 1, dem Wert für gleiche Raten. Das spricht für eine niedrigere Rate mit der Mischung."
+      ],
+      [
+        "Zwei Änderungen gleichzeitig",
+        "Die Mischung lieferte pro Gramm weniger Natrium und mehr Kalium. Wie viel jede Änderung für sich bewirkte, bleibt offen. Auch Haushalte, in denen jemand eine bekannte schwere Nierenerkrankung hatte, waren ausgeschlossen. Wenn die Nieren Kalium schlechter ausscheiden, kann es sich im Blut anreichern. Die Studie belegt für diese Haushalte keine Sicherheit."
+      ]
+    ],
+    "example": [
+      "Abstand und Verhältnis",
+      "Mischung minus herkömmliches Salz ergibt 29,14 − 33,65 = −4,51 Schlaganfälle je 1 000 Personenjahre. Der einfache Quotient 29,14 ÷ 33,65 ≈ 0,866 liegt nahe beim Modellwert 0,86. Aus diesem folgt eine relative Verringerung um rund 14 %, denn 1 − 0,86 = 0,14."
+    ],
+    "check": [
+      "In einem erfundenen zweiten Versuch sinkt die Rate von 10 auf 8,6 je 1 000 Personenjahre. Ist der Unterschied genauso groß?",
+      "Relativ ja, denn 8,6 ÷ 10 = 0,86. Absolut sind es nur 1,4 weniger Ereignisse je 1 000 Personenjahre. Für die Größenordnung zählt die Ausgangsrate."
+    ],
+    "related": [
+      [
+        "Statistik · Poisson-Regression",
+        "Ein solches Modell vergleicht Ereigniszahlen bei verschiedenen Beobachtungszeiten. Eine zusätzliche Ebene für Dörfer berücksichtigt Gemeinsamkeiten innerhalb eines Dorfs."
+      ]
+    ],
+    "sources": [
+      [
+        "Neal et al. · Salt Substitute and Stroke Study, 2021",
+        "https://pubmed.ncbi.nlm.nih.gov/34459569/"
+      ],
+      [
+        "Studienbericht · Ausschlusskriterien, statistisches Modell und Tabelle 1",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2105675"
+      ],
+      [
+        "American College of Cardiology · Einordnung der Studienpopulation",
+        "https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2021/08/26/01/19/SSaSS"
+      ]
+    ]
+  }
+]

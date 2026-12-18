@@ -1,0 +1,418 @@
+[
+  {
+    "id": "mineral",
+    "short": "Mineralstoffe",
+    "title": "Was bedeutet „Eisen“ in einer Portion Linsen?",
+    "lead": "Ein Mineralstoff ist in der Ernährung ein chemisches Element, das wir über Essen oder Getränke aufnehmen und das im Körper eine Aufgabe erfüllt. Linsen liefern zum Beispiel Eisen, Mineralwasser kann Calcium liefern.",
+    "body": "Ein Nagel aus Eisen und eine Linse haben etwas gemeinsam. Beide enthalten dieselbe Sorte winziger Bausteine, die Eisenatome. Eine Atomsorte nennt man ein Element. Wie sich ein Stoff verhält, hängt auch davon ab, welche Nachbarn seine Atome haben und wie sie mit ihnen verbunden sind.",
+    "steps": [
+      [
+        "Vom Metall zum Nährstoff",
+        "Im Metall sitzen viele Eisenatome dicht nebeneinander. In der Linse ist Eisen an andere Stoffe gebunden. Bei der Verdauung kann sich ein Teil daraus lösen. Gelangt dieses Eisen in den Körper, kann es dort wieder neue Bindungen eingehen. Bei jedem Wechsel bleibt das Element Eisen erhalten."
+      ],
+      [
+        "Wofür der Körper Eisen einsetzt",
+        "Rote Blutkörperchen enthalten ein Eiweiß namens Hämoglobin. An das Eisen im Hämoglobin kann Sauerstoff aus der Lunge vorübergehend binden. So gelangt er etwa zu einem Muskel. Fehlt bei der Herstellung des Hämoglobins Eisen, entstehen weniger funktionsfähige Bindungsstellen für Sauerstoff."
+      ],
+      [
+        "Warum das keine Kalorien liefert",
+        "Die winzigen lebenden Einheiten im Muskel, die Muskelzellen, können mit Sauerstoff Zucker abbauen und dabei Energie für die Bewegung gewinnen. Das Eisen im Hämoglobin kann anschließend erneut Sauerstoff transportieren. Es dient dabei als Helfer. Mineralstoffe liefern selbst keine Nahrungsenergie."
+      ],
+      [
+        "Was ein Vitamin davon unterscheidet",
+        "Sind Atome verschiedener Elemente miteinander verbunden, entsteht eine chemische Verbindung. Bei Vitamin C kommt es auf eine bestimmte Anordnung von Kohlenstoff, Wasserstoff und Sauerstoff an. Es gehört wie alle Vitamine zu den organischen Verbindungen, Stoffen mit einem Gerüst aus Kohlenstoff. Zerfällt dieses Gerüst, kann die Vitaminwirkung verloren gehen, obwohl alle Atome noch da sind. Bei einem Mineralstoff zählt man das Element über verschiedene Verbindungen hinweg."
+      ]
+    ],
+    "example": [
+      "Ein Glas Wasser und ein Knochen",
+      "Im Glas ist Calcium im Wasser verteilt. Einen Teil kann der Darm aufnehmen. Im Knochen kann es zusammen mit anderen Bausteinen feste Kristalle bilden, die den Knochen belastbar machen. Dieselbe Atomsorte kommt also gelöst und als Teil eines Feststoffs vor."
+    ],
+    "check": [
+      "Beim Kochen von Linsen geht Eisen ins Wasser über. Wie verändert sich die Eisenmenge, wenn du das Kochwasser für die Suppe verwendest oder weggießt? Nimm an, dass sonst kein Eisen hinzukommt oder verloren geht.",
+      "In der Suppe bleibt die gesamte Menge erhalten. Gießt du das Wasser weg, fehlt der darin enthaltene Teil. Wie viel Eisen der Darm aus jeder Mahlzeit aufnehmen könnte, verrät diese Rechnung noch nicht."
+    ],
+    "related": [
+      [
+        "Chemie · Erhaltung der Elemente",
+        "Bei chemischen Reaktionen ändern sich die Bindungen. Zählst du die Atome jeder Sorte vor und nach der Reaktion, kannst du prüfen, ob du alle beteiligten Stoffe erfasst hast."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Vitamine und Mineralstoffe als Nährstoffe",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-7-nutrition-and-diet"
+      ],
+      [
+        "NIH · Eisen in Linsen und im roten Blutfarbstoff",
+        "https://ods.od.nih.gov/factsheets/iron-HealthProfessional/"
+      ],
+      [
+        "DGE · Calcium in Mineralwasser und Knochen",
+        "https://www.dge.de/gesunde-ernaehrung/faq/calcium/"
+      ]
+    ]
+  },
+  {
+    "id": "elements",
+    "short": "Menge und Funktion",
+    "title": "Wie kann ein Spurenelement lebenswichtig sein?",
+    "lead": "Calcium gehört zu den Mengenelementen, Eisen zu den Spurenelementen. Beide sind Mineralstoffe. Wir brauchen wesentlich mehr Calcium als Eisen. Das Wort „Spur“ bezeichnet eine sehr kleine Menge.",
+    "body": "Vergleiche die Aufgaben. Für einen großen Teil der festen Substanz eines Knochens müssen sich viele Calciumteilchen zusammenlagern. Im Hämoglobin reicht an jeder Bindungsstelle für Sauerstoff ein einziges Eisenteilchen. Fehlt es, kann diese Stelle ihre Aufgabe nicht erfüllen.",
+    "steps": [
+      [
+        "Worauf sich „Spur“ bezieht",
+        "Man kann vergleichen, wie viel von einem Element im Körper vorkommt oder wie viel davon täglich benötigt wird. Das eine ist ein Vorrat, das andere eine Menge pro Zeit. Welche Grenze man zwischen den Gruppen zieht, hängt vom gewählten Maßstab ab. Ein eisenreiches Lebensmittel liefert viel Eisen im Vergleich zu anderen Lebensmitteln. Eisen bleibt trotzdem ein Spurenelement."
+      ],
+      [
+        "Wie sich eine notwendige Funktion erkennen lässt",
+        "Einen Nährstoff nennt man essenziell, wenn der Körper ihn für eine normale Funktion braucht und auf Zufuhr von außen angewiesen ist. Eine Spur im Gewebe belegt zunächst nur, dass der Stoff dort vorkommt. Stärker ist der Nachweis, dass genau dieser Stoff an einem unverzichtbaren Schritt beteiligt ist. Dazu passt, wenn die Funktion bei Mangel nachlässt und nach Ersatz wiederkehrt."
+      ],
+      [
+        "Warum Listen voneinander abweichen",
+        "Fluorid kann die Zähne vor Karies schützen. Die Zähne können sich auch ohne Fluorid entwickeln. Hier lässt sich also ein Nutzen zeigen, ohne dass für diese Entwicklung eine unentbehrliche Funktion belegt wäre. Bei Chrom ist umstritten, ob der Mensch es zwingend braucht. Darum lohnt es sich, bei einer Liste zu fragen, welches Kriterium für die Aufnahme gilt."
+      ]
+    ],
+    "example": [
+      "Ein kleiner täglicher Ersatz",
+      "Ein erfundener Vorrat enthält 1 000 Einheiten. Täglich wechseln 20 davon zwischen zwei Geweben, zwei verlassen den Körper. Für einen gleich großen Vorrat müssen von außen täglich zwei Einheiten hinzukommen. Die 20 befinden sich noch im Körper."
+    ],
+    "check": [
+      "In einem zweiten Modell verdoppelt sich nur der Austausch zwischen den Geweben. Muss sich auch der tägliche Ersatz verdoppeln?",
+      "Nein. Solange weiterhin zwei Einheiten den Körper verlassen, genügen zwei als Ersatz. Ein häufiger Einsatz im Körper kann mit einem kleinen Bedarf von außen zusammengehen."
+    ],
+    "related": [
+      [
+        "Physik · Systemgrenzen",
+        "Die Bilanz eines Gewebes zählt andere Zu- und Abflüsse als die Bilanz des ganzen Körpers. Zeichne die Grenze, bevor du die Mengen addierst."
+      ]
+    ],
+    "sources": [
+      [
+        "MedlinePlus · Mengen- und Spurenelemente",
+        "https://medlineplus.gov/minerals.html"
+      ],
+      [
+        "EFSA · Fluorid, Zahnentwicklung und Kariesschutz",
+        "https://www.efsa.europa.eu/en/press/news/130808"
+      ],
+      [
+        "NIH · Wie die Rolle von Chrom bewertet wird",
+        "https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "charge",
+    "short": "Atome und Ionen",
+    "title": "Warum steht auf der Wasserflasche Ca²⁺ statt Ca?",
+    "lead": "Ca ist das chemische Zeichen für Calcium. Die kleine Angabe 2+ rechts oben bezeichnet die elektrische Ladung eines einzelnen Teilchens. Wie entsteht diese Ladung?",
+    "body": "Ein Atom hat einen winzigen Kern und eine Hülle. Im Kern sitzen positiv geladene Protonen und meist auch ungeladene Neutronen. Die Hülle enthält negativ geladene Elektronen. Ein Proton und ein Elektron tragen gleich große, entgegengesetzte Ladungen.",
+    "steps": [
+      [
+        "Was die Atomsorte festlegt",
+        "Die Anzahl der Protonen heißt Ordnungszahl. Nach ihr sind die Elemente im Periodensystem geordnet. Ein Calciumkern hat immer 20 Protonen. Ein neutrales Calciumatom hat dazu 20 Elektronen. In Einheiten der Ladung eines Protons ergibt das 20 − 20 = 0."
+      ],
+      [
+        "Wie ein Ion entsteht",
+        "Gibt ein Atom Elektronen ab oder nimmt es welche auf, trägt es danach eine elektrische Ladung. Ein solches Teilchen heißt Ion. Für Ca²⁺ zählen wir 20 Protonen und 18 Elektronen. Die Differenz ist +2. Ein positiv geladenes Ion heißt Kation. Ein negativ geladenes Ion heißt Anion."
+      ],
+      [
+        "Zwei Ionen aus dem Kochsalz",
+        "Ein Natriumion Na⁺ enthält 11 Protonen und 10 Elektronen. Die hochgestellte Eins lässt man weg. Beim Chloridion Cl⁻, der negativ geladenen Form des Elements Chlor, gibt es 17 Protonen und 18 Elektronen. Die Ladungen +1 und −1 gleichen sich aus. Die beiden Kerne bleiben verschieden."
+      ],
+      [
+        "Wann sich die Ladung wieder ändert",
+        "Eisen hat das Zeichen Fe und die Ordnungszahl 26. Ein zweifach positiv geladenes Eisenion Fe²⁺ hat 24 Elektronen. Gibt es eines an einen anderen Stoff ab, bleiben 23. Das Ion heißt jetzt Fe³⁺. Diese Elektronenabgabe nennt man Oxidation. Die Aufnahme eines Elektrons heißt Reduktion."
+      ]
+    ],
+    "example": [
+      "Zwei Teilchen mit je 18 Elektronen",
+      "Ca²⁺ und Cl⁻ haben gleich viele Elektronen. Beim Calcium überwiegen die positiven Ladungen im Kern um zwei. Beim Chlorid überwiegt eine negative Ladung der Hülle. Die Elektronenzahl allein bestimmt also weder das Element noch die Ladung."
+    ],
+    "check": [
+      "Ein Ion hat 24 Elektronen und die Ladung +2. Wie viele Protonen besitzt es? Kann es sich um Calcium handeln?",
+      "Für die positive Ladung müssen zwei Protonen mehr als Elektronen vorhanden sein. Das ergibt 24 + 2 = 26 Protonen. Es ist also Fe²⁺. Calcium hätte nur 20 Protonen."
+    ],
+    "related": [
+      [
+        "Physik · Elektrische Ladung",
+        "Die Elementarladung ist die positive Ladung eines Protons. Mit ihrem Vorzeichen kannst du Ladungen addieren und nachverfolgen, wohin ein übertragenes Elektron gelangt."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Aufbau und Schreibweise von Atomen und Ionen",
+        "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism"
+      ],
+      [
+        "CIAAW · Ordnungszahlen und gerundete Standardatomgewichte",
+        "https://ciaaw.org/abridged-atomic-weights.htm"
+      ],
+      [
+        "OpenStax · Ladungsausgleich und Formeln von Salzen",
+        "https://openstax.org/books/chemistry-2e/pages/2-6-molecular-and-ionic-compounds"
+      ]
+    ]
+  },
+  {
+    "id": "salts",
+    "short": "Salze in Wasser",
+    "title": "Warum braucht Calcium doppelt so viele Chloridionen wie Natrium?",
+    "lead": "Kochsalz heißt chemisch Natriumchlorid und hat die Formel NaCl. Bei Calciumchlorid steht eine kleine Zwei unten rechts, CaCl₂. Sie zählt die Chloridionen, die auf ein Calciumion kommen.",
+    "body": "Ein Salz besteht aus positiven und negativen Ionen. Entgegengesetzte Ladungen ziehen sich an. Im festen Salz wiederholt sich eine regelmäßige räumliche Anordnung der Ionen, das Kristallgitter. Ein ganzer Salzkristall ist elektrisch neutral.",
+    "steps": [
+      [
+        "Vom Gitter zur Formel",
+        "Im Kochsalz gleichen sich die Ladungen von Na⁺ und Cl⁻ im Verhältnis 1 zu 1 aus. Im Kristall ist jedes Ion von mehreren Nachbarn umgeben. Die Formel NaCl beschreibt das kleinste ganzzahlige Verhältnis der Ionensorten im Gitter. Diese rechnerische Einheit heißt Formeleinheit."
+      ],
+      [
+        "Was die tiefgestellte Zahl zählt",
+        "Bei Calciumchlorid ergäbe ein Ca²⁺ zusammen mit einem Cl⁻ noch eine Ladung von +1. Erst ein zweites Cl⁻ gleicht sie aus. Die Rechnung lautet +2 − 1 − 1 = 0. Die hochgestellte 2 in Ca²⁺ zählt Ladungen an einem Ion. Die tiefgestellte 2 in CaCl₂ zählt zwei Chloridionen."
+      ],
+      [
+        "Wie Wasser die Ionen umgibt",
+        "Ein Sauerstoffatom und zwei Wasserstoffatome bilden zusammen ein Wasserteilchen, ein Molekül. Die Elektronen sind ungleich verteilt. Die Sauerstoffseite ist etwas negativ, die Wasserstoffseite etwas positiv. An einem löslichen Salzkristall ziehen die Ionen jeweils die entgegengesetzt geladene Seite an. Wassermoleküle können abgelöste Ionen umhüllen und so in der Flüssigkeit stabilisieren. Das heißt Hydratation."
+      ],
+      [
+        "Wie die Lösung Strom leitet",
+        "Die gelösten Ionen können sich durch das Wasser bewegen. Legt man eine elektrische Spannung an, wandern Kationen und Anionen in entgegengesetzte Richtungen. Beide transportieren Ladung. Stoffe, die in Lösung solche beweglichen Ionen liefern, heißen Elektrolyte."
+      ]
+    ],
+    "example": [
+      "Vier Formeleinheiten Calciumchlorid",
+      "Wenn sich vier Formeleinheiten vollständig in einzelne Ionen trennen, zählst du 4 Ca²⁺ und 8 Cl⁻. Das sind 12 Ionen. Die vier Calciumionen tragen zusammen acht positive Ladungen. Dazu kommen acht negative Ladungen der Chloridionen."
+    ],
+    "check": [
+      "Du löst zusätzlich vier Formeleinheiten NaCl. Wie viele Ionen jeder Sorte sind jetzt in der Modelllösung? Prüfe die Gesamtladung.",
+      "Zu den vier Ca²⁺ kommen vier Na⁺. Die Anzahl der Cl⁻ steigt von acht auf zwölf. Insgesamt sind es 20 Ionen. Die Ladungen ergeben 4 × 2 + 4 × 1 − 12 × 1 = 0."
+    ],
+    "related": [
+      [
+        "Kristallographie · Ionengitter",
+        "An einem räumlichen Gitter kannst du die nächsten Nachbarn eines Ions zählen. Ihre Zahl kann deutlich vom Zahlenverhältnis der Ionen in der Formel abweichen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Ladungsausgleich und Formeln von Salzen",
+        "https://openstax.org/books/chemistry-2e/pages/2-6-molecular-and-ionic-compounds"
+      ],
+      [
+        "OpenStax · Was beim Lösen eines Salzes in Wasser geschieht",
+        "https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes"
+      ]
+    ]
+  },
+  {
+    "id": "mole",
+    "short": "Vom Gramm zum Mol",
+    "title": "Enthalten 200 mg Calcium und 200 mg Magnesium gleich viele Teilchen?",
+    "lead": "Die beiden Portionen wiegen gleich viel. Ein Magnesiumteilchen ist aber leichter als ein Calciumteilchen. Deshalb müssen in der Magnesiumportion mehr Teilchen stecken. Wie lässt sich ihre Zahl aus der Masse bestimmen?",
+    "body": "Die Masse m gibt man etwa in Gramm (g) an. Ein Milligramm (mg) ist ein Tausendstel Gramm. Ein Mikrogramm (µg) ist wiederum ein Tausendstel Milligramm. Für die Anzahl der Teilchen brauchen wir eine zweite Größe, die Stoffmenge n.",
+    "steps": [
+      [
+        "Was ein Mol zählt",
+        "Ein Dutzend steht für zwölf Stück. Ein Mol (mol) steht für rund 6,022 × 10²³ Stück. Dabei bedeutet 10²³ eine Eins mit 23 Nullen. Die Zahl ist so groß, weil einzelne Atome so leicht sind. Gib immer an, was du zählst. Ein Mol Calciumchlorid enthält ein Mol Calciumionen und zwei Mol Chloridionen."
+      ],
+      [
+        "Wie die Einheiten zusammenpassen",
+        "Ein Millimol (mmol) ist ein Tausendstel Mol. Ein Mikromol (µmol) ist ein Tausendstel Millimol. Ein Millimol Calcium und ein Millimol Magnesium enthalten also gleich viele Teilchen, jeweils rund 6,022 × 10²⁰."
+      ],
+      [
+        "Was ein Mol wiegt",
+        "Die Masse pro Mol heißt molare Masse M. Gerundet sind es für Calcium 40 g/mol und für Magnesium (Mg) 24,3 g/mol. Verkleinerst du Masse und Stoffmenge beide um den Faktor 1 000, bleiben die Zahlenwerte gleich. 1 mmol Calcium wiegt also etwa 40 mg. Achte auf die Schreibweise. Mg steht für Magnesium, mg für Milligramm."
+      ],
+      [
+        "Die Rechnung umkehren",
+        "Wiegt jedes Millimol Calcium 40 mg, wiegen n Millimol entsprechend n mal so viel. Allgemein gilt m = n × M. Teilst du beide Seiten durch M, erhältst du n = m ÷ M. Die Einheit mg geteilt durch mg/mmol ergibt mmol."
+      ]
+    ],
+    "example": [
+      "Zwei gleich schwere Portionen",
+      "Für Calcium erhältst du 200 mg ÷ (40 mg/mmol) = 5 mmol. Für Magnesium ergibt dieselbe Rechnung 200 mg ÷ (24,3 mg/mmol) ≈ 8,23 mmol. Das Zeichen ≈ heißt „ungefähr gleich“. Das Verhältnis der Teilchenzahlen beträgt 8,23 ÷ 5 ≈ 1,65. Die Magnesiumportion enthält also etwa 65 % mehr Teilchen."
+    ],
+    "check": [
+      "Wie viel Magnesium enthält genauso viele Teilchen wie 200 mg Calcium?",
+      "Du brauchst ebenfalls 5 mmol. Multipliziere 5 mmol × 24,3 mg/mmol = 121,5 mg Magnesium. Die kleinere Masse passt zur geringeren Masse eines einzelnen Magnesiumteilchens."
+    ],
+    "related": [
+      [
+        "Mathematik · Zehnerpotenzen",
+        "Der Schritt von Mol zu Millimol teilt die Teilchenzahl durch 10³. Deshalb sinkt in der wissenschaftlichen Schreibweise der Exponent von 23 auf 20."
+      ]
+    ],
+    "sources": [
+      [
+        "BIPM · Definition der Einheit Mol",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ],
+      [
+        "OpenStax · Molare Masse und Stoffmenge",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ],
+      [
+        "CIAAW · Ordnungszahlen und gerundete Standardatomgewichte",
+        "https://ciaaw.org/abridged-atomic-weights.htm"
+      ]
+    ]
+  },
+  {
+    "id": "fraction",
+    "short": "Massenanteile",
+    "title": "Wie viel Calcium steckt in 500 mg Calciumcarbonat?",
+    "lead": "Ein Pflanzendrink kann mit Calciumcarbonat angereichert sein. Steht in einer Rezeptur, dass einer Portion 500 mg Calciumcarbonat zugesetzt werden, zählt diese Masse auch die anderen Atome des Salzes mit.",
+    "body": "Für die Rechnung nehmen wir reines, wasserfreies Calciumcarbonat. Seine Formel ist CaCO₃. Darin steht Ca für Calcium, C für Kohlenstoff und O für Sauerstoff. Die Drei bezieht sich allein auf O.",
+    "steps": [
+      [
+        "Die Bestandteile zählen",
+        "Eine Formeleinheit enthält ein Calciumion Ca²⁺ und ein Carbonat-Ion CO₃²⁻. Das Carbonat-Ion besteht aus einem Kohlenstoffatom und drei Sauerstoffatomen, die miteinander verbunden sind. Die zweifach negative Ladung gehört zur gesamten Gruppe. Eine solche Gruppe kann also ebenso ein Ion sein wie ein einzelnes geladenes Atom."
+      ],
+      [
+        "Von der Anzahl zur Masse",
+        "Pro Millimol CaCO₃ gibt es 1 mmol Calcium, 1 mmol Kohlenstoff und 3 mmol Sauerstoffatome. Ein Millimol der jeweiligen Atome wiegt gerundet 40 mg, 12 mg und 16 mg. Zusammen ergeben sich 40 mg + 12 mg + 3 × 16 mg = 100 mg. Dazu trägt Calcium 40 mg bei."
+      ],
+      [
+        "Den Anteil auf die Portion übertragen",
+        "Teile die Masse des Calciums durch die Gesamtmasse des Salzes. Dieser Massenanteil beträgt 40 mg ÷ 100 mg = 0,40 oder 40 %. In der Modellportion stecken demnach 500 mg × 0,40 = 200 mg Calcium. Zur Probe kannst du die übrigen 300 mg den Bestandteilen des Carbonats zuordnen."
+      ],
+      [
+        "Was die Zutatenliste offenlässt",
+        "Die Zutatenliste nennt die Verbindung. Steht in der Nährwerttabelle bereits „Calcium“, gibt diese Zeile die Masse des Elements aus allen Quellen an. Der Massenanteil des Salzes ist dann schon berücksichtigt. Wie viel davon in den Körper gelangt, hängt außerdem von der Verdauung und der Aufnahme im Darm ab."
+      ]
+    ],
+    "example": [
+      "Natrium im Kochsalz",
+      "Ein Millimol NaCl enthält rund 23 mg Natrium und 35,5 mg Chlor. Der Natriumanteil beträgt 23 ÷ 58,5 ≈ 0,393. In 1 g reinem Kochsalz stecken somit etwa 393 mg Natrium. Der Wert folgt hier aus den Atommassen."
+    ],
+    "check": [
+      "Eine Portion enthält laut Nährwerttabelle 120 mg Calcium. Alles stammt aus Calciumcarbonat. Wie viel von diesem Salz war dazu nötig?",
+      "Die 120 mg sind bereits der Calciumanteil. Für die gesuchte Salzmasse rechnest du 120 mg ÷ 0,40 = 300 mg. Die Gegenprobe ergibt 300 mg × 0,40 = 120 mg."
+    ],
+    "related": [
+      [
+        "Mathematik · Grundwert und Prozentwert",
+        "Bei einem Anteil von 40 % führt die Multiplikation mit 0,40 vom Ganzen zum Teil. Die Division durch 0,40 führt vom Teil zurück zum Ganzen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Massenanteile in Verbindungen",
+        "https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas"
+      ],
+      [
+        "CIAAW · Ordnungszahlen und gerundete Standardatomgewichte",
+        "https://ciaaw.org/abridged-atomic-weights.htm"
+      ],
+      [
+        "NIH · Calciumanteil in Calciumcarbonat",
+        "https://ods.od.nih.gov/factsheets/calcium-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "concentration",
+    "short": "Menge und Volumen",
+    "title": "Was ändert sich, wenn du ein Mineralwasser verdünnst?",
+    "lead": "In einer Flasche sind 2 mmol Calcium gelöst. Du füllst sie mit reinem Wasser auf. Die Zahl der Calciumteilchen bleibt gleich. In einem gleich großen Schluck findest du nach dem Mischen aber weniger davon.",
+    "body": "Eine Konzentration setzt die Menge eines Stoffes zum Volumen der Lösung ins Verhältnis. Auf Flaschen findest du oft die Masse pro Liter, etwa in mg/L. Für den Vergleich von Teilchenzahlen nutzen wir die Stoffmenge pro Liter, etwa in mmol/L.",
+    "steps": [
+      [
+        "Vom Flascheninhalt zum Liter",
+        "Das Volumen V gibt hier an, wie viele Liter (L) Flüssigkeit vorliegen. Die Stoffmengenkonzentration c erhältst du, indem du die Stoffmenge n durch V teilst. Für 2 mmol in 0,5 L ergibt sich c = n ÷ V = 4 mmol/L. Das entspricht bei 40 mg pro Millimol Calcium rund 160 mg/L."
+      ],
+      [
+        "Wasser hinzufügen",
+        "Wir nehmen an, dass alles gelöst bleibt. Nach dem Auffüllen auf insgesamt 1 L sind es 2 mmol ÷ 1 L = 2 mmol/L. Die Konzentration hat sich halbiert. Zurück zur Gesamtmenge kommst du mit n = c × V. In beiden Fällen ergibt das 2 mmol."
+      ],
+      [
+        "Wie viel Ladung die Ionen tragen",
+        "Zähle jetzt die Ladungen. Ein Millimol einfach geladener Ionen trägt ein Milliäquivalent (mEq) an Ladung. Für ein Ion mit zwei Ladungen verdoppelt sich der Betrag. Liegen alle 2 mmol Calcium als freie Ca²⁺ vor, tragen sie 4 mEq positive Ladung. In 0,5 L sind das 4 mEq ÷ 0,5 L = 8 mEq/L. In einer reinen Calciumchloridlösung gleichen 4 mmol Cl⁻ diese Ladung aus."
+      ],
+      [
+        "Gesamtes und freies Calcium",
+        "In einer anderen Flüssigkeit kann ein Teil des Calciums etwa an Eiweiße gebunden sein. Die Gesamtkonzentration zählt auch diesen Anteil mit. Für eine Reaktion, die ein freies Calciumion benötigt, ist entscheidend, wie viele freie Ionen jeweils pro Liter vorliegen."
+      ]
+    ],
+    "example": [
+      "Zwei gleich große Schlucke",
+      "50 Milliliter (mL) sind 0,05 L. Vor dem Verdünnen enthält dieser Schluck 4 mmol/L × 0,05 L = 0,20 mmol Calcium. Nachher sind es 2 mmol/L × 0,05 L = 0,10 mmol."
+    ],
+    "check": [
+      "Aus der aufgefüllten Flasche gießt du 0,25 L ab. Wie viel Calcium bleibt zurück und wie hoch ist seine Konzentration?",
+      "In 0,75 L bleiben 2 mmol/L × 0,75 L = 1,5 mmol. Die Konzentration bleibt bei 2 mmol/L. Du hast Wasser und Calcium im selben Verhältnis entfernt."
+    ],
+    "related": [
+      [
+        "Analytische Chemie · Probenahme",
+        "Damit ein Schluck die Zusammensetzung der ganzen Flasche wiedergibt, müssen die gelösten Stoffe gleichmäßig verteilt sein. Bodensatz würde diese Annahme infrage stellen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Konzentration und Verdünnung",
+        "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+      ],
+      [
+        "Soult · Ladungsäquivalente in Lösungen",
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Allied_Health_%28Soult%29/08%3A_Properties_of_Solutions/8.01%3A_Concentrations_of_Solutions"
+      ],
+      [
+        "MedlinePlus · Freies und gebundenes Calcium",
+        "https://medlineplus.gov/lab-tests/calcium-blood-test/"
+      ]
+    ]
+  },
+  {
+    "id": "binding",
+    "short": "Bindung an Proteine",
+    "title": "Wie viele Bindungsstellen besetzen die freien Ionen?",
+    "lead": "Ein Metallion kann im Wasser von Wassermolekülen umgeben sein oder an ein Eiweiß binden. Wie viele Ionen jeweils gebunden sind, hängt von den Eigenschaften des Eiweißes und der Konzentration der freien Ionen ab.",
+    "body": "Eiweiße heißen auch Proteine. An manchen Stellen bringt die gefaltete Form eines Proteins mehrere Sauerstoff- oder Stickstoffatome nahe zusammen. Sie können ein Metallion festhalten und dabei Wassermoleküle aus seiner Hülle verdrängen. Eine solche Stelle heißt Bindungsstelle.",
+    "steps": [
+      [
+        "Was an die Stelle passt",
+        "Ein Teilchen, das an ein Protein bindet, nennt man in diesem Zusammenhang Ligand. Hier ist es das Metallion. Seine Größe und Ladung beeinflussen, wie gut es an die Stelle passt. Manche Proteine sind Enzyme, sie beschleunigen chemische Reaktionen. Einige benötigen dafür ein gebundenes Metallion, etwa Zink aus Vollkorngetreide."
+      ],
+      [
+        "Wann sich die Belegung einpendelt",
+        "Wir betrachten zwölf gleiche, unabhängige Stellen für je ein Ion. Die Lösung ist so groß, dass die Bindung der wenigen Ionen die freie Ionenkonzentration c praktisch unverändert lässt. Je mehr freie Ionen und freie Stellen es gibt, desto häufiger kommt es zur Bindung. Je mehr Stellen besetzt sind, desto häufiger lösen sich Ionen. Im Gleichgewicht finden im Mittel gleich viele Bindungen wie Ablösungen pro Sekunde statt."
+      ],
+      [
+        "Wie sich die Kurve ergibt",
+        "Die Rate zählt Vorgänge pro Sekunde. Im Modell ist die Bindungsrate proportional zum Produkt aus c und der Zahl freier Stellen, die Ablöserate zur Zahl besetzter Stellen. Verdoppelst du allein c, verdoppelt sich also zunächst die Bindungsrate. Im Gleichgewicht ist für c über null daher c × freie Stellen ÷ besetzte Stellen eine Konstante. Sie heißt Dissoziationskonstante Kd. Damit stehen besetzte zu freien Stellen im Verhältnis c zu Kd. Für den Anteil der besetzten Stellen an allen Stellen gilt folglich f = c ÷ (Kd + c)."
+      ],
+      [
+        "Was die Hälfte verrät",
+        "Ohne freie Ionen (c = 0) bleibt im Gleichgewicht keine Stelle besetzt. Bei c = Kd sind beide Teile des Verhältnisses gleich groß. Also ist f = 1/2. Je kleiner Kd, desto weniger freie Ionen pro Liter reichen für dieselbe Belegung aus. Eine höhere Belegung sagt für sich allein noch nichts darüber, wie viele Reaktionen ein Enzym pro Sekunde ausführt."
+      ]
+    ],
+    "example": [
+      "Zwölf Stellen im Modell",
+      "Wir wählen Kd = 2 µmol/L, also zwei Mikromol pro Liter. Bei c = 2 µmol/L sind im Mittel sechs Stellen besetzt. Bei 6 µmol/L ergibt sich f = 6 ÷ (2 + 6) = 0,75. Das sind im Mittel neun von zwölf. Die Belegung kann von Augenblick zu Augenblick schwanken."
+    ],
+    "check": [
+      "Eine Probe enthält insgesamt 6 µmol/L des Metalls, davon 4 µmol/L gebunden. Wie viele der zwölf Modellstellen wären bei dieser freien Konzentration im Mittel besetzt?",
+      "Für c bleiben 6 − 4 = 2 µmol/L. Das entspricht Kd und damit sechs besetzten Stellen. Wer die Gesamtkonzentration einsetzt, zählt bereits gebundene Ionen noch einmal als frei."
+    ],
+    "related": [
+      [
+        "Mathematik · Verhältnisse und Anteile",
+        "Ein Verhältnis von drei besetzten zu einer freien Stelle entspricht einem Anteil von 3 ÷ (3 + 1). Dieser Wechsel des Nenners erklärt die Summe Kd + c in der Formel."
+      ]
+    ],
+    "sources": [
+      [
+        "Biology LibreTexts · Bindungsgleichgewicht und Herleitung der Bindungskurve",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Supplemental_Modules_%28Biochemistry%29/6._Lab_Notes_Part_2/6.3%253A_Ligand_binding"
+      ],
+      [
+        "Biologische Auswahl und Bindung von Metallionen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788643/"
+      ],
+      [
+        "Gesundheitsportal Österreich · Zink in Vollkorn und Enzymen",
+        "https://www.gesundheit.gv.at/leben/ernaehrung/vitamine-mineralstoffe/spurenelemente/zink.html"
+      ]
+    ]
+  }
+]

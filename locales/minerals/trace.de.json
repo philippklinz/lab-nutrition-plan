@@ -1,0 +1,406 @@
+[
+  {
+    "id": "zinc",
+    "short": "Zink · Zn",
+    "title": "Wie hilft Zink dabei, Kohlendioxid abzutransportieren?",
+    "lead": "Linsen und Kürbiskerne enthalten Zink. Ein Teil des aufgenommenen Zinks arbeitet in den roten Blutkörperchen. Dort hilft es, Kohlendioxid aus dem Gewebe in eine gut transportierbare Form zu bringen.",
+    "body": "Beim Abbau von Nährstoffen entsteht Kohlendioxid (CO₂). Es gelangt aus den Zellen ins Blut. Der größte Teil reist als Hydrogencarbonat (HCO₃⁻) zur Lunge. Für die rasche Umwandlung braucht das Blut ein Enzym mit einem Zinkion.",
+    "steps": [
+      [
+        "Welches Zink erreicht den Körper?",
+        "Pflanzensamen speichern Phosphor unter anderem als Phytat. Dieses Molekül trägt viele negative Ladungen. Es kann im Darm positiv geladene Zinkionen (Zn²⁺) binden. Entstehen dabei schwer lösliche Verbindungen, steht weniger Zink für die Aufnahme in die Darmzellen zur Verfügung. Selbst zwei Mahlzeiten mit gleich viel Zink können dem Körper deshalb unterschiedliche Mengen liefern."
+      ],
+      [
+        "Wie Zink das Wasser verändert",
+        "Im Enzym Carboanhydrase II halten drei Bausteine des Proteins ein Zn²⁺ an der Stelle fest, an der die Reaktion abläuft. Dort bindet auch ein Wassermolekül. Die positive Ladung des Zinks zieht an den Elektronen des Sauerstoffatoms und schwächt so die Bindung zu einem der Wasserstoffatome. Dadurch kann das Wasser leichter einen Wasserstoffkern (H⁺) abgeben. Am Zink bleibt ein Hydroxidion (OH⁻) zurück."
+      ],
+      [
+        "Vom Gewebe zur Lunge",
+        "Das gebundene OH⁻ verbindet sich mit CO₂ zu HCO₃⁻. Ein neues Wassermolekül nimmt dessen Platz ein. Insgesamt gilt CO₂ + H₂O ⇌ HCO₃⁻ + H⁺. Der Doppelpfeil bedeutet, dass die Reaktion in beide Richtungen laufen kann. Im Gewebe kommt ständig CO₂ nach. In der Lunge entweicht CO₂ in die Atemluft. Dort läuft die Reaktion überwiegend rückwärts. Das Zink bleibt in beiden Fällen am Enzym."
+      ]
+    ],
+    "example": [
+      "Sechs Ionen für acht Enzyme",
+      "Im Modell stehen acht leere Enzyme und sechs Zn²⁺ bereit. Jedes Enzym braucht genau ein Zinkion. Wenn alle Ionen binden, können sechs Enzyme arbeiten. Nach je zehn Umsetzungen sind 6 × 10 = 60 CO₂-Moleküle umgesetzt. Die sechs Zinkionen können weiterarbeiten."
+    ],
+    "check": [
+      "Wie viele Umsetzungen sind bei acht vollständig besetzten Enzymen nach je zehn Durchläufen möglich? Kannst du daraus die Dauer berechnen?",
+      "Es sind 8 × 10 = 80 Umsetzungen. Für die Dauer fehlt die Zahl der Umsetzungen pro Enzym und Zeiteinheit. Sie hängt unter anderem vom CO₂-Angebot ab."
+    ],
+    "related": [
+      [
+        "Chemie · Säurestärke und Metallionen",
+        "Über den pKₐ-Wert kannst du vergleichen, wie leicht freies und an Zn²⁺ gebundenes Wasser ein H⁺ abgeben."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Zink in Lebensmitteln und Bindung an Phytat",
+        "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+      ],
+      [
+        "Carboanhydrase II · Wassermoleküle und Protonenübertragung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2774804/"
+      ],
+      [
+        "Physiologie · Transport von CO₂ im Blut",
+        "https://www.ncbi.nlm.nih.gov/books/NBK532988/"
+      ]
+    ]
+  },
+  {
+    "id": "copper",
+    "short": "Kupfer · Cu",
+    "title": "Warum braucht der Körper Kupfer, um Eisen zu nutzen?",
+    "lead": "Cashewkerne liefern Kupfer. Während Zink in der Carboanhydrase als Zn²⁺ gebunden bleibt, kann ein Kupferion im Enzym ein Elektron aufnehmen und wieder abgeben. Damit hilft es beim Wechsel zwischen zwei Formen von Eisen.",
+    "body": "Erinnere dich an die Zellen, die alte rote Blutkörperchen abbauen. Sie geben das zurückgewonnene Eisen über den Transporter Ferroportin als Fe²⁺ ab. Der Transport im Blut erfordert aber Fe³⁺, denn diese Form bindet an Transferrin.",
+    "steps": [
+      [
+        "Wohin geht das Elektron?",
+        "Ein Eiweiß namens Coeruloplasmin (auch Ceruloplasmin) enthält mehrere Kupferionen. Es kann die Abgabe eines Elektrons durch Eisen beschleunigen. Schreiben wir das Elektron als e⁻, erhalten wir Fe²⁺ → Fe³⁺ + e⁻. Die Abgabe heißt Oxidation. Ein Kupferion nimmt das Elektron auf. Diese Aufnahme heißt Reduktion und lässt sich als Cu²⁺ + e⁻ → Cu⁺ schreiben."
+      ],
+      [
+        "Warum die Übertragung weitergeht",
+        "Das Enzym leitet die Elektronen über seine Kupferionen weiter. Am Ende nimmt ein Sauerstoffmolekül vier Elektronen auf. Zusammen mit vier H⁺ entsteht Wasser. Die Bilanz lautet O₂ + 4 e⁻ + 4 H⁺ → 2 H₂O. Durch die Weitergabe wird wieder Cu²⁺ verfügbar. Fehlt dem Enzym das nötige Kupfer, kann dieser Weg der Eisenbereitstellung stocken, obwohl noch Eisen im Körper vorhanden ist."
+      ],
+      [
+        "Wie Zink die Kupferaufnahme beeinflusst",
+        "Eine sehr hohe Zinkzufuhr, etwa aus hoch dosierten Präparaten, kann Darmzellen zur Bildung von mehr Metallothionein anregen. Dieses Eiweiß bindet Kupfer besonders fest. Beim natürlichen Austausch der Darmzellen geht das darin festgehaltene Kupfer mit den Zellen in den Darminhalt über. So kann weniger Kupfer ins Blut gelangen."
+      ]
+    ],
+    "example": [
+      "Eine vollständige Elektronenbilanz",
+      "Wenn im Modell alle Elektronen aus Fe²⁺ stammen, liefern vier Eisenionen die vier Elektronen für ein O₂. Zurück bleiben vier Fe³⁺. Die Kupferionen vermitteln den Transfer und treten in der Gesamtbilanz weder als Ausgangsstoff noch als Produkt auf."
+    ],
+    "check": [
+      "Wie viele Fe²⁺ werden bei vollständiger Umsetzung von drei O₂ oxidiert, wenn Eisen die einzige Elektronenquelle ist? Wie viel Wasser entsteht?",
+      "Drei O₂ brauchen 3 × 4 = 12 Elektronen. Zwölf Fe²⁺ liefern je eines. Mit zwölf H⁺ entstehen 3 × 2 = 6 Wassermoleküle."
+    ],
+    "related": [
+      [
+        "Chemie · Redoxgleichungen",
+        "Mit Teilgleichungen kannst du die Ladungen auf jeder Seite prüfen. Beim Zusammenfügen müssen alle abgegebenen Elektronen einen Empfänger haben."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Kupferquellen und Wechselwirkung mit Zink",
+        "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/"
+      ],
+      [
+        "Coeruloplasmin · Aufnahme von Eisen und Übergabe an Transferrin",
+        "https://pubmed.ncbi.nlm.nih.gov/24418516/"
+      ],
+      [
+        "Metallionen in Proteinen · Elektronenübertragung im Coeruloplasmin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8862405/"
+      ]
+    ]
+  },
+  {
+    "id": "iodine",
+    "short": "Jod · I",
+    "title": "Wie wird aus Jod im Essen ein Hormon?",
+    "lead": "Jod aus jodiertem Salz oder Milch kann zu einem festen Bestandteil eines Hormons werden. Ein Hormon ist ein Botenstoff, der über das Blut andere Zellen erreicht und dort ihre Arbeit beeinflusst.",
+    "body": "Vorn am Hals liegt die Schilddrüse. Sie bildet vor allem Thyroxin (T₄) und etwas Trijodthyronin (T₃). Die tiefgestellte Zahl verrät dir, wie viele Jodatome zu einem Molekül gehören. Besonders T₃ beeinflusst, welche Proteine eine Zelle herstellt und wie sie Energie umsetzt.",
+    "steps": [
+      [
+        "Vom Blut in die Schilddrüse",
+        "Im Blut liegt das für die Schilddrüse verfügbare Jod hauptsächlich als Iodid (auch Jodid, I⁻) vor. Eine Pumpe hält die Natriumkonzentration in den Drüsenzellen niedrig. Natriumionen (Na⁺) können deshalb leicht in die Zellen zurückströmen. Ein Transportprotein koppelt den Einstrom von zwei Na⁺ an die Aufnahme eines I⁻. So kann die Drüse Iodid anreichern."
+      ],
+      [
+        "Wo die Jodatome sitzen",
+        "Die Zellen umschließen kleine Hohlräume, in die sie Iodid und das Protein Thyreoglobulin abgeben. Ein Enzym, die Thyreoperoxidase, nutzt Wasserstoffperoxid (H₂O₂), um Iodid in eine reaktionsfähige Form zu bringen. Jod bindet an bestimmte Bausteine des Proteins, die Tyrosinreste. Jeder davon kann ein oder zwei Jodatome tragen."
+      ],
+      [
+        "Wie die Hormone entstehen",
+        "Das Enzym koppelt Teile zweier solcher Bausteine. Zwei zweifach jodierte Bausteine liefern die vier Jodatome von T₄. Aus einem einfach und einem zweifach jodierten Baustein kann T₃ entstehen. Die Hormone bleiben zunächst im Protein gebunden. Die Zellen nehmen es wieder auf, zerlegen es und geben die Hormone ins Blut ab."
+      ],
+      [
+        "Wie die Drüse Rückmeldung erhält",
+        "Die Hirnanhangsdrüse gibt ein anregendes Signal ab, das thyreoideastimulierende Hormon (TSH). Steigt die Wirkung der Schilddrüsenhormone an der Hirnanhangsdrüse, sinkt die TSH-Ausschüttung. Diese negative Rückkopplung bremst die Produktion. Bei zu wenig Jod kann selbst ein starkes TSH-Signal die fehlenden Atome nicht ersetzen."
+      ]
+    ],
+    "example": [
+      "Sieben Moleküle",
+      "Vier T₄ und drei T₃ enthalten 4 × 4 + 3 × 3 = 25 Jodatome. Auch gespeichertes und wiederverwendetes Jod kann in diesen Molekülen stecken. Wie viele Atome täglich verloren gehen und ersetzt werden müssen, bleibt offen."
+    ],
+    "check": [
+      "Zehn Hormonmoleküle enthalten zusammen 36 Jodatome. Wie viele sind T₄, wenn der Rest T₃ ist?",
+      "Zehn T₃ hätten 30 Jodatome. Jedes T₄ bringt eines mehr mit. Die sechs zusätzlichen Atome ergeben sechs T₄ und vier T₃."
+    ],
+    "related": [
+      [
+        "Regelungstechnik · Negative Rückkopplung",
+        "Ein erhöhter Ausgangswert schwächt das antreibende Signal ab. Damit lässt sich erklären, warum ein starker Antrieb und eine geringe Produktion zusammen auftreten können."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Jod in Lebensmitteln und Schilddrüsenfunktion",
+        "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/"
+      ],
+      [
+        "Endotext · Iodidtransport, Hormonsynthese und Freisetzung",
+        "https://www.ncbi.nlm.nih.gov/books/NBK285550/"
+      ],
+      [
+        "Endotext · Rückkopplung zwischen Hirnanhangsdrüse und Schilddrüse",
+        "https://www.ncbi.nlm.nih.gov/books/NBK278958/"
+      ]
+    ]
+  },
+  {
+    "id": "selenium",
+    "short": "Selen · Se",
+    "title": "Wie kann der Verlust eines Jodatoms ein Hormon aktivieren?",
+    "lead": "Viele Zellen können aus T₄ selbst T₃ herstellen. Dafür entfernen sie ein Jodatom an einer genau bestimmten Stelle. Das Enzym, das diese Reaktion ermöglicht, enthält Selen.",
+    "body": "Getreide kann Selen liefern. Wie viel davon im Korn steckt, hängt unter anderem davon ab, welche Selenverbindungen die Pflanze aus dem Boden aufnehmen konnte. In der Nahrung ist Selen häufig Teil der Aminosäure Selenomethionin.",
+    "steps": [
+      [
+        "Selen als Teil des Enzyms",
+        "Aminosäuren sind die Bausteine von Proteinen. Für bestimmte Enzyme stellt die Zelle aus verfügbarem Selen eine besondere Aminosäure her, das Selenocystein. Darin sitzt Selen an der Stelle, an der das gewöhnliche Cystein Schwefel trägt. Die Zelle baut Selenocystein direkt an der Stelle in die Proteinkette ein, an der es später an der Reaktion teilnimmt."
+      ],
+      [
+        "Zwei Wege für dasselbe T₄",
+        "Das T₄-Molekül enthält zwei miteinander verbundene Ringe aus Kohlenstoffatomen. Jeder trägt zwei Jodatome. Ein Enzym, das Jod abspaltet, heißt Deiodinase. Die Deiodinase Typ 2 entfernt ein Jodatom am äußeren Ring. Das entstehende T₃ bindet gut an das Empfangsprotein im Zellkern. Dadurch kann es verändern, welche Gene die Zelle abliest."
+      ],
+      [
+        "Warum die Position zählt",
+        "Die Deiodinase Typ 3 entfernt bei T₄ ein Jodatom am inneren Ring. Es entsteht reverses T₃ (rT₃). Die räumliche Verteilung der Jodatome ist anders. rT₃ aktiviert das Empfangsprotein kaum. Beide Wege setzen je ein Iodidion frei. Das Selen bleibt jeweils Teil des Enzyms."
+      ],
+      [
+        "Ein zweiter Auftrag für Selen",
+        "Bei der Hormonbildung nutzt die Schilddrüse H₂O₂. Ein Überschuss kann Zellbestandteile schädigen. Selenhaltige Enzyme wie die Glutathionperoxidase helfen, H₂O₂ zu Wasser umzusetzen. Das kleine Molekül Glutathion liefert dazu Elektronen. Fehlt Selen für den Aufbau der Enzyme, kann diese Schutzreaktion langsamer ablaufen."
+      ]
+    ],
+    "example": [
+      "Gleiche Bilanz, unterschiedliche Wirkung",
+      "Von sechs T₄ werden vier zu T₃ und zwei zu rT₃. Anfangs waren 6 × 4 = 24 Jodatome gebunden. Danach stecken noch 6 × 3 = 18 in den Hormonen. Sechs sind als Iodid frei."
+    ],
+    "check": [
+      "In einem Versuch geben zehn T₄ jeweils ein Jodatom ab. Wie viele T₃ sind entstanden?",
+      "Zwischen null und zehn. Du müsstest zusätzlich feststellen, an welchem Ring die Abspaltung erfolgt ist oder wie viel rT₃ vorliegt."
+    ],
+    "related": [
+      [
+        "Chemie · Stellungsisomere",
+        "Moleküle können gleich viele Atome jeder Art enthalten und sich darin unterscheiden, an welcher Stelle eine Gruppe gebunden ist. Das kann die Bindung an ein Protein verändern."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Selenformen, Lebensmittel und Boden",
+        "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/"
+      ],
+      [
+        "American Thyroid Association · Aktivierung und Inaktivierung von Schilddrüsenhormonen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3887458/"
+      ],
+      [
+        "Selenhaltige Enzyme · Deiodinasen und Glutathionperoxidasen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499380/"
+      ]
+    ]
+  },
+  {
+    "id": "manganese",
+    "short": "Mangan · Mn",
+    "title": "Wie beseitigt ein Manganion zwei Sauerstoffradikale?",
+    "lead": "Haferflocken liefern neben Magnesium auch Mangan. Das sind zwei verschiedene Elemente. Mangan (Mn) kann in einem Enzym abwechselnd ein Elektron aufnehmen und abgeben. Damit hilft es Zellen, ein reaktives Nebenprodukt der Atmung umzuwandeln.",
+    "body": "In den Mitochondrien, den Orten der Zellatmung, reichen Proteine Elektronen weiter. Am Ende dieser Kette nimmt ein O₂-Molekül vier Elektronen und vier H⁺ auf. Es entsteht Wasser. Manchmal erreicht ein einzelnes Elektron schon vorher ein O₂-Molekül.",
+    "steps": [
+      [
+        "Was der Punkt bedeutet",
+        "Durch das zusätzliche Elektron entsteht das Superoxidion O₂•⁻. Das Minuszeichen steht für die negative Ladung. Der Punkt zeigt an, dass ein Elektron keinen Partner hat. Ein Teilchen mit mindestens einem solchen ungepaarten Elektron heißt Radikal. Superoxid kann zum Beispiel die eisenhaltigen Zentren bestimmter Enzyme schädigen."
+      ],
+      [
+        "Zwei Teilchen mit entgegengesetzten Aufgaben",
+        "Im Inneren der Mitochondrien arbeitet die Mangan-Superoxiddismutase (MnSOD). Beim ersten Schritt gibt ein Superoxid ein Elektron an das gebundene Mn³⁺ ab. Aus O₂•⁻ entsteht O₂ und aus Mn³⁺ wird Mn²⁺. Beim zweiten Schritt gibt Mn²⁺ ein Elektron an ein weiteres Superoxid ab. Zusammen mit zwei H⁺ entsteht Wasserstoffperoxid (H₂O₂). Das Mn³⁺ steht wieder bereit."
+      ],
+      [
+        "Wie du die Bilanz prüfst",
+        "Beide Schritte zusammen ergeben 2 O₂•⁻ + 2 H⁺ → H₂O₂ + O₂. Du findest auf beiden Seiten vier Sauerstoffatome, zwei Wasserstoffkerne und die Gesamtladung null. Weil ein Teilchen derselben Art Elektronen abgibt und ein anderes sie aufnimmt, heißt die Reaktion Dismutation. Ohne das gebundene Mangan fehlt diesem Enzym der Überträger für das Elektron."
+      ]
+    ],
+    "example": [
+      "Acht Superoxidionen",
+      "Für acht O₂•⁻ braucht es vier vollständige Durchläufe. Dabei entstehen vier O₂ und vier H₂O₂. H₂O₂ ist kein Radikal, kann aber weiterreagieren. Hier schließt die Glutathionperoxidase aus dem Selenkapitel an. Sie kann H₂O₂ zu Wasser umsetzen."
+    ],
+    "check": [
+      "Eine Probe enthält nach vollständiger Umsetzung von zwölf Superoxidionen nur noch zwei H₂O₂. Wie viele H₂O₂ wurden weiter umgesetzt, wenn die Probe anfangs frei davon war und keine andere Quelle hinzukam?",
+      "Zwölf Superoxidionen ergeben zunächst rechnerisch sechs H₂O₂. Sechs minus zwei ergibt vier weiter umgesetzte Moleküle. Die am Ende gemessene Menge ist kleiner als die gebildete Menge."
+    ],
+    "related": [
+      [
+        "Chemie · Elektronenspin und Orbitale",
+        "Der Aufbau der Elektronenhülle erklärt, was ein Paar von Elektronen ausmacht und warum Ladung und ungepaarte Elektronen getrennt gezählt werden."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Mangan in Hafer und anderen Lebensmitteln",
+        "https://ods.od.nih.gov/factsheets/Manganese-HealthProfessional/"
+      ],
+      [
+        "Neutronenbeugung · Mangan und Wasserstoffkerne im menschlichen Enzym",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8024262/"
+      ],
+      [
+        "Mitochondrien · Entstehung und Abbau reaktiver Sauerstoffverbindungen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923355/"
+      ]
+    ]
+  },
+  {
+    "id": "molybdenum",
+    "short": "Molybdän · Mo",
+    "title": "Wie hilft Molybdän beim Abbau schwefelhaltiger Aminosäuren?",
+    "lead": "Bohnen liefern sowohl Molybdän (Mo) als auch Eiweiß. In manchen Bausteinen des Eiweißes steckt Schwefel (S). Wenn der Körper solche Bausteine abbaut, treffen die Wege der beiden Elemente aufeinander.",
+    "body": "Die Aminosäuren Methionin und Cystein sind wichtige Schwefelquellen. Beim Abbau von Cystein kann Sulfit (SO₃²⁻) entstehen. Sammelt sich zu viel davon an, kann es Zellen schädigen. Die Sulfitoxidase wandelt Sulfit in Sulfat (SO₄²⁻) um, das der Körper über den Urin ausscheiden kann.",
+    "steps": [
+      [
+        "Wo die Umwandlung stattfindet",
+        "Zwischen der äußeren und der inneren Membran der Mitochondrien liegt ein schmaler Raum. Dort arbeitet die Sulfitoxidase. Die Zelle baut für das Enzym eine Hilfsgruppe, die ein Molybdänatom festhält. Zusammen bilden sie den Molybdän-Cofaktor. Fehlt dieser Cofaktor, kann die Sulfitoxidase ihre Aufgabe nicht erfüllen."
+      ],
+      [
+        "Woher das zusätzliche O kommt",
+        "Vergleiche SO₃²⁻ mit SO₄²⁻. Zu jedem Schwefelatom kommt ein Sauerstoffatom hinzu. Über einen vollständigen Durchlauf liefert Wasser diesen Sauerstoff. Als Teilgleichung schreiben wir SO₃²⁻ + H₂O → SO₄²⁻ + 2 H⁺ + 2 e⁻. Das Schwefelatom bleibt erhalten. Die beiden Wasserstoffkerne des Wassers stehen rechts als H⁺."
+      ],
+      [
+        "Warum zwei Elektronen weiterwandern",
+        "Links beträgt die Gesamtladung −2. Rechts gleichen zwei H⁺ die Ladung des Sulfats aus. Erst mit zwei abgegebenen Elektronen beträgt die Ladung wieder −2. Das Molybdänzentrum nimmt die Elektronen zunächst auf. Über eine eisenhaltige Hämgruppe im Enzym gelangen sie einzeln auf das Transportprotein Cytochrom c. Dieses reicht sie an die Atmungskette weiter."
+      ]
+    ],
+    "example": [
+      "Drei Durchläufe",
+      "Aus drei Sulfitionen entstehen drei Sulfationen. Die neun Sauerstoffatome des Sulfits und drei weitere aus Wasser ergeben die zwölf im Sulfat. Cytochrom c muss insgesamt sechsmal ein Elektron aufnehmen. Dasselbe Transportprotein kann nach der Weitergabe erneut zum Einsatz kommen."
+    ],
+    "check": [
+      "In einem Modell können fünf Cytochrom-c-Moleküle jeweils noch ein Elektron aufnehmen. Danach ist keine Weitergabe möglich. Wie viele vollständige Paare von Elektronen können sie übernehmen?",
+      "Zwei Paare aus zwei Sulfitumsetzungen brauchen vier Plätze. Ein Platz bleibt übrig. Für das dritte vollständige Paar fehlt ein zweiter Platz."
+    ],
+    "related": [
+      [
+        "Chemie · Oxidationszahlen",
+        "Ordne Sauerstoff formal die Zahl −2 zu. Die Summe muss der Ionenladung entsprechen. So ergibt sich für Schwefel im Sulfit +4 und im Sulfat +6. Die Differenz passt zu den zwei abgegebenen Elektronen."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Molybdän in Lebensmitteln und Funktion des Cofaktors",
+        "https://ods.od.nih.gov/factsheets/Molybdenum-HealthProfessional/"
+      ],
+      [
+        "Schwefel in der Ernährung und Abbauwege der Aminosäuren",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7699002/"
+      ],
+      [
+        "Abschnitt 5.5 · Sulfitoxidase, Wasser und Elektronentransport",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6029264/"
+      ]
+    ]
+  },
+  {
+    "id": "fluoride",
+    "short": "Fluorid · F⁻",
+    "title": "Wie kann Fluorid einen Zahn an seiner Oberfläche schützen?",
+    "lead": "In Trinkwasser und Tee kann Fluorid vorkommen. Fluorid (F⁻) ist das einfach negativ geladene Ion des Elements Fluor. Ein wichtiger Teil seiner Wirkung spielt sich direkt dort ab, wo die Flüssigkeit den Zahn berührt.",
+    "body": "Die harte äußere Schicht der Zahnkrone heißt Zahnschmelz. Sie besteht vor allem aus winzigen Kristallen, die dem Hydroxylapatit im Knochen ähneln. An ihrer Oberfläche können sich ständig Ionen lösen und wieder anlagern.",
+    "steps": [
+      [
+        "Wie Säure das Gleichgewicht verschiebt",
+        "Bakterien im Zahnbelag können Zucker aus der Nahrung zu Säuren abbauen. Die Konzentration an H⁺ steigt und der pH-Wert sinkt. H⁺ bindet unter anderem an Phosphationen in der Flüssigkeit. Dadurch bleibt weniger freies PO₄³⁻ für den Aufbau des Kristalls übrig. Unter diesen Bedingungen können mehr Calcium und Phosphat aus dem Schmelz herausgehen als zurückkehren. Dieser Nettoverlust heißt Demineralisation."
+      ],
+      [
+        "Was der Speichel zurückbringt",
+        "Der Speichel verdünnt Säuren und enthält Stoffe, die H⁺ binden. Steigt der pH-Wert wieder an, können sich Calcium und Phosphat aus dem Speichel an verbliebene Kristalle anlagern. Diesen Wiederaufbau nennt man Remineralisation. Frühe Mineralverluste lassen sich so teilweise ausgleichen. Ein bereits entstandenes Loch wächst dadurch nicht zu."
+      ],
+      [
+        "Wie Fluorid eingreift",
+        "Während einer Säurephase kann Fluorid an den Kristalloberflächen haften und die Auflösung verlangsamen. Danach begünstigt es den Wiedereinbau von Mineral. In neu gebildeten Kristallbereichen kann F⁻ einen Teil der OH⁻-Plätze besetzen. Das entstehende Mineral ist gegenüber Säure widerstandsfähiger. Dieser örtliche Schutz vor Karies erklärt, warum Fluorid nützlich ist. Für die menschliche Ernährung stuft die EFSA, die Europäische Behörde für Lebensmittelsicherheit, es als nicht essenziell ein."
+      ]
+    ],
+    "example": [
+      "Zwei Phasen an derselben Stelle",
+      "In einem Rechenbeispiel verlassen acht Mineraleinheiten den Schmelz und fünf kehren zurück. Es fehlen drei. Gehen im nächsten Zyklus sechs verloren und kommen sieben hinzu, beträgt der Gewinn eine Einheit. Nach beiden Zyklen fehlen noch zwei. Die Zahlen sind frei gewählt."
+    ],
+    "check": [
+      "Zwei Proben verlieren jeweils zwei Einheiten mehr, als sie zurückgewinnen. Belegt das, dass sich in beiden gleich viel Mineral gelöst hat?",
+      "Nein. Acht verlorene und sechs zurückgewonnene Einheiten ergeben dieselbe Bilanz wie drei verlorene und eine zurückgewonnene. Um die Vorgänge zu unterscheiden, müsstest du die Phasen getrennt messen."
+    ],
+    "related": [
+      [
+        "Chemie · Löslichkeitsprodukt",
+        "Die Konzentrationen der beteiligten Ionen helfen dir vorherzusagen, ob ein Kristall in einer Lösung wachsen oder sich auflösen kann."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Fluorid in Wasser und Tee",
+        "https://ods.od.nih.gov/factsheets/Fluoride-HealthProfessional/"
+      ],
+      [
+        "Wirkung von Fluorid an der Kristalloberfläche",
+        "https://pubmed.ncbi.nlm.nih.gov/21701194/"
+      ],
+      [
+        "EFSA · Fluorid und die Kriterien für einen essenziellen Nährstoff",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/3332"
+      ]
+    ]
+  },
+  {
+    "id": "boundaries",
+    "short": "Chrom und Cobalt",
+    "title": "Wie lässt sich zeigen, dass der Körper ein Element braucht?",
+    "lead": "In Vollkornbrot lassen sich Spuren von Chrom nachweisen. In Vitamin B₁₂ aus einem Ei steckt Cobalt. In beiden Fällen kannst du bei einer chemischen Analyse Atome zählen. Ob Menschen genau diese Stoffe mit der Nahrung aufnehmen müssen, ist eine andere Frage.",
+    "body": "Ein Nährstoff ist für uns essenziell, wenn der Körper ihn für eine notwendige Funktion braucht und nicht ausreichend selbst bereitstellen kann. Bei einem Element musst du zusätzlich klären, in welcher chemischen Form es diese Funktion erfüllt.",
+    "steps": [
+      [
+        "Was für einen Bedarf sprechen würde",
+        "Stell dir zwei ansonsten gleich versorgte Gruppen in einer Modellstudie vor. Bei sehr geringer Zufuhr eines Stoffes verschlechtert sich eine bestimmte Funktion wiederholt. Sobald nur dieser Stoff in ernährungsüblichen Mengen zurückkehrt, erholt sie sich. Eine solche Beobachtung wäre besonders überzeugend, wenn man auch den betroffenen Stoffwechselweg kennt. Eine Veränderung nach einer sehr hohen Dosis allein lässt offen, ob die Ausgangsversorgung mangelhaft war."
+      ],
+      [
+        "Warum die Bewertungen für Chrom auseinandergehen",
+        "Dreiwertiges Chrom, geschrieben Cr(III), kommt in Lebensmitteln vor. Lange wurde vermutet, es unterstütze die Wirkung von Insulin, einem Hormon zur Regulation des Blutzuckers. Ein US-Fachgremium legte 2001 Schätzwerte für eine angemessene Zufuhr fest. Diese Werte, auf Englisch Adequate Intake (AI), orientierten sich an den üblichen Aufnahmen gesunder Menschen. Daraus allein ergibt sich keine Mindestmenge."
+      ],
+      [
+        "Welche Frage die EFSA offenließ",
+        "Die EFSA prüfte 2014 unter anderem Berichte über Menschen, die Nährstoffe über eine Vene erhielten. Einige Beschwerden besserten sich nach Chromgabe. Die Daten reichten jedoch nicht aus, um einen spezifischen, durch Chrom behebbaren Mangel und einen Zusammenhang zwischen Menge und Wirkung zuverlässig zu belegen. Die EFSA sah keine ausreichende Grundlage, um einen AI festzulegen."
+      ],
+      [
+        "Welche Form bei Cobalt zählt",
+        "Im Zentrum eines Vitamin-B₁₂-Moleküls sitzt ein Cobaltatom (Co). Der Mensch braucht B₁₂ unter anderem für die Umwandlung von Homocystein in Methionin. Menschliche Zellen können das komplexe Molekülgerüst nicht selbst aufbauen, auch wenn ihnen freie Cobaltionen zur Verfügung stehen. Sie brauchen eine verwertbare Form des Vitamins."
+      ]
+    ],
+    "example": [
+      "Gleiche Atomzahl, andere Aussage",
+      "Eine Probe enthält zehn B₁₂-Moleküle, eine zweite zehn freie Cobaltionen. Beide enthalten zehn Cobaltatome. Nur die erste Probe liefert bereits Vitamin B₁₂. Eine Messung des gesamten Cobalts könnte beide Proben verwechseln."
+    ],
+    "check": [
+      "Eine Tabelle gibt für einen Stoff den Mittelwert der Zufuhr gesunder Menschen an. Was fehlt, um daraus auf einen essenziellen Bedarf zu schließen?",
+      "Du weißt noch nicht, ob bei niedrigerer Zufuhr eine notwendige Funktion ausfällt und ob die passende Form des Stoffes sie gezielt wiederherstellt. Der Mittelwert beschreibt zunächst nur eine Gewohnheit."
+    ],
+    "related": [
+      [
+        "Wissenschaftstheorie · Kausalität",
+        "Suche nach alternativen Ursachen einer beobachteten Veränderung. Wenn gleichzeitig mehrere Bestandteile der Ernährung geändert wurden, bleibt der Beitrag eines einzelnen Stoffes offen."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Chrom in Lebensmitteln und Herleitung der US-Schätzwerte",
+        "https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/"
+      ],
+      [
+        "EFSA · Bewertung der Evidenz zu dreiwertigem Chrom von 2014",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/3845"
+      ],
+      [
+        "NIH · Cobalt im Vitamin B₁₂ und seine Stoffwechselwege",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ]
+    ]
+  }
+]

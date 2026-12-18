@@ -1,0 +1,449 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Erkläre in eigenen Worten, was mit einem Mineralstoff geschieht. Zum Rechnen reichen die vier Grundrechenarten. Alle Mengenangaben zu Lebensmitteln und Versuchen sind für diesen Test erfunden.",
+    "tasks": [
+      {
+        "chapter": "mineral",
+        "prompt": "In einer Linsensuppe steckt Eisen. Beim Kochen verdampft ein Teil des Wassers. Es spritzt nichts aus dem Topf und alles Eisen bleibt darin. Warum kann nun in 100 g Suppe mehr Eisen stecken, obwohl beim Kochen kein Eisen entstanden ist?",
+        "solution": "Beim Kochen bleiben die Eisenatome erhalten. Die Suppe wiegt nach dem Verdampfen weniger. Wenn du sie gut umrührst, verteilt sich dieselbe Eisenmenge auf weniger Portionen zu je 100 g. Jede davon enthält jetzt mehr Eisen.",
+        "rubric": [
+          "Ich erkläre, was mit den Eisenatomen im ganzen Topf geschieht.",
+          "Ich beziehe die gleiche Eisenmenge auf die kleinere Masse der Suppe."
+        ]
+      },
+      {
+        "chapter": "elements",
+        "prompt": "Ein Kind liest, dass Eisen zu den Spurenelementen und Calcium zu den Mengenelementen gehört. Was verraten die Namen?",
+        "options": [
+          "Der Körper kann das Spurenelement Eisen aus anderen Nährstoffen herstellen.",
+          "Eisen kommt im Körper in viel kleineren Mengen vor als Calcium. Beide sind lebenswichtig.",
+          "Calcium liefert mehr Energie als Eisen, weil der Körper mehr davon enthält.",
+          "Der Körper kann Eisen nur ganz kurz, Calcium aber jahrelang nutzen."
+        ],
+        "correct": 1,
+        "solution": "Der Unterschied betrifft die Menge. Selbst eine sehr kleine Menge eines Elements kann eine unentbehrliche Aufgabe erfüllen. So hilft Eisen im roten Blutfarbstoff, Sauerstoff zu transportieren."
+      },
+      {
+        "chapter": "charge",
+        "prompt": "Ein Eisenion Fe³⁺ nimmt ein Elektron auf. Was ist danach aus dem Teilchen geworden?",
+        "options": [
+          "Ein anderes Element, weil sich seine Ladung geändert hat.",
+          "Ein neutrales Eisenatom, weil das Elektron die ganze Ladung ausgleicht.",
+          "Ein Eisenion Fe⁴⁺, weil ein Teilchen hinzugekommen ist.",
+          "Ein Eisenion Fe²⁺, weil das Elektron eine negative Ladung mitbringt."
+        ],
+        "correct": 3,
+        "solution": "Die positive Ladung sinkt um eins. Im Atomkern hat sich die Zahl der Protonen nicht geändert. Deshalb handelt es sich weiterhin um Eisen."
+      },
+      {
+        "chapter": "salts",
+        "prompt": "Ein Kind legt ein Modell aus roten und blauen Steinen. Jeder rote Stein steht für ein Calciumion Ca²⁺, jeder blaue für ein Chloridion Cl⁻. Wie viele blaue Steine braucht es zu sieben roten, damit sich die Ladungen ausgleichen?",
+        "options": [
+          "14",
+          "7",
+          "9",
+          "3"
+        ],
+        "correct": 0,
+        "solution": "Die sieben Calciumionen bringen zusammen 7 × 2 = 14 positive Ladungen mit. Jedes Chloridion gleicht eine davon aus. Zu jedem roten Stein gehören also zwei blaue. Das erklärt die kleine 2 in CaCl₂."
+      },
+      {
+        "chapter": "concentration",
+        "prompt": "Auf einer Flasche Mineralwasser stehen 180 mg Calcium je Liter. Wie viele Milligramm Calcium enthält ein Glas mit einem Viertelliter dieses Wassers?",
+        "answer": 45,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "Ein Liter füllt vier gleich große Gläser zu je einem Viertelliter. Auf jedes Glas entfallen 180 ÷ 4 = 45 mg Calcium. Vier solche Gläser liefern zusammen wieder 180 mg."
+      },
+      {
+        "chapter": "haem",
+        "prompt": "Im Modell hat jedes der neun Hämoglobinmoleküle vier funktionierende Plätze für Sauerstoff. An sieben Plätzen sitzt schon je ein Sauerstoffmolekül. Wie viele weitere Sauerstoffmoleküle hätten noch Platz?",
+        "answer": 29,
+        "tolerance": 0,
+        "unit": "O₂-Moleküle",
+        "solution": "Zu jedem Platz gehört eine Hämgruppe mit einem Eisenion. Zusammen ergeben sich 9 × 4 = 36 Plätze. Noch frei sind 36 − 7 = 29 Plätze. An jeden passt ein ganzes O₂-Molekül."
+      },
+      {
+        "chapter": "remodelling",
+        "prompt": "Ein Knochenmodell enthält am Anfang und am Ende gleich viel Mineral. In der Zwischenzeit haben Zellen 15 Einheiten davon abgebaut. Was müssen andere Zellen in dieser Zeit geleistet haben? Warum verrät eine Waage allein so wenig über die Arbeit der Zellen?",
+        "solution": "Andere Zellen haben dafür gesorgt, dass wieder 15 Einheiten eingebaut wurden. Abbau und Aufbau gleichen sich aus. Auch ohne jeden Umbau könnte die Waage am Ende denselben Wert anzeigen. Erst getrennte Beobachtungen zeigen, wie viel in jede Richtung bewegt wurde.",
+        "rubric": [
+          "Ich bestimme die Menge, die wieder eingebaut wurde.",
+          "Ich erkläre, wie verschiedene Abläufe zum gleichen Endwert führen."
+        ]
+      },
+      {
+        "chapter": "magnesium",
+        "prompt": "Ein Enzym nutzt im Modell nur Paare aus je einem Magnesiumion und einem ATP-Molekül. Elf Magnesiumionen und sieben ATP-Moleküle stehen bereit. Was bleibt übrig, wenn so viele Paare wie möglich entstehen?",
+        "options": [
+          "Vier einzelne ATP-Moleküle",
+          "Sieben einzelne Magnesiumionen",
+          "Vier einzelne Magnesiumionen",
+          "Nichts, weil alle ATP-Moleküle einen Partner finden"
+        ],
+        "correct": 2,
+        "solution": "Die sieben ATP-Moleküle reichen für sieben Paare. Dabei werden sieben der elf Magnesiumionen gebunden. Vier Magnesiumionen bleiben ohne Partner. Mit weiteren Magnesiumionen allein ließe sich kein zusätzliches Paar bilden."
+      },
+      {
+        "chapter": "iodine",
+        "prompt": "Die Schilddrüse stellt die Hormone T₃ und T₄ her. In einer Schachtel liegen Modelle von zwei T₃-Molekülen und fünf T₄-Molekülen. Wie viele Jodatome brauchst du dafür insgesamt? Warum sagt dir diese Zahl noch nicht, wie viel Jod ein Mensch täglich mit dem Essen aufnehmen muss?",
+        "solution": "Die kleinen Zahlen geben die Anzahl der Jodatome in einem Molekül an. In den beiden T₃ stecken 2 × 3 = 6 und in den fünf T₄ stecken 5 × 4 = 20 Jodatome. Zusammen sind es 26. Die Schachtel zeigt einen Vorrat. Wie viele Atome täglich verloren gehen und ersetzt werden müssen, zeigt sie nicht.",
+        "rubric": [
+          "Ich rechne mit den Jodatomen beider Hormone und bilde die Summe.",
+          "Ich unterscheide einen Vorrat vom täglichen Ersatz."
+        ]
+      },
+      {
+        "chapter": "availability",
+        "prompt": "Zwei Gerichte enthalten je 120 mg Calcium. Im Versuch gelangt aus Gericht A ein Viertel davon durch die Darmwand ins Blut, aus Gericht B ein Sechstel. Welches Gericht liefert hier mehr Calcium ans Blut und wie viel mehr? Wieso reicht die Calciumangabe auf der Packung für diesen Vergleich allein nicht aus?",
+        "solution": "Aus A gelangen 120 ÷ 4 = 30 mg ins Blut, aus B nur 120 ÷ 6 = 20 mg. Das sind 10 mg mehr aus A. Die Packung gibt an, wie viel Calcium im Essen steckt. Andere Stoffe im Gericht können Calcium binden und dadurch die Aufnahme erschweren.",
+        "rubric": [
+          "Ich berechne beide aufgenommenen Mengen und ihren Unterschied.",
+          "Ich erkläre, warum bei gleichem Gehalt unterschiedlich viel Calcium ins Blut gelangen kann."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Verknüpfe Stoffmengen, Ladungen und biologische Vorgänge. Zeige bei offenen Aufgaben deinen Rechenweg und begründe deine Vorhersagen. Die Versuche und Lebensmittelangaben sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "fraction",
+        "prompt": "Eine Probe enthält 375 mg reines, wasserfreies Calciumcarbonat (CaCO₃). Wie viele Milligramm davon entfallen auf Calcium? Rechne für Ca, C und O mit den gerundeten molaren Massen 40, 12 und 16 g/mol.",
+        "answer": 150,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "Ein Mol CaCO₃ wiegt hier 40 + 12 + 3 × 16 = 100 g. Davon entfallen 40 g auf Calcium. Der Massenanteil von 40 ÷ 100 = 0,40 gilt auch für die Probe. Sie enthält 375 × 0,40 = 150 mg Calcium."
+      },
+      {
+        "chapter": "transferrin",
+        "prompt": "In zwei gleich großen Proben sind alle Eisenionen an Transferrin gebunden. Die Tabelle zählt jeden Träger, auch leere Transferrinmoleküle. Berechne die Sättigung beider Proben. Ein Schüler behauptet, die höhere Sättigung beweise eine größere Menge gebundenen Eisens. Prüfe das und zeige für Probe B zwei Möglichkeiten, wie sich das Eisen auf die Träger verteilen könnte.",
+        "table": [
+          [
+            "Probe",
+            "Träger",
+            "Fe³⁺ am Träger"
+          ],
+          [
+            "A",
+            "15",
+            "9"
+          ],
+          [
+            "B",
+            "10",
+            "9"
+          ]
+        ],
+        "solution": "Jedes Transferrinmolekül hat zwei Bindungsstellen. In A sind 9 von 30 Stellen besetzt, also 30 %. In B sind es 9 von 20, also 45 %. B hat gleich viel gebundenes Eisen auf weniger verfügbaren Plätzen. Dort könnten neun Träger je ein Ion tragen und einer leer sein. Auch vier doppelt und ein einfach besetzter Träger sowie fünf leere ergeben neun gebundene Ionen.",
+        "rubric": [
+          "Ich rechne beide Sättigungen mit der Zahl der Bindungsstellen aus.",
+          "Ich erkläre den Unterschied bei gleicher gebundener Eisenmenge.",
+          "Ich verteile die neun Ionen auf zwei verschiedene Arten auf die zehn Träger in B."
+        ]
+      },
+      {
+        "chapter": "phosphate",
+        "prompt": "Eine Analyse gibt die Masse aller Phosphatgruppen einer Probe mit 190 mg an, gerechnet als PO₄. Welche Masse an Phosphor steckt darin? Verwende für Phosphor 31 mg/mmol und für Sauerstoff 16 mg/mmol.",
+        "answer": 62,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "Ein Millimol PO₄-Gruppen hat eine Masse von 31 + 4 × 16 = 95 mg. 190 mg entsprechen also 2 mmol Gruppen. Jede Gruppe enthält genau ein Phosphoratom. Die 2 mmol Phosphor wiegen 2 × 31 = 62 mg."
+      },
+      {
+        "chapter": "apatite",
+        "prompt": "Für ein Modell von Hydroxylapatit stehen 54 Ca²⁺, 42 PO₄³⁻ und 8 OH⁻ bereit. Du baust so viele vollständige Formeleinheiten Ca₁₀(PO₄)₆(OH)₂ wie möglich. Wie viele Phosphationen bleiben übrig?",
+        "answer": 18,
+        "tolerance": 0,
+        "unit": "Phosphationen",
+        "solution": "Calcium reicht für fünf ganze Einheiten, Phosphat für sieben, Hydroxid nur für vier. Vier Einheiten binden 4 × 6 = 24 Phosphationen. Es bleiben 42 − 24 = 18. Die verbauten Ladungen gleichen sich je Einheit aus, denn 10 × 2 = 6 × 3 + 2 × 1."
+      },
+      {
+        "chapter": "muscle",
+        "prompt": "Zwei Modelle einer Skelettmuskelfaser erhalten denselben kurzen elektrischen Reiz. In A kann der Calciumspeicher kein Ca²⁺ freisetzen. In B funktioniert die Freisetzung, aber die Pumpen für den Rücktransport sind stark verlangsamt. ATP ist vorhanden. Vergleiche den Beginn und das Abklingen der Kraftentwicklung mit einer unveränderten Faser. Erkläre die Rolle von Troponin und Tropomyosin.",
+        "solution": "In A fehlt der übliche Anstieg des freien Ca²⁺ im Cytosol. Troponin bindet zu wenig Ca²⁺, um Tropomyosin ausreichend zu verschieben. Die Bindungsstellen für Myosin am Aktin bleiben weitgehend verdeckt. Die Kraft steigt kaum an. In B kann die Kraft zunächst wie üblich zunehmen. Weil die Pumpen Ca²⁺ langsamer in den Speicher zurückbringen, bleibt Troponin länger mit Ca²⁺ besetzt. Die Faser entspannt sich verzögert.",
+        "rubric": [
+          "Ich leite aus der fehlenden Freisetzung in A die Wirkung auf den Kraftanstieg ab.",
+          "Ich verknüpfe Troponin und Tropomyosin mit den Bindungsstellen am Aktin.",
+          "Ich erkläre, weshalb B zunächst Kraft aufbauen kann und sich langsamer entspannt."
+        ]
+      },
+      {
+        "chapter": "zinc",
+        "prompt": "In einem veränderten Modell der Carboanhydrase II kann das Zinkion kein Wassermolekül mehr binden. Die Menge an CO₂ bleibt hoch. Was ist für die Bildung von Hydrogencarbonat zu erwarten?",
+        "options": [
+          "Der Reaktion fehlt das am Zink gebundene OH⁻. Das Enzym beschleunigt die Umsetzung von CO₂ daher weniger.",
+          "Die Reaktion wird schneller, weil CO₂ jetzt den Platz des Wassers am Zink einnimmt und allein HCO₃⁻ bildet.",
+          "Es ändert sich nichts, denn das Wasser dient ausschließlich als Lösungsmittel.",
+          "Die Reaktion kommt erst nach Verbrauch aller Zinkionen zum Erliegen. Jedes HCO₃⁻ nimmt ein Zinkion mit."
+        ],
+        "correct": 0,
+        "solution": "Im unveränderten Enzym erleichtert Zn²⁺ die Abgabe eines H⁺ aus dem gebundenen Wasser. Das verbleibende OH⁻ reagiert mit CO₂ zu HCO₃⁻. Mehr CO₂ allein kann diesen Schritt nicht ersetzen. Das Zink bleibt beim Enzym."
+      },
+      {
+        "chapter": "selenium",
+        "prompt": "Eine selenhaltige Deiodinase wandelt in einem Modell acht T₄-Moleküle in acht aktive T₃-Moleküle um. Was ergibt sich für die Bilanz der Atome?",
+        "options": [
+          "Alle 32 Jodatome bleiben im T₃, da das Enzym nur die Form verändert.",
+          "Acht Selenatome ersetzen acht Jodatome in den Produkten.",
+          "24 Jodatome verbleiben im T₃ und acht werden als Iodid frei. Das Enzym kann erneut reagieren.",
+          "Acht Jodatome bleiben dauerhaft am Enzym. Für jedes weitere T₄ braucht es ein neues Enzym."
+        ],
+        "correct": 2,
+        "solution": "Aus 8 × 4 = 32 gebundenen Jodatomen werden 8 × 3 = 24 im T₃ und acht freie Iodidionen. Das Selen gehört zum Enzym. Es ermöglicht die Reaktion, ohne dabei als Baustein ins T₃ überzugehen."
+      },
+      {
+        "chapter": "manganese",
+        "prompt": "In einem Mitochondrium setzt die manganhaltige Superoxiddismutase 18 Superoxidionen (O₂•⁻) um. Genügend H⁺ steht zur Verfügung. Welche Bilanz und Folgerung passen zusammen?",
+        "options": [
+          "Es entstehen 18 O₂. Damit sind alle reaktionsfähigen Sauerstoffverbindungen beseitigt.",
+          "Es entstehen neun O₂ und neun H₂O₂. Das Wasserstoffperoxid kann ein weiteres Enzym abbauen.",
+          "Es entstehen neun O₂ und neun H₂O. Weiteres H₂O₂ entsteht erst außerhalb der Zelle.",
+          "Es entstehen 18 H₂O₂. Pro Superoxidion wird ein Manganatom verbraucht."
+        ],
+        "correct": 1,
+        "solution": "Je zwei O₂•⁻ und zwei H⁺ liefern ein H₂O₂ und ein O₂. Die Reaktion läuft hier neunmal ab. Wasserstoffperoxid kann weiterhin mit Zellbestandteilen reagieren. Zu seiner Entfernung ist ein weiterer Schritt nötig."
+      },
+      {
+        "chapter": "electrolytes",
+        "prompt": "In einem Membranmodell läuft die Natrium-Kalium-Pumpe sechs vollständige Zyklen. Gleichzeitig wandern fünf Na⁺ durch einen Kanal zurück in die Zelle. Andere Ströme fehlen. Wie viele ATP werden umgesetzt? Bestimme für beide Ionen die Nettoänderung in der Zelle und gib an, in welche Richtung insgesamt wie viele positive Elementarladungen geflossen sind.",
+        "solution": "Die Pumpe setzt sechs ATP um. Sie transportiert 6 × 3 = 18 Na⁺ hinaus und 6 × 2 = 12 K⁺ hinein. Mit dem Rückstrom von fünf Na⁺ sinkt die Zahl der Na⁺ innen um 13 und die der K⁺ steigt um 12. Beide Ionen sind einfach positiv geladen. Insgesamt ist eine positive Elementarladung nach außen gelangt.",
+        "rubric": [
+          "Ich bestimme ATP-Verbrauch und beide Transporte der Pumpe.",
+          "Ich berücksichtige den Kanal und gebe beide Änderungen im Zellinneren an.",
+          "Ich bestimme Betrag und Richtung des Nettoladungstransports."
+        ]
+      },
+      {
+        "chapter": "label",
+        "prompt": "Eine 300-g-Portion enthält 240 mg natürlich vorkommendes Natrium und weitere 360 mg Natrium aus zugesetzten Zutaten. Welche Salzmenge in Gramm je 100 g ergibt sich für die EU-Nährwerttabelle? Lässt sich daraus die Masse an zugesetztem Kochsalz rekonstruieren?",
+        "solution": "Die Portion enthält 600 mg Natrium, also 200 mg oder 0,20 g je 100 g. Die EU-Angabe für Salz ergibt sich aus dem gesamten Natrium mal 2,5. Das sind 0,50 g Salz je 100 g. Auch natürlich vorhandenes Natrium und Natrium aus anderen Verbindungen als Natriumchlorid gehen ein. Welche Zutaten wie viel Kochsalz beigetragen haben, bleibt offen.",
+        "rubric": [
+          "Ich rechne mit dem gesamten Natrium und erhalte die Salzangabe je 100 g.",
+          "Ich begründe, warum daraus die zugesetzte Kochsalzmenge nicht eindeutig folgt."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Verwende einen Taschenrechner. Begründe bei offenen Aufgaben, welche Annahmen du brauchst und was die Daten tatsächlich zeigen. Alle Messreihen und Studien in diesem Test sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "binding",
+        "prompt": "In einer Lösung liegen 10 µmol/L identische, voneinander unabhängige Bindungsstellen vor. Jede bindet höchstens ein Metallion. Bei einer Gesamtkonzentration des Metalls von 12 µmol/L sind im Gleichgewicht 60 % der Stellen besetzt. Andere Bindungspartner fehlen. Wie groß ist die Dissoziationskonstante Kd in µmol/L?",
+        "answer": 4,
+        "tolerance": 0,
+        "unit": "µmol/L",
+        "solution": "Gebunden sind 0,60 × 10 = 6 µmol/L Metallionen. Damit beträgt die freie Konzentration c = 12 − 6 = 6 µmol/L. Aus dem besetzten Anteil f = c ÷ (Kd + c) folgt Kd = c × (1 − f) ÷ f. Das ergibt 6 × 0,40 ÷ 0,60 = 4 µmol/L. Wer die Gesamtkonzentration für c einsetzt, erhält den doppelten Wert."
+      },
+      {
+        "chapter": "affinity",
+        "prompt": "Zwei Hämoglobinvarianten folgen im Modell der Hill-Gleichung Y = p² ÷ (P₅₀² + p²). Y ist der mit O₂ besetzte Anteil, p der Sauerstoffpartialdruck in mmHg. Beide Proben können je 170 µmol O₂ binden und erreichen bei jedem Druck das Gleichgewicht. Berechne die Sättigungen bei 80 und 20 mmHg und die beim Druckabfall abgegebene O₂-Menge. Beurteile die Behauptung, die Variante mit höherer Affinität liefere dem Gewebe stets mehr Sauerstoff. Nenne eine weitere Größe, die du für die Abgabe pro Minute im Körper kennen müsstest.",
+        "table": [
+          [
+            "Variante",
+            "P₅₀ in mmHg"
+          ],
+          [
+            "A",
+            "40"
+          ],
+          [
+            "B",
+            "20"
+          ]
+        ],
+        "solution": "Für A ergeben sich 6 400 ÷ 8 000 = 0,80 und 400 ÷ 2 000 = 0,20. A gibt 170 × (0,80 − 0,20) = 102 µmol O₂ ab. Bei B ergeben sich 6 400 ÷ 6 800 = 16/17 und 400 ÷ 800 = 0,50. B gibt 170 × (16/17 − 0,50) = 75 µmol ab. B ist bei kleinerem Druck zur Hälfte gesättigt und hat die höhere Affinität. B lädt mehr, hält aber bei 20 mmHg auch mehr fest. Entscheidend ist die Differenz. Für eine Abgabe pro Minute braucht man zusätzlich etwa den Blutfluss und den O₂-Gehalt je Blutvolumen vor und nach dem Gewebe.",
+        "rubric": [
+          "Ich berechne die Sättigungen beider Varianten bei beiden Drücken.",
+          "Ich rechne beide Sättigungsdifferenzen in abgegebene Mengen um.",
+          "Ich ordne die Affinitäten zu und prüfe die Behauptung anhand der Entladung.",
+          "Ich nenne eine passende zusätzliche Messgröße für die Abgabe pro Zeit."
+        ]
+      },
+      {
+        "chapter": "recycling",
+        "prompt": "Im Modell gelangen pro Tag 22 mg Eisen aus alten roten Blutkörperchen über Makrophagen zurück ins Plasma. Aus dem Darm treten täglich 1,8 mg Nahrungseisen ins Blut über. Der Körper verliert 1,2 mg pro Tag nach außen. Alle anderen Transporte bleiben innerhalb des Körpers. Um wie viele Milligramm nimmt die Eisenmenge des gesamten Körpers in fünf Tagen zu?",
+        "answer": 3,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "Die 22 mg pro Tag waren bereits im Körper und wechseln nur den Ort. Über die äußere Grenze gehen täglich 1,8 mg hinein und 1,2 mg hinaus. Der Zuwachs beträgt 5 × (1,8 − 1,2) = 3 mg. Dieselbe Rechnung sagt wenig darüber aus, welcher Anteil im Plasma verbleibt."
+      },
+      {
+        "chapter": "ferritin",
+        "prompt": "Nach einem Entzündungsreiz zeigt ein Modell bei gleicher Eisenzufuhr und unveränderter Transferrinkonzentration die folgenden Änderungen gegenüber dem Ausgangswert. Erkläre das Muster über Leber, Ferroportin und Makrophagen. Wie könnte die Versorgung der Vorläufer roter Blutkörperchen betroffen sein? Beurteile die Aussage „Mehr Ferritin beweist größere Eisenvorräte“. Schlage eine Messung im Modell vor, die eine verminderte Eisenfreisetzung direkt prüft.",
+        "table": [
+          [
+            "Messgröße",
+            "Änderung"
+          ],
+          [
+            "C-reaktives Protein (CRP)",
+            "steigt"
+          ],
+          [
+            "Hepcidin",
+            "steigt"
+          ],
+          [
+            "Ferritin im Serum",
+            "steigt"
+          ],
+          [
+            "Transferrinsättigung",
+            "sinkt"
+          ]
+        ],
+        "solution": "Der CRP-Anstieg passt zur Entzündung. Die Leber kann darauf mit erhöhter Hepcidinbildung reagieren. Hepcidin blockiert den Export über Ferroportin und fördert dessen Abbau. Makrophagen halten dadurch mehr Eisen aus alten roten Blutkörperchen zurück. Auch Darmzellen können weniger abgeben. Bei geringerer Beladung des Transferrins kann den Vorläuferzellen Eisen zur Hämbildung fehlen. Ferritin kann allein durch die Entzündungsreaktion ansteigen. Die Veränderung der gesamten Vorräte bleibt offen. Zur Prüfung könnte man gleich stark mit markiertem Eisen beladene Makrophagen mit und ohne erhöhtes Hepcidin vergleichen und das abgegebene markierte Eisen pro Zelle und Stunde messen.",
+        "rubric": [
+          "Ich verknüpfe den Entzündungsreiz über Hepcidin mit der Wirkung auf Ferroportin.",
+          "Ich verfolge die Folgen von den Makrophagen bis zur Hämbildung.",
+          "Ich begründe die eingeschränkte Aussagekraft des Ferritinanstiegs.",
+          "Ich schlage einen kontrollierten Vergleich mit einer direkten Messung des Eisenexports vor."
+        ]
+      },
+      {
+        "chapter": "regulation",
+        "prompt": "In einem Modell sinkt die Calciumaufnahme aus dem Darm. Kurzzeitig fällt das freie Ca²⁺ im Blut, dann erreicht es bei erhöhtem Parathormon wieder den Ausgangswert. Die Niere filtert in beiden Zeiträumen je 500 Einheiten Calcium und gewinnt zunächst 97 %, später 99 % davon zurück. Wie verändert sich die Ausscheidung? Erkläre die Rückkopplung und beurteile, ob der wiederhergestellte Blutwert eine unveränderte Calciumreserve im Knochen belegt.",
+        "solution": "Anfangs gehen 500 × 0,03 = 15 Einheiten verloren, später 500 × 0,01 = 5. Die Niere spart zehn Einheiten. Sinkendes freies Ca²⁺ regt die Nebenschilddrüsen zur Abgabe von Parathormon an. Das fördert die Rückgewinnung von Calcium in der Niere. Steigt das freie Ca²⁺ wieder, schwächt sich der auslösende Reiz ab. Auch der Knochen kann Calcium freisetzen. Ob er insgesamt Calcium verliert, hängt vom Verhältnis von Abbau zu Einbau ab. Dafür genügt der Blutwert allein nicht.",
+        "rubric": [
+          "Ich bestimme beide Ausscheidungsmengen und ihre Differenz.",
+          "Ich erkläre Reiz, hormonelle Antwort und Abschwächung des Reizes.",
+          "Ich begründe, warum trotz stabilem Blutwert eine Abnahme des Knochenvorrats möglich ist."
+        ]
+      },
+      {
+        "chapter": "balance",
+        "prompt": "Die Tabelle enthält Tagesmittel einer Calciumbilanz. Im Stuhl sind 80 mg pro Tag enthalten, die aus körpereigenen Sekreten stammen. Berechne die scheinbare und die tatsächliche prozentuale Aufnahme aus der Nahrung sowie die Bilanz des ganzen Körpers. Ein zweites Team addiert die 80 mg zum gemessenen Stuhlverlust. Prüfe das. Kannst du das Vorzeichen der Bilanz sichern, wenn allein die sonstigen Verluste um bis zu 25 mg pro Tag vom Tabellenwert abweichen?",
+        "table": [
+          [
+            "Posten",
+            "Calcium in mg pro Tag"
+          ],
+          [
+            "Nahrung",
+            "800"
+          ],
+          [
+            "Stuhl insgesamt",
+            "600"
+          ],
+          [
+            "Urin",
+            "130"
+          ],
+          [
+            "Sonstige Verluste",
+            "60"
+          ]
+        ],
+        "solution": "Scheinbar gelangen (800 − 600) ÷ 800 = 25 % ins Körperinnere. Vom Stuhlcalcium stammen 600 − 80 = 520 mg aus der Nahrung. Tatsächlich wurden also 800 − 520 = 280 mg oder 35 % aufgenommen. Die Körperbilanz beträgt 800 − 600 − 130 − 60 = +10 mg pro Tag. Darin ist der Verlust über Sekrete schon enthalten. Gleichwertig sind 280 − 80 − 130 − 60 = +10 mg. Eine erneute Addition zum Gesamtstuhl würde den Verlust doppelt zählen. Mit 35 bis 85 mg sonstigen Verlusten reicht die Bilanz von −15 bis +35 mg pro Tag. Beide Vorzeichen sind möglich.",
+        "rubric": [
+          "Ich berechne die scheinbare Aufnahme mit der gesamten Calciummenge im Stuhl.",
+          "Ich trenne die beiden Quellen im Stuhl und berechne die tatsächliche Aufnahme.",
+          "Ich bilanziere den Körper und erkläre die Doppelzählung.",
+          "Ich bestimme das mögliche Intervall und beurteile das Vorzeichen."
+        ]
+      },
+      {
+        "chapter": "isotope",
+        "prompt": "Ein Versuch verwendet zwei unterscheidbare stabile Calciumisotope als Markierungen. Die Tabelle zeigt die zusätzlich zur natürlichen Menge im Sammelurin gefundenen Markierungen. Schätze den aufgenommenen Anteil der oralen Gabe. Warum ergibt das Verhältnis der beiden gefundenen Massen allein ein falsches Ergebnis? Nenne die zentrale Annahme über die beiden Markierungen nach dem Eintritt ins Blut. Wie wäre die Schätzung verzerrt, wenn die orale Markierung erst so spät ins Blut einträte, dass bis zum Ende der Sammlung ein geringerer Anteil davon im Urin erschiene?",
+        "table": [
+          [
+            "Gabe",
+            "Gegeben",
+            "Im Urin"
+          ],
+          [
+            "Oral",
+            "8 mg",
+            "0,24 mg"
+          ],
+          [
+            "In die Vene",
+            "1,5 mg",
+            "0,12 mg"
+          ]
+        ],
+        "solution": "Vom oral gegebenen Isotop finden sich 0,24 ÷ 8 = 3 % im Urin, vom direkt ins Blut gegebenen 0,12 ÷ 1,5 = 8 %. Unter gleicher Durchmischung und gleicher anteiliger Ausscheidung der ins Blut gelangten Markierungen ergibt sich 0,03 ÷ 0,08 = 0,375, also 37,5 % Aufnahme. Das bloße Massenverhältnis 0,24 ÷ 0,12 = 2 lässt die unterschiedlichen Ausgangsmengen außer Acht. Bei späterem Eintritt und dadurch geringerer Ausscheidung im Zeitfenster wird der Zähler zu klein. Die Rechnung unterschätzt dann die Aufnahme.",
+        "rubric": [
+          "Ich beziehe beide gefundenen Mengen auf ihre jeweiligen Gaben und erkläre den Fehler des bloßen Massenverhältnisses.",
+          "Ich berechne den aufgenommenen Anteil mit der intravenösen Markierung als Vergleich.",
+          "Ich nenne die Bedingung für die Vergleichbarkeit nach dem Eintritt ins Blut.",
+          "Ich leite die Richtung der Verzerrung bei verzögerter Ausscheidung her."
+        ]
+      },
+      {
+        "chapter": "reference",
+        "prompt": "Ein Modell für Zink vergleicht zwei sonst gleiche Gruppen Erwachsener. Für die Ernährung mit mehr Phytat ergibt sich ein höherer Referenzwert für die Zufuhr (PRI). Welche Erklärung folgt daraus am ehesten?",
+        "options": [
+          "Die Zellen müssen bei höherer Phytatzufuhr zwingend mehr Zink pro Enzymmolekül einbauen.",
+          "Der größere PRI bezeichnet die höchste langfristig verträgliche Zinkmenge.",
+          "Alle Personen in der Gruppe benötigen genau die im PRI genannte Menge.",
+          "Ein kleinerer aufgenommener Anteil kann eine höhere Zufuhr erfordern, um dieselbe Menge im Körper verfügbar zu machen."
+        ],
+        "correct": 3,
+        "solution": "Phytat kann Zink im Darm binden. Bei geringerer Aufnahme aus derselben Zufuhr kann der Referenzwert für die Nahrung steigen, obwohl der Bedarf an bereits aufgenommenem Zink gleich bleibt. Der PRI soll den Bedarf fast aller Gesunden der Bezugsgruppe abdecken. Er bestimmt weder die individuelle Bedarfsmenge noch die Obergrenze."
+      },
+      {
+        "chapter": "population",
+        "prompt": "Eine Schulklasse untersucht die Aussagekraft von Jodkonzentrationen im Urin. Die Tabelle zeigt erfundene Einzelproben von sieben Kindern. Bestimme den Median und prüfe, was geschieht, wenn der höchste Wert auf 420 µg/L korrigiert wird. Eine andere Probe enthält 24 µg Jod in 0,20 L. Welche Konzentration ergäbe dieselbe Jodmenge in 0,40 L? Begründe, warum sich aus diesen Angaben weder die Versorgung eines bestimmten Kindes noch die der ganzen Stadt zuverlässig beurteilen lässt.",
+        "table": [
+          [
+            "Proben",
+            "Jod in µg/L"
+          ],
+          [
+            "A bis D",
+            "125, 70, 155, 95"
+          ],
+          [
+            "E bis G",
+            "210, 85, 140"
+          ]
+        ],
+        "solution": "Sortiert lauten die Werte 70, 85, 95, 125, 140, 155 und 210 µg/L. Der vierte Wert ist 125 µg/L. Die Änderung des höchsten Werts verändert seinen Rang und den Median nicht. Die andere Probe enthält zunächst 24 ÷ 0,20 = 120 µg/L, nach Verdünnung 24 ÷ 0,40 = 60 µg/L. Konzentrationen hängen auch vom Flüssigkeitsvolumen und dem Zeitpunkt der Probe ab. Einzelproben bilden die übliche Zufuhr eines Kindes schlecht ab. Sieben Kinder aus einer Klasse sind zudem eine kleine, einseitige Auswahl. Für eine Aussage über die Stadt braucht es eine ausreichend große, repräsentative Stichprobe der Zielgruppe.",
+        "rubric": [
+          "Ich bestimme den Median und erkläre die Wirkung der Korrektur anhand der Rangfolge.",
+          "Ich berechne beide Konzentrationen bei gleicher Jodmenge.",
+          "Ich erkläre eine Grenze der Einzelprobe für die Beurteilung eines Kindes.",
+          "Ich begründe, wie die Auswahl der Kinder die Verallgemeinerung einschränkt."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "In einer erfundenen Studie werden ganze Dörfer per Zufall zwei Salzsorten zugeteilt. Das Ersatzsalz enthält weniger Natrium und mehr Kalium. Berechne die Schlaganfallraten je 1 000 Personenjahre, ihre Differenz und ihr Verhältnis, jeweils Ersatzsalz gegenüber üblichem Salz. Eine Analyse berücksichtigt die Gruppierung nach Dörfern und liefert für das Ratenverhältnis ein 95-%-Konfidenzintervall von 0,52 bis 1,17. Beurteile die Schlagzeile „Mehr Kalium allein verhindert sicher Schlaganfälle“. Warum spielt bei der Unsicherheit die Zuteilung ganzer Dörfer eine Rolle?",
+        "table": [
+          [
+            "Gruppe",
+            "Schlaganfälle",
+            "Personenjahre"
+          ],
+          [
+            "Ersatzsalz",
+            "72",
+            "4 000"
+          ],
+          [
+            "Übliches Salz",
+            "69",
+            "3 000"
+          ]
+        ],
+        "solution": "Die Raten betragen 72 ÷ 4 000 × 1 000 = 18 und 69 ÷ 3 000 × 1 000 = 23 je 1 000 Personenjahre. Trotz mehr Ereignissen ist die erste Rate geringer, da die Beobachtungszeit länger war. Die Differenz beträgt −5 je 1 000 Personenjahre, das Verhältnis 18 ÷ 23 ≈ 0,78. Das Intervall umfasst 1 und lässt sowohl eine niedrigere als auch eine höhere Rate zu. Zudem änderten sich Natrium und Kalium gemeinsam. Um Kalium allein zu beurteilen, müsste etwa die Natriummenge bei beiden Gruppen gleich bleiben. Menschen eines Dorfes teilen Lebensbedingungen und die Zuteilung. Sie wie unabhängig ausgeloste Einzelpersonen zu behandeln, kann die Unsicherheit unterschätzen.",
+        "rubric": [
+          "Ich berechne beide Raten mit der jeweiligen Beobachtungszeit.",
+          "Ich bestimme Differenz und Verhältnis in der gefragten Richtung.",
+          "Ich prüfe die Schlagzeile am Intervall und an der gemeinsamen Änderung zweier Stoffe.",
+          "Ich erkläre den Einfluss der Zuteilung nach Dörfern auf die Unsicherheit."
+        ]
+      }
+    ]
+  }
+]
