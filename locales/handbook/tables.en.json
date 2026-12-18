@@ -1,0 +1,162 @@
+{
+  "sources": {
+    "efsa": "EFSA · EU dietary reference values, tables 2–3, 5, 7, 9 and 11 (2017)",
+    "chloride": "EFSA · Chloride (2019)",
+    "limits": "EFSA and SCF · Upper and safe intake levels, tables 1–3 (2025)",
+    "dge": "DGE · Vitamin A and retinol activity equivalents",
+    "who": "WHO · Healthy diet",
+    "fao": "FAO · Protein quality, table 5 (2013)",
+    "eu": "EU · Regulation 1169/2011, annexes I, XIII and XIV (April 2025)"
+  },
+  "tables": {
+    "vitamins": {
+      "title": "Vitamins · Daily intakes",
+      "intro": "EFSA values for healthy adults outside pregnancy and lactation. For B₁ and B₃ multiply the value given by daily energy in megajoules (MJ).",
+      "headers": ["Vitamin", "Women", "Men", "Type"],
+      "note": "The population reference intake (PRI) meets the needs of almost everyone in a group. An adequate intake (AI) estimates a sufficient intake with more limited evidence. The vitamin D value assumes minimal production in the skin."
+    },
+    "equivalents": {
+      "title": "Vitamin equivalents · Folate, niacin and vitamin A",
+      "intro": "Different forms of a vitamin contribute different amounts of activity. These factors show how EFSA and the German Nutrition Society (DGE) account for the differences.",
+      "headers": ["Reference", "Starting amount", "Contribution"],
+      "note": "Using EFSA's B₉ factors, 100 µg of food folate and 50 µg of added folic acid yield 100 + 1.7 × 50 = 185 µg of dietary folate equivalents (DFE). Lab 13 uses RE for vitamin A. Carotenoid factors here apply to foods."
+    },
+    "minerals": {
+      "title": "Major minerals · Daily intakes",
+      "intro": "EFSA values for healthy adults outside pregnancy and lactation. EFSA distinguishes two age groups for calcium. See the daily planning table for sodium and salt.",
+      "headers": ["Mineral", "Women", "Men", "Type"],
+      "note": "PRI means population reference intake and AI means adequate intake. Salt is a common source of chloride. A gap against the chloride reference alone is no reason to add salt."
+    },
+    "trace-elements": {
+      "title": "Trace elements · Daily intakes",
+      "intro": "EFSA values for healthy adults outside pregnancy and lactation. The iron reference for women changes after menopause. Zinc has a separate table.",
+      "headers": ["Trace element", "Women", "Men", "Type"],
+      "note": "PRI means population reference intake and AI means adequate intake. The German food composition database BLS 4.0 has no matching value for selenium, so Lab 13 leaves that amount open."
+    },
+    "zinc": {
+      "title": "Zinc · Effect of phytate",
+      "intro": "Phytate can bind zinc in the gut. The population reference intake (PRI) for zinc rises with daily phytate intake in healthy adults outside pregnancy and lactation.",
+      "headers": ["Daily phytate", "Zinc · Women", "Zinc · Men"],
+      "note": "All quantities are daily amounts. Lab 13 lets you choose one of these four examples. Its basket data alone cannot establish phytate intake."
+    },
+    "macronutrients": {
+      "title": "Daily planning · Macronutrients, water and salt",
+      "intro": "For healthy adults outside pregnancy and lactation. EFSA expresses protein relative to body weight and carbohydrate and fat ranges relative to total daily energy.",
+      "headers": ["Quantity", "Per day", "Basis"],
+      "note": "Water includes food and drinks. The WHO limits for sodium and salt describe the same exposure. A food label counts 1 g of sodium as 2.5 g of salt."
+    },
+    "fatty-acids": {
+      "title": "Fatty acids · Energy shares and amounts",
+      "intro": "Values for healthy adults outside pregnancy and lactation. Percentages refer to total daily energy. LA and ALA are essential fatty acids.",
+      "headers": ["Fatty acids", "Per day", "Basis"],
+      "note": "EPA stands for eicosapentaenoic acid and DHA for docosahexaenoic acid. The 250 mg applies to the two combined. ALA is counted separately."
+    },
+    "amino-acids": {
+      "title": "Essential amino acids · Protein quality",
+      "intro": "The FAO scoring pattern for older children, adolescents and adults describes one gram of protein. DIAAS compares the amount of each amino acid digested by the end of the small intestine with this pattern.",
+      "headers": ["Amino acid or group", "Code", "mg/g protein"],
+      "note": "Methionine and phenylalanine are essential. Each shares a row with another amino acid that also counts towards the group total. The exercise in Lab 06 uses simplified example figures."
+    },
+    "energy-factors": {
+      "title": "Energy value · Energy per gram",
+      "intro": "For EU nutrition labels, multiply each component's mass in grams by its factor. Add the contributions separately for each column.",
+      "headers": ["Component", "kJ/g", "kcal/g"],
+      "note": "Count sugars only once as part of carbohydrate. Erythritol has its own factor. EU rules specify rounded values for both columns, so converting one total to the other can give a slightly different result."
+    },
+    "food-labels": {
+      "title": "EU labels · Adult reference intakes",
+      "intro": "These standard figures form the basis of percentages on food packaging. The planning references in Lab 13 serve a different purpose.",
+      "headers": ["Energy or nutrient", "100% on the label"],
+      "note": "A portion containing 50 µg of folic acid provides 25% of the EU label reference. EFSA uses dietary folate equivalents for planning. The label reference for salt also differs from the WHO limit."
+    },
+    "upper-levels": {
+      "title": "Tolerable upper intake levels · UL",
+      "intro": "Selected EFSA and SCF values for healthy adults. The UL is the highest long-term daily intake expected to pose no risk of harm. It serves as a ceiling.",
+      "headers": ["Nutrient", "Daily UL", "What counts?"],
+      "note": "For B₉, count added folic acid and the authorised calcium and glucosamine salts of 5-methyltetrahydrofolate together. Exclude naturally occurring food folate. The folate balance in Lab 13 cannot check this UL."
+    },
+    "safe-levels": {
+      "title": "Safe levels of intake · Iron, manganese and fluoride",
+      "intro": "For these substances the evidence was insufficient to establish a UL in adults. EFSA has reasonable confidence that daily intakes up to these levels pose no risk of harm.",
+      "headers": ["Substance", "Per day", "What counts?"],
+      "note": "A higher intake alone cannot establish a health risk here. These figures should never be used as intake targets for a basket."
+    }
+  },
+  "names": {
+    "VITA": "Vitamin A · RE",
+    "THIA": "B₁ · Thiamine",
+    "RIBF": "B₂ · Riboflavin",
+    "NIAEQ": "B₃ · Niacin equivalents",
+    "PANTAC": "B₅ · Pantothenic acid",
+    "VITB6": "Vitamin B₆",
+    "BIOT": "B₇ · Biotin",
+    "FOL": "B₉ · Dietary folate equivalents (DFE)",
+    "VITB12": "B₁₂ · Cobalamin",
+    "VITE": "Vitamin E · α-Tocopherol",
+    "VITK1": "Vitamin K · Phylloquinone",
+    "CA25": "Calcium · Age 25 and over",
+    "ID": "Iodine",
+    "RETOL": "Preformed vitamin A"
+  },
+  "youngCalcium": "Calcium · Ages 18–24",
+  "earlyIron": "Iron · Before menopause",
+  "laterIron": "Iron · After menopause",
+  "bodyMass": "Body weight · PRI",
+  "energyShare": "Daily energy · Range",
+  "women": "Women · AI",
+  "men": "Men · AI",
+  "whoLimit": "WHO limit",
+  "folicAcid": "B₉ · Folic acid and 5-MTHF",
+  "scope": {
+    "total": "Total intake",
+    "RETOL": "Retinol and retinyl esters in µg RE",
+    "FOL": "Additions to foods and supplements",
+    "VITD": "Total intake in vitamin D equivalents",
+    "FD": "All sources, including swallowed toothpaste"
+  },
+  "equivalents": [
+    ["B₉ · Folate", "1 µg of food folate", "1 µg DFE"],
+    ["B₉ · Folic acid", "1 µg of added folic acid with a meal", "1.7 µg DFE"],
+    ["B₃ · Niacin", "1 mg of niacin or 60 mg of tryptophan", "1 mg NE"],
+    ["Vitamin A · EFSA", "1 µg of retinol, 6 µg of β-carotene or 12 µg of α-carotene", "1 µg RE"],
+    ["Vitamin A · DGE", "1 µg of retinol, 12 µg of β-carotene or 24 µg of α-carotene", "1 µg RAE"]
+  ],
+  "fattyAcids": [
+    ["Linoleic acid (LA) · Omega-6", "4%", "EFSA · AI"],
+    ["α-Linolenic acid (ALA) · Omega-3", "0.5%", "EFSA · AI"],
+    ["EPA + DHA · Omega-3", "250 mg", "EFSA · AI"],
+    ["Saturated fatty acids", "≤ 10%", "WHO · Limit"],
+    ["Trans fatty acids", "≤ 1%", "WHO · Limit"]
+  ],
+  "aminoAcids": {
+    "His": "Histidine",
+    "Ile": "Isoleucine",
+    "Leu": "Leucine",
+    "Lys": "Lysine",
+    "Met + Cys": "Methionine + cysteine",
+    "Phe + Tyr": "Phenylalanine + tyrosine",
+    "Thr": "Threonine",
+    "Trp": "Tryptophan",
+    "Val": "Valine"
+  },
+  "energyNames": {
+    "CHO": "Carbohydrate excluding polyols",
+    "ALC": "Alcohol (ethanol)",
+    "polyols": "Polyols except erythritol",
+    "erythritol": "Erythritol",
+    "organic": "Organic acids",
+    "salatrims": "Salatrims"
+  },
+  "labelNames": {
+    "FAT": "Total fat",
+    "FASAT": "Saturates",
+    "SUGAR": "Sugars",
+    "VITA": "Vitamin A",
+    "NIAEQ": "B₃ · Niacin",
+    "FOL": "B₉ · Folic acid",
+    "VITB12": "Vitamin B₁₂",
+    "VITE": "Vitamin E",
+    "VITK1": "Vitamin K",
+    "CR": "Chromium"
+  }
+}

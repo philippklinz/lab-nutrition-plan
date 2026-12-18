@@ -1,0 +1,160 @@
+{
+  "sources": {
+    "efsa": "EFSA · Referenzwerte der EU, Tabellen 2–3, 5, 7, 9 und 11 (2017)",
+    "chloride": "EFSA · Chlorid (2019)",
+    "limits": "EFSA und SCF · Höchstmengen und sichere Zufuhrmengen, Tabellen 1–3 (2025)",
+    "dge": "DGE · Vitamin A und Retinolaktivitätsäquivalente",
+    "who": "WHO · Gesunde Ernährung",
+    "fao": "FAO · Proteinqualität, Tabelle 5 (2013)",
+    "eu": "EU · Verordnung 1169/2011, Anhänge I, XIII und XIV (Stand April 2025)"
+  },
+  "tables": {
+    "vitamins": {
+      "title": "Vitamine · Tageszufuhr",
+      "intro": "EFSA-Werte für gesunde Erwachsene außerhalb von Schwangerschaft und Stillzeit. Bei B₁ und B₃ multiplizierst du den Tabellenwert mit der täglichen Energie in Megajoule (MJ).",
+      "headers": ["Vitamin", "Frauen", "Männer", "Typ"],
+      "note": "Die Referenzzufuhr für die Bevölkerung (PRI) deckt den Bedarf fast aller Gruppenmitglieder. Für eine angemessene Zufuhr (AI) schätzt die EFSA einen ausreichenden Wert. Bei Vitamin D setzt sie eine minimale Bildung in der Haut voraus."
+    },
+    "equivalents": {
+      "title": "Vitaminäquivalente · Folat, Niacin und Vitamin A",
+      "intro": "Verschiedene Formen eines Vitamins tragen unterschiedlich zur Versorgung bei. Die Tabelle zeigt, wie die EFSA und die DGE die Mengen für den Vergleich gewichten.",
+      "headers": ["Bezugsgröße", "Ausgangsmenge", "Beitrag"],
+      "note": "Nach EFSA ergeben 100 µg Nahrungsfolat und 50 µg zugesetzte Folsäure für B₉ zusammen 100 + 1,7 × 50 = 185 µg Folat-Äquivalente (DFE). Für Vitamin A verwendet Labor 13 RE. Die Umrechnung von Carotinoiden bezieht sich hier auf Lebensmittel."
+    },
+    "minerals": {
+      "title": "Mengenelemente · Tageszufuhr",
+      "intro": "EFSA-Werte für gesunde Erwachsene außerhalb von Schwangerschaft und Stillzeit. Bei Calcium unterscheidet die EFSA zwei Altersgruppen. Natrium und Salz stehen bei den Orientierungswerten für die Tagesplanung.",
+      "headers": ["Mineralstoff", "Frauen", "Männer", "Typ"],
+      "note": "PRI bezeichnet die Referenzzufuhr für die Bevölkerung, AI die angemessene Zufuhr. Chlorid stammt oft aus Kochsalz. Sein Wert ist kein Grund, zusätzlich zu salzen."
+    },
+    "trace-elements": {
+      "title": "Spurenelemente · Tageszufuhr",
+      "intro": "EFSA-Werte für gesunde Erwachsene außerhalb von Schwangerschaft und Stillzeit. Bei Eisen unterscheiden sich die Referenzen für Frauen vor und nach der Menopause. Zink hat eine eigene Tabelle.",
+      "headers": ["Spurenelement", "Frauen", "Männer", "Typ"],
+      "note": "PRI bedeutet Referenzzufuhr für die Bevölkerung, AI angemessene Zufuhr. Für Selen fehlt im Bundeslebensmittelschlüssel 4.0 eine passende Messgröße. Die Bilanz in Labor 13 lässt diese Menge offen."
+    },
+    "zinc": {
+      "title": "Zink · Einfluss von Phytat",
+      "intro": "Phytat kann im Darm Zink binden. Mit der täglichen Phytatmenge steigt die Referenzzufuhr für Zink (PRI) bei gesunden Erwachsenen außerhalb von Schwangerschaft und Stillzeit.",
+      "headers": ["Phytat pro Tag", "Zink · Frauen", "Zink · Männer"],
+      "note": "Alle Mengen gelten pro Tag. Labor 13 lässt dich eines dieser vier Beispiele auswählen. Aus dem Warenkorb allein lässt sich die Phytatzufuhr dort nicht bestimmen."
+    },
+    "macronutrients": {
+      "title": "Tagesplanung · Makronährstoffe, Wasser und Salz",
+      "intro": "Für gesunde Erwachsene außerhalb von Schwangerschaft und Stillzeit. Die EFSA bezieht Protein auf das Körpergewicht und die Bereiche für Kohlenhydrate und Fett auf die gesamte Tagesenergie.",
+      "headers": ["Größe", "Pro Tag", "Bezug"],
+      "note": "Wasser aus Speisen und Getränken zählt zusammen. Die WHO-Grenzen für Salz und Natrium beschreiben denselben Sachverhalt. Ein Gramm Natrium entspricht auf dem Etikett 2,5 g Salz."
+    },
+    "fatty-acids": {
+      "title": "Fettsäuren · Energieanteile und Mengen",
+      "intro": "Werte für gesunde Erwachsene außerhalb von Schwangerschaft und Stillzeit. Prozentangaben beziehen sich auf die gesamte Tagesenergie. LA und ALA sind essenzielle Fettsäuren.",
+      "headers": ["Fettsäuren", "Pro Tag", "Bezug"],
+      "note": "EPA steht für Eicosapentaensäure und DHA für Docosahexaensäure. Die 250 mg gelten für die Summe beider Fettsäuren. ALA wird getrennt erfasst."
+    },
+    "amino-acids": {
+      "title": "Essenzielle Aminosäuren · Proteinqualität",
+      "intro": "Das FAO-Referenzmuster für ältere Kinder, Jugendliche und Erwachsene beschreibt ein Gramm Protein. Für den DIAAS vergleichst du damit die Menge jeder Aminosäure, die bis zum Ende des Dünndarms verdaut wurde.",
+      "headers": ["Aminosäure oder Gruppe", "Kürzel", "mg/g Protein"],
+      "note": "Methionin und Phenylalanin sind essenziell. Für die Bewertung zählt jeweils auch der zweite Stoff der Gruppe mit. Labor 06 verwendet zum Üben vereinfachte Beispielzahlen."
+    },
+    "energy-factors": {
+      "title": "Brennwert · Energie pro Gramm",
+      "intro": "Für die Nährwertkennzeichnung in der EU multiplizierst du die Masse jeder Komponente in Gramm mit dem passenden Faktor. Addiere die Beiträge je Spalte.",
+      "headers": ["Komponente", "kJ/g", "kcal/g"],
+      "note": "Rechne Zucker nur einmal als Teil der Kohlenhydrate ein. Erythrit hat einen eigenen Faktor. Die EU legt gerundete Werte für beide Spalten fest, daher kann eine direkte Umrechnung der Summe leicht abweichen."
+    },
+    "food-labels": {
+      "title": "EU-Etikett · Referenzmengen für Erwachsene",
+      "intro": "Diese einheitlichen Werte bilden die Grundlage für Prozentangaben auf Verpackungen. Die Referenzen für die Planung in Labor 13 haben einen anderen Zweck.",
+      "headers": ["Energie oder Nährstoff", "100 % auf dem Etikett"],
+      "note": "Eine Portion mit 50 µg Folsäure erreicht 25 % des EU-Etikettenwerts. Bei der Ernährungsplanung verwendet die EFSA dagegen Folat-Äquivalente. Auch der Etikettenwert für Salz unterscheidet sich von der WHO-Grenze."
+    },
+    "upper-levels": {
+      "title": "Tolerierbare Höchstmengen · UL",
+      "intro": "Ausgewählte EFSA- und SCF-Werte für gesunde Erwachsene. Der UL beschreibt eine langfristige tägliche Zufuhr, bei der keine gesundheitlichen Schäden zu erwarten sind. Er dient als Obergrenze.",
+      "headers": ["Nährstoff", "UL pro Tag", "Was zählt mit?"],
+      "note": "Bei B₉ zählen zugesetzte Folsäure und die zugelassenen Calcium- und Glucosaminsalze von 5-Methyltetrahydrofolat zusammen. Natürliches Nahrungsfolat bleibt außen vor. Die Folatbilanz in Labor 13 kann diesen UL nicht prüfen."
+    },
+    "safe-levels": {
+      "title": "Sichere Zufuhrmengen · Eisen, Mangan und Fluorid",
+      "intro": "Für diese Stoffe reichten die Daten bei Erwachsenen nicht aus, um einen UL abzuleiten. Bis zu den angegebenen Tagesmengen geht die EFSA mit hinreichender Sicherheit davon aus, dass keine Schäden auftreten.",
+      "headers": ["Stoff", "Pro Tag", "Was zählt mit?"],
+      "note": "Eine höhere Zufuhr allein belegt hier kein Gesundheitsrisiko. Die Werte sind auch keine Zielmengen für einen Warenkorb."
+    }
+  },
+  "names": {
+    "VITA": "Vitamin A · RE",
+    "THIA": "B₁ · Thiamin",
+    "RIBF": "B₂ · Riboflavin",
+    "NIAEQ": "B₃ · Niacin-Äquivalente",
+    "PANTAC": "B₅ · Pantothensäure",
+    "VITB6": "Vitamin B₆",
+    "BIOT": "B₇ · Biotin",
+    "FOL": "B₉ · Folat-Äquivalente (DFE)",
+    "VITB12": "B₁₂ · Cobalamin",
+    "VITE": "Vitamin E · α-Tocopherol",
+    "VITK1": "Vitamin K · Phyllochinon",
+    "CA25": "Calcium ab 25 Jahren",
+    "ID": "Jod",
+    "RETOL": "Vitamin A · vorgebildet"
+  },
+  "youngCalcium": "Calcium · 18–24 Jahre",
+  "earlyIron": "Eisen · vor der Menopause",
+  "laterIron": "Eisen · nach der Menopause",
+  "bodyMass": "Körpergewicht · PRI",
+  "energyShare": "Tagesenergie · Bereich",
+  "women": "Frauen · AI",
+  "men": "Männer · AI",
+  "whoLimit": "WHO-Grenze",
+  "folicAcid": "B₉ · Folsäure und 5-MTHF",
+  "scope": {
+    "total": "Gesamte Zufuhr",
+    "RETOL": "Retinol und Retinylester in µg RE",
+    "FOL": "Zusätze in Lebensmitteln und Präparaten",
+    "VITD": "Gesamte Zufuhr in Vitamin-D-Äquivalenten",
+    "FD": "Alle Quellen, auch verschluckte Zahnpasta"
+  },
+  "equivalents": [
+    ["B₉ · Folat", "1 µg Nahrungsfolat", "1 µg DFE"],
+    ["B₉ · Folsäure", "1 µg zugesetzte Folsäure mit einer Mahlzeit", "1,7 µg DFE"],
+    ["B₃ · Niacin", "1 mg Niacin oder 60 mg Tryptophan", "1 mg NE"],
+    ["Vitamin A · EFSA", "1 µg Retinol, 6 µg β-Carotin oder 12 µg α-Carotin", "1 µg RE"],
+    ["Vitamin A · DGE", "1 µg Retinol, 12 µg β-Carotin oder 24 µg α-Carotin", "1 µg RAE"]
+  ],
+  "fattyAcids": [
+    ["Linolsäure (LA) · Omega-6", "4 %", "EFSA · AI"],
+    ["α-Linolensäure (ALA) · Omega-3", "0,5 %", "EFSA · AI"],
+    ["EPA + DHA · Omega-3", "250 mg", "EFSA · AI"],
+    ["Gesättigte Fettsäuren", "≤ 10 %", "WHO · Grenze"],
+    ["Transfettsäuren", "≤ 1 %", "WHO · Grenze"]
+  ],
+  "aminoAcids": {
+    "His": "Histidin",
+    "Ile": "Isoleucin",
+    "Leu": "Leucin",
+    "Lys": "Lysin",
+    "Met + Cys": "Methionin + Cystein",
+    "Phe + Tyr": "Phenylalanin + Tyrosin",
+    "Thr": "Threonin",
+    "Trp": "Tryptophan",
+    "Val": "Valin"
+  },
+  "energyNames": {
+    "CHO": "Kohlenhydrate ohne Polyole",
+    "ALC": "Alkohol (Ethanol)",
+    "polyols": "Polyole außer Erythrit",
+    "erythritol": "Erythrit",
+    "organic": "Organische Säuren",
+    "salatrims": "Salatrims"
+  },
+  "labelNames": {
+    "SUGAR": "Zucker",
+    "VITA": "Vitamin A",
+    "NIAEQ": "B₃ · Niacin",
+    "FOL": "B₉ · Folsäure",
+    "VITB12": "Vitamin B₁₂",
+    "VITE": "Vitamin E",
+    "VITK1": "Vitamin K",
+    "CR": "Chrom"
+  }
+}

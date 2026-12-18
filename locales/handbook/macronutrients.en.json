@@ -1,0 +1,2316 @@
+[
+  {
+    "id": "carbohydrate",
+    "term": "Carbohydrates",
+    "aliases": [
+      "Saccharides",
+      "Carbs"
+    ],
+    "brief": "This family includes sugars and chains of sugar units such as starch and cellulose.",
+    "detail": "EU nutrition labels list fibre separately from available carbohydrate.",
+    "links": [
+      "04/basics",
+      "04/labels",
+      "09/fibre"
+    ],
+    "related": [
+      "sugars",
+      "starch",
+      "fibre"
+    ],
+    "nutrient": "CHO"
+  },
+  {
+    "id": "sugars",
+    "term": "Sugars",
+    "aliases": [
+      "Total sugars",
+      "of which sugars"
+    ],
+    "brief": "On EU labels, sugars include all monosaccharides and disaccharides in a food.",
+    "detail": "This includes lactose naturally present in yoghurt, so the figure alone cannot tell you how much sugar was added.",
+    "links": [
+      "04/labels",
+      "04/pairs"
+    ],
+    "related": [
+      "monosaccharide",
+      "disaccharide",
+      "sucrose"
+    ],
+    "nutrient": "SUGAR"
+  },
+  {
+    "id": "monosaccharide",
+    "term": "Monosaccharide",
+    "aliases": [
+      "Simple sugar",
+      "Monosaccharides"
+    ],
+    "brief": "A monosaccharide consists of one sugar unit.",
+    "detail": "Intestinal cells use different transport proteins to take up glucose, fructose and galactose.",
+    "links": [
+      "04/sugars",
+      "01/sugars"
+    ],
+    "related": [
+      "glucose",
+      "galactose",
+      "fructose"
+    ],
+    "nutrient": "MNSAC"
+  },
+  {
+    "id": "glucose",
+    "term": "Glucose",
+    "aliases": [
+      "Dextrose",
+      "D-glucose",
+      "Grape sugar"
+    ],
+    "brief": "Glucose is a simple sugar and an important fuel for cells.",
+    "detail": "Digestion breaks long chains of starch down into individual glucose molecules.",
+    "links": [
+      "04/glucose",
+      "04/sugars",
+      "02/glucose"
+    ],
+    "related": [
+      "blood-glucose",
+      "glycogen",
+      "starch"
+    ],
+    "nutrient": "GLUS"
+  },
+  {
+    "id": "fructose",
+    "term": "Fructose",
+    "aliases": [
+      "Fruit sugar"
+    ],
+    "brief": "Fructose is a simple sugar found in fruit and one of the two units of sucrose.",
+    "detail": "It has the same molecular formula as glucose, C₆H₁₂O₆, but its atoms are arranged differently.",
+    "links": [
+      "04/fructose",
+      "04/absorption",
+      "04/sugars"
+    ],
+    "related": [
+      "sucrose",
+      "glucose",
+      "glut5"
+    ],
+    "nutrient": "FRUS"
+  },
+  {
+    "id": "galactose",
+    "term": "Galactose",
+    "aliases": [],
+    "brief": "Galactose is the simple sugar paired with glucose in lactose.",
+    "detail": "The liver can convert galactose into intermediates of glucose metabolism.",
+    "links": [
+      "04/fructose",
+      "04/lactose"
+    ],
+    "related": [
+      "lactose",
+      "glucose",
+      "isomer"
+    ],
+    "nutrient": "GALS"
+  },
+  {
+    "id": "isomer",
+    "term": "Isomers",
+    "aliases": [
+      "Isomerism"
+    ],
+    "brief": "Isomers share a molecular formula but differ in how their atoms connect or are arranged in space.",
+    "detail": "D-glucose and D-galactose differ in the arrangement at carbon 4.",
+    "links": [
+      "04/sugars",
+      "05/geometry"
+    ],
+    "related": [
+      "glucose",
+      "fructose",
+      "anomer"
+    ]
+  },
+  {
+    "id": "anomer",
+    "term": "Anomers",
+    "aliases": [
+      "α-glucose",
+      "β-glucose"
+    ],
+    "brief": "These forms of a sugar differ only at the stereocentre created when the ring closes.",
+    "detail": "In glucose, the orientation of the OH group at C1 determines whether the form is α or β.",
+    "links": [
+      "04/rings",
+      "09/geometry"
+    ],
+    "related": [
+      "glycosidic-bond",
+      "isomer"
+    ]
+  },
+  {
+    "id": "glycosidic-bond",
+    "term": "Glycosidic bond",
+    "aliases": [
+      "O-glycosidic linkage"
+    ],
+    "brief": "In these carbohydrates, an oxygen atom links the anomeric carbon of a sugar to another unit.",
+    "detail": "The α(1→4) notation for maltose records the orientation at the first carbon and the positions joined.",
+    "links": [
+      "04/linkage",
+      "09/geometry"
+    ],
+    "related": [
+      "anomer",
+      "maltose",
+      "cellulose"
+    ]
+  },
+  {
+    "id": "disaccharide",
+    "term": "Disaccharide",
+    "aliases": [
+      "Double sugar",
+      "Disaccharides"
+    ],
+    "brief": "Two simple sugars joined by a glycosidic bond form a disaccharide.",
+    "detail": "Splitting that bond by hydrolysis consumes one water molecule.",
+    "links": [
+      "04/pairs",
+      "04/hydrolysis"
+    ],
+    "related": [
+      "lactose",
+      "maltose",
+      "sucrose"
+    ],
+    "nutrient": "DISAC"
+  },
+  {
+    "id": "sucrose",
+    "term": "Sucrose",
+    "aliases": [
+      "Table sugar",
+      "Cane sugar",
+      "Beet sugar"
+    ],
+    "brief": "Sucrose is a disaccharide made of glucose and fructose.",
+    "detail": "Sucrase splits the bond between these units in the small intestine.",
+    "links": [
+      "04/pairs",
+      "04/absorption"
+    ],
+    "related": [
+      "glucose",
+      "fructose",
+      "disaccharide"
+    ],
+    "nutrient": "SUCS"
+  },
+  {
+    "id": "lactose",
+    "term": "Lactose",
+    "aliases": [
+      "Milk sugar"
+    ],
+    "brief": "The natural sugar in milk consists of glucose and galactose.",
+    "detail": "If undigested lactose reaches the colon, bacteria can convert some of it into gases.",
+    "links": [
+      "04/lactose",
+      "04/pairs"
+    ],
+    "related": [
+      "galactose",
+      "lactase",
+      "disaccharide"
+    ],
+    "nutrient": "LACS"
+  },
+  {
+    "id": "lactase",
+    "term": "Lactase",
+    "aliases": [],
+    "brief": "This enzyme on the brush border of the small intestine splits lactose.",
+    "detail": "The amount of intact lactose that passes on depends in part on enzyme activity and the amount consumed.",
+    "links": [
+      "04/lactose",
+      "06/catalysis"
+    ],
+    "related": [
+      "lactose",
+      "galactose"
+    ]
+  },
+  {
+    "id": "maltose",
+    "term": "Maltose",
+    "aliases": [
+      "Malt sugar"
+    ],
+    "brief": "Maltose consists of two glucose units linked by an α(1→4) bond.",
+    "detail": "It is one of the products formed when amylase breaks down starch.",
+    "links": [
+      "04/pairs",
+      "04/digestion",
+      "04/kinetics"
+    ],
+    "related": [
+      "glucose",
+      "starch",
+      "glycosidic-bond"
+    ],
+    "nutrient": "MALS"
+  },
+  {
+    "id": "polyols",
+    "term": "Polyols",
+    "aliases": [
+      "Sugar alcohols"
+    ],
+    "brief": "For EU nutrition labelling, polyols are alcohols with more than two hydroxyl groups.",
+    "detail": "On EU labels, sorbitol and xylitol count towards carbohydrate but are excluded from the sugars figure.",
+    "links": [
+      "04/labels",
+      "03/food"
+    ],
+    "related": [
+      "sugars",
+      "carbohydrate"
+    ],
+    "nutrient": "POLYL"
+  },
+  {
+    "id": "polysaccharide",
+    "term": "Polysaccharide",
+    "aliases": [
+      "Polysaccharides"
+    ],
+    "brief": "A polysaccharide contains many sugar units joined by glycosidic bonds.",
+    "detail": "The links explain why human digestive enzymes break down starch while leaving cellulose largely intact.",
+    "links": [
+      "04/polymers",
+      "09/chains"
+    ],
+    "related": [
+      "starch",
+      "cellulose",
+      "glycogen"
+    ]
+  },
+  {
+    "id": "starch",
+    "term": "Starch",
+    "aliases": [
+      "Plant starch"
+    ],
+    "brief": "Plants store glucose as starch, usually a mixture of amylose and amylopectin.",
+    "detail": "Potato starch granules contain both kinds of chain. The food explorer also counts glycogen and dextrins in the starch value.",
+    "links": [
+      "04/polymers",
+      "04/cooking",
+      "09/starch"
+    ],
+    "related": [
+      "amylose",
+      "amylopectin",
+      "resistant-starch"
+    ],
+    "nutrient": "STARCH"
+  },
+  {
+    "id": "amylose",
+    "term": "Amylose",
+    "aliases": [],
+    "brief": "This component of starch consists mainly of unbranched α(1→4) chains of glucose units.",
+    "detail": "Neighbouring chains can realign as cooked starch cools.",
+    "links": [
+      "04/polymers",
+      "04/cooking"
+    ],
+    "related": [
+      "amylopectin",
+      "starch",
+      "retrogradation"
+    ]
+  },
+  {
+    "id": "amylopectin",
+    "term": "Amylopectin",
+    "aliases": [],
+    "brief": "Amylopectin is the highly branched component of starch.",
+    "detail": "At each branch point, an α(1→6) bond joins a side chain to another chain.",
+    "links": [
+      "04/branching",
+      "04/polymers"
+    ],
+    "related": [
+      "starch",
+      "glycogen",
+      "amylose"
+    ]
+  },
+  {
+    "id": "gelatinisation",
+    "term": "Gelatinisation",
+    "aliases": [
+      "Gelatinization",
+      "Starch gelatinisation"
+    ],
+    "brief": "When heated with enough water, starch granules swell and lose part of their ordered structure.",
+    "detail": "This often makes the chains more accessible to digestive enzymes.",
+    "links": [
+      "04/cooking",
+      "09/starch"
+    ],
+    "related": [
+      "starch",
+      "retrogradation"
+    ]
+  },
+  {
+    "id": "retrogradation",
+    "term": "Retrogradation",
+    "aliases": [],
+    "brief": "Sections of gelatinised starch chains realign during cooling and storage.",
+    "detail": "As a result, some starch in cooled potatoes may escape small intestinal digestion.",
+    "links": [
+      "04/cooking",
+      "04/evidence",
+      "09/starch"
+    ],
+    "related": [
+      "resistant-starch",
+      "gelatinisation",
+      "amylose"
+    ]
+  },
+  {
+    "id": "glycogen",
+    "term": "Glycogen",
+    "aliases": [],
+    "brief": "Glycogen is a highly branched glucose store in animal cells.",
+    "detail": "The liver can release glucose from this store into the blood, while muscles use their own glycogen locally.",
+    "links": [
+      "04/glycogen",
+      "04/branching",
+      "02/reserves"
+    ],
+    "related": [
+      "glucose",
+      "glycogenolysis",
+      "amylopectin"
+    ]
+  },
+  {
+    "id": "glycogenolysis",
+    "term": "Glycogenolysis",
+    "aliases": [
+      "Glycogen breakdown"
+    ],
+    "brief": "Glycogenolysis breaks glycogen down mainly into glucose 1-phosphate.",
+    "detail": "After conversion to glucose 6-phosphate, the muscle can use the product in glycolysis.",
+    "links": [
+      "04/glycogen",
+      "04/fasting",
+      "02/reserves"
+    ],
+    "related": [
+      "glycogen",
+      "blood-glucose"
+    ]
+  },
+  {
+    "id": "glut5",
+    "term": "GLUT5",
+    "aliases": [
+      "Fructose transporter",
+      "SLC2A5"
+    ],
+    "brief": "GLUT5 is a transport protein for fructose.",
+    "detail": "It allows fructose to move from the intestinal lumen into the cell down its concentration gradient.",
+    "links": [
+      "04/absorption",
+      "04/fructose"
+    ],
+    "related": [
+      "fructose",
+      "monosaccharide"
+    ]
+  },
+  {
+    "id": "blood-glucose",
+    "term": "Blood glucose",
+    "aliases": [
+      "Blood sugar",
+      "Glycaemia",
+      "Glycemia"
+    ],
+    "brief": "Blood glucose refers to the concentration of glucose in the blood.",
+    "detail": "This value can stay constant even while equal amounts of glucose enter and leave the blood.",
+    "links": [
+      "04/glucose",
+      "04/regulation",
+      "02/signals"
+    ],
+    "related": [
+      "glucose",
+      "glycogen",
+      "incremental-area"
+    ]
+  },
+  {
+    "id": "incremental-area",
+    "term": "Incremental area under the curve",
+    "aliases": [
+      "iAUC"
+    ],
+    "brief": "In GI testing this is the area between the glucose curve and baseline, counting only areas above baseline.",
+    "detail": "A brief high rise and a longer shallow rise can give the same area.",
+    "links": [
+      "04/curve",
+      "04/index"
+    ],
+    "related": [
+      "blood-glucose",
+      "glycaemic-index"
+    ]
+  },
+  {
+    "id": "glycaemic-index",
+    "term": "Glycaemic index",
+    "aliases": [
+      "GI",
+      "Glycemic index"
+    ],
+    "brief": "GI compares the blood glucose response to a food with that to a reference for equal amounts of available carbohydrate.",
+    "detail": "The individual ratios of incremental areas are averaged and multiplied by 100.",
+    "links": [
+      "04/index",
+      "04/curve",
+      "04/load"
+    ],
+    "related": [
+      "incremental-area",
+      "glycaemic-load"
+    ]
+  },
+  {
+    "id": "glycaemic-load",
+    "term": "Glycaemic load",
+    "aliases": [
+      "GL",
+      "Glycemic load"
+    ],
+    "brief": "GL combines the glycaemic index with the amount of available carbohydrate in a serving.",
+    "detail": "A GI of 60 and 20 g of available carbohydrate give 60 × 20 / 100 = 12.",
+    "links": [
+      "04/load",
+      "04/index"
+    ],
+    "related": [
+      "glycaemic-index",
+      "carbohydrate"
+    ]
+  },
+  {
+    "id": "fat",
+    "term": "Fat",
+    "aliases": [
+      "Dietary fat",
+      "Total fat"
+    ],
+    "brief": "Fat is an energy-rich nutrient found in foods mainly as triglycerides.",
+    "detail": "Butter and rapeseed oil contain different mixtures of fatty acids.",
+    "links": [
+      "05/fat",
+      "05/labels",
+      "03/food"
+    ],
+    "related": [
+      "triglyceride",
+      "lipid",
+      "fatty-acid"
+    ],
+    "nutrient": "FAT"
+  },
+  {
+    "id": "lipid",
+    "term": "Lipids",
+    "aliases": [
+      "Lipid"
+    ],
+    "brief": "Lipids are a diverse family of molecules with water-repelling regions.",
+    "detail": "They include storage fats, membrane phospholipids and cholesterol.",
+    "links": [
+      "05/fat",
+      "05/membrane",
+      "02/lipids"
+    ],
+    "related": [
+      "triglyceride",
+      "phospholipid",
+      "cholesterol"
+    ]
+  },
+  {
+    "id": "triglyceride",
+    "term": "Triglyceride",
+    "aliases": [
+      "Triacylglycerol",
+      "TAG",
+      "Neutral fat",
+      "Triglycerides"
+    ],
+    "brief": "A triglyceride consists of glycerol joined to three fatty acid residues by ester bonds.",
+    "detail": "Fat cells store many of these molecules in lipid droplets.",
+    "links": [
+      "05/fat",
+      "05/glycerol",
+      "05/storage"
+    ],
+    "related": [
+      "glycerol",
+      "ester-bond",
+      "fatty-acid"
+    ]
+  },
+  {
+    "id": "glycerol",
+    "term": "Glycerol",
+    "aliases": [
+      "Glycerine",
+      "Glycerin",
+      "Propane-1,2,3-triol"
+    ],
+    "brief": "Glycerol is an alcohol with three carbon atoms and three hydroxyl groups.",
+    "detail": "Each group can form an ester bond with a fatty acid.",
+    "links": [
+      "05/alcohol",
+      "05/glycerol",
+      "04/fasting"
+    ],
+    "related": [
+      "triglyceride",
+      "ester-bond"
+    ]
+  },
+  {
+    "id": "ester-bond",
+    "term": "Ester bond",
+    "aliases": [
+      "Ester linkage"
+    ],
+    "brief": "In a fat, the –C(=O)–O– group joins the acid residue to the alcohol residue.",
+    "detail": "During digestion, lipases split these bonds using water.",
+    "links": [
+      "05/glycerol",
+      "05/digestion"
+    ],
+    "related": [
+      "glycerol",
+      "triglyceride",
+      "monoacylglycerol"
+    ]
+  },
+  {
+    "id": "fatty-acid",
+    "term": "Fatty acid",
+    "aliases": [
+      "Fatty acids"
+    ],
+    "brief": "A fatty acid contains a hydrocarbon chain with a carboxyl group at one end.",
+    "detail": "The shorthand 18:2 means 18 carbon atoms and two carbon–carbon double bonds.",
+    "links": [
+      "05/acid",
+      "05/saturation",
+      "05/omega"
+    ],
+    "related": [
+      "saturated-fat",
+      "unsaturated-fat",
+      "triglyceride"
+    ]
+  },
+  {
+    "id": "saturated-fat",
+    "term": "Saturated fatty acids",
+    "aliases": [
+      "SFA",
+      "Saturates",
+      "Saturated fat"
+    ],
+    "brief": "These fatty acids have no carbon–carbon double bonds in their chains.",
+    "detail": "Straight chains can pack closely and usually melt at higher temperatures than comparable cis-unsaturated chains.",
+    "links": [
+      "05/saturation",
+      "05/melting",
+      "05/labels"
+    ],
+    "related": [
+      "palmitate",
+      "stearate",
+      "unsaturated-fat"
+    ],
+    "nutrient": "FASAT"
+  },
+  {
+    "id": "unsaturated-fat",
+    "term": "Unsaturated fatty acids",
+    "aliases": [
+      "Unsaturated fats"
+    ],
+    "brief": "An unsaturated fatty acid has at least one carbon–carbon double bond in its chain.",
+    "detail": "The adjacent chain segments can lie on the same side or opposite sides of this bond.",
+    "links": [
+      "05/saturation",
+      "05/geometry"
+    ],
+    "related": [
+      "monounsaturated-fat",
+      "polyunsaturated-fat",
+      "trans-fat"
+    ]
+  },
+  {
+    "id": "monounsaturated-fat",
+    "term": "Monounsaturated fatty acids",
+    "aliases": [
+      "MUFA"
+    ],
+    "brief": "These fatty acids contain exactly one carbon–carbon double bond.",
+    "detail": "An example in rapeseed oil is oleic acid with 18 carbon atoms.",
+    "links": [
+      "05/saturation",
+      "05/omega",
+      "05/portion"
+    ],
+    "related": [
+      "oleic-acid",
+      "unsaturated-fat"
+    ],
+    "nutrient": "FAMS"
+  },
+  {
+    "id": "polyunsaturated-fat",
+    "term": "Polyunsaturated fatty acids",
+    "aliases": [
+      "PUFA"
+    ],
+    "brief": "These fatty acids have at least two carbon–carbon double bonds.",
+    "detail": "Both fatty acids essential to humans belong to this group.",
+    "links": [
+      "05/saturation",
+      "05/essential"
+    ],
+    "related": [
+      "omega-3",
+      "omega-6",
+      "essential-fatty-acids"
+    ],
+    "nutrient": "FAPU"
+  },
+  {
+    "id": "trans-fat",
+    "term": "Trans fatty acids",
+    "aliases": [
+      "Trans fats",
+      "TFA"
+    ],
+    "brief": "At a trans double bond, the adjacent sections of the chain lie on opposite sides.",
+    "detail": "This makes elaidic acid straighter than its cis isomer, oleic acid.",
+    "links": [
+      "05/geometry",
+      "05/packing"
+    ],
+    "related": [
+      "oleic-acid",
+      "isomer",
+      "unsaturated-fat"
+    ]
+  },
+  {
+    "id": "palmitate",
+    "term": "Palmitic acid",
+    "aliases": [
+      "Palmitate",
+      "16:0"
+    ],
+    "brief": "Palmitic acid is a saturated fatty acid with 16 carbon atoms. Its negatively charged form is palmitate.",
+    "detail": "The lab uses it to calculate the energy yield of fatty acid breakdown.",
+    "links": [
+      "05/activation",
+      "05/yield",
+      "05/synthesis"
+    ],
+    "related": [
+      "stearate",
+      "acyl-coa",
+      "saturated-fat"
+    ],
+    "nutrient": "F16:0"
+  },
+  {
+    "id": "stearate",
+    "term": "Stearic acid",
+    "aliases": [
+      "Stearate",
+      "18:0"
+    ],
+    "brief": "Stearic acid is a saturated fatty acid with 18 carbon atoms.",
+    "detail": "Pure stearic acid melts at a higher temperature than oleic acid of the same chain length.",
+    "links": [
+      "05/melting",
+      "05/packing"
+    ],
+    "related": [
+      "palmitate",
+      "oleic-acid",
+      "saturated-fat"
+    ],
+    "nutrient": "F18:0"
+  },
+  {
+    "id": "oleic-acid",
+    "term": "Oleic acid",
+    "aliases": [
+      "Oleate",
+      "18:1 n-9",
+      "Omega-9"
+    ],
+    "brief": "Oleic acid is a monounsaturated omega-9 fatty acid.",
+    "detail": "Its cis double bond bends the chain and makes close packing more difficult.",
+    "links": [
+      "05/geometry",
+      "05/omega",
+      "05/samples"
+    ],
+    "related": [
+      "monounsaturated-fat",
+      "trans-fat",
+      "stearate"
+    ],
+    "nutrient": "F18:1CN9"
+  },
+  {
+    "id": "essential-fatty-acids",
+    "term": "Essential fatty acids",
+    "aliases": [
+      "EFA"
+    ],
+    "brief": "Linoleic acid and alpha-linolenic acid must come from the diet.",
+    "detail": "Human cells lack the enzymes needed to introduce the required double bonds starting from oleic acid.",
+    "links": [
+      "05/essential",
+      "05/omega"
+    ],
+    "related": [
+      "linoleic-acid",
+      "alpha-linolenic-acid"
+    ]
+  },
+  {
+    "id": "omega-3",
+    "term": "Omega-3 fatty acids",
+    "aliases": [
+      "ω-3",
+      "Omega 3",
+      "n-3"
+    ],
+    "brief": "Counting from the methyl end of the chain, the first double bond lies between carbons three and four.",
+    "detail": "This family includes alpha-linolenic acid, EPA and DHA.",
+    "links": [
+      "05/omega",
+      "05/essential"
+    ],
+    "related": [
+      "alpha-linolenic-acid",
+      "epa",
+      "dha"
+    ],
+    "nutrient": "FAPUN3"
+  },
+  {
+    "id": "omega-6",
+    "term": "Omega-6 fatty acids",
+    "aliases": [
+      "ω-6",
+      "Omega 6",
+      "n-6"
+    ],
+    "brief": "Counting from the methyl end, the first double bond lies between carbons six and seven.",
+    "detail": "This family includes linoleic acid and arachidonic acid.",
+    "links": [
+      "05/omega",
+      "05/essential"
+    ],
+    "related": [
+      "linoleic-acid",
+      "arachidonic-acid",
+      "omega-3"
+    ],
+    "nutrient": "FAPUN6"
+  },
+  {
+    "id": "linoleic-acid",
+    "term": "Linoleic acid",
+    "aliases": [
+      "LA",
+      "18:2 n-6"
+    ],
+    "brief": "Linoleic acid is an essential omega-6 fatty acid with 18 carbon atoms and two double bonds.",
+    "detail": "The body can convert it into arachidonic acid in several steps.",
+    "links": [
+      "05/essential",
+      "05/omega"
+    ],
+    "related": [
+      "omega-6",
+      "alpha-linolenic-acid",
+      "arachidonic-acid"
+    ],
+    "nutrient": "F18:2CN6"
+  },
+  {
+    "id": "alpha-linolenic-acid",
+    "term": "Alpha-linolenic acid",
+    "aliases": [
+      "α-linolenic acid",
+      "ALA",
+      "18:3 n-3"
+    ],
+    "brief": "Alpha-linolenic acid is an essential omega-3 fatty acid with 18 carbon atoms and three double bonds.",
+    "detail": "The body converts only a small fraction into the longer-chain fatty acids EPA and DHA.",
+    "links": [
+      "05/essential",
+      "05/omega"
+    ],
+    "related": [
+      "omega-3",
+      "linoleic-acid",
+      "epa"
+    ],
+    "nutrient": "F18:3CN3"
+  },
+  {
+    "id": "epa",
+    "term": "Eicosapentaenoic acid",
+    "aliases": [
+      "EPA",
+      "20:5 n-3"
+    ],
+    "brief": "EPA is a long-chain omega-3 fatty acid with five double bonds.",
+    "detail": "Oily fish can supply preformed EPA.",
+    "links": [
+      "05/essential",
+      "05/omega"
+    ],
+    "related": [
+      "dha",
+      "alpha-linolenic-acid"
+    ],
+    "nutrient": "F20:5CN3"
+  },
+  {
+    "id": "dha",
+    "term": "Docosahexaenoic acid",
+    "aliases": [
+      "DHA",
+      "22:6 n-3"
+    ],
+    "brief": "DHA is a long-chain omega-3 fatty acid with six double bonds.",
+    "detail": "Membranes in the retina are particularly rich in DHA.",
+    "links": [
+      "05/essential",
+      "05/membrane"
+    ],
+    "related": [
+      "epa",
+      "omega-3"
+    ],
+    "nutrient": "F22:6CN3"
+  },
+  {
+    "id": "arachidonic-acid",
+    "term": "Arachidonic acid",
+    "aliases": [
+      "Arachidonate",
+      "AA",
+      "20:4 n-6"
+    ],
+    "brief": "Arachidonic acid is an omega-6 fatty acid with 20 carbon atoms and four double bonds.",
+    "detail": "Cells can use it to produce local signalling molecules.",
+    "links": [
+      "05/essential",
+      "05/omega"
+    ],
+    "related": [
+      "linoleic-acid",
+      "omega-6"
+    ],
+    "nutrient": "F20:4CN6"
+  },
+  {
+    "id": "phospholipid",
+    "term": "Phospholipids",
+    "aliases": [],
+    "brief": "Phospholipids are lipids with a phosphate-containing head group and a water-repelling region.",
+    "detail": "In a membrane bilayer, the polar heads face water and the nonpolar chains point inwards.",
+    "links": [
+      "05/membrane",
+      "05/particles"
+    ],
+    "related": [
+      "lipid",
+      "cholesterol",
+      "triglyceride"
+    ]
+  },
+  {
+    "id": "emulsion",
+    "term": "Emulsion",
+    "aliases": [
+      "Emulsification"
+    ],
+    "brief": "An emulsion contains fine droplets of one liquid dispersed in another with which it mixes poorly.",
+    "detail": "For the same amount of oil, many small droplets provide more surface for lipases than a few large ones.",
+    "links": [
+      "05/emulsion",
+      "01/emulsion",
+      "05/digestion"
+    ],
+    "related": [
+      "micelle",
+      "fat"
+    ]
+  },
+  {
+    "id": "monoacylglycerol",
+    "term": "Monoglyceride",
+    "aliases": [
+      "Monoacylglycerol",
+      "2-Monoacylglycerol"
+    ],
+    "brief": "A monoglyceride carries a single fatty acid residue on glycerol.",
+    "detail": "When pancreatic lipase splits the two outer ester bonds of a triglyceride, a 2-monoglyceride remains.",
+    "links": [
+      "05/digestion",
+      "05/uptake"
+    ],
+    "related": [
+      "triglyceride",
+      "glycerol",
+      "micelle"
+    ]
+  },
+  {
+    "id": "micelle",
+    "term": "Micelle",
+    "aliases": [
+      "Mixed micelles"
+    ],
+    "brief": "In the small intestine, bile salts and products of fat digestion form tiny aggregates that disperse in water.",
+    "detail": "They carry poorly soluble compounds close to the gut wall, where individual components enter cells.",
+    "links": [
+      "05/uptake",
+      "07/micelles",
+      "01/lipolysis"
+    ],
+    "related": [
+      "emulsion",
+      "monoacylglycerol",
+      "chylomicron"
+    ]
+  },
+  {
+    "id": "lipoprotein",
+    "term": "Lipoproteins",
+    "aliases": [
+      "Lipoprotein particles"
+    ],
+    "brief": "These particles of lipid and protein carry poorly water-soluble compounds in blood.",
+    "detail": "Their core contains triglycerides and cholesterol esters, surrounded by a coat containing phospholipids and proteins.",
+    "links": [
+      "05/particles",
+      "05/delivery"
+    ],
+    "related": [
+      "chylomicron",
+      "ldl",
+      "hdl"
+    ]
+  },
+  {
+    "id": "chylomicron",
+    "term": "Chylomicron",
+    "aliases": [
+      "Chylomicrons"
+    ],
+    "brief": "Intestinal cells package triglycerides derived from dietary fat into these large lipoproteins.",
+    "detail": "They reach the bloodstream by way of the lymph.",
+    "links": [
+      "05/uptake",
+      "05/particles",
+      "01/lymph"
+    ],
+    "related": [
+      "lipoprotein",
+      "triglyceride",
+      "lipoprotein-lipase"
+    ]
+  },
+  {
+    "id": "cholesterol",
+    "term": "Cholesterol",
+    "aliases": [],
+    "brief": "Cholesterol is a sterol, a type of lipid found in animal cell membranes.",
+    "detail": "The liver uses cholesterol to make bile acids.",
+    "links": [
+      "05/particles",
+      "09/oats",
+      "05/membrane"
+    ],
+    "related": [
+      "ldl",
+      "hdl",
+      "lipid"
+    ],
+    "nutrient": "CHORL"
+  },
+  {
+    "id": "ldl",
+    "term": "LDL",
+    "aliases": [
+      "Low-density lipoprotein",
+      "LDL cholesterol",
+      "LDL-C"
+    ],
+    "brief": "Low-density lipoproteins transport cholesterol to cells.",
+    "detail": "LDL cholesterol measures the amount of cholesterol in these particles per volume of plasma.",
+    "links": [
+      "05/particles",
+      "09/oats"
+    ],
+    "related": [
+      "cholesterol",
+      "hdl",
+      "lipoprotein"
+    ]
+  },
+  {
+    "id": "hdl",
+    "term": "HDL",
+    "aliases": [
+      "High-density lipoprotein",
+      "HDL cholesterol",
+      "HDL-C"
+    ],
+    "brief": "High-density lipoproteins can take up cholesterol from cells.",
+    "detail": "They help return cholesterol to the liver.",
+    "links": [
+      "05/particles",
+      "05/delivery"
+    ],
+    "related": [
+      "ldl",
+      "cholesterol",
+      "lipoprotein"
+    ]
+  },
+  {
+    "id": "vldl",
+    "term": "VLDL",
+    "aliases": [
+      "Very-low-density lipoprotein"
+    ],
+    "brief": "These very-low-density lipoproteins carry triglycerides from the liver.",
+    "detail": "Progressive remodelling of these particles can give rise to LDL.",
+    "links": [
+      "05/particles",
+      "05/storage"
+    ],
+    "related": [
+      "triglyceride",
+      "ldl",
+      "lipoprotein"
+    ]
+  },
+  {
+    "id": "lipoprotein-lipase",
+    "term": "Lipoprotein lipase",
+    "aliases": [
+      "LPL"
+    ],
+    "brief": "This enzyme splits triglycerides in circulating lipoproteins on the inner surface of capillaries.",
+    "detail": "The released fatty acids can enter muscle or fat cells.",
+    "links": [
+      "05/storage",
+      "05/delivery"
+    ],
+    "related": [
+      "vldl",
+      "chylomicron",
+      "triglyceride"
+    ]
+  },
+  {
+    "id": "acyl-coa",
+    "term": "Acyl-CoA",
+    "aliases": [
+      "Fatty acid activation"
+    ],
+    "brief": "Activating a fatty acid links its acyl group to coenzyme A.",
+    "detail": "The resulting bond through the sulphur atom is a thioester.",
+    "links": [
+      "05/activation",
+      "05/oxidation"
+    ],
+    "related": [
+      "palmitate",
+      "carnitine"
+    ]
+  },
+  {
+    "id": "carnitine",
+    "term": "Carnitine",
+    "aliases": [
+      "L-carnitine",
+      "Carnitine shuttle"
+    ],
+    "brief": "Carnitine carries long-chain fatty acyl groups across the inner mitochondrial membrane.",
+    "detail": "CPT1 transfers the group to carnitine and CPT2 transfers it back to coenzyme A on the matrix side.",
+    "links": [
+      "05/activation",
+      "05/oxidation"
+    ],
+    "related": [
+      "acyl-coa",
+      "palmitate"
+    ]
+  },
+  {
+    "id": "protein",
+    "term": "Protein",
+    "aliases": [
+      "Proteins"
+    ],
+    "brief": "A protein consists of one or more chains of amino acids.",
+    "detail": "The sequence influences the shape and hence the functions of the protein.",
+    "links": [
+      "06/protein",
+      "06/sequence",
+      "06/balance"
+    ],
+    "related": [
+      "amino-acid",
+      "peptide",
+      "protein-quality"
+    ],
+    "nutrient": "PROT625"
+  },
+  {
+    "id": "amino-acid",
+    "term": "Amino acid",
+    "aliases": [
+      "Amino acids",
+      "α-amino acid"
+    ],
+    "brief": "Protein building blocks have an amino group and a carboxyl group attached to a central carbon atom.",
+    "detail": "Differences in their side chains determine properties such as how readily they interact with water.",
+    "links": [
+      "06/amino",
+      "06/side-chains",
+      "06/essential"
+    ],
+    "related": [
+      "essential-amino-acids",
+      "peptide-bond",
+      "side-chain"
+    ]
+  },
+  {
+    "id": "side-chain",
+    "term": "Side chain",
+    "aliases": [
+      "R group"
+    ],
+    "brief": "The side chain is the variable part attached to the central carbon of an amino acid.",
+    "detail": "Alanine carries a methyl group here, while serine has a group with an additional oxygen.",
+    "links": [
+      "06/side-chains",
+      "06/charge",
+      "06/folding"
+    ],
+    "related": [
+      "amino-acid",
+      "tertiary-structure"
+    ]
+  },
+  {
+    "id": "peptide",
+    "term": "Peptide",
+    "aliases": [
+      "Dipeptide",
+      "Tripeptide",
+      "Polypeptide"
+    ],
+    "brief": "A peptide is a chain of amino acid residues joined by peptide bonds.",
+    "detail": "A dipeptide contains two residues and a tripeptide three.",
+    "links": [
+      "06/peptide",
+      "06/uptake",
+      "01/peptides"
+    ],
+    "related": [
+      "peptide-bond",
+      "protein",
+      "amino-acid"
+    ]
+  },
+  {
+    "id": "peptide-bond",
+    "term": "Peptide bond",
+    "aliases": [
+      "Amide linkage"
+    ],
+    "brief": "A peptide bond joins the carboxyl carbon of one residue to the amino nitrogen of the next.",
+    "detail": "Its restricted rotation influences the shape of the backbone.",
+    "links": [
+      "06/peptide",
+      "06/backbone",
+      "06/heat"
+    ],
+    "related": [
+      "peptide",
+      "primary-structure",
+      "denaturation"
+    ]
+  },
+  {
+    "id": "primary-structure",
+    "term": "Primary structure",
+    "aliases": [
+      "Amino acid sequence"
+    ],
+    "brief": "Primary structure describes the order of amino acid residues in a protein chain.",
+    "detail": "Changing just one residue can alter a protein’s behaviour.",
+    "links": [
+      "06/sequence",
+      "06/mutation"
+    ],
+    "related": [
+      "protein",
+      "secondary-structure"
+    ]
+  },
+  {
+    "id": "secondary-structure",
+    "term": "Secondary structure",
+    "aliases": [],
+    "brief": "Recurring local patterns in the backbone form the secondary structure.",
+    "detail": "Hydrogen bonds stabilise both the coiled alpha helix and the beta sheet.",
+    "links": [
+      "06/secondary",
+      "06/backbone"
+    ],
+    "related": [
+      "primary-structure",
+      "tertiary-structure"
+    ]
+  },
+  {
+    "id": "tertiary-structure",
+    "term": "Tertiary structure",
+    "aliases": [],
+    "brief": "Tertiary structure describes the overall three-dimensional fold of a single protein chain.",
+    "detail": "In many water-soluble proteins, nonpolar side chains cluster inside the fold.",
+    "links": [
+      "06/folding",
+      "06/stability"
+    ],
+    "related": [
+      "secondary-structure",
+      "quaternary-structure",
+      "denaturation"
+    ]
+  },
+  {
+    "id": "quaternary-structure",
+    "term": "Quaternary structure",
+    "aliases": [],
+    "brief": "Quaternary structure describes the arrangement of several protein chains in a complex.",
+    "detail": "The main adult haemoglobin contains two alpha chains and two beta chains.",
+    "links": [
+      "06/assembly",
+      "08/haem"
+    ],
+    "related": [
+      "tertiary-structure",
+      "protein"
+    ]
+  },
+  {
+    "id": "denaturation",
+    "term": "Denaturation",
+    "aliases": [],
+    "brief": "Conditions such as heat or extreme pH disrupt a protein’s native structure.",
+    "detail": "When egg white cooks, proteins unfold and form a solid network while most peptide bonds remain intact.",
+    "links": [
+      "06/heat",
+      "06/stability",
+      "01/acidity"
+    ],
+    "related": [
+      "tertiary-structure",
+      "peptide-bond"
+    ]
+  },
+  {
+    "id": "inhibition",
+    "term": "Enzyme inhibition",
+    "aliases": [],
+    "brief": "An inhibitor slows down an enzyme-catalysed reaction.",
+    "detail": "In simple competitive inhibition, substrate and inhibitor compete for the active site.",
+    "links": [
+      "06/inhibition",
+      "06/binding"
+    ],
+    "related": [
+      "protein",
+      "side-chain"
+    ]
+  },
+  {
+    "id": "mutation",
+    "term": "Mutation",
+    "aliases": [
+      "Gene mutation"
+    ],
+    "brief": "A mutation is a lasting change in genetic material.",
+    "detail": "In sickle haemoglobin, valine replaces a glutamate residue in the beta chain.",
+    "links": [
+      "06/mutation",
+      "06/information"
+    ],
+    "related": [
+      "genetic-code",
+      "primary-structure",
+      "valine"
+    ]
+  },
+  {
+    "id": "genetic-code",
+    "term": "Genetic code",
+    "aliases": [
+      "Codon",
+      "Base triplet"
+    ],
+    "brief": "The genetic code assigns groups of three RNA bases to amino acids or stop signals.",
+    "detail": "The codon AUG specifies methionine and can mark the start of translation.",
+    "links": [
+      "06/information",
+      "06/translation"
+    ],
+    "related": [
+      "transcription",
+      "translation",
+      "mutation"
+    ]
+  },
+  {
+    "id": "transcription",
+    "term": "Transcription",
+    "aliases": [],
+    "brief": "Transcription copies information from a stretch of DNA into RNA.",
+    "detail": "For a human protein-coding gene, the initial transcript is processed into mature messenger RNA (mRNA).",
+    "links": [
+      "06/transcription",
+      "09/functions"
+    ],
+    "related": [
+      "translation",
+      "genetic-code"
+    ]
+  },
+  {
+    "id": "translation",
+    "term": "Translation",
+    "aliases": [],
+    "brief": "During translation, a ribosome reads messenger RNA and builds an amino acid chain.",
+    "detail": "Matching transfer RNAs (tRNAs) supply the individual amino acids.",
+    "links": [
+      "06/translation",
+      "06/targeting"
+    ],
+    "related": [
+      "genetic-code",
+      "transcription",
+      "peptide"
+    ]
+  },
+  {
+    "id": "protein-turnover",
+    "term": "Protein turnover",
+    "aliases": [],
+    "brief": "Protein turnover encompasses ongoing synthesis and breakdown of proteins.",
+    "detail": "Rapid replacement can occur even if the total amount stays constant, provided both rates match.",
+    "links": [
+      "06/turnover",
+      "06/tracing",
+      "11/protein"
+    ],
+    "related": [
+      "nitrogen-balance",
+      "protein"
+    ]
+  },
+  {
+    "id": "essential-amino-acids",
+    "term": "Essential amino acids",
+    "aliases": [
+      "Indispensable amino acids",
+      "EAA"
+    ],
+    "brief": "Nine amino acids are essential in adults because the body cannot make enough of them.",
+    "detail": "They include lysine, leucine and tryptophan.",
+    "links": [
+      "06/essential",
+      "06/quality",
+      "11/protein"
+    ],
+    "related": [
+      "amino-acid",
+      "protein-quality",
+      "leucine"
+    ],
+    "nutrient": "AAE9"
+  },
+  {
+    "id": "histidine",
+    "term": "Histidine",
+    "aliases": [
+      "His"
+    ],
+    "brief": "Histidine is an essential amino acid with a nitrogen-containing ring.",
+    "detail": "In enzymes the ring can accept and donate protons.",
+    "links": [
+      "06/essential",
+      "06/charge"
+    ],
+    "related": [
+      "essential-amino-acids",
+      "lysine"
+    ],
+    "nutrient": "HIS"
+  },
+  {
+    "id": "isoleucine",
+    "term": "Isoleucine",
+    "aliases": [
+      "Ile"
+    ],
+    "brief": "Isoleucine is one of three essential branched-chain amino acids.",
+    "detail": "Its molecular formula matches leucine’s, but the branch occurs at a different position.",
+    "links": [
+      "06/essential",
+      "06/side-chains"
+    ],
+    "related": [
+      "leucine",
+      "valine"
+    ],
+    "nutrient": "ILE"
+  },
+  {
+    "id": "leucine",
+    "term": "Leucine",
+    "aliases": [
+      "Leu"
+    ],
+    "brief": "Leucine is an essential amino acid with a branched nonpolar side chain.",
+    "detail": "Together with isoleucine and valine, it belongs to the branched-chain amino acids (BCAAs).",
+    "links": [
+      "06/essential",
+      "06/evidence"
+    ],
+    "related": [
+      "isoleucine",
+      "valine",
+      "essential-amino-acids"
+    ],
+    "nutrient": "LEU"
+  },
+  {
+    "id": "lysine",
+    "term": "Lysine",
+    "aliases": [
+      "Lys"
+    ],
+    "brief": "Lysine is an essential amino acid with an additional amino group in its side chain.",
+    "detail": "Cereal proteins are often low in lysine relative to a reference pattern.",
+    "links": [
+      "06/quality",
+      "06/essential"
+    ],
+    "related": [
+      "protein-quality",
+      "methionine"
+    ],
+    "nutrient": "LYS"
+  },
+  {
+    "id": "methionine",
+    "term": "Methionine",
+    "aliases": [
+      "Met"
+    ],
+    "brief": "Methionine is an essential amino acid containing sulphur.",
+    "detail": "Protein quality assessments often consider methionine together with cysteine.",
+    "links": [
+      "06/essential",
+      "06/quality",
+      "07/cobalamin"
+    ],
+    "related": [
+      "cysteine",
+      "lysine",
+      "genetic-code"
+    ],
+    "nutrient": "MET"
+  },
+  {
+    "id": "phenylalanine",
+    "term": "Phenylalanine",
+    "aliases": [
+      "Phe"
+    ],
+    "brief": "Phenylalanine is an essential amino acid with an aromatic ring in its side chain.",
+    "detail": "The body can make tyrosine from it by adding a hydroxyl group.",
+    "links": [
+      "06/essential",
+      "06/side-chains"
+    ],
+    "related": [
+      "tyrosine",
+      "tryptophan"
+    ],
+    "nutrient": "PHE"
+  },
+  {
+    "id": "threonine",
+    "term": "Threonine",
+    "aliases": [
+      "Thr"
+    ],
+    "brief": "Threonine is an essential amino acid with a hydroxyl group in its side chain.",
+    "detail": "This polar group can form hydrogen bonds with water.",
+    "links": [
+      "06/essential",
+      "06/side-chains"
+    ],
+    "related": [
+      "serine",
+      "essential-amino-acids"
+    ],
+    "nutrient": "THR"
+  },
+  {
+    "id": "tryptophan",
+    "term": "Tryptophan",
+    "aliases": [
+      "Trp"
+    ],
+    "brief": "Tryptophan is an essential amino acid with two fused aromatic rings.",
+    "detail": "The body can use some tryptophan to make niacin.",
+    "links": [
+      "06/essential",
+      "07/niacin",
+      "07/equivalents"
+    ],
+    "related": [
+      "phenylalanine",
+      "essential-amino-acids"
+    ],
+    "nutrient": "TRP"
+  },
+  {
+    "id": "valine",
+    "term": "Valine",
+    "aliases": [
+      "Val"
+    ],
+    "brief": "Valine is an essential amino acid with a branched nonpolar side chain.",
+    "detail": "Replacing a charged glutamate residue with valine changes the surface of sickle haemoglobin.",
+    "links": [
+      "06/essential",
+      "06/mutation"
+    ],
+    "related": [
+      "leucine",
+      "isoleucine",
+      "mutation"
+    ],
+    "nutrient": "VAL"
+  },
+  {
+    "id": "alanine",
+    "term": "Alanine",
+    "aliases": [
+      "Ala"
+    ],
+    "brief": "Alanine is an amino acid with a methyl side chain.",
+    "detail": "Transferring its amino group to alpha-ketoglutarate leaves pyruvate.",
+    "links": [
+      "06/nitrogen",
+      "06/side-chains"
+    ],
+    "related": [
+      "transamination",
+      "serine"
+    ],
+    "nutrient": "ALA"
+  },
+  {
+    "id": "serine",
+    "term": "Serine",
+    "aliases": [
+      "Ser"
+    ],
+    "brief": "Serine is an amino acid with a –CH₂OH side chain.",
+    "detail": "The hydroxyl group makes this side chain more polar than alanine’s.",
+    "links": [
+      "06/side-chains",
+      "06/sequence"
+    ],
+    "related": [
+      "alanine",
+      "threonine"
+    ],
+    "nutrient": "SER"
+  },
+  {
+    "id": "cysteine",
+    "term": "Cysteine",
+    "aliases": [
+      "Cys"
+    ],
+    "brief": "Cysteine is a sulphur-containing amino acid with a thiol group.",
+    "detail": "A disulphide bond between two cysteine residues can stabilise a protein fold.",
+    "links": [
+      "06/folding",
+      "06/quality"
+    ],
+    "related": [
+      "methionine",
+      "tertiary-structure"
+    ],
+    "nutrient": "CYSTE"
+  },
+  {
+    "id": "tyrosine",
+    "term": "Tyrosine",
+    "aliases": [
+      "Tyr"
+    ],
+    "brief": "Tyrosine is an amino acid with a hydroxyl group on an aromatic ring.",
+    "detail": "The body can make it from phenylalanine.",
+    "links": [
+      "06/essential",
+      "06/side-chains"
+    ],
+    "related": [
+      "phenylalanine",
+      "serine"
+    ],
+    "nutrient": "TYR"
+  },
+  {
+    "id": "protein-quality",
+    "term": "Protein quality",
+    "aliases": [],
+    "brief": "Protein quality depends on how well a source supplies digestible indispensable amino acids relative to requirements.",
+    "detail": "The amino acid with the lowest ratio to the reference pattern is the first limiting one.",
+    "links": [
+      "06/quality",
+      "06/essential",
+      "11/protein"
+    ],
+    "related": [
+      "diaas",
+      "lysine",
+      "methionine"
+    ]
+  },
+  {
+    "id": "transamination",
+    "term": "Transamination",
+    "aliases": [],
+    "brief": "Transamination transfers an amino group between two carbon skeletons.",
+    "detail": "For example, alanine and alpha-ketoglutarate can yield pyruvate and glutamate.",
+    "links": [
+      "06/nitrogen",
+      "02/nitrogen",
+      "07/pyridoxine"
+    ],
+    "related": [
+      "alanine",
+      "urea"
+    ]
+  },
+  {
+    "id": "urea",
+    "term": "Urea",
+    "aliases": [
+      "Carbamide"
+    ],
+    "brief": "Urea is a water-soluble compound that carries waste nitrogen out of the body.",
+    "detail": "The liver produces urea with two nitrogen atoms per molecule and the kidneys excrete it in urine.",
+    "links": [
+      "06/nitrogen",
+      "02/nitrogen",
+      "06/balance"
+    ],
+    "related": [
+      "nitrogen-balance",
+      "transamination"
+    ]
+  },
+  {
+    "id": "nitrogen-balance",
+    "term": "Nitrogen balance",
+    "aliases": [
+      "N balance"
+    ],
+    "brief": "This is nitrogen intake minus nitrogen losses over the same period.",
+    "detail": "A full estimate includes losses in faeces and through the skin as well as in urine.",
+    "links": [
+      "06/balance",
+      "11/balance",
+      "11/protein"
+    ],
+    "related": [
+      "urea",
+      "protein-turnover",
+      "protein"
+    ]
+  },
+  {
+    "id": "fibre",
+    "term": "Dietary fibre",
+    "aliases": [
+      "Fibre",
+      "Dietary fiber",
+      "Fiber"
+    ],
+    "brief": "Dietary fibre includes carbohydrate chains that humans neither digest nor absorb in the small intestine.",
+    "detail": "In the colon, microbes can break some of these chains down to short-chain fatty acids.",
+    "links": [
+      "09/fibre",
+      "09/definition",
+      "04/fibre"
+    ],
+    "related": [
+      "soluble-fibre",
+      "insoluble-fibre",
+      "resistant-starch"
+    ],
+    "nutrient": "FIBT"
+  },
+  {
+    "id": "soluble-fibre",
+    "term": "Soluble fibre",
+    "aliases": [
+      "Soluble fiber"
+    ],
+    "brief": "These fibres dissolve in water under specified test conditions.",
+    "detail": "Some thicken the liquid substantially while others have little effect on viscosity.",
+    "links": [
+      "09/solution",
+      "09/viscosity"
+    ],
+    "related": [
+      "pectin",
+      "beta-glucan",
+      "insoluble-fibre"
+    ],
+    "nutrient": "FIBSOL"
+  },
+  {
+    "id": "insoluble-fibre",
+    "term": "Insoluble fibre",
+    "aliases": [
+      "Insoluble fiber"
+    ],
+    "brief": "These fibres remain as undissolved particles under the test conditions.",
+    "detail": "Even insoluble parts of plant cell walls can retain water.",
+    "links": [
+      "09/solution",
+      "09/hydration"
+    ],
+    "related": [
+      "cellulose",
+      "soluble-fibre",
+      "swelling"
+    ],
+    "nutrient": "FIBINS"
+  },
+  {
+    "id": "cellulose",
+    "term": "Cellulose",
+    "aliases": [],
+    "brief": "Cellulose consists of long unbranched chains of glucose units joined by β(1→4) bonds.",
+    "detail": "The chains form strong bundles that support plant cell walls.",
+    "links": [
+      "09/cellulose",
+      "09/geometry",
+      "04/polymers"
+    ],
+    "related": [
+      "starch",
+      "hemicellulose",
+      "glycosidic-bond"
+    ]
+  },
+  {
+    "id": "hemicellulose",
+    "term": "Hemicelluloses",
+    "aliases": [
+      "Hemicellulose"
+    ],
+    "brief": "Hemicelluloses are a diverse group of plant cell wall polysaccharides.",
+    "detail": "Arabinoxylans in wheat grains are one example.",
+    "links": [
+      "09/diversity",
+      "09/wall"
+    ],
+    "related": [
+      "cellulose",
+      "arabinoxylan"
+    ]
+  },
+  {
+    "id": "arabinoxylan",
+    "term": "Arabinoxylan",
+    "aliases": [
+      "Arabinoxylans"
+    ],
+    "brief": "This fibre has a backbone of xylose with arabinose side groups.",
+    "detail": "It is abundant in the outer layers of wheat grains.",
+    "links": [
+      "09/diversity",
+      "09/wall"
+    ],
+    "related": [
+      "hemicellulose",
+      "beta-glucan"
+    ]
+  },
+  {
+    "id": "pectin",
+    "term": "Pectin",
+    "aliases": [
+      "Pectins",
+      "Galacturonic acid"
+    ],
+    "brief": "Pectins are plant cell wall components rich in galacturonic acid residues.",
+    "detail": "Calcium ions can bridge neighbouring chains at suitable sites and stabilise a gel.",
+    "links": [
+      "09/pectin",
+      "09/wall",
+      "09/solution"
+    ],
+    "related": [
+      "cellulose",
+      "food-matrix",
+      "soluble-fibre"
+    ]
+  },
+  {
+    "id": "beta-glucan",
+    "term": "Beta-glucan",
+    "aliases": [
+      "β-glucan",
+      "Oat beta-glucan"
+    ],
+    "brief": "Oat beta-glucan is a soluble fibre made of glucose units with β(1→3) and β(1→4) links.",
+    "detail": "Long chains can increase the viscosity of intestinal contents.",
+    "links": [
+      "09/diversity",
+      "09/viscosity",
+      "09/oats"
+    ],
+    "related": [
+      "soluble-fibre",
+      "viscosity",
+      "ldl"
+    ]
+  },
+  {
+    "id": "inulin",
+    "term": "Inulin",
+    "aliases": [],
+    "brief": "Inulin belongs to the fructans, a family of fibres made mostly of fructose units.",
+    "detail": "It serves as a reserve in onions and can feed microbes in the colon.",
+    "links": [
+      "09/diversity",
+      "09/prebiotic"
+    ],
+    "related": [
+      "fructose",
+      "fermentation",
+      "prebiotic"
+    ]
+  },
+  {
+    "id": "resistant-starch",
+    "term": "Resistant starch",
+    "aliases": [
+      "RS"
+    ],
+    "brief": "This fraction of starch escapes digestion in the small intestine and reaches the colon.",
+    "detail": "Intact cell walls or ordered regions of the chains can limit enzyme access.",
+    "links": [
+      "09/starch",
+      "04/cooking",
+      "04/evidence"
+    ],
+    "related": [
+      "starch",
+      "retrogradation",
+      "fibre"
+    ]
+  },
+  {
+    "id": "food-matrix",
+    "term": "Food matrix",
+    "aliases": [
+      "Food structure"
+    ],
+    "brief": "The food matrix describes how food components are arranged and interact.",
+    "detail": "A whole apple, apple purée and juice differ in how much cellular structure remains intact.",
+    "links": [
+      "09/matrix",
+      "09/wall",
+      "09/apple"
+    ],
+    "related": [
+      "pectin",
+      "fibre"
+    ]
+  },
+  {
+    "id": "swelling",
+    "term": "Swelling",
+    "aliases": [
+      "Water retention"
+    ],
+    "brief": "A material swells when it takes up liquid and increases in volume.",
+    "detail": "Plant fibres can also retain water in small spaces between cell walls.",
+    "links": [
+      "09/hydration",
+      "09/solution"
+    ],
+    "related": [
+      "insoluble-fibre",
+      "viscosity"
+    ]
+  },
+  {
+    "id": "viscosity",
+    "term": "Viscosity",
+    "aliases": [
+      "Resistance to flow"
+    ],
+    "brief": "Viscosity describes a fluid’s resistance to flow under shear.",
+    "detail": "How much beta-glucan thickens a solution depends in part on concentration and chain length.",
+    "links": [
+      "09/viscosity",
+      "09/diffusion",
+      "09/oats"
+    ],
+    "related": [
+      "beta-glucan",
+      "swelling"
+    ]
+  },
+  {
+    "id": "microbiota",
+    "term": "Gut microbiota",
+    "aliases": [
+      "Gut flora",
+      "Microbiota"
+    ],
+    "brief": "The gut microbiota is the community of microorganisms living in the intestine.",
+    "detail": "It includes archaea as well as bacteria.",
+    "links": [
+      "09/fibre",
+      "09/habitat",
+      "01/microbes"
+    ],
+    "related": [
+      "microbiome",
+      "cross-feeding"
+    ]
+  },
+  {
+    "id": "microbiome",
+    "term": "Gut microbiome",
+    "aliases": [
+      "Microbiome"
+    ],
+    "brief": "In this lab, the gut microbiome includes gut microorganisms, their genes, their metabolites and their habitat.",
+    "detail": "Detecting a gene alone cannot tell us how active the corresponding pathway is.",
+    "links": [
+      "09/fibre",
+      "09/functions",
+      "09/measurement"
+    ],
+    "related": [
+      "microbiota",
+      "fermentation",
+      "shannon"
+    ]
+  },
+  {
+    "id": "cross-feeding",
+    "term": "Cross-feeding",
+    "aliases": [
+      "Metabolic cross-feeding"
+    ],
+    "brief": "One microorganism uses substances that another releases.",
+    "detail": "For example, one gut bacterium can take up sugar fragments another releases from pectin.",
+    "links": [
+      "09/partnership",
+      "09/competition"
+    ],
+    "related": [
+      "microbiota",
+      "fermentation"
+    ]
+  },
+  {
+    "id": "abundance",
+    "term": "Abundance",
+    "aliases": [
+      "Relative abundance",
+      "Absolute abundance"
+    ],
+    "brief": "Absolute abundance is a count, while relative abundance is a proportion of the total.",
+    "detail": "A bacterial group’s share can fall even if its cell count stays the same.",
+    "links": [
+      "09/abundance",
+      "09/richness"
+    ],
+    "related": [
+      "richness",
+      "shannon"
+    ]
+  },
+  {
+    "id": "richness",
+    "term": "Species richness",
+    "aliases": [
+      "Richness"
+    ],
+    "brief": "Observed richness counts the distinct species detected in a sample.",
+    "detail": "Smaller samples are more likely to miss rare species.",
+    "links": [
+      "09/richness",
+      "09/entropy"
+    ],
+    "related": [
+      "abundance",
+      "shannon"
+    ]
+  },
+  {
+    "id": "shannon",
+    "term": "Shannon index",
+    "aliases": [
+      "Shannon entropy",
+      "Alpha diversity"
+    ],
+    "brief": "This measure of diversity within one sample reflects both the number of groups and their proportions.",
+    "detail": "For a fixed number of groups, the index is highest when every group is equally abundant.",
+    "links": [
+      "09/entropy",
+      "09/richness",
+      "09/distance"
+    ],
+    "related": [
+      "richness",
+      "bray-curtis",
+      "abundance"
+    ]
+  },
+  {
+    "id": "bray-curtis",
+    "term": "Bray–Curtis dissimilarity",
+    "aliases": [
+      "Bray-Curtis distance",
+      "Beta diversity"
+    ],
+    "brief": "This measure compares the abundances of corresponding groups in two samples.",
+    "detail": "When comparing relative abundances, identical proportions give 0 and completely disjoint groups give 1.",
+    "links": [
+      "09/distance",
+      "09/entropy"
+    ],
+    "related": [
+      "abundance",
+      "shannon"
+    ]
+  },
+  {
+    "id": "fermentation",
+    "term": "Fermentation",
+    "aliases": [
+      "Colonic fermentation"
+    ],
+    "brief": "Microbes obtain energy by breaking down organic compounds and transferring electrons to organic intermediates.",
+    "detail": "In the colon, products include short-chain fatty acids and gases.",
+    "links": [
+      "09/fermentation",
+      "04/fermentation",
+      "09/gases"
+    ],
+    "related": [
+      "scfa",
+      "cross-feeding",
+      "prebiotic"
+    ]
+  },
+  {
+    "id": "scfa",
+    "term": "Short-chain fatty acids",
+    "aliases": [
+      "SCFA"
+    ],
+    "brief": "These small organic acids form in the colon from fermentable fibre and other substrates.",
+    "detail": "Acetate, propionate and butyrate are the three major forms in the gut.",
+    "links": [
+      "09/acids",
+      "09/circulation",
+      "01/acids"
+    ],
+    "related": [
+      "acetate",
+      "propionate",
+      "butyrate"
+    ]
+  },
+  {
+    "id": "acetate",
+    "term": "Acetate",
+    "aliases": [
+      "Acetic acid"
+    ],
+    "brief": "Acetate is the negatively charged form of acetic acid and contains two carbon atoms.",
+    "detail": "The ratio of acetic acid to acetate depends on pH.",
+    "links": [
+      "09/acids",
+      "09/acidity",
+      "09/circulation"
+    ],
+    "related": [
+      "scfa",
+      "propionate",
+      "butyrate"
+    ]
+  },
+  {
+    "id": "propionate",
+    "term": "Propionate",
+    "aliases": [
+      "Propionic acid"
+    ],
+    "brief": "Propionate is the negatively charged form of the three-carbon acid propionic acid.",
+    "detail": "After absorption from the gut, it travels to the liver via the portal vein.",
+    "links": [
+      "09/acids",
+      "09/circulation"
+    ],
+    "related": [
+      "scfa",
+      "acetate",
+      "butyrate"
+    ]
+  },
+  {
+    "id": "butyrate",
+    "term": "Butyrate",
+    "aliases": [
+      "Butyric acid"
+    ],
+    "brief": "Butyrate is the negatively charged form of the four-carbon acid butyric acid.",
+    "detail": "Colon cells (colonocytes) can use it for energy, so only part of the amount produced appears in stool.",
+    "links": [
+      "09/uptake",
+      "09/barrier",
+      "09/sample"
+    ],
+    "related": [
+      "scfa",
+      "gut-barrier",
+      "fermentation"
+    ]
+  },
+  {
+    "id": "gut-barrier",
+    "term": "Gut barrier",
+    "aliases": [],
+    "brief": "Mucus, epithelial cells and tight junctions between them limit the passage of substances and microbes from the gut.",
+    "detail": "Transport proteins still allow selected nutrients to enter cells.",
+    "links": [
+      "09/barrier",
+      "09/uptake",
+      "09/habitat"
+    ],
+    "related": [
+      "butyrate",
+      "microbiota"
+    ]
+  },
+  {
+    "id": "prebiotic",
+    "term": "Prebiotic",
+    "aliases": [
+      "Prebiotics"
+    ],
+    "brief": "A prebiotic is a substrate selectively used by host microorganisms in a way that provides a demonstrated health benefit.",
+    "detail": "Evidence of fermentation by gut bacteria alone does not establish that a fibre is prebiotic.",
+    "links": [
+      "09/prebiotic",
+      "09/intervention"
+    ],
+    "related": [
+      "microbiota",
+      "inulin",
+      "fermentation"
+    ]
+  },
+  {
+    "id": "diaas",
+    "term": "DIAAS",
+    "aliases": [
+      "Digestible Indispensable Amino Acid Score"
+    ],
+    "brief": "DIAAS compares the digestible indispensable amino acids per gram of protein with an age-specific reference pattern.",
+    "detail": "The lowest ratio, expressed as a percentage, gives the score using digestibility at the end of the small intestine.",
+    "links": [
+      "06/quality",
+      "06/essential"
+    ],
+    "related": [
+      "protein-quality",
+      "lysine",
+      "methionine"
+    ]
+  }
+]

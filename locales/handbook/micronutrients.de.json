@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "vitamin",
+    "term": "Vitamin",
+    "aliases": [],
+    "brief": "Organischer Nährstoff, den der Körper nur in kleinen Mengen braucht und oft nicht ausreichend selbst bildet.",
+    "detail": "Einige Vitamine liefern Bausteine für Enzymhelfer, andere wirken als Signale.",
+    "links": [
+      "07/vitamin",
+      "07/families"
+    ],
+    "related": [
+      "fat-soluble-vitamins",
+      "water-soluble-vitamins"
+    ]
+  },
+  {
+    "id": "fat-soluble-vitamins",
+    "term": "Fettlösliche Vitamine",
+    "aliases": [],
+    "brief": "Die Vitamine A, D, E und K lösen sich gut in Fetten.",
+    "detail": "Im Dünndarm erleichtern Gallensalze ihren Weg zur Darmwand.",
+    "links": [
+      "07/micelles",
+      "07/polarity",
+      "01/vitamins"
+    ],
+    "related": [
+      "vitamin",
+      "water-soluble-vitamins"
+    ]
+  },
+  {
+    "id": "water-soluble-vitamins",
+    "term": "Wasserlösliche Vitamine",
+    "aliases": [],
+    "brief": "Zu dieser Gruppe gehören Vitamin C und die acht B-Vitamine.",
+    "detail": "Auch ein wasserlösliches Vitamin wie B₁₂ kann der Körper lange speichern.",
+    "links": [
+      "07/families",
+      "07/reserves"
+    ],
+    "related": [
+      "vitamin",
+      "cobalamin"
+    ]
+  },
+  {
+    "id": "vitamer",
+    "term": "Vitamer",
+    "aliases": [],
+    "brief": "Eine von mehreren chemischen Formen eines Vitamins mit ähnlicher Vitaminwirkung.",
+    "detail": "Die Formen können sich in Aufnahme und Wirksamkeit unterscheiden.",
+    "links": [
+      "07/families",
+      "07/equivalents"
+    ],
+    "related": [
+      "provitamin",
+      "vitamin"
+    ]
+  },
+  {
+    "id": "provitamin",
+    "term": "Provitamin",
+    "aliases": [],
+    "brief": "Vorstufe, die der Körper in ein Vitamin umwandeln kann.",
+    "detail": "Aus β-Carotin kann die Darmzelle Retinal bilden.",
+    "links": [
+      "07/families",
+      "07/retinol"
+    ],
+    "related": [
+      "beta-carotene",
+      "vitamin-a"
+    ]
+  },
+  {
+    "id": "thiamin",
+    "term": "Thiamin",
+    "aliases": [
+      "Vitamin B1",
+      "B1",
+      "Aneurin"
+    ],
+    "brief": "Wasserlösliches Vitamin B₁, das beim Abbau von Kohlenhydraten mitwirkt.",
+    "detail": "Als Thiamindiphosphat hilft es einem Enzym, Kohlendioxid von Pyruvat abzuspalten.",
+    "links": [
+      "07/thiamin",
+      "02/pyruvate"
+    ],
+    "related": [
+      "thiamine-diphosphate",
+      "riboflavin"
+    ],
+    "nutrient": "THIA"
+  },
+  {
+    "id": "thiamine-diphosphate",
+    "term": "Thiamindiphosphat",
+    "aliases": [
+      "Thiaminpyrophosphat",
+      "TPP",
+      "ThDP"
+    ],
+    "brief": "Aktive Coenzymform von Vitamin B₁.",
+    "detail": "Sie stabilisiert ein kurzlebiges Zwischenprodukt beim Umbau von Pyruvat.",
+    "links": [
+      "07/thiamin",
+      "02/pyruvate"
+    ],
+    "related": [
+      "thiamin"
+    ]
+  },
+  {
+    "id": "riboflavin",
+    "term": "Riboflavin",
+    "aliases": [
+      "Vitamin B2",
+      "B2"
+    ],
+    "brief": "Vitamin B₂ liefert den lichtempfindlichen Teil der Coenzyme FMN und FAD.",
+    "detail": "Diese Coenzyme können Elektronen aufnehmen und wieder abgeben.",
+    "links": [
+      "07/riboflavin",
+      "02/chain"
+    ],
+    "related": [
+      "niacin",
+      "thiamin"
+    ],
+    "nutrient": "RIBF"
+  },
+  {
+    "id": "niacin",
+    "term": "Niacin",
+    "aliases": [
+      "Vitamin B3",
+      "B3",
+      "Nicotinsäure",
+      "Nicotinamid"
+    ],
+    "brief": "Vitamin B₃ umfasst unter anderem Nicotinsäure und Nicotinamid.",
+    "detail": "Der Körper verwendet Niacin für die Elektronenträger NAD⁺ und NADP⁺.",
+    "links": [
+      "07/niacin",
+      "07/carriers",
+      "02/redox"
+    ],
+    "related": [
+      "niacin-equivalents",
+      "riboflavin"
+    ],
+    "nutrient": "NIA"
+  },
+  {
+    "id": "niacin-equivalents",
+    "term": "Niacin-Äquivalent",
+    "aliases": [
+      "NE",
+      "Niacinäquivalent"
+    ],
+    "brief": "Maß für Niacin aus der Nahrung und den Beitrag der Aminosäure Tryptophan.",
+    "detail": "Der Körper kann einen Teil des aufgenommenen Tryptophans in Niacin umwandeln.",
+    "links": [
+      "07/niacin",
+      "06/essential"
+    ],
+    "related": [
+      "niacin"
+    ],
+    "nutrient": "NIAEQ"
+  },
+  {
+    "id": "pantothenate",
+    "term": "Pantothensäure",
+    "aliases": [
+      "Vitamin B5",
+      "B5",
+      "Pantothenat"
+    ],
+    "brief": "Vitamin B₅ ist ein Baustein von Coenzym A.",
+    "detail": "Coenzym A transportiert unter anderem die Acetylgruppe, die in den Citratzyklus eintritt.",
+    "links": [
+      "07/pantothenate",
+      "02/cycle"
+    ],
+    "related": [
+      "thiamin",
+      "niacin"
+    ],
+    "nutrient": "PANTAC"
+  },
+  {
+    "id": "pyridoxine",
+    "term": "Vitamin B₆",
+    "aliases": [
+      "B6",
+      "Pyridoxin",
+      "Pyridoxal",
+      "Pyridoxamin"
+    ],
+    "brief": "Gruppe verwandter Verbindungen, die für viele Reaktionen im Aminosäurestoffwechsel nötig sind.",
+    "detail": "Aus mehreren B₆-Formen kann der Körper Pyridoxalphosphat bilden.",
+    "links": [
+      "07/pyridoxine",
+      "07/limits",
+      "02/nitrogen"
+    ],
+    "related": [
+      "pyridoxal-phosphate",
+      "folate"
+    ],
+    "nutrient": "VITB6"
+  },
+  {
+    "id": "pyridoxal-phosphate",
+    "term": "Pyridoxalphosphat",
+    "aliases": [
+      "PLP",
+      "Pyridoxal-5′-phosphat"
+    ],
+    "brief": "Eine aktive Coenzymform von Vitamin B₆.",
+    "detail": "Bei einer Transaminierung nimmt PLP vorübergehend eine Aminogruppe auf.",
+    "links": [
+      "07/pyridoxine",
+      "02/nitrogen"
+    ],
+    "related": [
+      "pyridoxine"
+    ]
+  },
+  {
+    "id": "biotin",
+    "term": "Biotin",
+    "aliases": [
+      "Vitamin B7",
+      "B7",
+      "Vitamin H"
+    ],
+    "brief": "Vitamin B₇ hilft Enzymen, eine Carboxylgruppe auf ein anderes Molekül zu übertragen.",
+    "detail": "So entsteht aus Pyruvat mit drei Kohlenstoffatomen Oxalacetat mit vier.",
+    "links": [
+      "07/biotin",
+      "02/gluconeogenesis"
+    ],
+    "related": [
+      "thiamin",
+      "pantothenate"
+    ],
+    "nutrient": "BIOT"
+  },
+  {
+    "id": "folic-acid",
+    "term": "Folsäure",
+    "aliases": [
+      "synthetische Folsäure",
+      "Vitamin B9",
+      "B9",
+      "Pteroylmonoglutaminsäure"
+    ],
+    "brief": "Synthetische Form von Vitamin B₉, die Lebensmitteln zugesetzt und in Vitaminpräparaten verwendet wird.",
+    "detail": "Der Explorer erfasst zugesetzte Folsäure getrennt vom natürlichen Folat, jeweils pro 100 g oder pro gewählter Portion.",
+    "links": [
+      "07/folate",
+      "07/cobalamin"
+    ],
+    "related": [
+      "folate",
+      "folate-equivalents",
+      "tetrahydrofolate"
+    ],
+    "nutrient": "FOLAC"
+  },
+  {
+    "id": "folate",
+    "term": "Folat",
+    "aliases": [
+      "Vitamin B9",
+      "B9",
+      "Nahrungsfolat",
+      "Folate"
+    ],
+    "brief": "Sammelbegriff für die Formen von Vitamin B₉. Der Körper braucht Folat für DNA-Bausteine und die Zellteilung.",
+    "detail": "Spinat und Bohnen liefern natürliches Folat, das im Explorer einen eigenen Eintrag hat.",
+    "links": [
+      "07/folate",
+      "07/cobalamin"
+    ],
+    "related": [
+      "folic-acid",
+      "folate-equivalents",
+      "tetrahydrofolate"
+    ],
+    "nutrient": "FOLFD"
+  },
+  {
+    "id": "folate-equivalents",
+    "term": "Folat-Äquivalent",
+    "aliases": [
+      "Folatäquivalente",
+      "DFE",
+      "Vitamin B9",
+      "B9"
+    ],
+    "brief": "Gemeinsames Maß für Nahrungsfolat und zugesetzte Folsäure, das deren unterschiedliche Verfügbarkeit berücksichtigt.",
+    "detail": "Der Planer verwendet diesen Gesamtwert, daher würde eine zusätzliche Anrechnung der Folsäure sie doppelt zählen.",
+    "links": [
+      "07/folate",
+      "11/absorption"
+    ],
+    "related": [
+      "folate",
+      "folic-acid"
+    ],
+    "nutrient": "FOL"
+  },
+  {
+    "id": "tetrahydrofolate",
+    "term": "Tetrahydrofolat",
+    "aliases": [
+      "THF",
+      "5-Methyl-THF"
+    ],
+    "brief": "Aktive Grundform von Folat, die Gruppen mit einem Kohlenstoffatom aufnehmen kann.",
+    "detail": "Als 5,10-Methylen-THF liefert der Träger ein Kohlenstoffatom für einen DNA-Baustein.",
+    "links": [
+      "07/folate",
+      "07/cobalamin"
+    ],
+    "related": [
+      "folate",
+      "folate-trap"
+    ]
+  },
+  {
+    "id": "folate-trap",
+    "term": "Folatfalle",
+    "aliases": [
+      "Methylfolatfalle",
+      "5-Methyl-THF"
+    ],
+    "brief": "Bei Vitamin-B₁₂-Mangel kann Folat als 5-Methyl-THF gebunden bleiben.",
+    "detail": "Dann steht weniger Tetrahydrofolat zur Herstellung von DNA-Bausteinen bereit.",
+    "links": [
+      "07/cobalamin",
+      "07/folate"
+    ],
+    "related": [
+      "cobalamin",
+      "tetrahydrofolate",
+      "homocysteine"
+    ]
+  },
+  {
+    "id": "cobalamin",
+    "term": "Cobalamin",
+    "aliases": [
+      "Vitamin B12",
+      "B12",
+      "Cobalamine"
+    ],
+    "brief": "Vitamin B₁₂ umfasst cobalthaltige Verbindungen, die unter anderem am Methioninstoffwechsel beteiligt sind.",
+    "detail": "Ein B₁₂-abhängiges Enzym überträgt eine Methylgruppe von Folat auf Homocystein.",
+    "links": [
+      "07/cobalamin",
+      "07/ileum",
+      "07/biomarkers"
+    ],
+    "related": [
+      "intrinsic-factor",
+      "folate-trap",
+      "methylmalonic-acid"
+    ],
+    "nutrient": "VITB12"
+  },
+  {
+    "id": "intrinsic-factor",
+    "term": "Intrinsic Factor",
+    "aliases": [
+      "Intrinsischer Faktor",
+      "IF"
+    ],
+    "brief": "Protein aus dem Magen, das Vitamin B₁₂ bindet.",
+    "detail": "Im letzten Abschnitt des Dünndarms erkennen Rezeptoren den Komplex und ermöglichen die Aufnahme.",
+    "links": [
+      "07/ileum",
+      "01/vitamins"
+    ],
+    "related": [
+      "cobalamin"
+    ]
+  },
+  {
+    "id": "homocysteine",
+    "term": "Homocystein",
+    "aliases": [
+      "Hcy"
+    ],
+    "brief": "Schwefelhaltige Aminosäure, die beim Umbau von Methionin entsteht.",
+    "detail": "Für den Rückweg zu Methionin braucht die Methioninsynthase Folat und Vitamin B₁₂.",
+    "links": [
+      "07/cobalamin",
+      "07/biomarkers"
+    ],
+    "related": [
+      "cobalamin",
+      "folate-trap"
+    ]
+  },
+  {
+    "id": "methylmalonic-acid",
+    "term": "Methylmalonsäure",
+    "aliases": [
+      "MMA",
+      "Methylmalonat"
+    ],
+    "brief": "Stoffwechselprodukt, dessen Konzentration bei unzureichender B₁₂-Versorgung steigen kann.",
+    "detail": "Auch die Nierenfunktion beeinflusst den Messwert.",
+    "links": [
+      "07/biomarkers",
+      "07/cobalamin"
+    ],
+    "related": [
+      "cobalamin",
+      "homocysteine"
+    ]
+  },
+  {
+    "id": "ascorbate",
+    "term": "Vitamin C",
+    "aliases": [
+      "Ascorbinsäure",
+      "Ascorbat"
+    ],
+    "brief": "Wasserlösliches Vitamin, das Elektronen abgibt und die Bildung von stabilem Kollagen unterstützt.",
+    "detail": "In einer Mahlzeit kann es die Aufnahme von Nicht-Häm-Eisen verbessern.",
+    "links": [
+      "07/ascorbate",
+      "07/saturation",
+      "08/release"
+    ],
+    "related": [
+      "collagen",
+      "non-haem-iron",
+      "antioxidant"
+    ],
+    "nutrient": "VITC"
+  },
+  {
+    "id": "collagen",
+    "term": "Kollagen",
+    "aliases": [
+      "Collagen"
+    ],
+    "brief": "Strukturprotein, das unter anderem Haut, Sehnen und Knochen Zugfestigkeit verleiht.",
+    "detail": "Vitamin C unterstützt den Einbau zusätzlicher Hydroxygruppen, die zur Stabilität beitragen.",
+    "links": [
+      "07/ascorbate",
+      "07/network",
+      "08/apatite"
+    ],
+    "related": [
+      "ascorbate",
+      "hydroxyapatite"
+    ]
+  },
+  {
+    "id": "vitamin-a",
+    "term": "Vitamin A",
+    "aliases": [
+      "Retinoide"
+    ],
+    "brief": "Fettlösliches Vitamin, das für den Sehvorgang und die Entwicklung von Zellen wichtig ist.",
+    "detail": "Nahrung liefert sowohl vorgebildetes Vitamin A als auch Vorstufen wie β-Carotin.",
+    "links": [
+      "07/retinol",
+      "07/equivalents"
+    ],
+    "related": [
+      "retinol",
+      "retinal",
+      "beta-carotene"
+    ],
+    "nutrient": "VITA"
+  },
+  {
+    "id": "retinol",
+    "term": "Retinol",
+    "aliases": [
+      "Vitamin-A-Alkohol"
+    ],
+    "brief": "Alkoholform von Vitamin A, die etwa in tierischen Lebensmitteln vorkommt.",
+    "detail": "Der Körper kann Retinol zu Retinal oxidieren oder als Retinylester speichern.",
+    "links": [
+      "07/retinol",
+      "07/equivalents"
+    ],
+    "related": [
+      "retinal",
+      "retinol-equivalents"
+    ],
+    "nutrient": "RETOL"
+  },
+  {
+    "id": "retinal",
+    "term": "Retinal",
+    "aliases": [
+      "Retinaldehyd",
+      "11-cis-Retinal"
+    ],
+    "brief": "Aldehydform von Vitamin A und lichtempfindlicher Bestandteil von Sehpigmenten.",
+    "detail": "Wenn Licht auf 11-cis-Retinal trifft, ändert es seine Form und löst ein Signal aus.",
+    "links": [
+      "07/retinol"
+    ],
+    "related": [
+      "retinol",
+      "beta-carotene"
+    ]
+  },
+  {
+    "id": "beta-carotene",
+    "term": "β-Carotin",
+    "aliases": [
+      "Beta-Carotin",
+      "Betacarotin",
+      "Provitamin A"
+    ],
+    "brief": "Orangefarbener Pflanzenstoff, aus dem der Körper Vitamin A bilden kann.",
+    "detail": "Das Zerkleinern einer Karotte kann β-Carotin aus dem Pflanzengewebe freisetzen.",
+    "links": [
+      "07/release",
+      "07/micelles",
+      "07/retinol"
+    ],
+    "related": [
+      "vitamin-a",
+      "provitamin",
+      "retinal"
+    ],
+    "nutrient": "CARTB"
+  },
+  {
+    "id": "retinol-equivalents",
+    "term": "Retinol-Äquivalent",
+    "aliases": [
+      "RE",
+      "Retinoläquivalent"
+    ],
+    "brief": "Maß, das vorgebildetes Vitamin A und die Wirkung seiner Vorstufen zusammenfasst.",
+    "detail": "Beim RE entsprechen 6 µg β-Carotin aus der Nahrung rechnerisch 1 µg Retinol.",
+    "links": [
+      "07/equivalents"
+    ],
+    "related": [
+      "retinol-activity-equivalents",
+      "beta-carotene"
+    ],
+    "nutrient": "VITA"
+  },
+  {
+    "id": "retinol-activity-equivalents",
+    "term": "Retinol-Aktivitäts-Äquivalent",
+    "aliases": [
+      "RAE"
+    ],
+    "brief": "Maß für die Vitamin-A-Wirkung, das pflanzliche Vorstufen geringer gewichtet als das RE.",
+    "detail": "Für 1 µg RAE werden 12 µg β-Carotin aus Lebensmitteln angesetzt.",
+    "links": [
+      "07/equivalents"
+    ],
+    "related": [
+      "retinol-equivalents",
+      "beta-carotene"
+    ],
+    "nutrient": "VITAA"
+  },
+  {
+    "id": "calciferol",
+    "term": "Vitamin D",
+    "aliases": [
+      "Calciferole",
+      "Calciferol"
+    ],
+    "brief": "Gruppe fettlöslicher Vorstufen eines Hormons, das den Calcium- und Phosphathaushalt reguliert.",
+    "detail": "Leber und Niere wandeln Vitamin D schrittweise in Calcitriol um.",
+    "links": [
+      "07/calciferol",
+      "08/regulation",
+      "07/evidence"
+    ],
+    "related": [
+      "cholecalciferol",
+      "ergocalciferol",
+      "calcitriol"
+    ],
+    "nutrient": "VITD"
+  },
+  {
+    "id": "cholecalciferol",
+    "term": "Cholecalciferol",
+    "aliases": [
+      "Vitamin D3",
+      "D3",
+      "Colecalciferol"
+    ],
+    "brief": "Form von Vitamin D, die in der Haut unter UV-B-Licht entstehen kann.",
+    "detail": "Auch fettreicher Fisch liefert Vitamin D₃.",
+    "links": [
+      "07/calciferol"
+    ],
+    "related": [
+      "calciferol",
+      "ergocalciferol"
+    ],
+    "nutrient": "CHOCAL"
+  },
+  {
+    "id": "ergocalciferol",
+    "term": "Ergocalciferol",
+    "aliases": [
+      "Vitamin D2",
+      "D2"
+    ],
+    "brief": "Vitamin D₂ entsteht durch UV-Bestrahlung von Ergosterol.",
+    "detail": "Pilze können deshalb je nach Lichtbelastung sehr unterschiedliche Mengen enthalten.",
+    "links": [
+      "07/calciferol"
+    ],
+    "related": [
+      "calciferol",
+      "cholecalciferol"
+    ],
+    "nutrient": "ERGCAL"
+  },
+  {
+    "id": "calcidiol",
+    "term": "Calcidiol",
+    "aliases": [
+      "Calcifediol",
+      "25-Hydroxyvitamin D",
+      "25(OH)D"
+    ],
+    "brief": "In der Leber gebildete Vorstufe des aktiven Vitamin-D-Hormons.",
+    "detail": "Die Konzentration von 25(OH)D im Blut dient zur Beurteilung des Vitamin-D-Status.",
+    "links": [
+      "07/calciferol",
+      "07/evidence"
+    ],
+    "related": [
+      "calcitriol",
+      "calciferol"
+    ]
+  },
+  {
+    "id": "calcitriol",
+    "term": "Calcitriol",
+    "aliases": [
+      "1,25-Dihydroxyvitamin D₃",
+      "1,25(OH)₂D₃"
+    ],
+    "brief": "Hormonell aktive Form von Vitamin D₃, die vor allem in der Niere entsteht.",
+    "detail": "Im Darm fördert Calcitriol die Aufnahme von Calcium und Phosphat.",
+    "links": [
+      "07/calciferol",
+      "08/regulation"
+    ],
+    "related": [
+      "calcidiol",
+      "calcium",
+      "parathyroid-hormone"
+    ]
+  },
+  {
+    "id": "tocopherol",
+    "term": "Vitamin E",
+    "aliases": [
+      "Alpha-Tocopherol",
+      "α-Tocopherol",
+      "Tocopherole",
+      "Tocotrienole"
+    ],
+    "brief": "Familie fettlöslicher Verbindungen, zu denen die Tocopherole und Tocotrienole gehören.",
+    "detail": "α-Tocopherol kann die Oxidationskette in einer Zellmembran unterbrechen.",
+    "links": [
+      "07/tocopherol",
+      "07/polarity"
+    ],
+    "related": [
+      "antioxidant",
+      "fat-soluble-vitamins"
+    ],
+    "nutrient": "VITE"
+  },
+  {
+    "id": "antioxidant",
+    "term": "Antioxidans",
+    "aliases": [
+      "Antioxidantien"
+    ],
+    "brief": "Stoff, der die Oxidation eines anderen Stoffes verlangsamt oder verhindert.",
+    "detail": "Vitamin E fängt in Membranen Radikale ab, die sonst weitere Fettsäuren angreifen könnten.",
+    "links": [
+      "07/tocopherol",
+      "08/manganese"
+    ],
+    "related": [
+      "tocopherol",
+      "ascorbate",
+      "manganese"
+    ]
+  },
+  {
+    "id": "vitamin-k",
+    "term": "Vitamin K",
+    "aliases": [],
+    "brief": "Familie fettlöslicher Vitamine, die beim Aktivieren bestimmter Proteine helfen.",
+    "detail": "Eine Vitamin-K-abhängige Reaktion ermöglicht mehreren Gerinnungsproteinen, Calcium zu binden.",
+    "links": [
+      "07/quinone",
+      "07/network",
+      "07/reserves"
+    ],
+    "related": [
+      "phylloquinone",
+      "menaquinones",
+      "calcium"
+    ],
+    "nutrient": "VITK"
+  },
+  {
+    "id": "phylloquinone",
+    "term": "Phyllochinon",
+    "aliases": [
+      "Vitamin K1",
+      "K1"
+    ],
+    "brief": "Pflanzliche Form von Vitamin K, die besonders in grünem Blattgemüse vorkommt.",
+    "detail": "Der Planer verwendet für seinen Vitamin-K-Vergleich den K₁-Gehalt.",
+    "links": [
+      "07/quinone",
+      "07/reserves"
+    ],
+    "related": [
+      "vitamin-k",
+      "menaquinones"
+    ],
+    "nutrient": "VITK1"
+  },
+  {
+    "id": "menaquinones",
+    "term": "Menachinone",
+    "aliases": [
+      "Vitamin K2",
+      "K2",
+      "Menaquinone"
+    ],
+    "brief": "Gruppe von Vitamin-K-Formen mit unterschiedlich langen Seitenketten.",
+    "detail": "Bakterien können Menachinone bilden, etwa bei der Fermentation bestimmter Lebensmittel.",
+    "links": [
+      "07/quinone",
+      "07/reserves"
+    ],
+    "related": [
+      "vitamin-k",
+      "phylloquinone"
+    ],
+    "nutrient": "VITK2"
+  },
+  {
+    "id": "mineral",
+    "term": "Mineralstoff",
+    "aliases": [
+      "Mineralien"
+    ],
+    "brief": "Anorganischer Nährstoff, den der Körper etwa als Baustoff oder für die Arbeit von Enzymen braucht.",
+    "detail": "Die Angabe „Eisen“ fasst den Eisenanteil verschiedener Verbindungen zusammen.",
+    "links": [
+      "08/mineral",
+      "08/elements"
+    ],
+    "related": [
+      "trace-element",
+      "major-mineral"
+    ]
+  },
+  {
+    "id": "major-mineral",
+    "term": "Mengenelement",
+    "aliases": [
+      "Makroelement"
+    ],
+    "brief": "Mineralstoff, der im Körper in vergleichsweise großen Mengen vorkommt.",
+    "detail": "Calcium und Phosphor machen einen großen Teil des Knochenminerals aus.",
+    "links": [
+      "08/elements",
+      "08/apatite"
+    ],
+    "related": [
+      "trace-element",
+      "calcium",
+      "phosphorus"
+    ]
+  },
+  {
+    "id": "trace-element",
+    "term": "Spurenelement",
+    "aliases": [],
+    "brief": "Element, das nur in sehr kleinen Mengen im Körper vorkommt.",
+    "detail": "Einige Spurenelemente wie Jod sind für den Menschen lebenswichtig.",
+    "links": [
+      "08/elements",
+      "08/boundaries"
+    ],
+    "related": [
+      "major-mineral",
+      "iodine",
+      "zinc"
+    ]
+  },
+  {
+    "id": "iron",
+    "term": "Eisen",
+    "aliases": [
+      "Fe",
+      "Fe²⁺",
+      "Fe³⁺"
+    ],
+    "brief": "Spurenelement für den Sauerstofftransport und zahlreiche Enzyme.",
+    "detail": "In Hämoglobin bindet zweiwertiges Eisen Sauerstoff, während Transferrin dreiwertiges Eisen transportiert.",
+    "links": [
+      "08/haem",
+      "08/transferrin",
+      "08/recycling"
+    ],
+    "related": [
+      "haem",
+      "non-haem-iron",
+      "ferritin"
+    ],
+    "nutrient": "FE"
+  },
+  {
+    "id": "haem",
+    "term": "Häm",
+    "aliases": [
+      "Häm-Eisen",
+      "Hämeisen"
+    ],
+    "brief": "Ringförmige Molekülgruppe mit einem Eisenion im Zentrum.",
+    "detail": "Im Hämoglobin trägt jede der vier Untereinheiten ein Häm.",
+    "links": [
+      "08/haem",
+      "08/affinity"
+    ],
+    "related": [
+      "iron",
+      "haemoglobin",
+      "non-haem-iron"
+    ]
+  },
+  {
+    "id": "non-haem-iron",
+    "term": "Nicht-Häm-Eisen",
+    "aliases": [
+      "Nichthämeisen"
+    ],
+    "brief": "Nahrungseisen, das in anderen Verbindungen als Häm vorliegt.",
+    "detail": "Vitamin C kann die Aufnahme von Eisen aus Linsen fördern, Phytat kann sie verringern.",
+    "links": [
+      "08/release",
+      "08/enterocyte",
+      "07/ascorbate"
+    ],
+    "related": [
+      "haem",
+      "ascorbate",
+      "phytate"
+    ]
+  },
+  {
+    "id": "haemoglobin",
+    "term": "Hämoglobin",
+    "aliases": [
+      "Hb",
+      "roter Blutfarbstoff"
+    ],
+    "brief": "Eisenhaltiges Protein der roten Blutkörperchen, das Sauerstoff transportiert.",
+    "detail": "In der Lunge bindet es Sauerstoff und im Gewebe gibt es einen Teil wieder ab.",
+    "links": [
+      "08/haem",
+      "08/affinity",
+      "08/ferritin"
+    ],
+    "related": [
+      "haem",
+      "erythrocyte",
+      "iron"
+    ]
+  },
+  {
+    "id": "erythrocyte",
+    "term": "Erythrozyt",
+    "aliases": [
+      "rotes Blutkörperchen"
+    ],
+    "brief": "Blutzelle, die mithilfe von Hämoglobin Sauerstoff befördert.",
+    "detail": "Makrophagen bauen gealterte Erythrozyten ab und gewinnen das Eisen zurück.",
+    "links": [
+      "08/recycling",
+      "08/haem"
+    ],
+    "related": [
+      "haemoglobin",
+      "iron"
+    ]
+  },
+  {
+    "id": "ferritin",
+    "term": "Ferritin",
+    "aliases": [
+      "Serumferritin"
+    ],
+    "brief": "Protein, das Eisen im Zellinneren speichert.",
+    "detail": "Der Ferritinwert im Blut gibt Hinweise auf die Eisenspeicher, kann aber auch bei Entzündungen steigen.",
+    "links": [
+      "08/ferritin",
+      "08/enterocyte"
+    ],
+    "related": [
+      "iron",
+      "transferrin",
+      "hepcidin"
+    ]
+  },
+  {
+    "id": "transferrin",
+    "term": "Transferrin",
+    "aliases": [
+      "Transferrinsättigung"
+    ],
+    "brief": "Transportprotein für dreiwertiges Eisen im Blutplasma.",
+    "detail": "Ein Molekül kann bis zu zwei Eisenionen zu Zellen mit passenden Rezeptoren bringen.",
+    "links": [
+      "08/transferrin",
+      "08/copper"
+    ],
+    "related": [
+      "iron",
+      "ferritin",
+      "ferroportin"
+    ]
+  },
+  {
+    "id": "ferroportin",
+    "term": "Ferroportin",
+    "aliases": [
+      "FPN"
+    ],
+    "brief": "Membranprotein, das Eisen aus Zellen heraustransportiert.",
+    "detail": "Darmzellen und Makrophagen geben darüber Eisen an das Blut ab.",
+    "links": [
+      "08/enterocyte",
+      "08/hepcidin",
+      "08/recycling"
+    ],
+    "related": [
+      "hepcidin",
+      "transferrin"
+    ]
+  },
+  {
+    "id": "hepcidin",
+    "term": "Hepcidin",
+    "aliases": [],
+    "brief": "Hormon der Leber, das die Eisenabgabe ins Blut bremst.",
+    "detail": "Es bindet an Ferroportin und kann dessen Abbau auslösen.",
+    "links": [
+      "08/hepcidin",
+      "08/ferritin"
+    ],
+    "related": [
+      "ferroportin",
+      "ferritin"
+    ]
+  },
+  {
+    "id": "calcium",
+    "term": "Calcium",
+    "aliases": [
+      "Kalzium",
+      "Ca",
+      "Ca²⁺"
+    ],
+    "brief": "Mengenelement, das Knochen stabilisiert und als Ion Signale in Zellen überträgt.",
+    "detail": "Ein kurzer Anstieg von freiem Calcium in einer Muskelfaser löst ihre Kontraktion aus.",
+    "links": [
+      "08/calcium",
+      "08/signal",
+      "08/availability"
+    ],
+    "related": [
+      "parathyroid-hormone",
+      "calcitriol",
+      "hydroxyapatite"
+    ],
+    "nutrient": "CA"
+  },
+  {
+    "id": "phosphorus",
+    "term": "Phosphor",
+    "aliases": [
+      "P"
+    ],
+    "brief": "Mengenelement in Knochen, Zellmembranen und DNA.",
+    "detail": "Nährwerttabellen geben die Masse des Elements Phosphor in seinen Verbindungen an.",
+    "links": [
+      "08/phosphate",
+      "08/apatite"
+    ],
+    "related": [
+      "phosphate",
+      "phytate"
+    ],
+    "nutrient": "P"
+  },
+  {
+    "id": "phosphate",
+    "term": "Phosphat",
+    "aliases": [
+      "PO₄³⁻"
+    ],
+    "brief": "Bezeichnung für Anionen der Phosphorsäure und entsprechende Gruppen in Molekülen.",
+    "detail": "Ein Phosphat-Ion enthält neben Phosphor auch Sauerstoff und wiegt deshalb mehr als sein Phosphoranteil.",
+    "links": [
+      "08/phosphate",
+      "08/apatite"
+    ],
+    "related": [
+      "phosphorus",
+      "hydroxyapatite"
+    ]
+  },
+  {
+    "id": "hydroxyapatite",
+    "term": "Hydroxylapatit",
+    "aliases": [
+      "Hydroxyapatit",
+      "Knochenmineral"
+    ],
+    "brief": "Kristallines Calciumphosphat, das als Modell für das Mineral in Knochen und Zähnen dient.",
+    "detail": "Im Knochen versteifen winzige Mineralkristalle das Kollagengerüst.",
+    "links": [
+      "08/apatite",
+      "08/fluoride",
+      "07/network"
+    ],
+    "related": [
+      "calcium",
+      "phosphate",
+      "collagen"
+    ]
+  },
+  {
+    "id": "osteoblast",
+    "term": "Osteoblast",
+    "aliases": [],
+    "brief": "Zelle, die neue Knochengrundsubstanz aufbaut.",
+    "detail": "Sie bildet unter anderem Kollagen und unterstützt die Einlagerung von Mineral.",
+    "links": [
+      "08/remodelling",
+      "08/apatite"
+    ],
+    "related": [
+      "osteoclast",
+      "collagen"
+    ]
+  },
+  {
+    "id": "osteoclast",
+    "term": "Osteoklast",
+    "aliases": [],
+    "brief": "Mehrkernige Zelle, die Knochensubstanz abbaut.",
+    "detail": "Sie säuert einen abgegrenzten Bereich der Knochenoberfläche an und löst dort Mineral.",
+    "links": [
+      "08/remodelling",
+      "08/regulation"
+    ],
+    "related": [
+      "osteoblast",
+      "parathyroid-hormone"
+    ]
+  },
+  {
+    "id": "parathyroid-hormone",
+    "term": "Parathormon",
+    "aliases": [
+      "PTH"
+    ],
+    "brief": "Hormon der Nebenschilddrüsen, das den Calciumspiegel im Blut anhebt.",
+    "detail": "Es fördert in der Niere die Rückgewinnung von Calcium und die Bildung von Calcitriol.",
+    "links": [
+      "08/regulation",
+      "07/calciferol"
+    ],
+    "related": [
+      "calcium",
+      "calcitriol"
+    ]
+  },
+  {
+    "id": "magnesium",
+    "term": "Magnesium",
+    "aliases": [
+      "Mg",
+      "Mg²⁺"
+    ],
+    "brief": "Mengenelement, das viele Enzyme für ihre Arbeit brauchen.",
+    "detail": "Zahlreiche Enzyme nutzen ATP in einem Komplex mit einem Magnesiumion.",
+    "links": [
+      "08/magnesium",
+      "08/muscle",
+      "02/atp"
+    ],
+    "related": [
+      "calcium",
+      "major-mineral"
+    ],
+    "nutrient": "MG"
+  },
+  {
+    "id": "zinc",
+    "term": "Zink",
+    "aliases": [
+      "Zn",
+      "Zn²⁺"
+    ],
+    "brief": "Spurenelement, das Proteine stabilisiert und Enzymreaktionen ermöglicht.",
+    "detail": "Das Zinkion der Carboanhydrase hilft bei der Umwandlung von Kohlendioxid und Wasser zu Hydrogencarbonat und einem Proton.",
+    "links": [
+      "08/zinc",
+      "08/reference",
+      "11/zinc"
+    ],
+    "related": [
+      "phytate",
+      "trace-element"
+    ],
+    "nutrient": "ZN"
+  },
+  {
+    "id": "phytate",
+    "term": "Phytat",
+    "aliases": [
+      "Phytinsäure",
+      "Inositolhexakisphosphat",
+      "IP6"
+    ],
+    "brief": "Phosphorspeicher in Pflanzensamen, der im Darm Mineralstoffe binden kann.",
+    "detail": "Mit steigender Phytatzufuhr kann der Körper aus derselben Zinkmenge weniger aufnehmen.",
+    "links": [
+      "08/release",
+      "08/reference",
+      "11/zinc"
+    ],
+    "related": [
+      "zinc",
+      "non-haem-iron",
+      "phosphorus"
+    ]
+  },
+  {
+    "id": "oxalate",
+    "term": "Oxalat",
+    "aliases": [
+      "Oxalsäure"
+    ],
+    "brief": "Anion der Oxalsäure, das mit Calcium ein schwer lösliches Salz bildet.",
+    "detail": "Der hohe Oxalatgehalt von Spinat kann die Aufnahme des enthaltenen Calciums begrenzen.",
+    "links": [
+      "08/availability"
+    ],
+    "related": [
+      "calcium"
+    ]
+  },
+  {
+    "id": "copper",
+    "term": "Kupfer",
+    "aliases": [
+      "Cu"
+    ],
+    "brief": "Spurenelement in Enzymen, die Elektronen übertragen.",
+    "detail": "Kupferhaltige Enzyme oxidieren Eisen und ermöglichen so seine Bindung an Transferrin.",
+    "links": [
+      "08/copper",
+      "08/enterocyte"
+    ],
+    "related": [
+      "transferrin",
+      "iron"
+    ],
+    "nutrient": "CU"
+  },
+  {
+    "id": "iodine",
+    "term": "Jod",
+    "aliases": [
+      "Iod",
+      "I",
+      "Jodid",
+      "Iodid",
+      "I⁻"
+    ],
+    "brief": "Spurenelement, das die Schilddrüse zum Aufbau ihrer Hormone benötigt.",
+    "detail": "Die Schilddrüse nimmt Jod als Iodid auf, unter dieser Bezeichnung führt es auch der Explorer.",
+    "links": [
+      "08/iodine",
+      "08/population",
+      "08/selenium"
+    ],
+    "related": [
+      "thyroid-hormones",
+      "selenium"
+    ],
+    "nutrient": "ID"
+  },
+  {
+    "id": "thyroid-hormones",
+    "term": "Schilddrüsenhormone",
+    "aliases": [
+      "Thyroxin",
+      "T4",
+      "Trijodthyronin",
+      "T3"
+    ],
+    "brief": "Jodhaltige Botenstoffe, die unter anderem den Energieumsatz beeinflussen.",
+    "detail": "Wird ein bestimmtes Jodatom von T₄ abgespalten, entsteht das stärker wirksame T₃.",
+    "links": [
+      "08/iodine",
+      "08/selenium"
+    ],
+    "related": [
+      "iodine",
+      "selenium"
+    ]
+  },
+  {
+    "id": "selenium",
+    "term": "Selen",
+    "aliases": [
+      "Se"
+    ],
+    "brief": "Spurenelement, das als Teil der Aminosäure Selenocystein in bestimmten Enzymen vorkommt.",
+    "detail": "Einige dieser Enzyme entfernen Jodatome aus Schilddrüsenhormonen.",
+    "links": [
+      "08/selenium",
+      "08/iodine"
+    ],
+    "related": [
+      "iodine",
+      "thyroid-hormones"
+    ]
+  },
+  {
+    "id": "manganese",
+    "term": "Mangan",
+    "aliases": [
+      "Mn"
+    ],
+    "brief": "Spurenelement, das bei mehreren Enzymreaktionen hilft.",
+    "detail": "Eine manganhaltige Superoxiddismutase wandelt in Mitochondrien Superoxidradikale in Sauerstoff und Wasserstoffperoxid um.",
+    "links": [
+      "08/manganese"
+    ],
+    "related": [
+      "antioxidant",
+      "trace-element"
+    ],
+    "nutrient": "MN"
+  },
+  {
+    "id": "molybdenum",
+    "term": "Molybdän",
+    "aliases": [
+      "Mo"
+    ],
+    "brief": "Spurenelement im Cofaktor mehrerer Enzyme.",
+    "detail": "Die Sulfitoxidase nutzt diesen Cofaktor, um Sulfit zu Sulfat zu oxidieren.",
+    "links": [
+      "08/molybdenum"
+    ],
+    "related": [
+      "sulphur",
+      "trace-element"
+    ],
+    "nutrient": "MO"
+  },
+  {
+    "id": "sulphur",
+    "term": "Schwefel",
+    "aliases": [
+      "S"
+    ],
+    "brief": "Element in den Aminosäuren Methionin und Cystein.",
+    "detail": "Beim Abbau schwefelhaltiger Aminosäuren kann über Sulfit schließlich Sulfat entstehen.",
+    "links": [
+      "08/molybdenum",
+      "06/side-chains"
+    ],
+    "related": [
+      "molybdenum",
+      "homocysteine"
+    ],
+    "nutrient": "S"
+  },
+  {
+    "id": "fluoride",
+    "term": "Fluorid",
+    "aliases": [
+      "F⁻"
+    ],
+    "brief": "Negativ geladenes Ion des Elements Fluor.",
+    "detail": "An der Zahnoberfläche erleichtert es den Wiedereinbau von Mineral nach einem Säureangriff.",
+    "links": [
+      "08/fluoride",
+      "08/apatite"
+    ],
+    "related": [
+      "hydroxyapatite",
+      "calcium"
+    ],
+    "nutrient": "FD"
+  },
+  {
+    "id": "chromium",
+    "term": "Chrom",
+    "aliases": [
+      "Cr",
+      "Chrom(III)"
+    ],
+    "brief": "Spurenelement, dessen Unentbehrlichkeit für den Menschen umstritten ist.",
+    "detail": "Der Nachweis von Chrom in einem Lebensmittel allein belegt noch keinen Bedarf.",
+    "links": [
+      "08/boundaries",
+      "08/elements"
+    ],
+    "related": [
+      "trace-element",
+      "cobalt"
+    ],
+    "nutrient": "CR"
+  },
+  {
+    "id": "cobalt",
+    "term": "Cobalt",
+    "aliases": [
+      "Kobalt",
+      "Co"
+    ],
+    "brief": "Metall im Zentrum von Vitamin B₁₂.",
+    "detail": "Der Mensch braucht Cobalamin und kann es aus anorganischem Cobalt nicht selbst herstellen.",
+    "links": [
+      "08/boundaries",
+      "07/cobalamin"
+    ],
+    "related": [
+      "cobalamin",
+      "chromium"
+    ]
+  },
+  {
+    "id": "water",
+    "term": "Wasser",
+    "aliases": [
+      "H₂O"
+    ],
+    "brief": "Polares Molekül, das im Körper als Lösungsmittel und Transportmedium dient.",
+    "detail": "Getränke und feste Nahrung tragen beide zur Wasserzufuhr bei.",
+    "links": [
+      "10/water",
+      "10/polarity",
+      "10/reference"
+    ],
+    "related": [
+      "body-water",
+      "water-balance"
+    ],
+    "nutrient": "WATER"
+  },
+  {
+    "id": "electrolyte",
+    "term": "Elektrolyt",
+    "aliases": [
+      "Elektrolyte"
+    ],
+    "brief": "Stoff, der in Wasser bewegliche Ionen liefert und die Lösung elektrisch leitfähig macht.",
+    "detail": "Im Körper nennt man auch die gelösten Ionen selbst Elektrolyte, etwa Natrium und Kalium.",
+    "links": [
+      "10/ions",
+      "08/electrolytes"
+    ],
+    "related": [
+      "ion",
+      "sodium",
+      "potassium"
+    ]
+  },
+  {
+    "id": "ion",
+    "term": "Ion",
+    "aliases": [
+      "Kation",
+      "Anion"
+    ],
+    "brief": "Elektrisch geladenes Atom oder Molekül.",
+    "detail": "Positiv geladene Ionen wie Na⁺ heißen Kationen, negativ geladene wie Cl⁻ Anionen.",
+    "links": [
+      "08/charge",
+      "10/ions"
+    ],
+    "related": [
+      "electrolyte",
+      "sodium",
+      "chloride"
+    ]
+  },
+  {
+    "id": "sodium",
+    "term": "Natrium",
+    "aliases": [
+      "Na",
+      "Na⁺",
+      "Natriumion"
+    ],
+    "brief": "Wichtigstes positiv geladenes Ion außerhalb der Körperzellen.",
+    "detail": "Die Natriumkonzentration im Blut hängt auch von der Wassermenge ab.",
+    "links": [
+      "10/concentration",
+      "08/electrolytes",
+      "10/label"
+    ],
+    "related": [
+      "salt",
+      "potassium",
+      "sodium-potassium-pump"
+    ],
+    "nutrient": "NA"
+  },
+  {
+    "id": "potassium",
+    "term": "Kalium",
+    "aliases": [
+      "K",
+      "K⁺",
+      "Kaliumion"
+    ],
+    "brief": "Wichtigstes positiv geladenes Ion innerhalb der Körperzellen.",
+    "detail": "Der Konzentrationsunterschied zwischen innen und außen trägt zur elektrischen Spannung der Zellmembran bei.",
+    "links": [
+      "10/membrane",
+      "10/potential",
+      "10/aldosterone"
+    ],
+    "related": [
+      "sodium",
+      "sodium-potassium-pump",
+      "membrane-potential"
+    ],
+    "nutrient": "K"
+  },
+  {
+    "id": "chloride",
+    "term": "Chlorid",
+    "aliases": [
+      "Cl⁻",
+      "Chloridion"
+    ],
+    "brief": "Negativ geladenes Ion, das in der Flüssigkeit außerhalb der Zellen besonders häufig ist.",
+    "detail": "Gelöstes Kochsalz liefert genauso viele Chloridionen wie Natriumionen.",
+    "links": [
+      "10/ions",
+      "08/salts",
+      "08/electrolytes"
+    ],
+    "related": [
+      "sodium",
+      "salt"
+    ],
+    "nutrient": "CLD"
+  },
+  {
+    "id": "salt",
+    "term": "Kochsalz",
+    "aliases": [
+      "Speisesalz",
+      "Salz",
+      "Natriumchlorid",
+      "NaCl"
+    ],
+    "brief": "Salz aus Natrium- und Chloridionen im Verhältnis eins zu eins.",
+    "detail": "Auf EU-Etiketten ergibt sich der Salzgehalt aus der gesamten Natriummasse mal 2,5.",
+    "links": [
+      "08/label",
+      "10/label",
+      "10/amount"
+    ],
+    "related": [
+      "sodium",
+      "chloride"
+    ],
+    "nutrient": "NACL"
+  },
+  {
+    "id": "sodium-potassium-pump",
+    "term": "Natrium-Kalium-Pumpe",
+    "aliases": [
+      "Na⁺/K⁺-ATPase",
+      "Natrium-Kalium-ATPase"
+    ],
+    "brief": "Membranprotein, das Konzentrationsunterschiede für Natrium und Kalium aufrechterhält.",
+    "detail": "Pro gespaltenem ATP befördert es drei Natriumionen hinaus und zwei Kaliumionen hinein.",
+    "links": [
+      "08/electrolytes",
+      "10/membrane",
+      "01/sodium"
+    ],
+    "related": [
+      "sodium",
+      "potassium",
+      "membrane-potential"
+    ]
+  },
+  {
+    "id": "membrane-potential",
+    "term": "Membranpotenzial",
+    "aliases": [
+      "Membranpotential"
+    ],
+    "brief": "Elektrische Spannung zwischen Zellinnerem und Außenraum.",
+    "detail": "Schon eine sehr kleine Ladungstrennung an der Membran kann diese Spannung erzeugen.",
+    "links": [
+      "10/membrane",
+      "10/potential"
+    ],
+    "related": [
+      "equilibrium-potential",
+      "potassium"
+    ]
+  },
+  {
+    "id": "equilibrium-potential",
+    "term": "Gleichgewichtspotenzial",
+    "aliases": [
+      "Nernst-Potenzial",
+      "Nernst-Gleichung"
+    ],
+    "brief": "Spannung, bei der ein bestimmtes Ion durch offene Kanäle netto weder ein- noch ausströmt.",
+    "detail": "Elektrische Kraft und Konzentrationsgefälle gleichen sich für dieses Ion aus.",
+    "links": [
+      "10/potential",
+      "10/membrane"
+    ],
+    "related": [
+      "membrane-potential",
+      "potassium"
+    ]
+  },
+  {
+    "id": "osmosis",
+    "term": "Osmose",
+    "aliases": [
+      "osmotischer Druck"
+    ],
+    "brief": "Nettotransport von Wasser durch eine selektiv durchlässige Membran aufgrund unterschiedlicher Wasseraktivität.",
+    "detail": "Bei gleichem Druck strömt Wasser zur Seite mit mehr osmotisch wirksamen Teilchen pro Volumen.",
+    "links": [
+      "10/osmosis",
+      "10/tonicity",
+      "01/water"
+    ],
+    "related": [
+      "tonicity",
+      "osmolarity",
+      "aquaporin"
+    ]
+  },
+  {
+    "id": "osmolarity",
+    "term": "Osmolarität",
+    "aliases": [
+      "mOsm/L"
+    ],
+    "brief": "Menge osmotisch wirksamer Teilchen pro Liter Lösung.",
+    "detail": "Im idealen Modell liefert ein Millimol Kochsalz zwei Milliosmol, weil es in zwei Ionen zerfällt.",
+    "links": [
+      "10/particles",
+      "10/tonicity"
+    ],
+    "related": [
+      "osmolality",
+      "tonicity"
+    ]
+  },
+  {
+    "id": "osmolality",
+    "term": "Osmolalität",
+    "aliases": [
+      "mOsm/kg"
+    ],
+    "brief": "Menge osmotisch wirksamer Teilchen pro Kilogramm Lösungsmittel.",
+    "detail": "Bei Blutplasma und Urin ist die Bezugsgröße ein Kilogramm Wasser.",
+    "links": [
+      "10/particles",
+      "10/samples"
+    ],
+    "related": [
+      "osmolarity",
+      "vasopressin"
+    ]
+  },
+  {
+    "id": "tonicity",
+    "term": "Tonizität",
+    "aliases": [
+      "Isotonie",
+      "isotonisch",
+      "hypotonisch",
+      "hypertonisch"
+    ],
+    "brief": "Wirkung einer Lösung auf das Volumen einer Zelle nach dem Wasseraustausch.",
+    "detail": "In einer hypotonischen Lösung schwillt die Zelle an, in einer hypertonischen schrumpft sie.",
+    "links": [
+      "10/tonicity",
+      "10/osmosis"
+    ],
+    "related": [
+      "osmolarity",
+      "osmosis"
+    ]
+  },
+  {
+    "id": "aquaporin",
+    "term": "Aquaporin",
+    "aliases": [
+      "Wasserkanal",
+      "AQP2"
+    ],
+    "brief": "Protein, das Wasser durch eine Zellmembran passieren lässt.",
+    "detail": "Vasopressin fördert im Sammelrohr den Einbau von Aquaporin-2 in die Membran zum Harn hin.",
+    "links": [
+      "10/osmosis",
+      "10/collecting"
+    ],
+    "related": [
+      "vasopressin",
+      "collecting-duct"
+    ]
+  },
+  {
+    "id": "body-water",
+    "term": "Körperwasser",
+    "aliases": [
+      "Gesamtkörperwasser",
+      "TBW"
+    ],
+    "brief": "Gesamtes Wasser innerhalb und außerhalb der Körperzellen.",
+    "detail": "Aus der Verdünnung einer bekannten Menge markierten Wassers lässt sich sein Volumen abschätzen.",
+    "links": [
+      "10/compartments",
+      "10/tracer",
+      "10/distribution"
+    ],
+    "related": [
+      "intracellular-fluid",
+      "extracellular-fluid",
+      "water-balance"
+    ]
+  },
+  {
+    "id": "intracellular-fluid",
+    "term": "Intrazellulärflüssigkeit",
+    "aliases": [
+      "Intrazellulärraum",
+      "IZR",
+      "ICF"
+    ],
+    "brief": "Flüssigkeit innerhalb der Körperzellen.",
+    "detail": "Sie enthält mehr Kalium und weniger Natrium als die Flüssigkeit außerhalb der Zellen.",
+    "links": [
+      "10/compartments",
+      "10/distribution"
+    ],
+    "related": [
+      "extracellular-fluid",
+      "potassium"
+    ]
+  },
+  {
+    "id": "extracellular-fluid",
+    "term": "Extrazellulärflüssigkeit",
+    "aliases": [
+      "Extrazellulärraum",
+      "EZR",
+      "ECF"
+    ],
+    "brief": "Flüssigkeit außerhalb der Körperzellen.",
+    "detail": "Dazu gehören das Blutplasma und die Flüssigkeit zwischen den Gewebezellen.",
+    "links": [
+      "10/compartments",
+      "10/capillary"
+    ],
+    "related": [
+      "intracellular-fluid",
+      "plasma",
+      "lymph"
+    ]
+  },
+  {
+    "id": "plasma",
+    "term": "Blutplasma",
+    "aliases": [
+      "Plasma"
+    ],
+    "brief": "Flüssiger Anteil des Blutes, in dem Blutzellen und Blutplättchen schweben.",
+    "detail": "Das Wasser im Plasma zählt zum Extrazellulärraum, das Wasser in Erythrozyten zum Intrazellulärraum.",
+    "links": [
+      "10/compartments",
+      "10/capillary"
+    ],
+    "related": [
+      "extracellular-fluid",
+      "erythrocyte"
+    ]
+  },
+  {
+    "id": "lymph",
+    "term": "Lymphe",
+    "aliases": [
+      "Lymphflüssigkeit"
+    ],
+    "brief": "Gewebeflüssigkeit, die in Lymphgefäße aufgenommen wurde.",
+    "detail": "Die Lymphe bringt Flüssigkeit und Proteine zurück ins Blut und transportiert Fett aus dem Darm.",
+    "links": [
+      "10/capillary",
+      "01/lymph",
+      "07/micelles"
+    ],
+    "related": [
+      "extracellular-fluid",
+      "plasma"
+    ]
+  },
+  {
+    "id": "nephron",
+    "term": "Nephron",
+    "aliases": [
+      "Nierenkörperchen",
+      "Tubulus"
+    ],
+    "brief": "Funktionseinheit der Niere aus Nierenkörperchen und anschließendem Kanälchen.",
+    "detail": "Zuerst entsteht ein Filtrat, anschließend verändern Transportvorgänge dessen Zusammensetzung.",
+    "links": [
+      "10/nephron",
+      "10/filtration"
+    ],
+    "related": [
+      "glomerulus",
+      "reabsorption",
+      "henle-loop"
+    ]
+  },
+  {
+    "id": "glomerulus",
+    "term": "Glomerulus",
+    "aliases": [
+      "Kapillarknäuel"
+    ],
+    "brief": "Knäuel feinster Blutgefäße im Nierenkörperchen.",
+    "detail": "Wasser und kleine gelöste Stoffe passieren den Filter leichter als große Proteine.",
+    "links": [
+      "10/nephron",
+      "10/filtration"
+    ],
+    "related": [
+      "glomerular-filtration-rate",
+      "nephron"
+    ]
+  },
+  {
+    "id": "glomerular-filtration-rate",
+    "term": "Glomeruläre Filtrationsrate",
+    "aliases": [
+      "GFR"
+    ],
+    "brief": "Volumen an Primärharn, das beide Nieren zusammen pro Zeit bilden.",
+    "detail": "Ein großer Teil des filtrierten Wassers gelangt anschließend wieder ins Blut.",
+    "links": [
+      "10/filtration",
+      "10/load"
+    ],
+    "related": [
+      "glomerulus",
+      "reabsorption"
+    ]
+  },
+  {
+    "id": "reabsorption",
+    "term": "Rückresorption",
+    "aliases": [
+      "Rückgewinnung",
+      "Reabsorption"
+    ],
+    "brief": "Transport von Wasser oder gelösten Stoffen aus dem Nierenkanälchen zurück in den Körper.",
+    "detail": "Im proximalen Tubulus folgt Wasser der Aufnahme von Natrium und anderen Stoffen.",
+    "links": [
+      "10/proximal",
+      "10/balance"
+    ],
+    "related": [
+      "nephron",
+      "renal-secretion"
+    ]
+  },
+  {
+    "id": "renal-secretion",
+    "term": "Tubuläre Sekretion",
+    "aliases": [
+      "Sekretion in der Niere"
+    ],
+    "brief": "Abgabe eines Stoffes aus Blut oder Nierengewebe in die Flüssigkeit des Nierenkanälchens.",
+    "detail": "Kalium kann auf diesem Weg zusätzlich in den Harn gelangen.",
+    "links": [
+      "10/balance",
+      "10/aldosterone"
+    ],
+    "related": [
+      "reabsorption",
+      "potassium"
+    ]
+  },
+  {
+    "id": "henle-loop",
+    "term": "Henle-Schleife",
+    "aliases": [
+      "Gegenstromprinzip"
+    ],
+    "brief": "Schleifenförmiger Abschnitt des Nephrons zwischen proximalem und distalem Tubulus.",
+    "detail": "Der dicke aufsteigende Teil transportiert Salz hinaus und lässt kaum Wasser folgen.",
+    "links": [
+      "10/loop",
+      "10/collecting"
+    ],
+    "related": [
+      "nephron",
+      "collecting-duct"
+    ]
+  },
+  {
+    "id": "collecting-duct",
+    "term": "Sammelrohr",
+    "aliases": [],
+    "brief": "Abschnitt der Niere, der Flüssigkeit aus mehreren Nephronen aufnimmt.",
+    "detail": "Je nach Vasopressinwirkung kann hier unterschiedlich viel Wasser zurückgewonnen werden.",
+    "links": [
+      "10/collecting",
+      "10/loop"
+    ],
+    "related": [
+      "vasopressin",
+      "aquaporin"
+    ]
+  },
+  {
+    "id": "vasopressin",
+    "term": "Vasopressin",
+    "aliases": [
+      "ADH",
+      "Antidiuretisches Hormon",
+      "AVP"
+    ],
+    "brief": "Hormon, das der Niere hilft, Wasser zurückzuhalten.",
+    "detail": "Bei steigender Plasmaosmolalität wird meist mehr Vasopressin freigesetzt und der Urin wird konzentrierter.",
+    "links": [
+      "10/collecting",
+      "10/thirst",
+      "10/volume"
+    ],
+    "related": [
+      "aquaporin",
+      "osmolality"
+    ]
+  },
+  {
+    "id": "free-water-clearance",
+    "term": "Freie Wasserclearance",
+    "aliases": [
+      "Clearance für freies Wasser"
+    ],
+    "brief": "Rechnerisches Maß dafür, wie viel Wasser die Niere im Vergleich zu Urin mit der Osmolalität des Plasmas abgibt oder einspart.",
+    "detail": "Ein negativer Wert zeigt an, dass der Urin stärker konzentriert ist als das Plasma.",
+    "links": [
+      "10/clearance",
+      "10/samples"
+    ],
+    "related": [
+      "osmolality",
+      "vasopressin"
+    ]
+  },
+  {
+    "id": "renin",
+    "term": "Renin",
+    "aliases": [
+      "Renin-Angiotensin-Aldosteron-System",
+      "RAAS"
+    ],
+    "brief": "Enzym aus der Niere, das die Bildung von Angiotensin I aus Angiotensinogen einleitet.",
+    "detail": "Ein sinkender Druck in der zuführenden Nierenarteriole kann seine Freisetzung fördern.",
+    "links": [
+      "10/renin",
+      "10/volume"
+    ],
+    "related": [
+      "angiotensin",
+      "aldosterone"
+    ]
+  },
+  {
+    "id": "angiotensin",
+    "term": "Angiotensin II",
+    "aliases": [
+      "Angiotensin 2",
+      "Ang II"
+    ],
+    "brief": "Hormon, das Blutgefäße verengt und die Freisetzung von Aldosteron fördert.",
+    "detail": "Das Enzym ACE bildet es aus Angiotensin I.",
+    "links": [
+      "10/renin",
+      "10/aldosterone"
+    ],
+    "related": [
+      "renin",
+      "aldosterone"
+    ]
+  },
+  {
+    "id": "aldosterone",
+    "term": "Aldosteron",
+    "aliases": [],
+    "brief": "Hormon der Nebennierenrinde, das die Rückgewinnung von Natrium in der Niere erhöht.",
+    "detail": "Zugleich kann es die Abgabe von Kalium in den Harn steigern.",
+    "links": [
+      "10/aldosterone",
+      "10/feedback"
+    ],
+    "related": [
+      "angiotensin",
+      "sodium",
+      "potassium"
+    ]
+  },
+  {
+    "id": "sweat",
+    "term": "Schweiß",
+    "aliases": [
+      "Schweiss"
+    ],
+    "brief": "Wasser- und salzhaltige Flüssigkeit, die Schweißdrüsen an die Haut abgeben.",
+    "detail": "Erst beim Verdunsten entzieht sie der Haut einen großen Teil der Wärme.",
+    "links": [
+      "10/sweat",
+      "10/cooling",
+      "10/scale"
+    ],
+    "related": [
+      "water-balance",
+      "sodium"
+    ]
+  },
+  {
+    "id": "water-balance",
+    "term": "Wasserbilanz",
+    "aliases": [
+      "Flüssigkeitsbilanz"
+    ],
+    "brief": "Differenz zwischen Wasserzufuhr einschließlich Stoffwechselwasser und Wasserverlusten im selben Zeitraum.",
+    "detail": "Auch beim Atmen und über die Haut geht Wasser verloren.",
+    "links": [
+      "10/day",
+      "10/losses",
+      "10/scale"
+    ],
+    "related": [
+      "water",
+      "body-water",
+      "sweat"
+    ]
+  }
+]

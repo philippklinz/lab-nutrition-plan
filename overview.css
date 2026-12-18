@@ -233,7 +233,7 @@ h3 { font-size: 1.5rem; margin-bottom: .65rem; hyphens: auto; }
   color: var(--mo-rail-text);
   font-size: clamp(2rem, 3.8vw, 3.5rem);
 }
-.guide {
+.application .guide {
   --portrait-width: clamp(9rem, 23vw, 12.5rem);
   --speech-gap: .75rem;
   display: grid;
@@ -295,6 +295,39 @@ h3 { font-size: 1.5rem; margin-bottom: .65rem; hyphens: auto; }
 .guide strong { display: block; font: italic 1.125rem/1.2 var(--mo-serif); color: var(--mo-rail-text); }
 .guide figcaption span { display: block; margin-top: .25rem; font: .75rem/1.4 var(--mo-mono); color: var(--mo-rail-muted); }
 
+/* Look up a term directly or browse one of the four handbook sections. */
+.reference { background: var(--mo-surface-2); border-top: 1px solid var(--mo-border); }
+.reference-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+}
+.reference-layout nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.reference-layout nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  min-height: var(--mo-control-height);
+  padding-block: .6rem;
+  border-top: 1px solid var(--mo-border-strong);
+  color: var(--mo-accent-active);
+  font-weight: 700;
+  text-decoration: none;
+}
+.reference-layout nav a:hover { text-decoration: underline; }
+#lookup { margin-top: 1.75rem; }
+#lookup label { display: block; font-size: .875rem; font-weight: 700; margin-bottom: .35rem; }
+#lookup div { display: flex; }
+#lookup input { min-width: 0; font-size: 1rem; }
+#lookup .mo-btn-primary { background: var(--mo-accent); color: var(--mo-surface); }
+#lookup .mo-btn-primary:hover { background: var(--mo-accent-active); }
 footer { border-top: 1px solid var(--mo-border); }
 .footer-inner {
   display: flex;
@@ -340,13 +373,14 @@ footer { border-top: 1px solid var(--mo-border); }
 }
 @media (max-width: 48rem) {
   .application-head { column-gap: 1rem; }
-  .guide { --portrait-width: 9.5rem; }
+  .application .guide { --portrait-width: 9.5rem; }
+  .reference-layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
   .chapter-name { display: none; }
   .chapter-menu summary { width: auto; }
 }
 @media (max-width: 42rem) {
   .application-head { grid-template-columns: minmax(0, 1fr); }
-  .guide { --portrait-width: clamp(9rem, 90vw - 9rem, 12.5rem); }
+  .application .guide { --portrait-width: clamp(9rem, 90vw - 9rem, 12.5rem); }
   html { --masthead-height: 4rem; }
   .masthead .toolbar { padding-block: .5rem; }
   .masthead .chapter-menu { position: static; }
@@ -364,6 +398,7 @@ footer { border-top: 1px solid var(--mo-border); }
   .footer-links { margin-inline-start: 0; }
 }
 @media (max-width: 30rem) {
+  .reference-layout nav { grid-template-columns: minmax(0, 1fr); }
   .guide-speech { font-size: 1.125rem; }
   .guide strong { font-size: 1rem; }
   .guide figcaption span { font-size: .6875rem; }

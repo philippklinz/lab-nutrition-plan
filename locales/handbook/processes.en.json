@@ -1,0 +1,2132 @@
+[
+  {
+    "id": "digestion",
+    "term": "Digestion",
+    "aliases": [],
+    "brief": "The body breaks food into smaller pieces and splits large molecules into smaller units.",
+    "detail": "Chewing bread exposes more of its starch to enzymes.",
+    "links": [
+      "01/digestion",
+      "02/glucose"
+    ],
+    "related": [
+      "intestinal-absorption",
+      "hydrolysis"
+    ]
+  },
+  {
+    "id": "digestive-tract",
+    "term": "Digestive tract",
+    "aliases": [
+      "Gastrointestinal tract",
+      "GI tract",
+      "Alimentary canal"
+    ],
+    "brief": "The continuous passage from the mouth to the anus.",
+    "detail": "The liver and pancreas release fluids into this passage as food travels past them.",
+    "links": [
+      "01/atlas",
+      "01/passage"
+    ],
+    "related": [
+      "lumen",
+      "small-intestine"
+    ]
+  },
+  {
+    "id": "lumen",
+    "term": "Lumen",
+    "aliases": [
+      "Intestinal lumen"
+    ],
+    "brief": "The space inside a hollow organ such as the intestine.",
+    "detail": "Glucose in the intestinal lumen still has to cross the intestinal lining to reach the blood.",
+    "links": [
+      "01/atlas",
+      "01/layers"
+    ],
+    "related": [
+      "intestinal-epithelium",
+      "intestinal-absorption"
+    ]
+  },
+  {
+    "id": "bolus",
+    "term": "Bolus",
+    "aliases": [
+      "Food bolus"
+    ],
+    "brief": "A mouthful of food chewed, moistened with saliva and shaped for swallowing.",
+    "detail": "The tongue pushes it towards the throat.",
+    "links": [
+      "01/chewing",
+      "01/swallowing"
+    ],
+    "related": [
+      "oesophagus",
+      "chyme"
+    ]
+  },
+  {
+    "id": "saliva",
+    "term": "Saliva",
+    "aliases": [],
+    "brief": "Fluid released into the mouth by the salivary glands.",
+    "detail": "It lubricates food and supplies amylase to begin starch digestion.",
+    "links": [
+      "01/saliva",
+      "01/chewing",
+      "01/water"
+    ],
+    "related": [
+      "amylase",
+      "bolus"
+    ]
+  },
+  {
+    "id": "amylase",
+    "term": "Amylase",
+    "aliases": [
+      "Alpha-amylase",
+      "Salivary amylase",
+      "Pancreatic amylase"
+    ],
+    "brief": "An enzyme that cuts internal α-1,4 bonds in starch chains.",
+    "detail": "In the mouth and small intestine it produces shorter chains, including maltose.",
+    "links": [
+      "01/saliva",
+      "01/starch",
+      "04/digestion"
+    ],
+    "related": [
+      "saliva",
+      "pancreas",
+      "enzyme"
+    ]
+  },
+  {
+    "id": "swallowing",
+    "term": "Swallowing",
+    "aliases": [
+      "Deglutition",
+      "Swallowing reflex"
+    ],
+    "brief": "Coordinated muscle movements pass a bolus from the mouth into the oesophagus.",
+    "detail": "As the bolus crosses the throat, the entrance to the airway briefly closes.",
+    "links": [
+      "01/swallowing"
+    ],
+    "related": [
+      "bolus",
+      "oesophagus"
+    ]
+  },
+  {
+    "id": "oesophagus",
+    "term": "Oesophagus",
+    "aliases": [
+      "Esophagus"
+    ],
+    "brief": "The muscular tube connecting the throat to the stomach.",
+    "detail": "A wave of muscle contraction carries food to the stomach even when you lie down.",
+    "links": [
+      "01/swallowing",
+      "01/waves"
+    ],
+    "related": [
+      "swallowing",
+      "peristalsis",
+      "stomach"
+    ]
+  },
+  {
+    "id": "peristalsis",
+    "term": "Peristalsis",
+    "aliases": [
+      "Peristaltic wave"
+    ],
+    "brief": "A wave of muscle activity along a hollow organ.",
+    "detail": "In the oesophagus the wall contracts behind the bolus and relaxes ahead of it.",
+    "links": [
+      "01/waves",
+      "01/mixing"
+    ],
+    "related": [
+      "oesophagus",
+      "gastric-emptying"
+    ]
+  },
+  {
+    "id": "stomach",
+    "term": "Stomach",
+    "aliases": [
+      "Gastric antrum"
+    ],
+    "brief": "A muscular organ that expands to store food and mixes it with gastric juice.",
+    "detail": "Strong contractions in the lower region, the antrum, break up solid pieces.",
+    "links": [
+      "01/atlas",
+      "01/mixing"
+    ],
+    "related": [
+      "chyme",
+      "gastric-acid",
+      "pylorus"
+    ]
+  },
+  {
+    "id": "chyme",
+    "term": "Chyme",
+    "aliases": [],
+    "brief": "A mixture of partly digested food and digestive fluids.",
+    "detail": "The stomach releases small amounts of acidic chyme into the duodenum.",
+    "links": [
+      "01/mixing",
+      "01/neutral"
+    ],
+    "related": [
+      "bolus",
+      "stomach",
+      "duodenum"
+    ]
+  },
+  {
+    "id": "pylorus",
+    "term": "Pylorus",
+    "aliases": [
+      "Pyloric sphincter"
+    ],
+    "brief": "The muscular outlet between the stomach and the duodenum.",
+    "detail": "A narrow opening sends some chyme back into the stomach for further mixing.",
+    "links": [
+      "01/mixing",
+      "01/emptying"
+    ],
+    "related": [
+      "stomach",
+      "gastric-emptying"
+    ]
+  },
+  {
+    "id": "gastric-emptying",
+    "term": "Gastric emptying",
+    "aliases": [
+      "Stomach emptying"
+    ],
+    "brief": "Passage of stomach contents into the duodenum.",
+    "detail": "The half-emptying time tells you when half of the tracked meal has left the stomach.",
+    "links": [
+      "01/emptying",
+      "01/signals"
+    ],
+    "related": [
+      "pylorus",
+      "cholecystokinin",
+      "transit-time"
+    ]
+  },
+  {
+    "id": "gastric-acid",
+    "term": "Gastric acid",
+    "aliases": [
+      "Stomach acid",
+      "Hydrochloric acid",
+      "Parietal cells"
+    ],
+    "brief": "Hydrochloric acid produced by parietal cells in the stomach.",
+    "detail": "It lowers the pH of chyme and makes folded proteins more accessible to pepsin.",
+    "links": [
+      "01/acidity",
+      "01/pepsin"
+    ],
+    "related": [
+      "pepsin",
+      "gastrin",
+      "bicarbonate"
+    ]
+  },
+  {
+    "id": "pepsin",
+    "term": "Pepsin",
+    "aliases": [
+      "Pepsinogen"
+    ],
+    "brief": "A protease that cuts internal bonds in protein chains in the acidic stomach.",
+    "detail": "Gland cells release a precursor called pepsinogen, which becomes pepsin in the stomach.",
+    "links": [
+      "01/pepsin",
+      "06/digestion"
+    ],
+    "related": [
+      "gastric-acid",
+      "protease",
+      "zymogen"
+    ]
+  },
+  {
+    "id": "enteric-nervous-system",
+    "term": "Enteric nervous system",
+    "aliases": [
+      "ENS"
+    ],
+    "brief": "A network of nerve cells in the wall of the digestive tract.",
+    "detail": "It can respond locally to stretching and coordinate muscle movements.",
+    "links": [
+      "01/signals",
+      "01/waves"
+    ],
+    "related": [
+      "peristalsis",
+      "hormone"
+    ]
+  },
+  {
+    "id": "hormone",
+    "term": "Hormone",
+    "aliases": [
+      "Endocrine signal"
+    ],
+    "brief": "A chemical messenger carried in the blood to cells with matching receptors.",
+    "detail": "Insulin triggers different responses in muscle cells and in the liver.",
+    "links": [
+      "01/signals",
+      "02/signals",
+      "04/regulation"
+    ],
+    "related": [
+      "gastrin",
+      "insulin",
+      "glucagon"
+    ]
+  },
+  {
+    "id": "gastrin",
+    "term": "Gastrin",
+    "aliases": [
+      "G cells"
+    ],
+    "brief": "A hormone that promotes gastric acid secretion.",
+    "detail": "Protein fragments stimulate G cells to release gastrin, which acts partly through histamine.",
+    "links": [
+      "01/signals"
+    ],
+    "related": [
+      "gastric-acid",
+      "hormone"
+    ]
+  },
+  {
+    "id": "secretin",
+    "term": "Secretin",
+    "aliases": [],
+    "brief": "An intestinal hormone released when acidic chyme reaches the duodenum.",
+    "detail": "It prompts the pancreas to secrete more bicarbonate-rich fluid.",
+    "links": [
+      "01/signals",
+      "01/neutral"
+    ],
+    "related": [
+      "duodenum",
+      "bicarbonate",
+      "pancreas"
+    ]
+  },
+  {
+    "id": "cholecystokinin",
+    "term": "Cholecystokinin",
+    "aliases": [
+      "CCK"
+    ],
+    "brief": "An intestinal hormone released in response to fat and protein in the small intestine.",
+    "detail": "It promotes gallbladder contraction and pancreatic enzyme secretion while slowing gastric emptying.",
+    "links": [
+      "01/signals",
+      "01/emulsion"
+    ],
+    "related": [
+      "bile",
+      "pancreas",
+      "gastric-emptying"
+    ]
+  },
+  {
+    "id": "pancreas",
+    "term": "Pancreas",
+    "aliases": [],
+    "brief": "A gland that releases digestive fluid into the small intestine and hormones into the blood.",
+    "detail": "Its digestive fluid contains bicarbonate, enzymes and inactive enzyme precursors.",
+    "links": [
+      "01/neutral",
+      "01/activation",
+      "02/signals"
+    ],
+    "related": [
+      "secretin",
+      "trypsin",
+      "insulin"
+    ]
+  },
+  {
+    "id": "bicarbonate",
+    "term": "Bicarbonate",
+    "aliases": [
+      "Hydrogen carbonate",
+      "HCO₃⁻"
+    ],
+    "brief": "An ion that can bind hydrogen ions and buffer acid.",
+    "detail": "When it neutralises stomach acid in the small intestine, it can form carbon dioxide and water.",
+    "links": [
+      "01/neutral",
+      "01/acidity",
+      "02/balance"
+    ],
+    "related": [
+      "secretin",
+      "gastric-acid"
+    ]
+  },
+  {
+    "id": "bile",
+    "term": "Bile",
+    "aliases": [
+      "Bile salts"
+    ],
+    "brief": "A digestive fluid produced by the liver that contains bile salts.",
+    "detail": "The salts stabilise small fat droplets and help carry digestion products to the intestinal lining.",
+    "links": [
+      "01/emulsion",
+      "01/lipolysis",
+      "05/digestion"
+    ],
+    "related": [
+      "liver",
+      "gallbladder",
+      "lipase"
+    ]
+  },
+  {
+    "id": "gallbladder",
+    "term": "Gallbladder",
+    "aliases": [
+      "Gall bladder"
+    ],
+    "brief": "A hollow organ that stores and concentrates bile from the liver.",
+    "detail": "After a meal containing fat it contracts and releases bile towards the small intestine.",
+    "links": [
+      "01/atlas",
+      "01/signals",
+      "01/emulsion"
+    ],
+    "related": [
+      "bile",
+      "cholecystokinin",
+      "duodenum"
+    ]
+  },
+  {
+    "id": "protease",
+    "term": "Protease",
+    "aliases": [
+      "Peptidase",
+      "Endopeptidase",
+      "Exopeptidase"
+    ],
+    "brief": "An enzyme that cuts peptide bonds in proteins or shorter chains.",
+    "detail": "Endopeptidases cut within chains, while exopeptidases remove units from the ends.",
+    "links": [
+      "01/activation",
+      "01/peptides",
+      "06/digestion"
+    ],
+    "related": [
+      "pepsin",
+      "trypsin",
+      "hydrolysis"
+    ]
+  },
+  {
+    "id": "zymogen",
+    "term": "Zymogen",
+    "aliases": [
+      "Proenzyme",
+      "Enzyme precursor"
+    ],
+    "brief": "An inactive enzyme precursor that can be activated by cutting a specific bond.",
+    "detail": "The pancreas releases trypsinogen so activation can take place in the intestine.",
+    "links": [
+      "01/activation",
+      "01/pepsin",
+      "06/digestion"
+    ],
+    "related": [
+      "trypsin",
+      "pepsin"
+    ]
+  },
+  {
+    "id": "trypsin",
+    "term": "Trypsin",
+    "aliases": [
+      "Trypsinogen",
+      "Enteropeptidase"
+    ],
+    "brief": "A small-intestinal protease that also activates other enzyme precursors.",
+    "detail": "Enteropeptidase on the brush border first cuts trypsinogen to release active trypsin.",
+    "links": [
+      "01/activation",
+      "01/peptides",
+      "06/digestion"
+    ],
+    "related": [
+      "zymogen",
+      "protease",
+      "duodenum"
+    ]
+  },
+  {
+    "id": "lipase",
+    "term": "Lipase",
+    "aliases": [
+      "Pancreatic lipase",
+      "Colipase"
+    ],
+    "brief": "An enzyme that uses water to split ester bonds in fats.",
+    "detail": "In the small intestine colipase helps pancreatic lipase work at the surface of fat droplets.",
+    "links": [
+      "01/lipolysis",
+      "05/digestion"
+    ],
+    "related": [
+      "bile",
+      "hydrolysis",
+      "lipolysis"
+    ]
+  },
+  {
+    "id": "hydrolysis",
+    "term": "Hydrolysis",
+    "aliases": [
+      "Hydrolytic cleavage"
+    ],
+    "brief": "The splitting of a chemical bond using water.",
+    "detail": "When maltose splits, the atoms of one water molecule become part of the two glucose molecules.",
+    "links": [
+      "01/hydrolysis",
+      "02/reactions",
+      "04/hydrolysis"
+    ],
+    "related": [
+      "enzyme",
+      "digestion"
+    ]
+  },
+  {
+    "id": "small-intestine",
+    "term": "Small intestine",
+    "aliases": [
+      "Small bowel"
+    ],
+    "brief": "The stretch between the stomach and large intestine where most nutrient absorption occurs.",
+    "detail": "Folds, villi and microvilli increase its inner surface area.",
+    "links": [
+      "01/atlas",
+      "01/area",
+      "01/water"
+    ],
+    "related": [
+      "duodenum",
+      "jejunum",
+      "ileum"
+    ]
+  },
+  {
+    "id": "duodenum",
+    "term": "Duodenum",
+    "aliases": [],
+    "brief": "The first part of the small intestine just beyond the stomach.",
+    "detail": "This is where acidic chyme meets bile and pancreatic fluid.",
+    "links": [
+      "01/signals",
+      "01/neutral",
+      "01/area"
+    ],
+    "related": [
+      "small-intestine",
+      "pancreas",
+      "bile"
+    ]
+  },
+  {
+    "id": "jejunum",
+    "term": "Jejunum",
+    "aliases": [],
+    "brief": "The middle part of the small intestine between the duodenum and ileum.",
+    "detail": "Its large surface allows sugars and amino acids to pass into the blood.",
+    "links": [
+      "01/area",
+      "01/atlas"
+    ],
+    "related": [
+      "duodenum",
+      "ileum",
+      "villus"
+    ]
+  },
+  {
+    "id": "ileum",
+    "term": "Ileum",
+    "aliases": [
+      "Terminal ileum"
+    ],
+    "brief": "The final section of the small intestine before the large intestine.",
+    "detail": "Cells near its end recognise vitamin B₁₂ bound to intrinsic factor.",
+    "links": [
+      "01/area",
+      "01/vitamins",
+      "07/ileum"
+    ],
+    "related": [
+      "small-intestine",
+      "intestinal-absorption",
+      "ileal-digestibility"
+    ]
+  },
+  {
+    "id": "large-intestine",
+    "term": "Large intestine",
+    "aliases": [
+      "Colon",
+      "Large bowel"
+    ],
+    "brief": "The section beyond the small intestine that absorbs water and electrolytes, among other substances.",
+    "detail": "Microbes ferment residual food components in the colon, its longest part.",
+    "links": [
+      "01/water",
+      "01/microbes",
+      "09/habitat"
+    ],
+    "related": [
+      "small-intestine",
+      "transit-time"
+    ]
+  },
+  {
+    "id": "intestinal-epithelium",
+    "term": "Intestinal epithelium",
+    "aliases": [
+      "Intestinal lining"
+    ],
+    "brief": "The continuous layer of cells covering the intestinal mucosa.",
+    "detail": "In the small intestine it separates the contents of the gut from the tissue containing blood vessels.",
+    "links": [
+      "01/layers",
+      "01/area",
+      "09/barrier"
+    ],
+    "related": [
+      "lumen",
+      "enterocyte",
+      "villus"
+    ]
+  },
+  {
+    "id": "villus",
+    "term": "Intestinal villus",
+    "aliases": [
+      "Villi"
+    ],
+    "brief": "A finger-like projection of the small-intestinal lining containing blood and lymph vessels.",
+    "detail": "Many such projections increase the area available for nutrient uptake.",
+    "links": [
+      "01/area",
+      "01/lymph"
+    ],
+    "related": [
+      "microvillus",
+      "intestinal-absorption"
+    ]
+  },
+  {
+    "id": "microvillus",
+    "term": "Microvillus",
+    "aliases": [
+      "Microvilli",
+      "Brush border"
+    ],
+    "brief": "A tiny projection of a single cell’s membrane.",
+    "detail": "Closely packed microvilli on intestinal cells form the brush border with its enzymes and transporters.",
+    "links": [
+      "01/area",
+      "01/nitrogen"
+    ],
+    "related": [
+      "enterocyte",
+      "villus"
+    ]
+  },
+  {
+    "id": "enterocyte",
+    "term": "Enterocyte",
+    "aliases": [
+      "Absorptive intestinal cell"
+    ],
+    "brief": "An intestinal lining cell specialised in absorption.",
+    "detail": "It carries different transport proteins on its gut-facing and tissue-facing surfaces.",
+    "links": [
+      "01/area",
+      "01/sodium",
+      "08/enterocyte"
+    ],
+    "related": [
+      "microvillus",
+      "sglt1",
+      "glut2"
+    ]
+  },
+  {
+    "id": "intestinal-absorption",
+    "term": "Absorption",
+    "aliases": [
+      "Nutrient uptake",
+      "Intestinal absorption"
+    ],
+    "brief": "Passage of substances from the gut through its lining into the body.",
+    "detail": "Glucose mainly enters the blood, while many long-chain fats enter the lymph first.",
+    "links": [
+      "01/area",
+      "01/lymph",
+      "11/absorption"
+    ],
+    "related": [
+      "digestion",
+      "enterocyte",
+      "portal-vein"
+    ]
+  },
+  {
+    "id": "sglt1",
+    "term": "SGLT1",
+    "aliases": [
+      "Sodium-glucose cotransporter 1",
+      "SGLT-1"
+    ],
+    "brief": "A transporter that carries sodium ions into intestinal cells together with glucose or galactose.",
+    "detail": "The inward movement of sodium can drive glucose against its concentration gradient.",
+    "links": [
+      "01/sodium",
+      "04/absorption",
+      "10/intestine"
+    ],
+    "related": [
+      "enterocyte",
+      "ion-gradient",
+      "glut2"
+    ]
+  },
+  {
+    "id": "ion-gradient",
+    "term": "Electrochemical gradient",
+    "aliases": [
+      "Ion gradient",
+      "Sodium gradient"
+    ],
+    "brief": "A concentration difference and a voltage together determine the preferred direction of ion movement across a membrane.",
+    "detail": "The sodium–potassium pump uses ATP to maintain the sodium gradient that powers glucose uptake.",
+    "links": [
+      "01/sodium",
+      "04/gradient",
+      "10/membrane"
+    ],
+    "related": [
+      "sglt1",
+      "proton-gradient"
+    ]
+  },
+  {
+    "id": "glut2",
+    "term": "GLUT2",
+    "aliases": [
+      "Glucose transporter 2"
+    ],
+    "brief": "A membrane protein that lets several simple sugars move down their concentration gradients.",
+    "detail": "After a meal, glucose can leave an intestinal cell this way on the side facing the tissue.",
+    "links": [
+      "01/sugars",
+      "02/transport",
+      "04/absorption"
+    ],
+    "related": [
+      "sglt1",
+      "portal-vein"
+    ]
+  },
+  {
+    "id": "pept1",
+    "term": "PEPT1",
+    "aliases": [
+      "Peptide transporter 1"
+    ],
+    "brief": "A brush-border protein that carries short peptides into intestinal cells with protons.",
+    "detail": "Inside the cell most of these dipeptides and tripeptides split into amino acids.",
+    "links": [
+      "01/nitrogen",
+      "06/uptake"
+    ],
+    "related": [
+      "microvillus",
+      "ion-gradient"
+    ]
+  },
+  {
+    "id": "portal-vein",
+    "term": "Hepatic portal vein",
+    "aliases": [
+      "Portal vein"
+    ],
+    "brief": "The vessel that carries blood from the intestine and other organs to the liver.",
+    "detail": "This lets the liver process newly absorbed glucose before it reaches the rest of the body.",
+    "links": [
+      "01/sugars",
+      "02/transport",
+      "09/circulation"
+    ],
+    "related": [
+      "liver",
+      "intestinal-absorption"
+    ]
+  },
+  {
+    "id": "transit-time",
+    "term": "Transit time",
+    "aliases": [
+      "Gut transit time"
+    ],
+    "brief": "The time a particular component takes to travel between two points in the digestive tract.",
+    "detail": "The first and last detectable parts of a meal often arrive at different times.",
+    "links": [
+      "01/passage",
+      "09/transit"
+    ],
+    "related": [
+      "gastric-emptying",
+      "peristalsis"
+    ]
+  },
+  {
+    "id": "ileal-digestibility",
+    "term": "Ileal digestibility",
+    "aliases": [
+      "Apparent ileal digestibility"
+    ],
+    "brief": "The fraction of a nutrient intake that has disappeared from gut contents by the end of the small intestine.",
+    "detail": "The body’s own secretions in the sample can lower the apparent digestibility.",
+    "links": [
+      "01/marker",
+      "06/quality",
+      "09/arrival"
+    ],
+    "related": [
+      "ileum",
+      "intestinal-absorption"
+    ]
+  },
+  {
+    "id": "metabolism",
+    "term": "Metabolism",
+    "aliases": [],
+    "brief": "All chemical reactions in a living organism.",
+    "detail": "A carbon atom from bread can pass through several reactions and leave in exhaled carbon dioxide.",
+    "links": [
+      "02/metabolism",
+      "02/network"
+    ],
+    "related": [
+      "anabolism",
+      "catabolism"
+    ]
+  },
+  {
+    "id": "anabolism",
+    "term": "Anabolism",
+    "aliases": [
+      "Biosynthesis"
+    ],
+    "brief": "Metabolic pathways that build larger molecules from smaller components.",
+    "detail": "The liver uses energy to make glucose from lactate.",
+    "links": [
+      "02/metabolism",
+      "02/gluconeogenesis",
+      "05/synthesis"
+    ],
+    "related": [
+      "metabolism",
+      "catabolism"
+    ]
+  },
+  {
+    "id": "catabolism",
+    "term": "Catabolism",
+    "aliases": [],
+    "brief": "Metabolic pathways that break molecules into smaller components.",
+    "detail": "Some of the released energy can drive ATP production.",
+    "links": [
+      "02/metabolism",
+      "02/network",
+      "02/lipids"
+    ],
+    "related": [
+      "metabolism",
+      "anabolism",
+      "glycolysis"
+    ]
+  },
+  {
+    "id": "liver",
+    "term": "Liver",
+    "aliases": [],
+    "brief": "An organ that processes absorbed substances, stores reserves and makes bile.",
+    "detail": "Between meals the liver releases glucose from glycogen breakdown and new glucose synthesis.",
+    "links": [
+      "02/transport",
+      "02/reserves",
+      "02/nitrogen"
+    ],
+    "related": [
+      "portal-vein",
+      "gluconeogenesis",
+      "urea-cycle"
+    ]
+  },
+  {
+    "id": "diffusion",
+    "term": "Diffusion",
+    "aliases": [
+      "Facilitated diffusion"
+    ],
+    "brief": "Random movement produces a net flow down a concentration gradient when no other forces act.",
+    "detail": "In facilitated diffusion, proteins help particles cross a membrane.",
+    "links": [
+      "01/diffusion",
+      "09/diffusion",
+      "10/diffusion"
+    ],
+    "related": [
+      "glut2",
+      "sglt1"
+    ]
+  },
+  {
+    "id": "glut4",
+    "term": "GLUT4",
+    "aliases": [
+      "Glucose transporter 4"
+    ],
+    "brief": "A glucose transporter found mainly in muscle and fat cells.",
+    "detail": "Insulin and muscle activity can bring more GLUT4 proteins to the surface of muscle cells.",
+    "links": [
+      "02/muscle",
+      "04/regulation"
+    ],
+    "related": [
+      "insulin",
+      "muscle-fibre"
+    ]
+  },
+  {
+    "id": "insulin",
+    "term": "Insulin",
+    "aliases": [
+      "Beta cells"
+    ],
+    "brief": "A hormone from pancreatic beta cells that promotes nutrient uptake and storage after a meal.",
+    "detail": "It increases glucose uptake in muscle and reduces glucose release from the liver.",
+    "links": [
+      "02/signals",
+      "02/muscle",
+      "04/regulation"
+    ],
+    "related": [
+      "glut4",
+      "glucagon",
+      "pancreas"
+    ]
+  },
+  {
+    "id": "glucagon",
+    "term": "Glucagon",
+    "aliases": [
+      "Alpha cells"
+    ],
+    "brief": "A hormone from pancreatic alpha cells that promotes glucose release by the liver.",
+    "detail": "When blood glucose falls, it stimulates liver glycogen breakdown and glucose production.",
+    "links": [
+      "02/signals",
+      "02/day",
+      "04/regulation"
+    ],
+    "related": [
+      "insulin",
+      "liver",
+      "gluconeogenesis"
+    ]
+  },
+  {
+    "id": "muscle-fibre",
+    "term": "Muscle fibre",
+    "aliases": [
+      "Muscle fiber",
+      "Muscle cell",
+      "Myofibril"
+    ],
+    "brief": "A skeletal muscle fibre is a long cell with many nuclei.",
+    "detail": "In its myofibrils, actin and myosin filaments slide past each other as it shortens.",
+    "links": [
+      "02/muscle",
+      "03/muscle"
+    ],
+    "related": [
+      "myosin",
+      "glut4"
+    ]
+  },
+  {
+    "id": "myosin",
+    "term": "Myosin",
+    "aliases": [
+      "Actin",
+      "Cross-bridge"
+    ],
+    "brief": "A motor protein whose heads pull on actin in muscle cells.",
+    "detail": "Binding a fresh ATP molecule releases the myosin head from actin.",
+    "links": [
+      "02/muscle",
+      "03/muscle",
+      "08/muscle"
+    ],
+    "related": [
+      "muscle-fibre",
+      "atp"
+    ]
+  },
+  {
+    "id": "atp",
+    "term": "ATP",
+    "aliases": [
+      "Adenosine triphosphate"
+    ],
+    "brief": "A molecule with three phosphate groups that transfers energy between cellular reactions.",
+    "detail": "ATP hydrolysis can power a pump in a cell membrane.",
+    "links": [
+      "02/atp",
+      "03/atp",
+      "08/magnesium"
+    ],
+    "related": [
+      "adp",
+      "atp-synthase",
+      "phosphorylation"
+    ]
+  },
+  {
+    "id": "adp",
+    "term": "ADP",
+    "aliases": [
+      "Adenosine diphosphate"
+    ],
+    "brief": "A molecule with two phosphate groups formed when ATP loses its terminal phosphate.",
+    "detail": "ATP synthase can use energy from a proton gradient to join ADP and inorganic phosphate into ATP.",
+    "links": [
+      "02/atp",
+      "03/coupling"
+    ],
+    "related": [
+      "atp",
+      "atp-synthase"
+    ]
+  },
+  {
+    "id": "phosphorylation",
+    "term": "Phosphorylation",
+    "aliases": [
+      "Kinase",
+      "Phosphatase"
+    ],
+    "brief": "Addition of a phosphate group to a molecule.",
+    "detail": "In the first step of glycolysis, hexokinase transfers a phosphate group from ATP to glucose.",
+    "links": [
+      "02/signals",
+      "03/atp",
+      "02/glycolytic"
+    ],
+    "related": [
+      "atp",
+      "glycolysis"
+    ]
+  },
+  {
+    "id": "enzyme",
+    "term": "Enzyme",
+    "aliases": [
+      "Biocatalyst",
+      "Catalyst"
+    ],
+    "brief": "A biological catalyst that speeds up a reaction and can then act again.",
+    "detail": "It lowers the activation barrier while leaving the position of chemical equilibrium unchanged.",
+    "links": [
+      "02/enzymes",
+      "06/catalysis",
+      "07/enzymes"
+    ],
+    "related": [
+      "substrate",
+      "active-site",
+      "coenzyme"
+    ]
+  },
+  {
+    "id": "substrate",
+    "term": "Substrate",
+    "aliases": [
+      "Enzyme substrate"
+    ],
+    "brief": "A starting material bound and transformed by an enzyme.",
+    "detail": "Maltose is the substrate when maltase splits it into glucose.",
+    "links": [
+      "02/enzymes",
+      "02/kinetics",
+      "06/binding"
+    ],
+    "related": [
+      "enzyme",
+      "active-site"
+    ]
+  },
+  {
+    "id": "active-site",
+    "term": "Active site",
+    "aliases": [
+      "Catalytic site"
+    ],
+    "brief": "The part of an enzyme where the substrate binds and the reaction occurs.",
+    "detail": "The arrangement of chemical groups there helps amylase recognise particular bonds in starch.",
+    "links": [
+      "01/starch",
+      "02/enzymes",
+      "06/catalysis"
+    ],
+    "related": [
+      "substrate",
+      "enzyme"
+    ]
+  },
+  {
+    "id": "enzyme-kinetics",
+    "term": "Enzyme kinetics",
+    "aliases": [
+      "Michaelis–Menten kinetics",
+      "Km",
+      "Vmax",
+      "Enzyme saturation"
+    ],
+    "brief": "The study of how fast enzyme reactions proceed.",
+    "detail": "In the Michaelis–Menten model the initial rate reaches half of Vₘₐₓ at a substrate concentration of Kₘ.",
+    "links": [
+      "02/kinetics",
+      "04/kinetics",
+      "06/kinetics"
+    ],
+    "related": [
+      "enzyme",
+      "substrate"
+    ]
+  },
+  {
+    "id": "gibbs-energy",
+    "term": "Gibbs energy",
+    "aliases": [
+      "Gibbs free energy",
+      "Free energy",
+      "ΔG"
+    ],
+    "brief": "At constant pressure and temperature, the change in Gibbs energy indicates which direction of a reaction is favoured.",
+    "detail": "A negative ΔG favours the forward reaction, whose rate also depends on the activation barrier.",
+    "links": [
+      "02/driving",
+      "03/atp",
+      "06/stability"
+    ],
+    "related": [
+      "atp",
+      "enzyme"
+    ]
+  },
+  {
+    "id": "coenzyme",
+    "term": "Coenzyme",
+    "aliases": [
+      "Cofactor"
+    ],
+    "brief": "An organic helper molecule required by an enzyme for a reaction.",
+    "detail": "Some coenzymes transfer electrons, while others carry chemical groups.",
+    "links": [
+      "07/enzymes",
+      "02/redox",
+      "07/pantothenate"
+    ],
+    "related": [
+      "enzyme",
+      "nad",
+      "fad"
+    ]
+  },
+  {
+    "id": "redox",
+    "term": "Redox reaction",
+    "aliases": [
+      "Oxidation",
+      "Reduction"
+    ],
+    "brief": "A reaction in which one partner gives up electrons and another accepts them.",
+    "detail": "The electron donor is oxidised and the acceptor is reduced.",
+    "links": [
+      "02/redox",
+      "07/carriers"
+    ],
+    "related": [
+      "nad",
+      "fad",
+      "respiratory-chain"
+    ]
+  },
+  {
+    "id": "nad",
+    "term": "NAD⁺ and NADH",
+    "aliases": [
+      "NAD",
+      "NADH",
+      "Nicotinamide adenine dinucleotide"
+    ],
+    "brief": "Two forms of an electron-carrying coenzyme.",
+    "detail": "NAD⁺ accepts two electrons and a proton to become NADH.",
+    "links": [
+      "02/redox",
+      "02/lactate",
+      "07/niacin"
+    ],
+    "related": [
+      "redox",
+      "lactate",
+      "respiratory-chain"
+    ]
+  },
+  {
+    "id": "fad",
+    "term": "FAD and FADH₂",
+    "aliases": [
+      "FAD",
+      "FADH2",
+      "Flavin adenine dinucleotide"
+    ],
+    "brief": "An electron carrier derived from riboflavin and often tightly bound to an enzyme.",
+    "detail": "When succinate is oxidised, FAD accepts two electrons and two protons.",
+    "links": [
+      "02/cycle",
+      "02/chain",
+      "07/riboflavin"
+    ],
+    "related": [
+      "redox",
+      "citric-acid-cycle"
+    ]
+  },
+  {
+    "id": "cytosol",
+    "term": "Cytosol",
+    "aliases": [],
+    "brief": "The aqueous part of the cell outside membrane-bound organelles.",
+    "detail": "All ten steps of glycolysis take place in the cytosol.",
+    "links": [
+      "02/glycolytic",
+      "02/lactate"
+    ],
+    "related": [
+      "glycolysis",
+      "mitochondrion"
+    ]
+  },
+  {
+    "id": "glycolysis",
+    "term": "Glycolysis",
+    "aliases": [
+      "Glucose breakdown"
+    ],
+    "brief": "A sequence of reactions in the cytosol that converts one glucose into two pyruvate molecules.",
+    "detail": "Starting with free glucose, the net yield at the pyruvate stage is two ATP and two NADH.",
+    "links": [
+      "02/glycolytic",
+      "04/glycolysis",
+      "02/lactate"
+    ],
+    "related": [
+      "pyruvate",
+      "lactate",
+      "atp"
+    ]
+  },
+  {
+    "id": "pyruvate",
+    "term": "Pyruvate",
+    "aliases": [
+      "Pyruvic acid"
+    ],
+    "brief": "A three-carbon compound formed at the end of glycolysis.",
+    "detail": "A cell can reduce pyruvate to lactate or convert it into acetyl-CoA and CO₂.",
+    "links": [
+      "02/glycolytic",
+      "02/pyruvate"
+    ],
+    "related": [
+      "glycolysis",
+      "lactate",
+      "pdh"
+    ]
+  },
+  {
+    "id": "lactate",
+    "term": "Lactate",
+    "aliases": [
+      "Lactic acid",
+      "Lactate dehydrogenase"
+    ],
+    "brief": "Lactate is the predominant form of lactic acid in blood and can be made from pyruvate.",
+    "detail": "This converts NADH back to NAD⁺ for use in glycolysis.",
+    "links": [
+      "02/lactate",
+      "02/gluconeogenesis"
+    ],
+    "related": [
+      "pyruvate",
+      "nad",
+      "cori-cycle"
+    ]
+  },
+  {
+    "id": "mitochondrion",
+    "term": "Mitochondrion",
+    "aliases": [
+      "Mitochondria",
+      "Mitochondrial matrix"
+    ],
+    "brief": "A cell organelle with outer and inner membranes where key steps of cellular respiration occur.",
+    "detail": "The inner membrane surrounds the matrix and houses the respiratory chain.",
+    "links": [
+      "02/pyruvate",
+      "02/chain",
+      "03/coupling"
+    ],
+    "related": [
+      "citric-acid-cycle",
+      "respiratory-chain"
+    ]
+  },
+  {
+    "id": "pdh",
+    "term": "Pyruvate dehydrogenase",
+    "aliases": [
+      "PDH",
+      "Oxidative decarboxylation"
+    ],
+    "brief": "An enzyme complex that converts pyruvate to acetyl-CoA in the mitochondrial matrix.",
+    "detail": "One carbon leaves as CO₂ and NAD⁺ is reduced to NADH.",
+    "links": [
+      "02/pyruvate",
+      "07/thiamin"
+    ],
+    "related": [
+      "pyruvate",
+      "acetyl-coa"
+    ]
+  },
+  {
+    "id": "acetyl-coa",
+    "term": "Acetyl-CoA",
+    "aliases": [
+      "Acetyl coenzyme A",
+      "CoA",
+      "Coenzyme A"
+    ],
+    "brief": "Coenzyme A carrying a two-carbon acetyl group.",
+    "detail": "Breakdown of both glucose and fatty acids produces acetyl-CoA, which can deliver its acetyl group to the citric acid cycle.",
+    "links": [
+      "02/network",
+      "02/pyruvate",
+      "07/pantothenate"
+    ],
+    "related": [
+      "citric-acid-cycle",
+      "pdh",
+      "beta-oxidation"
+    ]
+  },
+  {
+    "id": "citric-acid-cycle",
+    "term": "Citric acid cycle",
+    "aliases": [
+      "Krebs cycle",
+      "TCA cycle",
+      "Tricarboxylic acid cycle",
+      "Oxaloacetate"
+    ],
+    "brief": "A reaction cycle in which an acetyl group combines with oxaloacetate to form citrate and oxaloacetate is regenerated.",
+    "detail": "Each turn produces two CO₂ and three NADH among other products.",
+    "links": [
+      "02/cycle",
+      "04/respiration",
+      "05/cycle"
+    ],
+    "related": [
+      "acetyl-coa",
+      "nad",
+      "fad"
+    ]
+  },
+  {
+    "id": "cellular-respiration",
+    "term": "Cellular respiration",
+    "aliases": [
+      "Aerobic respiration"
+    ],
+    "brief": "A process in which human cells break down nutrients, ultimately passing electrons to oxygen and producing ATP.",
+    "detail": "Complete glucose oxidation yields carbon dioxide and water.",
+    "links": [
+      "02/chain",
+      "04/respiration",
+      "03/fuels"
+    ],
+    "related": [
+      "glycolysis",
+      "citric-acid-cycle",
+      "oxidative-phosphorylation"
+    ]
+  },
+  {
+    "id": "respiratory-chain",
+    "term": "Respiratory chain",
+    "aliases": [
+      "Electron transport chain",
+      "ETC"
+    ],
+    "brief": "A series of carriers in the inner mitochondrial membrane that pass electrons to oxygen.",
+    "detail": "Complexes I, III and IV pump protons out of the matrix in the process.",
+    "links": [
+      "02/chain",
+      "03/coupling",
+      "07/riboflavin"
+    ],
+    "related": [
+      "proton-gradient",
+      "nad",
+      "atp-synthase"
+    ]
+  },
+  {
+    "id": "proton-gradient",
+    "term": "Proton gradient",
+    "aliases": [],
+    "brief": "A difference in proton concentration between two regions.",
+    "detail": "Across the inner mitochondrial membrane, this difference and the membrane voltage together drive protons back into the matrix.",
+    "links": [
+      "02/synthase",
+      "03/coupling"
+    ],
+    "related": [
+      "respiratory-chain",
+      "atp-synthase"
+    ]
+  },
+  {
+    "id": "atp-synthase",
+    "term": "ATP synthase",
+    "aliases": [
+      "Complex V"
+    ],
+    "brief": "An enzyme complex that uses the return flow of protons to make ATP.",
+    "detail": "A rotating part changes the shape of the sites that bind ADP and phosphate.",
+    "links": [
+      "02/synthase",
+      "03/coupling"
+    ],
+    "related": [
+      "proton-gradient",
+      "adp",
+      "oxidative-phosphorylation"
+    ]
+  },
+  {
+    "id": "oxidative-phosphorylation",
+    "term": "Oxidative phosphorylation",
+    "aliases": [
+      "OXPHOS"
+    ],
+    "brief": "Coupling of electron transport to ATP synthesis through an electrochemical proton gradient.",
+    "detail": "The ATP yield per glucose depends partly on how electrons from the cytosol reach the respiratory chain.",
+    "links": [
+      "02/yield",
+      "02/synthase",
+      "03/coupling"
+    ],
+    "related": [
+      "respiratory-chain",
+      "atp-synthase"
+    ]
+  },
+  {
+    "id": "gluconeogenesis",
+    "term": "Gluconeogenesis",
+    "aliases": [
+      "Glucose synthesis"
+    ],
+    "brief": "Production of glucose from precursors such as lactate, glycerol or certain amino acids.",
+    "detail": "The liver and kidneys use this pathway to help supply glucose between meals.",
+    "links": [
+      "02/gluconeogenesis",
+      "04/fasting",
+      "02/day"
+    ],
+    "related": [
+      "cori-cycle",
+      "liver",
+      "glucagon"
+    ]
+  },
+  {
+    "id": "cori-cycle",
+    "term": "Cori cycle",
+    "aliases": [
+      "Lactate cycle"
+    ],
+    "brief": "A cycle in which lactate from tissues such as muscle travels to the liver and is converted back to glucose.",
+    "detail": "The liver spends more energy rebuilding glucose than muscle gained through glycolysis.",
+    "links": [
+      "02/gluconeogenesis",
+      "04/fasting"
+    ],
+    "related": [
+      "lactate",
+      "gluconeogenesis"
+    ]
+  },
+  {
+    "id": "lipolysis",
+    "term": "Lipolysis",
+    "aliases": [
+      "Fat breakdown"
+    ],
+    "brief": "Enzymatic splitting of fats that releases fatty acids.",
+    "detail": "Complete hydrolysis of a triglyceride produces glycerol and three fatty acids.",
+    "links": [
+      "02/lipids",
+      "05/storage",
+      "01/lipolysis"
+    ],
+    "related": [
+      "lipase",
+      "beta-oxidation"
+    ]
+  },
+  {
+    "id": "beta-oxidation",
+    "term": "β-Oxidation",
+    "aliases": [
+      "Beta-oxidation",
+      "Fatty acid oxidation"
+    ],
+    "brief": "Stepwise breakdown of activated fatty acids that shortens the chain by two carbons per round.",
+    "detail": "Seven rounds convert the saturated C₁₆ fatty acid palmitate into eight acetyl-CoA.",
+    "links": [
+      "02/lipids",
+      "05/oxidation",
+      "05/yield"
+    ],
+    "related": [
+      "acetyl-coa",
+      "lipolysis",
+      "ketone-bodies"
+    ]
+  },
+  {
+    "id": "amino-acid-pool",
+    "term": "Amino acid pool",
+    "aliases": [
+      "Free amino acids"
+    ],
+    "brief": "The collection of free amino acids available in a particular body compartment.",
+    "detail": "Both digestion and the breakdown of the body’s own proteins replenish the pool.",
+    "links": [
+      "06/turnover",
+      "06/nitrogen",
+      "02/nitrogen"
+    ],
+    "related": [
+      "urea-cycle",
+      "anabolism"
+    ]
+  },
+  {
+    "id": "urea-cycle",
+    "term": "Urea cycle",
+    "aliases": [
+      "Ornithine cycle"
+    ],
+    "brief": "A sequence of liver reactions that incorporates nitrogen from amino acid breakdown into urea.",
+    "detail": "The kidneys then excrete urea in urine.",
+    "links": [
+      "02/nitrogen",
+      "06/nitrogen"
+    ],
+    "related": [
+      "liver",
+      "amino-acid-pool"
+    ]
+  },
+  {
+    "id": "ketone-bodies",
+    "term": "Ketone bodies",
+    "aliases": [
+      "Ketogenesis",
+      "Acetoacetate",
+      "Beta-hydroxybutyrate",
+      "Acetone"
+    ],
+    "brief": "Small water-soluble compounds made in the liver from acetyl-CoA.",
+    "detail": "During prolonged fasting the brain can meet some of its energy needs using acetoacetate and beta-hydroxybutyrate.",
+    "links": [
+      "02/ketones",
+      "02/lipids"
+    ],
+    "related": [
+      "liver",
+      "beta-oxidation",
+      "acetyl-coa"
+    ]
+  },
+  {
+    "id": "phosphocreatine",
+    "term": "Phosphocreatine",
+    "aliases": [
+      "Creatine phosphate",
+      "PCr",
+      "Creatine kinase"
+    ],
+    "brief": "A readily available reserve of transferable phosphate groups in muscle.",
+    "detail": "At the start of exercise, creatine kinase transfers phosphate from phosphocreatine to ADP to form ATP.",
+    "links": [
+      "02/workload",
+      "03/muscle"
+    ],
+    "related": [
+      "atp",
+      "adp",
+      "muscle-fibre"
+    ]
+  },
+  {
+    "id": "metabolic-flux",
+    "term": "Metabolic flux",
+    "aliases": [
+      "Flux",
+      "Pool",
+      "Steady state"
+    ],
+    "brief": "The amount of a substance moving through a particular pathway per unit time.",
+    "detail": "When inflow matches outflow the pool can remain constant despite rapid turnover.",
+    "links": [
+      "02/pool",
+      "02/branches",
+      "02/evidence"
+    ],
+    "related": [
+      "tracer",
+      "atp"
+    ]
+  },
+  {
+    "id": "tracer",
+    "term": "Tracer",
+    "aliases": [
+      "Isotopic label",
+      "Labelled atom"
+    ],
+    "brief": "A substance carrying a detectable label so its path can be tracked.",
+    "detail": "For example, glucose labelled with ¹³C helps trace glucose-derived carbon into lactate.",
+    "links": [
+      "02/tracer",
+      "02/evidence",
+      "08/isotope"
+    ],
+    "related": [
+      "metabolic-flux",
+      "doubly-labelled-water"
+    ]
+  },
+  {
+    "id": "energy",
+    "term": "Energy",
+    "aliases": [
+      "Joule",
+      "Kilocalorie"
+    ],
+    "brief": "A conserved physical quantity that can be transferred by work or heat.",
+    "detail": "The energy content of a meal can be expressed in kilojoules or kilocalories.",
+    "links": [
+      "03/energy",
+      "03/units",
+      "03/fuels"
+    ],
+    "related": [
+      "work",
+      "power",
+      "energy-balance"
+    ]
+  },
+  {
+    "id": "work",
+    "term": "Mechanical work",
+    "aliases": [
+      "Lifting work",
+      "Potential energy"
+    ],
+    "brief": "Energy transferred by a force acting through a displacement.",
+    "detail": "Holding a box consumes ATP even though the mechanical work on the stationary box is zero.",
+    "links": [
+      "03/lift",
+      "03/muscle"
+    ],
+    "related": [
+      "energy",
+      "power",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "power",
+    "term": "Power",
+    "aliases": [
+      "Watt",
+      "Metabolic power"
+    ],
+    "brief": "Energy transferred or converted per unit time.",
+    "detail": "One watt equals one joule per second.",
+    "links": [
+      "03/power",
+      "03/integral",
+      "03/schedule"
+    ],
+    "related": [
+      "energy",
+      "work"
+    ]
+  },
+  {
+    "id": "efficiency",
+    "term": "Efficiency",
+    "aliases": [
+      "Gross efficiency"
+    ],
+    "brief": "The fraction of energy input delivered as useful work.",
+    "detail": "Cycling at 100 watts on the crank with a metabolic power of 500 watts gives a gross efficiency of 20 percent.",
+    "links": [
+      "03/cycling",
+      "03/reference"
+    ],
+    "related": [
+      "work",
+      "power"
+    ]
+  },
+  {
+    "id": "energy-balance",
+    "term": "Energy balance",
+    "aliases": [
+      "Calorie balance",
+      "Energy deficit",
+      "Energy surplus"
+    ],
+    "brief": "The difference between metabolisable energy intake and energy expenditure over the same period.",
+    "detail": "A negative balance reduces the energy held in body stores.",
+    "links": [
+      "03/boundary",
+      "03/balance",
+      "03/stores"
+    ],
+    "related": [
+      "energy-expenditure",
+      "metabolizable-energy"
+    ]
+  },
+  {
+    "id": "calorimetry",
+    "term": "Calorimetry",
+    "aliases": [
+      "Bomb calorimeter",
+      "Gross energy",
+      "Heat of combustion"
+    ],
+    "brief": "Measurement of heat using a calibrated instrument.",
+    "detail": "In a bomb calorimeter, the temperature rise after complete combustion of a sample reveals its gross energy.",
+    "links": [
+      "03/calorimeter",
+      "03/usable"
+    ],
+    "related": [
+      "metabolizable-energy",
+      "indirect-calorimetry"
+    ]
+  },
+  {
+    "id": "metabolizable-energy",
+    "term": "Metabolisable energy",
+    "aliases": [
+      "Metabolizable energy",
+      "Digestible energy"
+    ],
+    "brief": "Food energy remaining after losses in faeces, urine and combustible gases.",
+    "detail": "Subtracting only the energy lost in faeces gives digestible energy.",
+    "links": [
+      "03/usable",
+      "03/boundary"
+    ],
+    "related": [
+      "calorimetry",
+      "atwater-factors"
+    ]
+  },
+  {
+    "id": "atwater-factors",
+    "term": "Atwater factors",
+    "aliases": [
+      "Energy conversion factors"
+    ],
+    "brief": "Average estimates of metabolisable energy per gram of nutrient.",
+    "detail": "The general factors assign 4 kcal/g each to digestible carbohydrate and protein and 9 kcal/g to fat.",
+    "links": [
+      "03/usable",
+      "05/labels",
+      "09/label"
+    ],
+    "related": [
+      "metabolizable-energy",
+      "calorimetry"
+    ]
+  },
+  {
+    "id": "thermic-effect",
+    "term": "Thermic effect of food",
+    "aliases": [
+      "TEF",
+      "Diet-induced thermogenesis",
+      "DIT"
+    ],
+    "brief": "The extra energy expended in processing a meal.",
+    "detail": "Digestion, absorption and nutrient storage all contribute.",
+    "links": [
+      "03/food",
+      "03/components"
+    ],
+    "related": [
+      "energy-expenditure",
+      "resting-metabolic-rate"
+    ]
+  },
+  {
+    "id": "basal-metabolic-rate",
+    "term": "Basal metabolic rate",
+    "aliases": [
+      "BMR",
+      "Basal energy expenditure"
+    ],
+    "brief": "The rate of energy use while awake and fasting under tightly controlled resting conditions.",
+    "detail": "Measurements take place where the body can maintain its temperature without extra heating or cooling.",
+    "links": [
+      "03/basal",
+      "03/rest",
+      "11/energy"
+    ],
+    "related": [
+      "resting-metabolic-rate",
+      "pal"
+    ]
+  },
+  {
+    "id": "resting-metabolic-rate",
+    "term": "Resting metabolic rate",
+    "aliases": [
+      "Resting energy expenditure",
+      "REE",
+      "RMR"
+    ],
+    "brief": "Energy use at rest, often measured under less strict conditions than basal metabolic rate.",
+    "detail": "The heart, brain and liver need energy even at rest.",
+    "links": [
+      "03/organs",
+      "03/basal",
+      "03/rest"
+    ],
+    "related": [
+      "basal-metabolic-rate",
+      "energy-expenditure"
+    ]
+  },
+  {
+    "id": "prediction-equation",
+    "term": "Energy expenditure prediction equation",
+    "aliases": [
+      "Schofield",
+      "Mifflin–St Jeor",
+      "Regression"
+    ],
+    "brief": "A statistical model that estimates energy expenditure from body characteristics.",
+    "detail": "The lab compares Schofield’s estimate of basal metabolism with the Mifflin–St Jeor estimate of resting expenditure.",
+    "links": [
+      "03/rest",
+      "03/schedule"
+    ],
+    "related": [
+      "basal-metabolic-rate",
+      "resting-metabolic-rate"
+    ]
+  },
+  {
+    "id": "indirect-calorimetry",
+    "term": "Indirect calorimetry",
+    "aliases": [
+      "Respiratory gas analysis"
+    ],
+    "brief": "Estimation of energy expenditure from oxygen uptake and carbon dioxide output.",
+    "detail": "This involves comparing the amounts of gas inhaled and exhaled.",
+    "links": [
+      "03/breathing",
+      "03/weir"
+    ],
+    "related": [
+      "respiratory-exchange-ratio",
+      "weir-equation"
+    ]
+  },
+  {
+    "id": "respiratory-quotient",
+    "term": "Respiratory quotient",
+    "aliases": [
+      "RQ"
+    ],
+    "brief": "The molar ratio of carbon dioxide produced to oxygen consumed in metabolism.",
+    "detail": "Complete glucose oxidation gives a ratio of 1, while palmitic acid gives about 0.70.",
+    "links": [
+      "03/ratio",
+      "03/fuels"
+    ],
+    "related": [
+      "respiratory-exchange-ratio",
+      "cellular-respiration"
+    ]
+  },
+  {
+    "id": "respiratory-exchange-ratio",
+    "term": "Respiratory exchange ratio",
+    "aliases": [
+      "RER"
+    ],
+    "brief": "The ratio of carbon dioxide output to oxygen uptake at the lungs.",
+    "detail": "During rapid changes in exercise intensity it can differ from the respiratory quotient in tissues.",
+    "links": [
+      "03/ratio",
+      "03/breathing"
+    ],
+    "related": [
+      "respiratory-quotient",
+      "indirect-calorimetry"
+    ]
+  },
+  {
+    "id": "weir-equation",
+    "term": "Weir equation",
+    "aliases": [
+      "Weir formula",
+      "V̇O₂",
+      "V̇CO₂",
+      "Oxygen uptake",
+      "Carbon dioxide production"
+    ],
+    "brief": "A calculation that estimates energy expenditure from respiratory gas exchange.",
+    "detail": "The abbreviated version uses oxygen and carbon dioxide flow rates and omits urinary nitrogen.",
+    "links": [
+      "03/weir",
+      "03/breathing"
+    ],
+    "related": [
+      "indirect-calorimetry",
+      "power"
+    ]
+  },
+  {
+    "id": "doubly-labelled-water",
+    "term": "Doubly labelled water",
+    "aliases": [
+      "DLW",
+      "Doubly labeled water"
+    ],
+    "brief": "A method for estimating average energy expenditure in daily life using water with two isotope labels.",
+    "detail": "The difference in elimination rates of deuterium and oxygen-18 helps estimate carbon dioxide production.",
+    "links": [
+      "03/field",
+      "10/turnover"
+    ],
+    "related": [
+      "tracer",
+      "energy-expenditure"
+    ]
+  },
+  {
+    "id": "heat-balance",
+    "term": "Heat balance",
+    "aliases": [
+      "Heat storage"
+    ],
+    "brief": "The balance of heat production, gain and loss.",
+    "detail": "When production and gain together exceed loss, the body stores heat.",
+    "links": [
+      "03/heat",
+      "03/evaporation"
+    ],
+    "related": [
+      "evaporative-cooling",
+      "energy-balance"
+    ]
+  },
+  {
+    "id": "evaporative-cooling",
+    "term": "Evaporative cooling",
+    "aliases": [
+      "Heat of vaporisation",
+      "Sweat evaporation"
+    ],
+    "brief": "Heat removal as liquid water turns into vapour.",
+    "detail": "Sweat that drips off does not provide evaporative cooling on the skin.",
+    "links": [
+      "03/evaporation",
+      "10/cooling"
+    ],
+    "related": [
+      "heat-balance",
+      "energy"
+    ]
+  },
+  {
+    "id": "energy-expenditure",
+    "term": "Total daily energy expenditure",
+    "aliases": [
+      "TEE",
+      "TDEE"
+    ],
+    "brief": "All the energy expended by the body over 24 hours.",
+    "detail": "One model divides this total into resting expenditure, extra activity costs and the thermic effect of food.",
+    "links": [
+      "03/components",
+      "03/schedule",
+      "11/energy"
+    ],
+    "related": [
+      "thermic-effect",
+      "resting-metabolic-rate",
+      "pal"
+    ]
+  },
+  {
+    "id": "pal",
+    "term": "Physical activity level",
+    "aliases": [
+      "PAL"
+    ],
+    "brief": "Total daily energy expenditure divided by basal expenditure for the same 24 hours.",
+    "detail": "A PAL of 1.6 means total expenditure is 1.6 times basal expenditure.",
+    "links": [
+      "03/factors",
+      "03/schedule",
+      "11/energy"
+    ],
+    "related": [
+      "par",
+      "basal-metabolic-rate",
+      "energy-expenditure"
+    ]
+  },
+  {
+    "id": "par",
+    "term": "Physical activity ratio",
+    "aliases": [
+      "PAR"
+    ],
+    "brief": "Metabolic power during one activity divided by basal metabolic power.",
+    "detail": "An activity at 180 W with basal power of 60 W gives a PAR of 3.",
+    "links": [
+      "03/factors",
+      "03/schedule"
+    ],
+    "related": [
+      "pal",
+      "met"
+    ]
+  },
+  {
+    "id": "met",
+    "term": "Metabolic equivalent",
+    "aliases": [
+      "MET",
+      "Metabolic equivalent of task"
+    ],
+    "brief": "A measure of activity intensity relative to a standard resting value.",
+    "detail": "By convention, 1 MET in adults corresponds to 3.5 ml of oxygen per kilogram of body mass per minute.",
+    "links": [
+      "03/factors"
+    ],
+    "related": [
+      "par",
+      "pal"
+    ]
+  },
+  {
+    "id": "activity-expenditure",
+    "term": "Activity energy expenditure",
+    "aliases": [
+      "Physical activity energy expenditure",
+      "AEE"
+    ],
+    "brief": "Energy spent on physical activity above resting expenditure.",
+    "detail": "If an hour of movement costs 300 kcal in total and an hour at rest costs 60 kcal, activity accounts for 240 kcal.",
+    "links": [
+      "03/components",
+      "03/replacement"
+    ],
+    "related": [
+      "energy-expenditure",
+      "resting-metabolic-rate"
+    ]
+  },
+  {
+    "id": "thermogenesis",
+    "term": "Thermogenesis",
+    "aliases": [
+      "Heat production"
+    ],
+    "brief": "Production of heat by metabolic processes in the body.",
+    "detail": "After a meal, the processing of food increases heat production.",
+    "links": [
+      "03/food",
+      "03/heat"
+    ],
+    "related": [
+      "thermic-effect",
+      "heat-balance"
+    ]
+  }
+]

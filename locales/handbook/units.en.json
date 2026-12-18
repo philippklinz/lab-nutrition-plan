@@ -1,0 +1,62 @@
+[
+  {
+    "id": "mass", "title": "Mass", "symbol": "m", "aliases": ["kilogram", "gram", "milligram", "microgram", "mcg", "nanogram"],
+    "intro": "A milligram contains 1,000 micrograms. When comparing a food with a reference intake, check the prefix first.",
+    "example": "330 µg of dietary folate equivalents is also 0.33 mg of dietary folate equivalents. Converting units leaves the vitamin form unchanged.",
+    "value": 330, "from": "µg", "to": "mg", "links": ["07/units", "11/units"]
+  },
+  {
+    "id": "volume", "title": "Volume", "symbol": "V", "aliases": ["litre", "millilitre", "decilitre", "microlitre", "cubic metre", "liter"],
+    "intro": "Volume describes how much space a substance occupies. One litre equals one cubic decimetre or 1,000 millilitres.",
+    "example": "A 250 mL glass holds 0.25 L. The mass of its contents depends on the density of the liquid.",
+    "value": 250, "from": "mL", "to": "L", "links": ["11/portion", "10/water"]
+  },
+  {
+    "id": "energy", "title": "Energy", "symbol": "E", "aliases": ["joule", "kilojoule", "megajoule", "calories", "kilocalories", "watt hours"],
+    "intro": "The SI unit of energy is the joule. This converter uses the thermochemical calorie of exactly 4.184 J. One kilocalorie therefore equals 4.184 kJ.",
+    "example": "600 kcal equals 2,510.4 kJ. Separately rounded energy factors can cause small discrepancies on labels.",
+    "value": 600, "from": "kcal", "to": "kJ", "links": ["03/units", "03/food"]
+  },
+  {
+    "id": "power", "title": "Power", "symbol": "P", "aliases": ["watt", "kilowatt", "energy expenditure", "kilocalories per day"],
+    "intro": "Power measures energy per unit of time. One watt is one joule per second. For a daily total, the converter distributes the energy evenly over 86,400 seconds.",
+    "example": "2,160 kcal per day corresponds to an average of 104.6 W. Instantaneous power can differ considerably.",
+    "value": 2160, "from": "kcal/d", "to": "W", "links": ["03/power", "03/integral"]
+  },
+  {
+    "id": "time", "title": "Time", "symbol": "t", "aliases": ["seconds", "minutes", "hours", "days"],
+    "intro": "An hour has 60 minutes and a minute has 60 seconds. The symbol d denotes a period of 24 hours here.",
+    "example": "Seven days in a weekly balance cover 168 hours.",
+    "value": 7, "from": "d", "to": "h", "links": ["11/units", "03/power"]
+  },
+  {
+    "id": "amount", "title": "Amount of substance", "symbol": "n", "aliases": ["mole", "millimole", "micromole", "nanomole"],
+    "intro": "Amount of substance measures how many specified entities are present. State which particles you are counting, such as sodium ions or glucose molecules.",
+    "example": "5 mmol of glucose equals 0.005 mol of glucose. Converting moles to grams requires the molar mass of the substance.",
+    "value": 5, "from": "mmol", "to": "mol", "links": ["08/mole", "08/concentration"]
+  },
+  {
+    "id": "concentration", "title": "Mass concentration", "symbol": "β", "aliases": ["milligrams per decilitre", "grams per litre"],
+    "intro": "Divide the mass of a dissolved substance by the volume of the solution. A decilitre is a tenth of a litre.",
+    "example": "10 mg per dL equals 100 mg per L. The number increases as the reference volume increases.",
+    "value": 10, "from": "mg/dL", "to": "mg/L", "links": ["08/concentration", "10/concentration"]
+  },
+  {
+    "id": "molarity", "title": "Amount concentration", "symbol": "c", "aliases": ["molarity", "millimoles per litre", "molar concentration"],
+    "intro": "Divide the amount of substance by the volume of the solution. To convert mmol/L to mg/L you also need the molar mass.",
+    "example": "A solution containing 2 mmol of solute per litre contains 2,000 µmol per litre.",
+    "value": 2, "from": "mmol/L", "to": "µmol/L", "links": ["08/concentration", "10/ions"]
+  },
+  {
+    "id": "fraction", "title": "Fraction", "symbol": "x", "aliases": ["percent", "percentage", "per mille", "parts per million"],
+    "intro": "A fraction compares a part with the whole. The unit 1 denotes the plain ratio. Per cent means per hundred, per mille means per thousand and ppm means per million.",
+    "example": "0.25 equals 25%. The reference quantity stays the same, such as total energy for the day.",
+    "value": 0.25, "from": "1", "to": "%", "links": ["11/label", "11/range"]
+  },
+  {
+    "id": "density", "title": "Energy density", "symbol": "E/m", "aliases": ["energy value", "energy per gram"],
+    "intro": "Energy density relates energy content to mass. Here you can change the energy unit and the reference mass at the same time.",
+    "example": "150 kcal per 100 g corresponds to 1.5 kcal or 6.276 kJ per gram.",
+    "value": 150, "from": "kcal/100 g", "to": "kJ/g", "links": ["03/food", "11/portion"]
+  }
+]

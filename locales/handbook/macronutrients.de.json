@@ -1,0 +1,2352 @@
+[
+  {
+    "id": "carbohydrate",
+    "term": "Kohlenhydrate",
+    "aliases": [
+      "Saccharide",
+      "KH"
+    ],
+    "brief": "Zu dieser Stoffgruppe gehören Zucker und daraus aufgebaute Ketten wie Stärke und Cellulose.",
+    "detail": "Die EU-Nährwerttabelle führt Ballaststoffe getrennt von den verfügbaren Kohlenhydraten auf.",
+    "links": [
+      "04/basics",
+      "04/labels",
+      "09/fibre"
+    ],
+    "related": [
+      "sugars",
+      "starch",
+      "fibre"
+    ],
+    "nutrient": "CHO"
+  },
+  {
+    "id": "sugars",
+    "term": "Zucker",
+    "aliases": [
+      "davon Zucker",
+      "Gesamtzucker"
+    ],
+    "brief": "Die EU-Etikettangabe umfasst alle Einfach- und Zweifachzucker im Lebensmittel.",
+    "detail": "Sie schließt auch den natürlichen Milchzucker im Joghurt ein und verrät daher nicht die Menge zugesetzten Zuckers.",
+    "links": [
+      "04/labels",
+      "04/pairs"
+    ],
+    "related": [
+      "monosaccharide",
+      "disaccharide",
+      "sucrose"
+    ],
+    "nutrient": "SUGAR"
+  },
+  {
+    "id": "monosaccharide",
+    "term": "Einfachzucker",
+    "aliases": [
+      "Monosaccharid",
+      "Monosaccharide"
+    ],
+    "brief": "Ein Einfachzucker besteht aus einem einzelnen Zuckerbaustein.",
+    "detail": "Darmzellen nehmen Glukose, Fruktose und Galaktose über unterschiedliche Transportproteine auf.",
+    "links": [
+      "04/sugars",
+      "01/sugars"
+    ],
+    "related": [
+      "glucose",
+      "galactose",
+      "fructose"
+    ],
+    "nutrient": "MNSAC"
+  },
+  {
+    "id": "glucose",
+    "term": "Glukose",
+    "aliases": [
+      "Traubenzucker",
+      "Glucose",
+      "Dextrose",
+      "D-Glukose"
+    ],
+    "brief": "Glukose ist ein Einfachzucker und ein wichtiger Brennstoff für Zellen.",
+    "detail": "Wenn der Körper Stärke verdaut, werden aus ihren langen Ketten einzelne Glukosemoleküle frei.",
+    "links": [
+      "04/glucose",
+      "04/sugars",
+      "02/glucose"
+    ],
+    "related": [
+      "blood-glucose",
+      "glycogen",
+      "starch"
+    ],
+    "nutrient": "GLUS"
+  },
+  {
+    "id": "fructose",
+    "term": "Fruktose",
+    "aliases": [
+      "Fruchtzucker",
+      "Fructose"
+    ],
+    "brief": "Fruktose ist ein Einfachzucker, der in Obst vorkommt und zusammen mit Glukose die Saccharose bildet.",
+    "detail": "Ihre Atome sind anders angeordnet als in Glukose, obwohl beide die Summenformel C₆H₁₂O₆ haben.",
+    "links": [
+      "04/fructose",
+      "04/absorption",
+      "04/sugars"
+    ],
+    "related": [
+      "sucrose",
+      "glucose",
+      "glut5"
+    ],
+    "nutrient": "FRUS"
+  },
+  {
+    "id": "galactose",
+    "term": "Galaktose",
+    "aliases": [
+      "Galactose",
+      "Schleimzucker"
+    ],
+    "brief": "Galaktose ist der zweite Einfachzucker neben Glukose im Milchzucker.",
+    "detail": "Die Leber kann Galaktose in Zwischenprodukte des Glukosestoffwechsels umwandeln.",
+    "links": [
+      "04/fructose",
+      "04/lactose"
+    ],
+    "related": [
+      "lactose",
+      "glucose",
+      "isomer"
+    ],
+    "nutrient": "GALS"
+  },
+  {
+    "id": "isomer",
+    "term": "Isomere",
+    "aliases": [
+      "Isomerie"
+    ],
+    "brief": "Isomere sind Moleküle mit gleicher Summenformel, deren Atome unterschiedlich verknüpft oder räumlich angeordnet sind.",
+    "detail": "Bei D-Glukose und D-Galaktose unterscheidet sich die räumliche Anordnung an C4.",
+    "links": [
+      "04/sugars",
+      "05/geometry"
+    ],
+    "related": [
+      "glucose",
+      "fructose",
+      "anomer"
+    ]
+  },
+  {
+    "id": "anomer",
+    "term": "Anomere",
+    "aliases": [
+      "α-Glukose",
+      "β-Glukose"
+    ],
+    "brief": "Diese Zuckerformen unterscheiden sich nur in der räumlichen Anordnung an dem Zentrum, das beim Ringschluss entsteht.",
+    "detail": "Bei Glukose entscheidet die Stellung der OH-Gruppe an C1 über α oder β.",
+    "links": [
+      "04/rings",
+      "09/geometry"
+    ],
+    "related": [
+      "glycosidic-bond",
+      "isomer"
+    ]
+  },
+  {
+    "id": "glycosidic-bond",
+    "term": "Glykosidische Bindung",
+    "aliases": [
+      "Glycosidische Bindung",
+      "O-glykosidische Bindung"
+    ],
+    "brief": "Hier verbindet ein Sauerstoffatom das anomere C-Atom eines Zuckers mit einem weiteren Baustein.",
+    "detail": "Die Angabe α(1→4) in Maltose beschreibt die Orientierung am ersten C-Atom und die Positionen beider verknüpfter Atome.",
+    "links": [
+      "04/linkage",
+      "09/geometry"
+    ],
+    "related": [
+      "anomer",
+      "maltose",
+      "cellulose"
+    ]
+  },
+  {
+    "id": "disaccharide",
+    "term": "Zweifachzucker",
+    "aliases": [
+      "Disaccharid",
+      "Disaccharide"
+    ],
+    "brief": "Zwei Einfachzucker sind über eine glykosidische Bindung verbunden.",
+    "detail": "Bei der vollständigen Spaltung eines solchen Moleküls wird ein Wassermolekül verbraucht.",
+    "links": [
+      "04/pairs",
+      "04/hydrolysis"
+    ],
+    "related": [
+      "lactose",
+      "maltose",
+      "sucrose"
+    ],
+    "nutrient": "DISAC"
+  },
+  {
+    "id": "sucrose",
+    "term": "Saccharose",
+    "aliases": [
+      "Haushaltszucker",
+      "Rohrzucker",
+      "Rübenzucker"
+    ],
+    "brief": "Saccharose ist ein Zweifachzucker aus Glukose und Fruktose.",
+    "detail": "Im Dünndarm spaltet die Saccharase die Bindung zwischen beiden Bausteinen.",
+    "links": [
+      "04/pairs",
+      "04/absorption"
+    ],
+    "related": [
+      "glucose",
+      "fructose",
+      "disaccharide"
+    ],
+    "nutrient": "SUCS"
+  },
+  {
+    "id": "lactose",
+    "term": "Laktose",
+    "aliases": [
+      "Lactose",
+      "Milchzucker"
+    ],
+    "brief": "Der natürliche Zucker der Milch besteht aus Glukose und Galaktose.",
+    "detail": "Gelangt ungespaltene Laktose in den Dickdarm, können Bakterien daraus unter anderem Gase bilden.",
+    "links": [
+      "04/lactose",
+      "04/pairs"
+    ],
+    "related": [
+      "galactose",
+      "lactase",
+      "disaccharide"
+    ],
+    "nutrient": "LACS"
+  },
+  {
+    "id": "lactase",
+    "term": "Laktase",
+    "aliases": [
+      "Lactase"
+    ],
+    "brief": "Dieses Enzym am Bürstensaum des Dünndarms spaltet Laktose.",
+    "detail": "Wie viel Milchzucker ungespalten weiterwandert, hängt unter anderem von der Enzymaktivität und der verzehrten Menge ab.",
+    "links": [
+      "04/lactose",
+      "06/catalysis"
+    ],
+    "related": [
+      "lactose",
+      "galactose"
+    ]
+  },
+  {
+    "id": "maltose",
+    "term": "Maltose",
+    "aliases": [
+      "Malzzucker"
+    ],
+    "brief": "Maltose besteht aus zwei über eine α(1→4)-Bindung verknüpften Glukosebausteinen.",
+    "detail": "Sie entsteht unter anderem, wenn Amylase Stärkeketten spaltet.",
+    "links": [
+      "04/pairs",
+      "04/digestion",
+      "04/kinetics"
+    ],
+    "related": [
+      "glucose",
+      "starch",
+      "glycosidic-bond"
+    ],
+    "nutrient": "MALS"
+  },
+  {
+    "id": "polyols",
+    "term": "Zuckeralkohole",
+    "aliases": [
+      "Polyole",
+      "Mehrwertige Alkohole"
+    ],
+    "brief": "In der EU-Nährwertkennzeichnung sind Polyole Alkohole mit mehr als zwei OH-Gruppen.",
+    "detail": "Auf dem EU-Etikett zählen Sorbit und Xylit zu den Kohlenhydraten, aber nicht zur Angabe „davon Zucker“.",
+    "links": [
+      "04/labels",
+      "03/food"
+    ],
+    "related": [
+      "sugars",
+      "carbohydrate"
+    ],
+    "nutrient": "POLYL"
+  },
+  {
+    "id": "polysaccharide",
+    "term": "Vielfachzucker",
+    "aliases": [
+      "Polysaccharid",
+      "Polysaccharide"
+    ],
+    "brief": "Ein Vielfachzucker besteht aus vielen glykosidisch verbundenen Zuckerbausteinen.",
+    "detail": "Die Art der Bindungen erklärt, warum menschliche Enzyme Stärke spalten können und Cellulose weitgehend intakt bleibt.",
+    "links": [
+      "04/polymers",
+      "09/chains"
+    ],
+    "related": [
+      "starch",
+      "cellulose",
+      "glycogen"
+    ]
+  },
+  {
+    "id": "starch",
+    "term": "Stärke",
+    "aliases": [
+      "Pflanzenstärke"
+    ],
+    "brief": "Pflanzen speichern Glukose in Form von Stärke, meist als Mischung aus Amylose und Amylopektin.",
+    "detail": "Kartoffeln enthalten beide Kettenarten in Stärkekörnern. Der Lebensmittel-Explorer zählt auch Glykogen und Dextrine zum Stärkewert.",
+    "links": [
+      "04/polymers",
+      "04/cooking",
+      "09/starch"
+    ],
+    "related": [
+      "amylose",
+      "amylopectin",
+      "resistant-starch"
+    ],
+    "nutrient": "STARCH"
+  },
+  {
+    "id": "amylose",
+    "term": "Amylose",
+    "aliases": [],
+    "brief": "Die Glukosebausteine dieser Stärkekomponente bilden überwiegend unverzweigte α(1→4)-Ketten.",
+    "detail": "Beim Abkühlen gekochter Stärke können sich benachbarte Ketten neu zusammenlagern.",
+    "links": [
+      "04/polymers",
+      "04/cooking"
+    ],
+    "related": [
+      "amylopectin",
+      "starch",
+      "retrogradation"
+    ]
+  },
+  {
+    "id": "amylopectin",
+    "term": "Amylopektin",
+    "aliases": [
+      "Amylopectin"
+    ],
+    "brief": "Amylopektin ist der stark verzweigte Anteil der Stärke.",
+    "detail": "An einer Verzweigung verbindet eine α(1→6)-Bindung eine Seitenkette mit einer anderen Kette.",
+    "links": [
+      "04/branching",
+      "04/polymers"
+    ],
+    "related": [
+      "starch",
+      "glycogen",
+      "amylose"
+    ]
+  },
+  {
+    "id": "gelatinisation",
+    "term": "Verkleisterung",
+    "aliases": [
+      "Stärkeverkleisterung"
+    ],
+    "brief": "Beim Erhitzen mit ausreichend Wasser verlieren Stärkekörner einen Teil ihrer geordneten Struktur und quellen.",
+    "detail": "Verdauungsenzyme erreichen die Ketten dadurch oft leichter.",
+    "links": [
+      "04/cooking",
+      "09/starch"
+    ],
+    "related": [
+      "starch",
+      "retrogradation"
+    ]
+  },
+  {
+    "id": "retrogradation",
+    "term": "Retrogradation",
+    "aliases": [],
+    "brief": "Beim Abkühlen und Lagern verkleisterter Stärke ordnen sich Kettenabschnitte wieder zusammen.",
+    "detail": "Ein Teil der Stärke in gekühlten Kartoffeln kann dadurch der Verdauung im Dünndarm entgehen.",
+    "links": [
+      "04/cooking",
+      "04/evidence",
+      "09/starch"
+    ],
+    "related": [
+      "resistant-starch",
+      "gelatinisation",
+      "amylose"
+    ]
+  },
+  {
+    "id": "glycogen",
+    "term": "Glykogen",
+    "aliases": [
+      "Glycogen"
+    ],
+    "brief": "Glykogen ist eine stark verzweigte Speicherform von Glukose in tierischen Zellen.",
+    "detail": "Die Leber kann daraus Glukose ans Blut abgeben, während Muskelzellen ihren Vorrat vor Ort nutzen.",
+    "links": [
+      "04/glycogen",
+      "04/branching",
+      "02/reserves"
+    ],
+    "related": [
+      "glucose",
+      "glycogenolysis",
+      "amylopectin"
+    ]
+  },
+  {
+    "id": "glycogenolysis",
+    "term": "Glykogenolyse",
+    "aliases": [
+      "Glykogenabbau"
+    ],
+    "brief": "Glykogenolyse ist der Abbau von Glykogen zu überwiegend Glukose-1-phosphat.",
+    "detail": "Nach der Umwandlung zu Glukose-6-phosphat kann der Muskel den Baustein in der Glykolyse nutzen.",
+    "links": [
+      "04/glycogen",
+      "04/fasting",
+      "02/reserves"
+    ],
+    "related": [
+      "glycogen",
+      "blood-glucose"
+    ]
+  },
+  {
+    "id": "glut5",
+    "term": "GLUT5",
+    "aliases": [
+      "Fruktosetransporter",
+      "SLC2A5"
+    ],
+    "brief": "GLUT5 ist ein Transportprotein für Fruktose.",
+    "detail": "Es erleichtert den Übertritt aus dem Darminhalt in die Darmzelle entlang des Konzentrationsgefälles.",
+    "links": [
+      "04/absorption",
+      "04/fructose"
+    ],
+    "related": [
+      "fructose",
+      "monosaccharide"
+    ]
+  },
+  {
+    "id": "blood-glucose",
+    "term": "Blutzucker",
+    "aliases": [
+      "Blutglukose",
+      "Glykämie"
+    ],
+    "brief": "Der Blutzuckerwert gibt die Konzentration von Glukose im Blut an.",
+    "detail": "Ein konstanter Wert ist auch dann möglich, wenn laufend gleich viel Glukose ins Blut gelangt und es wieder verlässt.",
+    "links": [
+      "04/glucose",
+      "04/regulation",
+      "02/signals"
+    ],
+    "related": [
+      "glucose",
+      "glycogen",
+      "incremental-area"
+    ]
+  },
+  {
+    "id": "incremental-area",
+    "term": "Zuwachsfläche",
+    "aliases": [
+      "iAUC",
+      "Inkrementelle Fläche"
+    ],
+    "brief": "Bei der GI-Messung zählt die Fläche zwischen Glukosekurve und Ausgangswert oberhalb dieser Grundlinie.",
+    "detail": "Ein kurzer hoher und ein flacher längerer Anstieg können dieselbe Fläche ergeben.",
+    "links": [
+      "04/curve",
+      "04/index"
+    ],
+    "related": [
+      "blood-glucose",
+      "glycaemic-index"
+    ]
+  },
+  {
+    "id": "glycaemic-index",
+    "term": "Glykämischer Index",
+    "aliases": [
+      "GI",
+      "Glyx"
+    ],
+    "brief": "Der GI vergleicht den Blutzuckeranstieg nach einem Testlebensmittel mit dem nach einer Referenz bei gleicher Menge verfügbarer Kohlenhydrate.",
+    "detail": "Dazu mittelt man die individuellen Verhältnisse der Zuwachsflächen und multipliziert mit 100.",
+    "links": [
+      "04/index",
+      "04/curve",
+      "04/load"
+    ],
+    "related": [
+      "incremental-area",
+      "glycaemic-load"
+    ]
+  },
+  {
+    "id": "glycaemic-load",
+    "term": "Glykämische Last",
+    "aliases": [
+      "GL"
+    ],
+    "brief": "Die GL verbindet den glykämischen Index mit der Menge verfügbarer Kohlenhydrate in einer Portion.",
+    "detail": "Bei einem GI von 60 und 20 g verfügbaren Kohlenhydraten ergibt sich 60 × 20 / 100 = 12.",
+    "links": [
+      "04/load",
+      "04/index"
+    ],
+    "related": [
+      "glycaemic-index",
+      "carbohydrate"
+    ]
+  },
+  {
+    "id": "fat",
+    "term": "Fett",
+    "aliases": [
+      "Nahrungsfett",
+      "Gesamtfett"
+    ],
+    "brief": "Fett ist ein energiereicher Nährstoff, der in Lebensmitteln überwiegend als Triglycerid vorliegt.",
+    "detail": "Butter und Rapsöl enthalten unterschiedliche Mischungen von Fettsäuren.",
+    "links": [
+      "05/fat",
+      "05/labels",
+      "03/food"
+    ],
+    "related": [
+      "triglyceride",
+      "lipid",
+      "fatty-acid"
+    ],
+    "nutrient": "FAT"
+  },
+  {
+    "id": "lipid",
+    "term": "Lipide",
+    "aliases": [
+      "Lipid"
+    ],
+    "brief": "Lipide sind eine vielfältige Stoffgruppe mit wasserabweisenden Molekülbereichen.",
+    "detail": "Dazu gehören Speicherfette, Membranphospholipide und Cholesterin.",
+    "links": [
+      "05/fat",
+      "05/membrane",
+      "02/lipids"
+    ],
+    "related": [
+      "triglyceride",
+      "phospholipid",
+      "cholesterol"
+    ]
+  },
+  {
+    "id": "triglyceride",
+    "term": "Triglycerid",
+    "aliases": [
+      "Triacylglycerin",
+      "Triacylglycerol",
+      "TAG",
+      "Neutralfett",
+      "Triglyzeride"
+    ],
+    "brief": "Ein Triglycerid besteht aus Glycerin mit drei über Esterbindungen verknüpften Fettsäureresten.",
+    "detail": "Eine Fettzelle speichert viele dieser Moleküle in Lipidtröpfchen.",
+    "links": [
+      "05/fat",
+      "05/glycerol",
+      "05/storage"
+    ],
+    "related": [
+      "glycerol",
+      "ester-bond",
+      "fatty-acid"
+    ]
+  },
+  {
+    "id": "glycerol",
+    "term": "Glycerin",
+    "aliases": [
+      "Glycerol",
+      "Glyzerin",
+      "Propan-1,2,3-triol"
+    ],
+    "brief": "Glycerin ist ein Alkohol mit drei Kohlenstoffatomen und drei OH-Gruppen.",
+    "detail": "Jede dieser Gruppen kann eine Esterbindung mit einer Fettsäure bilden.",
+    "links": [
+      "05/alcohol",
+      "05/glycerol",
+      "04/fasting"
+    ],
+    "related": [
+      "triglyceride",
+      "ester-bond"
+    ]
+  },
+  {
+    "id": "ester-bond",
+    "term": "Esterbindung",
+    "aliases": [
+      "Estergruppe"
+    ],
+    "brief": "In einem Fett verbindet die Gruppe –C(=O)–O– den Säurerest mit dem Alkoholrest.",
+    "detail": "Bei der Verdauung spalten Lipasen solche Bindungen unter Verbrauch von Wasser.",
+    "links": [
+      "05/glycerol",
+      "05/digestion"
+    ],
+    "related": [
+      "glycerol",
+      "triglyceride",
+      "monoacylglycerol"
+    ]
+  },
+  {
+    "id": "fatty-acid",
+    "term": "Fettsäure",
+    "aliases": [
+      "Fettsäuren"
+    ],
+    "brief": "Eine Fettsäure enthält eine Kohlenwasserstoffkette mit einer Carboxylgruppe an einem Ende.",
+    "detail": "Die Kurzschreibweise 18:2 bedeutet 18 Kohlenstoffatome und zwei C=C-Doppelbindungen.",
+    "links": [
+      "05/acid",
+      "05/saturation",
+      "05/omega"
+    ],
+    "related": [
+      "saturated-fat",
+      "unsaturated-fat",
+      "triglyceride"
+    ]
+  },
+  {
+    "id": "saturated-fat",
+    "term": "Gesättigte Fettsäuren",
+    "aliases": [
+      "SFA",
+      "Gesättigte Fette"
+    ],
+    "brief": "Die Kohlenstoffkette dieser Fettsäuren enthält keine C=C-Doppelbindung.",
+    "detail": "Gerade Ketten können dicht zusammenliegen, was den Schmelzpunkt gegenüber vergleichbaren cis-ungesättigten Ketten meist erhöht.",
+    "links": [
+      "05/saturation",
+      "05/melting",
+      "05/labels"
+    ],
+    "related": [
+      "palmitate",
+      "stearate",
+      "unsaturated-fat"
+    ],
+    "nutrient": "FASAT"
+  },
+  {
+    "id": "unsaturated-fat",
+    "term": "Ungesättigte Fettsäuren",
+    "aliases": [
+      "Ungesättigte Fette"
+    ],
+    "brief": "Die Kette einer ungesättigten Fettsäure hat mindestens eine C=C-Doppelbindung.",
+    "detail": "An einer solchen Bindung können die Kettenabschnitte auf derselben Seite oder auf entgegengesetzten Seiten liegen.",
+    "links": [
+      "05/saturation",
+      "05/geometry"
+    ],
+    "related": [
+      "monounsaturated-fat",
+      "polyunsaturated-fat",
+      "trans-fat"
+    ]
+  },
+  {
+    "id": "monounsaturated-fat",
+    "term": "Einfach ungesättigte Fettsäuren",
+    "aliases": [
+      "MUFA"
+    ],
+    "brief": "Die Kette enthält genau eine C=C-Doppelbindung.",
+    "detail": "Ein Beispiel aus Rapsöl ist Ölsäure mit 18 Kohlenstoffatomen.",
+    "links": [
+      "05/saturation",
+      "05/omega",
+      "05/portion"
+    ],
+    "related": [
+      "oleic-acid",
+      "unsaturated-fat"
+    ],
+    "nutrient": "FAMS"
+  },
+  {
+    "id": "polyunsaturated-fat",
+    "term": "Mehrfach ungesättigte Fettsäuren",
+    "aliases": [
+      "PUFA"
+    ],
+    "brief": "Diese Fettsäuren besitzen mindestens zwei C=C-Doppelbindungen.",
+    "detail": "Beide für Menschen essenziellen Fettsäuren gehören in diese Gruppe.",
+    "links": [
+      "05/saturation",
+      "05/essential"
+    ],
+    "related": [
+      "omega-3",
+      "omega-6",
+      "essential-fatty-acids"
+    ],
+    "nutrient": "FAPU"
+  },
+  {
+    "id": "trans-fat",
+    "term": "Transfettsäuren",
+    "aliases": [
+      "Transfette",
+      "Trans-Fettsäuren",
+      "TFA"
+    ],
+    "brief": "An einer trans-Doppelbindung liegen die angrenzenden Kettenstücke auf entgegengesetzten Seiten.",
+    "detail": "Elaidinsäure hat dadurch eine gestrecktere Form als ihr cis-Isomer Ölsäure.",
+    "links": [
+      "05/geometry",
+      "05/packing"
+    ],
+    "related": [
+      "oleic-acid",
+      "isomer",
+      "unsaturated-fat"
+    ]
+  },
+  {
+    "id": "palmitate",
+    "term": "Palmitinsäure",
+    "aliases": [
+      "Palmitat",
+      "16:0"
+    ],
+    "brief": "Palmitinsäure ist eine gesättigte Fettsäure mit 16 Kohlenstoffatomen. Ihre negativ geladene Form heißt Palmitat.",
+    "detail": "Sie dient im Labor als Beispiel für die Energiebilanz des Fettsäureabbaus.",
+    "links": [
+      "05/activation",
+      "05/yield",
+      "05/synthesis"
+    ],
+    "related": [
+      "stearate",
+      "acyl-coa",
+      "saturated-fat"
+    ],
+    "nutrient": "F16:0"
+  },
+  {
+    "id": "stearate",
+    "term": "Stearinsäure",
+    "aliases": [
+      "Stearat",
+      "18:0"
+    ],
+    "brief": "Stearinsäure ist eine gesättigte Fettsäure mit 18 Kohlenstoffatomen.",
+    "detail": "Die reine Substanz schmilzt bei einer höheren Temperatur als die gleich lange Ölsäure.",
+    "links": [
+      "05/melting",
+      "05/packing"
+    ],
+    "related": [
+      "palmitate",
+      "oleic-acid",
+      "saturated-fat"
+    ],
+    "nutrient": "F18:0"
+  },
+  {
+    "id": "oleic-acid",
+    "term": "Ölsäure",
+    "aliases": [
+      "Oleat",
+      "18:1 n-9",
+      "Omega-9"
+    ],
+    "brief": "Ölsäure ist eine einfach ungesättigte Fettsäure der Omega-9-Familie.",
+    "detail": "Ihre cis-Doppelbindung erzeugt einen Knick, der die dichte Packung der Ketten erschwert.",
+    "links": [
+      "05/geometry",
+      "05/omega",
+      "05/samples"
+    ],
+    "related": [
+      "monounsaturated-fat",
+      "trans-fat",
+      "stearate"
+    ],
+    "nutrient": "F18:1CN9"
+  },
+  {
+    "id": "essential-fatty-acids",
+    "term": "Essenzielle Fettsäuren",
+    "aliases": [
+      "Essentielle Fettsäuren",
+      "EFA"
+    ],
+    "brief": "Linolsäure und α-Linolensäure müssen mit der Nahrung aufgenommen werden.",
+    "detail": "Menschlichen Zellen fehlen die Enzyme, um die nötigen Doppelbindungen ausgehend von Ölsäure selbst einzuführen.",
+    "links": [
+      "05/essential",
+      "05/omega"
+    ],
+    "related": [
+      "linoleic-acid",
+      "alpha-linolenic-acid"
+    ]
+  },
+  {
+    "id": "omega-3",
+    "term": "Omega-3-Fettsäuren",
+    "aliases": [
+      "ω-3",
+      "Omega 3",
+      "n-3"
+    ],
+    "brief": "Vom Methylende der Kette aus liegt die erste Doppelbindung zwischen dem dritten und vierten C-Atom.",
+    "detail": "Zur Familie gehören α-Linolensäure, EPA und DHA.",
+    "links": [
+      "05/omega",
+      "05/essential"
+    ],
+    "related": [
+      "alpha-linolenic-acid",
+      "epa",
+      "dha"
+    ],
+    "nutrient": "FAPUN3"
+  },
+  {
+    "id": "omega-6",
+    "term": "Omega-6-Fettsäuren",
+    "aliases": [
+      "ω-6",
+      "Omega 6",
+      "n-6"
+    ],
+    "brief": "Vom Methylende aus liegt die erste Doppelbindung zwischen dem sechsten und siebten C-Atom.",
+    "detail": "Linolsäure und Arachidonsäure gehören zu dieser Familie.",
+    "links": [
+      "05/omega",
+      "05/essential"
+    ],
+    "related": [
+      "linoleic-acid",
+      "arachidonic-acid",
+      "omega-3"
+    ],
+    "nutrient": "FAPUN6"
+  },
+  {
+    "id": "linoleic-acid",
+    "term": "Linolsäure",
+    "aliases": [
+      "LA",
+      "18:2 n-6"
+    ],
+    "brief": "Linolsäure ist eine essenzielle Omega-6-Fettsäure mit 18 Kohlenstoffatomen und zwei Doppelbindungen.",
+    "detail": "Der Körper kann sie in mehreren Schritten zu Arachidonsäure umbauen.",
+    "links": [
+      "05/essential",
+      "05/omega"
+    ],
+    "related": [
+      "omega-6",
+      "alpha-linolenic-acid",
+      "arachidonic-acid"
+    ],
+    "nutrient": "F18:2CN6"
+  },
+  {
+    "id": "alpha-linolenic-acid",
+    "term": "α-Linolensäure",
+    "aliases": [
+      "Alpha-Linolensäure",
+      "ALA",
+      "18:3 n-3"
+    ],
+    "brief": "α-Linolensäure ist eine essenzielle Omega-3-Fettsäure mit 18 Kohlenstoffatomen und drei Doppelbindungen.",
+    "detail": "Nur ein kleiner Teil wird im Körper zu den längerkettigen Fettsäuren EPA und DHA umgebaut.",
+    "links": [
+      "05/essential",
+      "05/omega"
+    ],
+    "related": [
+      "omega-3",
+      "linoleic-acid",
+      "epa"
+    ],
+    "nutrient": "F18:3CN3"
+  },
+  {
+    "id": "epa",
+    "term": "Eicosapentaensäure",
+    "aliases": [
+      "EPA",
+      "Eikosapentaensäure",
+      "20:5 n-3"
+    ],
+    "brief": "EPA ist eine langkettige Omega-3-Fettsäure mit fünf Doppelbindungen.",
+    "detail": "Fettreiche Fische können bereits fertige EPA liefern.",
+    "links": [
+      "05/essential",
+      "05/omega"
+    ],
+    "related": [
+      "dha",
+      "alpha-linolenic-acid"
+    ],
+    "nutrient": "F20:5CN3"
+  },
+  {
+    "id": "dha",
+    "term": "Docosahexaensäure",
+    "aliases": [
+      "DHA",
+      "Dokosahexaensäure",
+      "22:6 n-3"
+    ],
+    "brief": "DHA ist eine langkettige Omega-3-Fettsäure mit sechs Doppelbindungen.",
+    "detail": "Membranen in der Netzhaut sind besonders reich an DHA.",
+    "links": [
+      "05/essential",
+      "05/membrane"
+    ],
+    "related": [
+      "epa",
+      "omega-3"
+    ],
+    "nutrient": "F22:6CN3"
+  },
+  {
+    "id": "arachidonic-acid",
+    "term": "Arachidonsäure",
+    "aliases": [
+      "Arachidonat",
+      "AA",
+      "20:4 n-6"
+    ],
+    "brief": "Arachidonsäure ist eine Omega-6-Fettsäure mit 20 Kohlenstoffatomen und vier Doppelbindungen.",
+    "detail": "Zellen können aus ihr lokal wirkende Botenstoffe bilden.",
+    "links": [
+      "05/essential",
+      "05/omega"
+    ],
+    "related": [
+      "linoleic-acid",
+      "omega-6"
+    ],
+    "nutrient": "F20:4CN6"
+  },
+  {
+    "id": "phospholipid",
+    "term": "Phospholipide",
+    "aliases": [],
+    "brief": "Phospholipide sind Lipide mit einer phosphathaltigen Kopfgruppe und einem wasserabweisenden Teil.",
+    "detail": "In einer Membrandoppelschicht zeigen die polaren Köpfe zum Wasser und die unpolaren Ketten nach innen.",
+    "links": [
+      "05/membrane",
+      "05/particles"
+    ],
+    "related": [
+      "lipid",
+      "cholesterol",
+      "triglyceride"
+    ]
+  },
+  {
+    "id": "emulsion",
+    "term": "Emulsion",
+    "aliases": [
+      "Emulgierung"
+    ],
+    "brief": "Eine Emulsion besteht aus feinen Tropfen einer Flüssigkeit, verteilt in einer anderen, mit der sie sich kaum mischt.",
+    "detail": "Bei gleicher Ölmenge bieten viele kleine Tropfen den Lipasen mehr Oberfläche als wenige große.",
+    "links": [
+      "05/emulsion",
+      "01/emulsion",
+      "05/digestion"
+    ],
+    "related": [
+      "micelle",
+      "fat"
+    ]
+  },
+  {
+    "id": "monoacylglycerol",
+    "term": "Monoglycerid",
+    "aliases": [
+      "Monoacylglycerin",
+      "2-Monoacylglycerol"
+    ],
+    "brief": "Ein Monoglycerid trägt nur einen Fettsäurerest am Glycerin.",
+    "detail": "Wenn Pankreaslipase die beiden äußeren Esterbindungen eines Triglycerids spaltet, bleibt ein 2-Monoglycerid zurück.",
+    "links": [
+      "05/digestion",
+      "05/uptake"
+    ],
+    "related": [
+      "triglyceride",
+      "glycerol",
+      "micelle"
+    ]
+  },
+  {
+    "id": "micelle",
+    "term": "Mizelle",
+    "aliases": [
+      "Gemischte Mizellen",
+      "Micelle"
+    ],
+    "brief": "Im Dünndarm bilden Gallensalze mit Produkten der Fettverdauung kleine, wasserverträgliche Verbände.",
+    "detail": "Diese bringen schwer lösliche Stoffe nahe an die Darmwand, wo einzelne Bestandteile in die Zellen gelangen.",
+    "links": [
+      "05/uptake",
+      "07/micelles",
+      "01/lipolysis"
+    ],
+    "related": [
+      "emulsion",
+      "monoacylglycerol",
+      "chylomicron"
+    ]
+  },
+  {
+    "id": "lipoprotein",
+    "term": "Lipoproteine",
+    "aliases": [
+      "Lipoproteinpartikel"
+    ],
+    "brief": "Diese Teilchen aus Lipiden und Proteinen transportieren schwer wasserlösliche Stoffe im Blut.",
+    "detail": "Im Kern liegen unter anderem Triglyceride und Cholesterinester, außen eine Hülle mit Phospholipiden und Proteinen.",
+    "links": [
+      "05/particles",
+      "05/delivery"
+    ],
+    "related": [
+      "chylomicron",
+      "ldl",
+      "hdl"
+    ]
+  },
+  {
+    "id": "chylomicron",
+    "term": "Chylomikron",
+    "aliases": [
+      "Chylomikronen"
+    ],
+    "brief": "Darmzellen verpacken vor allem Triglyceride aus Nahrungsfetten in diese großen Lipoproteine.",
+    "detail": "Sie gelangen auf dem Weg über die Lymphe in den Blutkreislauf.",
+    "links": [
+      "05/uptake",
+      "05/particles",
+      "01/lymph"
+    ],
+    "related": [
+      "lipoprotein",
+      "triglyceride",
+      "lipoprotein-lipase"
+    ]
+  },
+  {
+    "id": "cholesterol",
+    "term": "Cholesterin",
+    "aliases": [
+      "Cholesterol"
+    ],
+    "brief": "Cholesterin ist ein fettähnlicher Stoff aus der Gruppe der Sterole und Bestandteil tierischer Zellmembranen.",
+    "detail": "Die Leber nutzt Cholesterin zur Bildung von Gallensäuren.",
+    "links": [
+      "05/particles",
+      "09/oats",
+      "05/membrane"
+    ],
+    "related": [
+      "ldl",
+      "hdl",
+      "lipid"
+    ],
+    "nutrient": "CHORL"
+  },
+  {
+    "id": "ldl",
+    "term": "LDL",
+    "aliases": [
+      "Low-density lipoprotein",
+      "LDL-Cholesterin",
+      "LDL-C"
+    ],
+    "brief": "LDL sind Lipoproteine niedriger Dichte, die Cholesterin zu Zellen transportieren.",
+    "detail": "Der LDL-Cholesterinwert beschreibt die Cholesterinmenge in diesen Partikeln pro Plasmavolumen.",
+    "links": [
+      "05/particles",
+      "09/oats"
+    ],
+    "related": [
+      "cholesterol",
+      "hdl",
+      "lipoprotein"
+    ]
+  },
+  {
+    "id": "hdl",
+    "term": "HDL",
+    "aliases": [
+      "High-density lipoprotein",
+      "HDL-Cholesterin",
+      "HDL-C"
+    ],
+    "brief": "HDL sind Lipoproteine hoher Dichte, die Cholesterin von Zellen aufnehmen können.",
+    "detail": "Sie sind an der Rückführung von Cholesterin zur Leber beteiligt.",
+    "links": [
+      "05/particles",
+      "05/delivery"
+    ],
+    "related": [
+      "ldl",
+      "cholesterol",
+      "lipoprotein"
+    ]
+  },
+  {
+    "id": "vldl",
+    "term": "VLDL",
+    "aliases": [
+      "Very-low-density lipoprotein"
+    ],
+    "brief": "Diese Lipoproteine sehr niedriger Dichte transportieren vor allem Triglyceride aus der Leber.",
+    "detail": "Beim schrittweisen Umbau dieser Teilchen können LDL entstehen.",
+    "links": [
+      "05/particles",
+      "05/storage"
+    ],
+    "related": [
+      "triglyceride",
+      "ldl",
+      "lipoprotein"
+    ]
+  },
+  {
+    "id": "lipoprotein-lipase",
+    "term": "Lipoproteinlipase",
+    "aliases": [
+      "LPL"
+    ],
+    "brief": "Dieses Enzym spaltet Triglyceride aus zirkulierenden Lipoproteinen an der Innenseite kleiner Blutgefäße.",
+    "detail": "Die frei werdenden Fettsäuren können zum Beispiel in Muskel- oder Fettzellen gelangen.",
+    "links": [
+      "05/storage",
+      "05/delivery"
+    ],
+    "related": [
+      "vldl",
+      "chylomicron",
+      "triglyceride"
+    ]
+  },
+  {
+    "id": "acyl-coa",
+    "term": "Acyl-CoA",
+    "aliases": [
+      "Fettsäureaktivierung"
+    ],
+    "brief": "Bei der Aktivierung einer Fettsäure verbindet sich ihr Säurerest mit Coenzym A.",
+    "detail": "Die Bindung über das Schwefelatom ist ein Thioester.",
+    "links": [
+      "05/activation",
+      "05/oxidation"
+    ],
+    "related": [
+      "palmitate",
+      "carnitine"
+    ]
+  },
+  {
+    "id": "carnitine",
+    "term": "Carnitin",
+    "aliases": [
+      "L-Carnitin",
+      "Carnitin-Shuttle"
+    ],
+    "brief": "Carnitin dient beim Transport langkettiger Fettsäurereste durch die innere Mitochondrienmembran als Träger.",
+    "detail": "CPT1 überträgt den Rest auf Carnitin, CPT2 im nächsten Schritt auf der Matrixseite wieder auf Coenzym A.",
+    "links": [
+      "05/activation",
+      "05/oxidation"
+    ],
+    "related": [
+      "acyl-coa",
+      "palmitate"
+    ]
+  },
+  {
+    "id": "protein",
+    "term": "Protein",
+    "aliases": [
+      "Eiweiß",
+      "Eiweiss",
+      "Proteine"
+    ],
+    "brief": "Ein Protein besteht aus einer oder mehreren Ketten von Aminosäuren.",
+    "detail": "Ihre Abfolge beeinflusst die räumliche Form und damit die Aufgaben des Proteins.",
+    "links": [
+      "06/protein",
+      "06/sequence",
+      "06/balance"
+    ],
+    "related": [
+      "amino-acid",
+      "peptide",
+      "protein-quality"
+    ],
+    "nutrient": "PROT625"
+  },
+  {
+    "id": "amino-acid",
+    "term": "Aminosäure",
+    "aliases": [
+      "Aminosäuren",
+      "α-Aminosäure"
+    ],
+    "brief": "Die Bausteine von Proteinen tragen am zentralen Kohlenstoffatom eine Aminogruppe und eine Carboxylgruppe.",
+    "detail": "Die unterschiedlichen Seitenketten bestimmen etwa, welche Bausteine gut mit Wasser wechselwirken.",
+    "links": [
+      "06/amino",
+      "06/side-chains",
+      "06/essential"
+    ],
+    "related": [
+      "essential-amino-acids",
+      "peptide-bond",
+      "side-chain"
+    ]
+  },
+  {
+    "id": "side-chain",
+    "term": "Seitenkette",
+    "aliases": [
+      "R-Gruppe"
+    ],
+    "brief": "Die Seitenkette ist der variable Teil einer Aminosäure am zentralen C-Atom.",
+    "detail": "Alanin trägt dort eine Methylgruppe, Serin eine Gruppe mit zusätzlichem Sauerstoff.",
+    "links": [
+      "06/side-chains",
+      "06/charge",
+      "06/folding"
+    ],
+    "related": [
+      "amino-acid",
+      "tertiary-structure"
+    ]
+  },
+  {
+    "id": "peptide",
+    "term": "Peptid",
+    "aliases": [
+      "Dipeptid",
+      "Tripeptid",
+      "Polypeptid"
+    ],
+    "brief": "Ein Peptid ist eine Kette von Aminosäureresten mit Peptidbindungen.",
+    "detail": "Dipeptide enthalten zwei und Tripeptide drei solcher Reste.",
+    "links": [
+      "06/peptide",
+      "06/uptake",
+      "01/peptides"
+    ],
+    "related": [
+      "peptide-bond",
+      "protein",
+      "amino-acid"
+    ]
+  },
+  {
+    "id": "peptide-bond",
+    "term": "Peptidbindung",
+    "aliases": [
+      "Amidbindung"
+    ],
+    "brief": "Die Peptidbindung verknüpft das Carboxyl-C-Atom eines Aminosäurerests mit dem Amino-Stickstoff des nächsten.",
+    "detail": "Die eingeschränkte Drehbarkeit dieser Bindung beeinflusst die Form des Kettenrückgrats.",
+    "links": [
+      "06/peptide",
+      "06/backbone",
+      "06/heat"
+    ],
+    "related": [
+      "peptide",
+      "primary-structure",
+      "denaturation"
+    ]
+  },
+  {
+    "id": "primary-structure",
+    "term": "Primärstruktur",
+    "aliases": [
+      "Aminosäuresequenz"
+    ],
+    "brief": "Die Primärstruktur beschreibt die Reihenfolge der Aminosäurereste einer Proteinkette.",
+    "detail": "Schon der Austausch eines einzigen Bausteins kann das Verhalten eines Proteins verändern.",
+    "links": [
+      "06/sequence",
+      "06/mutation"
+    ],
+    "related": [
+      "protein",
+      "secondary-structure"
+    ]
+  },
+  {
+    "id": "secondary-structure",
+    "term": "Sekundärstruktur",
+    "aliases": [],
+    "brief": "Wiederkehrende räumliche Muster des Kettenrückgrats bilden die Sekundärstruktur.",
+    "detail": "Wasserstoffbrücken stabilisieren die schraubenförmige α-Helix und das β-Faltblatt.",
+    "links": [
+      "06/secondary",
+      "06/backbone"
+    ],
+    "related": [
+      "primary-structure",
+      "tertiary-structure"
+    ]
+  },
+  {
+    "id": "tertiary-structure",
+    "term": "Tertiärstruktur",
+    "aliases": [],
+    "brief": "Die Tertiärstruktur beschreibt die gesamte räumliche Faltung einer einzelnen Proteinkette.",
+    "detail": "In vielen wasserlöslichen Proteinen sammeln sich unpolare Seitenketten im Inneren.",
+    "links": [
+      "06/folding",
+      "06/stability"
+    ],
+    "related": [
+      "secondary-structure",
+      "quaternary-structure",
+      "denaturation"
+    ]
+  },
+  {
+    "id": "quaternary-structure",
+    "term": "Quartärstruktur",
+    "aliases": [],
+    "brief": "Die Quartärstruktur beschreibt die Anordnung mehrerer Proteinketten in einem gemeinsamen Komplex.",
+    "detail": "Das häufigste Hämoglobin Erwachsener besteht aus zwei α- und zwei β-Ketten.",
+    "links": [
+      "06/assembly",
+      "08/haem"
+    ],
+    "related": [
+      "tertiary-structure",
+      "protein"
+    ]
+  },
+  {
+    "id": "denaturation",
+    "term": "Denaturierung",
+    "aliases": [
+      "Denaturation"
+    ],
+    "brief": "Ein Protein verliert durch Einflüsse wie Hitze oder extreme pH-Werte seine ursprüngliche räumliche Struktur.",
+    "detail": "Beim Garen von Eiklar entfalten sich Proteine und bilden zusammen ein festes Netz, während die Peptidbindungen weitgehend erhalten bleiben.",
+    "links": [
+      "06/heat",
+      "06/stability",
+      "01/acidity"
+    ],
+    "related": [
+      "tertiary-structure",
+      "peptide-bond"
+    ]
+  },
+  {
+    "id": "inhibition",
+    "term": "Enzymhemmung",
+    "aliases": [],
+    "brief": "Ein Hemmstoff verringert die Geschwindigkeit einer enzymatischen Reaktion.",
+    "detail": "Bei einfacher kompetitiver Hemmung konkurrieren Hemmstoff und Substrat um das aktive Zentrum.",
+    "links": [
+      "06/inhibition",
+      "06/binding"
+    ],
+    "related": [
+      "protein",
+      "side-chain"
+    ]
+  },
+  {
+    "id": "mutation",
+    "term": "Mutation",
+    "aliases": [
+      "Genmutation"
+    ],
+    "brief": "Eine Mutation ist eine bleibende Änderung der Erbinformation.",
+    "detail": "Beim Sichelzellhämoglobin ersetzt Valin einen Glutamatrest in der β-Kette.",
+    "links": [
+      "06/mutation",
+      "06/information"
+    ],
+    "related": [
+      "genetic-code",
+      "primary-structure",
+      "valine"
+    ]
+  },
+  {
+    "id": "genetic-code",
+    "term": "Genetischer Code",
+    "aliases": [
+      "Codon",
+      "Basentriplett"
+    ],
+    "brief": "Der genetische Code ordnet Gruppen von je drei RNA-Basen Aminosäuren oder Stoppsignale zu.",
+    "detail": "Das Codon AUG steht für Methionin und kann den Beginn der Translation markieren.",
+    "links": [
+      "06/information",
+      "06/translation"
+    ],
+    "related": [
+      "transcription",
+      "translation",
+      "mutation"
+    ]
+  },
+  {
+    "id": "transcription",
+    "term": "Transkription",
+    "aliases": [],
+    "brief": "Bei der Transkription entsteht eine RNA-Kopie der Information eines DNA-Abschnitts.",
+    "detail": "Bei einem menschlichen proteincodierenden Gen wird die erste Abschrift zur reifen Boten-RNA (mRNA) verarbeitet.",
+    "links": [
+      "06/transcription",
+      "09/functions"
+    ],
+    "related": [
+      "translation",
+      "genetic-code"
+    ]
+  },
+  {
+    "id": "translation",
+    "term": "Translation",
+    "aliases": [],
+    "brief": "Bei der Translation liest ein Ribosom die Boten-RNA und baut eine Aminosäurekette auf.",
+    "detail": "Passende Transport-RNAs (tRNAs) liefern dabei die einzelnen Aminosäuren.",
+    "links": [
+      "06/translation",
+      "06/targeting"
+    ],
+    "related": [
+      "genetic-code",
+      "transcription",
+      "peptide"
+    ]
+  },
+  {
+    "id": "protein-turnover",
+    "term": "Proteinumsatz",
+    "aliases": [],
+    "brief": "Der Proteinumsatz umfasst den laufenden Auf- und Abbau von Proteinen.",
+    "detail": "Eine konstante Proteinmenge kann mit raschem Austausch einhergehen, wenn beide Raten gleich hoch sind.",
+    "links": [
+      "06/turnover",
+      "06/tracing",
+      "11/protein"
+    ],
+    "related": [
+      "nitrogen-balance",
+      "protein"
+    ]
+  },
+  {
+    "id": "essential-amino-acids",
+    "term": "Essenzielle Aminosäuren",
+    "aliases": [
+      "Unentbehrliche Aminosäuren",
+      "Essentielle Aminosäuren",
+      "EAA"
+    ],
+    "brief": "Für Erwachsene sind neun Aminosäuren unentbehrlich, weil der Körper sie nicht in ausreichender Menge bilden kann.",
+    "detail": "Zu diesen neun zählen zum Beispiel Lysin, Leucin und Tryptophan.",
+    "links": [
+      "06/essential",
+      "06/quality",
+      "11/protein"
+    ],
+    "related": [
+      "amino-acid",
+      "protein-quality",
+      "leucine"
+    ],
+    "nutrient": "AAE9"
+  },
+  {
+    "id": "histidine",
+    "term": "Histidin",
+    "aliases": [
+      "His"
+    ],
+    "brief": "Histidin ist eine essenzielle Aminosäure mit einem stickstoffhaltigen Ring.",
+    "detail": "Dieser Ring kann in Enzymen Protonen aufnehmen und wieder abgeben.",
+    "links": [
+      "06/essential",
+      "06/charge"
+    ],
+    "related": [
+      "essential-amino-acids",
+      "lysine"
+    ],
+    "nutrient": "HIS"
+  },
+  {
+    "id": "isoleucine",
+    "term": "Isoleucin",
+    "aliases": [
+      "Ile"
+    ],
+    "brief": "Isoleucin gehört zu den drei verzweigtkettigen essenziellen Aminosäuren.",
+    "detail": "Es hat dieselbe Summenformel wie Leucin, doch die Seitenkette verzweigt sich an anderer Stelle.",
+    "links": [
+      "06/essential",
+      "06/side-chains"
+    ],
+    "related": [
+      "leucine",
+      "valine"
+    ],
+    "nutrient": "ILE"
+  },
+  {
+    "id": "leucine",
+    "term": "Leucin",
+    "aliases": [
+      "Leu"
+    ],
+    "brief": "Leucin ist eine essenzielle Aminosäure mit einer verzweigten unpolaren Seitenkette.",
+    "detail": "Zusammen mit Isoleucin und Valin gehört es zu den verzweigtkettigen Aminosäuren (BCAA).",
+    "links": [
+      "06/essential",
+      "06/evidence"
+    ],
+    "related": [
+      "isoleucine",
+      "valine",
+      "essential-amino-acids"
+    ],
+    "nutrient": "LEU"
+  },
+  {
+    "id": "lysine",
+    "term": "Lysin",
+    "aliases": [
+      "Lys"
+    ],
+    "brief": "Lysin ist eine essenzielle Aminosäure mit einer weiteren Aminogruppe in der Seitenkette.",
+    "detail": "Im Getreideprotein ist Lysin im Verhältnis zum Referenzmuster oft knapp.",
+    "links": [
+      "06/quality",
+      "06/essential"
+    ],
+    "related": [
+      "protein-quality",
+      "methionine"
+    ],
+    "nutrient": "LYS"
+  },
+  {
+    "id": "methionine",
+    "term": "Methionin",
+    "aliases": [
+      "Met"
+    ],
+    "brief": "Methionin ist eine schwefelhaltige essenzielle Aminosäure.",
+    "detail": "Bei der Bewertung der Proteinqualität werden Methionin und Cystein oft gemeinsam betrachtet.",
+    "links": [
+      "06/essential",
+      "06/quality",
+      "07/cobalamin"
+    ],
+    "related": [
+      "cysteine",
+      "lysine",
+      "genetic-code"
+    ],
+    "nutrient": "MET"
+  },
+  {
+    "id": "phenylalanine",
+    "term": "Phenylalanin",
+    "aliases": [
+      "Phe"
+    ],
+    "brief": "Phenylalanin ist eine essenzielle Aminosäure mit einem aromatischen Ring in der Seitenkette.",
+    "detail": "Der Körper kann durch Einbau einer OH-Gruppe daraus Tyrosin bilden.",
+    "links": [
+      "06/essential",
+      "06/side-chains"
+    ],
+    "related": [
+      "tyrosine",
+      "tryptophan"
+    ],
+    "nutrient": "PHE"
+  },
+  {
+    "id": "threonine",
+    "term": "Threonin",
+    "aliases": [
+      "Thr"
+    ],
+    "brief": "Threonin ist eine essenzielle Aminosäure mit einer OH-Gruppe in der Seitenkette.",
+    "detail": "Diese polare Gruppe kann mit Wasser Wasserstoffbrücken bilden.",
+    "links": [
+      "06/essential",
+      "06/side-chains"
+    ],
+    "related": [
+      "serine",
+      "essential-amino-acids"
+    ],
+    "nutrient": "THR"
+  },
+  {
+    "id": "tryptophan",
+    "term": "Tryptophan",
+    "aliases": [
+      "Trp"
+    ],
+    "brief": "Tryptophan ist eine essenzielle Aminosäure mit einem aromatischen Doppelring.",
+    "detail": "Der Körper kann einen Teil des Tryptophans zur Bildung von Niacin nutzen.",
+    "links": [
+      "06/essential",
+      "07/niacin",
+      "07/equivalents"
+    ],
+    "related": [
+      "phenylalanine",
+      "essential-amino-acids"
+    ],
+    "nutrient": "TRP"
+  },
+  {
+    "id": "valine",
+    "term": "Valin",
+    "aliases": [
+      "Val"
+    ],
+    "brief": "Valin ist eine essenzielle Aminosäure mit verzweigter unpolarer Seitenkette.",
+    "detail": "Der Austausch eines geladenen Glutamatrests gegen Valin verändert die Oberfläche des Sichelzellhämoglobins.",
+    "links": [
+      "06/essential",
+      "06/mutation"
+    ],
+    "related": [
+      "leucine",
+      "isoleucine",
+      "mutation"
+    ],
+    "nutrient": "VAL"
+  },
+  {
+    "id": "alanine",
+    "term": "Alanin",
+    "aliases": [
+      "Ala"
+    ],
+    "brief": "Alanin ist eine Aminosäure mit einer Methylgruppe als Seitenkette.",
+    "detail": "Bei der Übertragung seiner Aminogruppe auf α-Ketoglutarat bleibt Pyruvat zurück.",
+    "links": [
+      "06/nitrogen",
+      "06/side-chains"
+    ],
+    "related": [
+      "transamination",
+      "serine"
+    ],
+    "nutrient": "ALA"
+  },
+  {
+    "id": "serine",
+    "term": "Serin",
+    "aliases": [
+      "Ser"
+    ],
+    "brief": "Serin ist eine Aminosäure mit der Seitenkette –CH₂OH.",
+    "detail": "Die OH-Gruppe macht diese Seitenkette polarer als die von Alanin.",
+    "links": [
+      "06/side-chains",
+      "06/sequence"
+    ],
+    "related": [
+      "alanine",
+      "threonine"
+    ],
+    "nutrient": "SER"
+  },
+  {
+    "id": "cysteine",
+    "term": "Cystein",
+    "aliases": [
+      "Cys"
+    ],
+    "brief": "Cystein ist eine schwefelhaltige Aminosäure mit einer Thiolgruppe.",
+    "detail": "Zwei Cysteinreste können über eine Disulfidbrücke miteinander verbunden sein und so eine Proteinfaltung stabilisieren.",
+    "links": [
+      "06/folding",
+      "06/quality"
+    ],
+    "related": [
+      "methionine",
+      "tertiary-structure"
+    ],
+    "nutrient": "CYSTE"
+  },
+  {
+    "id": "tyrosine",
+    "term": "Tyrosin",
+    "aliases": [
+      "Tyr"
+    ],
+    "brief": "Tyrosin ist eine Aminosäure mit einer OH-Gruppe am aromatischen Ring.",
+    "detail": "Der Körper kann sie aus Phenylalanin bilden.",
+    "links": [
+      "06/essential",
+      "06/side-chains"
+    ],
+    "related": [
+      "phenylalanine",
+      "serine"
+    ],
+    "nutrient": "TYR"
+  },
+  {
+    "id": "protein-quality",
+    "term": "Proteinqualität",
+    "aliases": [],
+    "brief": "Entscheidend ist, wie gut die verdaulichen unentbehrlichen Aminosäuren einer Proteinquelle zum Bedarf passen.",
+    "detail": "Die Aminosäure mit dem niedrigsten Verhältnis zum Referenzmuster ist die zuerst limitierende.",
+    "links": [
+      "06/quality",
+      "06/essential",
+      "11/protein"
+    ],
+    "related": [
+      "diaas",
+      "lysine",
+      "methionine"
+    ]
+  },
+  {
+    "id": "transamination",
+    "term": "Transaminierung",
+    "aliases": [],
+    "brief": "Bei einer Transaminierung wechselt eine Aminogruppe von einem Kohlenstoffgerüst auf ein anderes.",
+    "detail": "Aus Alanin und α-Ketoglutarat können so Pyruvat und Glutamat entstehen.",
+    "links": [
+      "06/nitrogen",
+      "02/nitrogen",
+      "07/pyridoxine"
+    ],
+    "related": [
+      "alanine",
+      "urea"
+    ]
+  },
+  {
+    "id": "urea",
+    "term": "Harnstoff",
+    "aliases": [
+      "Urea",
+      "Carbamid"
+    ],
+    "brief": "Harnstoff ist eine wasserlösliche Verbindung, über die der Körper Stickstoff ausscheidet.",
+    "detail": "Die Leber bildet Harnstoff mit zwei Stickstoffatomen pro Molekül, die Nieren geben ihn in den Urin ab.",
+    "links": [
+      "06/nitrogen",
+      "02/nitrogen",
+      "06/balance"
+    ],
+    "related": [
+      "nitrogen-balance",
+      "transamination"
+    ]
+  },
+  {
+    "id": "nitrogen-balance",
+    "term": "Stickstoffbilanz",
+    "aliases": [
+      "N-Bilanz"
+    ],
+    "brief": "Die Bilanz ist die Differenz zwischen aufgenommenem und abgegebenem Stickstoff im selben Zeitraum.",
+    "detail": "Für eine vollständige Rechnung zählen neben dem Urin auch Verluste über Stuhl und Haut.",
+    "links": [
+      "06/balance",
+      "11/balance",
+      "11/protein"
+    ],
+    "related": [
+      "urea",
+      "protein-turnover",
+      "protein"
+    ]
+  },
+  {
+    "id": "fibre",
+    "term": "Ballaststoffe",
+    "aliases": [
+      "Nahrungsfasern",
+      "Nahrungsfaser"
+    ],
+    "brief": "Dazu gehören Kohlenhydratketten, die der Mensch im Dünndarm weder verdaut noch aufnimmt.",
+    "detail": "Im Dickdarm können Mikroben manche dieser Ketten zu kurzkettigen Fettsäuren abbauen.",
+    "links": [
+      "09/fibre",
+      "09/definition",
+      "04/fibre"
+    ],
+    "related": [
+      "soluble-fibre",
+      "insoluble-fibre",
+      "resistant-starch"
+    ],
+    "nutrient": "FIBT"
+  },
+  {
+    "id": "soluble-fibre",
+    "term": "Lösliche Ballaststoffe",
+    "aliases": [
+      "Wasserlösliche Ballaststoffe"
+    ],
+    "brief": "Diese Fasern gehen unter festgelegten Messbedingungen in Wasser in Lösung.",
+    "detail": "Einige verdicken die Flüssigkeit stark, andere kaum.",
+    "links": [
+      "09/solution",
+      "09/viscosity"
+    ],
+    "related": [
+      "pectin",
+      "beta-glucan",
+      "insoluble-fibre"
+    ],
+    "nutrient": "FIBSOL"
+  },
+  {
+    "id": "insoluble-fibre",
+    "term": "Unlösliche Ballaststoffe",
+    "aliases": [
+      "Wasserunlösliche Ballaststoffe"
+    ],
+    "brief": "Diese Fasern bleiben unter den Messbedingungen als ungelöste Teilchen zurück.",
+    "detail": "Auch unlösliche Bestandteile pflanzlicher Zellwände können Wasser festhalten.",
+    "links": [
+      "09/solution",
+      "09/hydration"
+    ],
+    "related": [
+      "cellulose",
+      "soluble-fibre",
+      "swelling"
+    ],
+    "nutrient": "FIBINS"
+  },
+  {
+    "id": "cellulose",
+    "term": "Cellulose",
+    "aliases": [
+      "Zellulose"
+    ],
+    "brief": "Cellulose besteht aus langen unverzweigten Glukoseketten mit β(1→4)-Bindungen.",
+    "detail": "Die Ketten bilden feste Bündel, die pflanzlichen Zellwänden Halt geben.",
+    "links": [
+      "09/cellulose",
+      "09/geometry",
+      "04/polymers"
+    ],
+    "related": [
+      "starch",
+      "hemicellulose",
+      "glycosidic-bond"
+    ]
+  },
+  {
+    "id": "hemicellulose",
+    "term": "Hemicellulosen",
+    "aliases": [
+      "Hemizellulosen",
+      "Hemicellulose"
+    ],
+    "brief": "Hemicellulosen sind eine vielfältige Gruppe von Polysacchariden in pflanzlichen Zellwänden.",
+    "detail": "Im Weizenkorn zählen zum Beispiel Arabinoxylane dazu.",
+    "links": [
+      "09/diversity",
+      "09/wall"
+    ],
+    "related": [
+      "cellulose",
+      "arabinoxylan"
+    ]
+  },
+  {
+    "id": "arabinoxylan",
+    "term": "Arabinoxylan",
+    "aliases": [
+      "Arabinoxylane"
+    ],
+    "brief": "Dieser Ballaststoff hat eine Hauptkette aus Xylose mit seitlichen Arabinoseresten.",
+    "detail": "In den äußeren Schichten eines Weizenkorns finden sich viele dieser Ketten.",
+    "links": [
+      "09/diversity",
+      "09/wall"
+    ],
+    "related": [
+      "hemicellulose",
+      "beta-glucan"
+    ]
+  },
+  {
+    "id": "pectin",
+    "term": "Pektin",
+    "aliases": [
+      "Pektine",
+      "Pectin",
+      "Galakturonsäure"
+    ],
+    "brief": "Pektine sind Bestandteile pflanzlicher Zellwände mit vielen Galakturonsäureresten.",
+    "detail": "Calciumionen können benachbarte Ketten an geeigneten Stellen verbinden und so ein Gel stabilisieren.",
+    "links": [
+      "09/pectin",
+      "09/wall",
+      "09/solution"
+    ],
+    "related": [
+      "cellulose",
+      "food-matrix",
+      "soluble-fibre"
+    ]
+  },
+  {
+    "id": "beta-glucan",
+    "term": "β-Glucan",
+    "aliases": [
+      "Beta-Glucan",
+      "Beta-Glukan",
+      "β-Glukan",
+      "Hafer-Beta-Glucan"
+    ],
+    "brief": "Das β-Glucan im Hafer ist ein löslicher Ballaststoff aus Glukosebausteinen mit β(1→3)- und β(1→4)-Bindungen.",
+    "detail": "Lange Ketten können die Viskosität des Darminhalts erhöhen.",
+    "links": [
+      "09/diversity",
+      "09/viscosity",
+      "09/oats"
+    ],
+    "related": [
+      "soluble-fibre",
+      "viscosity",
+      "ldl"
+    ]
+  },
+  {
+    "id": "inulin",
+    "term": "Inulin",
+    "aliases": [],
+    "brief": "Inulin gehört zu den Fruktanen, den Ballaststoffen mit Ketten aus überwiegend Fruktosebausteinen.",
+    "detail": "In Zwiebeln dient es als Speicherstoff und im Dickdarm kann es Mikroben als Nahrung dienen.",
+    "links": [
+      "09/diversity",
+      "09/prebiotic"
+    ],
+    "related": [
+      "fructose",
+      "fermentation",
+      "prebiotic"
+    ]
+  },
+  {
+    "id": "resistant-starch",
+    "term": "Resistente Stärke",
+    "aliases": [
+      "RS"
+    ],
+    "brief": "Dieser Stärkeanteil entgeht der Verdauung im Dünndarm und gelangt in den Dickdarm.",
+    "detail": "Intakte Zellwände oder geordnete Kettenbereiche können den Zugang für Enzyme erschweren.",
+    "links": [
+      "09/starch",
+      "04/cooking",
+      "04/evidence"
+    ],
+    "related": [
+      "starch",
+      "retrogradation",
+      "fibre"
+    ]
+  },
+  {
+    "id": "food-matrix",
+    "term": "Lebensmittelmatrix",
+    "aliases": [
+      "Lebensmittelstruktur"
+    ],
+    "brief": "Die Matrix beschreibt die räumliche Anordnung und das Zusammenspiel der Bestandteile eines Lebensmittels.",
+    "detail": "Bei Apfel, Apfelmus und Saft unterscheiden sich unter anderem die erhaltenen Zellstrukturen.",
+    "links": [
+      "09/matrix",
+      "09/wall",
+      "09/apple"
+    ],
+    "related": [
+      "pectin",
+      "fibre"
+    ]
+  },
+  {
+    "id": "swelling",
+    "term": "Quellung",
+    "aliases": [
+      "Wasserbindung"
+    ],
+    "brief": "Bei der Quellung nimmt ein Material Flüssigkeit auf und vergrößert sein Volumen.",
+    "detail": "Pflanzenfasern können Wasser auch in feinen Hohlräumen zwischen den Zellwänden festhalten.",
+    "links": [
+      "09/hydration",
+      "09/solution"
+    ],
+    "related": [
+      "insoluble-fibre",
+      "viscosity"
+    ]
+  },
+  {
+    "id": "viscosity",
+    "term": "Viskosität",
+    "aliases": [
+      "Zähflüssigkeit"
+    ],
+    "brief": "Die Viskosität beschreibt den Widerstand einer Flüssigkeit gegen das Fließen unter Scherung.",
+    "detail": "Wie stark β-Glucan eine Lösung verdickt, hängt unter anderem von Konzentration und Kettenlänge ab.",
+    "links": [
+      "09/viscosity",
+      "09/diffusion",
+      "09/oats"
+    ],
+    "related": [
+      "beta-glucan",
+      "swelling"
+    ]
+  },
+  {
+    "id": "microbiota",
+    "term": "Darmmikrobiota",
+    "aliases": [
+      "Darmflora",
+      "Mikrobiota"
+    ],
+    "brief": "Die Darmmikrobiota ist die Gemeinschaft der im Darm lebenden Mikroorganismen.",
+    "detail": "Neben Bakterien gehören dazu zum Beispiel auch Archaeen.",
+    "links": [
+      "09/fibre",
+      "09/habitat",
+      "01/microbes"
+    ],
+    "related": [
+      "microbiome",
+      "cross-feeding"
+    ]
+  },
+  {
+    "id": "microbiome",
+    "term": "Darmmikrobiom",
+    "aliases": [
+      "Mikrobiom"
+    ],
+    "brief": "Im Labor umfasst das Darmmikrobiom die Mikroorganismen, ihr Erbgut, ihre Stoffwechselprodukte und ihren Lebensraum im Darm.",
+    "detail": "Der Nachweis eines Gens allein zeigt noch nicht, wie aktiv der zugehörige Stoffwechselweg ist.",
+    "links": [
+      "09/fibre",
+      "09/functions",
+      "09/measurement"
+    ],
+    "related": [
+      "microbiota",
+      "fermentation",
+      "shannon"
+    ]
+  },
+  {
+    "id": "cross-feeding",
+    "term": "Cross-Feeding",
+    "aliases": [
+      "Stoffaustausch"
+    ],
+    "brief": "Beim Cross-Feeding nutzt ein Mikroorganismus Stoffe, die ein anderer freisetzt.",
+    "detail": "Ein Darmbakterium kann etwa Zuckerbruchstücke aufnehmen, die ein anderes aus Pektin gelöst hat.",
+    "links": [
+      "09/partnership",
+      "09/competition"
+    ],
+    "related": [
+      "microbiota",
+      "fermentation"
+    ]
+  },
+  {
+    "id": "abundance",
+    "term": "Abundanz",
+    "aliases": [
+      "Relative Häufigkeit",
+      "Absolute Häufigkeit"
+    ],
+    "brief": "Die absolute Häufigkeit gibt eine Zahl an, die relative den Anteil an der Gesamtzahl.",
+    "detail": "Der Anteil einer Bakteriengruppe kann sinken, obwohl ihre Zellzahl gleich bleibt.",
+    "links": [
+      "09/abundance",
+      "09/richness"
+    ],
+    "related": [
+      "richness",
+      "shannon"
+    ]
+  },
+  {
+    "id": "richness",
+    "term": "Artenreichtum",
+    "aliases": [
+      "Richness",
+      "Gruppenzahl"
+    ],
+    "brief": "Der beobachtete Artenreichtum zählt die verschiedenen nachgewiesenen Arten einer Probe.",
+    "detail": "Seltene Arten werden in kleinen Stichproben leichter übersehen.",
+    "links": [
+      "09/richness",
+      "09/entropy"
+    ],
+    "related": [
+      "abundance",
+      "shannon"
+    ]
+  },
+  {
+    "id": "shannon",
+    "term": "Shannon-Index",
+    "aliases": [
+      "Shannon-Entropie",
+      "Alpha-Diversität"
+    ],
+    "brief": "Dieses Maß für die Vielfalt innerhalb einer Probe berücksichtigt sowohl die Gruppenzahl als auch die Verteilung der Anteile.",
+    "detail": "Bei gleicher Gruppenzahl erreicht der Index sein Maximum, wenn alle Gruppen gleich häufig sind.",
+    "links": [
+      "09/entropy",
+      "09/richness",
+      "09/distance"
+    ],
+    "related": [
+      "richness",
+      "bray-curtis",
+      "abundance"
+    ]
+  },
+  {
+    "id": "bray-curtis",
+    "term": "Bray-Curtis-Unähnlichkeit",
+    "aliases": [
+      "Bray-Curtis-Distanz",
+      "Beta-Diversität"
+    ],
+    "brief": "Dieses Maß vergleicht die Häufigkeiten derselben Gruppen in zwei Proben.",
+    "detail": "Bei identischen Anteilen ergibt der Vergleich relativer Häufigkeiten 0, bei völlig getrennten Gruppen 1.",
+    "links": [
+      "09/distance",
+      "09/entropy"
+    ],
+    "related": [
+      "abundance",
+      "shannon"
+    ]
+  },
+  {
+    "id": "fermentation",
+    "term": "Fermentation",
+    "aliases": [
+      "Gärung",
+      "Darmgärung"
+    ],
+    "brief": "Bei der Gärung bauen Mikroben organische Stoffe zur Energiegewinnung ab und übertragen Elektronen auf organische Zwischenprodukte.",
+    "detail": "Im Dickdarm entstehen dabei unter anderem kurzkettige Fettsäuren und Gase.",
+    "links": [
+      "09/fermentation",
+      "04/fermentation",
+      "09/gases"
+    ],
+    "related": [
+      "scfa",
+      "cross-feeding",
+      "prebiotic"
+    ]
+  },
+  {
+    "id": "scfa",
+    "term": "Kurzkettige Fettsäuren",
+    "aliases": [
+      "SCFA",
+      "Short-chain fatty acids"
+    ],
+    "brief": "Diese kleinen organischen Säuren entstehen im Dickdarm unter anderem aus fermentierbaren Ballaststoffen.",
+    "detail": "Acetat, Propionat und Butyrat sind die drei wichtigsten Vertreter im Darm.",
+    "links": [
+      "09/acids",
+      "09/circulation",
+      "01/acids"
+    ],
+    "related": [
+      "acetate",
+      "propionate",
+      "butyrate"
+    ]
+  },
+  {
+    "id": "acetate",
+    "term": "Acetat",
+    "aliases": [
+      "Azetat",
+      "Essigsäure"
+    ],
+    "brief": "Acetat ist die negativ geladene Form der Essigsäure und enthält zwei Kohlenstoffatome.",
+    "detail": "Der pH-Wert beeinflusst das Verhältnis von Essigsäure zu Acetat.",
+    "links": [
+      "09/acids",
+      "09/acidity",
+      "09/circulation"
+    ],
+    "related": [
+      "scfa",
+      "propionate",
+      "butyrate"
+    ]
+  },
+  {
+    "id": "propionate",
+    "term": "Propionat",
+    "aliases": [
+      "Propionsäure"
+    ],
+    "brief": "Propionat ist die negativ geladene Form der Propionsäure mit drei Kohlenstoffatomen.",
+    "detail": "Nach der Aufnahme aus dem Darm gelangt es über die Pfortader zur Leber.",
+    "links": [
+      "09/acids",
+      "09/circulation"
+    ],
+    "related": [
+      "scfa",
+      "acetate",
+      "butyrate"
+    ]
+  },
+  {
+    "id": "butyrate",
+    "term": "Butyrat",
+    "aliases": [
+      "Buttersäure"
+    ],
+    "brief": "Butyrat ist die negativ geladene Form der Buttersäure mit vier Kohlenstoffatomen.",
+    "detail": "Dickdarmzellen (Kolonozyten) können es als Brennstoff nutzen, sodass nur ein Teil der gebildeten Menge im Stuhl erscheint.",
+    "links": [
+      "09/uptake",
+      "09/barrier",
+      "09/sample"
+    ],
+    "related": [
+      "scfa",
+      "gut-barrier",
+      "fermentation"
+    ]
+  },
+  {
+    "id": "gut-barrier",
+    "term": "Darmbarriere",
+    "aliases": [],
+    "brief": "Schleim, Epithelzellen und dichte Zellkontakte (Tight Junctions) begrenzen den Übertritt von Stoffen und Mikroben aus dem Darm.",
+    "detail": "Gleichzeitig ermöglichen Transportproteine die gezielte Aufnahme bestimmter Nährstoffe.",
+    "links": [
+      "09/barrier",
+      "09/uptake",
+      "09/habitat"
+    ],
+    "related": [
+      "butyrate",
+      "microbiota"
+    ]
+  },
+  {
+    "id": "prebiotic",
+    "term": "Präbiotikum",
+    "aliases": [
+      "Präbiotika",
+      "Prebiotika"
+    ],
+    "brief": "Ein Präbiotikum ist ein Stoff, den bestimmte Mikroorganismen des Wirts gezielt nutzen und der dadurch einen nachgewiesenen gesundheitlichen Nutzen hat.",
+    "detail": "Allein die Beobachtung, dass Darmbakterien einen Ballaststoff vergären, genügt für diese Bezeichnung nicht.",
+    "links": [
+      "09/prebiotic",
+      "09/intervention"
+    ],
+    "related": [
+      "microbiota",
+      "inulin",
+      "fermentation"
+    ]
+  },
+  {
+    "id": "diaas",
+    "term": "DIAAS",
+    "aliases": [
+      "Digestible Indispensable Amino Acid Score"
+    ],
+    "brief": "Der DIAAS vergleicht die verdaulichen unentbehrlichen Aminosäuren je Gramm Protein mit einem altersbezogenen Referenzmuster.",
+    "detail": "Das kleinste Verhältnis in Prozent bestimmt den Wert, wobei die Verdaulichkeit am Ende des Dünndarms zählt.",
+    "links": [
+      "06/quality",
+      "06/essential"
+    ],
+    "related": [
+      "protein-quality",
+      "lysine",
+      "methionine"
+    ]
+  }
+]

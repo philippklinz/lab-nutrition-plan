@@ -641,6 +641,20 @@
     });
   }
 
+  // The handbook can link directly to the mobile balance, basket or settings.
+  function followSection() {
+    const [id, nutrient] = location.hash.slice(1).split('-');
+    if (id === 'setup') $('toggle-setup').setAttribute('aria-expanded', 'true');
+    else if (['balance', 'basket', 'shopping'].includes(id)) show(id);
+    else return;
+    if (id === 'balance') {
+      $('group').value = 'all';
+      $('nutrient-query').value = Object.hasOwn(t.names, nutrient) ? t.names[nutrient] : '';
+      showTotals();
+    }
+    $(id).scrollIntoView();
+  }
+
   async function start() {
     $('status').hidden = false;
     try {
@@ -648,6 +662,8 @@
       bind();
       replace(plan);
       $('files').hidden = $('planner').hidden = false;
+      followSection();
+      window.addEventListener('hashchange', followSection);
     } catch (error) {
       console.error(error);
       message(t.error, true);

@@ -1,0 +1,1982 @@
+[
+  {
+    "id": "vitamin",
+    "term": "Vitamin",
+    "aliases": [],
+    "brief": "An organic nutrient needed in small amounts that the body often cannot make in sufficient quantities.",
+    "detail": "Some vitamins supply parts of enzyme helpers, while others act as signals.",
+    "links": [
+      "07/vitamin",
+      "07/families"
+    ],
+    "related": [
+      "fat-soluble-vitamins",
+      "water-soluble-vitamins"
+    ]
+  },
+  {
+    "id": "fat-soluble-vitamins",
+    "term": "Fat-soluble vitamins",
+    "aliases": [],
+    "brief": "Vitamins A, D, E and K dissolve readily in fats.",
+    "detail": "Bile salts help them reach the lining of the small intestine.",
+    "links": [
+      "07/micelles",
+      "07/polarity",
+      "01/vitamins"
+    ],
+    "related": [
+      "vitamin",
+      "water-soluble-vitamins"
+    ]
+  },
+  {
+    "id": "water-soluble-vitamins",
+    "term": "Water-soluble vitamins",
+    "aliases": [],
+    "brief": "This group includes vitamin C and the eight B vitamins.",
+    "detail": "The body can store some water-soluble vitamins such as B₁₂ for a long time.",
+    "links": [
+      "07/families",
+      "07/reserves"
+    ],
+    "related": [
+      "vitamin",
+      "cobalamin"
+    ]
+  },
+  {
+    "id": "vitamer",
+    "term": "Vitamer",
+    "aliases": [],
+    "brief": "One of several chemical forms with the biological activity of a given vitamin.",
+    "detail": "Forms can differ in absorption and potency.",
+    "links": [
+      "07/families",
+      "07/equivalents"
+    ],
+    "related": [
+      "provitamin",
+      "vitamin"
+    ]
+  },
+  {
+    "id": "provitamin",
+    "term": "Provitamin",
+    "aliases": [],
+    "brief": "A precursor that the body can convert into a vitamin.",
+    "detail": "Intestinal cells can make retinal from beta-carotene.",
+    "links": [
+      "07/families",
+      "07/retinol"
+    ],
+    "related": [
+      "beta-carotene",
+      "vitamin-a"
+    ]
+  },
+  {
+    "id": "thiamin",
+    "term": "Thiamine",
+    "aliases": [
+      "Thiamin",
+      "Vitamin B1",
+      "B1"
+    ],
+    "brief": "Water-soluble vitamin B₁ helps break down carbohydrates.",
+    "detail": "As thiamine diphosphate it helps an enzyme remove carbon dioxide from pyruvate.",
+    "links": [
+      "07/thiamin",
+      "02/pyruvate"
+    ],
+    "related": [
+      "thiamine-diphosphate",
+      "riboflavin"
+    ],
+    "nutrient": "THIA"
+  },
+  {
+    "id": "thiamine-diphosphate",
+    "term": "Thiamine diphosphate",
+    "aliases": [
+      "Thiamine pyrophosphate",
+      "TPP",
+      "ThDP"
+    ],
+    "brief": "The active coenzyme form of vitamin B₁.",
+    "detail": "It stabilises a short-lived intermediate during pyruvate conversion.",
+    "links": [
+      "07/thiamin",
+      "02/pyruvate"
+    ],
+    "related": [
+      "thiamin"
+    ]
+  },
+  {
+    "id": "riboflavin",
+    "term": "Riboflavin",
+    "aliases": [
+      "Vitamin B2",
+      "B2"
+    ],
+    "brief": "Vitamin B₂ supplies the light-sensitive part of the coenzymes FMN and FAD.",
+    "detail": "These coenzymes can accept and donate electrons.",
+    "links": [
+      "07/riboflavin",
+      "02/chain"
+    ],
+    "related": [
+      "niacin",
+      "thiamin"
+    ],
+    "nutrient": "RIBF"
+  },
+  {
+    "id": "niacin",
+    "term": "Niacin",
+    "aliases": [
+      "Vitamin B3",
+      "B3",
+      "Nicotinic acid",
+      "Nicotinamide"
+    ],
+    "brief": "Vitamin B₃ includes nicotinic acid and nicotinamide.",
+    "detail": "The body uses niacin to make the electron carriers NAD⁺ and NADP⁺.",
+    "links": [
+      "07/niacin",
+      "07/carriers",
+      "02/redox"
+    ],
+    "related": [
+      "niacin-equivalents",
+      "riboflavin"
+    ],
+    "nutrient": "NIA"
+  },
+  {
+    "id": "niacin-equivalents",
+    "term": "Niacin equivalent",
+    "aliases": [
+      "NE"
+    ],
+    "brief": "A measure combining dietary niacin and the contribution of the amino acid tryptophan.",
+    "detail": "The body can convert some dietary tryptophan into niacin.",
+    "links": [
+      "07/niacin",
+      "06/essential"
+    ],
+    "related": [
+      "niacin"
+    ],
+    "nutrient": "NIAEQ"
+  },
+  {
+    "id": "pantothenate",
+    "term": "Pantothenic acid",
+    "aliases": [
+      "Vitamin B5",
+      "B5",
+      "Pantothenate"
+    ],
+    "brief": "Vitamin B₅ is a building block of coenzyme A.",
+    "detail": "Coenzyme A carries the acetyl group that enters the citric acid cycle.",
+    "links": [
+      "07/pantothenate",
+      "02/cycle"
+    ],
+    "related": [
+      "thiamin",
+      "niacin"
+    ],
+    "nutrient": "PANTAC"
+  },
+  {
+    "id": "pyridoxine",
+    "term": "Vitamin B₆",
+    "aliases": [
+      "B6",
+      "Pyridoxine",
+      "Pyridoxal",
+      "Pyridoxamine"
+    ],
+    "brief": "A family of compounds needed for many reactions in amino acid metabolism.",
+    "detail": "The body can make pyridoxal phosphate from several forms of B₆.",
+    "links": [
+      "07/pyridoxine",
+      "07/limits",
+      "02/nitrogen"
+    ],
+    "related": [
+      "pyridoxal-phosphate",
+      "folate"
+    ],
+    "nutrient": "VITB6"
+  },
+  {
+    "id": "pyridoxal-phosphate",
+    "term": "Pyridoxal phosphate",
+    "aliases": [
+      "PLP",
+      "Pyridoxal 5′-phosphate"
+    ],
+    "brief": "An active coenzyme form of vitamin B₆.",
+    "detail": "During transamination, PLP temporarily accepts an amino group.",
+    "links": [
+      "07/pyridoxine",
+      "02/nitrogen"
+    ],
+    "related": [
+      "pyridoxine"
+    ]
+  },
+  {
+    "id": "biotin",
+    "term": "Biotin",
+    "aliases": [
+      "Vitamin B7",
+      "B7",
+      "Vitamin H"
+    ],
+    "brief": "Vitamin B₇ helps enzymes transfer a carboxyl group to another molecule.",
+    "detail": "This converts three-carbon pyruvate into four-carbon oxaloacetate.",
+    "links": [
+      "07/biotin",
+      "02/gluconeogenesis"
+    ],
+    "related": [
+      "thiamin",
+      "pantothenate"
+    ],
+    "nutrient": "BIOT"
+  },
+  {
+    "id": "folic-acid",
+    "term": "Folic acid",
+    "aliases": [
+      "synthetic folic acid",
+      "Vitamin B9",
+      "B9",
+      "Pteroylmonoglutamic acid"
+    ],
+    "brief": "A synthetic form of vitamin B₉ used in fortified foods and vitamin supplements.",
+    "detail": "The explorer lists added folic acid separately from natural food folate, per 100 g or per selected portion.",
+    "links": [
+      "07/folate",
+      "07/cobalamin"
+    ],
+    "related": [
+      "folate",
+      "folate-equivalents",
+      "tetrahydrofolate"
+    ],
+    "nutrient": "FOLAC"
+  },
+  {
+    "id": "folate",
+    "term": "Folate",
+    "aliases": [
+      "Vitamin B9",
+      "B9",
+      "Food folate",
+      "Folates"
+    ],
+    "brief": "The family of vitamin B₉ compounds. The body needs folate to make DNA building blocks and divide cells.",
+    "detail": "Spinach and beans provide natural food folate, which has its own entry in the explorer.",
+    "links": [
+      "07/folate",
+      "07/cobalamin"
+    ],
+    "related": [
+      "folic-acid",
+      "folate-equivalents",
+      "tetrahydrofolate"
+    ],
+    "nutrient": "FOLFD"
+  },
+  {
+    "id": "folate-equivalents",
+    "term": "Dietary folate equivalent",
+    "aliases": [
+      "Folate equivalents",
+      "DFE",
+      "Vitamin B9",
+      "B9"
+    ],
+    "brief": "A common measure for food folate and added folic acid that accounts for their different bioavailability.",
+    "detail": "The planner uses this combined value, so adding folic acid again would count it twice.",
+    "links": [
+      "07/folate",
+      "11/absorption"
+    ],
+    "related": [
+      "folate",
+      "folic-acid"
+    ],
+    "nutrient": "FOL"
+  },
+  {
+    "id": "tetrahydrofolate",
+    "term": "Tetrahydrofolate",
+    "aliases": [
+      "THF",
+      "5-methyl-THF"
+    ],
+    "brief": "An active form of folate that can accept one-carbon groups.",
+    "detail": "As 5,10-methylene-THF the carrier supplies a carbon atom for a DNA building block.",
+    "links": [
+      "07/folate",
+      "07/cobalamin"
+    ],
+    "related": [
+      "folate",
+      "folate-trap"
+    ]
+  },
+  {
+    "id": "folate-trap",
+    "term": "Folate trap",
+    "aliases": [
+      "Methylfolate trap",
+      "5-methyl-THF"
+    ],
+    "brief": "When vitamin B₁₂ is deficient, folate can become trapped as 5-methyl-THF.",
+    "detail": "Less tetrahydrofolate is then available for making DNA building blocks.",
+    "links": [
+      "07/cobalamin",
+      "07/folate"
+    ],
+    "related": [
+      "cobalamin",
+      "tetrahydrofolate",
+      "homocysteine"
+    ]
+  },
+  {
+    "id": "cobalamin",
+    "term": "Cobalamin",
+    "aliases": [
+      "Vitamin B12",
+      "B12",
+      "Cobalamins"
+    ],
+    "brief": "Vitamin B₁₂ comprises cobalt-containing compounds involved in methionine metabolism and other processes.",
+    "detail": "A B₁₂-dependent enzyme transfers a methyl group from folate to homocysteine.",
+    "links": [
+      "07/cobalamin",
+      "07/ileum",
+      "07/biomarkers"
+    ],
+    "related": [
+      "intrinsic-factor",
+      "folate-trap",
+      "methylmalonic-acid"
+    ],
+    "nutrient": "VITB12"
+  },
+  {
+    "id": "intrinsic-factor",
+    "term": "Intrinsic factor",
+    "aliases": [
+      "IF"
+    ],
+    "brief": "A protein made in the stomach that binds vitamin B₁₂.",
+    "detail": "Receptors in the last part of the small intestine recognise this complex and enable uptake.",
+    "links": [
+      "07/ileum",
+      "01/vitamins"
+    ],
+    "related": [
+      "cobalamin"
+    ]
+  },
+  {
+    "id": "homocysteine",
+    "term": "Homocysteine",
+    "aliases": [
+      "Hcy"
+    ],
+    "brief": "A sulphur-containing amino acid formed during methionine metabolism.",
+    "detail": "Methionine synthase needs folate and vitamin B₁₂ to convert it back to methionine.",
+    "links": [
+      "07/cobalamin",
+      "07/biomarkers"
+    ],
+    "related": [
+      "cobalamin",
+      "folate-trap"
+    ]
+  },
+  {
+    "id": "methylmalonic-acid",
+    "term": "Methylmalonic acid",
+    "aliases": [
+      "MMA",
+      "Methylmalonate"
+    ],
+    "brief": "A metabolic product whose concentration can rise when vitamin B₁₂ supply is inadequate.",
+    "detail": "Kidney function also affects the result.",
+    "links": [
+      "07/biomarkers",
+      "07/cobalamin"
+    ],
+    "related": [
+      "cobalamin",
+      "homocysteine"
+    ]
+  },
+  {
+    "id": "ascorbate",
+    "term": "Vitamin C",
+    "aliases": [
+      "Ascorbic acid",
+      "Ascorbate"
+    ],
+    "brief": "A water-soluble vitamin that donates electrons and helps form stable collagen.",
+    "detail": "It can increase absorption of non-haem iron eaten at the same meal.",
+    "links": [
+      "07/ascorbate",
+      "07/saturation",
+      "08/release"
+    ],
+    "related": [
+      "collagen",
+      "non-haem-iron",
+      "antioxidant"
+    ],
+    "nutrient": "VITC"
+  },
+  {
+    "id": "collagen",
+    "term": "Collagen",
+    "aliases": [],
+    "brief": "A structural protein that gives skin, tendons and bone tensile strength.",
+    "detail": "Vitamin C helps enzymes add hydroxyl groups that contribute to stability.",
+    "links": [
+      "07/ascorbate",
+      "07/network",
+      "08/apatite"
+    ],
+    "related": [
+      "ascorbate",
+      "hydroxyapatite"
+    ]
+  },
+  {
+    "id": "vitamin-a",
+    "term": "Vitamin A",
+    "aliases": [
+      "Retinoids"
+    ],
+    "brief": "A fat-soluble vitamin involved in vision and cell development.",
+    "detail": "Food supplies both preformed vitamin A and precursors such as beta-carotene.",
+    "links": [
+      "07/retinol",
+      "07/equivalents"
+    ],
+    "related": [
+      "retinol",
+      "retinal",
+      "beta-carotene"
+    ],
+    "nutrient": "VITA"
+  },
+  {
+    "id": "retinol",
+    "term": "Retinol",
+    "aliases": [
+      "Vitamin A alcohol"
+    ],
+    "brief": "The alcohol form of vitamin A, found in foods of animal origin.",
+    "detail": "The body can oxidise retinol to retinal or store it as retinyl esters.",
+    "links": [
+      "07/retinol",
+      "07/equivalents"
+    ],
+    "related": [
+      "retinal",
+      "retinol-equivalents"
+    ],
+    "nutrient": "RETOL"
+  },
+  {
+    "id": "retinal",
+    "term": "Retinal",
+    "aliases": [
+      "Retinaldehyde",
+      "11-cis-retinal"
+    ],
+    "brief": "The aldehyde form of vitamin A and the light-sensitive component of visual pigments.",
+    "detail": "When light hits 11-cis-retinal, it changes shape and triggers a signal.",
+    "links": [
+      "07/retinol"
+    ],
+    "related": [
+      "retinol",
+      "beta-carotene"
+    ]
+  },
+  {
+    "id": "beta-carotene",
+    "term": "β-Carotene",
+    "aliases": [
+      "Beta-carotene",
+      "Provitamin A"
+    ],
+    "brief": "An orange plant pigment that the body can convert into vitamin A.",
+    "detail": "Breaking up a carrot can release beta-carotene from its tissue.",
+    "links": [
+      "07/release",
+      "07/micelles",
+      "07/retinol"
+    ],
+    "related": [
+      "vitamin-a",
+      "provitamin",
+      "retinal"
+    ],
+    "nutrient": "CARTB"
+  },
+  {
+    "id": "retinol-equivalents",
+    "term": "Retinol equivalent",
+    "aliases": [
+      "RE"
+    ],
+    "brief": "A measure combining preformed vitamin A and the activity of its precursors.",
+    "detail": "Under the RE convention, 6 µg of dietary beta-carotene counts as 1 µg of retinol.",
+    "links": [
+      "07/equivalents"
+    ],
+    "related": [
+      "retinol-activity-equivalents",
+      "beta-carotene"
+    ],
+    "nutrient": "VITA"
+  },
+  {
+    "id": "retinol-activity-equivalents",
+    "term": "Retinol activity equivalent",
+    "aliases": [
+      "RAE"
+    ],
+    "brief": "A measure of vitamin A activity that gives plant precursors less weight than the RE convention.",
+    "detail": "Under this convention 12 µg of beta-carotene in food counts as 1 µg RAE.",
+    "links": [
+      "07/equivalents"
+    ],
+    "related": [
+      "retinol-equivalents",
+      "beta-carotene"
+    ],
+    "nutrient": "VITAA"
+  },
+  {
+    "id": "calciferol",
+    "term": "Vitamin D",
+    "aliases": [
+      "Calciferols",
+      "Calciferol"
+    ],
+    "brief": "A group of fat-soluble precursors of a hormone that regulates calcium and phosphate balance.",
+    "detail": "The liver and kidneys convert vitamin D into calcitriol in successive steps.",
+    "links": [
+      "07/calciferol",
+      "08/regulation",
+      "07/evidence"
+    ],
+    "related": [
+      "cholecalciferol",
+      "ergocalciferol",
+      "calcitriol"
+    ],
+    "nutrient": "VITD"
+  },
+  {
+    "id": "cholecalciferol",
+    "term": "Cholecalciferol",
+    "aliases": [
+      "Vitamin D3",
+      "D3"
+    ],
+    "brief": "A form of vitamin D that skin can produce in response to UVB light.",
+    "detail": "Oily fish also supplies vitamin D₃.",
+    "links": [
+      "07/calciferol"
+    ],
+    "related": [
+      "calciferol",
+      "ergocalciferol"
+    ],
+    "nutrient": "CHOCAL"
+  },
+  {
+    "id": "ergocalciferol",
+    "term": "Ergocalciferol",
+    "aliases": [
+      "Vitamin D2",
+      "D2"
+    ],
+    "brief": "Vitamin D₂ forms when ultraviolet light reaches ergosterol.",
+    "detail": "Mushrooms can therefore contain very different amounts depending on light exposure.",
+    "links": [
+      "07/calciferol"
+    ],
+    "related": [
+      "calciferol",
+      "cholecalciferol"
+    ],
+    "nutrient": "ERGCAL"
+  },
+  {
+    "id": "calcidiol",
+    "term": "Calcidiol",
+    "aliases": [
+      "Calcifediol",
+      "25-hydroxyvitamin D",
+      "25(OH)D"
+    ],
+    "brief": "A precursor of the active vitamin D hormone formed in the liver.",
+    "detail": "Blood levels of 25(OH)D are used to assess vitamin D status.",
+    "links": [
+      "07/calciferol",
+      "07/evidence"
+    ],
+    "related": [
+      "calcitriol",
+      "calciferol"
+    ]
+  },
+  {
+    "id": "calcitriol",
+    "term": "Calcitriol",
+    "aliases": [
+      "1,25-dihydroxyvitamin D₃",
+      "1,25(OH)₂D₃"
+    ],
+    "brief": "The hormonally active form of vitamin D₃, made mainly in the kidneys.",
+    "detail": "Calcitriol increases intestinal absorption of calcium and phosphate.",
+    "links": [
+      "07/calciferol",
+      "08/regulation"
+    ],
+    "related": [
+      "calcidiol",
+      "calcium",
+      "parathyroid-hormone"
+    ]
+  },
+  {
+    "id": "tocopherol",
+    "term": "Vitamin E",
+    "aliases": [
+      "Alpha-tocopherol",
+      "α-Tocopherol",
+      "Tocopherols",
+      "Tocotrienols"
+    ],
+    "brief": "A family of fat-soluble compounds including tocopherols and tocotrienols.",
+    "detail": "Alpha-tocopherol can interrupt a chain of oxidation reactions in a cell membrane.",
+    "links": [
+      "07/tocopherol",
+      "07/polarity"
+    ],
+    "related": [
+      "antioxidant",
+      "fat-soluble-vitamins"
+    ],
+    "nutrient": "VITE"
+  },
+  {
+    "id": "antioxidant",
+    "term": "Antioxidant",
+    "aliases": [
+      "Antioxidants"
+    ],
+    "brief": "A substance that slows or prevents oxidation of another substance.",
+    "detail": "In membranes vitamin E intercepts radicals that could otherwise attack more fatty acids.",
+    "links": [
+      "07/tocopherol",
+      "08/manganese"
+    ],
+    "related": [
+      "tocopherol",
+      "ascorbate",
+      "manganese"
+    ]
+  },
+  {
+    "id": "vitamin-k",
+    "term": "Vitamin K",
+    "aliases": [],
+    "brief": "A family of fat-soluble vitamins that help activate specific proteins.",
+    "detail": "A vitamin K-dependent reaction enables several clotting proteins to bind calcium.",
+    "links": [
+      "07/quinone",
+      "07/network",
+      "07/reserves"
+    ],
+    "related": [
+      "phylloquinone",
+      "menaquinones",
+      "calcium"
+    ],
+    "nutrient": "VITK"
+  },
+  {
+    "id": "phylloquinone",
+    "term": "Phylloquinone",
+    "aliases": [
+      "Vitamin K1",
+      "K1"
+    ],
+    "brief": "A plant form of vitamin K found particularly in green leafy vegetables.",
+    "detail": "The planner uses K₁ content for its vitamin K comparison.",
+    "links": [
+      "07/quinone",
+      "07/reserves"
+    ],
+    "related": [
+      "vitamin-k",
+      "menaquinones"
+    ],
+    "nutrient": "VITK1"
+  },
+  {
+    "id": "menaquinones",
+    "term": "Menaquinones",
+    "aliases": [
+      "Vitamin K2",
+      "K2"
+    ],
+    "brief": "A group of vitamin K forms with side chains of different lengths.",
+    "detail": "Bacteria can produce menaquinones during the fermentation of some foods.",
+    "links": [
+      "07/quinone",
+      "07/reserves"
+    ],
+    "related": [
+      "vitamin-k",
+      "phylloquinone"
+    ],
+    "nutrient": "VITK2"
+  },
+  {
+    "id": "mineral",
+    "term": "Mineral",
+    "aliases": [
+      "Mineral nutrient"
+    ],
+    "brief": "An inorganic nutrient used in structures or needed for processes such as enzyme activity.",
+    "detail": "The iron content of a food includes iron from several compounds.",
+    "links": [
+      "08/mineral",
+      "08/elements"
+    ],
+    "related": [
+      "trace-element",
+      "major-mineral"
+    ]
+  },
+  {
+    "id": "major-mineral",
+    "term": "Major mineral",
+    "aliases": [
+      "Macromineral"
+    ],
+    "brief": "A mineral present in relatively large amounts in the body.",
+    "detail": "Calcium and phosphorus account for much of the mineral in bone.",
+    "links": [
+      "08/elements",
+      "08/apatite"
+    ],
+    "related": [
+      "trace-element",
+      "calcium",
+      "phosphorus"
+    ]
+  },
+  {
+    "id": "trace-element",
+    "term": "Trace element",
+    "aliases": [
+      "Trace mineral"
+    ],
+    "brief": "An element present in very small amounts in the body.",
+    "detail": "Some trace elements such as iodine are essential for humans.",
+    "links": [
+      "08/elements",
+      "08/boundaries"
+    ],
+    "related": [
+      "major-mineral",
+      "iodine",
+      "zinc"
+    ]
+  },
+  {
+    "id": "iron",
+    "term": "Iron",
+    "aliases": [
+      "Fe",
+      "Fe²⁺",
+      "Fe³⁺"
+    ],
+    "brief": "A trace element involved in oxygen transport and many enzymes.",
+    "detail": "Ferrous iron binds oxygen in haemoglobin, while transferrin carries ferric iron.",
+    "links": [
+      "08/haem",
+      "08/transferrin",
+      "08/recycling"
+    ],
+    "related": [
+      "haem",
+      "non-haem-iron",
+      "ferritin"
+    ],
+    "nutrient": "FE"
+  },
+  {
+    "id": "haem",
+    "term": "Haem",
+    "aliases": [
+      "Heme",
+      "Haem iron",
+      "Heme iron"
+    ],
+    "brief": "A ring-shaped molecular group with an iron ion at its centre.",
+    "detail": "Each of the four subunits of haemoglobin carries one haem group.",
+    "links": [
+      "08/haem",
+      "08/affinity"
+    ],
+    "related": [
+      "iron",
+      "haemoglobin",
+      "non-haem-iron"
+    ]
+  },
+  {
+    "id": "non-haem-iron",
+    "term": "Non-haem iron",
+    "aliases": [
+      "Non-heme iron"
+    ],
+    "brief": "Dietary iron in forms other than haem.",
+    "detail": "Vitamin C can improve absorption of iron from lentils, while phytate can reduce it.",
+    "links": [
+      "08/release",
+      "08/enterocyte",
+      "07/ascorbate"
+    ],
+    "related": [
+      "haem",
+      "ascorbate",
+      "phytate"
+    ]
+  },
+  {
+    "id": "haemoglobin",
+    "term": "Haemoglobin",
+    "aliases": [
+      "Hemoglobin",
+      "Hb"
+    ],
+    "brief": "The iron-containing protein in red blood cells that transports oxygen.",
+    "detail": "It binds oxygen in the lungs and releases some of it in the tissues.",
+    "links": [
+      "08/haem",
+      "08/affinity",
+      "08/ferritin"
+    ],
+    "related": [
+      "haem",
+      "erythrocyte",
+      "iron"
+    ]
+  },
+  {
+    "id": "erythrocyte",
+    "term": "Erythrocyte",
+    "aliases": [
+      "Red blood cell",
+      "RBC"
+    ],
+    "brief": "A blood cell that transports oxygen using haemoglobin.",
+    "detail": "Macrophages break down ageing red blood cells and recover their iron.",
+    "links": [
+      "08/recycling",
+      "08/haem"
+    ],
+    "related": [
+      "haemoglobin",
+      "iron"
+    ]
+  },
+  {
+    "id": "ferritin",
+    "term": "Ferritin",
+    "aliases": [
+      "Serum ferritin"
+    ],
+    "brief": "A protein that stores iron inside cells.",
+    "detail": "Blood ferritin gives clues to iron stores but can also rise during inflammation.",
+    "links": [
+      "08/ferritin",
+      "08/enterocyte"
+    ],
+    "related": [
+      "iron",
+      "transferrin",
+      "hepcidin"
+    ]
+  },
+  {
+    "id": "transferrin",
+    "term": "Transferrin",
+    "aliases": [
+      "Transferrin saturation"
+    ],
+    "brief": "A transport protein for ferric iron in blood plasma.",
+    "detail": "One molecule can deliver up to two iron ions to cells with matching receptors.",
+    "links": [
+      "08/transferrin",
+      "08/copper"
+    ],
+    "related": [
+      "iron",
+      "ferritin",
+      "ferroportin"
+    ]
+  },
+  {
+    "id": "ferroportin",
+    "term": "Ferroportin",
+    "aliases": [
+      "FPN"
+    ],
+    "brief": "A membrane protein that exports iron from cells.",
+    "detail": "Intestinal cells and macrophages use it to release iron into the blood.",
+    "links": [
+      "08/enterocyte",
+      "08/hepcidin",
+      "08/recycling"
+    ],
+    "related": [
+      "hepcidin",
+      "transferrin"
+    ]
+  },
+  {
+    "id": "hepcidin",
+    "term": "Hepcidin",
+    "aliases": [],
+    "brief": "A liver hormone that reduces iron release into the blood.",
+    "detail": "It binds to ferroportin and can trigger its breakdown.",
+    "links": [
+      "08/hepcidin",
+      "08/ferritin"
+    ],
+    "related": [
+      "ferroportin",
+      "ferritin"
+    ]
+  },
+  {
+    "id": "calcium",
+    "term": "Calcium",
+    "aliases": [
+      "Ca",
+      "Ca²⁺"
+    ],
+    "brief": "A major mineral that strengthens bones and carries signals as an ion inside cells.",
+    "detail": "A brief rise in free calcium in a muscle fibre triggers contraction.",
+    "links": [
+      "08/calcium",
+      "08/signal",
+      "08/availability"
+    ],
+    "related": [
+      "parathyroid-hormone",
+      "calcitriol",
+      "hydroxyapatite"
+    ],
+    "nutrient": "CA"
+  },
+  {
+    "id": "phosphorus",
+    "term": "Phosphorus",
+    "aliases": [
+      "P"
+    ],
+    "brief": "A major mineral found in bones, cell membranes and DNA.",
+    "detail": "Food tables report the mass of phosphorus in its various compounds.",
+    "links": [
+      "08/phosphate",
+      "08/apatite"
+    ],
+    "related": [
+      "phosphate",
+      "phytate"
+    ],
+    "nutrient": "P"
+  },
+  {
+    "id": "phosphate",
+    "term": "Phosphate",
+    "aliases": [
+      "PO₄³⁻"
+    ],
+    "brief": "A term for anions of phosphoric acid and corresponding groups in molecules.",
+    "detail": "A phosphate ion contains oxygen as well as phosphorus, so its mass exceeds that of its phosphorus alone.",
+    "links": [
+      "08/phosphate",
+      "08/apatite"
+    ],
+    "related": [
+      "phosphorus",
+      "hydroxyapatite"
+    ]
+  },
+  {
+    "id": "hydroxyapatite",
+    "term": "Hydroxyapatite",
+    "aliases": [
+      "Bone mineral"
+    ],
+    "brief": "A crystalline calcium phosphate used as a model for the mineral in bones and teeth.",
+    "detail": "Tiny mineral crystals stiffen the collagen framework of bone.",
+    "links": [
+      "08/apatite",
+      "08/fluoride",
+      "07/network"
+    ],
+    "related": [
+      "calcium",
+      "phosphate",
+      "collagen"
+    ]
+  },
+  {
+    "id": "osteoblast",
+    "term": "Osteoblast",
+    "aliases": [],
+    "brief": "A cell that builds new bone matrix.",
+    "detail": "It makes collagen and helps deposit mineral.",
+    "links": [
+      "08/remodelling",
+      "08/apatite"
+    ],
+    "related": [
+      "osteoclast",
+      "collagen"
+    ]
+  },
+  {
+    "id": "osteoclast",
+    "term": "Osteoclast",
+    "aliases": [],
+    "brief": "A cell with multiple nuclei that breaks down bone tissue.",
+    "detail": "It acidifies a small sealed area on the bone surface to dissolve mineral.",
+    "links": [
+      "08/remodelling",
+      "08/regulation"
+    ],
+    "related": [
+      "osteoblast",
+      "parathyroid-hormone"
+    ]
+  },
+  {
+    "id": "parathyroid-hormone",
+    "term": "Parathyroid hormone",
+    "aliases": [
+      "PTH"
+    ],
+    "brief": "A hormone from the parathyroid glands that raises blood calcium levels.",
+    "detail": "It promotes calcium reabsorption and calcitriol production in the kidneys.",
+    "links": [
+      "08/regulation",
+      "07/calciferol"
+    ],
+    "related": [
+      "calcium",
+      "calcitriol"
+    ]
+  },
+  {
+    "id": "magnesium",
+    "term": "Magnesium",
+    "aliases": [
+      "Mg",
+      "Mg²⁺"
+    ],
+    "brief": "A major mineral required by many enzymes.",
+    "detail": "Many enzymes use ATP bound to a magnesium ion.",
+    "links": [
+      "08/magnesium",
+      "08/muscle",
+      "02/atp"
+    ],
+    "related": [
+      "calcium",
+      "major-mineral"
+    ],
+    "nutrient": "MG"
+  },
+  {
+    "id": "zinc",
+    "term": "Zinc",
+    "aliases": [
+      "Zn",
+      "Zn²⁺"
+    ],
+    "brief": "A trace element that stabilises proteins and supports enzyme reactions.",
+    "detail": "Zinc in carbonic anhydrase helps convert carbon dioxide and water to bicarbonate and a proton.",
+    "links": [
+      "08/zinc",
+      "08/reference",
+      "11/zinc"
+    ],
+    "related": [
+      "phytate",
+      "trace-element"
+    ],
+    "nutrient": "ZN"
+  },
+  {
+    "id": "phytate",
+    "term": "Phytate",
+    "aliases": [
+      "Phytic acid",
+      "Inositol hexakisphosphate",
+      "IP6"
+    ],
+    "brief": "A phosphorus store in plant seeds that can bind minerals in the gut.",
+    "detail": "Higher phytate intake can reduce the amount absorbed from a given amount of zinc.",
+    "links": [
+      "08/release",
+      "08/reference",
+      "11/zinc"
+    ],
+    "related": [
+      "zinc",
+      "non-haem-iron",
+      "phosphorus"
+    ]
+  },
+  {
+    "id": "oxalate",
+    "term": "Oxalate",
+    "aliases": [
+      "Oxalic acid"
+    ],
+    "brief": "An anion of oxalic acid that forms a poorly soluble salt with calcium.",
+    "detail": "The high oxalate content of spinach can limit absorption of its calcium.",
+    "links": [
+      "08/availability"
+    ],
+    "related": [
+      "calcium"
+    ]
+  },
+  {
+    "id": "copper",
+    "term": "Copper",
+    "aliases": [
+      "Cu"
+    ],
+    "brief": "A trace element in enzymes that transfer electrons.",
+    "detail": "Copper-containing enzymes oxidise iron so that it can bind to transferrin.",
+    "links": [
+      "08/copper",
+      "08/enterocyte"
+    ],
+    "related": [
+      "transferrin",
+      "iron"
+    ],
+    "nutrient": "CU"
+  },
+  {
+    "id": "iodine",
+    "term": "Iodine",
+    "aliases": [
+      "I",
+      "Iodide",
+      "I⁻"
+    ],
+    "brief": "A trace element needed to make thyroid hormones.",
+    "detail": "The thyroid takes up iodine as iodide, the form listed in the explorer.",
+    "links": [
+      "08/iodine",
+      "08/population",
+      "08/selenium"
+    ],
+    "related": [
+      "thyroid-hormones",
+      "selenium"
+    ],
+    "nutrient": "ID"
+  },
+  {
+    "id": "thyroid-hormones",
+    "term": "Thyroid hormones",
+    "aliases": [
+      "Thyroxine",
+      "T4",
+      "Triiodothyronine",
+      "T3"
+    ],
+    "brief": "Iodine-containing signals that influence energy expenditure among other processes.",
+    "detail": "Removing a particular iodine atom from T₄ produces the more active T₃.",
+    "links": [
+      "08/iodine",
+      "08/selenium"
+    ],
+    "related": [
+      "iodine",
+      "selenium"
+    ]
+  },
+  {
+    "id": "selenium",
+    "term": "Selenium",
+    "aliases": [
+      "Se"
+    ],
+    "brief": "A trace element present in certain enzymes as part of the amino acid selenocysteine.",
+    "detail": "Some of these enzymes remove iodine atoms from thyroid hormones.",
+    "links": [
+      "08/selenium",
+      "08/iodine"
+    ],
+    "related": [
+      "iodine",
+      "thyroid-hormones"
+    ]
+  },
+  {
+    "id": "manganese",
+    "term": "Manganese",
+    "aliases": [
+      "Mn"
+    ],
+    "brief": "A trace element that helps several enzymes work.",
+    "detail": "In mitochondria a manganese-containing superoxide dismutase converts superoxide radicals into oxygen and hydrogen peroxide.",
+    "links": [
+      "08/manganese"
+    ],
+    "related": [
+      "antioxidant",
+      "trace-element"
+    ],
+    "nutrient": "MN"
+  },
+  {
+    "id": "molybdenum",
+    "term": "Molybdenum",
+    "aliases": [
+      "Mo"
+    ],
+    "brief": "A trace element in the cofactor of several enzymes.",
+    "detail": "Sulphite oxidase uses this cofactor to oxidise sulphite to sulphate.",
+    "links": [
+      "08/molybdenum"
+    ],
+    "related": [
+      "sulphur",
+      "trace-element"
+    ],
+    "nutrient": "MO"
+  },
+  {
+    "id": "sulphur",
+    "term": "Sulphur",
+    "aliases": [
+      "Sulfur",
+      "S"
+    ],
+    "brief": "An element in the amino acids methionine and cysteine.",
+    "detail": "Breakdown of sulphur-containing amino acids can produce sulphite and ultimately sulphate.",
+    "links": [
+      "08/molybdenum",
+      "06/side-chains"
+    ],
+    "related": [
+      "molybdenum",
+      "homocysteine"
+    ],
+    "nutrient": "S"
+  },
+  {
+    "id": "fluoride",
+    "term": "Fluoride",
+    "aliases": [
+      "F⁻"
+    ],
+    "brief": "The negatively charged ion of fluorine.",
+    "detail": "At the tooth surface it helps restore mineral lost during an acid attack.",
+    "links": [
+      "08/fluoride",
+      "08/apatite"
+    ],
+    "related": [
+      "hydroxyapatite",
+      "calcium"
+    ],
+    "nutrient": "FD"
+  },
+  {
+    "id": "chromium",
+    "term": "Chromium",
+    "aliases": [
+      "Cr",
+      "Chromium(III)"
+    ],
+    "brief": "A trace element whose essentiality in humans remains disputed.",
+    "detail": "Detecting chromium in food alone does not establish a dietary requirement.",
+    "links": [
+      "08/boundaries",
+      "08/elements"
+    ],
+    "related": [
+      "trace-element",
+      "cobalt"
+    ],
+    "nutrient": "CR"
+  },
+  {
+    "id": "cobalt",
+    "term": "Cobalt",
+    "aliases": [
+      "Co"
+    ],
+    "brief": "The metal at the centre of vitamin B₁₂.",
+    "detail": "Humans need cobalamin and cannot make it from inorganic cobalt.",
+    "links": [
+      "08/boundaries",
+      "07/cobalamin"
+    ],
+    "related": [
+      "cobalamin",
+      "chromium"
+    ]
+  },
+  {
+    "id": "water",
+    "term": "Water",
+    "aliases": [
+      "H₂O"
+    ],
+    "brief": "A polar molecule that acts as a solvent and transport medium in the body.",
+    "detail": "Drinks and solid foods both contribute to water intake.",
+    "links": [
+      "10/water",
+      "10/polarity",
+      "10/reference"
+    ],
+    "related": [
+      "body-water",
+      "water-balance"
+    ],
+    "nutrient": "WATER"
+  },
+  {
+    "id": "electrolyte",
+    "term": "Electrolyte",
+    "aliases": [
+      "Electrolytes"
+    ],
+    "brief": "A substance that produces mobile ions in water, allowing the solution to conduct electricity.",
+    "detail": "In physiology the ions themselves are also called electrolytes, for example sodium and potassium.",
+    "links": [
+      "10/ions",
+      "08/electrolytes"
+    ],
+    "related": [
+      "ion",
+      "sodium",
+      "potassium"
+    ]
+  },
+  {
+    "id": "ion",
+    "term": "Ion",
+    "aliases": [
+      "Cation",
+      "Anion"
+    ],
+    "brief": "An electrically charged atom or molecule.",
+    "detail": "Positive ions such as Na⁺ are cations and negative ions such as Cl⁻ are anions.",
+    "links": [
+      "08/charge",
+      "10/ions"
+    ],
+    "related": [
+      "electrolyte",
+      "sodium",
+      "chloride"
+    ]
+  },
+  {
+    "id": "sodium",
+    "term": "Sodium",
+    "aliases": [
+      "Na",
+      "Na⁺",
+      "Sodium ion"
+    ],
+    "brief": "The main positively charged ion outside body cells.",
+    "detail": "Blood sodium concentration also depends on the amount of water present.",
+    "links": [
+      "10/concentration",
+      "08/electrolytes",
+      "10/label"
+    ],
+    "related": [
+      "salt",
+      "potassium",
+      "sodium-potassium-pump"
+    ],
+    "nutrient": "NA"
+  },
+  {
+    "id": "potassium",
+    "term": "Potassium",
+    "aliases": [
+      "K",
+      "K⁺",
+      "Potassium ion"
+    ],
+    "brief": "The main positively charged ion inside body cells.",
+    "detail": "The concentration difference across the cell membrane contributes to its voltage.",
+    "links": [
+      "10/membrane",
+      "10/potential",
+      "10/aldosterone"
+    ],
+    "related": [
+      "sodium",
+      "sodium-potassium-pump",
+      "membrane-potential"
+    ],
+    "nutrient": "K"
+  },
+  {
+    "id": "chloride",
+    "term": "Chloride",
+    "aliases": [
+      "Cl⁻",
+      "Chloride ion"
+    ],
+    "brief": "A negatively charged ion abundant in the fluid outside cells.",
+    "detail": "Dissolved table salt supplies equal numbers of chloride and sodium ions.",
+    "links": [
+      "10/ions",
+      "08/salts",
+      "08/electrolytes"
+    ],
+    "related": [
+      "sodium",
+      "salt"
+    ],
+    "nutrient": "CLD"
+  },
+  {
+    "id": "salt",
+    "term": "Table salt",
+    "aliases": [
+      "Salt",
+      "Sodium chloride",
+      "NaCl"
+    ],
+    "brief": "A salt made of sodium and chloride ions in equal numbers.",
+    "detail": "On EU labels, salt content equals total sodium mass multiplied by 2.5.",
+    "links": [
+      "08/label",
+      "10/label",
+      "10/amount"
+    ],
+    "related": [
+      "sodium",
+      "chloride"
+    ],
+    "nutrient": "NACL"
+  },
+  {
+    "id": "sodium-potassium-pump",
+    "term": "Sodium–potassium pump",
+    "aliases": [
+      "Na⁺/K⁺-ATPase",
+      "Sodium-potassium ATPase"
+    ],
+    "brief": "A membrane protein that maintains sodium and potassium gradients.",
+    "detail": "For each ATP split it moves three sodium ions out of the cell and two potassium ions in.",
+    "links": [
+      "08/electrolytes",
+      "10/membrane",
+      "01/sodium"
+    ],
+    "related": [
+      "sodium",
+      "potassium",
+      "membrane-potential"
+    ]
+  },
+  {
+    "id": "membrane-potential",
+    "term": "Membrane potential",
+    "aliases": [],
+    "brief": "The voltage across the cell membrane, measured inside relative to outside.",
+    "detail": "A very small separation of charge at the membrane can generate this voltage.",
+    "links": [
+      "10/membrane",
+      "10/potential"
+    ],
+    "related": [
+      "equilibrium-potential",
+      "potassium"
+    ]
+  },
+  {
+    "id": "equilibrium-potential",
+    "term": "Equilibrium potential",
+    "aliases": [
+      "Nernst potential",
+      "Nernst equation"
+    ],
+    "brief": "The voltage at which a given ion has no net flow through open channels.",
+    "detail": "For that ion, the electrical force balances the concentration gradient.",
+    "links": [
+      "10/potential",
+      "10/membrane"
+    ],
+    "related": [
+      "membrane-potential",
+      "potassium"
+    ]
+  },
+  {
+    "id": "osmosis",
+    "term": "Osmosis",
+    "aliases": [
+      "Osmotic pressure"
+    ],
+    "brief": "Net water movement across a selectively permeable membrane due to a difference in water activity.",
+    "detail": "At equal pressure water moves towards the side with more osmotically effective particles per unit volume.",
+    "links": [
+      "10/osmosis",
+      "10/tonicity",
+      "01/water"
+    ],
+    "related": [
+      "tonicity",
+      "osmolarity",
+      "aquaporin"
+    ]
+  },
+  {
+    "id": "osmolarity",
+    "term": "Osmolarity",
+    "aliases": [
+      "mOsm/L"
+    ],
+    "brief": "The amount of osmotically active particles per litre of solution.",
+    "detail": "In an ideal model one millimole of salt yields two milliosmoles because it dissociates into two ions.",
+    "links": [
+      "10/particles",
+      "10/tonicity"
+    ],
+    "related": [
+      "osmolality",
+      "tonicity"
+    ]
+  },
+  {
+    "id": "osmolality",
+    "term": "Osmolality",
+    "aliases": [
+      "mOsm/kg"
+    ],
+    "brief": "The amount of osmotically active particles per kilogram of solvent.",
+    "detail": "For plasma and urine the denominator is one kilogram of water.",
+    "links": [
+      "10/particles",
+      "10/samples"
+    ],
+    "related": [
+      "osmolarity",
+      "vasopressin"
+    ]
+  },
+  {
+    "id": "tonicity",
+    "term": "Tonicity",
+    "aliases": [
+      "Isotonicity",
+      "Isotonic",
+      "Hypotonic",
+      "Hypertonic"
+    ],
+    "brief": "The effect of a solution on cell volume after water has moved across the membrane.",
+    "detail": "Cells swell in a hypotonic solution and shrink in a hypertonic one.",
+    "links": [
+      "10/tonicity",
+      "10/osmosis"
+    ],
+    "related": [
+      "osmolarity",
+      "osmosis"
+    ]
+  },
+  {
+    "id": "aquaporin",
+    "term": "Aquaporin",
+    "aliases": [
+      "Water channel",
+      "AQP2"
+    ],
+    "brief": "A protein channel that lets water cross a cell membrane.",
+    "detail": "In the collecting duct, vasopressin promotes insertion of aquaporin-2 into the membrane facing the urine.",
+    "links": [
+      "10/osmosis",
+      "10/collecting"
+    ],
+    "related": [
+      "vasopressin",
+      "collecting-duct"
+    ]
+  },
+  {
+    "id": "body-water",
+    "term": "Body water",
+    "aliases": [
+      "Total body water",
+      "TBW"
+    ],
+    "brief": "All water inside and outside body cells.",
+    "detail": "Dilution of a known dose of labelled water can help estimate its volume.",
+    "links": [
+      "10/compartments",
+      "10/tracer",
+      "10/distribution"
+    ],
+    "related": [
+      "intracellular-fluid",
+      "extracellular-fluid",
+      "water-balance"
+    ]
+  },
+  {
+    "id": "intracellular-fluid",
+    "term": "Intracellular fluid",
+    "aliases": [
+      "ICF"
+    ],
+    "brief": "The fluid inside body cells.",
+    "detail": "It contains more potassium and less sodium than the fluid outside cells.",
+    "links": [
+      "10/compartments",
+      "10/distribution"
+    ],
+    "related": [
+      "extracellular-fluid",
+      "potassium"
+    ]
+  },
+  {
+    "id": "extracellular-fluid",
+    "term": "Extracellular fluid",
+    "aliases": [
+      "ECF"
+    ],
+    "brief": "The fluid outside body cells.",
+    "detail": "It includes blood plasma and the fluid between tissue cells.",
+    "links": [
+      "10/compartments",
+      "10/capillary"
+    ],
+    "related": [
+      "intracellular-fluid",
+      "plasma",
+      "lymph"
+    ]
+  },
+  {
+    "id": "plasma",
+    "term": "Blood plasma",
+    "aliases": [
+      "Plasma"
+    ],
+    "brief": "The liquid part of blood in which blood cells and platelets are suspended.",
+    "detail": "Plasma water is extracellular, while water inside red blood cells is intracellular.",
+    "links": [
+      "10/compartments",
+      "10/capillary"
+    ],
+    "related": [
+      "extracellular-fluid",
+      "erythrocyte"
+    ]
+  },
+  {
+    "id": "lymph",
+    "term": "Lymph",
+    "aliases": [
+      "Lymphatic fluid"
+    ],
+    "brief": "Tissue fluid that has entered lymphatic vessels.",
+    "detail": "Lymph returns fluid and proteins to the blood and carries fat from the intestine.",
+    "links": [
+      "10/capillary",
+      "01/lymph",
+      "07/micelles"
+    ],
+    "related": [
+      "extracellular-fluid",
+      "plasma"
+    ]
+  },
+  {
+    "id": "nephron",
+    "term": "Nephron",
+    "aliases": [
+      "Renal corpuscle",
+      "Renal tubule"
+    ],
+    "brief": "A functional unit of the kidney comprising a renal corpuscle and a tubule.",
+    "detail": "Filtration produces a fluid whose composition changes as substances cross the tubule wall.",
+    "links": [
+      "10/nephron",
+      "10/filtration"
+    ],
+    "related": [
+      "glomerulus",
+      "reabsorption",
+      "henle-loop"
+    ]
+  },
+  {
+    "id": "glomerulus",
+    "term": "Glomerulus",
+    "aliases": [],
+    "brief": "A tuft of tiny blood vessels in the renal corpuscle.",
+    "detail": "Water and small solutes pass through its filter more readily than large proteins.",
+    "links": [
+      "10/nephron",
+      "10/filtration"
+    ],
+    "related": [
+      "glomerular-filtration-rate",
+      "nephron"
+    ]
+  },
+  {
+    "id": "glomerular-filtration-rate",
+    "term": "Glomerular filtration rate",
+    "aliases": [
+      "GFR"
+    ],
+    "brief": "The volume of filtrate formed by both kidneys per unit time.",
+    "detail": "Most filtered water subsequently returns to the blood.",
+    "links": [
+      "10/filtration",
+      "10/load"
+    ],
+    "related": [
+      "glomerulus",
+      "reabsorption"
+    ]
+  },
+  {
+    "id": "reabsorption",
+    "term": "Reabsorption",
+    "aliases": [
+      "Renal reabsorption"
+    ],
+    "brief": "Movement of water or solutes from the renal tubule back into the body.",
+    "detail": "In the proximal tubule water follows the uptake of sodium and other solutes.",
+    "links": [
+      "10/proximal",
+      "10/balance"
+    ],
+    "related": [
+      "nephron",
+      "renal-secretion"
+    ]
+  },
+  {
+    "id": "renal-secretion",
+    "term": "Tubular secretion",
+    "aliases": [
+      "Renal secretion"
+    ],
+    "brief": "Transfer of a substance from blood or kidney tissue into tubular fluid.",
+    "detail": "Additional potassium can enter the urine by this route.",
+    "links": [
+      "10/balance",
+      "10/aldosterone"
+    ],
+    "related": [
+      "reabsorption",
+      "potassium"
+    ]
+  },
+  {
+    "id": "henle-loop",
+    "term": "Loop of Henle",
+    "aliases": [
+      "Countercurrent multiplication"
+    ],
+    "brief": "A U-shaped part of the nephron between the proximal and distal tubules.",
+    "detail": "The thick ascending limb moves salt out but lets very little water follow.",
+    "links": [
+      "10/loop",
+      "10/collecting"
+    ],
+    "related": [
+      "nephron",
+      "collecting-duct"
+    ]
+  },
+  {
+    "id": "collecting-duct",
+    "term": "Collecting duct",
+    "aliases": [],
+    "brief": "A kidney duct that receives fluid from multiple nephrons.",
+    "detail": "The amount of water recovered here depends in part on vasopressin.",
+    "links": [
+      "10/collecting",
+      "10/loop"
+    ],
+    "related": [
+      "vasopressin",
+      "aquaporin"
+    ]
+  },
+  {
+    "id": "vasopressin",
+    "term": "Vasopressin",
+    "aliases": [
+      "ADH",
+      "Antidiuretic hormone",
+      "AVP"
+    ],
+    "brief": "A hormone that helps the kidneys conserve water.",
+    "detail": "Rising plasma osmolality usually increases vasopressin release and concentrates the urine.",
+    "links": [
+      "10/collecting",
+      "10/thirst",
+      "10/volume"
+    ],
+    "related": [
+      "aquaporin",
+      "osmolality"
+    ]
+  },
+  {
+    "id": "free-water-clearance",
+    "term": "Free water clearance",
+    "aliases": [],
+    "brief": "A measure of water excretion or conservation relative to urine with the same osmolality as plasma.",
+    "detail": "A negative value indicates urine that is more concentrated than plasma.",
+    "links": [
+      "10/clearance",
+      "10/samples"
+    ],
+    "related": [
+      "osmolality",
+      "vasopressin"
+    ]
+  },
+  {
+    "id": "renin",
+    "term": "Renin",
+    "aliases": [
+      "Renin–angiotensin–aldosterone system",
+      "RAAS"
+    ],
+    "brief": "A kidney enzyme that releases angiotensin I from angiotensinogen.",
+    "detail": "A fall in pressure in the incoming renal arteriole can stimulate its release.",
+    "links": [
+      "10/renin",
+      "10/volume"
+    ],
+    "related": [
+      "angiotensin",
+      "aldosterone"
+    ]
+  },
+  {
+    "id": "angiotensin",
+    "term": "Angiotensin II",
+    "aliases": [
+      "Angiotensin 2",
+      "Ang II"
+    ],
+    "brief": "A hormone that constricts blood vessels and promotes aldosterone release.",
+    "detail": "The enzyme ACE produces it from angiotensin I.",
+    "links": [
+      "10/renin",
+      "10/aldosterone"
+    ],
+    "related": [
+      "renin",
+      "aldosterone"
+    ]
+  },
+  {
+    "id": "aldosterone",
+    "term": "Aldosterone",
+    "aliases": [],
+    "brief": "A hormone from the adrenal cortex that increases renal sodium reabsorption.",
+    "detail": "It can also increase secretion of potassium into urine.",
+    "links": [
+      "10/aldosterone",
+      "10/feedback"
+    ],
+    "related": [
+      "angiotensin",
+      "sodium",
+      "potassium"
+    ]
+  },
+  {
+    "id": "sweat",
+    "term": "Sweat",
+    "aliases": [
+      "Perspiration"
+    ],
+    "brief": "A fluid containing water and salts released onto the skin by sweat glands.",
+    "detail": "Evaporation of sweat draws heat away from the skin.",
+    "links": [
+      "10/sweat",
+      "10/cooling",
+      "10/scale"
+    ],
+    "related": [
+      "water-balance",
+      "sodium"
+    ]
+  },
+  {
+    "id": "water-balance",
+    "term": "Water balance",
+    "aliases": [
+      "Fluid balance"
+    ],
+    "brief": "Water gained, including metabolic water, minus water lost over the same period.",
+    "detail": "Breathing and loss through the skin both contribute to water output.",
+    "links": [
+      "10/day",
+      "10/losses",
+      "10/scale"
+    ],
+    "related": [
+      "water",
+      "body-water",
+      "sweat"
+    ]
+  }
+]

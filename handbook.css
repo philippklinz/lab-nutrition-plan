@@ -1,0 +1,207 @@
+/* Lab 14 · a searchable index beside a single open entry. */
+.handbook {
+  padding-block: clamp(1.4rem, 3vw, 2.75rem) 4rem;
+  overflow-wrap: anywhere;
+}
+.handbook .lab-intro { margin-bottom: 1.5rem; }
+.handbook .lab-intro h1 { font-size: clamp(1.9rem, 3.6vw, 3.25rem); }
+.handbook .mo-btn { white-space: normal; }
+.handbook :is(.mo-input, .mo-select) { min-width: 0; font-size: 1rem; }
+.handbook a { color: var(--mo-accent-active); }
+.finder { margin-bottom: 1.5rem; }
+.book-search, .book-filters, .index-head, .entry-head, .calculation, .print-index {
+  display: flex;
+  gap: .75rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.book-search label { flex: 1; position: relative; min-width: 0; }
+.book-search svg { position: absolute; top: 50%; left: 1rem; transform: translateY(-50%); color: var(--mo-muted); }
+.book-search input { padding-inline-start: 3rem; }
+.book-search :is(input, button) { min-height: 3.25rem; }
+.book-filters {
+  margin-top: 1rem;
+  border-bottom: 1px solid var(--mo-border-strong);
+  justify-content: start;
+  flex-wrap: wrap;
+  gap: 0;
+}
+.book-filters button {
+  min-height: var(--mo-control-height);
+  padding: .65rem 1rem;
+  font-size: .9375rem;
+  font-weight: 700;
+  border: 0;
+  background: transparent;
+}
+.book-filters span, .index-head strong {
+  margin-inline-start: .45rem;
+  font: 400 .8125rem var(--mo-mono);
+  color: var(--mo-muted);
+}
+.book-filters [aria-pressed="true"], #results [aria-current] {
+  background: var(--mo-accent-light);
+  color: var(--mo-accent-active);
+  box-shadow: inset 0 -3px var(--mo-accent);
+}
+.book-filters button:hover, #results a:hover, .lesson-links a:hover { background: var(--mo-surface-3); }
+.interactive .book-layout { display: grid; grid-template-columns: minmax(17rem, .78fr) minmax(0, 1.75fr); gap: 1.5rem; }
+.book-index {
+  position: sticky;
+  top: calc(var(--masthead-height) + 1rem);
+  align-self: start;
+  background: var(--mo-surface);
+  border: 1px solid var(--mo-border-strong);
+  min-width: 0;
+}
+.index-head {
+  padding: .5rem 1rem;
+  background: var(--mo-surface-2);
+  font-size: .875rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--mo-border-strong);
+}
+.index-head select { width: auto; min-width: 5rem; }
+#results { overflow-y: auto; max-height: clamp(12rem, 54dvh, 39rem); }
+#results a {
+  display: block;
+  padding: .65rem 1rem .75rem;
+  line-height: 1.3;
+  color: var(--mo-text-strong);
+  font-weight: 700;
+  text-decoration: none;
+}
+#results a + a { border-top: 1px solid var(--mo-border); }
+#results small { display: block; margin-bottom: .15rem; color: var(--mo-muted); font: .75rem/1.35 var(--mo-mono); }
+#results [aria-current] { box-shadow: inset 4px 0 var(--mo-accent); }
+#results a:focus-visible { outline-offset: -3px; }
+.handbook #empty h2 { font-size: 1.5rem; margin-block: 1rem; }
+
+/* All four directories also read in order with scripting disabled. */
+.print-index { justify-content: start; flex-wrap: wrap; }
+.directory-name { margin-block: 2rem 1rem; }
+.interactive .directory-name { display: none; }
+#entries { min-width: 0; }
+#entries article {
+  padding: clamp(1rem, 2.25vw, 2.15rem);
+  border: 1px solid var(--mo-border-strong);
+  border-top: 3px solid var(--mo-accent);
+  background: var(--mo-surface);
+}
+.handbook:not(.interactive) article { margin-bottom: 1.25rem; }
+#entries h3 { font-size: clamp(1.65rem, 2.6vw, 2.6rem); letter-spacing: -.035em; margin: .65rem 0; }
+#entries h4, .factors caption { margin: 1.5rem 0 .55rem; font-size: 1.0625rem; font-weight: 700; }
+#entries p { margin: 0; }
+#entries .definition { font-size: 1.125rem; line-height: 1.45; color: var(--mo-text-strong); }
+.entry-body { margin-top: 1.25rem; }
+#entries .definition + p { margin-top: .75rem; }
+.entry-head a, .back-search, .aliases, .book-sources { font-size: .90625rem; }
+.entry-head a { flex-shrink: 0; }
+.aliases, .table-note { color: var(--mo-muted); }
+.back-search { display: inline-block; margin-top: 1.75rem; font-weight: 700; }
+.lesson-links a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: .875rem;
+  min-height: var(--mo-control-height);
+  align-items: center;
+  border-top: 1px solid var(--mo-border);
+  padding: .6rem .25rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.lesson-links a:last-child { border-bottom: 1px solid var(--mo-border); }
+.lesson-links b { font: 700 .8125rem var(--mo-mono); }
+.lesson-links small { display: block; margin-top: .2rem; color: var(--mo-muted); font-size: .875rem; }
+.related { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
+.related a { font-size: .9375rem; }
+.book-sources ul { margin: 0; padding-inline-start: 1.25rem; }
+
+/* Worked examples, numeric inputs and unit conversions. */
+#entries .equation {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  background: var(--mo-rail);
+  color: var(--mo-rail-text);
+  font: 700 1.0625rem/1.55 var(--mo-mono);
+}
+.calculator {
+  padding: 1.1rem;
+  margin-top: 1.5rem;
+  background: var(--mo-surface-2);
+  border: 1px solid var(--mo-border);
+}
+#entries .calculator h4 { margin: 0 0 1rem; }
+.variables {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+.variables label { display: grid; gap: .35rem; min-width: 0; font-size: .875rem; }
+.variables b { font-family: var(--mo-mono); }
+.variables small { font-size: .75rem; color: var(--mo-muted); }
+.variables:has(.swap) { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto minmax(0, 1fr); gap: .5rem; }
+.swap { font-size: 1.25rem; padding: 0; width: var(--mo-control-height); }
+.calculation { flex-wrap: wrap; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--mo-border-strong); }
+.calculation span { font-size: .875rem; }
+.calculation output { display: block; font: 700 1.25rem/1.4 var(--mo-mono); color: var(--mo-accent-active); }
+.calculation .error { font: 700 .9375rem/1.4 var(--mo-font); color: var(--mo-danger); }
+.handbook table { width: 100%; text-align: start; border-collapse: collapse; font-size: .9375rem; }
+.handbook :is(th, td) { text-align: start; padding: .55rem .75rem; border-bottom: 1px solid var(--mo-border); vertical-align: top; }
+.handbook thead { background: var(--mo-rail); color: var(--mo-rail-text); }
+.handbook tbody tr:nth-child(even) { background: var(--mo-surface-2); }
+.handbook tbody tr.match { background: var(--mo-accent-light); }
+.factors caption { text-align: start; }
+.factors td { font-family: var(--mo-mono); }
+.table-wrap { overflow-x: auto; margin-block: 1rem; }
+.table-wrap table { min-width: 31rem; overflow-wrap: normal; }
+.row-toggle { margin-top: 1rem; }
+
+@media (max-width: 62rem) {
+  .book-filters button { padding-inline: .65rem; }
+  .variables:has(.swap) { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+  .variables:has(.swap) label:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 52rem) {
+  .interactive .book-layout { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .book-index { position: static; }
+  #results { max-height: 10.25rem; }
+  #results a { display: flex; flex-direction: row-reverse; justify-content: space-between; align-items: center; gap: .65rem; min-height: var(--mo-control-height); padding: .6rem .75rem; }
+  #results small { flex-shrink: 0; max-width: 40%; font-size: .6875rem; text-align: end; margin: 0; }
+  .index-head { padding: .35rem .75rem; }
+  .finder { margin-bottom: 1rem; }
+  .book-filters { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; border: 1px solid var(--mo-border); background: var(--mo-border); }
+  .book-filters button { align-self: stretch; background: var(--mo-surface); padding: .45rem; line-height: 1.3; font-size: .875rem; }
+  .book-filters [data-section="all"] { grid-column: 1 / -1; }
+}
+@media (max-width: 34rem) {
+  #results a { display: block; }
+  #results small { max-width: none; text-align: start; margin-bottom: .15rem; }
+  .book-filters button:not([data-section="all"]) span { display: block; margin: .15rem 0 0; }
+  .book-search { gap: .4rem; }
+  .book-search :is(input, button) { min-height: var(--mo-control-height); }
+  .book-search button { padding: .5rem; }
+  .book-search input { padding-inline-start: .625rem; }
+  .book-search svg { display: none; }
+  .entry-head { align-items: start; }
+  .entry-head a, .entry-head .label { font-size: .75rem; }
+  .lesson-links a { font-size: .9375rem; gap: .5rem; }
+  .calculator { padding: .75rem; }
+  .variables { gap: .625rem; }
+  .variables:has(.swap) { gap: .25rem; }
+  .variables select { padding-inline: .25rem; }
+  .table-wrap table, .table-wrap tbody, .table-wrap tr, .table-wrap :is(td, th) { display: block; min-width: 0; overflow-wrap: anywhere; }
+  .table-wrap thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .table-wrap tbody tr { margin-bottom: .65rem; border: 1px solid var(--mo-border-strong); }
+  .table-wrap tbody th { background: var(--mo-surface-2); }
+  .table-wrap td { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: .5rem; overflow-wrap: anywhere; }
+  .table-wrap td::before { content: attr(data-title); color: var(--mo-muted); }
+}
+@media print {
+  .finder, .book-index, .masthead, footer, .back-search, .permalink, .row-toggle, .swap, .calculation button { display: none; }
+  .interactive .book-layout { display: block; }
+  .handbook { padding: 0; }
+  #entries article { border: 0; padding: 0; }
+  .table-wrap { overflow: visible; }
+}

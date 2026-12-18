@@ -1,0 +1,2170 @@
+[
+  {
+    "id": "digestion",
+    "term": "Verdauung",
+    "aliases": [
+      "Digestion"
+    ],
+    "brief": "Der Körper zerkleinert Nahrung und spaltet große Moleküle in kleinere Bausteine.",
+    "detail": "Beim Brot vergrößert Kauen die Oberfläche, danach können Enzyme die Stärke leichter erreichen.",
+    "links": [
+      "01/digestion",
+      "02/glucose"
+    ],
+    "related": [
+      "intestinal-absorption",
+      "hydrolysis"
+    ]
+  },
+  {
+    "id": "digestive-tract",
+    "term": "Verdauungstrakt",
+    "aliases": [
+      "Magen-Darm-Trakt",
+      "Gastrointestinaltrakt"
+    ],
+    "brief": "Der zusammenhängende Kanal vom Mund bis zum After.",
+    "detail": "Leber und Bauchspeicheldrüse geben Sekrete in den Kanal ab, während die Nahrung an ihnen vorbeizieht.",
+    "links": [
+      "01/atlas",
+      "01/passage"
+    ],
+    "related": [
+      "lumen",
+      "small-intestine"
+    ]
+  },
+  {
+    "id": "lumen",
+    "term": "Lumen",
+    "aliases": [
+      "Darmlumen"
+    ],
+    "brief": "Innenraum eines Hohlorgans, etwa des Darms.",
+    "detail": "Ein Glukosemolekül im Darmlumen muss noch die Zellschicht der Darmwand passieren, um ins Blut zu gelangen.",
+    "links": [
+      "01/atlas",
+      "01/layers"
+    ],
+    "related": [
+      "intestinal-epithelium",
+      "intestinal-absorption"
+    ]
+  },
+  {
+    "id": "bolus",
+    "term": "Bolus",
+    "aliases": [
+      "Bissen",
+      "Speisebolus"
+    ],
+    "brief": "Ein gekauter, mit Speichel vermischter und zum Schlucken geformter Bissen.",
+    "detail": "Die Zunge befördert ihn in Richtung Rachen.",
+    "links": [
+      "01/chewing",
+      "01/swallowing"
+    ],
+    "related": [
+      "oesophagus",
+      "chyme"
+    ]
+  },
+  {
+    "id": "saliva",
+    "term": "Speichel",
+    "aliases": [
+      "Saliva"
+    ],
+    "brief": "Flüssigkeit, die Speicheldrüsen in den Mund abgeben.",
+    "detail": "Sie macht den Bissen gleitfähig und liefert Amylase für den ersten Schritt des Stärkeabbaus.",
+    "links": [
+      "01/saliva",
+      "01/chewing",
+      "01/water"
+    ],
+    "related": [
+      "amylase",
+      "bolus"
+    ]
+  },
+  {
+    "id": "amylase",
+    "term": "Amylase",
+    "aliases": [
+      "α-Amylase",
+      "Speichelamylase",
+      "Pankreasamylase"
+    ],
+    "brief": "Ein Enzym, das innere α-1,4-Bindungen in Stärkeketten spaltet.",
+    "detail": "Im Mund und im Dünndarm entstehen dadurch kürzere Zuckerketten, etwa Maltose.",
+    "links": [
+      "01/saliva",
+      "01/starch",
+      "04/digestion"
+    ],
+    "related": [
+      "saliva",
+      "pancreas",
+      "enzyme"
+    ]
+  },
+  {
+    "id": "swallowing",
+    "term": "Schluckakt",
+    "aliases": [
+      "Schlucken",
+      "Schluckreflex"
+    ],
+    "brief": "Abgestimmte Muskelbewegungen leiten einen Bissen aus dem Mund in die Speiseröhre.",
+    "detail": "Im Rachen verschließt sich dabei kurzzeitig der Eingang zu den Atemwegen.",
+    "links": [
+      "01/swallowing"
+    ],
+    "related": [
+      "bolus",
+      "oesophagus"
+    ]
+  },
+  {
+    "id": "oesophagus",
+    "term": "Speiseröhre",
+    "aliases": [
+      "Ösophagus"
+    ],
+    "brief": "Muskelschlauch zwischen Rachen und Magen.",
+    "detail": "Eine Muskelwelle befördert den Bissen auch im Liegen zum Magen.",
+    "links": [
+      "01/swallowing",
+      "01/waves"
+    ],
+    "related": [
+      "swallowing",
+      "peristalsis",
+      "stomach"
+    ]
+  },
+  {
+    "id": "peristalsis",
+    "term": "Peristaltik",
+    "aliases": [
+      "Peristaltische Welle"
+    ],
+    "brief": "Wellenförmige Muskelbewegung entlang eines Hohlorgans.",
+    "detail": "In der Speiseröhre zieht sich die Wand hinter dem Bissen zusammen und entspannt sich vor ihm.",
+    "links": [
+      "01/waves",
+      "01/mixing"
+    ],
+    "related": [
+      "oesophagus",
+      "gastric-emptying"
+    ]
+  },
+  {
+    "id": "stomach",
+    "term": "Magen",
+    "aliases": [
+      "Gaster",
+      "Antrum"
+    ],
+    "brief": "Dehnbares Muskelorgan, das Nahrung speichert und mit Magensaft vermischt.",
+    "detail": "Im unteren Abschnitt, dem Antrum, zerkleinern kräftige Bewegungen festere Stücke.",
+    "links": [
+      "01/atlas",
+      "01/mixing"
+    ],
+    "related": [
+      "chyme",
+      "gastric-acid",
+      "pylorus"
+    ]
+  },
+  {
+    "id": "chyme",
+    "term": "Speisebrei",
+    "aliases": [
+      "Chymus"
+    ],
+    "brief": "Gemisch aus teilweise verdauter Nahrung und Verdauungssäften.",
+    "detail": "Der Magen gibt den sauren Brei portionsweise an den Zwölffingerdarm ab.",
+    "links": [
+      "01/mixing",
+      "01/neutral"
+    ],
+    "related": [
+      "bolus",
+      "stomach",
+      "duodenum"
+    ]
+  },
+  {
+    "id": "pylorus",
+    "term": "Magenpförtner",
+    "aliases": [
+      "Pylorus"
+    ],
+    "brief": "Muskulärer Verschluss am Übergang vom Magen zum Zwölffingerdarm.",
+    "detail": "Ist die Öffnung eng, strömt ein Teil des Breis in den Magen zurück und wird weiter durchmischt.",
+    "links": [
+      "01/mixing",
+      "01/emptying"
+    ],
+    "related": [
+      "stomach",
+      "gastric-emptying"
+    ]
+  },
+  {
+    "id": "gastric-emptying",
+    "term": "Magenentleerung",
+    "aliases": [
+      "Magenentleerungszeit"
+    ],
+    "brief": "Übergang von Mageninhalt in den Zwölffingerdarm.",
+    "detail": "Die Halbentleerungszeit gibt an, wann die Hälfte der beobachteten Mahlzeit den Magen verlassen hat.",
+    "links": [
+      "01/emptying",
+      "01/signals"
+    ],
+    "related": [
+      "pylorus",
+      "cholecystokinin",
+      "transit-time"
+    ]
+  },
+  {
+    "id": "gastric-acid",
+    "term": "Magensäure",
+    "aliases": [
+      "Salzsäure",
+      "Belegzellen"
+    ],
+    "brief": "Salzsäure, die durch die Tätigkeit der Belegzellen im Magen entsteht.",
+    "detail": "Sie senkt den pH-Wert des Speisebreis und erleichtert Pepsin den Zugang zu gefalteten Proteinen.",
+    "links": [
+      "01/acidity",
+      "01/pepsin"
+    ],
+    "related": [
+      "pepsin",
+      "gastrin",
+      "bicarbonate"
+    ]
+  },
+  {
+    "id": "pepsin",
+    "term": "Pepsin",
+    "aliases": [
+      "Pepsinogen"
+    ],
+    "brief": "Eine Protease, die im sauren Magen Bindungen im Inneren von Proteinketten spaltet.",
+    "detail": "Drüsenzellen geben zunächst die Vorstufe Pepsinogen ab, aus der im Magen Pepsin entsteht.",
+    "links": [
+      "01/pepsin",
+      "06/digestion"
+    ],
+    "related": [
+      "gastric-acid",
+      "protease",
+      "zymogen"
+    ]
+  },
+  {
+    "id": "enteric-nervous-system",
+    "term": "Enterisches Nervensystem",
+    "aliases": [
+      "ENS",
+      "Darmnervensystem"
+    ],
+    "brief": "Netzwerk von Nervenzellen in der Wand des Verdauungstrakts.",
+    "detail": "Es kann auf Dehnung vor Ort reagieren und Muskelbewegungen koordinieren.",
+    "links": [
+      "01/signals",
+      "01/waves"
+    ],
+    "related": [
+      "peristalsis",
+      "hormone"
+    ]
+  },
+  {
+    "id": "hormone",
+    "term": "Hormon",
+    "aliases": [
+      "Endokrines Signal"
+    ],
+    "brief": "Ein Botenstoff, der über das Blut Zellen mit passendem Rezeptor erreicht.",
+    "detail": "Insulin löst in Muskelzellen andere Reaktionen aus als in der Leber.",
+    "links": [
+      "01/signals",
+      "02/signals",
+      "04/regulation"
+    ],
+    "related": [
+      "gastrin",
+      "insulin",
+      "glucagon"
+    ]
+  },
+  {
+    "id": "gastrin",
+    "term": "Gastrin",
+    "aliases": [
+      "G-Zellen"
+    ],
+    "brief": "Ein Hormon, das die Säureabgabe im Magen fördert.",
+    "detail": "G-Zellen geben Gastrin als Reaktion auf Eiweißbruchstücke ab und regen damit die Freisetzung von Histamin an.",
+    "links": [
+      "01/signals"
+    ],
+    "related": [
+      "gastric-acid",
+      "hormone"
+    ]
+  },
+  {
+    "id": "secretin",
+    "term": "Sekretin",
+    "aliases": [
+      "Secretin"
+    ],
+    "brief": "Darmhormon, das bei saurem Inhalt im Zwölffingerdarm freigesetzt wird.",
+    "detail": "Es regt die Bauchspeicheldrüse an, mehr Flüssigkeit mit Hydrogencarbonat abzugeben.",
+    "links": [
+      "01/signals",
+      "01/neutral"
+    ],
+    "related": [
+      "duodenum",
+      "bicarbonate",
+      "pancreas"
+    ]
+  },
+  {
+    "id": "cholecystokinin",
+    "term": "Cholecystokinin",
+    "aliases": [
+      "CCK",
+      "Cholezystokinin"
+    ],
+    "brief": "Darmhormon, das unter anderem auf Fett und Eiweiß im Dünndarm reagiert.",
+    "detail": "Es fördert die Entleerung der Gallenblase und die Abgabe von Pankreasenzymen und bremst die Magenentleerung.",
+    "links": [
+      "01/signals",
+      "01/emulsion"
+    ],
+    "related": [
+      "bile",
+      "pancreas",
+      "gastric-emptying"
+    ]
+  },
+  {
+    "id": "pancreas",
+    "term": "Bauchspeicheldrüse",
+    "aliases": [
+      "Pankreas"
+    ],
+    "brief": "Drüse, die Verdauungssaft in den Dünndarm und Hormone ins Blut abgibt.",
+    "detail": "Im Verdauungssaft stecken Hydrogencarbonat, Enzyme und inaktive Enzymvorstufen.",
+    "links": [
+      "01/neutral",
+      "01/activation",
+      "02/signals"
+    ],
+    "related": [
+      "secretin",
+      "trypsin",
+      "insulin"
+    ]
+  },
+  {
+    "id": "bicarbonate",
+    "term": "Hydrogencarbonat",
+    "aliases": [
+      "Bicarbonat",
+      "Bikarbonat",
+      "HCO₃⁻"
+    ],
+    "brief": "Ein Ion, das Wasserstoffionen binden und so Säure abfangen kann.",
+    "detail": "Beim Neutralisieren von Magensäure im Dünndarm können daraus Kohlendioxid und Wasser entstehen.",
+    "links": [
+      "01/neutral",
+      "01/acidity",
+      "02/balance"
+    ],
+    "related": [
+      "secretin",
+      "gastric-acid"
+    ]
+  },
+  {
+    "id": "bile",
+    "term": "Galle",
+    "aliases": [
+      "Gallenflüssigkeit",
+      "Gallensalze"
+    ],
+    "brief": "Verdauungsflüssigkeit der Leber, die unter anderem Gallensalze enthält.",
+    "detail": "Diese Salze stabilisieren kleine Fetttröpfchen und helfen, Spaltprodukte zur Darmwand zu transportieren.",
+    "links": [
+      "01/emulsion",
+      "01/lipolysis",
+      "05/digestion"
+    ],
+    "related": [
+      "liver",
+      "gallbladder",
+      "lipase"
+    ]
+  },
+  {
+    "id": "gallbladder",
+    "term": "Gallenblase",
+    "aliases": [],
+    "brief": "Ein Hohlorgan, das Galle aus der Leber speichert und eindickt.",
+    "detail": "Nach einer fetthaltigen Mahlzeit zieht es sich zusammen und gibt Galle in Richtung Dünndarm ab.",
+    "links": [
+      "01/atlas",
+      "01/signals",
+      "01/emulsion"
+    ],
+    "related": [
+      "bile",
+      "cholecystokinin",
+      "duodenum"
+    ]
+  },
+  {
+    "id": "protease",
+    "term": "Protease",
+    "aliases": [
+      "Peptidase",
+      "Endopeptidase",
+      "Exopeptidase"
+    ],
+    "brief": "Ein Enzym, das Peptidbindungen in Proteinen oder kürzeren Ketten spaltet.",
+    "detail": "Endopeptidasen schneiden im Inneren einer Kette, Exopeptidasen lösen Stücke vom Ende ab.",
+    "links": [
+      "01/activation",
+      "01/peptides",
+      "06/digestion"
+    ],
+    "related": [
+      "pepsin",
+      "trypsin",
+      "hydrolysis"
+    ]
+  },
+  {
+    "id": "zymogen",
+    "term": "Zymogen",
+    "aliases": [
+      "Proenzym",
+      "Enzymvorstufe"
+    ],
+    "brief": "Inaktive Vorstufe eines Enzyms, die durch gezielte Spaltung aktiviert werden kann.",
+    "detail": "So kann die Bauchspeicheldrüse Trypsinogen abgeben und die Aktivierung in den Darm verlagern.",
+    "links": [
+      "01/activation",
+      "01/pepsin",
+      "06/digestion"
+    ],
+    "related": [
+      "trypsin",
+      "pepsin"
+    ]
+  },
+  {
+    "id": "trypsin",
+    "term": "Trypsin",
+    "aliases": [
+      "Trypsinogen",
+      "Enteropeptidase"
+    ],
+    "brief": "Eine Protease des Dünndarms, die auch weitere Enzymvorstufen aktiviert.",
+    "detail": "Die Enteropeptidase am Bürstensaum spaltet zunächst Trypsinogen und setzt aktives Trypsin frei.",
+    "links": [
+      "01/activation",
+      "01/peptides",
+      "06/digestion"
+    ],
+    "related": [
+      "zymogen",
+      "protease",
+      "duodenum"
+    ]
+  },
+  {
+    "id": "lipase",
+    "term": "Lipase",
+    "aliases": [
+      "Pankreaslipase",
+      "Colipase"
+    ],
+    "brief": "Ein Enzym, das Esterbindungen in Fetten mithilfe von Wasser spaltet.",
+    "detail": "Im Dünndarm hilft Colipase der Pankreaslipase, an der Oberfläche von Fetttröpfchen zu arbeiten.",
+    "links": [
+      "01/lipolysis",
+      "05/digestion"
+    ],
+    "related": [
+      "bile",
+      "hydrolysis",
+      "lipolysis"
+    ]
+  },
+  {
+    "id": "hydrolysis",
+    "term": "Hydrolyse",
+    "aliases": [
+      "Hydrolytische Spaltung"
+    ],
+    "brief": "Spaltung einer chemischen Bindung unter Verbrauch von Wasser.",
+    "detail": "Bei der Spaltung von Maltose verteilen sich die Atome eines Wassermoleküls auf die beiden Glukosemoleküle.",
+    "links": [
+      "01/hydrolysis",
+      "02/reactions",
+      "04/hydrolysis"
+    ],
+    "related": [
+      "enzyme",
+      "digestion"
+    ]
+  },
+  {
+    "id": "small-intestine",
+    "term": "Dünndarm",
+    "aliases": [],
+    "brief": "Darmabschnitt zwischen Magen und Dickdarm, in dem der Körper die meisten Nährstoffe aufnimmt.",
+    "detail": "Falten, Zotten und Mikrovilli vergrößern die innere Oberfläche.",
+    "links": [
+      "01/atlas",
+      "01/area",
+      "01/water"
+    ],
+    "related": [
+      "duodenum",
+      "jejunum",
+      "ileum"
+    ]
+  },
+  {
+    "id": "duodenum",
+    "term": "Zwölffingerdarm",
+    "aliases": [
+      "Duodenum"
+    ],
+    "brief": "Erster Abschnitt des Dünndarms direkt hinter dem Magen.",
+    "detail": "Hier treffen saurer Speisebrei, Galle und der Saft der Bauchspeicheldrüse zusammen.",
+    "links": [
+      "01/signals",
+      "01/neutral",
+      "01/area"
+    ],
+    "related": [
+      "small-intestine",
+      "pancreas",
+      "bile"
+    ]
+  },
+  {
+    "id": "jejunum",
+    "term": "Leerdarm",
+    "aliases": [
+      "Jejunum"
+    ],
+    "brief": "Mittlerer Abschnitt des Dünndarms zwischen Zwölffingerdarm und Krummdarm.",
+    "detail": "Über seine große Oberfläche gelangen unter anderem Zucker und Aminosäuren ins Blut.",
+    "links": [
+      "01/area",
+      "01/atlas"
+    ],
+    "related": [
+      "duodenum",
+      "ileum",
+      "villus"
+    ]
+  },
+  {
+    "id": "ileum",
+    "term": "Krummdarm",
+    "aliases": [
+      "Ileum",
+      "Terminales Ileum"
+    ],
+    "brief": "Letzter Abschnitt des Dünndarms vor dem Dickdarm.",
+    "detail": "Im letzten Teil erkennen Darmzellen den Komplex aus Vitamin B₁₂ und Intrinsic Factor.",
+    "links": [
+      "01/area",
+      "01/vitamins",
+      "07/ileum"
+    ],
+    "related": [
+      "small-intestine",
+      "intestinal-absorption",
+      "ileal-digestibility"
+    ]
+  },
+  {
+    "id": "large-intestine",
+    "term": "Dickdarm",
+    "aliases": [
+      "Kolon",
+      "Grimmdarm"
+    ],
+    "brief": "Der Abschnitt nach dem Dünndarm nimmt unter anderem Wasser und Elektrolyte auf.",
+    "detail": "Im Kolon, dem längsten Teil des Dickdarms, vergären Mikroorganismen verbliebene Nahrungsbestandteile.",
+    "links": [
+      "01/water",
+      "01/microbes",
+      "09/habitat"
+    ],
+    "related": [
+      "small-intestine",
+      "transit-time"
+    ]
+  },
+  {
+    "id": "intestinal-epithelium",
+    "term": "Darmepithel",
+    "aliases": [
+      "Darmschleimhaut"
+    ],
+    "brief": "Geschlossene Zellschicht an der Oberfläche der Darmschleimhaut.",
+    "detail": "Im Dünndarm bildet sie eine dünne Grenze zwischen dem Darminhalt und dem Gewebe mit Blutgefäßen.",
+    "links": [
+      "01/layers",
+      "01/area",
+      "09/barrier"
+    ],
+    "related": [
+      "lumen",
+      "enterocyte",
+      "villus"
+    ]
+  },
+  {
+    "id": "villus",
+    "term": "Darmzotte",
+    "aliases": [
+      "Zotten",
+      "Villus"
+    ],
+    "brief": "Fingerförmiger Vorsprung der Dünndarmschleimhaut mit Blut- und Lymphgefäßen.",
+    "detail": "Viele solcher Vorsprünge vergrößern die Fläche für die Aufnahme von Nährstoffen.",
+    "links": [
+      "01/area",
+      "01/lymph"
+    ],
+    "related": [
+      "microvillus",
+      "intestinal-absorption"
+    ]
+  },
+  {
+    "id": "microvillus",
+    "term": "Mikrovillus",
+    "aliases": [
+      "Mikrovilli",
+      "Bürstensaum"
+    ],
+    "brief": "Winzige Ausstülpung der Membran einer einzelnen Zelle.",
+    "detail": "Die dicht stehenden Mikrovilli der Darmzellen bilden den Bürstensaum mit Enzymen und Transportproteinen.",
+    "links": [
+      "01/area",
+      "01/nitrogen"
+    ],
+    "related": [
+      "enterocyte",
+      "villus"
+    ]
+  },
+  {
+    "id": "enterocyte",
+    "term": "Enterozyt",
+    "aliases": [
+      "Darmzelle"
+    ],
+    "brief": "Auf die Aufnahme von Stoffen spezialisierte Zelle des Darmepithels.",
+    "detail": "Zur Darmseite und zur Gewebeseite trägt sie unterschiedliche Transportproteine.",
+    "links": [
+      "01/area",
+      "01/sodium",
+      "08/enterocyte"
+    ],
+    "related": [
+      "microvillus",
+      "sglt1",
+      "glut2"
+    ]
+  },
+  {
+    "id": "intestinal-absorption",
+    "term": "Resorption",
+    "aliases": [
+      "Nährstoffaufnahme",
+      "Absorption"
+    ],
+    "brief": "Übertritt von Stoffen aus dem Darminhalt durch die Darmwand in den Körper.",
+    "detail": "Glukose erreicht vor allem das Blut, viele langkettige Fette gelangen zunächst in die Lymphe.",
+    "links": [
+      "01/area",
+      "01/lymph",
+      "11/absorption"
+    ],
+    "related": [
+      "digestion",
+      "enterocyte",
+      "portal-vein"
+    ]
+  },
+  {
+    "id": "sglt1",
+    "term": "SGLT1",
+    "aliases": [
+      "Natrium-Glukose-Cotransporter 1",
+      "SGLT-1"
+    ],
+    "brief": "Transportprotein, das Natriumionen zusammen mit Glukose oder Galaktose in Darmzellen bringt.",
+    "detail": "Der Einstrom von Natrium kann Glukose gegen ihr Konzentrationsgefälle mitnehmen.",
+    "links": [
+      "01/sodium",
+      "04/absorption",
+      "10/intestine"
+    ],
+    "related": [
+      "enterocyte",
+      "ion-gradient",
+      "glut2"
+    ]
+  },
+  {
+    "id": "ion-gradient",
+    "term": "Elektrochemisches Gefälle",
+    "aliases": [
+      "Ionengradient",
+      "Natriumgefälle"
+    ],
+    "brief": "Konzentrationsunterschied und elektrische Spannung bestimmen zusammen, in welche Richtung ein Ion bevorzugt durch eine Membran wandert.",
+    "detail": "Die Natrium-Kalium-Pumpe verbraucht ATP und hält so das Natriumgefälle für die Glukoseaufnahme aufrecht.",
+    "links": [
+      "01/sodium",
+      "04/gradient",
+      "10/membrane"
+    ],
+    "related": [
+      "sglt1",
+      "proton-gradient"
+    ]
+  },
+  {
+    "id": "glut2",
+    "term": "GLUT2",
+    "aliases": [
+      "Glukosetransporter 2"
+    ],
+    "brief": "Transportprotein, das mehrere Einfachzucker entlang ihres Konzentrationsgefälles durch die Zellmembran lässt.",
+    "detail": "Nach einer Mahlzeit kann Glukose so die Darmzelle auf der Gewebeseite verlassen.",
+    "links": [
+      "01/sugars",
+      "02/transport",
+      "04/absorption"
+    ],
+    "related": [
+      "sglt1",
+      "portal-vein"
+    ]
+  },
+  {
+    "id": "pept1",
+    "term": "PEPT1",
+    "aliases": [
+      "Peptidtransporter 1"
+    ],
+    "brief": "Protein des Bürstensaums, das kurze Peptide zusammen mit Protonen in die Darmzelle befördert.",
+    "detail": "Im Zellinneren werden die meisten dieser Di- und Tripeptide zu Aminosäuren gespalten.",
+    "links": [
+      "01/nitrogen",
+      "06/uptake"
+    ],
+    "related": [
+      "microvillus",
+      "ion-gradient"
+    ]
+  },
+  {
+    "id": "portal-vein",
+    "term": "Pfortader",
+    "aliases": [
+      "Vena portae",
+      "Leberpfortader"
+    ],
+    "brief": "Blutgefäß, das unter anderem Blut aus dem Darm zur Leber führt.",
+    "detail": "Die Leber kann dadurch frisch aufgenommene Glukose verarbeiten, bevor sie den übrigen Körper erreicht.",
+    "links": [
+      "01/sugars",
+      "02/transport",
+      "09/circulation"
+    ],
+    "related": [
+      "liver",
+      "intestinal-absorption"
+    ]
+  },
+  {
+    "id": "transit-time",
+    "term": "Passagezeit",
+    "aliases": [
+      "Transitzeit",
+      "Darmpassage"
+    ],
+    "brief": "Zeit, die ein bestimmter Bestandteil zwischen zwei Orten im Verdauungstrakt braucht.",
+    "detail": "Der erste und der letzte nachweisbare Rest derselben Mahlzeit kommen oft zu verschiedenen Zeiten an.",
+    "links": [
+      "01/passage",
+      "09/transit"
+    ],
+    "related": [
+      "gastric-emptying",
+      "peristalsis"
+    ]
+  },
+  {
+    "id": "ileal-digestibility",
+    "term": "Ileale Verdaulichkeit",
+    "aliases": [
+      "Scheinbare ileale Verdaulichkeit"
+    ],
+    "brief": "Anteil der zugeführten Nährstoffmenge, der bis zum Ende des Dünndarms aus dessen Inhalt verschwunden ist.",
+    "detail": "Körpereigene Sekrete in der Probe können die scheinbare Verdaulichkeit kleiner erscheinen lassen.",
+    "links": [
+      "01/marker",
+      "06/quality",
+      "09/arrival"
+    ],
+    "related": [
+      "ileum",
+      "intestinal-absorption"
+    ]
+  },
+  {
+    "id": "metabolism",
+    "term": "Stoffwechsel",
+    "aliases": [
+      "Metabolismus"
+    ],
+    "brief": "Gesamtheit der chemischen Reaktionen eines Lebewesens.",
+    "detail": "Ein Kohlenstoffatom aus Brot kann über mehrere Reaktionen als Kohlendioxid in die Atemluft gelangen.",
+    "links": [
+      "02/metabolism",
+      "02/network"
+    ],
+    "related": [
+      "anabolism",
+      "catabolism"
+    ]
+  },
+  {
+    "id": "anabolism",
+    "term": "Anabolismus",
+    "aliases": [
+      "Aufbaustoffwechsel"
+    ],
+    "brief": "Stoffwechselwege, die aus kleineren Bausteinen größere Moleküle aufbauen.",
+    "detail": "Für die Herstellung von Glukose aus Laktat setzt die Leber Energie ein.",
+    "links": [
+      "02/metabolism",
+      "02/gluconeogenesis",
+      "05/synthesis"
+    ],
+    "related": [
+      "metabolism",
+      "catabolism"
+    ]
+  },
+  {
+    "id": "catabolism",
+    "term": "Katabolismus",
+    "aliases": [
+      "Abbaustoffwechsel"
+    ],
+    "brief": "Stoffwechselwege, die Moleküle in kleinere Bestandteile abbauen.",
+    "detail": "Ein Teil der frei werdenden Energie lässt sich für die Bildung von ATP nutzen.",
+    "links": [
+      "02/metabolism",
+      "02/network",
+      "02/lipids"
+    ],
+    "related": [
+      "metabolism",
+      "anabolism",
+      "glycolysis"
+    ]
+  },
+  {
+    "id": "liver",
+    "term": "Leber",
+    "aliases": [
+      "Hepar"
+    ],
+    "brief": "Organ, das aufgenommene Stoffe verarbeitet, Vorräte anlegt und Galle bildet.",
+    "detail": "Zwischen Mahlzeiten gibt die Leber Glukose aus Glykogenabbau und Neubildung ins Blut ab.",
+    "links": [
+      "02/transport",
+      "02/reserves",
+      "02/nitrogen"
+    ],
+    "related": [
+      "portal-vein",
+      "gluconeogenesis",
+      "urea-cycle"
+    ]
+  },
+  {
+    "id": "diffusion",
+    "term": "Diffusion",
+    "aliases": [
+      "Erleichterte Diffusion"
+    ],
+    "brief": "Zufällige Teilchenbewegungen bewirken bei einem Konzentrationsgefälle einen Nettotransport zur niedriger konzentrierten Seite, wenn keine anderen Kräfte wirken.",
+    "detail": "Bei erleichterter Diffusion vermitteln Membranproteine den Durchtritt.",
+    "links": [
+      "01/diffusion",
+      "09/diffusion",
+      "10/diffusion"
+    ],
+    "related": [
+      "glut2",
+      "sglt1"
+    ]
+  },
+  {
+    "id": "glut4",
+    "term": "GLUT4",
+    "aliases": [
+      "Glukosetransporter 4"
+    ],
+    "brief": "Transportprotein für Glukose vor allem in Muskel- und Fettzellen.",
+    "detail": "Insulin und Muskelarbeit können die Zahl der GLUT4-Proteine an der Oberfläche von Muskelzellen erhöhen.",
+    "links": [
+      "02/muscle",
+      "04/regulation"
+    ],
+    "related": [
+      "insulin",
+      "muscle-fibre"
+    ]
+  },
+  {
+    "id": "insulin",
+    "term": "Insulin",
+    "aliases": [
+      "Betazellen"
+    ],
+    "brief": "Hormon der Betazellen der Bauchspeicheldrüse, das nach einer Mahlzeit die Aufnahme und Speicherung von Nährstoffen fördert.",
+    "detail": "Unter seinem Einfluss nehmen Muskeln mehr Glukose auf und die Leber gibt weniger ab.",
+    "links": [
+      "02/signals",
+      "02/muscle",
+      "04/regulation"
+    ],
+    "related": [
+      "glut4",
+      "glucagon",
+      "pancreas"
+    ]
+  },
+  {
+    "id": "glucagon",
+    "term": "Glukagon",
+    "aliases": [
+      "Glucagon",
+      "Alphazellen"
+    ],
+    "brief": "Hormon der Alphazellen der Bauchspeicheldrüse, das die Glukoseabgabe der Leber fördert.",
+    "detail": "Bei sinkendem Blutzucker regt es dort den Abbau von Glykogen und die Glukoseneubildung an.",
+    "links": [
+      "02/signals",
+      "02/day",
+      "04/regulation"
+    ],
+    "related": [
+      "insulin",
+      "liver",
+      "gluconeogenesis"
+    ]
+  },
+  {
+    "id": "muscle-fibre",
+    "term": "Muskelfaser",
+    "aliases": [
+      "Muskelzelle",
+      "Muskelfibrille"
+    ],
+    "brief": "Eine Skelettmuskelfaser ist eine lange Zelle mit vielen Zellkernen.",
+    "detail": "In ihren Muskelfibrillen gleiten Aktin- und Myosinfilamente beim Verkürzen aneinander vorbei.",
+    "links": [
+      "02/muscle",
+      "03/muscle"
+    ],
+    "related": [
+      "myosin",
+      "glut4"
+    ]
+  },
+  {
+    "id": "myosin",
+    "term": "Myosin",
+    "aliases": [
+      "Aktin",
+      "Querbrücke"
+    ],
+    "brief": "Motorprotein, dessen Köpfe in Muskelzellen an Aktin ziehen.",
+    "detail": "Die Bindung eines neuen ATP-Moleküls löst einen Myosinkopf wieder vom Aktin.",
+    "links": [
+      "02/muscle",
+      "03/muscle",
+      "08/muscle"
+    ],
+    "related": [
+      "muscle-fibre",
+      "atp"
+    ]
+  },
+  {
+    "id": "atp",
+    "term": "ATP",
+    "aliases": [
+      "Adenosintriphosphat"
+    ],
+    "brief": "Molekül mit drei Phosphatgruppen, über das Zellen Energie zwischen Reaktionen übertragen.",
+    "detail": "Die Spaltung von ATP kann beispielsweise einen Pumpvorgang in der Zellmembran antreiben.",
+    "links": [
+      "02/atp",
+      "03/atp",
+      "08/magnesium"
+    ],
+    "related": [
+      "adp",
+      "atp-synthase",
+      "phosphorylation"
+    ]
+  },
+  {
+    "id": "adp",
+    "term": "ADP",
+    "aliases": [
+      "Adenosindiphosphat"
+    ],
+    "brief": "Molekül mit zwei Phosphatgruppen, das bei der Abspaltung des letzten Phosphats von ATP entsteht.",
+    "detail": "Mit Energie aus einem Protonengefälle kann die ATP-Synthase ADP und anorganisches Phosphat wieder zu ATP verbinden.",
+    "links": [
+      "02/atp",
+      "03/coupling"
+    ],
+    "related": [
+      "atp",
+      "atp-synthase"
+    ]
+  },
+  {
+    "id": "phosphorylation",
+    "term": "Phosphorylierung",
+    "aliases": [
+      "Kinase",
+      "Phosphatase"
+    ],
+    "brief": "Übertragung einer Phosphatgruppe auf ein Molekül.",
+    "detail": "Im ersten Schritt der Glykolyse überträgt die Hexokinase eine Phosphatgruppe von ATP auf Glukose.",
+    "links": [
+      "02/signals",
+      "03/atp",
+      "02/glycolytic"
+    ],
+    "related": [
+      "atp",
+      "glycolysis"
+    ]
+  },
+  {
+    "id": "enzyme",
+    "term": "Enzym",
+    "aliases": [
+      "Biokatalysator",
+      "Katalysator"
+    ],
+    "brief": "Ein biologischer Katalysator beschleunigt eine Reaktion und steht danach erneut zur Verfügung.",
+    "detail": "Er senkt die Aktivierungsbarriere und lässt dabei die Lage des chemischen Gleichgewichts unverändert.",
+    "links": [
+      "02/enzymes",
+      "06/catalysis",
+      "07/enzymes"
+    ],
+    "related": [
+      "substrate",
+      "active-site",
+      "coenzyme"
+    ]
+  },
+  {
+    "id": "substrate",
+    "term": "Substrat",
+    "aliases": [
+      "Enzymsubstrat"
+    ],
+    "brief": "Ausgangsstoff, den ein Enzym bindet und umsetzt.",
+    "detail": "Bei der Spaltung von Maltose durch Maltase ist Maltose das Substrat.",
+    "links": [
+      "02/enzymes",
+      "02/kinetics",
+      "06/binding"
+    ],
+    "related": [
+      "enzyme",
+      "active-site"
+    ]
+  },
+  {
+    "id": "active-site",
+    "term": "Aktives Zentrum",
+    "aliases": [
+      "Katalytisches Zentrum"
+    ],
+    "brief": "Bereich eines Enzyms, in dem das Substrat bindet und die Reaktion stattfindet.",
+    "detail": "Die räumliche Anordnung der Gruppen dort erklärt, warum Amylase bestimmte Bindungen in Stärke erkennt.",
+    "links": [
+      "01/starch",
+      "02/enzymes",
+      "06/catalysis"
+    ],
+    "related": [
+      "substrate",
+      "enzyme"
+    ]
+  },
+  {
+    "id": "enzyme-kinetics",
+    "term": "Enzymkinetik",
+    "aliases": [
+      "Michaelis-Menten-Kinetik",
+      "Km",
+      "Vmax",
+      "Enzymsättigung"
+    ],
+    "brief": "Untersuchung der Geschwindigkeit enzymatischer Reaktionen.",
+    "detail": "Im Michaelis-Menten-Modell liegt bei der Substratkonzentration Kₘ die Anfangsgeschwindigkeit bei der Hälfte von Vₘₐₓ.",
+    "links": [
+      "02/kinetics",
+      "04/kinetics",
+      "06/kinetics"
+    ],
+    "related": [
+      "enzyme",
+      "substrate"
+    ]
+  },
+  {
+    "id": "gibbs-energy",
+    "term": "Gibbs-Energie",
+    "aliases": [
+      "Freie Enthalpie",
+      "Freie Energie",
+      "ΔG"
+    ],
+    "brief": "Die Änderung der Gibbs-Energie zeigt bei konstantem Druck und konstanter Temperatur die energetisch begünstigte Reaktionsrichtung an.",
+    "detail": "Bei negativem ΔG ist die Hinreaktion begünstigt, ihre Geschwindigkeit hängt unter anderem von der Aktivierungsbarriere ab.",
+    "links": [
+      "02/driving",
+      "03/atp",
+      "06/stability"
+    ],
+    "related": [
+      "atp",
+      "enzyme"
+    ]
+  },
+  {
+    "id": "coenzyme",
+    "term": "Coenzym",
+    "aliases": [
+      "Koenzym",
+      "Cofaktor",
+      "Kofaktor"
+    ],
+    "brief": "Ein organischer Hilfsstoff, den ein Enzym für eine Reaktion benötigt.",
+    "detail": "Manche Coenzyme übertragen Elektronen, andere transportieren chemische Gruppen.",
+    "links": [
+      "07/enzymes",
+      "02/redox",
+      "07/pantothenate"
+    ],
+    "related": [
+      "enzyme",
+      "nad",
+      "fad"
+    ]
+  },
+  {
+    "id": "redox",
+    "term": "Redoxreaktion",
+    "aliases": [
+      "Oxidation",
+      "Reduktion"
+    ],
+    "brief": "Reaktion, bei der ein Partner Elektronen abgibt und ein anderer sie aufnimmt.",
+    "detail": "Der Elektronendonator wird oxidiert, der Empfänger reduziert.",
+    "links": [
+      "02/redox",
+      "07/carriers"
+    ],
+    "related": [
+      "nad",
+      "fad",
+      "respiratory-chain"
+    ]
+  },
+  {
+    "id": "nad",
+    "term": "NAD⁺ und NADH",
+    "aliases": [
+      "NAD",
+      "NADH",
+      "Nicotinamidadenindinukleotid"
+    ],
+    "brief": "Zwei Formen eines Coenzyms, das Elektronen überträgt.",
+    "detail": "NAD⁺ nimmt zwei Elektronen und ein Proton auf und wird dadurch zu NADH.",
+    "links": [
+      "02/redox",
+      "02/lactate",
+      "07/niacin"
+    ],
+    "related": [
+      "redox",
+      "lactate",
+      "respiratory-chain"
+    ]
+  },
+  {
+    "id": "fad",
+    "term": "FAD und FADH₂",
+    "aliases": [
+      "FAD",
+      "FADH2",
+      "Flavinadenindinukleotid"
+    ],
+    "brief": "Elektronenträger aus Riboflavin, der häufig fest an ein Enzym gebunden ist.",
+    "detail": "Bei der Oxidation von Succinat übernimmt FAD zwei Elektronen und zwei Protonen.",
+    "links": [
+      "02/cycle",
+      "02/chain",
+      "07/riboflavin"
+    ],
+    "related": [
+      "redox",
+      "citric-acid-cycle"
+    ]
+  },
+  {
+    "id": "cytosol",
+    "term": "Zytosol",
+    "aliases": [
+      "Cytosol"
+    ],
+    "brief": "Wässriger Anteil des Zellinneren außerhalb membranumhüllter Organellen.",
+    "detail": "Alle zehn Schritte der Glykolyse laufen im Zytosol ab.",
+    "links": [
+      "02/glycolytic",
+      "02/lactate"
+    ],
+    "related": [
+      "glycolysis",
+      "mitochondrion"
+    ]
+  },
+  {
+    "id": "glycolysis",
+    "term": "Glykolyse",
+    "aliases": [
+      "Glukoseabbau"
+    ],
+    "brief": "Reaktionsfolge im Zytosol, die eine Glukose in zwei Pyruvatmoleküle umwandelt.",
+    "detail": "Aus einer freien Glukose entstehen bis zum Pyruvat netto zwei ATP und zwei NADH.",
+    "links": [
+      "02/glycolytic",
+      "04/glycolysis",
+      "02/lactate"
+    ],
+    "related": [
+      "pyruvate",
+      "lactate",
+      "atp"
+    ]
+  },
+  {
+    "id": "pyruvate",
+    "term": "Pyruvat",
+    "aliases": [
+      "Brenztraubensäure"
+    ],
+    "brief": "Verbindung mit drei Kohlenstoffatomen, die am Ende der Glykolyse entsteht.",
+    "detail": "Eine Zelle kann Pyruvat zu Laktat reduzieren oder zu Acetyl-CoA und CO₂ umsetzen.",
+    "links": [
+      "02/glycolytic",
+      "02/pyruvate"
+    ],
+    "related": [
+      "glycolysis",
+      "lactate",
+      "pdh"
+    ]
+  },
+  {
+    "id": "lactate",
+    "term": "Laktat",
+    "aliases": [
+      "Lactat",
+      "Milchsäure",
+      "Laktatdehydrogenase"
+    ],
+    "brief": "Laktat ist die vorherrschende Form der Milchsäure im Blut und kann aus Pyruvat entstehen.",
+    "detail": "Dabei wird NADH zu NAD⁺, das die Glykolyse wieder verwenden kann.",
+    "links": [
+      "02/lactate",
+      "02/gluconeogenesis"
+    ],
+    "related": [
+      "pyruvate",
+      "nad",
+      "cori-cycle"
+    ]
+  },
+  {
+    "id": "mitochondrion",
+    "term": "Mitochondrium",
+    "aliases": [
+      "Mitochondrien",
+      "Mitochondrienmatrix"
+    ],
+    "brief": "Zellorganell mit äußerer und innerer Membran, in dem wichtige Schritte der Zellatmung stattfinden.",
+    "detail": "Die innere Membran umschließt die Matrix und trägt die Proteine der Atmungskette.",
+    "links": [
+      "02/pyruvate",
+      "02/chain",
+      "03/coupling"
+    ],
+    "related": [
+      "citric-acid-cycle",
+      "respiratory-chain"
+    ]
+  },
+  {
+    "id": "pdh",
+    "term": "Pyruvatdehydrogenase",
+    "aliases": [
+      "PDH",
+      "Oxidative Decarboxylierung"
+    ],
+    "brief": "Enzymkomplex, der Pyruvat in der Mitochondrienmatrix zu Acetyl-CoA umsetzt.",
+    "detail": "Dabei verlässt ein Kohlenstoffatom das Molekül als CO₂ und NAD⁺ wird zu NADH reduziert.",
+    "links": [
+      "02/pyruvate",
+      "07/thiamin"
+    ],
+    "related": [
+      "pyruvate",
+      "acetyl-coa"
+    ]
+  },
+  {
+    "id": "acetyl-coa",
+    "term": "Acetyl-CoA",
+    "aliases": [
+      "Acetyl-Coenzym A",
+      "CoA",
+      "Coenzym A"
+    ],
+    "brief": "Coenzym A mit einer gebundenen Acetylgruppe aus zwei Kohlenstoffatomen.",
+    "detail": "Beim Abbau von Glukose und von Fettsäuren entsteht Acetyl-CoA, das seine Acetylgruppe in den Citratzyklus einbringen kann.",
+    "links": [
+      "02/network",
+      "02/pyruvate",
+      "07/pantothenate"
+    ],
+    "related": [
+      "citric-acid-cycle",
+      "pdh",
+      "beta-oxidation"
+    ]
+  },
+  {
+    "id": "citric-acid-cycle",
+    "term": "Citratzyklus",
+    "aliases": [
+      "Zitratzyklus",
+      "Krebszyklus",
+      "Zitronensäurezyklus",
+      "TCA",
+      "Oxalacetat"
+    ],
+    "brief": "Reaktionskreis, in dem eine Acetylgruppe mit Oxalacetat zunächst Citrat bildet und am Ende wieder Oxalacetat vorliegt.",
+    "detail": "Pro Runde entstehen zwei CO₂ sowie unter anderem drei NADH, die Elektronen weitergeben können.",
+    "links": [
+      "02/cycle",
+      "04/respiration",
+      "05/cycle"
+    ],
+    "related": [
+      "acetyl-coa",
+      "nad",
+      "fad"
+    ]
+  },
+  {
+    "id": "cellular-respiration",
+    "term": "Zellatmung",
+    "aliases": [
+      "Aerobe Zellatmung"
+    ],
+    "brief": "Abbau von Nährstoffen, bei dem menschliche Zellen Elektronen letztlich auf Sauerstoff übertragen und ATP gewinnen.",
+    "detail": "Bei der vollständigen Oxidation von Glukose entstehen Kohlendioxid und Wasser.",
+    "links": [
+      "02/chain",
+      "04/respiration",
+      "03/fuels"
+    ],
+    "related": [
+      "glycolysis",
+      "citric-acid-cycle",
+      "oxidative-phosphorylation"
+    ]
+  },
+  {
+    "id": "respiratory-chain",
+    "term": "Atmungskette",
+    "aliases": [
+      "Elektronentransportkette",
+      "Komplex I bis IV"
+    ],
+    "brief": "Folge von Elektronenträgern in der inneren Mitochondrienmembran, die Elektronen bis zum Sauerstoff weiterreichen.",
+    "detail": "Die Komplexe I, III und IV pumpen dabei Protonen aus der Matrix.",
+    "links": [
+      "02/chain",
+      "03/coupling",
+      "07/riboflavin"
+    ],
+    "related": [
+      "proton-gradient",
+      "nad",
+      "atp-synthase"
+    ]
+  },
+  {
+    "id": "proton-gradient",
+    "term": "Protonengefälle",
+    "aliases": [
+      "Protonengradient"
+    ],
+    "brief": "Unterschied in der Protonenkonzentration zwischen zwei Bereichen.",
+    "detail": "An der inneren Mitochondrienmembran treiben dieser Unterschied und die elektrische Spannung gemeinsam Protonen zurück in die Matrix.",
+    "links": [
+      "02/synthase",
+      "03/coupling"
+    ],
+    "related": [
+      "respiratory-chain",
+      "atp-synthase"
+    ]
+  },
+  {
+    "id": "atp-synthase",
+    "term": "ATP-Synthase",
+    "aliases": [
+      "Komplex V"
+    ],
+    "brief": "Enzymkomplex, der den Rückstrom von Protonen zur Herstellung von ATP nutzt.",
+    "detail": "Ein rotierender Teil verändert die Form der Bindungsstellen für ADP und Phosphat.",
+    "links": [
+      "02/synthase",
+      "03/coupling"
+    ],
+    "related": [
+      "proton-gradient",
+      "adp",
+      "oxidative-phosphorylation"
+    ]
+  },
+  {
+    "id": "oxidative-phosphorylation",
+    "term": "Oxidative Phosphorylierung",
+    "aliases": [
+      "OXPHOS"
+    ],
+    "brief": "Kopplung von Elektronentransport und ATP-Bildung über ein elektrochemisches Protonengefälle.",
+    "detail": "Wie viel ATP pro Glukose entsteht, hängt unter anderem vom Transport der Elektronen aus dem Zytosol ab.",
+    "links": [
+      "02/yield",
+      "02/synthase",
+      "03/coupling"
+    ],
+    "related": [
+      "respiratory-chain",
+      "atp-synthase"
+    ]
+  },
+  {
+    "id": "gluconeogenesis",
+    "term": "Glukoneogenese",
+    "aliases": [
+      "Glukoseneubildung",
+      "Gluconeogenese"
+    ],
+    "brief": "Herstellung von Glukose aus Vorstufen wie Laktat, Glycerin oder bestimmten Aminosäuren.",
+    "detail": "Vor allem Leber und Nieren tragen so zwischen Mahlzeiten zur Glukoseversorgung bei.",
+    "links": [
+      "02/gluconeogenesis",
+      "04/fasting",
+      "02/day"
+    ],
+    "related": [
+      "cori-cycle",
+      "liver",
+      "glucagon"
+    ]
+  },
+  {
+    "id": "cori-cycle",
+    "term": "Cori-Zyklus",
+    "aliases": [
+      "Laktatzyklus"
+    ],
+    "brief": "Kreislauf, bei dem Laktat aus Geweben wie dem Muskel zur Leber gelangt und dort wieder zu Glukose wird.",
+    "detail": "Die Leber setzt für den Wiederaufbau mehr Energie ein, als der Muskel zuvor aus der Glykolyse gewonnen hat.",
+    "links": [
+      "02/gluconeogenesis",
+      "04/fasting"
+    ],
+    "related": [
+      "lactate",
+      "gluconeogenesis"
+    ]
+  },
+  {
+    "id": "lipolysis",
+    "term": "Lipolyse",
+    "aliases": [
+      "Fettspaltung"
+    ],
+    "brief": "Enzymatische Spaltung von Fetten unter Freisetzung von Fettsäuren.",
+    "detail": "Bei vollständiger Spaltung eines Triglycerids entstehen Glycerin und drei Fettsäuren.",
+    "links": [
+      "02/lipids",
+      "05/storage",
+      "01/lipolysis"
+    ],
+    "related": [
+      "lipase",
+      "beta-oxidation"
+    ]
+  },
+  {
+    "id": "beta-oxidation",
+    "term": "β-Oxidation",
+    "aliases": [
+      "Beta-Oxidation",
+      "Fettsäureabbau"
+    ],
+    "brief": "Schrittweiser Abbau aktivierter Fettsäuren, bei dem die Kette pro Runde um zwei Kohlenstoffatome kürzer wird.",
+    "detail": "Aus der gesättigten C₁₆-Fettsäure Palmitat entstehen nach sieben Runden acht Acetyl-CoA.",
+    "links": [
+      "02/lipids",
+      "05/oxidation",
+      "05/yield"
+    ],
+    "related": [
+      "acetyl-coa",
+      "lipolysis",
+      "ketone-bodies"
+    ]
+  },
+  {
+    "id": "amino-acid-pool",
+    "term": "Aminosäurepool",
+    "aliases": [
+      "Freie Aminosäuren"
+    ],
+    "brief": "Gesamtheit der frei verfügbaren Aminosäuren in einem bestimmten Bereich des Körpers.",
+    "detail": "Sowohl die Verdauung als auch der Abbau körpereigener Proteine liefern Nachschub.",
+    "links": [
+      "06/turnover",
+      "06/nitrogen",
+      "02/nitrogen"
+    ],
+    "related": [
+      "urea-cycle",
+      "anabolism"
+    ]
+  },
+  {
+    "id": "urea-cycle",
+    "term": "Harnstoffzyklus",
+    "aliases": [
+      "Ornithinzyklus"
+    ],
+    "brief": "Reaktionsfolge in der Leber, die Stickstoff aus dem Abbau von Aminosäuren in Harnstoff überführt.",
+    "detail": "Die Nieren scheiden den Harnstoff anschließend mit dem Urin aus.",
+    "links": [
+      "02/nitrogen",
+      "06/nitrogen"
+    ],
+    "related": [
+      "liver",
+      "amino-acid-pool"
+    ]
+  },
+  {
+    "id": "ketone-bodies",
+    "term": "Ketonkörper",
+    "aliases": [
+      "Ketogenese",
+      "Acetoacetat",
+      "β-Hydroxybutyrat",
+      "Aceton"
+    ],
+    "brief": "Kleine wasserlösliche Verbindungen, die die Leber aus Acetyl-CoA bildet.",
+    "detail": "Bei längerem Fasten kann das Gehirn einen Teil seines Energiebedarfs mit Acetoacetat und β-Hydroxybutyrat decken.",
+    "links": [
+      "02/ketones",
+      "02/lipids"
+    ],
+    "related": [
+      "liver",
+      "beta-oxidation",
+      "acetyl-coa"
+    ]
+  },
+  {
+    "id": "phosphocreatine",
+    "term": "Phosphokreatin",
+    "aliases": [
+      "Kreatinphosphat",
+      "PCr",
+      "Kreatinkinase"
+    ],
+    "brief": "Schnell verfügbarer Vorrat an übertragbaren Phosphatgruppen im Muskel.",
+    "detail": "Bei Belastungsbeginn überträgt die Kreatinkinase Phosphat von Phosphokreatin auf ADP und bildet ATP.",
+    "links": [
+      "02/workload",
+      "03/muscle"
+    ],
+    "related": [
+      "atp",
+      "adp",
+      "muscle-fibre"
+    ]
+  },
+  {
+    "id": "metabolic-flux",
+    "term": "Stofffluss",
+    "aliases": [
+      "Flussrate",
+      "Pool",
+      "Fließgleichgewicht"
+    ],
+    "brief": "Menge eines Stoffes, die pro Zeit einen bestimmten Weg nimmt.",
+    "detail": "Bleiben Zu- und Abfluss gleich groß, kann der Bestand trotz hoher Flussraten konstant bleiben.",
+    "links": [
+      "02/pool",
+      "02/branches",
+      "02/evidence"
+    ],
+    "related": [
+      "tracer",
+      "atp"
+    ]
+  },
+  {
+    "id": "tracer",
+    "term": "Tracer",
+    "aliases": [
+      "Isotopenmarkierung",
+      "Markiertes Atom"
+    ],
+    "brief": "Ein Stoff mit erkennbarer Markierung, dessen Weg sich verfolgen lässt.",
+    "detail": "Mit ¹³C markierte Glukose zeigt beispielsweise, wie viel Kohlenstoff aus Glukose im Laktat ankommt.",
+    "links": [
+      "02/tracer",
+      "02/evidence",
+      "08/isotope"
+    ],
+    "related": [
+      "metabolic-flux",
+      "doubly-labelled-water"
+    ]
+  },
+  {
+    "id": "energy",
+    "term": "Energie",
+    "aliases": [
+      "Joule",
+      "Kilokalorie"
+    ],
+    "brief": "Physikalische Größe, die etwa durch Arbeit oder Wärme übertragen wird und insgesamt erhalten bleibt.",
+    "detail": "Der Brennwert einer Mahlzeit lässt sich in Kilojoule oder Kilokalorien angeben.",
+    "links": [
+      "03/energy",
+      "03/units",
+      "03/fuels"
+    ],
+    "related": [
+      "work",
+      "power",
+      "energy-balance"
+    ]
+  },
+  {
+    "id": "work",
+    "term": "Mechanische Arbeit",
+    "aliases": [
+      "Hubarbeit",
+      "Lageenergie"
+    ],
+    "brief": "Energie, die eine Kraft entlang eines Weges überträgt.",
+    "detail": "Beim Halten einer Kiste verbrauchen Muskeln ATP, obwohl die Arbeit an der ruhenden Kiste null ist.",
+    "links": [
+      "03/lift",
+      "03/muscle"
+    ],
+    "related": [
+      "energy",
+      "power",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "power",
+    "term": "Leistung",
+    "aliases": [
+      "Watt",
+      "Stoffwechselleistung"
+    ],
+    "brief": "Übertragene oder umgesetzte Energie pro Zeit.",
+    "detail": "Ein Watt entspricht einem Joule pro Sekunde.",
+    "links": [
+      "03/power",
+      "03/integral",
+      "03/schedule"
+    ],
+    "related": [
+      "energy",
+      "work"
+    ]
+  },
+  {
+    "id": "efficiency",
+    "term": "Wirkungsgrad",
+    "aliases": [
+      "Bruttowirkungsgrad"
+    ],
+    "brief": "Anteil der eingesetzten Energie, der als gewünschte Arbeit ankommt.",
+    "detail": "Beim Radfahren entsprechen 100 Watt an der Kurbel bei 500 Watt Stoffwechselleistung einem Bruttowirkungsgrad von 20 Prozent.",
+    "links": [
+      "03/cycling",
+      "03/reference"
+    ],
+    "related": [
+      "work",
+      "power"
+    ]
+  },
+  {
+    "id": "energy-balance",
+    "term": "Energiebilanz",
+    "aliases": [
+      "Kalorienbilanz",
+      "Energiedefizit",
+      "Energieüberschuss"
+    ],
+    "brief": "Differenz zwischen verwertbarer Energiezufuhr und Energieumsatz im selben Zeitraum.",
+    "detail": "Bei einer negativen Bilanz nimmt die in den Vorräten gespeicherte Energie ab.",
+    "links": [
+      "03/boundary",
+      "03/balance",
+      "03/stores"
+    ],
+    "related": [
+      "energy-expenditure",
+      "metabolizable-energy"
+    ]
+  },
+  {
+    "id": "calorimetry",
+    "term": "Kalorimetrie",
+    "aliases": [
+      "Bombenkalorimeter",
+      "Bruttoenergie",
+      "Brennwert"
+    ],
+    "brief": "Messung von Wärmemengen über die Reaktion eines kalibrierten Geräts.",
+    "detail": "Im Bombenkalorimeter lässt sich aus der Erwärmung nach vollständiger Verbrennung einer Probe deren Bruttoenergie berechnen.",
+    "links": [
+      "03/calorimeter",
+      "03/usable"
+    ],
+    "related": [
+      "metabolizable-energy",
+      "indirect-calorimetry"
+    ]
+  },
+  {
+    "id": "metabolizable-energy",
+    "term": "Verwertbare Energie",
+    "aliases": [
+      "Metabolisierbare Energie",
+      "Verdauliche Energie"
+    ],
+    "brief": "Energie der Nahrung nach Abzug der Verluste in Stuhl, Urin und brennbaren Gasen.",
+    "detail": "Zieht man zunächst nur die Energie im Stuhl ab, erhält man die verdauliche Energie.",
+    "links": [
+      "03/usable",
+      "03/boundary"
+    ],
+    "related": [
+      "calorimetry",
+      "atwater-factors"
+    ]
+  },
+  {
+    "id": "atwater-factors",
+    "term": "Atwater-Faktoren",
+    "aliases": [
+      "Brennwertfaktoren"
+    ],
+    "brief": "Durchschnittswerte für die verwertbare Energie pro Gramm eines Nährstoffs.",
+    "detail": "Die allgemeinen Faktoren setzen für verdauliche Kohlenhydrate und Protein je 4 kcal/g und für Fett 9 kcal/g an.",
+    "links": [
+      "03/usable",
+      "05/labels",
+      "09/label"
+    ],
+    "related": [
+      "metabolizable-energy",
+      "calorimetry"
+    ]
+  },
+  {
+    "id": "thermic-effect",
+    "term": "Nahrungsinduzierte Thermogenese",
+    "aliases": [
+      "TEF",
+      "Thermic effect of food",
+      "DIT"
+    ],
+    "brief": "Zusätzlicher Energieumsatz durch die Verarbeitung einer Mahlzeit.",
+    "detail": "Verdauung, Aufnahme und Speicherung von Nährstoffen tragen dazu bei.",
+    "links": [
+      "03/food",
+      "03/components"
+    ],
+    "related": [
+      "energy-expenditure",
+      "resting-metabolic-rate"
+    ]
+  },
+  {
+    "id": "basal-metabolic-rate",
+    "term": "Grundumsatz",
+    "aliases": [
+      "GU",
+      "BMR",
+      "Basal metabolic rate",
+      "Grundenergieumsatz"
+    ],
+    "brief": "Energieumsatz im wachen, nüchternen Zustand unter streng festgelegten Ruhebedingungen.",
+    "detail": "Bei der Messung soll der Körper seine Temperatur ohne zusätzliches Heizen oder Kühlen halten können.",
+    "links": [
+      "03/basal",
+      "03/rest",
+      "11/energy"
+    ],
+    "related": [
+      "resting-metabolic-rate",
+      "pal"
+    ]
+  },
+  {
+    "id": "resting-metabolic-rate",
+    "term": "Ruheumsatz",
+    "aliases": [
+      "Ruheenergieverbrauch",
+      "Ruheenergieumsatz",
+      "REE",
+      "RMR"
+    ],
+    "brief": "Energieumsatz des ruhenden Körpers, oft unter weniger strengen Bedingungen als beim Grundumsatz gemessen.",
+    "detail": "Auch in Ruhe benötigen Herz, Gehirn und Leber Energie.",
+    "links": [
+      "03/organs",
+      "03/basal",
+      "03/rest"
+    ],
+    "related": [
+      "basal-metabolic-rate",
+      "energy-expenditure"
+    ]
+  },
+  {
+    "id": "prediction-equation",
+    "term": "Schätzgleichung für den Energieumsatz",
+    "aliases": [
+      "Schofield",
+      "Mifflin-St Jeor",
+      "Regression"
+    ],
+    "brief": "Statistisches Modell, das aus Körpermerkmalen einen Energieumsatz schätzt.",
+    "detail": "Das Labor vergleicht den Grundumsatz nach Schofield mit dem Ruheenergieverbrauch nach Mifflin und St Jeor.",
+    "links": [
+      "03/rest",
+      "03/schedule"
+    ],
+    "related": [
+      "basal-metabolic-rate",
+      "resting-metabolic-rate"
+    ]
+  },
+  {
+    "id": "indirect-calorimetry",
+    "term": "Indirekte Kalorimetrie",
+    "aliases": [
+      "Atemgasanalyse"
+    ],
+    "brief": "Schätzung des Energieumsatzes aus Sauerstoffaufnahme und Kohlendioxidabgabe.",
+    "detail": "Dazu vergleicht man die Gasmengen in der ein- und ausgeatmeten Luft.",
+    "links": [
+      "03/breathing",
+      "03/weir"
+    ],
+    "related": [
+      "respiratory-exchange-ratio",
+      "weir-equation"
+    ]
+  },
+  {
+    "id": "respiratory-quotient",
+    "term": "Respiratorischer Quotient",
+    "aliases": [
+      "RQ"
+    ],
+    "brief": "Verhältnis von gebildetem CO₂ zu verbrauchtem O₂ im Stoffwechsel, jeweils als Stoffmenge.",
+    "detail": "Bei vollständiger Oxidation von Glukose beträgt es 1, bei Palmitinsäure etwa 0,70.",
+    "links": [
+      "03/ratio",
+      "03/fuels"
+    ],
+    "related": [
+      "respiratory-exchange-ratio",
+      "cellular-respiration"
+    ]
+  },
+  {
+    "id": "respiratory-exchange-ratio",
+    "term": "Respiratorisches Austauschverhältnis",
+    "aliases": [
+      "RER",
+      "Atemgasverhältnis"
+    ],
+    "brief": "Verhältnis von Kohlendioxidabgabe zu Sauerstoffaufnahme an der Lunge.",
+    "detail": "Bei raschen Belastungswechseln kann es vom respiratorischen Quotienten der Gewebe abweichen.",
+    "links": [
+      "03/ratio",
+      "03/breathing"
+    ],
+    "related": [
+      "respiratory-quotient",
+      "indirect-calorimetry"
+    ]
+  },
+  {
+    "id": "weir-equation",
+    "term": "Weir-Gleichung",
+    "aliases": [
+      "Weir-Formel",
+      "V̇O₂",
+      "V̇CO₂",
+      "Sauerstoffaufnahme",
+      "Kohlendioxidabgabe"
+    ],
+    "brief": "Rechenvorschrift zur Abschätzung des Energieumsatzes aus dem Atemgasaustausch.",
+    "detail": "Die vereinfachte Form verwendet die Volumenströme von Sauerstoff und Kohlendioxid und lässt den Harnstickstoff weg.",
+    "links": [
+      "03/weir",
+      "03/breathing"
+    ],
+    "related": [
+      "indirect-calorimetry",
+      "power"
+    ]
+  },
+  {
+    "id": "doubly-labelled-water",
+    "term": "Doppelt markiertes Wasser",
+    "aliases": [
+      "DLW",
+      "Isotopenmethode"
+    ],
+    "brief": "Methode zur Schätzung des mittleren Energieumsatzes im Alltag mithilfe von Wasser mit zwei Isotopenmarkierungen.",
+    "detail": "Aus dem Unterschied der Verlustraten von Deuterium und Sauerstoff-18 lässt sich die CO₂-Produktion abschätzen.",
+    "links": [
+      "03/field",
+      "10/turnover"
+    ],
+    "related": [
+      "tracer",
+      "energy-expenditure"
+    ]
+  },
+  {
+    "id": "heat-balance",
+    "term": "Wärmebilanz",
+    "aliases": [
+      "Wärmespeicherung"
+    ],
+    "brief": "Bilanz aus Wärmebildung, Wärmeaufnahme und Wärmeabgabe.",
+    "detail": "Übersteigt die Summe aus Bildung und Aufnahme die Abgabe, speichert der Körper Wärme.",
+    "links": [
+      "03/heat",
+      "03/evaporation"
+    ],
+    "related": [
+      "evaporative-cooling",
+      "energy-balance"
+    ]
+  },
+  {
+    "id": "evaporative-cooling",
+    "term": "Verdunstungskühlung",
+    "aliases": [
+      "Verdunstungswärme",
+      "Schweißverdunstung"
+    ],
+    "brief": "Entzug von Wärme beim Übergang von flüssigem Wasser in Wasserdampf.",
+    "detail": "Schweiß, der abtropft, trägt auf der Haut nicht zur Verdunstungskühlung bei.",
+    "links": [
+      "03/evaporation",
+      "10/cooling"
+    ],
+    "related": [
+      "heat-balance",
+      "energy"
+    ]
+  },
+  {
+    "id": "energy-expenditure",
+    "term": "Tagesumsatz",
+    "aliases": [
+      "Gesamtenergieumsatz",
+      "TEE",
+      "TDEE"
+    ],
+    "brief": "Gesamte Energie, die der Körper innerhalb von 24 Stunden umsetzt.",
+    "detail": "Ein Modell zerlegt sie in Ruheverbrauch, zusätzlichen Aufwand für Bewegung und nahrungsinduzierte Thermogenese.",
+    "links": [
+      "03/components",
+      "03/schedule",
+      "11/energy"
+    ],
+    "related": [
+      "thermic-effect",
+      "resting-metabolic-rate",
+      "pal"
+    ]
+  },
+  {
+    "id": "pal",
+    "term": "Aktivitätsgrad",
+    "aliases": [
+      "PAL",
+      "Physical Activity Level"
+    ],
+    "brief": "Verhältnis von Tagesumsatz zu Grundumsatz für dieselben 24 Stunden.",
+    "detail": "Bei einem PAL von 1,6 beträgt der gesamte Tagesumsatz das 1,6-Fache des Grundumsatzes.",
+    "links": [
+      "03/factors",
+      "03/schedule",
+      "11/energy"
+    ],
+    "related": [
+      "par",
+      "basal-metabolic-rate",
+      "energy-expenditure"
+    ]
+  },
+  {
+    "id": "par",
+    "term": "Aktivitätsfaktor einer Tätigkeit",
+    "aliases": [
+      "PAR",
+      "Physical Activity Ratio"
+    ],
+    "brief": "Verhältnis der Stoffwechselleistung bei einer Tätigkeit zur Grundumsatzleistung.",
+    "detail": "180 W bei der Tätigkeit geteilt durch 60 W Grundumsatz ergeben einen PAR von 3.",
+    "links": [
+      "03/factors",
+      "03/schedule"
+    ],
+    "related": [
+      "pal",
+      "met"
+    ]
+  },
+  {
+    "id": "met",
+    "term": "Metabolisches Äquivalent",
+    "aliases": [
+      "MET"
+    ],
+    "brief": "Maß für die Intensität einer Tätigkeit im Verhältnis zu einem standardisierten Ruhewert.",
+    "detail": "Bei Erwachsenen entspricht 1 MET vereinbarungsgemäß 3,5 ml Sauerstoff pro Kilogramm Körpermasse und Minute.",
+    "links": [
+      "03/factors"
+    ],
+    "related": [
+      "par",
+      "pal"
+    ]
+  },
+  {
+    "id": "activity-expenditure",
+    "term": "Leistungsumsatz",
+    "aliases": [
+      "Aktivitätsenergieverbrauch"
+    ],
+    "brief": "Zusätzlicher Energieaufwand für körperliche Aktivität oberhalb des Ruheverbrauchs.",
+    "detail": "Verbraucht eine Stunde Bewegung insgesamt 300 kcal und dieselbe Zeit in Ruhe 60 kcal, entfallen 240 kcal auf die Aktivität.",
+    "links": [
+      "03/components",
+      "03/replacement"
+    ],
+    "related": [
+      "energy-expenditure",
+      "resting-metabolic-rate"
+    ]
+  },
+  {
+    "id": "thermogenesis",
+    "term": "Thermogenese",
+    "aliases": [
+      "Wärmebildung"
+    ],
+    "brief": "Erzeugung von Wärme im Körper durch Stoffwechselvorgänge.",
+    "detail": "Nach dem Essen erhöht die Verarbeitung der Nahrung die Wärmebildung.",
+    "links": [
+      "03/food",
+      "03/heat"
+    ],
+    "related": [
+      "thermic-effect",
+      "heat-balance"
+    ]
+  }
+]

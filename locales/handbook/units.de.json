@@ -1,0 +1,62 @@
+[
+  {
+    "id": "mass", "title": "Masse", "symbol": "m", "aliases": ["Kilogramm", "Gramm", "Milligramm", "Mikrogramm", "mcg", "Nanogramm"],
+    "intro": "Ein Milligramm entspricht 1 000 Mikrogramm. Achte beim Vergleich von Lebensmitteln und Referenzwerten zuerst auf die Vorsilbe.",
+    "example": "330 µg Folat-Äquivalente kannst du auch als 0,33 mg Folat-Äquivalente schreiben. Die Art des Vitamins ändert sich durch das Umrechnen nicht.",
+    "value": 330, "from": "µg", "to": "mg", "links": ["07/units", "11/units"]
+  },
+  {
+    "id": "volume", "title": "Volumen", "symbol": "V", "aliases": ["Liter", "Milliliter", "Deziliter", "Mikroliter", "Kubikmeter"],
+    "intro": "Das Volumen gibt an, wie viel Raum ein Stoff einnimmt. Ein Liter entspricht einem Kubikdezimeter und damit 1 000 Millilitern.",
+    "example": "Ein Glas mit 250 mL fasst 0,25 L. Wie viel sein Inhalt wiegt, hängt von der Dichte der Flüssigkeit ab.",
+    "value": 250, "from": "mL", "to": "L", "links": ["11/portion", "10/water"]
+  },
+  {
+    "id": "energy", "title": "Energie", "symbol": "E", "aliases": ["Joule", "Kilojoule", "Megajoule", "Kalorien", "Kilokalorien", "Wattstunden"],
+    "intro": "Die SI-Einheit der Energie ist das Joule. Hier gilt die thermochemische Kalorie mit exakt 4,184 J. Eine Kilokalorie entspricht daher 4,184 kJ.",
+    "example": "600 kcal entsprechen 2 510,4 kJ. Auf Etiketten können getrennt gerundete Brennwertfaktoren zu kleinen Abweichungen führen.",
+    "value": 600, "from": "kcal", "to": "kJ", "links": ["03/units", "03/food"]
+  },
+  {
+    "id": "power", "title": "Leistung", "symbol": "P", "aliases": ["Watt", "Kilowatt", "Energieumsatz", "Kilokalorien pro Tag"],
+    "intro": "Leistung ist Energie pro Zeit. Ein Watt entspricht einem Joule pro Sekunde. Für einen Tageswert verteilt der Rechner die Energie gleichmäßig auf 86 400 Sekunden.",
+    "example": "2 160 kcal pro Tag entsprechen im Mittel 104,6 W. Die momentane Leistung kann erheblich davon abweichen.",
+    "value": 2160, "from": "kcal/d", "to": "W", "links": ["03/power", "03/integral"]
+  },
+  {
+    "id": "time", "title": "Zeit", "symbol": "t", "aliases": ["Sekunden", "Minuten", "Stunden", "Tage"],
+    "intro": "Eine Stunde hat 60 Minuten, eine Minute 60 Sekunden. Das Zeichen d steht hier für einen Zeitraum von 24 Stunden.",
+    "example": "In einer Wochenbilanz entsprechen sieben Tage 168 Stunden.",
+    "value": 7, "from": "d", "to": "h", "links": ["11/units", "03/power"]
+  },
+  {
+    "id": "amount", "title": "Stoffmenge", "symbol": "n", "aliases": ["Mol", "Millimol", "Mikromol", "Nanomol"],
+    "intro": "Die Stoffmenge erfasst die Anzahl bestimmter Teilchen. Gib immer an, ob du zum Beispiel Natriumionen oder Glukosemoleküle zählst.",
+    "example": "5 mmol Glukose sind 0,005 mol Glukose. Für den Schritt von Mol zu Gramm brauchst du die molare Masse der jeweiligen Substanz.",
+    "value": 5, "from": "mmol", "to": "mol", "links": ["08/mole", "08/concentration"]
+  },
+  {
+    "id": "concentration", "title": "Massenkonzentration", "symbol": "β", "aliases": ["Milligramm pro Deziliter", "Gramm pro Liter"],
+    "intro": "Teile die Masse eines gelösten Stoffs durch das Volumen der Lösung. Ein Deziliter ist ein Zehntelliter.",
+    "example": "10 mg pro dL entsprechen 100 mg pro L. Der Zahlenwert wird größer, weil sich die Angabe auf mehr Flüssigkeit bezieht.",
+    "value": 10, "from": "mg/dL", "to": "mg/L", "links": ["08/concentration", "10/concentration"]
+  },
+  {
+    "id": "molarity", "title": "Stoffmengenkonzentration", "symbol": "c", "aliases": ["Molarität", "Millimol pro Liter"],
+    "intro": "Teile die Stoffmenge durch das Volumen der Lösung. Für die Umrechnung von mmol/L in mg/L brauchst du zusätzlich die molare Masse.",
+    "example": "Eine Lösung mit 2 mmol gelöstem Stoff pro Liter enthält 2 000 µmol pro Liter.",
+    "value": 2, "from": "mmol/L", "to": "µmol/L", "links": ["08/concentration", "10/ions"]
+  },
+  {
+    "id": "fraction", "title": "Anteil", "symbol": "x", "aliases": ["Prozent", "Promille", "Bruchteil", "parts per million"],
+    "intro": "Ein Anteil vergleicht einen Teil mit dem Ganzen. Die Einheit 1 bezeichnet den reinen Zahlenwert. Prozent bedeutet pro Hundert, Promille pro Tausend und ppm pro Million.",
+    "example": "0,25 entspricht 25 %. Der Bezugswert bleibt derselbe, etwa die Energie des gesamten Tages.",
+    "value": 0.25, "from": "1", "to": "%", "links": ["11/label", "11/range"]
+  },
+  {
+    "id": "density", "title": "Energiedichte", "symbol": "E/m", "aliases": ["Brennwert", "Energie pro Gramm"],
+    "intro": "Die Energiedichte setzt den Brennwert ins Verhältnis zur Masse. Hier kannst du die Energieeinheit und die Bezugsmenge gleichzeitig umstellen.",
+    "example": "150 kcal pro 100 g entsprechen 1,5 kcal oder 6,276 kJ pro Gramm.",
+    "value": 150, "from": "kcal/100 g", "to": "kJ/g", "links": ["03/food", "11/portion"]
+  }
+]
