@@ -1,0 +1,361 @@
+[
+  {
+    "id": "linkage",
+    "short": "Glykosidische Bindung",
+    "title": "Wie hängen zwei Glukoseringe zusammen?",
+    "lead": "Beim Abbau von Kartoffelstärke entstehen unter anderem Paare aus zwei Glukosebausteinen. Ein solches Paar heißt Maltose. Ein Sauerstoffatom verbindet die beiden Ringe.",
+    "body": "Jeder Glukosering hat ein eigenes C1. In der offenen Kette gehört dieses Atom zur Aldehydgruppe. Im Ring ist es das anomere C, an dem sich die α- und die β-Form unterscheiden. Bei Maltose ist nur eines der beiden anomeren C-Atome an der Verknüpfung beteiligt.",
+    "steps": [
+      [
+        "Den Weg über das O verfolgen",
+        "Gehe vom C1 des ersten Rings über das verbindende O zum C4 des zweiten Rings. Eine solche Verknüpfung eines anomeren C-Atoms mit einem anderen Baustein über Sauerstoff heißt O-glykosidische Bindung. Das verbindende O liegt außerhalb der beiden Ringe. Jeder Ring besitzt zusätzlich sein eigenes O."
+      ],
+      [
+        "Was α(1→4) bedeutet",
+        "Die 1 und die 4 nennen die beiden C-Positionen. Der Pfeil legt die Leserichtung fest. Das α beschreibt die Stellung der Bindung am C1 des ersten Rings. Bei der D-Glukose weist sie zur anderen Ringseite als die CH₂OH-Gruppe an C5. Ein β an derselben Stelle würde die gleiche Seite wie CH₂OH bezeichnen."
+      ],
+      [
+        "Wie viele Atome bleiben?",
+        "Vergleiche zwei OH-Gruppen an den Verbindungsstellen mit der fertigen Brücke. Aus zwei O und zwei H bleibt ein O zwischen den C-Atomen. Die Differenz entspricht einem H₂O. Eine solche Verknüpfung unter Abgabe eines kleinen Moleküls heißt Kondensation. Das ist hier eine Atombilanz. Beim Aufbau von Stärke übertragen Pflanzen den Glukosebaustein von einem Trägermolekül auf eine vorhandene Kette."
+      ],
+      [
+        "Warum nur ein Ring aufgehen kann",
+        "Am C1 des zweiten Rings bleibt die OH-Gruppe frei. Dieser Ring kann sich öffnen und wieder schließen. Die dabei auftretende Aldehydgruppe kann in einer Nachweisreaktion Elektronen an Metallionen abgeben. Diese elektrisch geladenen Teilchen nehmen die Elektronen auf und werden dabei reduziert. Daher heißt diese Seite das reduzierende Ende. Am C1 des ersten Rings hält die Brücke die Ringform fest. Dort liegt das nicht reduzierende Ende."
+      ]
+    ],
+    "example": [
+      "Zwei Glukosemoleküle zählen",
+      "Zweimal C₆H₁₂O₆ ergibt zusammen 12 C, 24 H und 12 O. Ziehe für die eine Verknüpfung 2 H und 1 O ab. Die Summenformel der Maltose lautet C₁₂H₂₂O₁₁."
+    ],
+    "check": [
+      "Der zweite Ring der Maltose öffnet und schließt sich. Kann sich dadurch die α(1→4)-Bindung in eine β(1→4)-Bindung verwandeln?",
+      "Nein. Die Stellung kann sich am freien C1 des zweiten Rings ändern. Das α der Verbindung beschreibt das C1 des ersten Rings. Dessen Bindung bleibt bestehen."
+    ],
+    "related": [
+      [
+        "Redoxchemie",
+        "Die Aufnahme von Elektronen heißt Reduktion, die Abgabe Oxidation. Wenn sich die Metallionen durch den Zucker reduzieren lassen, wird gleichzeitig der Zucker oxidiert."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Zweifachzucker und reduzierende Enden",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ],
+      [
+        "OpenStax · Warum Zucker als Reduktionsmittel wirken können",
+        "https://openstax.org/books/organic-chemistry/pages/25-6-reactions-of-monosaccharides"
+      ],
+      [
+        "Pfister und Zeeman · Wie Pflanzen Stärke aufbauen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919380/"
+      ]
+    ]
+  },
+  {
+    "id": "pairs",
+    "short": "Zweifachzucker",
+    "title": "Warum spaltet Laktase Milchzucker und keine Maltose?",
+    "lead": "Zwei miteinander verknüpfte Einfachzucker bilden einen Zweifachzucker, auch Disaccharid genannt. Dazu gehören die Saccharose im Apfel, die Maltose aus dem Stärkeabbau und die Laktose in der Milch.",
+    "body": "Alle drei haben die Summenformel C₁₂H₂₂O₁₁. Für die Verdauung ist entscheidend, welche Bausteine verbunden sind, wo sie sich treffen und wie sie dort im Raum stehen.",
+    "steps": [
+      [
+        "Mit Wasser zurück zu den Bausteinen",
+        "Bei der Spaltung einer glykosidischen Bindung wird ein Wassermolekül verbraucht. Diesen Vorgang nennt man Hydrolyse. An der einen Seite kommt eine OH-Gruppe hinzu, an der anderen ein H zum Brückensauerstoff. So entstehen zwei freie OH-Gruppen. Die Bilanz lautet C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆."
+      ],
+      [
+        "Welche Kontakte ein Enzym braucht",
+        "Der Stoff, den ein Enzym umsetzt, heißt Substrat. Er bindet in einem Bereich des Enzyms, dem aktiven Zentrum. Kontakte mit bestimmten OH-Gruppen halten den Zucker dort in einer günstigen Lage für die Spaltung. In Laktose ist Galaktose über eine β(1→4)-Bindung mit Glukose verbunden. In Maltose verbindet eine α(1→4)-Bindung zwei Glukosebausteine. Damit ändern sich die Lage der OH-Gruppe an C4 des ersten Bausteins und der Verlauf der Brücke."
+      ],
+      [
+        "Drei Enzyme an der Dünndarmwand",
+        "Laktase spaltet Laktose. Saccharase-Isomaltase kann Saccharose und Maltose spalten. Auch Maltase-Glukoamylase setzt Maltose um. Zwei verschiedene Enzyme können also dieselbe Reaktion beschleunigen. Der Versuch zeigt ausgewählte Reaktionen. Wie schnell oder vollständig sie in deinem Darm ablaufen, lässt sich daraus nicht ablesen."
+      ]
+    ],
+    "example": [
+      "Zwei gebundene Zentren im Haushaltszucker",
+      "Bei Fruktose sitzt die C=O-Gruppe der offenen Form an C2. Deshalb ist im Ring C2 das anomere C. In Saccharose verbindet die Brücke beide anomeren Zentren, C1 der α-Glukose und C2 der β-Fruktose. Das bedeutet α(1↔2)β. Es bleibt kein reduzierendes Ende. Bei Laktose ist C1 der Glukose frei."
+    ],
+    "check": [
+      "Ein unbekannter Zweifachzucker aus dem Versuch liefert nach vollständiger Hydrolyse Glukose und Galaktose. Welcher war es? Würde die Summenformel allein genügen?",
+      "Es war Laktose. Nur sie enthält unter den drei Proben Galaktose. Die Summenformel ist für alle drei Paare identisch."
+    ],
+    "related": [
+      [
+        "Experimentelle Kontrollen",
+        "Ein Ansatz mit Laktose zeigt, ob die Laktase überhaupt aktiv ist. Bleibt auch diese Probe unverändert, lässt sich aus einem Fehlschlag mit Maltose wenig über die Erkennung des Substrats folgern."
+      ]
+    ],
+    "sources": [
+      [
+        "Amiri und Naim · Zuckerspaltende Enzyme im menschlichen Dünndarm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5691722/"
+      ],
+      [
+        "OpenStax · Zweifachzucker und reduzierende Enden",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ],
+      [
+        "OpenStax · Enzyme und ihre aktiven Zentren",
+        "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      ]
+    ]
+  },
+  {
+    "id": "hydrolysis",
+    "short": "Wasserbilanz",
+    "title": "Wie werden aus 990 g Glukoseketten 1 080 g freie Glukose?",
+    "lead": "Bei der Hydrolyse werden Atome aus Wasser Teil der Produkte. Je länger die Kette, desto mehr Bindungen musst du spalten, bis alle Glukosemoleküle einzeln vorliegen.",
+    "body": "Für die Rechnung steht n für die Anzahl der Bausteine in einem Molekül. Betrachte zunächst eine einzige unverzweigte Kette mit einem reduzierenden und einem nicht reduzierenden Ende. Im Modell löst du bei jedem Schritt einen Baustein von links ab.",
+    "steps": [
+      [
+        "Die erste Verbindung zählt erst beim zweiten Baustein",
+        "Ein einzelner Baustein hat noch keinen Nachbarn. Jeder weitere bringt genau eine Verknüpfung hinzu. Insgesamt sind es also n − 1. Für sechs Bausteine brauchst du fünf Verknüpfungen und für die vollständige Spaltung fünf Wassermoleküle pro Kette."
+      ],
+      [
+        "Die Formel der Kette bestimmen",
+        "Sechs freie Glukosemoleküle enthalten zusammen 36 C, 72 H und 36 O. Die fünf Verknüpfungen verringern diese Summe um fünf H₂O, also um 10 H und 5 O. Für die Kette bleibt C₃₆H₆₂O₃₁. Allgemein bleiben alle 6n C-Atome erhalten. Die Zahl der H-Atome ist 12n − 2(n − 1) = 10n + 2, die der O-Atome 6n − (n − 1) = 5n + 1."
+      ],
+      [
+        "Von Molekülen zu Gramm",
+        "Mit gerundeten Atommassen ergibt sich für Glukose eine molare Masse von 180 g/mol, für Wasser 18 g/mol. Für die Kette rechnest du daher M = [180n − 18(n − 1)] g/mol = (162n + 18) g/mol. Die 18 am Ende bleibt, weil die Kette eine Verbindung weniger als Bausteine hat."
+      ],
+      [
+        "Bruchstücke oder freie Glukose?",
+        "Jeder Schnitt erhöht die Zahl der Stücke um eins. Nach vier Schnitten an der Sechserkette liegen im Modell vier einzelne Glukosemoleküle und ein Paar vor. Der letzte Schnitt trennt das Paar und setzt damit zwei Glukosemoleküle gleichzeitig frei. Bei Schnitten im Inneren können andere Zwischenprodukte entstehen."
+      ]
+    ],
+    "example": [
+      "Ein Mol Sechserketten",
+      "Setze n = 6 ein. Ein Mol dieser Ketten wiegt im Modell 162 × 6 + 18 = 990 g. Fünf Mol Wasser liefern weitere 5 × 18 = 90 g. Zusammen sind das 1 080 g. Die Gegenprobe mit sechs Mol Glukose ergibt 6 × 180 = 1 080 g."
+    ],
+    "check": [
+      "Ein einziger Schnitt teilt eine Achterkette in zwei Viererketten. Wie viele Bindungen und wie viele freie Glukosemoleküle bleiben?",
+      "Jede Viererkette hat drei Bindungen, zusammen sechs der ursprünglich sieben. Beide Stücke sind noch Ketten. Es gibt keine freie Glukose, obwohl ein Wassermolekül verbraucht wurde."
+    ],
+    "related": [
+      [
+        "Massenerhaltung",
+        "Lege vor dem Rechnen die Systemgrenze fest. Vergleichst du Kette und verbrauchtes Wasser gemeinsam mit den Produkten, bleibt die Masse erhalten."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Aufbau und Hydrolyse großer Moleküle",
+        "https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules"
+      ],
+      [
+        "BIPM · Die Einheit Mol",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ],
+      [
+        "Pfister und Zeeman · Wie Pflanzen Stärke aufbauen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919380/"
+      ]
+    ]
+  },
+  {
+    "id": "polymers",
+    "short": "Stärke und Cellulose",
+    "title": "Was unterscheidet den Vorrat der Kartoffel von ihrer Zellwand?",
+    "lead": "In einem Stärkekorn der Kartoffel und in den Cellulosefasern ihrer Zellwand findest du denselben Baustein, D-Glukose. Bei der vollständigen Zerlegung beider Stoffe im Labor kannst du daher dieselben Zuckermoleküle erhalten.",
+    "body": "Ein Molekül aus vielen verknüpften Bausteinen heißt Polymer. Ein eingebauter Zuckerbaustein heißt Zuckerrest. Ein Polymer aus vielen solchen Resten ist ein Polysaccharid oder Vielfachzucker. Für seine Eigenschaften kommt es darauf an, wie sich die Verknüpfung entlang der Kette wiederholt.",
+    "steps": [
+      [
+        "Zwei Bestandteile der Stärke",
+        "Die Stärke im Korn ist ein Gemisch. Amylose besteht überwiegend aus langen, kaum verzweigten Ketten mit α(1→4)-Bindungen. Diese Bindungen erlauben es der Kette, sich zu winden. Beim Amylopektin kommen zahlreiche α(1→6)-Bindungen hinzu. Über sie zweigen Seitenketten ab. Abschnitte benachbarter Ketten können sich paarweise zu einer Doppelschraube zusammenlagern."
+      ],
+      [
+        "Eine andere Stellung an C1",
+        "Tausche in Gedanken bei jeder Verknüpfung α(1→4) gegen β(1→4). Die Brücke verlässt den ersten Ring jetzt auf der anderen Seite. Wiederholt sich diese Anordnung, folgen die Glukosebausteine in der Cellulose abwechselnd um etwa eine halbe Drehung versetzt aufeinander. So entsteht eine gestreckte Kette."
+      ],
+      [
+        "Warum die Zellwand Zug aushält",
+        "Gestreckte Ketten können über weite Strecken dicht nebeneinanderliegen. Das H einer OH-Gruppe kann vom Sauerstoff einer benachbarten Gruppe angezogen werden. Viele solche Wasserstoffbrücken und weitere Kontakte stabilisieren die gebündelten Ketten. Die entstehenden Fasern tragen zur Festigkeit der Zellwand bei."
+      ],
+      [
+        "Welche Bindungen der Mensch erreicht und spaltet",
+        "Die α-Amylase des Menschen spaltet im Inneren zugänglicher Stärkeketten α(1→4)-Bindungen. Für die langen β(1→4)-Glukoseketten der Cellulose fehlt uns ein passendes Verdauungsenzym. Laktase erkennt zwar eine β(1→4)-Bindung, doch bei Laktose steht an der ersten Position Galaktose. Die Angabe β allein reicht für die Vorhersage nicht aus."
+      ]
+    ],
+    "example": [
+      "Eine Bindung als Vergleich",
+      "Bei einer Teilspaltung von Cellulose kann ein Glukosepaar mit einer β(1→4)-Bindung übrig bleiben. Es heißt Cellobiose. Vergleiche es mit Maltose. Zwei Glukosebausteine und je eine Brücke ergeben in beiden Fällen C₁₂H₂₂O₁₁. Hier unterscheidet sich allein die Stellung an der Verknüpfung."
+    ],
+    "check": [
+      "Eine Pflanze bildet weniger Verzweigungen in ihrem Amylopektin. Würde daraus Cellulose?",
+      "Nein. Die Zahl der Äste ändert sich, die verbleibenden Kettenstücke enthalten weiterhin α(1→4)-Bindungen. Für Cellulose bräuchtest du β(1→4)-Bindungen zwischen den Glukosebausteinen."
+    ],
+    "related": [
+      [
+        "Werkstoffkunde",
+        "Zugfestigkeit beschreibt, welche Zugspannung ein Material vor dem Reißen aushält. In einer Zellwand beeinflusst auch die Richtung der Fasern, wie sich das Gewebe unter Last verformt."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Cellulose, Stärke und Glykogen",
+        "https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis"
+      ],
+      [
+        "Pfister und Zeeman · Wie Pflanzen Stärke aufbauen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919380/"
+      ],
+      [
+        "OpenStax · Kohlenhydrate, besonders Abbildungen 3.9 und 3.10",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ]
+    ]
+  },
+  {
+    "id": "branching",
+    "short": "Verzweigungen",
+    "title": "Wie viele Enden kann eine Kette aus 24 Bausteinen haben?",
+    "lead": "Wie die Kartoffel kann auch dein Körper Glukose in verzweigten Molekülen speichern. Der Speicherstoff in Leber und Muskeln heißt Glykogen. Seine Äste liegen meist dichter beieinander als im Amylopektin der Kartoffel.",
+    "body": "Betrachte ein vereinfachtes Molekül mit 24 Glukosebausteinen. Alle hängen zusammen. Die Wege zwischen ihnen bilden keine geschlossene Schleife. Dabei zählt jeder Glukosering als ein einziger Baustein.",
+    "steps": [
+      [
+        "Zwei Richtungen an einer Verzweigung",
+        "Beginne am Ende mit dem freien C1. Folge der Kette von dort zum anderen Ende. Normalerweise hängt der nächste Baustein mit seinem C1 über ein O am C4 deines aktuellen Bausteins. An einer Verzweigung hängt zusätzlich der erste Baustein eines Seitenasts am C6. Diese Verbindung heißt α(1→6). Du kannst jetzt in zwei Richtungen weitergehen."
+      ],
+      [
+        "Welche Enden hinzukommen",
+        "An jeder äußeren Spitze steckt das C1 des letzten Bausteins bereits in einer Bindung. Diese Spitze ist ein nicht reduzierendes Ende. Eine unverzweigte Kette hat genau eine solche Spitze. Jede Gabelung ersetzt einen weiterführenden Weg durch zwei und schafft damit eine zusätzliche Spitze. Für b Gabelungen erhältst du b + 1 nicht reduzierende Enden."
+      ],
+      [
+        "Warum die Zahl der Bindungen gleich bleibt",
+        "Auch am Beginn eines Seitenasts verbindet genau eine Bindung den neuen Baustein mit dem bisherigen Molekül. Damit gilt weiterhin n − 1. Bei gleicher Bausteinzahl ändert sich durch die Verzweigung weder die Summenformel noch der Wasserbedarf für die vollständige Hydrolyse."
+      ],
+      [
+        "Was das für Glykogen bedeutet",
+        "Enzyme können Glykogen an mehreren äußeren Spitzen gleichzeitig verlängern oder abbauen. Die Zahl der Spitzen sagt, wo sie ansetzen können. Wie viele Enzyme tatsächlich arbeiten, hängt auch von ihrer Verfügbarkeit und vom Platz zwischen den Ästen ab. Im Glykogen kann das innere C1 an ein Protein namens Glykogenin gebunden sein. Unser Modell lässt dieses Protein weg."
+      ]
+    ],
+    "example": [
+      "Drei Äste bei gleicher Masse",
+      "24 Bausteine ergeben 23 Bindungen. Sind drei davon α(1→6)-Bindungen an Gabelungen, bleiben 23 − 3 = 20 α(1→4)-Bindungen. Außen findest du 3 + 1 = 4 nicht reduzierende Enden. Hinzu kommt im Modell ein einziges reduzierendes Ende."
+    ],
+    "check": [
+      "Du spaltest ausschließlich die drei Bindungen, an denen die Äste ansetzen. Wie viele getrennte Ketten und wie viele reduzierende Enden erhältst du?",
+      "Jeder Schnitt erhöht die Zahl der Moleküle um eins. Aus einem werden vier. An jeder gelösten Verzweigung wird ein C1 frei. Mit dem ursprünglichen reduzierenden Ende sind es vier."
+    ],
+    "related": [
+      [
+        "Graphentheorie",
+        "Stell jeden Baustein als Knoten und jede Verbindung als Kante dar. Ein zusammenhängendes Netz ohne geschlossene Wege heißt Baum. In einem Baum mit n Knoten gibt es genau n − 1 Kanten."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Aufbau und Abbau von Glykogen",
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      [
+        "Pfister und Zeeman · Wie Pflanzen Stärke aufbauen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919380/"
+      ],
+      [
+        "OpenStax · Kohlenhydrate, besonders Abbildungen 3.9 und 3.10",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ]
+    ]
+  },
+  {
+    "id": "cooking",
+    "short": "Stärke beim Kochen",
+    "title": "Was ändert sich beim Kochen, wenn die Glukoseketten erhalten bleiben?",
+    "lead": "Eine rohe Kartoffel enthält bereits die α(1→4)-Bindungen, die unsere Amylase spalten kann. Trotzdem zerlegt sie einen Teil der rohen Stärke nur schwer.",
+    "body": "Die passende Bindung muss bis ins aktive Zentrum des Enzyms gelangen. Dafür ist entscheidend, wie dicht die Ketten im Stärkekorn beieinanderliegen. Diese Anordnung verändert sich beim Garen und später beim Abkühlen.",
+    "steps": [
+      [
+        "Zwei Arten von Zusammenhalt",
+        "Innerhalb einer Kette verbinden glykosidische Bindungen die einzelnen Glukosebausteine. Zwischen benachbarten Kettenabschnitten wirken schwächere Kräfte, darunter Wasserstoffbrücken. Manche Abschnitte des Amylopektins sind im Korn in regelmäßig wiederkehrenden Mustern angeordnet. Solche Bereiche heißen kristallin."
+      ],
+      [
+        "Wie heißes Wasser die Ordnung verändert",
+        "Beim Erhitzen mit ausreichend Wasser bewegen sich die Kettenabschnitte stärker. Wasser bildet selbst Wasserstoffbrücken mit OH-Gruppen der Stärke. Die regelmäßige Packung bricht teilweise auf, das Korn quillt und manche Ketten treten aus. Das nennt man Verkleisterung. Die meisten glykosidischen Bindungen bleiben erhalten. Amylase erreicht nun mehr davon."
+      ],
+      [
+        "Was nach dem Abkühlen übrig bleibt",
+        "Bewegliche Kettenabschnitte können sich beim Abkühlen und Lagern erneut ausrichten und dicht zusammenlagern. Diesen Vorgang nennt man Retrogradation. Ein Teil der Stärke kann dadurch der Verdauung im Dünndarm entgehen und in den Dickdarm gelangen. Diesen Anteil nennt man resistente Stärke. Auch in der rohen Knolle gibt es resistente Stärke, dort aufgrund der ursprünglichen Kornstruktur."
+      ]
+    ],
+    "example": [
+      "Was ein Labor in Kartoffeln gemessen hat",
+      "Raatz und ihr Team untersuchten drei Kartoffelsorten, jeweils gekocht oder gebacken. Über Sorten und Zubereitungen gemittelt fanden sie je 100 g Kartoffeln in den heißen Proben 3,00 g resistente Stärke und in den gekühlten 4,27 g. Das sind 4,27 − 3,00 = 1,27 g mehr je 100 g. Gemessen wurde die Zusammensetzung der Proben. Wie sich ein Blutwert nach dem Essen ändert, bleibt damit offen."
+    ],
+    "check": [
+      "Eine Probe ergibt nach zehn Minuten mit Amylase weniger Spaltprodukte als eine andere. Belegt das schon, dass mehr Stärke bis in den Dickdarm gelangt?",
+      "Nein. Die Spaltung könnte anfangs langsamer sein und später aufholen. Du müsstest unter vergleichbaren Bedingungen prüfen, wie viel Stärke am Ende der Dünndarmverdauung übrig bleibt."
+    ],
+    "related": [
+      [
+        "Kristallographie",
+        "Mit Röntgenbeugung lassen sich regelmäßig geordnete Bereiche in Stärkekörnern untersuchen. So kann man eine Änderung der Packung unabhängig von der Zuckermenge nachweisen."
+      ]
+    ],
+    "sources": [
+      [
+        "Kartoffelstärke · Verkleisterung und Retrogradation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6267054/"
+      ],
+      [
+        "Das SPUD-Projekt · Verarbeitung und resistente Stärke",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7984060/"
+      ],
+      [
+        "Raatz et al. (2016) · Resistente Stärke in Kartoffeln, Tabelle 1",
+        "https://pubmed.ncbi.nlm.nih.gov/27132853/"
+      ]
+    ]
+  },
+  {
+    "id": "fibre",
+    "short": "Ballaststoffe",
+    "title": "Warum zählt Cellulose zu den Ballaststoffen, obwohl sie aus Glukose besteht?",
+    "lead": "Deine Zellen können Glukose verwerten. Die Glukosebausteine der Cellulose in einer Apfelzellwand bleiben deinen Verdauungsenzymen jedoch weitgehend verschlossen. Cellulose ist ein Ballaststoff.",
+    "body": "Für die EU-Kennzeichnung zählen natürlich im verzehrten Lebensmittel vorkommende Kohlenhydratketten mit mindestens drei Bausteinen zu den Ballaststoffen, wenn der menschliche Dünndarm sie weder verdaut noch aufnimmt. Bei aus Rohstoffen gewonnenen oder künstlich hergestellten Ketten muss außerdem eine günstige Wirkung auf den Körper wissenschaftlich belegt sein.",
+    "steps": [
+      [
+        "Was sich in Wasser löst",
+        "Cellulose bleibt als unlösliche Faser erhalten. Die Zellwände im Apfel enthalten auch Pektine, eine Gruppe von Vielfachzuckern. Ein Teil davon kann in Wasser in Lösung gehen. Löslichkeit beschreibt, ob sich einzelne Ketten im Wasser verteilen können. Dabei können ihre glykosidischen Bindungen vollständig erhalten bleiben."
+      ],
+      [
+        "Wie zäh die Flüssigkeit wird",
+        "Viskosität ist ein Maß für den Widerstand einer Flüssigkeit gegen das Fließen. Lange gelöste Ketten können sich gegenseitig in ihrer Bewegung behindern und die Flüssigkeit zäh machen. Das hängt unter anderem von ihrer Länge und ihrer Menge pro Volumen ab. Kurze lösliche Ketten können die Flüssigkeit dagegen fast so dünnflüssig lassen wie zuvor."
+      ],
+      [
+        "Was Darmbakterien damit anfangen",
+        "Im Dickdarm besitzen manche Bakterien Enzyme für Bindungen, die unsere eigenen Enzyme nicht spalten. Sie können die freigesetzten Bausteine ohne Sauerstoff weiter umsetzen. Das nennt man Fermentation. Wie weit ein Stoff auf diesem Weg abgebaut werden kann, heißt Fermentierbarkeit. Sie hängt auch davon ab, welche Bakterien vorhanden sind."
+      ]
+    ],
+    "example": [
+      "Ein löslicher Ballaststoff mit geringer Viskosität",
+      "Inulin aus der Zichorienwurzel besteht überwiegend aus verknüpften Fruktosebausteinen. Kurzkettige Anteile lösen sich gut in Wasser und verdicken es nur wenig. Viele Darmbakterien können solche Ketten verwerten. Gute Löslichkeit, geringe Viskosität und gute Fermentierbarkeit können also zusammen auftreten."
+    ],
+    "check": [
+      "Zwei Proben enthalten je 5 g Ballaststoffe in 200 ml Wasser. Eine fließt deutlich langsamer. Welche Eigenschaft kannst du daraus bei gleicher Temperatur und gleichem Messverfahren ableiten?",
+      "Unter diesen Bedingungen hat die langsamer fließende Probe eine höhere Viskosität. Wie viel davon gelöst ist und welcher Anteil im Dickdarm fermentiert werden kann, müsstest du getrennt untersuchen."
+    ],
+    "related": [
+      [
+        "Rheologie",
+        "Die Lehre vom Fließen und Verformen erklärt, warum sich die gemessene Viskosität mancher Mischungen mit der Rührgeschwindigkeit ändert. Für Vergleiche müssen die Messbedingungen übereinstimmen."
+      ]
+    ],
+    "sources": [
+      [
+        "Verordnung (EU) Nr. 1169/2011 · Anhang I, Nummer 12",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ],
+      [
+        "Ballaststoffe · Über die Einteilung nach Löslichkeit hinaus",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6537190/"
+      ],
+      [
+        "Ballaststoffe im Darm · Eigenschaften verschiedener Fasern",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6770883/"
+      ]
+    ]
+  }
+]

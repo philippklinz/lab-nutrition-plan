@@ -1,0 +1,464 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "Explain the observations in your own words. All calculations use basic arithmetic. The label and comparison table are examples created for this test.",
+    "tasks": [
+      {
+        "chapter": "basics",
+        "prompt": "A packet of potato flakes lists 75 g of carbohydrate per 100 g, of which 2 g are sugars. Ben thinks digestion could release at most 2 g of glucose. What has he missed? Use the building blocks of starch to explain.",
+        "solution": "The 2 g covers only single and double sugars. Starch also counts as carbohydrate. Many glucose units are linked together in starch. Digestion breaks the links, so the starch can supply much more glucose.",
+        "rubric": [
+          "I explain that starch counts towards carbohydrate and falls outside the sugars line.",
+          "I explain how digestion releases glucose from starch."
+        ]
+      },
+      {
+        "chapter": "stores",
+        "prompt": "A plant cell uses up some of its starch reserves. Its rigid outer layer stays intact. Which observation fits?",
+        "options": [
+          "Cellulose fibres are missing from the cell wall.",
+          "The starch granules inside the cell have shrunk.",
+          "The cell has used up its nucleus."
+        ],
+        "correct": 1,
+        "solution": "The tuber stores starch in granules inside its cells. As it sprouts, it can use these stores to supply building blocks for growth. Cellulose fibres in the wall still support the cell."
+      },
+      {
+        "chapter": "atoms",
+        "prompt": "You build three separate molecules of glucose. One molecule has the formula C₆H₁₂O₆. How many balls do you need in total if each ball stands for one atom?",
+        "answer": 72,
+        "tolerance": 0,
+        "unit": "balls",
+        "solution": "Each molecule needs 6 balls for carbon, 12 for hydrogen and 6 for oxygen. That makes 6 + 12 + 6 = 24. Three molecules take 3 × 24 = 72 balls."
+      },
+      {
+        "chapter": "pairs",
+        "prompt": "An enzyme splits each of four identical sugar pairs in a sample. You count four glucose molecules and four fructose molecules at the end. Which sugar was in the sample to begin with?",
+        "options": [
+          "Maltose",
+          "Lactose",
+          "Sucrose"
+        ],
+        "correct": 2,
+        "solution": "Each sucrose molecule yields one glucose and one fructose. Four maltose molecules would give eight glucose molecules. Lactose would give galactose alongside glucose."
+      },
+      {
+        "chapter": "polymers",
+        "prompt": "Starch and cellulose both consist of glucose units. Mia says that our digestive enzymes should therefore break them down equally well. How does their construction differ? Why does this matter during digestion?",
+        "solution": "The units are linked in different ways. In cellulose, for example, alternate units are turned over relative to their neighbours. An enzyme has to fit the site of a link. We have enzymes for the links in starch. We lack the enzyme needed to cut the links in cellulose.",
+        "rubric": [
+          "I describe how the links between units differ.",
+          "I explain why our enzymes can only split certain links."
+        ]
+      },
+      {
+        "chapter": "cooking",
+        "prompt": "A potato takes up water during cooking. What happens to its starch?",
+        "options": [
+          "The starch granules swell and the chains become easier for enzymes to reach.",
+          "Heat turns all the starch into free glucose.",
+          "Starch chains turn into new cellulose cell walls."
+        ],
+        "correct": 0,
+        "solution": "Heat and water loosen the ordered structure inside the granule. It swells. The long chains remain, but digestive enzymes can usually reach them more easily."
+      },
+      {
+        "chapter": "fibre",
+        "prompt": "A type of fibre dissolves in water. Someone says this proves it also makes the water much thicker. How could you test that claim? What do you already know from the first observation?",
+        "solution": "So far you know that the fibre dissolves. How thick the solution becomes is a separate question. Time equal volumes of water and solution flowing through the same funnel at the same temperature. A much longer time for the solution would suggest that the fibre thickens it.",
+        "rubric": [
+          "I distinguish dissolving from thickening.",
+          "I describe a fair comparison of how the liquids flow."
+        ]
+      },
+      {
+        "chapter": "digestion",
+        "prompt": "An enzyme in the mouth has split a long stretch of starch into several shorter chains. What still needs to happen for the body to absorb the glucose through the small intestine?",
+        "options": [
+          "The short chains must first be rebuilt into starch in the blood.",
+          "Other enzymes must break the chains down to individual glucose molecules.",
+          "The chains only need to dissolve fully in water."
+        ],
+        "correct": 1,
+        "solution": "The first cuts shorten the chain. Other enzymes continue the work in the small intestine. Enzymes on its lining separate the last units. Dissolving a chain in water still leaves its units joined."
+      },
+      {
+        "chapter": "glycogen",
+        "prompt": "A runner needs glucose during a race. Both her liver and her leg muscles have stored glycogen. Which store can supply glucose directly to the blood? What do the leg muscles use their own store for?",
+        "solution": "The liver can break down glycogen and release free glucose into the blood to supply other organs. Muscle cells break down their own stores to supply energy for contraction.",
+        "rubric": [
+          "I identify the liver as a source of blood glucose.",
+          "I explain what the muscle uses its own glycogen for."
+        ]
+      },
+      {
+        "chapter": "portions",
+        "prompt": "You eat 200 g of apple. How many grams of bread would supply the same amount of carbohydrate according to the table?",
+        "table": [
+          [
+            "Food",
+            "Carbohydrate per 100 g"
+          ],
+          [
+            "Apple",
+            "11 g"
+          ],
+          [
+            "Bread",
+            "44 g"
+          ]
+        ],
+        "answer": 50,
+        "tolerance": 0,
+        "unit": "g of bread",
+        "solution": "The apple provides twice 11 g, or 22 g of carbohydrate. That is half the 44 g in 100 g of bread. Half of 100 g of bread is 50 g."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Connect molecular structure to digestion and metabolism. Show your working in open calculations. The experiments and food data were devised for this test.",
+    "tasks": [
+      {
+        "chapter": "groups",
+        "prompt": "The open chain of a sugar is HOCH₂–C(=O)–CH(OH)–CH(OH)–CH(OH)–CH₂OH. Number the carbons from left to right. Which description is correct?",
+        "options": [
+          "Aldehyde group at C1 and four OH groups",
+          "Ketone group at C2 and six OH groups",
+          "Aldehyde group at C2 and five OH groups",
+          "Ketone group at C2 and five OH groups"
+        ],
+        "correct": 3,
+        "solution": "C2 is double-bonded to oxygen and has two carbon neighbours. This identifies a ketone. Each end bears an OH group, and C3 to C5 bear one each. The double-bonded oxygen carries no H."
+      },
+      {
+        "chapter": "sugars",
+        "prompt": "The table describes two Fischer projections with an aldehyde group at C1 at the top and CH₂OH at C6 at the bottom. Each entry gives the side bearing the OH group. Assign each sugar to the D or L series, name it and explain the spatial difference. Could the molecular formula tell them apart?",
+        "table": [
+          [
+            "Carbon",
+            "A",
+            "B"
+          ],
+          [
+            "C2",
+            "right",
+            "right"
+          ],
+          [
+            "C3",
+            "left",
+            "left"
+          ],
+          [
+            "C4",
+            "right",
+            "left"
+          ],
+          [
+            "C5",
+            "right",
+            "right"
+          ]
+        ],
+        "solution": "The stereocentre furthest from the aldehyde group is C5. Both OH groups at C5 point right, placing both sugars in the D series. A is D-glucose and B is D-galactose. They differ in configuration only at C4, so they are epimers. C₆H₁₂O₆ gives the atom counts but leaves out their spatial arrangement.",
+        "rubric": [
+          "I use C5 to assign both sugars to the D series.",
+          "I identify A and B correctly and locate the difference at C4.",
+          "I explain what information the molecular formula omits."
+        ]
+      },
+      {
+        "chapter": "rings",
+        "prompt": "In a Haworth drawing of six-membered D-glucose, CH₂OH points up and the OH group at C1 points down. You dissolve this form in water. Which statement describes the change?",
+        "options": [
+          "You start with α-D-glucose. Ring opening and closure also produce β-D-glucose.",
+          "You start with β-D-glucose. Every ring closure produces only α-D-glucose.",
+          "You start with α-D-glucose. Conversion to β requires inversion at C5.",
+          "You start with β-D-glucose. The two forms differ in the number of atoms in the ring."
+        ],
+        "correct": 0,
+        "solution": "The two groups are on opposite faces of the ring, indicating the α form here. Opening restores the planar carbonyl group at C1. The ring can close again with either configuration at C1. The configuration at C5 stays the same."
+      },
+      {
+        "chapter": "hydrolysis",
+        "prompt": "A pure sample weighs 657 mg. Each molecule consists of eight glucose residues in an unbranched chain with two ends. How many mmol of free glucose does complete hydrolysis yield? Use 180 g/mol for glucose and 18 g/mol for water.",
+        "answer": 4,
+        "tolerance": 0,
+        "unit": "mmol of glucose",
+        "solution": "Eight units have seven links. The chain has a molar mass of 8 × 180 − 7 × 18 = 1,314 g/mol, equivalent to 1,314 mg/mmol. The sample contains 657 ÷ 1,314 = 0.5 mmol of chains, giving 0.5 × 8 = 4 mmol of glucose. As a check, 3.5 mmol of water adds 63 mg. The resulting 720 mg corresponds to 4 mmol of glucose."
+      },
+      {
+        "chapter": "absorption",
+        "prompt": "Only SGLT1 fails on the side of an intestinal cell facing the gut contents. Sucrose in the gut has already been fully hydrolysed. Which products are present? Use the transport model to trace each route to the liver and explain what changes.",
+        "solution": "The products are glucose and fructose. In the model, glucose enters the cell with Na⁺ through SGLT1. This route is lost. Fructose can still enter through GLUT5 if its concentration gradient favours entry. Both sugars would normally leave through GLUT2 on the blood side and travel to the liver in portal blood.",
+        "rubric": [
+          "I identify both products from the composition of sucrose.",
+          "I explain the loss of coupled uptake and the remaining route through GLUT5.",
+          "I identify GLUT2 on the blood side and the portal vein as the route to the liver."
+        ]
+      },
+      {
+        "chapter": "lactose",
+        "prompt": "After a serving of lactose, a volunteer’s breath hydrogen rises. The volunteer notices no symptoms. Explain how hydrogen could form. What can this observation tell you about tolerance?",
+        "solution": "With low lactase activity, intact lactose can reach the colon. Microbes may ferment it and produce hydrogen, some of which travels in the blood to the lungs. The rise is consistent with incomplete absorption. The volunteer had no symptoms with this serving. Tolerance at a different dose remains unknown.",
+        "rubric": [
+          "I connect incomplete digestion in the small intestine to microbial gas production.",
+          "I distinguish incomplete absorption from symptoms at this dose."
+        ]
+      },
+      {
+        "chapter": "glycolysis",
+        "prompt": "A cell converts three molecules of free glucose entirely to lactate. Account for the carbon and net ATP. Why does the cell need the final step from pyruvate to lactate when the respiratory chain cannot use NADH?",
+        "solution": "Three glucose molecules yield six pyruvates and then six lactates. The 3 × 6 = 18 carbon atoms are recovered as 6 × 3 = 18. Glycolysis makes four ATP and uses two per glucose, giving 3 × 2 = 6 ATP net. Reducing the six pyruvates consumes the six NADH formed. This restores the NAD⁺ that glycolysis needs to continue.",
+        "rubric": [
+          "I trace all 18 carbon atoms through pyruvate into six lactate molecules.",
+          "I calculate a net gain of six ATP.",
+          "I explain how lactate formation regenerates NAD⁺ for glycolysis."
+        ]
+      },
+      {
+        "chapter": "regulation",
+        "prompt": "A muscle cell contracts repeatedly. It takes up more glucose even though insulin concentration stays constant. Which explanation fits?",
+        "options": [
+          "Contraction replaces transport across the cell membrane with a direct route from blood to glycogen.",
+          "Glucagon splits glycogen in the blood to supply glucose to muscle.",
+          "Contraction can bring more GLUT4 to the cell membrane through another signalling pathway.",
+          "Every extra GLUT4 in the membrane requires an increase in insulin concentration."
+        ],
+        "correct": 2,
+        "solution": "Insulin and contraction can recruit GLUT4 to the surface through different signals. Given a favourable concentration gradient, more transporters increase the capacity for glucose uptake. Uptake alone therefore tells us little about the insulin level."
+      },
+      {
+        "chapter": "labels",
+        "prompt": "An EU label gives 32 g of carbohydrate per 100 g, including 10 g of sugars and 5 g of sorbitol. All remaining carbohydrate is starch. The product also contains 4 g of fibre per 100 g. How many kcal do carbohydrate and fibre together provide in 75 g? Use the label factors of 4 kcal/g for sugars and starch, 2.4 for sorbitol and 2 for fibre.",
+        "answer": 96,
+        "tolerance": 0,
+        "unit": "kcal",
+        "solution": "The total already includes the sugars. Sugars and starch together account for 32 − 5 = 27 g. Per 100 g the contribution is 27 × 4 + 5 × 2.4 + 4 × 2 = 128 kcal. The serving supplies 0.75 × 128 = 96 kcal from these components."
+      },
+      {
+        "chapter": "load",
+        "prompt": "In this example, a food has a glycaemic index of 72 and contains 16 g of available carbohydrate per 100 g. What is the glycaemic load of a 150 g serving? Give two decimal places.",
+        "answer": 17.28,
+        "tolerance": 0.005,
+        "unit": "GL",
+        "solution": "The serving contains 1.5 × 16 = 24 g of available carbohydrate. The glycaemic load is 72 × 24 ÷ 100 = 17.28. This accounts for serving size. A person’s blood glucose curve cannot be determined from that value alone."
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Use a calculator and explain your assumptions, calculations and conclusions in open responses. All experimental and study data in this test are fictional. One µmol is one millionth of a mole.",
+    "tasks": [
+      {
+        "chapter": "branching",
+        "prompt": "A connected molecule of 61 glucose residues contains only α(1→4) and α(1→6) links. It has no loops and one free reducing end. Each α(1→6) link starts a side chain on a residue where the main chain or an existing branch continues. An enzyme cuts all and only the α(1→6) links. The products now have seven reducing ends in total. Reconstruct the two original link counts and the initial number of non-reducing ends. Someone infers that the seven pieces have equal lengths. Assess this claim.",
+        "solution": "Each cut frees a C1 at the start of a branch, allowing the ring to open there. Seven reducing ends instead of one imply six cuts and hence six α(1→6) links. Each of the 60 residues added after the first needs one link. That leaves 60 − 6 = 54 α(1→4) links. Each branch adds one non-reducing end to the original one, giving seven before cleavage. Dividing 61 by 7 leaves a remainder of 5, ruling out equal lengths. Branch locations and individual chain lengths remain unknown.",
+        "rubric": [
+          "I infer six branch links from the newly exposed reducing ends.",
+          "I derive 60 links in all and 54 α(1→4) links.",
+          "I account for the original seven non-reducing ends.",
+          "I test the equal-length claim numerically and identify the missing information."
+        ]
+      },
+      {
+        "chapter": "kinetics",
+        "prompt": "Two equal volumes of enzyme solution are tested for maltose hydrolysis. S is the maltose concentration in mmol/L. The table gives initial glucose production in µmol/min. The rate v of maltose hydrolysis follows v = Vmax × S/(Km + S). Test the hypothesis that B simply contains half as much active enzyme as A under otherwise identical conditions. Determine the parameters for A in terms of maltose hydrolysis, check B and suggest an independent control.",
+        "table": [
+          [
+            "S",
+            "Glucose A",
+            "Glucose B"
+          ],
+          [
+            "2",
+            "60",
+            "30"
+          ],
+          [
+            "4",
+            "90",
+            "45"
+          ],
+          [
+            "8",
+            "120",
+            "60"
+          ]
+        ],
+        "solution": "One cut releases two glucose molecules. Rates for A are therefore 30, 45 and 60 µmol/min. The first two points give Vmax = 30(Km + 2)/2 = 45(Km + 4)/4. Solving gives Km = 4 mmol/L and Vmax = 90 µmol/min. At S = 8 this predicts 90 × 8/12 = 60 µmol/min. Halving enzyme amount at unchanged Km gives Vmax = 45 µmol/min and rates of 15, 22.5 and 30 µmol/min for B. These fit. A lower turnover per enzyme could also reduce Vmax. Measure active sites independently. Equal sample volumes should show half as many in B.",
+        "rubric": [
+          "I convert glucose production into maltose hydrolysis rates.",
+          "I derive Vmax and Km for A with units.",
+          "I check all three points for B and distinguish a fit from proof.",
+          "I propose an independent check and predict the outcome."
+        ]
+      },
+      {
+        "chapter": "gradient",
+        "prompt": "The small intestine completely hydrolyses 4.5 mmol of lactose and 2.4 mmol of sucrose. All products enter intestinal cells by the routes in this lab. In the ideal model, how many mmol of ATP does the sodium–potassium pump use to remove exactly the sodium that entered during uptake? Ignore other ion movements and energy costs. Round to one decimal place.",
+        "answer": 7.6,
+        "tolerance": 0.05,
+        "unit": "mmol ATP",
+        "solution": "Both products of lactose hydrolysis use SGLT1. Only glucose from sucrose adds to that load, as fructose uses GLUT5. Uptake of 2 × 4.5 + 2.4 = 11.4 mmol of sugars via SGLT1 brings in 2 × 11.4 = 22.8 mmol of Na⁺. The pump exports three Na⁺ per ATP, costing 22.8 ÷ 3 = 7.6 mmol of ATP."
+      },
+      {
+        "chapter": "fermentation",
+        "prompt": "A model culture consumes 10 mmol of glucose as its sole carbon source. Net products are 8 mmol acetate (2 C), 4 mmol propionate (3 C), 5 mmol butyrate (4 C) and 6 mmol CO₂. What fraction of the input carbon have you recovered? Suggest a possible sink and a measurement to test it. Can low stool butyrate concentration alone establish low production in the colon?",
+        "solution": "Glucose supplies 10 × 6 = 60 mmol of carbon. The products account for 8 × 2 + 4 × 3 + 5 × 4 + 6 = 54 mmol, or 54/60 = 90%. Some of the remaining 6 mmol might have gone into new microbial cells. Measure total carbon in the microbial biomass before and after the experiment. In the colon, lining cells take up butyrate and use it as fuel. Little may remain in the stool even at high production rates.",
+        "rubric": [
+          "I account for 60 mmol of carbon entering and 54 mmol in measured products.",
+          "I calculate 90% recovery and 6 mmol of unaccounted carbon.",
+          "I suggest a possible sink and a matching measurement.",
+          "I distinguish colonic production from stool concentration using another process."
+        ]
+      },
+      {
+        "chapter": "respiration",
+        "prompt": "Cells fully oxidise 10 µmol of free glucose. Of the electron pairs from glycolytic NADH, 60% take the malate–aspartate shuttle and 40% the glycerol 3-phosphate shuttle. Count 2.5 ATP per matrix NADH, 1.5 per FADH₂ equivalent and one per GTP. Derive the total net yield. How does it change if all electron pairs from glycolysis take the second route? State a limitation of the calculation.",
+        "solution": "Glycolysis yields two ATP net per glucose. Converting two pyruvates to acetyl-CoA yields two NADH. Two turns of the citric acid cycle contribute six NADH, two FADH₂ and two GTP. This gives 4 + 8 × 2.5 + 2 × 1.5 = 27 ATP equivalents. The two glycolytic NADH add 2 × (0.6 × 2.5 + 0.4 × 1.5) = 4.2. For 10 µmol of glucose the total is 312 µmol of ATP equivalents. Using only the second shuttle would give 10 × (27 + 3) = 300 µmol, a decrease of 12 µmol. The factors are model estimates. Protons returning without passing through ATP synthase can reduce the yield.",
+        "rubric": [
+          "I account for direct ATP and GTP production and the mitochondrial electron carriers.",
+          "I weight the two routes for the two glycolytic NADH.",
+          "I calculate both totals and their difference with units.",
+          "I identify a limitation of the model yield."
+        ]
+      },
+      {
+        "chapter": "fasting",
+        "prompt": "A muscle converts 6 mmol of free blood glucose to lactate. The liver uses three quarters of this lactate to make glucose. How much glucose can it return? Balance ATP equivalents gained and spent for this closed part of the Cori cycle. What can you conclude about the remaining lactate?",
+        "solution": "The muscle produces 12 mmol of lactate. The liver uses 9 mmol in this pathway to make 4.5 mmol of glucose. Muscle gains 4.5 × 2 = 9 mmol of ATP on the closed part. Liver spends four ATP and two GTP per glucose, totalling 4.5 × 6 = 27 mmol of ATP equivalents. The net cost of this part is 18 mmol of ATP equivalents. Neither destination nor subsequent metabolism is specified for the other 3 mmol of lactate.",
+        "rubric": [
+          "I calculate 9 mmol of recycled lactate and 4.5 mmol of glucose.",
+          "I define the cycle boundary and balance 9 mmol gained against 27 mmol spent.",
+          "I quantify the remainder and recognise that its fate is unknown."
+        ]
+      },
+      {
+        "chapter": "fructose",
+        "prompt": "Only the fructose in a meal is labelled with the heavy carbon isotope ¹³C. Later, blood glucose contains more ¹³C than before the experiment. Total glucose concentration is unchanged. Which conclusion do the data support?",
+        "options": [
+          "All absorbed fructose molecules were converted completely to glucose.",
+          "Carbon from fructose reached glucose. Glucose may also have left the blood during this period.",
+          "The constant concentration rules out glucose synthesis.",
+          "The measurement proves that all conversion took place in the liver."
+        ],
+        "correct": 1,
+        "solution": "Fructose can yield three-carbon intermediates from which glucose can be made. The label shows carbon transfer. At constant blood volume, input and removal can balance. A single blood sample identifies neither the fraction of fructose converted nor the location of all reactions."
+      },
+      {
+        "chapter": "curve",
+        "prompt": "Calculate the incremental area under the glucose curve (iAUC) above baseline. Join consecutive points with straight lines. Include only areas above baseline, accounting for both crossings. Round to one decimal place.",
+        "table": [
+          [
+            "Minute",
+            "Glucose in mmol/L"
+          ],
+          [
+            "0",
+            "5.2"
+          ],
+          [
+            "30",
+            "7.6"
+          ],
+          [
+            "60",
+            "6.4"
+          ],
+          [
+            "90",
+            "4.6"
+          ],
+          [
+            "120",
+            "5.8"
+          ]
+        ],
+        "answer": 106.5,
+        "tolerance": 0.05,
+        "unit": "mmol·min/L",
+        "solution": "Subtracting 5.2 gives 0, 2.4, 1.2, −0.6 and 0.6 mmol/L. The first two areas are 30 × 2.4/2 = 36 and 30 × (2.4 + 1.2)/2 = 54. At minute 60 a drop of 1.8 begins. Reaching baseline takes 30 × 1.2/1.8 = 20 minutes. The triangle contributes 20 × 1.2/2 = 12. The rise crosses baseline at minute 105, leaving 15 × 0.6/2 = 4.5. The total is 106.5 mmol·min/L."
+      },
+      {
+        "chapter": "index",
+        "prompt": "Each participant has three iAUC values in mmol·min/L. All servings supplied 50 g of available carbohydrate. Calculate the glycaemic index of the test food in this simplified example. A colleague instead divides the group mean test area by the group mean of each person’s reference area and multiplies by 100. How does the result change? Explain the difference and discuss generalisability.",
+        "table": [
+          [
+            "Person",
+            "Glucose 1",
+            "Glucose 2",
+            "Test"
+          ],
+          [
+            "A",
+            "90",
+            "110",
+            "90"
+          ],
+          [
+            "B",
+            "180",
+            "220",
+            "140"
+          ],
+          [
+            "C",
+            "310",
+            "290",
+            "150"
+          ]
+        ],
+        "solution": "The mean glucose references are 100, 200 and 300. Individual indices are 100 × 90/100 = 90, 100 × 140/200 = 70 and 100 × 150/300 = 50. Their mean is 70. The alternative gives 100 × 380/600 ≈ 63.3. C has the largest reference area, receives three times the weight of A and has the lowest index. Averaging personal indices weights everyone equally. Three people are insufficient for a reliable population estimate.",
+        "rubric": [
+          "I average the glucose references within each person.",
+          "I calculate all three individual ratios and the GI of 70.",
+          "I compute the alternative result and explain the change in weighting.",
+          "I identify a limit to generalisation."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "Four people eat freshly boiled potatoes at the first visit and potatoes of the same variety chilled after cooking at the second. Only at the second visit does everyone take a walk after eating. The table shows two-hour iAUC in mmol·min/L. Calculate chilled minus fresh for each person and the mean difference. How does it change without D? Assess the claim that chilling slowed starch digestion. Propose a better controlled experiment and an additional measurement to investigate the mechanism.",
+        "table": [
+          [
+            "Person",
+            "Fresh",
+            "Chilled"
+          ],
+          [
+            "A",
+            "150",
+            "130"
+          ],
+          [
+            "B",
+            "110",
+            "100"
+          ],
+          [
+            "C",
+            "140",
+            "125"
+          ],
+          [
+            "D",
+            "100",
+            "165"
+          ]
+        ],
+        "solution": "The differences are −20, −10, −15 and +65, averaging +5 mmol·min/L. Without D the mean is −15 mmol·min/L. One observation changes the sign, which alone does not justify exclusion. Compare equal starting portions from the same batch within each person, keep activity and accompanying foods constant and randomise meal order. The glucose curve also depends on removal by tissues. Walking itself could increase muscle uptake. Additionally, compare how rapidly digestive enzymes release glucose from equal amounts of starch in both preparations under identical conditions. Slower release after chilling would support the proposed mechanism in that model.",
+        "rubric": [
+          "I compute four signed differences and their mean.",
+          "I examine D’s influence and distinguish that check from a justified exclusion.",
+          "I standardise activity and servings and randomise the order.",
+          "I distinguish glucose appearance from tissue uptake and propose a more targeted measurement."
+        ]
+      }
+    ]
+  }
+]

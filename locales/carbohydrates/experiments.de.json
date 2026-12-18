@@ -1,0 +1,98 @@
+{
+  "atoms": {
+    "task": "Rechne erst von 25 auf 50 mmol hoch. Wie ändert sich die Masse des Sauerstoffs in der Probe? Die Zeichnung zeigt ein einziges Glukosemolekül, die Waage erfasst alle Moleküle der Probe.",
+    "amount": "Stoffmenge Glukose",
+    "mol": "In Mol",
+    "carbon": "Kohlenstoff",
+    "hydrogen": "Wasserstoff",
+    "oxygen": "Sauerstoff",
+    "mass": "Masse der Glukose"
+  },
+  "branching": {
+    "task": "Verteile dieselben 24 Bausteine auf Hauptkette und Äste. Die Hauptkette beginnt links und kann in der zweiten Zeile zurücklaufen. Zähle die türkis umrandeten Enden. Welche Bindung kommt pro Ast hinzu, welche entfällt?",
+    "branches": "Seitenäste",
+    "linearBonds": "α(1→4)-Bindungen",
+    "branchBonds": "α(1→6)-Bindungen",
+    "ends": "Nicht reduzierende Enden",
+    "legend": "Umrandet · nicht reduzierende Enden"
+  },
+  "kinetics": {
+    "task": "Verdopple zuerst die Maltosekonzentration von 4 auf 8 mmol/L. Stelle dann wieder 4 ein und verdopple stattdessen die Enzymmenge. Der Punkt zeigt die Spaltungsrate im Modell.",
+    "substrate": "Maltose",
+    "enzyme": "Enzymmenge",
+    "maximum": "Maximale Rate",
+    "rate": "Gespaltene Maltose",
+    "released": "Freigesetzte Glukose",
+    "y": "Spaltungsrate in µmol/min",
+    "x": "Maltose in mmol/L"
+  },
+  "gradient": {
+    "task": "Lass SGLT1 Glukose in die Zelle transportieren. Wie viele Pumpzyklen gleichen diesen Natriumeinstrom aus? Im Modell gibt es keine anderen Natriumströme.",
+    "transported": "Glukosemoleküle",
+    "sodium": "Natrium hinein",
+    "potassium": "Kalium hinein",
+    "cycles": "ATP für die Pumpe"
+  },
+  "glucose": {
+    "task": "Stelle für den gedachten 5-Liter-Behälter zweimal einen gleichbleibenden Wert ein, einmal mit hohem und einmal mit geringem Zufluss. Die Raten bleiben zehn Minuten konstant. Das Modell lässt die hormonelle Regelung weg.",
+    "inflow": "Zufluss",
+    "outflow": "Abfluss",
+    "net": "Änderung pro Minute",
+    "total": "Menge nach 10 min",
+    "concentration": "Konzentration nach 10 min",
+    "y": "Glukose in mmol/L",
+    "x": "Minuten"
+  },
+  "respiration": {
+    "task": "Vergleiche die beiden Wege für die Elektronen aus dem Cytosol bei 0 und 100 %. Der Rest läuft jeweils über Glycerin-3-phosphat. Zwischenwerte zeigen den Durchschnitt über viele Glukosemoleküle.",
+    "malate": "Anteil über Malat und Aspartat",
+    "direct": "Direkt gebildet",
+    "matrix": "NADH und FADH₂ der Matrix",
+    "cytosol": "NADH aus dem Cytosol",
+    "yield": "Netto je Glukose"
+  },
+  "labels": {
+    "task": "Das fiktive Produkt enthält je 100 g insgesamt 30 g Kohlenhydrate, darunter 9 g Zucker und 6 g Sorbit, dazu 5 g Ballaststoffe. Rechne auf eine Portion um. Die Energiewerte erfassen nur die hier gezeigten Stoffe.",
+    "serving": "Portionsgewicht",
+    "other": "Kohlenhydrate ohne Polyole",
+    "sorbitol": "Sorbit",
+    "fibre": "Ballaststoffe",
+    "kJ": "Energie in Kilojoule",
+    "kcal": "Energie in Kilokalorien"
+  },
+  "curve": {
+    "task": "Verschiebe die beiden mittleren Messwerte bei 60 und 90 Minuten. Die gelbe Linie markiert den Ausgangswert. Nur die gefärbte Fläche darüber zählt. Wie verändert sich die Fläche bei gleichbleibendem Höchstwert? Alle Messwerte sind erfunden.",
+    "at60": "Nach 60 Minuten",
+    "at90": "Nach 90 Minuten",
+    "peak": "Höchster Messwert",
+    "area": "Fläche über dem Ausgangswert",
+    "y": "Glukose in mmol/L",
+    "x": "Minuten"
+  },
+  "index": {
+    "task": "Zwei fiktive Personen haben mittlere Referenzflächen von 170 (A) und 80 (B). Stelle ihre Testflächen in mmol·min/L ein. Wann stimmen beide Rechenwege überein? Für den GI zählt das Mittel der persönlichen Verhältnisse.",
+    "testA": "Testfläche A",
+    "testB": "Testfläche B",
+    "a": "A · Test / Referenz × 100",
+    "b": "B · Test / Referenz × 100",
+    "average": "Mittel der Verhältnisse × 100",
+    "pooled": "Verhältnis der Mittel × 100"
+  },
+  "load": {
+    "task": "Verdopple die verfügbare Kohlenhydratmenge einer gedachten Portion und halbiere danach den GI. An welcher Stelle liegt der Punkt jetzt? Die Last ist eine Rechengröße und sagt keinen persönlichen Messwert voraus.",
+    "gi": "Glykämischer Index",
+    "available": "Verfügbare Kohlenhydrate",
+    "load": "Glykämische Last",
+    "y": "Glykämische Last",
+    "x": "Verfügbare Kohlenhydrate in g"
+  },
+  "evidence": {
+    "task": "Jede Zeile verbindet zwei erfundene Messungen derselben Person. Ändere nur den Wert nach abgekühlten Kartoffeln in Zeile 6. Wann wechselt das Vorzeichen des Mittelwerts? Prüfe, wie viele Personen weiterhin einen niedrigeren Wert haben.",
+    "last": "Person 6 · iAUC gekühlt",
+    "lastChange": "Differenz bei Person 6",
+    "lower": "Gekühlt niedriger · von 6",
+    "average": "Mittel · gekühlt − frisch",
+    "fresh": "Frisch",
+    "chilled": "Gekühlt"
+  }
+}

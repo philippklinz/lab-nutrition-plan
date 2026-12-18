@@ -3,24 +3,22 @@
   "label": "Labor 04 / Kohlenhydrate",
   "footer": "Ernährung / 04 Kohlenhydrate",
   "back": "Zur Übersicht",
-  "headline": "Was haben Apfel und",
-  "accent": "Kartoffel",
-  "afterAccent": " gemeinsam?",
-  "intro": "Der Apfel schmeckt süß, die gekochte Kartoffel kaum. Trotzdem kann die Kartoffel bei gleichem Gewicht mehr Kohlenhydrate enthalten. Wie passt das zusammen?",
+  "headline": "Was sind",
+  "accent": "Kohlenhydrate?",
+  "intro": "In einem Apfel schmeckst du den Zucker. In einer Kartoffel stecken viel mehr Glukosebausteine, als ihr Geschmack vermuten lässt. Verfolge sie von der Pflanzenzelle bis in den Muskel und untersuche, was eine Blutzuckerkurve darüber verrät.",
   "descriptionArt": "Apfel und Kartoffel im Schnitt. Die Ausschnitte vergleichen einzelne und paarweise verbundene Zuckerbausteine mit einer verzweigten Stärkekette.",
-  "noScript": "Alle Erklärungen und Beispielrechnungen sind lesbar. Mit JavaScript kannst du die Ansichten wechseln und die Versuche selbst durchführen.",
   "art": [
     "Apfel",
     "Kartoffel",
     "Gelöste Zucker",
     "Stärke"
   ],
-  "read": "Quellen und Vertiefung",
-  "reset": "Zurücksetzen",
   "links": [
     "Labor 01 · Dünndarm",
     "Labor 02 · Die Muskelzelle",
-    "Labor 03 · Energie und Leistung"
+    "Labor 03 · Energie und Leistung",
+    "Labor 05 · ATP-Ausbeute",
+    "Labor 06 · Enzymkinetik"
   ],
   "sugars": {
     "Glc": "Glukose",
@@ -72,12 +70,17 @@
     "Differenz der Kohlenhydratmengen",
     "Näherungsweise gleich bei ganzen Gramm."
   ],
-  "chapters": [
-    {
-      "short": "Zucker und Stärke",
-      "title": "Was sind Kohlenhydrate?",
-      "lead": "Kohlenhydrate sind eine Familie von Stoffen, zu der Zucker und Stärke gehören. Der einfachste Fall ist ein einzelner Zuckerbaustein. Ein Beispiel dafür ist Glukose, auch Traubenzucker genannt.",
-      "body": "Auch Stärke ist ein Kohlenhydrat. Sie dient Pflanzen als Vorrat. Dafür verbindet die Pflanze viele Glukosebausteine zu langen Ketten und lagert sie zum Beispiel in einer Kartoffelknolle ein. Wenn die Knolle austreibt, nutzt sie diesen Vorrat.",
+  "path": "32 Kapitel · 3 Abschlusstests",
+  "parts": [
+    "Zucker und seine Bausteine",
+    "Bindungen und Ketten",
+    "Verdauung und Aufnahme",
+    "Glukose im Stoffwechsel",
+    "Lebensmittel und Messwerte"
+  ],
+  "testTitle": "Wie gut verstehst du Kohlenhydrate?",
+  "activities": {
+    "basics": {
       "examples": {
         "glucose": [
           "Glukose ist ein Einfachzucker",
@@ -118,17 +121,9 @@
           "Die Glukose kann ins Blut gelangen",
           "Enzyme an der Dünndarmwand spalten die letzten Bindungen. Aus dem gezeigten Stück entstehen acht einzelne Glukosemoleküle. Sie gelangen durch die Darmwand ins Blut. Muskelzellen können Glukose aufnehmen und daraus Energie für Bewegung gewinnen."
         ]
-      ],
-      "insight": [
-        "Warum schmeckt der Apfel süßer?",
-        "Im reifen Apfel sind viele Zucker schon im Saft gelöst. In der Kartoffel steckt ein großer Teil der Kohlenhydrate in Stärke. Wie süß etwas schmeckt, verrät dir deshalb wenig über die Gesamtmenge an Kohlenhydraten."
       ]
     },
-    {
-      "short": "Pflanzenzellen",
-      "title": "Wo stecken Zucker und Stärke in Pflanzenzellen?",
-      "lead": "Das Fruchtfleisch eines Apfels und das Innere einer Kartoffel bestehen aus vielen winzigen Zellen. Eine Zelle ist die kleinste lebende Einheit der Pflanze. Stell dir vor, du könntest eine davon aufschneiden und hineinsehen.",
-      "body": "Im Apfel findest du gelöste Zucker vor allem im Zellsaft. In der Kartoffel liegt die Stärke in kleinen Körnern vor. Beide Zellen haben außerdem eine feste Wand. Auch sie enthält ein Kohlenhydrat, die Cellulose.",
+    "stores": {
       "anatomy": "Die Pflanzenzelle von außen nach innen",
       "parts": {
         "wall": [
@@ -178,17 +173,9 @@
         "granule": "Stärkekorn",
         "cellulose": "Celluloseketten",
         "residue": "Glukosebaustein"
-      },
-      "insight": [
-        "Wie kann derselbe Baustein Vorrat und Baumaterial sein?",
-        "Die Kartoffel kann ihre Stärke abbauen, wenn sie austreibt. Die Cellulose in der Zellwand gibt der Pflanze Halt. Beide bestehen aus Glukosebausteinen. Wie diese miteinander verbunden sind, bestimmt mit, welche Aufgabe die Kette erfüllen kann. Dafür lohnt sich ein genauer Blick auf den Aufbau der einzelnen Zucker."
-      ]
+      }
     },
-    {
-      "short": "Einfachzucker",
-      "title": "Wie können drei Zucker dieselbe Formel haben?",
-      "lead": "Ein Einfachzucker ist ein einzelner Zuckerbaustein. Für Glukose, Fruktose und Galaktose lautet die Summenformel C₆H₁₂O₆. Sie verrät, wie viele Atome jedes Elements vorkommen. Wie die Atome angeordnet sind, zeigt erst die Struktur.",
-      "body": "Hier siehst du die offenen Ketten als Fischer-Projektionen. Die senkrechte Linie verbindet sechs Kohlenstoffatome. An jedem Kreuz sitzt ein C-Atom. H steht für Wasserstoff, O für Sauerstoff. Die Gruppe OH enthält je eines von beiden. Die tiefgestellten Zahlen der Formel zählen Atome. Die Zahlen links neben der Kette nummerieren die C-Atome.",
+    "sugars": {
       "task": "Suche zuerst die Doppelbindung zum Sauerstoff (C=O). Vergleiche dann bei Glukose und Galaktose die OH-Gruppe am vierten C-Atom.",
       "views": [
         [
@@ -206,17 +193,9 @@
           "Eine andere Orientierung an C4",
           "In D-Galaktose zeigt die OH-Gruppe an C4 nach links, in D-Glukose nach rechts. Bei gleicher Reihenfolge der Bindungen ist die räumliche Anordnung verschieden. Galaktose begegnet uns gleich als Bestandteil des Milchzuckers."
         ]
-      ],
-      "insight": [
-        "Wie liest man das Kreuz räumlich?",
-        "Die waagrechten Bindungen zeigen in der Fischer-Projektion auf dich zu, die senkrechten von dir weg. Moleküle mit gleicher Summenformel und unterschiedlichem Aufbau heißen Isomere. In Wasser liegen die drei Zucker überwiegend als Ringe vor."
       ]
     },
-    {
-      "short": "Ringformen",
-      "title": "Wie wird aus der offenen Glukose ein Ring?",
-      "lead": "Stell dir die offene Glukosekette gebogen vor. Die OH-Gruppe an C5 kann mit der Aldehydgruppe an C1 reagieren. Ihr Sauerstoff bildet eine neue Bindung zu C1 und wird Teil des Rings. Das sechste Kohlenstoffatom bleibt außen.",
-      "body": "Der häufige Sechserring enthält also fünf C-Atome und ein O-Atom. An C1 sind jetzt zwei räumliche Anordnungen möglich. In der hier gewählten Ansicht der D-Glukose zeigt die Gruppe CH₂OH an C5 immer nach oben.",
+    "rings": {
       "task": "Wechsle zwischen α und β. Vergleiche die markierte OH-Gruppe an C1 mit der Gruppe CH₂OH auf der anderen Seite des Rings.",
       "views": [
         [
@@ -229,17 +208,9 @@
           "β (Beta) steht hier für dieselbe Seite",
           "Die OH-Gruppe an C1 liegt auf derselben Seite des Rings wie CH₂OH. Die Summenformel bleibt C₆H₁₂O₆. Die beiden Varianten heißen Anomere. Freie Glukose kann in Wasser über die offene Form zwischen ihnen wechseln."
         ]
-      ],
-      "insight": [
-        "Ist der Ring wirklich flach?",
-        "Die Haworth-Projektion hebt die Vorderkante hervor. Die Ecken ohne Buchstaben stehen für Kohlenstoffatome, die daran gebundenen H-Atome sind meist weggelassen. Im Raum ähnelt der Ring einem gefalteten Sessel. Beim Ringschluss innerhalb eines Glukosemoleküls geht kein Wasser verloren."
       ]
     },
-    {
-      "short": "Zweifachzucker",
-      "title": "Welches Enzym trennt welches Paar?",
-      "lead": "Saccharose im Apfel besteht aus einem Glukose- und einem Fruktosebaustein. Zwischen ihnen liegt eine Brücke über ein Sauerstoffatom. Diese Verbindung heißt glykosidische Bindung. Zwei verbundene Einfachzucker ergeben einen Zweifachzucker.",
-      "body": "Beim Spalten reagiert das Paar mit Wasser. Eine Seite erhält ein H, die andere eine OH-Gruppe. Diese Reaktion heißt Hydrolyse. Ein Enzym beschleunigt sie, wenn der Zucker mit der passenden Bindung in sein aktives Zentrum passt.",
+    "pairs": {
       "task": "Wähle einen Zweifachzucker und versuche ihn zu spalten. Finde für Maltose zwei Enzyme, die zum selben Ergebnis führen.",
       "views": [
         [
@@ -257,17 +228,9 @@
           "Milchzucker",
           "Galaktose ist über eine β(1→4)-Bindung mit Glukose verbunden. Die Orientierung an C4 der Galaktose unterscheidet sie vom Glukosebaustein der Maltose."
         ]
-      ],
-      "insight": [
-        "Stimmt die Atombilanz?",
-        "Für alle drei Paare gilt C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆. Erst die Struktur zeigt, welche beiden Zucker entstehen. Der Versuch bildet nur die ausgewählten Enzymaktivitäten im Dünndarm ab. Die Reaktionsgeschwindigkeit bleibt offen."
       ]
     },
-    {
-      "short": "Stärke und Cellulose",
-      "title": "Warum können wir Stärke verdauen, aber keine Cellulose?",
-      "lead": "Wiederholt sich das Prinzip der Maltose, entsteht eine Kette. Die Schreibweise α(1→4) sagt dir, dass C1 eines Glukosebausteins in α-Stellung über einen Sauerstoff mit C4 des nächsten verbunden ist. Ein Seitenast kann über C6 ansetzen.",
-      "body": "In der Knolle kommen zwei Arten von Stärkemolekülen gemeinsam vor, Amylose und Amylopektin. In der Zellwand sitzen dagegen Glukoseketten mit β(1→4)-Bindungen. Diese andere räumliche Verbindung verändert die Form der Kette und ihre Erkennbarkeit für Enzyme.",
+    "polymers": {
       "task": "Folge der Hauptkette. Wo beginnt ein Seitenast? Vergleiche die frei zugänglichen äußeren Enden der gezeigten Ausschnitte.",
       "views": [
         [
@@ -290,32 +253,12 @@
           "Gerade Ketten bilden Fasern",
           "Die β(1→4)-Bindungen führen zu einer gestreckten Kette mit abwechselnd gedrehten Bausteinen. Mehrere Ketten lagern sich zu festen Fasern zusammen. Uns fehlt ein Verdauungsenzym, das solche Celluloseketten wirksam zerlegt. Die Punkte markieren die abwechselnde Orientierung."
         ]
-      ],
-      "insight": [
-        "Wo schneidet die Amylase?",
-        "Unsere α-Amylase spaltet innere α(1→4)-Bindungen der Stärke. Die α(1→6)-Verzweigungen bleiben zunächst stehen. Enzyme an der Dünndarmwand, darunter die Isomaltase, zerlegen die verbliebenen Stücke weiter. Die Abstände der Äste in der Zeichnung dienen nur dem Vergleich."
       ]
     },
-    {
-      "short": "Bindungen und Wasser",
-      "title": "Wie viel Wasser braucht eine Kette?",
-      "lead": "Lege sechs einzelne Glukosemoleküle in Gedanken nebeneinander. Um alle zu einer unverzweigten Kette zu verbinden, brauchst du fünf Verbindungen. Bei der vollständigen Hydrolyse wird für jede dieser Bindungen genau ein Wassermolekül verbraucht.",
-      "body": "Hier lösen wir zur Übersicht immer einen Baustein vom linken Ende ab. Jeder Schnitt erhöht die Zahl der Teile um eins. Achte beim letzten Schnitt darauf, wie viele einzelne Glukosemoleküle gleichzeitig frei vorliegen.",
-      "task": "Beginne mit sechs Bausteinen und spalte vier Bindungen. Sage vor dem letzten Schnitt die Zahl der freien Glukosemoleküle voraus. Prüfe danach eine andere Kettenlänge.",
-      "insight": [
-        "Woher kommt die zusätzliche Masse?",
-        "Für n Glukosemoleküle in einer unverzweigten Kette gibt es n − 1 Bindungen. Die Summenformel der Kette ergibt sich rechnerisch aus n × C₆H₁₂O₆ minus (n − 1) × H₂O. Für sechs Bausteine erhältst du C₃₆H₆₂O₃₁. Die vollständige Spaltung von 1 mol solcher Ketten ergibt 990 g + 90 g Wasser = 1 080 g Glukose."
-      ],
-      "detail": [
-        "Die Rechnung für beliebige Kettenlängen",
-        "Ein Mol ist eine Zähleinheit für rund 6,022 × 10²³ Teilchen. Mit gerundeten molaren Massen von 180 g/mol für Glukose und 18 g/mol für Wasser folgt für die Kette M = 180n − 18(n − 1) = 162n + 18 in g/mol. Die Wasserbilanz gilt unabhängig von der Schnittreihenfolge. Der Versuch zeigt einen möglichen Rechenweg. Amylase schneidet auch mitten in einer Kette, und Pflanzen nutzen für den Aufbau aktivierte Zuckerbausteine."
-      ]
+    "hydrolysis": {
+      "task": "Beginne mit sechs Bausteinen und spalte vier Bindungen. Sage vor dem letzten Schnitt die Zahl der freien Glukosemoleküle voraus. Prüfe danach eine andere Kettenlänge."
     },
-    {
-      "short": "Stärke beim Kochen",
-      "title": "Was verändert der Kochtopf?",
-      "lead": "In einer Kartoffel liegen die Ketten dicht gepackt. Teile eines Stärkekorns sind regelmäßig geordnet. Damit ein Enzym reagieren kann, muss es die passende Bindung auch erreichen. Das erklärt, warum die Zubereitung eine Rolle spielt.",
-      "body": "Beim Erhitzen mit ausreichend Wasser quellen die Körner auf. Ein Teil der Ordnung geht verloren, Ketten werden beweglicher. Das nennt man Verkleisterung. Die meisten Bindungen zwischen den Zuckerbausteinen bleiben dabei bestehen.",
+    "cooking": {
       "task": "Vergleiche, wie die Ketten vor dem Erhitzen, nach dem Garen und nach dem Abkühlen angeordnet sind. Die blauen Punkte stehen für Wasser.",
       "views": [
         [
@@ -333,17 +276,9 @@
           "Ein Teil ordnet sich neu",
           "Während des Abkühlens und Lagerns lagern sich einzelne Kettenabschnitte erneut zusammen. Diese Retrogradation kann den Anteil resistenter Stärke erhöhen. Das ursprüngliche Korn entsteht dabei nicht wieder."
         ]
-      ],
-      "insight": [
-        "Was bedeutet „resistent“?",
-        "Resistente Stärke entgeht der Verdauung im Dünndarm weitgehend und gelangt in den Dickdarm. Wie groß der Anteil ausfällt, hängt unter anderem von Sorte, Wassergehalt, Temperatur und Zeit ab. Aus den gezeigten Strukturen lässt sich kein fester Prozentwert ableiten."
       ]
     },
-    {
-      "short": "Vom Darm ins Blut",
-      "title": "Was gelangt tatsächlich zur Leber?",
-      "lead": "In der Kartoffel zählt eine Stärkekette als ein großes Molekül. Im Dünndarm treffen Enzyme auf viele ihrer Bindungen. Für die Aufnahme von Zucker durch die Darmwand müssen schließlich einzelne Bausteine vorliegen.",
-      "body": "Die Oberfläche einer Darmzelle trägt viele feine Ausstülpungen, die zusammen den Bürstensaum bilden. Hier sitzen Enzyme für die letzten Spaltungen. Transportproteine bringen die freigesetzten Zucker in die Zelle. Auf der Blutseite gelangen sie über einen weiteren Transporter ins Blut.",
+    "absorption": {
       "task": "Verfolge vier Ausgangsstoffe. Wo findet die letzte Spaltung statt? Welcher Weg führt weiter in den Dickdarm?",
       "views": [
         [
@@ -376,26 +311,10 @@
         "Dickdarm",
         "Mikroorganismen",
         "Kaum gespalten"
-      ],
-      "insight": [
-        "Wie schließt sich der Kreis zum Muskel?",
-        "Glukose, Fruktose und Galaktose verlassen die Darmzelle vor allem über GLUT2. Das Blut aus dem Darm erreicht über die Pfortader zuerst die Leber. Sie verarbeitet einen Teil der Zucker. Glukose, die weiter in den Körperkreislauf gelangt, kann eine Muskelfaser aufnehmen."
       ]
     },
-    {
-      "short": "Portion und Nährwert",
-      "title": "Wie viel davon ist Zucker?",
-      "lead": "Auf einem EU-Etikett ist „davon Zucker“ eine Teilmenge der Kohlenhydrate. Dazu zählen die vorhandenen Einfach- und Zweifachzucker, auch die von Natur aus im Apfel vorkommenden. Ballaststoffe werden getrennt ausgewiesen, wenn sie angegeben sind.",
-      "body": "Vergleiche zwei konkrete Einträge aus der norwegischen Lebensmitteltabelle Matvaretabellen. Alle Gewichte beziehen sich auf den essbaren Anteil. Die Balken zeigen Gramm pro gewählter Portion. In diesen beiden Beispielen liegen für Zucker und Stärke eigene Werte vor.",
-      "task": "Vergleiche zunächst je 100 g. Stelle dann 150 g Apfel ein und gleiche die Kartoffelmenge an. Wie verschieden sind die Zuckermengen bei fast gleicher Kohlenhydratmenge?",
-      "insight": [
-        "Warum lohnt sich der Blick auf beide Zeilen?",
-        "100 g Apfel enthalten hier 11 g Kohlenhydrate, darunter 10,6 g Zucker. Bei 100 g gekochter Lagerkartoffel sind es 19,9 g Kohlenhydrate, darunter 2 g Zucker. Viele der Glukosebausteine sind noch in Stärke gebunden. Erst bei der Verdauung werden sie als einzelne Moleküle frei."
-      ],
-      "detail": [
-        "Rechenweg und Grenzen des Vergleichs",
-        "Portionswert = Wert je 100 g × Portionsgewicht / 100 g. Für 150 g Apfel ergeben sich 16,5 g Kohlenhydrate. Eine vergleichbare Kartoffelportion wiegt 16,5 / 19,9 × 100 g ≈ 83 g. Die Anzeige rundet auf bis zu zwei Nachkommastellen. Die Tabellenwerte sind Beispiele. Sorte, Reife und Zubereitung verändern sie. Auf anderen Etiketten können etwa auch mehrwertige Alkohole zu den Kohlenhydraten zählen. Deshalb lässt sich Stärke aus der Differenz zu Zucker allein nicht sicher bestimmen. Die Balken sagen keinen persönlichen Blutzuckerverlauf voraus."
-      ]
+    "portions": {
+      "task": "Vergleiche zunächst je 100 g. Stelle dann 150 g Apfel ein und gleiche die Kartoffelmenge an. Wie verschieden sind die Zuckermengen bei fast gleicher Kohlenhydratmenge?"
     }
-  ]
+  }
 }

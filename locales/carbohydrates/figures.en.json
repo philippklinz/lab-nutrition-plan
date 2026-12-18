@@ -1,0 +1,84 @@
+{
+  "groups": [
+    "Glucose",
+    "Fructose",
+    "Aldehyde at C1",
+    "Ketone at C2",
+    "These are the first three carbons of the open chains. The gold double bond to oxygen is at the end in one molecule and inside the chain in the other. The OH groups are turquoise."
+  ],
+  "linkage": [
+    "Oxygen bridge",
+    "Free C1",
+    "Maltose",
+    "Each hexagon represents a glucose unit. An oxygen atom links C1 on the left to C4 on the right. The OH on the right-hand C1 remains free. This sketch shows connectivity and omits the spatial arrangement."
+  ],
+  "fibre": [
+    "Cellulose",
+    "Pectin",
+    "Inulin",
+    "In water",
+    "Cellulose remains in fibres. Dissolved pectin can thicken the liquid. Shorter inulin chains can dissolve with little thickening. Lines represent chains and blue dots represent water."
+  ],
+  "digestion": [
+    "Four plus two units",
+    "Complete hydrolysis",
+    "Gold links lie within the two chains. The turquoise link joins the branch to the main chain. The balance combines several enzyme reactions."
+  ],
+  "gradient": [
+    "Gut lumen",
+    "Gut cell",
+    "Tissue",
+    "Glucose",
+    "Pump",
+    "The left side shows one transport event through SGLT1. The right side shows one pump cycle. The pump spends ATP to maintain the sodium gradient. The two processes run at different rates."
+  ],
+  "lactose": [
+    "Lactose before cleavage",
+    "Absorbed",
+    "Left over",
+    "Each pair represents 1 mmol of lactose. Seven pairs split. In this example all the released glucose and galactose molecules enter intestinal cells."
+  ],
+  "fermentation": [
+    "Glucose",
+    "Butyric acid",
+    "Carbon dioxide",
+    "Each dot represents a carbon atom. In this simplified fermentation balance, four remain in the acid molecule and two leave in CO₂. Hydrogen and oxygen are omitted."
+  ],
+  "glycolysis": [
+    "Glucose",
+    "Invested",
+    "Produced",
+    "Pyruvate",
+    "Each gold dot is one carbon atom. After the split, each subsequent step occurs twice. Subtract the initial two ATP from the combined yield of both paths."
+  ],
+  "glycogen": [
+    "Free glucose",
+    "Glycogen",
+    "Glucose 6-phosphate",
+    "2 lactate",
+    "On the right the glucose unit released by phosphorylase already carries a phosphate. Breaking it down to lactate therefore costs one less ATP."
+  ],
+  "regulation": [
+    "Cell membrane",
+    "Inside the cell",
+    "Before",
+    "After",
+    "Each turquoise bar represents ten GLUT4 transporters. After the signal five groups sit in the membrane, up from two. Count the remaining groups in the vesicles."
+  ],
+  "fasting": [
+    "Muscle",
+    "Liver",
+    "1 glucose",
+    "2 lactate",
+    "The Cori cycle moves carbon between organs via the blood. The muscle cell gains two ATP. The liver spends four ATP and two GTP on the return path."
+  ],
+  "fructose": [
+    "Glucose",
+    "Fructose",
+    "Fructose 6-P",
+    "Fructose 1-P",
+    "Two 3-carbon units",
+    "Pyruvate",
+    "In the liver the two sugars reach three-carbon molecules by different routes. P stands for a phosphate group and PFK-1 for phosphofructokinase 1. The arrows combine several reactions."
+  ]
+}

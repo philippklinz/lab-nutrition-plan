@@ -1,0 +1,324 @@
+[
+  {
+    "id": "labels",
+    "short": "The EU food label",
+    "title": "What makes up the 30 g of carbohydrate on a food label?",
+    "lead": "An imaginary product lists 30 g of carbohydrate per 100 g of food, of which 9 g are sugars. Are the remaining 21 g all starch?",
+    "body": "That depends on which substances count as carbohydrate. On an EU label, the figure includes sugar alcohols, also called polyols. Fibre such as cellulose has a separate line when declared.",
+    "steps": [
+      [
+        "What “of which sugars” means",
+        "All the monosaccharides and disaccharides in the food count towards this figure. It tells you how much glucose, fructose, sucrose and other sugars the food contains in total. You cannot tell from that figure how much sugar someone added when making the product."
+      ],
+      [
+        "Added and free sugars",
+        "When you stir table sugar into a drink, that sugar counts as added sugar. Added sugars are part of a larger group called free sugars. This group also includes sugars naturally present in honey, syrups, fruit juices and juice concentrates. Fructose in a whole apple counts towards total sugars. In the pressed juice, it also counts as free sugar. The molecule itself stays the same."
+      ],
+      [
+        "A sweet ingredient on a different line",
+        "Our example includes 6 g of sorbitol in the 30 g of carbohydrate. Sorbitol has an OH group on each of its six carbon atoms. It is a polyol, so it is excluded from the sugars figure. Subtract the sugars and sorbitol and you have 30 − 9 − 6 = 15 g left for starch and any other carbohydrates."
+      ],
+      [
+        "How each group contributes energy",
+        "Kilojoules (kJ) and kilocalories (kcal) measure energy. For carbohydrate other than polyols, EU labels use 17 kJ or 4 kcal per gram. Polyols contribute 10 kJ or 2.4 kcal per gram, except for erythritol, which counts as zero in both units. Fibre contributes 8 kJ or 2 kcal per gram. Fermentation in the colon makes some of its energy available."
+      ]
+    ],
+    "example": [
+      "How much energy do these substances supply?",
+      "The food contains 5 g of fibre in addition to the 30 g of carbohydrate. The 9 g of sugars are already part of the 30 − 6 = 24 g of carbohydrate excluding polyols. For 100 g of food the calculation gives 24 × 17 + 6 × 10 + 5 × 8 = 508 kJ and 24 × 4 + 6 × 2.4 + 5 × 2 = 120.4 kcal. Fat and protein would contribute further energy."
+    ],
+    "check": [
+      "How would the energy contribution per 100 g change if you replaced the 6 g of sorbitol with 6 g of erythritol?",
+      "The carbohydrate and sugars figures stay the same. Subtract the contribution of sorbitol, 6 × 10 = 60 kJ and 6 × 2.4 = 14.4 kcal. That leaves 448 kJ or 106 kcal."
+    ],
+    "related": [
+      [
+        "Set theory",
+        "All added sugars belong to the set of free sugars. Adding the two amounts together counts added sugars twice."
+      ],
+      [
+        "Rounding",
+        "The two sets of regulatory energy factors are rounded. Calculate kJ and kcal independently from the masses in grams. Converting between the resulting energy values can give a slightly different answer."
+      ]
+    ],
+    "sources": [
+      [
+        "Regulation (EU) No 1169/2011 · Articles 30–32 and Annexes I, XIV and XV",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ],
+      [
+        "EFSA · Free sugars",
+        "https://www.efsa.europa.eu/en/glossary/free-sugars"
+      ],
+      [
+        "ChEBI · Structure of sorbitol",
+        "https://www.ebi.ac.uk/chebi/CHEBI:17924"
+      ]
+    ]
+  },
+  {
+    "id": "portions",
+    "short": "Apple and potato",
+    "title": "How much potato supplies as much carbohydrate as 150 g of apple?",
+    "lead": "Most of the carbohydrate in a raw apple comes from sugars. In a boiled potato most comes from starch. The amount on your plate also depends on the weight of the portion.",
+    "body": "For these two entries, the Norwegian food composition table Matvaretabellen calculates available carbohydrate by adding sugars and starch. This gives an estimate of the amount available for absorption after digestion in the small intestine. Fibre is already listed separately.",
+    "steps": [
+      [
+        "What exactly weighs 100 g?",
+        "The figures refer to the edible part. For the apple, weigh only the part you actually eat. For the potato, we use the entry for boiled storage potatoes. If cooking changes the water content, that can also change the carbohydrate content per 100 g."
+      ],
+      [
+        "From the table to a portion",
+        "In 100 g of apple, 10.6 g of sugars and 0.4 g of starch add up to 11 g of available carbohydrate. For a portion of 150 g, the scale factor is 150 g ÷ 100 g = 1.5. That gives 1.5 × 11 = 16.5 g of carbohydrate, of which 1.5 × 10.6 = 15.9 g are sugars."
+      ],
+      [
+        "Working backwards",
+        "In 100 g of potato, 2 g of sugars and 17.9 g of starch add up to 19.9 g of carbohydrate. Each gram of potato therefore provides 19.9 ÷ 100 = 0.199 g of carbohydrate. How many times does that fit into the target of 16.5 g? Dividing 16.5 by 0.199 gives about 82.91. To the nearest gram, you need 83 g of potato."
+      ]
+    ],
+    "example": [
+      "Checking the result with 83 g of potato",
+      "83 × 0.199 = 16.517 g of carbohydrate. The difference from the target is 0.017 g. The display rounds it to 0.02 g. Sugars contribute only 0.83 × 2 = 1.66 g, while starch supplies about 14.86 g. Digestion can release glucose from this starch. These amounts alone cannot tell you how fast the glucose concentration in blood will change."
+    ],
+    "check": [
+      "Both table entries list 2 g of fibre per 100 g. Do the matched portions supply the same amount of fibre too?",
+      "The 150 g of apple supply 1.5 × 2 = 3 g of fibre. The 83 g of potato supply 0.83 × 2 = 1.66 g. Matching the available carbohydrate required different portion weights."
+    ],
+    "related": [
+      [
+        "Proportionality",
+        "Doubling the weight of the same food doubles each nutrient amount if the composition is uniform. The ratio of nutrient mass to portion mass stays constant."
+      ],
+      [
+        "Measurement accuracy",
+        "The 0.017 g difference comes from arithmetic with the table entries. Variety and ripeness can change the composition of an individual apple. The decimal places do not imply that your apple has been measured that precisely."
+      ]
+    ],
+    "sources": [
+      [
+        "Matvaretabellen · Apple, Norwegian, raw",
+        "https://www.matvaretabellen.no/en/apple-norwegian-raw/"
+      ],
+      [
+        "Matvaretabellen · Potatoes, storage, boiled",
+        "https://www.matvaretabellen.no/en/potatoes-storage-boiled/"
+      ]
+    ]
+  },
+  {
+    "id": "curve",
+    "short": "Area under the curve",
+    "title": "How can you measure both the size and duration of a rise in glucose?",
+    "lead": "A brief, steep peak and a longer, lower rise can enclose the same area above the starting level. To test that idea, you need a series of measurements.",
+    "body": "Imagine the following blood glucose concentrations. After an overnight fast, the value is 5 mmol/L. At 30, 60, 90 and 120 minutes it is 7, 6, 4.5 and 5 mmol/L respectively. These are invented values. We assume a straight line between each pair of measurements.",
+    "steps": [
+      [
+        "Where does the area start?",
+        "Subtract the fasting concentration, measured before the meal, from each value. The heights relative to this baseline are 0, 2, 1, −0.5 and 0 mmol/L. For the glycaemic index in the next chapter, we count only the area above the baseline. This is the incremental area under the curve, or iAUC."
+      ],
+      [
+        "One time interval as a trapezoid",
+        "For a straight line joining two points, the mean height is the average of their two heights. If both lie on or above the baseline, multiply that average by the duration. From minute 30 to minute 60 this trapezoidal rule gives (2 + 1) ÷ 2 × 30 = 45. Concentration times time gives the unit mmol·min/L."
+      ],
+      [
+        "Where the curve crosses the baseline",
+        "From minute 60 to minute 90 the height drops from 1 to −0.5 mmol/L, a fall of 1.5 mmol/L. The drop to the baseline is 1 mmol/L. This takes 1 ÷ 1.5 of the 30 minutes, or 20 minutes. The crossing occurs at minute 80. The triangle above the baseline has area 1 × 20 ÷ 2 = 10 mmol·min/L."
+      ]
+    ],
+    "example": [
+      "Adding the intervals",
+      "The rise over the first 30 minutes forms a triangle with area 2 × 30 ÷ 2 = 30 mmol·min/L. Add 45 and 10 for the next two sections. From minute 80 to minute 120 the line lies on or below the baseline, so this part contributes zero. The iAUC is 85 mmol·min/L. A brief peak between two measurements could still have gone undetected."
+    ],
+    "check": [
+      "Someone replaces the negative height at minute 90 with zero before calculating the area. What area do they obtain between minutes 60 and 90, and why is it wrong?",
+      "Joining 1 to 0 over 30 minutes gives 15 mmol·min/L. That makes the triangle ten minutes too wide and overestimates the area by 5 mmol·min/L. Find the crossing first, then exclude the part below the baseline."
+    ],
+    "related": [
+      [
+        "Linear interpolation",
+        "For a constant rate of change, the fraction of the change in height equals the fraction of the time elapsed. You can use this to estimate when a line crosses zero."
+      ],
+      [
+        "Numerical integration",
+        "The sum of the trapezoid areas approximates an integral. For unevenly spaced measurements, use the actual duration of each interval."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO and WHO · Trapezoids and baseline crossings in Table 1 and Figure 2",
+        "https://www.fao.org/4/W8079E/w8079e0a.htm"
+      ],
+      [
+        "Wolever et al. (2019) · Sampling times and area calculation",
+        "https://www.mdpi.com/2072-6643/11/9/2218"
+      ]
+    ]
+  },
+  {
+    "id": "index",
+    "short": "Glycaemic index",
+    "title": "How does an area of 85 become an index value of 50?",
+    "lead": "To answer that question you need a point of comparison. The glycaemic index (GI) compares the incremental area after eating a food with the area after consuming a standard reference. Here the reference is a glucose solution.",
+    "body": "Different people can respond differently to the same amount of glucose. The first comparison is therefore within each person. All areas in this example are invented and expressed in mmol·min/L.",
+    "steps": [
+      [
+        "What the two portions have in common",
+        "A typical test portion supplies 50 g of available carbohydrate. The reference contains 50 g of glucose. The foods can have different weights. For the potato in our example, with 19.9 g of available carbohydrate per 100 g, the calculation gives about 251 g of potato because 50 ÷ 0.199 ≈ 251."
+      ],
+      [
+        "Why repeat the reference?",
+        "Each portion is tested on a separate day after an overnight fast. Researchers track blood glucose for two hours and calculate the iAUC. Even the same person’s response varies from day to day. The reference is therefore tested at least twice and the areas averaged for that person."
+      ],
+      [
+        "One ratio per person",
+        "For person A the areas after drinking glucose are 160 and 180. Their mean is (160 + 180) ÷ 2 = 170. The test area from the previous chapter is 85. The ratio is 85 ÷ 170 = 0.5. On a scale where glucose equals 100, this gives 0.5 × 100 = 50. The area units cancel."
+      ],
+      [
+        "From individual ratios to the GI",
+        "For person B the reference areas of 70 and 90 give a mean of 80. The test area is 60. That gives 100 × 60 ÷ 80 = 75. Take the average of the individual results for the group. With our two people this would be (50 + 75) ÷ 2 = 62.5. A standardised determination requires at least ten people and further quality checks."
+      ]
+    ],
+    "example": [
+      "Why the order matters",
+      "The mean test area is (85 + 60) ÷ 2 = 72.5. The mean reference area is (170 + 80) ÷ 2 = 125. Taking their ratio gives 100 × 72.5 ÷ 125 = 58. Why does that differ from 62.5? Person A accounts for 170 out of the combined reference total of 250. This gives more weight to A’s smaller ratio. Averaging the individual ratios gives each person equal weight."
+    ],
+    "check": [
+      "Person B has the smaller area after the test food but the larger ratio. How can this happen?",
+      "B also has a smaller reference area. An area of 60 is three quarters of 80, while 85 is only half of 170. A GI of 50 would also tell us nothing about whether the peak concentration was half as high."
+    ],
+    "related": [
+      [
+        "Weighted mean",
+        "Taking the ratio of the means gives more weight to individual ratios with larger reference areas. The weights make no difference if the ratios are equal. Set B’s test area to 40. Both 85 ÷ 170 and 40 ÷ 80 equal 0.5. Both methods give 50."
+      ],
+      [
+        "Repeatability",
+        "Repeated reference tests show how much one person’s response varies from day to day. Variation between people answers a different question."
+      ]
+    ],
+    "sources": [
+      [
+        "ISO 26642:2010 · Overview of the measurement standard",
+        "https://www.iso.org/standard/43633.html"
+      ],
+      [
+        "Wolever et al. (2019) · GI testing in three laboratories",
+        "https://www.mdpi.com/2072-6643/11/9/2218"
+      ],
+      [
+        "FAO and WHO · Worked example with individual ratios",
+        "https://www.fao.org/4/W8079E/w8079e0a.htm"
+      ]
+    ]
+  },
+  {
+    "id": "load",
+    "short": "Glycaemic load",
+    "title": "Can a serving have a lower glycaemic load despite a higher GI?",
+    "lead": "The GI compares foods at the same dose of available carbohydrate. On your plate, that dose depends on how much of a food you eat.",
+    "body": "Glycaemic load (GL) combines the GI with the amount of available carbohydrate in a serving. You can use this calculated quantity to explore how the two factors interact.",
+    "steps": [
+      [
+        "From a serving to its carbohydrate content",
+        "Imagine a food containing 20 g of available carbohydrate per 100 g. A serving of 125 g contains 125 ÷ 100 × 20 = 25 g of available carbohydrate. Use 25 g in the calculation. The 125 g also includes the water and other components of the food."
+      ],
+      [
+        "From index to load",
+        "Suppose this food has a fictional GI of 60. On the glucose scale that represents a ratio of 60 ÷ 100 = 0.60. Multiply the number of grams of available carbohydrate by this ratio. The formula is GL = (GI ÷ 100) × grams of available carbohydrate per serving. Here it gives 0.60 × 25 = 15."
+      ],
+      [
+        "What the calculation assumes",
+        "At a fixed GI, doubling the serving doubles the GL. If that always doubled the measured iAUC too, carbohydrate dose and area would be proportional. In experiments with white bread by Wolever and colleagues, the relationship curved over the range from 0 to 50 g of carbohydrate. Over the smaller range up to 20 g, a straight line fitted the observations well."
+      ]
+    ],
+    "example": [
+      "Which serving has the higher load?",
+      "Serving A provides 15 g of available carbohydrate at a GI of 80. Serving B provides 30 g at a GI of 50. The GL of A is 0.80 × 15 = 12 and that of B is 0.50 × 30 = 15. The greater carbohydrate dose in B outweighs the difference in GI. Both examples are invented."
+    ],
+    "check": [
+      "How many grams of available carbohydrate at a GI of 75 give the same GL as 25 g at a GI of 60? Would the glucose curves have to look alike?",
+      "The target GL is 15. Dividing by 0.75 gives 20 g. The calculation determines neither the actual area nor the shape of the curve. Even equal measured areas could have different peak heights."
+    ],
+    "related": [
+      [
+        "Inverse proportionality",
+        "If you hold the product of two positive quantities constant and double one, the other must halve. At a GI of 30, a dose of 50 g of available carbohydrate again gives a GL of 15."
+      ],
+      [
+        "Dose–response relationship",
+        "A model can fit observations well over a narrow range. Measurements at higher doses are needed to see whether the same relationship still holds."
+      ]
+    ],
+    "sources": [
+      [
+        "Barclay · Glycaemic load of a serving",
+        "https://glycemicindex.com/2014/05/update-with-dr-alan-barclay-5/"
+      ],
+      [
+        "Wolever et al. (2006) · Measuring the dose–response relationship for white bread",
+        "https://pubmed.ncbi.nlm.nih.gov/16930483/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "A potato experiment",
+    "title": "What changes when boiled potatoes cool down?",
+    "lead": "Starch chains can rearrange as they cool. Raatz and colleagues found more resistant starch in chilled potato samples. How could you test whether the rise in blood glucose changes too?",
+    "body": "Compare equal weights of freshly boiled potatoes and potatoes chilled after boiling. Decide in advance to measure blood glucose iAUC over two hours. The six pairs of observations in the model are invented.",
+    "steps": [
+      [
+        "Each person tries both portions",
+        "Plan two separate test days per person. Assign the order of the portions at random. Keep the variety, cooking method, accompanying foods, fasting duration and physical activity before and during the test as similar as possible. Working muscles also affect how much glucose remains in the blood. This crossover design lets you cancel out differences between people that affect both days in the same way."
+      ],
+      [
+        "What effect does the comparison capture?",
+        "At the same serving weight, chilling may change how much starch is available. That is part of the effect of preparation on this serving. A GI test would require matching the available carbohydrate doses and testing a reference. To investigate serving temperature, you could add a chilled and reheated portion. Reheating itself can change the starch too."
+      ],
+      [
+        "Analyse the measurements in pairs",
+        "For each person, subtract the area after the fresh portion from the area after the chilled one. For the first person this gives 100 − 120 = −20 mmol·min/L. A negative sign means the area above baseline was smaller after the chilled portion."
+      ],
+      [
+        "What a published experiment found",
+        "Kinnear and colleagues investigated four potato selections. In their first experiment, chilling reduced the GI of two selections by 40 to 50%. The estimated reductions for the other two were 8 to 10% and were statistically inconclusive. The effect of preparation depended on the potato selection. The GI values alone cannot tell us how much starch reached the colon."
+      ]
+    ],
+    "example": [
+      "The influence of a single value",
+      "The six fictional differences are −20, −30, +10, −20, −5 and −5 mmol·min/L. They sum to −70, so their mean is −70 ÷ 6 ≈ −11.67 mmol·min/L. Increase the last chilled value by 70 from 105 to 175 and the sum becomes zero. At 240 the original difference of −5 becomes +130. The new sum is −70 + 135 = 65, giving a mean of about +10.83 mmol·min/L."
+    ],
+    "check": [
+      "Does the new positive mean show that most people had a larger area after the chilled portion?",
+      "No. Only two of the six differences are now positive. One large difference has reversed the sign of the mean. Check the measurement and the test conditions before interpreting it. Without evidence of an error, a surprising result alone would be no reason to discard it."
+    ],
+    "related": [
+      [
+        "Median",
+        "Sort the six differences. In both cases the average of the two middle numbers is (−20 − 5) ÷ 2 = −12.5 mmol·min/L. This median stays the same here because the two middle values do not change."
+      ],
+      [
+        "Interaction",
+        "When the effect of chilling differs between potato selections, this is called an interaction. Testing it requires comparing the effects directly. Finding clear evidence of a change in just one group is insufficient."
+      ],
+      [
+        "In vitro experiments",
+        "Expose equal amounts of starch from the two samples to the same digestive enzymes. Measure glucose release at fixed intervals. This lets you investigate starch breakdown separately from glucose uptake in the intestine and muscles."
+      ]
+    ],
+    "sources": [
+      [
+        "Raatz et al. (2016) · Resistant starch in potatoes",
+        "https://pubmed.ncbi.nlm.nih.gov/27132853/"
+      ],
+      [
+        "Kinnear et al. (2011) · Potato selections and glycaemic index",
+        "https://pubmed.ncbi.nlm.nih.gov/21761065/"
+      ],
+      [
+        "Penn State · Paired observations, section 8.3",
+        "https://online.stat.psu.edu/stat200/Lesson08"
+      ]
+    ]
+  }
+]

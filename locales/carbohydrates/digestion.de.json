@@ -1,0 +1,312 @@
+[
+  {
+    "id": "digestion",
+    "short": "Stärke verdauen",
+    "title": "Warum spaltet die Amylase Kartoffelstärke nur teilweise?",
+    "lead": "Du zerkaust eine gekochte Kartoffel. Schon im Mund spaltet ein Enzym im Speichel, die α-Amylase, lange Stärkeketten. Dabei können zwei kürzere Ketten entstehen, ohne dass ein einziges Glukosemolekül frei wird.",
+    "body": "Für die Aufnahme im Dünndarm braucht der Körper einzelne Glukosemoleküle. Verfolge, welche Verbindungen nach den ersten Schnitten noch bestehen und welche Enzyme sie lösen können.",
+    "steps": [
+      [
+        "Ein Schnitt mitten in der Kette",
+        "Im Dünndarm gibt die Bauchspeicheldrüse weitere α-Amylase zum Speisebrei. In eine Rinne am Enzym passen mehrere Glukosebausteine nebeneinander. Liegt die Kette passend darin, kann das Enzym mit Wasser eine innere α(1→4)-Bindung spalten. Eine gut zugängliche, bewegliche Kette passt leichter in die Rinne als eine dicht gepackte."
+      ],
+      [
+        "Was an der Verzweigung übrig bleibt",
+        "Unter den Produkten findest du Maltose aus zwei und Maltotriose aus drei Glukosebausteinen. Vom Amylopektin bleiben außerdem kurze Stücke mit Seitenästen übrig. Die α-Amylase kann die α(1→6)-Bindung am Astansatz nicht spalten. Auch einige α(1→4)-Bindungen dicht daneben sind für sie schwer zugänglich. Die verzweigten Reststücke heißen α-Grenzdextrine."
+      ],
+      [
+        "Die letzten Bindungen am Bürstensaum",
+        "Die Zellen an der Innenseite des Dünndarms tragen winzige fingerförmige Ausstülpungen. Zusammen bilden sie den Bürstensaum. Hier sitzen die Enzymkomplexe Maltase-Glukoamylase und Saccharase-Isomaltase. Beide können von den nicht reduzierenden Enden her α(1→4)-Bindungen spalten und Glukose freisetzen. Der Isomaltase-Teil des zweiten Komplexes spaltet auch freigelegte α(1→6)-Bindungen."
+      ]
+    ],
+    "example": [
+      "Sechs Bausteine mit einem Seitenast",
+      "In einer Hauptkette aus vier Bausteinen zählst du drei α(1→4)-Bindungen. Zwei weitere Bausteine bilden den Ast mit einer eigenen α(1→4)-Bindung. Eine α(1→6)-Bindung verbindet ihn mit der Hauptkette. Für die vollständige Hydrolyse brauchst du also 3 + 1 + 1 = 5 Wassermoleküle. Du erhältst sechs Glukosemoleküle."
+    ],
+    "check": [
+      "Vergleiche das verzweigte Stück mit zwei getrennten Molekülen Maltotriose. Wie viel Wasser benötigt die vollständige Spaltung dieser beiden Moleküle?",
+      "Jede Dreierkette enthält zwei Bindungen. Für beide zusammen brauchst du 2 × 2 = 4 Wassermoleküle. Du erhältst wieder sechs Glukosemoleküle. Schon zu Beginn waren es zwei getrennte Stücke, daher war ein Schnitt weniger nötig."
+    ],
+    "related": [
+      [
+        "Graphentheorie",
+        "Zeichne jeden Baustein als Punkt und jede Bindung als Linie. Bei Ketten ohne geschlossene Schleifen teilt das Entfernen jeder Linie ein Stück in zwei. Damit kannst du die Anzahl der Schnitte auch bei vielen Ästen prüfen."
+      ]
+    ],
+    "sources": [
+      [
+        "Kohlenhydratverdauung · Produkte der Amylasen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10867469/"
+      ],
+      [
+        "Messungen zur Zugänglichkeit von Stärkeketten für Amylase",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4429494/"
+      ],
+      [
+        "Le Huërou-Luron · Enzyme des Bürstensaums, Tabelle 1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148966/"
+      ]
+    ]
+  },
+  {
+    "id": "kinetics",
+    "short": "Enzymkinetik",
+    "title": "Was begrenzt die Geschwindigkeit der Maltosespaltung?",
+    "lead": "Im Modell spaltet nur eine Enzymart die Maltose. Vergleiche gleich große Proben mit derselben Enzymmenge. Die Konzentration S des Substrats gibt an, wie viele Millimol Maltose in einem Liter Lösung vorliegen.",
+    "body": "Wir messen, wie viel Maltose das Enzym anfangs pro Minute spaltet. Diese Anfangsgeschwindigkeit v geben wir in µmol/min an. Ein Mikromol (µmol) ist ein Tausendstel Millimol. Alle Zahlen im Versuch sind erfundene Modellwerte.",
+    "steps": [
+      [
+        "Wann ein Platz frei wird",
+        "Maltose bindet am aktiven Zentrum des Enzyms. Sie kann sich wieder lösen oder dort zu zwei Glukosemolekülen gespalten werden. In beiden Fällen wird das Zentrum wieder frei. Im Versuch gibt es viel mehr Maltosemoleküle als aktive Zentren. Kurz nach dem Anlaufen ändert sich S daher kaum. Es ist erst so wenig Glukose entstanden, dass wir die Rückreaktion vernachlässigen können."
+      ],
+      [
+        "Wie viele Zentren sind besetzt?",
+        "Nenne den Anteil besetzter aktiver Zentren f. Der freie Anteil ist 1 − f. In unserem Modell treffen bei doppeltem S doppelt so viele Maltosemoleküle auf jedes freie Zentrum. Der Anteil besetzter Zentren wächst durch Bindung pro Zeit um a × S × (1 − f). Durch Ablösung oder Spaltung sinkt er pro Zeit um b × f. Die Konstante a beschreibt die Bindung. In b stecken sowohl die Ablösung als auch die Spaltung."
+      ],
+      [
+        "Wenn Besetzung und Freigabe gleich schnell sind",
+        "Bleibt f annähernd konstant, gilt a × S × (1 − f) = b × f. Teile durch a und nenne b/a die Michaelis-Konstante Km. Damit gilt S − S × f = Km × f. Zusammenfassen ergibt S = (Km + S) × f, also f = S / (Km + S). Bei S = Km ist die Hälfte der Zentren besetzt."
+      ],
+      [
+        "Von der Belegung zur Rate",
+        "Jedes besetzte Zentrum spaltet im Mittel gleich viel Maltose pro Zeit. Bei vollständiger Belegung wäre die Rate Vmax. Multipliziere diese maximale Rate mit dem besetzten Anteil f. So erhältst du die Michaelis-Menten-Gleichung v = Vmax × f = Vmax × S / (Km + S). Bei sehr kleinem S ist der Nenner fast gleich Km, die Rate wächst nahezu proportional zu S. Bei sehr großem S nähert sich f der Eins. Das Enzym ist fast gesättigt."
+      ]
+    ],
+    "example": [
+      "Von 4 auf 8 mmol/L",
+      "Bei der Ausgangsmenge an Enzym gilt Vmax = 120 µmol/min und Km = 4 mmol/L. Für S = 4 mmol/L ergibt sich v = 120 × 4 / 8 = 60 µmol/min. Bei 8 mmol/L sind es 120 × 8 / 12 = 80 µmol/min. Die Spaltungsrate steigt um ein Drittel. Bei der Spaltung eines Maltosemoleküls entstehen zwei Glukosemoleküle. Die anfängliche Glukosebildung beträgt also 2 × 80 = 160 µmol/min."
+    ],
+    "check": [
+      "Bei 8 mmol/L Maltose halbierst du die Enzymmenge. Was geschieht mit Km, Vmax und v?",
+      "Die Eigenschaften der einzelnen Zentren bleiben gleich. Km bleibt bei 4 mmol/L. Es gibt halb so viele Zentren, also halbiert sich Vmax auf 60 µmol/min. Bei gleicher Maltosekonzentration bleiben zwei Drittel der Zentren besetzt. Die Rate v beträgt 40 µmol/min."
+    ],
+    "related": [
+      [
+        "Einheitenrechnung",
+        "Der Anteil f hat keine Einheit. Für S in mmol/L und Zeit in Minuten hat a die Einheit L/(mmol·min) und b die Einheit 1/min. Der Quotient b/a hat wie S die Einheit mmol/L."
+      ],
+      [
+        "Differenzialrechnung",
+        "Die Steigung der Kurve für die gespaltene Stoffmenge über der Zeit gibt die momentane Rate an. Die Sättigungskurve vergleicht dagegen Anfangsraten aus mehreren Proben."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Washington · Enzymkinetik und Sättigung",
+        "https://faculty.washington.edu/jcv2/CHEM452_WI2023/html/enzyme_kinetics.html"
+      ],
+      [
+        "Portland State University · Herleitung der Michaelis-Menten-Gleichung",
+        "https://web.pdx.edu/~rueterj/algae/notes/mm_derivation.html"
+      ]
+    ]
+  },
+  {
+    "id": "absorption",
+    "short": "Vom Darm ins Blut",
+    "title": "Wie überwindet ein Zuckermolekül die Darmwand?",
+    "lead": "Die Saccharase-Isomaltase hat ein Molekül Saccharose aus dem Apfel gespalten. Nun liegen Glukose und Fruktose frei im Dünndarm. Die Aufnahme durch die Darmwand heißt Resorption.",
+    "body": "Eine aufnehmende Zelle des Dünndarms heißt Enterozyt. Die Seite mit dem Bürstensaum zeigt zum Darminhalt. An der anderen Seite liegt Gewebsflüssigkeit, dahinter verlaufen feine Blutgefäße. Auf dem Weg durch die Zelle muss der Zucker zweimal eine Zellmembran überqueren.",
+    "steps": [
+      [
+        "Wie ein Zucker durch die Membran kommt",
+        "Die OH-Gruppen des Zuckers wechselwirken gut mit Wasser. Durch die wasserabweisende Mitte der Membran gelangt er dagegen kaum von allein. Bestimmte Proteine in der Membran binden den Zucker, ändern ihre Form und geben ihn auf der anderen Seite frei. Solche Proteine heißen Transporter."
+      ],
+      [
+        "Zwei Wege am Bürstensaum",
+        "Für Fruktose steht der Transporter GLUT5 bereit. Bei höherer Fruktosekonzentration im Darm als in der Zelle gelangen mehr Moleküle hinein als hinaus. Diese Bewegung entlang des Konzentrationsgefälles mithilfe eines Proteins heißt erleichterte Diffusion. Für Glukose und Galaktose gibt es SGLT1. Dieser Transporter koppelt die Aufnahme eines Zuckermoleküls an den Einstrom geladener Natriumteilchen. So kann er Zucker sogar gegen dessen Konzentrationsgefälle aufnehmen."
+      ],
+      [
+        "Von der Darmzelle zur Leber",
+        "Auf der Gewebeseite können alle drei Zucker durch GLUT2 entlang ihres jeweiligen Gefälles aus der Zelle gelangen. Aus der Gewebsflüssigkeit treten sie ins Blut über. Die Pfortader sammelt das Blut aus dem Darm und führt es zur Leber. Bereits die Darmzelle kann einen Teil der aufgenommenen Zucker selbst verarbeiten."
+      ]
+    ],
+    "example": [
+      "Zwei unterschiedliche Gefälle",
+      "Nimm für Glukose im Darminhalt 2 mmol/L, in der Zelle 7 mmol/L und in der Gewebsflüssigkeit 5 mmol/L an. Von 2 auf 7 geht es gegen das Gefälle. SGLT1 braucht dafür den Antrieb durch Natrium. Von 7 auf 5 geht es mit dem Gefälle. Hier kann GLUT2 Glukose durch erleichterte Diffusion abgeben."
+    ],
+    "check": [
+      "In der Zelle und in der Gewebsflüssigkeit liegen je 5 mmol/L freie Glukose vor. Bewegt GLUT2 noch Glukose?",
+      "Einzelne Moleküle können in beide Richtungen wechseln. Bei gleichen Konzentrationen sind beide Ströme im einfachen Modell gleich groß. Der Nettostrom durch GLUT2 ist null."
+    ],
+    "related": [
+      [
+        "Diffusion",
+        "Die zufällige Wärmebewegung lässt Teilchen in beide Richtungen wandern. Ein Nettostrom ist die Differenz der entgegengesetzten Teilchenströme."
+      ],
+      [
+        "Anatomie des Pfortadersystems",
+        "Das Blut durchfließt nacheinander zwei Netze feiner Gefäße, zuerst im Darm und dann in der Leber. Dazwischen liegt die Pfortader."
+      ]
+    ],
+    "sources": [
+      [
+        "Nordic Nutrition Recommendations · Aufnahme der Einfachzucker",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710865/"
+      ],
+      [
+        "Fruktosetransport · GLUT5 und GLUT2",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6457363/"
+      ],
+      [
+        "Transportproteine im Darm · Zuckeraufnahme und weitere mögliche Wege",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10494301/"
+      ]
+    ]
+  },
+  {
+    "id": "gradient",
+    "short": "Natrium und Energie",
+    "title": "Wie gelangt Glukose gegen ihr Gefälle in die Zelle?",
+    "lead": "Der Transporter SGLT1 am Bürstensaum bewegt mit jedem Glukosemolekül zwei Natriumionen in die Darmzelle. Ein Ion ist ein elektrisch geladenes Teilchen. Das Natriumion Na⁺ trägt eine positive Ladung.",
+    "body": "Glukose kann bei diesem gemeinsamen Transport in der Zelle eine höhere Konzentration erreichen als im Darm. Woher kommt die Energie dafür?",
+    "steps": [
+      [
+        "Zwei Kräfte in dieselbe Richtung",
+        "In der Darmzelle ist die Natriumkonzentration gewöhnlich kleiner als im Darminhalt. Außerdem ist die Innenseite der Membran gegenüber der Außenseite elektrisch negativ. Sowohl der Konzentrationsunterschied als auch die elektrische Spannung begünstigen den Einstrom von Na⁺. Zusammen bilden sie das elektrochemische Gefälle für Natrium."
+      ],
+      [
+        "Wie die Kopplung funktioniert",
+        "An SGLT1 binden von außen zwei Na⁺ und ein Glukosemolekül. Der Transporter öffnet sich zur Zellinnenseite und gibt die Teilchen dort frei. Der energetisch günstige Transport der Natriumionen kann so den ungünstigen Transport der Glukose antreiben. Mit jedem Durchgang kommt aber Natrium in die Zelle."
+      ],
+      [
+        "Wie die Zelle das Gefälle erhält",
+        "An der Gewebeseite sitzt die Natrium-Kalium-Pumpe. Sie befördert pro Durchgang drei Na⁺ hinaus und zwei positiv geladene Kaliumionen (K⁺) hinein. Den Antrieb liefert ein Molekül Adenosintriphosphat (ATP). Es trägt drei Phosphatgruppen. Bei der Spaltung zu Adenosindiphosphat (ADP) und Phosphat wird Energie frei, die die Pumpe zum Ändern ihrer Form nutzt. Diese direkte Nutzung von ATP ist primär aktiver Transport. SGLT1 nutzt das aufgebaute Gefälle. Das heißt sekundär aktiver Transport."
+      ]
+    ],
+    "example": [
+      "Sechs Glukosemoleküle",
+      "Mit sechs Glukosemolekülen gelangen 6 × 2 = 12 Na⁺ hinein. Um so viele Na⁺ wieder hinauszubefördern, braucht die Pumpe 12 / 3 = 4 Durchgänge. Sie verbraucht vier ATP und bringt acht K⁺ hinein. Im Mittel sind das 4 / 6 = ⅔ ATP pro Glukose. Diese Bilanz betrachtet nur den Ausgleich des Natriumeinstroms über SGLT1. In der Zelle gibt es weitere Ionenströme."
+    ],
+    "check": [
+      "Die Pumpe steht plötzlich still. Muss SGLT1 im selben Moment aufhören, Glukose gegen ihr Gefälle aufzunehmen?",
+      "Das Natriumgefälle besteht zunächst weiter. Strömt Na⁺ ein, ohne dass die Pumpe es hinausbefördert, schwächt sich der Antrieb ab. Schließlich reicht er für die Aufnahme gegen das vorgegebene Glukosegefälle nicht mehr aus."
+    ],
+    "related": [
+      [
+        "Elektrische Spannung",
+        "Eine positive Ladung verliert beim Übergang zu einem niedrigeren elektrischen Potenzial Energie. Für ein negatives Ion kehrt sich bei derselben Spannung die Richtung der elektrischen Kraft um."
+      ]
+    ],
+    "sources": [
+      [
+        "Natrium und Glukose · Transportverhältnis von SGLT1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10494301/"
+      ],
+      [
+        "Alberts et al. · Gekoppelter Transport und Natrium-Kalium-Pumpe",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26896/"
+      ],
+      [
+        "Cooper · Transport kleiner Moleküle und Ablauf des Pumpzyklus",
+        "https://www.ncbi.nlm.nih.gov/books/NBK9847/"
+      ]
+    ]
+  },
+  {
+    "id": "lactose",
+    "short": "Laktose und Laktase",
+    "title": "Was passiert, wenn der Dünndarm nur einen Teil der Laktose spaltet?",
+    "lead": "Bei der Kartoffel mussten aus langen Ketten einzelne Bausteine werden. Beim Milchzucker Laktose genügt ein einziger Schnitt pro Molekül. Die Laktase am Bürstensaum spaltet dabei die Bindung zwischen Galaktose und Glukose.",
+    "body": "Beide Produkte kann SGLT1 aufnehmen. Ein intaktes Laktosemolekül passt dagegen nicht in diesen Transporter. Welchen Unterschied macht es also, wie schnell die Laktase arbeitet?",
+    "steps": [
+      [
+        "Eine begrenzte Zeit zum Spalten",
+        "Der Darminhalt bewegt sich weiter. Wie viel Laktose bis zum Ende des Dünndarms gespalten wird, hängt unter anderem von ihrer Ausgangsmenge, der verfügbaren Laktase und der Kontaktzeit ab. Gelangt ein Teil der Laktose unverdaut weiter in den Dickdarm, spricht man von Laktosemalabsorption."
+      ],
+      [
+        "Warum Wasser im Darm bleiben kann",
+        "Stell dir zwei Laktoselösungen vor, getrennt durch eine Schicht, die Wasser durchlässt und Laktose zurückhält. Bei gleichem Druck fließt netto Wasser zur Seite mit der höheren Laktosekonzentration. Das ist Osmose. Im Darm kann zurückbleibende Laktose dadurch Wasser im Darminhalt halten. Bei der Spaltung entstehen zwar zunächst zwei Teilchen aus einem. Die beiden Einfachzucker können aber rasch aufgenommen werden."
+      ],
+      [
+        "Was sich in der Atemluft messen lässt",
+        "Bakterien im Dickdarm können die verbliebene Laktose abbauen. Dabei entstehen unter anderem Gase wie Wasserstoff (H₂). Ein Teil gelangt ins Blut, erreicht die Lunge und wird ausgeatmet. Ein Anstieg von H₂ nach einer Laktosegabe kann deshalb auf unvollständige Aufnahme hinweisen."
+      ],
+      [
+        "Was der Messwert offenlässt",
+        "Mehr Wasser und Gas können den Darm dehnen. Wie jemand auf diese Dehnung reagiert, ist unterschiedlich. Erst wenn die Malabsorption zu Beschwerden wie Blähungen oder Bauchschmerzen führt, spricht man von Laktoseintoleranz. Ein Atemwert allein erfasst diese Beschwerden nicht."
+      ]
+    ],
+    "example": [
+      "Zehn Millimol Laktose",
+      "Im Modell spaltet die Laktase 7 von 10 mmol Laktose. Daraus entstehen 7 mmol Glukose und 7 mmol Galaktose. Werden beide vollständig aufgenommen, bleiben 10 − 7 = 3 mmol Laktose übrig. Das sind 30 % der ursprünglichen Laktosemenge."
+    ],
+    "check": [
+      "Eine zweite Probe enthält 20 mmol Laktose. Davon werden 85 % gespalten. In welcher Probe bleibt mehr Laktose übrig?",
+      "In der zweiten Probe bleiben 15 % von 20 mmol, also 0,15 × 20 = 3 mmol. Beide Restmengen sind gleich. Aus dem Prozentwert allein kannst du die verbleibende Stoffmenge nicht ablesen."
+    ],
+    "related": [
+      [
+        "Physikalische Chemie der Osmose",
+        "Bei verdünnten Lösungen hängt der osmotische Druck vor allem von der Anzahl gelöster Teilchen pro Volumen ab. Bei der Hydrolyse ändert sich diese Anzahl, obwohl alle Atome erhalten bleiben."
+      ],
+      [
+        "Messmethoden",
+        "Der Atemtest nutzt ein indirektes Signal. Manche Mikroorganismen verbrauchen selbst Wasserstoff. Auch das verändert, wie viel H₂ in der Atemluft ankommt."
+      ]
+    ],
+    "sources": [
+      [
+        "Misselwitz et al. · Laktosemalabsorption und Intoleranz",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6839734/"
+      ],
+      [
+        "Europäische Leitlinie · Atemtests und Erfassung von Beschwerden",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8830282/"
+      ],
+      [
+        "NIDDK · Laktase und die Folgen einer unvollständigen Spaltung",
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/symptoms-causes"
+      ]
+    ]
+  },
+  {
+    "id": "fermentation",
+    "short": "Gärung im Dickdarm",
+    "title": "Wie kann resistente Stärke dem Körper noch Energie liefern?",
+    "lead": "Ein Teil der Stärke aus einer abgekühlten Kartoffel kann den Dünndarm ungespalten durchqueren. Die darin gebundenen Glukosebausteine haben den Körper auf diesem Weg noch nicht mit Energie versorgt.",
+    "body": "Im Dickdarm leben viele verschiedene Mikroorganismen. Manche besitzen Enzyme, mit denen sie auch schwer zugängliche Stärkestrukturen aufschließen können. Was geschieht mit dem Kohlenstoff der Glukosebausteine?",
+    "steps": [
+      [
+        "Energie ohne Sauerstoff gewinnen",
+        "Im Inneren des Dickdarms ist nur wenig Sauerstoff verfügbar. Viele Bakterien gewinnen Energie, indem sie Zucker ohne Sauerstoff zu kleineren organischen Molekülen abbauen. Diesen Vorgang nennt man Gärung oder Fermentation. Die Produkte enthalten noch chemisch nutzbare Energie. Manche Bakterien nutzen die Produkte anderer weiter."
+      ],
+      [
+        "Zwei, drei oder vier C-Atome",
+        "Zu den häufigsten Produkten gehören drei kurzkettige Fettsäuren. Essigsäure enthält zwei C-Atome, Propionsäure drei und Buttersäure vier. Mitgezählt ist jeweils das C-Atom der Säuregruppe –COOH am Ende der Kette. Gibt diese Gruppe ein positiv geladenes Wasserstoffion ab, bleibt –COO⁻. In dieser Form heißen die Produkte Acetat, Propionat und Butyrat. Je nach Abbauweg entstehen auch Kohlendioxid (CO₂) und Wasserstoff (H₂)."
+      ],
+      [
+        "Wie der Körper die Produkte nutzt",
+        "Die Zellen der Dickdarmwand nehmen einen großen Teil der kurzkettigen Fettsäuren auf. Besonders Butyrat nutzen sie selbst als Brennstoff. Andere Anteile gelangen über die Pfortader zur Leber. So kann ein Teil der Energie aus der Kartoffel den Körper auf einem zweiten Weg erreichen. Die tatsächliche Ausbeute hängt davon ab, welche Mikroorganismen welche Produkte bilden und weiterverarbeiten."
+      ]
+    ],
+    "example": [
+      "Eine mögliche Atombilanz",
+      "Betrachte nur einen Abbauweg und schreibe das Produkt als ungeladene Buttersäure. Für ein bereits freigesetztes Glukosemolekül lautet die vereinfachte Bilanz C₆H₁₂O₆ → C₄H₈O₂ + 2 CO₂ + 2 H₂. Vier der sechs C-Atome bleiben in der Säure, zwei gehen ins CO₂. Rechts findest du außerdem 8 + 4 = 12 H und 2 + 4 = 6 O. Diese Bilanz beschreibt einen möglichen Weg und lässt offen, in welchem Verhältnis die Produkte im Darm entstehen."
+    ],
+    "check": [
+      "Im Stuhl zweier Personen misst du dieselbe Butyratkonzentration. Haben ihre Darmbakterien gleich viel Butyrat gebildet?",
+      "Das bleibt offen. Bei höherer Bildung könnte auch die Darmwand mehr aufgenommen haben. Außerdem beeinflussen die Wassermenge und der Weitertransport die gemessene Konzentration."
+    ],
+    "related": [
+      [
+        "Stoffbilanzen",
+        "Lege fest, welcher Bereich und welche Zeitspanne zur Messung gehören. Was am Ende übrig ist, hängt vom Anfangsbestand, der Bildung, dem Verbrauch und dem Transport über die Grenzen ab."
+      ]
+    ],
+    "sources": [
+      [
+        "Mikroorganismen und kurzkettige Fettsäuren im menschlichen Darm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/"
+      ],
+      [
+        "Buttersäure aus Glukose · Bilanz eines einzelnen Gärungswegs",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5516221/"
+      ],
+      [
+        "Messgrenzen bei der Untersuchung kurzkettiger Fettsäuren",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6587520/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "id": "labels",
+    "short": "Das EU-Etikett",
+    "title": "Was steckt in den 30 g Kohlenhydraten auf der Packung?",
+    "lead": "Stell dir ein Etikett mit folgenden Angaben vor. Je 100 g enthält das Lebensmittel 30 g Kohlenhydrate, davon 9 g Zucker. Sind die übrigen 21 g also Stärke?",
+    "body": "Die Antwort hängt davon ab, welche Stoffe unter „Kohlenhydrate“ mitgezählt werden. Auf einem EU-Etikett gehören dazu auch mehrwertige Alkohole. Ballaststoffe wie Cellulose haben eine eigene Zeile, wenn sie angegeben sind.",
+    "steps": [
+      [
+        "Was „davon Zucker“ bedeutet",
+        "Hier zählen alle Einfach- und Zweifachzucker im Lebensmittel. Die Zeile sagt dir also, wie viel Glukose, Fruktose, Saccharose und andere Zucker zusammen enthalten sind. Sie verrät dir nicht, wie viel davon jemand bei der Herstellung zugegeben hat."
+      ],
+      [
+        "Zugesetzte und freie Zucker",
+        "Rührst du Haushaltszucker in ein Getränk, hast du Zucker zugesetzt. Zugesetzte Zucker gehören zu den freien Zuckern. Dazu zählen auch die von Natur aus in Honig, Sirup, Fruchtsaft und Saftkonzentrat enthaltenen Zucker. Die Fruktose in einem ganzen Apfel zählt zum Gesamtzucker. Im ausgepressten Saft zählt sie zusätzlich zu den freien Zuckern. Das Molekül ist dasselbe geblieben."
+      ],
+      [
+        "Ein süßer Stoff in einer anderen Zeile",
+        "In unserem Beispiel sind von den 30 g Kohlenhydraten 6 g Sorbit. Es trägt an jedem seiner sechs C-Atome eine OH-Gruppe. Sorbit gehört zu den mehrwertigen Alkoholen, auch Polyole genannt. Diese sind von der Zuckerangabe ausgenommen. Nach Abzug von Zucker und Sorbit bleiben 30 − 9 − 6 = 15 g für Stärke und mögliche weitere Kohlenhydrate."
+      ],
+      [
+        "Verschiedene Beiträge zum Brennwert",
+        "Kilojoule (kJ) und Kilokalorien (kcal) messen Energie. Pro Gramm setzt die EU für Kohlenhydrate außer Polyolen 17 kJ bzw. 4 kcal an, für Polyole 10 kJ bzw. 2,4 kcal. Für das Polyol Erythrit gelten jeweils null. Ballaststoffe tragen rechnerisch 8 kJ bzw. 2 kcal pro Gramm bei. Ein Teil ihrer Energie wird durch Gärung im Dickdarm nutzbar."
+      ]
+    ],
+    "example": [
+      "Wie viel Energie liefern diese Stoffe zusammen?",
+      "Zusätzlich zu den 30 g Kohlenhydraten enthält das Lebensmittel 5 g Ballaststoffe. Die 9 g Zucker stecken bereits in den 30 − 6 = 24 g Kohlenhydraten ohne Polyole. Für 100 g Lebensmittel ergeben sich 24 × 17 + 6 × 10 + 5 × 8 = 508 kJ und 24 × 4 + 6 × 2,4 + 5 × 2 = 120,4 kcal. Fett und Eiweiß kämen noch hinzu."
+    ],
+    "check": [
+      "Wie ändert sich dieser Energiebeitrag für 100 g, wenn du die 6 g Sorbit durch 6 g Erythrit ersetzt?",
+      "Die Kohlenhydrat- und Zuckerangaben bleiben gleich. Für das Sorbit entfallen 6 × 10 = 60 kJ und 6 × 2,4 = 14,4 kcal. Übrig bleiben 448 kJ bzw. 106 kcal."
+    ],
+    "related": [
+      [
+        "Mengenlehre",
+        "Alle zugesetzten Zucker sind in der Menge der freien Zucker enthalten. Wer beide Mengen addiert, zählt die zugesetzten Zucker doppelt."
+      ],
+      [
+        "Rundung",
+        "Die beiden Reihen gesetzlicher Energiefaktoren sind gerundet. Berechne kJ und kcal jeweils aus den Grammangaben. Eine direkte Umrechnung der Ergebnisse kann leicht abweichen."
+      ]
+    ],
+    "sources": [
+      [
+        "Verordnung (EU) Nr. 1169/2011 · Artikel 30–32 und Anhänge I, XIV und XV",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ],
+      [
+        "EFSA · Freie Zucker",
+        "https://www.efsa.europa.eu/de/glossary/free-sugars"
+      ],
+      [
+        "ChEBI · Struktur von Sorbit",
+        "https://www.ebi.ac.uk/chebi/CHEBI:17924"
+      ]
+    ]
+  },
+  {
+    "id": "portions",
+    "short": "Apfel und Kartoffel",
+    "title": "Wie viel Kartoffel liefert so viele Kohlenhydrate wie 150 g Apfel?",
+    "lead": "In einem rohen Apfel liegen die meisten Kohlenhydrate als Zucker vor, in einer gekochten Kartoffel überwiegend als Stärke. Wie viel du davon auf dem Teller hast, hängt auch vom Gewicht der Portion ab.",
+    "body": "Die norwegische Lebensmitteltabelle Matvaretabellen berechnet die verfügbaren Kohlenhydrate in diesen beiden Einträgen als Summe aus Zucker und Stärke. Damit schätzt sie den Anteil, den der Dünndarm nach der Verdauung in Form von Einfachzuckern aufnehmen kann. Die Ballaststoffe stehen bereits separat.",
+    "steps": [
+      [
+        "Was genau wiegt 100 g?",
+        "Die Zahlen beziehen sich auf den essbaren Teil. Beim Apfel wiegst du also nur das, was du tatsächlich isst. Für die Kartoffel verwenden wir den Eintrag für gekochte Lagerkartoffeln. Wenn die Zubereitung den Wassergehalt verändert, kann sich auch der Kohlenhydratgehalt je 100 g ändern."
+      ],
+      [
+        "Vom Tabellenwert zur Portion",
+        "Je 100 g Apfel ergeben 10,6 g Zucker und 0,4 g Stärke zusammen 11 g verfügbare Kohlenhydrate. Für die Portion rechnest du mit dem Faktor 150 g ÷ 100 g = 1,5. Sie liefert daher 1,5 × 11 = 16,5 g Kohlenhydrate. Davon entfallen 1,5 × 10,6 = 15,9 g auf Zucker."
+      ],
+      [
+        "Die Rechnung umkehren",
+        "Je 100 g Kartoffel kommen 2 g Zucker und 17,9 g Stärke zusammen. Ein Gramm Kartoffel liefert also 19,9 ÷ 100 = 0,199 g Kohlenhydrate. Wie oft passt diese Menge in die gesuchten 16,5 g? Die Division 16,5 ÷ 0,199 ergibt rund 82,91. Auf ganze Gramm gerundet brauchst du 83 g Kartoffel."
+      ]
+    ],
+    "example": [
+      "Die Probe mit 83 g Kartoffel",
+      "83 × 0,199 = 16,517 g Kohlenhydrate. Die Abweichung vom Ziel beträgt 0,017 g. Die Anzeige rundet auf 0,02 g. Auf Zucker entfallen nur 0,83 × 2 = 1,66 g, auf Stärke rund 14,86 g. Durch Spaltung der Stärke kann daraus Glukose entstehen. Wie schnell sich der Glukosewert im Blut ändert, lässt sich an diesen Mengen allein nicht ablesen."
+    ],
+    "check": [
+      "Beide Tabelleneinträge enthalten 2 g Ballaststoffe je 100 g. Liefern die angeglichenen Portionen auch gleich viele Ballaststoffe?",
+      "Die 150 g Apfel liefern 1,5 × 2 = 3 g, die 83 g Kartoffel 0,83 × 2 = 1,66 g. Beim Angleichen der verfügbaren Kohlenhydrate hast du das Gewicht der Portionen unterschiedlich gewählt."
+    ],
+    "related": [
+      [
+        "Proportionalität",
+        "Verdoppelst du das Gewicht derselben Speise, verdoppelt sich bei gleichmäßiger Zusammensetzung jede Nährstoffmenge. Der Quotient aus Nährstoffmasse und Portionsmasse bleibt konstant."
+      ],
+      [
+        "Messgenauigkeit",
+        "Die Abweichung von 0,017 g ist eine Folge der Rechnung mit den Tabellenwerten. Sorte und Reife können die Zusammensetzung eines einzelnen Apfels verändern. Die Nachkommastellen beschreiben keine so genaue Messung deines Apfels."
+      ]
+    ],
+    "sources": [
+      [
+        "Matvaretabellen · Norwegischer Apfel, roh",
+        "https://www.matvaretabellen.no/en/apple-norwegian-raw/"
+      ],
+      [
+        "Matvaretabellen · Lagerkartoffeln, gekocht",
+        "https://www.matvaretabellen.no/en/potatoes-storage-boiled/"
+      ]
+    ]
+  },
+  {
+    "id": "curve",
+    "short": "Fläche unter der Kurve",
+    "title": "Wie misst du die Höhe und die Dauer eines Glukoseanstiegs zusammen?",
+    "lead": "Ein kurzer hoher Anstieg und ein längerer flacher Anstieg können dieselbe Fläche über dem Ausgangswert einschließen. Um das zu prüfen, brauchst du mehrere Messungen.",
+    "body": "Stell dir diese erfundenen Glukosewerte im Blut vor. Nach einer Nacht ohne Essen sind es 5 mmol/L. Nach 30 Minuten steigt der Wert auf 7 mmol/L. Nach einer Stunde sind es 6 mmol/L, nach 90 Minuten 4,5 mmol/L und nach zwei Stunden wieder 5 mmol/L. Zwischen den Messpunkten nehmen wir einen geraden Verlauf an.",
+    "steps": [
+      [
+        "Wo beginnt die Fläche?",
+        "Ziehe von jeder Konzentration den Nüchternwert ab, also den Wert vor der Mahlzeit. Die Höhen über dieser Grundlinie sind 0, 2, 1, −0,5 und 0 mmol/L. Für den glykämischen Index, den wir im nächsten Kapitel berechnen, zählt nur die Fläche oberhalb der Grundlinie. Diese Zuwachsfläche heißt auf Englisch incremental area under the curve, kurz iAUC."
+      ],
+      [
+        "Ein Zeitabschnitt als Trapez",
+        "Bei einer geraden Verbindung zweier Punkte ist die mittlere Höhe der Durchschnitt ihrer Höhen. Liegen beide auf oder über der Grundlinie, multiplizierst du diesen Durchschnitt mit der Dauer. Von Minute 30 bis 60 ergibt die Trapezregel (2 + 1) ÷ 2 × 30 = 45. Konzentration mal Zeit ergibt die Einheit mmol·min/L."
+      ],
+      [
+        "Wo die Kurve die Grundlinie schneidet",
+        "Von Minute 60 bis 90 fällt die Höhe von 1 auf −0,5 mmol/L, insgesamt um 1,5 mmol/L. Bis zur Grundlinie fällt sie um 1 mmol/L. Dafür braucht sie 1 ÷ 1,5 der 30 Minuten, also 20 Minuten. Der Schnitt liegt bei Minute 80. Oberhalb bleibt ein Dreieck mit der Fläche 1 × 20 ÷ 2 = 10 mmol·min/L."
+      ]
+    ],
+    "example": [
+      "Alle Abschnitte zusammensetzen",
+      "Der Anstieg bis Minute 30 ergibt ein Dreieck mit 2 × 30 ÷ 2 = 30 mmol·min/L. Dazu kommen 45 und 10. Von Minute 80 bis 120 liegt die Linie unter oder auf dem Ausgangswert. Dieser Abschnitt trägt null bei. Die iAUC beträgt 85 mmol·min/L. Ein kurzer Gipfel zwischen zwei Messungen könnte dabei unentdeckt bleiben."
+    ],
+    "check": [
+      "Jemand setzt den negativen Wert bei Minute 90 vor der Rechnung auf null. Welche Fläche ergibt sich dann zwischen Minute 60 und 90 und warum ist das falsch?",
+      "Die Verbindung von 1 zu 0 über 30 Minuten ergibt 15 mmol·min/L. Damit verlängert sich das Dreieck um zehn Minuten. Die Fläche fällt um 5 mmol·min/L zu groß aus. Bestimme zuerst den Schnittpunkt und lasse erst danach den Teil unter der Grundlinie weg."
+    ],
+    "related": [
+      [
+        "Lineare Interpolation",
+        "Bei gleichmäßiger Änderung entspricht der zurückgelegte Anteil des Höhenunterschieds dem verstrichenen Anteil der Zeit. So lässt sich der Zeitpunkt eines Nulldurchgangs schätzen."
+      ],
+      [
+        "Numerische Integration",
+        "Die Summe der Trapezflächen nähert ein Integral an. Bei ungleichen Messabständen braucht jedes Trapez seine eigene Zeitspanne."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO und WHO · Trapeze und Schnittpunkte in Tabelle 1 und Abbildung 2",
+        "https://www.fao.org/4/W8079E/w8079e0a.htm"
+      ],
+      [
+        "Wolever et al. (2019) · Messzeitpunkte und Flächenberechnung",
+        "https://www.mdpi.com/2072-6643/11/9/2218"
+      ]
+    ]
+  },
+  {
+    "id": "index",
+    "short": "Glykämischer Index",
+    "title": "Wie wird aus einer Fläche von 85 ein Indexwert von 50?",
+    "lead": "Dazu brauchst du einen Vergleichswert. Der glykämische Index (GI) beschreibt, wie groß die Zuwachsfläche nach einem Lebensmittel im Verhältnis zur Fläche nach einer festgelegten Referenz ausfällt. Als Referenz verwenden wir eine Glukoselösung.",
+    "body": "Menschen können auf dieselbe Menge Glukose unterschiedlich reagieren. Deshalb vergleicht man jede Person zunächst mit sich selbst. Alle Flächen in der folgenden Beispielrechnung sind erfunden und in mmol·min/L angegeben.",
+    "steps": [
+      [
+        "Was bei beiden Mahlzeiten gleich bleibt",
+        "Üblicherweise liefert die Testportion 50 g verfügbare Kohlenhydrate. Die Referenz enthält 50 g Glukose. Das Gewicht der Lebensmittel darf verschieden sein. Beim Kartoffelbeispiel mit 19,9 g verfügbaren Kohlenhydraten pro 100 g bräuchte man rechnerisch rund 251 g Kartoffel, denn 50 ÷ 0,199 ≈ 251."
+      ],
+      [
+        "Warum die Referenz mehrfach vorkommt",
+        "Nach einer Nacht ohne Essen wird an getrennten Tagen jeweils eine Portion untersucht. Über zwei Stunden erfasst man den Verlauf der Blutglukose und berechnet die iAUC. Auch bei derselben Person schwankt die Antwort. Deshalb misst man die Referenz mindestens zweimal und bildet für diese Person den Mittelwert."
+      ],
+      [
+        "Für jede Person ein Verhältnis",
+        "Person A erreicht nach Glukose die Flächen 160 und 180. Im Mittel sind das (160 + 180) ÷ 2 = 170. Die Testfläche aus dem vorigen Kapitel beträgt 85. Das Verhältnis ist 85 ÷ 170 = 0,5. Auf der Skala mit Glukose gleich 100 ergibt das 0,5 × 100 = 50. Die Flächeneinheiten kürzen sich weg."
+      ],
+      [
+        "Vom Einzelwert zum GI",
+        "Bei Person B ergeben die Referenzflächen 70 und 90 im Mittel 80. Die Testfläche beträgt 60. Das ergibt 100 × 60 ÷ 80 = 75. Für die Gruppe mittelt man die Einzelwerte. Mit unseren zwei Personen wären das (50 + 75) ÷ 2 = 62,5. Eine standardisierte Bestimmung braucht mindestens zehn Personen und weitere Qualitätsprüfungen."
+      ]
+    ],
+    "example": [
+      "Warum die Reihenfolge zählt",
+      "Die mittlere Testfläche ist (85 + 60) ÷ 2 = 72,5. Die mittlere Referenzfläche ist (170 + 80) ÷ 2 = 125. Ihr Verhältnis ergibt 100 × 72,5 ÷ 125 = 58. Woher kommt der Unterschied zu 62,5? In der gemeinsamen Referenzsumme entfallen 170 von 250 auf A. So bekommt der kleinere Wert von A mehr Gewicht. Beim Mittel der Einzelwerte zählen beide Personen gleich viel."
+    ],
+    "check": [
+      "Person B hat nach dem Testessen die kleinere Fläche und trotzdem den größeren Verhältniswert. Wie ist das möglich?",
+      "Die Referenzfläche von B ist ebenfalls kleiner. 60 sind drei Viertel von 80, während 85 nur die Hälfte von 170 sind. Ein GI von 50 würde auch nichts darüber sagen, ob der höchste Messwert halb so hoch war."
+    ],
+    "related": [
+      [
+        "Gewichteter Mittelwert",
+        "Beim Verhältnis der Mittel zählen die einzelnen Verhältnisse umso mehr, je größer ihre Referenzfläche ist. Die Gewichtung spielt keine Rolle, wenn die Verhältnisse gleich sind. Setzt du für B die Testfläche 40 ein, ergeben 85 ÷ 170 und 40 ÷ 80 jeweils 0,5. Beide Rechenwege liefern 50."
+      ],
+      [
+        "Wiederholbarkeit",
+        "Wiederholte Referenztests zeigen, wie stark die Antwort einer Person von Tag zu Tag schwankt. Die Streuung zwischen Personen beantwortet eine andere Frage."
+      ]
+    ],
+    "sources": [
+      [
+        "ISO 26642:2010 · Überblick über die Messnorm",
+        "https://www.iso.org/standard/43633.html"
+      ],
+      [
+        "Wolever et al. (2019) · Bestimmung des GI in drei Laboren",
+        "https://www.mdpi.com/2072-6643/11/9/2218"
+      ],
+      [
+        "FAO und WHO · Rechenbeispiel mit individuellen Verhältnissen",
+        "https://www.fao.org/4/W8079E/w8079e0a.htm"
+      ]
+    ]
+  },
+  {
+    "id": "load",
+    "short": "Glykämische Last",
+    "title": "Kann eine Portion trotz höherem GI eine kleinere glykämische Last haben?",
+    "lead": "Der GI vergleicht Lebensmittel bei gleicher Menge verfügbarer Kohlenhydrate. Auf deinem Teller hängt diese Menge davon ab, wie viel du von dem jeweiligen Lebensmittel isst.",
+    "body": "Die glykämische Last (GL) verbindet den GI mit der Menge verfügbarer Kohlenhydrate in einer Portion. Sie ist eine Rechengröße, mit der du untersuchen kannst, wie beide Faktoren zusammenspielen.",
+    "steps": [
+      [
+        "Von der Portion zu den Kohlenhydraten",
+        "Stell dir eine Speise mit 20 g verfügbaren Kohlenhydraten je 100 g vor. Eine Portion von 125 g enthält 125 ÷ 100 × 20 = 25 g verfügbare Kohlenhydrate. Für die Rechnung brauchst du also 25 g. Die 125 g umfassen unter anderem auch das Wasser im Lebensmittel."
+      ],
+      [
+        "Vom GI zur Last",
+        "Nimm für diese Speise einen erfundenen GI von 60 an. Auf der Glukoseskala entspricht das dem Verhältnis 60 ÷ 100 = 0,60. Multipliziere damit die Grammzahl der verfügbaren Kohlenhydrate. Die Formel lautet GL = (GI ÷ 100) × Gramm verfügbare Kohlenhydrate pro Portion. Hier ergibt sich 0,60 × 25 = 15."
+      ],
+      [
+        "Welche Annahme in der Rechnung steckt",
+        "Bei gleichbleibendem GI verdoppelt sich die GL, wenn du die Portion verdoppelst. Würde sich auch die gemessene iAUC immer verdoppeln, wären Kohlenhydratmenge und Fläche proportional. In Versuchen mit Weißbrot von Wolever und seinem Team verlief die Beziehung zwischen 0 und 50 g Kohlenhydraten gekrümmt. Im kleineren Bereich bis 20 g passte eine Gerade gut zu den Messwerten."
+      ]
+    ],
+    "example": [
+      "Welche Portion hat die höhere Last?",
+      "Portion A liefert 15 g verfügbare Kohlenhydrate bei einem GI von 80. Portion B liefert 30 g bei einem GI von 50. Das ergibt für A eine GL von 0,80 × 15 = 12 und für B von 0,50 × 30 = 15. Die größere Kohlenhydratmenge in B überwiegt hier den Unterschied im GI. Beide Beispiele sind erfunden."
+    ],
+    "check": [
+      "Wie viele Gramm verfügbare Kohlenhydrate ergeben bei einem GI von 75 dieselbe GL wie 25 g bei einem GI von 60? Müssen die Glukosekurven dann gleich aussehen?",
+      "Die gesuchte GL beträgt 15. Teile durch 0,75 und du erhältst 20 g. Die Rechnung legt weder die tatsächliche Fläche noch die Form der Kurve fest. Selbst bei gleichen gemessenen Flächen könnten die Gipfel unterschiedlich hoch sein."
+    ],
+    "related": [
+      [
+        "Umgekehrte Proportionalität",
+        "Hältst du das Produkt zweier positiver Größen fest und verdoppelst eine davon, muss sich die andere halbieren. Bei einem GI von 30 ergeben 50 g verfügbare Kohlenhydrate wieder eine GL von 15."
+      ],
+      [
+        "Dosis-Wirkungs-Beziehung",
+        "Ein Modell kann in einem engen Bereich gut zu Messdaten passen. Für größere Mengen brauchst du weitere Messwerte, um zu prüfen, ob dieselbe Beziehung dort noch gilt."
+      ]
+    ],
+    "sources": [
+      [
+        "Barclay · Glykämische Last einer Portion",
+        "https://glycemicindex.com/2014/05/update-with-dr-alan-barclay-5/"
+      ],
+      [
+        "Wolever et al. (2006) · Messung der Dosis-Wirkungs-Beziehung bei Weißbrot",
+        "https://pubmed.ncbi.nlm.nih.gov/16930483/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "Kartoffeln im Versuch",
+    "title": "Was ändert sich, wenn gekochte Kartoffeln abkühlen?",
+    "lead": "Beim Abkühlen können sich Stärkeketten neu anordnen. In Kartoffelproben fanden Raatz und ihr Team nach dem Kühlen mehr resistente Stärke. Wie prüfst du, ob sich auch der Glukoseanstieg im Blut verändert?",
+    "body": "Vergleiche gleich schwere Portionen frisch gekochter und nach dem Kochen gekühlter Kartoffeln. Als Ergebnis legst du vorab die iAUC der Blutglukose über zwei Stunden fest. Die sechs Zahlenpaare im Modell sind erfunden.",
+    "steps": [
+      [
+        "Jede Person erhält beide Portionen",
+        "Plane zwei getrennte Versuchstage pro Person. Lose aus, welche Portion zuerst kommt. Halte Sorte, Garmethode, Beilagen, Fastendauer und Bewegung vor und während der Messungen möglichst gleich. Auch arbeitende Muskeln beeinflussen, wie viel Glukose im Blut bleibt. Bei diesem Wechselversuch kannst du Unterschiede zwischen den Personen herausrechnen, die an beiden Tagen gleich wirken."
+      ],
+      [
+        "Welche Wirkung erfasst der Vergleich?",
+        "Bei gleichem Portionsgewicht kann der Anteil verfügbarer Stärke nach dem Kühlen anders sein. Das gehört zur Wirkung der Zubereitung auf diese Portion. Für eine GI-Bestimmung müsstest du die verfügbaren Kohlenhydrate abgleichen und eine Referenz testen. Um den Einfluss der Serviertemperatur zu untersuchen, könntest du zusätzlich eine gekühlte und wieder erwärmte Portion messen. Auch das Erwärmen kann die Stärke verändern."
+      ],
+      [
+        "Die Messwerte paarweise auswerten",
+        "Ziehe für jede Person die Fläche nach der frischen Portion von der Fläche nach der gekühlten ab. Bei der ersten Person ergibt das 100 − 120 = −20 mmol·min/L. Ein negatives Vorzeichen bedeutet eine kleinere Fläche über dem Ausgangswert nach der gekühlten Portion."
+      ],
+      [
+        "Was ein veröffentlichter Versuch zeigte",
+        "Kinnear und ihr Team untersuchten vier Kartoffelzüchtungen. Im ersten Versuch sank der GI nach dem Kühlen bei zweien um 40 bis 50 %. Bei den anderen beiden lagen die Schätzungen bei 8 bis 10 % Rückgang und waren statistisch nicht eindeutig. Der Einfluss der Zubereitung hing also von der Züchtung ab. Die GI-Werte allein zeigen nicht, wie viel Stärke jeweils den Dickdarm erreichte."
+      ]
+    ],
+    "example": [
+      "Wie stark ein einzelner Wert zählt",
+      "Die sechs erfundenen Differenzen sind −20, −30, +10, −20, −5 und −5 mmol·min/L. Ihre Summe ist −70, der Mittelwert −70 ÷ 6 ≈ −11,67 mmol·min/L. Erhöhst du den letzten gekühlten Wert von 105 um 70 auf 175, ist die Summe genau null. Bei 240 wird aus der ursprünglichen Differenz −5 nun +130. Die neue Summe ist −70 + 135 = 65. Der Mittelwert liegt nun bei rund +10,83 mmol·min/L."
+    ],
+    "check": [
+      "Belegt der neue positive Mittelwert, dass die meisten Personen nach der gekühlten Portion eine größere Fläche hatten?",
+      "Nein. Nur zwei von sechs Differenzen sind jetzt positiv. Ein einziger großer Unterschied hat das Vorzeichen des Mittels umgekehrt. Prüfe Messung und Versuchsablauf, bevor du den Wert deutest. Ohne belegten Fehler wäre ein unerwartetes Ergebnis allein kein Grund, ihn zu streichen."
+    ],
+    "related": [
+      [
+        "Median",
+        "Sortiere die sechs Differenzen. Der Mittelwert der beiden mittleren Zahlen ist jeweils (−20 − 5) ÷ 2 = −12,5 mmol·min/L. Dieser Median bleibt im Beispiel gleich, weil sich die mittleren Plätze nicht ändern."
+      ],
+      [
+        "Wechselwirkung",
+        "Wenn sich der Effekt des Kühlens zwischen Kartoffelzüchtungen unterscheidet, spricht man von einer Wechselwirkung. Dafür vergleicht man die Effekte direkt miteinander. Ein eindeutiges Ergebnis in nur einer Gruppe reicht als Nachweis nicht aus."
+      ],
+      [
+        "Versuche im Reagenzglas",
+        "Setze gleiche Stärkemengen beider Proben denselben Verdauungsenzymen aus. Miss in festen Zeitabständen die freigesetzte Glukose. So kannst du die Spaltung der Stärke getrennt von der Aufnahme in Darm und Muskel untersuchen."
+      ]
+    ],
+    "sources": [
+      [
+        "Raatz et al. (2016) · Resistente Stärke in Kartoffeln",
+        "https://pubmed.ncbi.nlm.nih.gov/27132853/"
+      ],
+      [
+        "Kinnear et al. (2011) · Kartoffelzüchtungen und glykämischer Index",
+        "https://pubmed.ncbi.nlm.nih.gov/21761065/"
+      ],
+      [
+        "Penn State · Gepaarte Beobachtungen, Abschnitt 8.3",
+        "https://online.stat.psu.edu/stat200/Lesson08"
+      ]
+    ]
+  }
+]

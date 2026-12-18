@@ -1,0 +1,464 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Erkläre die Beobachtungen in eigenen Worten. Für die Rechnungen genügen die vier Grundrechenarten. Die Packungsangaben und die Vergleichstabelle sind Beispiele für diesen Test.",
+    "tasks": [
+      {
+        "chapter": "basics",
+        "prompt": "Auf einer Packung Kartoffelflocken steht „Kohlenhydrate 75 g, davon Zucker 2 g je 100 g“. Ben meint, daraus könnten bei der Verdauung höchstens 2 g Glukose entstehen. Was übersieht er? Erkläre es mit den Bausteinen der Stärke.",
+        "solution": "Die 2 g erfassen nur die Einfach- und Zweifachzucker. Auch Stärke gehört zu den Kohlenhydraten. Sie besteht aus vielen verbundenen Glukosebausteinen. Bei der Verdauung werden die Verbindungen gelöst. So kann aus der Stärke noch viel mehr Glukose frei werden.",
+        "rubric": [
+          "Ich erkläre, dass Stärke zu den Kohlenhydraten gehört, aber in der Zeile „davon Zucker“ fehlt.",
+          "Ich erkläre, wie aus Stärke bei der Verdauung Glukose frei wird."
+        ]
+      },
+      {
+        "chapter": "stores",
+        "prompt": "Eine Pflanzenzelle verliert einen Teil ihrer Stärkevorräte. Ihre feste Hülle bleibt erhalten. Welche Beobachtung passt dazu?",
+        "options": [
+          "In der Zellwand fehlen Fasern aus Cellulose.",
+          "Die Stärkekörner im Inneren sind kleiner geworden.",
+          "Die Zelle hat ihren Zellkern aufgebraucht."
+        ],
+        "correct": 1,
+        "solution": "Die Knolle speichert Stärke in Körnern im Zellinneren. Beim Austreiben kann sie daraus Bausteine für das Wachstum gewinnen. Die Cellulosefasern in der Zellwand geben der Zelle weiterhin Halt."
+      },
+      {
+        "chapter": "atoms",
+        "prompt": "Du baust drei getrennte Glukosemoleküle. Ein Molekül hat die Formel C₆H₁₂O₆. Wie viele Kugeln brauchst du insgesamt, wenn jede Kugel für ein Atom steht?",
+        "answer": 72,
+        "tolerance": 0,
+        "unit": "Kugeln",
+        "solution": "Pro Molekül brauchst du 6 Kugeln für Kohlenstoff, 12 für Wasserstoff und 6 für Sauerstoff. Das sind 6 + 12 + 6 = 24. Für drei Moleküle sind es 3 × 24 = 72 Kugeln."
+      },
+      {
+        "chapter": "pairs",
+        "prompt": "Ein Enzym trennt jedes der vier gleichen Zuckerpaare in einer Probe. Am Ende zählst du vier Glukosemoleküle und vier Fruktosemoleküle. Welcher Zucker war am Anfang in der Probe?",
+        "options": [
+          "Maltose",
+          "Laktose",
+          "Saccharose"
+        ],
+        "correct": 2,
+        "solution": "Jede Saccharose liefert einmal Glukose und einmal Fruktose. Aus vier Maltosemolekülen kämen acht Glukosemoleküle. Laktose würde neben Glukose auch Galaktose liefern."
+      },
+      {
+        "chapter": "polymers",
+        "prompt": "Stärke und Cellulose bestehen beide aus Glukosebausteinen. Mia behauptet deshalb, unsere Verdauungsenzyme könnten beide gleich gut zerlegen. Was ist beim Zusammenbau verschieden? Warum spielt das beim Zerlegen eine Rolle?",
+        "solution": "Die Bausteine sind unterschiedlich miteinander verbunden. Bei Cellulose ist zum Beispiel jeder zweite Baustein gegenüber seinem Nachbarn umgedreht. Ein Enzym muss genau an die Verbindungsstelle passen. Wir haben Enzyme für die Verbindungen in Stärke. Für die Verbindungen in Cellulose fehlt uns das passende Enzym.",
+        "rubric": [
+          "Ich beschreibe den Unterschied zwischen den Verbindungen der Bausteine.",
+          "Ich erkläre, warum unsere Enzyme nur bestimmte Verbindungen spalten können."
+        ]
+      },
+      {
+        "chapter": "cooking",
+        "prompt": "Eine Kartoffel nimmt beim Kochen Wasser auf. Was passiert dabei mit ihrer Stärke?",
+        "options": [
+          "Die Stärkekörner quellen und die Ketten werden für Enzyme leichter zugänglich.",
+          "Die Stärke verwandelt sich durch die Hitze vollständig in freie Glukose.",
+          "Die Stärkeketten werden zu neuen Zellwänden aus Cellulose."
+        ],
+        "correct": 0,
+        "solution": "Wärme und Wasser lockern die Ordnung im Stärkekorn. Es quillt auf. Die langen Ketten sind noch da, aber die Verdauungsenzyme können sie jetzt meist leichter erreichen."
+      },
+      {
+        "chapter": "fibre",
+        "prompt": "Ein Ballaststoff löst sich in Wasser. Jemand sagt, damit sei auch klar, dass er das Wasser stark eindickt. Wie könntest du das prüfen? Was verrät dir der erste Versuch schon?",
+        "solution": "Bis jetzt weißt du, dass sich der Stoff löst. Wie zäh die Lösung wird, ist eine zweite Frage. Lass jeweils die gleiche Menge Wasser und Lösung bei gleicher Temperatur durch denselben Trichter laufen. Braucht die Lösung viel länger, spricht das dafür, dass der Stoff sie eindickt.",
+        "rubric": [
+          "Ich unterscheide Auflösen und Eindicken.",
+          "Ich beschreibe einen fairen Vergleich, bei dem ich beobachte, wie die Flüssigkeit fließt."
+        ]
+      },
+      {
+        "chapter": "digestion",
+        "prompt": "Im Mund hat ein Enzym ein langes Stück Stärke in mehrere kürzere Ketten zerlegt. Was muss noch geschehen, damit der Körper die Glukose daraus über den Dünndarm aufnehmen kann?",
+        "options": [
+          "Die kurzen Ketten müssen zuerst im Blut wieder zu Stärke werden.",
+          "Weitere Enzyme müssen die Ketten bis zu einzelnen Glukosemolekülen zerlegen.",
+          "Die Ketten müssen sich nur vollständig im Wasser lösen."
+        ],
+        "correct": 1,
+        "solution": "Die ersten Schnitte verkürzen die Kette. Im Dünndarm arbeiten weitere Enzyme daran. Enzyme an der Darmwand trennen die letzten Bausteine. Auch in einer gelösten Kette sind die Bausteine noch verbunden."
+      },
+      {
+        "chapter": "glycogen",
+        "prompt": "Eine Läuferin braucht beim Rennen Glukose. Sowohl ihre Leber als auch ihre Beinmuskeln haben Glykogen gespeichert. Welcher Vorrat kann direkt Glukose ins Blut liefern? Wofür nutzen die Beinmuskeln ihren eigenen Vorrat?",
+        "solution": "Die Leber kann Glykogen abbauen und freie Glukose ins Blut abgeben. Damit versorgt sie auch andere Organe. Die Muskelzellen bauen ihren eigenen Vorrat ab, um Energie für die Muskelarbeit bereitzustellen.",
+        "rubric": [
+          "Ich nenne die Leber als Quelle für Glukose im Blut.",
+          "Ich erkläre, wofür der Muskel sein Glykogen vor Ort nutzt."
+        ]
+      },
+      {
+        "chapter": "portions",
+        "prompt": "Du isst 200 g Apfel. Wie viele Gramm Brot enthalten laut Tabelle genauso viele Kohlenhydrate?",
+        "table": [
+          [
+            "Lebensmittel",
+            "Kohlenhydrate je 100 g"
+          ],
+          [
+            "Apfel",
+            "11 g"
+          ],
+          [
+            "Brot",
+            "44 g"
+          ]
+        ],
+        "answer": 50,
+        "tolerance": 0,
+        "unit": "g Brot",
+        "solution": "200 g Apfel liefern zweimal 11 g, also 22 g Kohlenhydrate. Das ist die Hälfte der 44 g in 100 g Brot. Eine halbe Portion von 100 g Brot wiegt 50 g."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Verbinde den Aufbau der Moleküle mit ihrer Verdauung und ihrem Stoffwechsel. Zeige bei offenen Rechnungen den Rechenweg. Die Versuche und Lebensmittelangaben sind für diesen Test konstruiert.",
+    "tasks": [
+      {
+        "chapter": "groups",
+        "prompt": "Die offene Form eines Zuckers lautet HOCH₂–C(=O)–CH(OH)–CH(OH)–CH(OH)–CH₂OH. Nummeriere von links nach rechts. Welche Zuordnung stimmt?",
+        "options": [
+          "Aldehydgruppe an C1 und vier OH-Gruppen",
+          "Ketogruppe an C2 und sechs OH-Gruppen",
+          "Aldehydgruppe an C2 und fünf OH-Gruppen",
+          "Ketogruppe an C2 und fünf OH-Gruppen"
+        ],
+        "correct": 3,
+        "solution": "C2 ist doppelt an Sauerstoff gebunden und hat zwei C-Nachbarn. Das kennzeichnet ein Keton. Beide Enden tragen je eine OH-Gruppe, C3 bis C5 jeweils eine weitere. Das O der Doppelbindung trägt kein H."
+      },
+      {
+        "chapter": "sugars",
+        "prompt": "Die Tabelle beschreibt zwei Fischer-Projektionen mit einer Aldehydgruppe an C1 oben und CH₂OH an C6 unten. Angegeben ist die Seite der OH-Gruppe. Bestimme für beide Zucker die D- oder L-Reihe, benenne sie und erkläre, wie sie sich räumlich unterscheiden. Reicht die Summenformel zur Unterscheidung?",
+        "table": [
+          [
+            "C-Atom",
+            "A",
+            "B"
+          ],
+          [
+            "C2",
+            "rechts",
+            "rechts"
+          ],
+          [
+            "C3",
+            "links",
+            "links"
+          ],
+          [
+            "C4",
+            "rechts",
+            "links"
+          ],
+          [
+            "C5",
+            "rechts",
+            "rechts"
+          ]
+        ],
+        "solution": "Für die Zuordnung zählt das Chiralitätszentrum am weitesten von der Aldehydgruppe, hier C5. Beide OH-Gruppen stehen dort rechts, also gehören beide Zucker zur D-Reihe. A ist D-Glukose, B ist D-Galaktose. Sie unterscheiden sich nur in der Anordnung an C4 und sind damit Epimere. C₆H₁₂O₆ gibt die Anzahlen der Atome an. Die räumliche Anordnung fehlt.",
+        "rubric": [
+          "Ich leite für beide Zucker aus der Stellung an C5 die D-Reihe ab.",
+          "Ich ordne A und B richtig zu und benenne den Unterschied an C4.",
+          "Ich erkläre, welche Information der Summenformel fehlt."
+        ]
+      },
+      {
+        "chapter": "rings",
+        "prompt": "In einer Haworth-Zeichnung des Sechserrings der D-Glukose weist CH₂OH nach oben, die OH-Gruppe an C1 nach unten. Du löst genau diese Form in Wasser. Welche Aussage beschreibt die Veränderung?",
+        "options": [
+          "Du beginnst mit α-D-Glukose. Durch Ringöffnung und erneuten Ringschluss entsteht auch β-D-Glukose.",
+          "Du beginnst mit β-D-Glukose. Bei jedem Ringschluss entsteht ausschließlich α-D-Glukose.",
+          "Du beginnst mit α-D-Glukose. Die Umwandlung zu β erfordert eine Umkehr an C5.",
+          "Du beginnst mit β-D-Glukose. Die beiden Formen unterscheiden sich durch die Zahl der Ringatome."
+        ],
+        "correct": 0,
+        "solution": "Die beiden Gruppen liegen auf entgegengesetzten Seiten des Rings. Das kennzeichnet hier die α-Form. Beim Öffnen entsteht an C1 wieder die ebene Carbonylgruppe. Ein erneuter Ringschluss kann an C1 beide Anordnungen ergeben. Die Anordnung an C5 bleibt erhalten."
+      },
+      {
+        "chapter": "hydrolysis",
+        "prompt": "Eine reine Probe wiegt 657 mg. Jedes Molekül besteht aus acht Glukosebausteinen in einer unverzweigten Kette mit zwei Enden. Wie viele mmol freie Glukose entstehen bei vollständiger Hydrolyse? Rechne mit 180 g/mol für Glukose und 18 g/mol für Wasser.",
+        "answer": 4,
+        "tolerance": 0,
+        "unit": "mmol Glukose",
+        "solution": "Acht Bausteine haben sieben Verbindungen. Die molare Masse der Kette ist 8 × 180 − 7 × 18 = 1 314 g/mol. Das entspricht 1 314 mg/mmol. Die Probe enthält 657 ÷ 1 314 = 0,5 mmol Ketten und liefert 0,5 × 8 = 4 mmol Glukose. Zur Kontrolle kommen mit 3,5 mmol Wasser 63 mg hinzu. Die 720 mg Endprodukt entsprechen 4 mmol Glukose."
+      },
+      {
+        "chapter": "absorption",
+        "prompt": "An der dem Darminhalt zugewandten Seite einer Darmzelle fällt nur SGLT1 aus. Im Darminhalt liegt vollständig gespaltene Saccharose vor. Welche Produkte sind vorhanden? Erkläre im Transportmodell für beide den Weg bis zur Leber und die Folge des Ausfalls.",
+        "solution": "Die Spaltung liefert Glukose und Fruktose. Im Modell gelangt Glukose mit Na⁺ durch SGLT1 in die Zelle. Dieser Weg fällt aus. Fruktose kann bei passendem Konzentrationsgefälle weiter über GLUT5 eintreten. Beide Zucker können die Zelle normalerweise auf der Blutseite über GLUT2 verlassen. Von dort gelangen sie mit dem Pfortaderblut zur Leber.",
+        "rubric": [
+          "Ich leite die beiden Produkte aus der Zusammensetzung von Saccharose ab.",
+          "Ich beschreibe den Ausfall der gekoppelten Aufnahme und den weiterhin verfügbaren Weg über GLUT5.",
+          "Ich nenne GLUT2 auf der Blutseite und die Pfortader als Weg zur Leber."
+        ]
+      },
+      {
+        "chapter": "lactose",
+        "prompt": "Nach einer Laktoseportion steigt bei einer Versuchsperson der Wasserstoffgehalt der Atemluft. Sie bemerkt keinerlei Beschwerden. Erkläre, wie Wasserstoff entstehen kann. Welchen Schluss über die Verträglichkeit erlaubt diese Beobachtung?",
+        "solution": "Bei geringer Laktaseaktivität kann ungespaltene Laktose in den Dickdarm gelangen. Mikroorganismen können sie dort vergären und Wasserstoff bilden. Ein Teil gelangt über das Blut zur Lunge. Der Anstieg passt zu einer unvollständigen Aufnahme. Die Person hatte bei dieser Portion keine Beschwerden. Ob das bei einer anderen Menge genauso wäre, bleibt offen.",
+        "rubric": [
+          "Ich verbinde unvollständige Spaltung im Dünndarm mit der Gasbildung durch Mikroorganismen.",
+          "Ich unterscheide eingeschränkte Aufnahme und Beschwerden bei dieser Dosis."
+        ]
+      },
+      {
+        "chapter": "glycolysis",
+        "prompt": "Eine Zelle setzt drei Moleküle freie Glukose vollständig zu Laktat um. Bilanziere Kohlenstoff und Netto-ATP. Wozu braucht die Zelle den letzten Schritt von Pyruvat zu Laktat, wenn die Atmungskette gerade kein NADH verwerten kann?",
+        "solution": "Die drei Glukosemoleküle liefern sechs Pyruvatmoleküle und daraus sechs Laktatmoleküle. Die 3 × 6 = 18 C-Atome finden sich in 6 × 3 = 18 C-Atomen wieder. Pro Glukose ergibt die Glykolyse vier ATP bei zwei eingesetzten ATP, insgesamt also 3 × 2 = 6 ATP netto. Die Reduktion der sechs Pyruvatmoleküle verbraucht die sechs entstandenen NADH. Sie liefert das NAD⁺ zurück, das die Glykolyse für weitere Durchläufe benötigt.",
+        "rubric": [
+          "Ich verfolge die 18 C-Atome über Pyruvat bis in sechs Laktatmoleküle.",
+          "Ich berechne den Nettogewinn von sechs ATP.",
+          "Ich erkläre, wie die Laktatbildung NAD⁺ für die Glykolyse zurückliefert."
+        ]
+      },
+      {
+        "chapter": "regulation",
+        "prompt": "Eine Muskelzelle zieht sich wiederholt zusammen. Obwohl die Insulinkonzentration gleich bleibt, nimmt sie mehr Glukose auf. Welche Erklärung passt dazu?",
+        "options": [
+          "Die Kontraktion ersetzt den Transport durch die Zellmembran durch einen direkten Weg aus dem Blut zum Glykogen.",
+          "Glukagon spaltet das Glykogen im Blut und liefert dem Muskel Glukose.",
+          "Die Kontraktion kann über einen weiteren Signalweg mehr GLUT4 in die Zellmembran bringen.",
+          "Jedes zusätzliche GLUT4 in der Membran erfordert einen Anstieg der Insulinkonzentration."
+        ],
+        "correct": 2,
+        "solution": "Insulin und Muskelarbeit können über unterschiedliche Signale GLUT4 an die Oberfläche bringen. Bei geeignetem Konzentrationsgefälle erhöht eine größere Zahl von Transportern die mögliche Glukoseaufnahme. Die Aufnahme allein verrät daher wenig über die Höhe des Insulinspiegels."
+      },
+      {
+        "chapter": "labels",
+        "prompt": "Eine EU-Nährwerttabelle nennt je 100 g insgesamt 32 g Kohlenhydrate, davon 10 g Zucker und 5 g Sorbit. Die übrigen Kohlenhydrate sind Stärke. Zusätzlich sind 4 g Ballaststoffe enthalten. Wie viele kcal liefern Kohlenhydrate und Ballaststoffe zusammen in 75 g? Verwende die Kennzeichnungsfaktoren 4 kcal/g für Zucker und Stärke, 2,4 für Sorbit und 2 für Ballaststoffe.",
+        "answer": 96,
+        "tolerance": 0,
+        "unit": "kcal",
+        "solution": "Die Zucker sind in der Gesamtsumme enthalten. Für Zucker und Stärke bleiben 32 − 5 = 27 g. Pro 100 g ergeben sich 27 × 4 + 5 × 2,4 + 4 × 2 = 128 kcal. Die Portion liefert 0,75 × 128 = 96 kcal aus diesen Bestandteilen."
+      },
+      {
+        "chapter": "load",
+        "prompt": "Ein Lebensmittel hat im Rechenbeispiel einen glykämischen Index von 72 und enthält 16 g verfügbare Kohlenhydrate je 100 g. Welche glykämische Last ergibt sich für 150 g? Gib zwei Nachkommastellen an.",
+        "answer": 17.28,
+        "tolerance": 0.005,
+        "unit": "GL",
+        "solution": "Die Portion enthält 1,5 × 16 = 24 g verfügbare Kohlenhydrate. Die glykämische Last ist 72 × 24 ÷ 100 = 17,28. Sie berücksichtigt die Portionsgröße. Der individuelle Verlauf des Blutzuckers lässt sich daraus allein nicht bestimmen."
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Verwende einen Taschenrechner und erläutere bei offenen Aufgaben deine Annahmen, Rechnungen und Schlüsse. Alle Versuchs- und Studiendaten in diesem Test sind erfunden. Ein µmol ist ein Millionstel Mol.",
+    "tasks": [
+      {
+        "chapter": "branching",
+        "prompt": "Ein zusammenhängendes Molekül aus 61 Glukoseresten enthält nur α(1→4)- und α(1→6)-Bindungen. Es hat keine geschlossenen Schleifen und ein freies reduzierendes Ende. Jede α(1→6)-Bindung beginnt einen Seitenast an einem Rest, der die Hauptkette oder einen bestehenden Ast fortsetzt. Ein Enzym spaltet sämtliche α(1→6)-Bindungen. Alle übrigen Bindungen bleiben erhalten. Danach sind es insgesamt sieben reduzierende Enden. Rekonstruiere beide Bindungszahlen und die ursprüngliche Zahl nicht reduzierender Enden. Jemand schließt aus dem Ergebnis auf sieben gleich lange Stücke. Prüfe das.",
+        "solution": "Jede Spaltung legt am Beginn eines Astes ein C1 frei, das nun zur offenen Form übergehen kann. Sieben statt eines reduzierenden Endes bedeuten sechs Schnitte, also sechs α(1→6)-Bindungen. Jeder der 60 nach dem ersten hinzugefügten Reste braucht eine Bindung. Damit bleiben 60 − 6 = 54 α(1→4)-Bindungen. Jeder Ast ergänzt das eine nicht reduzierende Ende der Grundkette um ein weiteres. Vor der Spaltung waren es also sieben. Schon 61 ÷ 7 = 8 Rest 5 schließt gleiche Längen aus. Die Positionen der Äste und die einzelnen Kettenlängen bleiben unbekannt.",
+        "rubric": [
+          "Ich begründe die sechs Astbindungen mit den neu entstandenen reduzierenden Enden.",
+          "Ich leite 60 Bindungen insgesamt und 54 α(1→4)-Bindungen her.",
+          "Ich erkläre die sieben ursprünglichen nicht reduzierenden Enden.",
+          "Ich prüfe die Behauptung über die Längen rechnerisch und benenne die fehlende Information."
+        ]
+      },
+      {
+        "chapter": "kinetics",
+        "prompt": "In zwei gleich großen Proben wird Maltose gespalten. S ist die Maltosekonzentration in mmol/L. Die Tabelle gibt die anfängliche Bildung freier Glukose in µmol/min an. Für die Rate v der Maltosespaltung gilt v = Vmax × S/(Km + S). Prüfe die Vermutung, B enthalte bei sonst gleichen Bedingungen einfach halb so viel aktives Enzym wie A. Bestimme die Parameter für A in Einheiten der Maltosespaltung, prüfe B und nenne eine unabhängige Kontrolle.",
+        "table": [
+          [
+            "S",
+            "Glukose A",
+            "Glukose B"
+          ],
+          [
+            "2",
+            "60",
+            "30"
+          ],
+          [
+            "4",
+            "90",
+            "45"
+          ],
+          [
+            "8",
+            "120",
+            "60"
+          ]
+        ],
+        "solution": "Eine Spaltung liefert zwei Glukosemoleküle. Die Raten für A sind also 30, 45 und 60 µmol/min. Die ersten beiden Punkte ergeben Vmax = 30(Km + 2)/2 = 45(Km + 4)/4. Auflösen liefert Km = 4 mmol/L und Vmax = 90 µmol/min. Bei S = 8 folgen 90 × 8/12 = 60 µmol/min. Halb so viel Enzym bei gleichem Km ergibt Vmax = 45 µmol/min und damit 15, 22,5 und 30 µmol/min für B. Die Daten passen. Auch eine geringere Umsatzrate je Enzym könnte Vmax senken. Bestimme die Zahl aktiver Zentren unabhängig. Bei gleicher Probengröße sollte B halb so viele enthalten.",
+        "rubric": [
+          "Ich rechne von Glukosebildung auf Maltosespaltung um.",
+          "Ich leite Vmax und Km für A mit Einheiten her.",
+          "Ich prüfe B an allen drei Punkten und unterscheide eine passende Erklärung von einem Beweis.",
+          "Ich nenne eine unabhängige Prüfung und eine Vorhersage."
+        ]
+      },
+      {
+        "chapter": "gradient",
+        "prompt": "Im Dünndarm werden 4,5 mmol Laktose und 2,4 mmol Saccharose vollständig gespalten. Alle Produkte gelangen über die im Labor besprochenen Wege in die Darmzellen. Wie viele mmol ATP verbraucht die Natrium-Kalium-Pumpe idealisiert, um genau den dabei eingeströmten Natriumanteil wieder hinauszubefördern? Ignoriere andere Ionenströme und weitere Energiekosten. Runde auf eine Nachkommastelle.",
+        "answer": 7.6,
+        "tolerance": 0.05,
+        "unit": "mmol ATP",
+        "solution": "Beide Produkte der Laktosespaltung nutzen SGLT1. Aus der Saccharose kommt nur die Glukose hinzu, denn Fruktose nutzt GLUT5. Mit 2 × 4,5 + 2,4 = 11,4 mmol Zucker strömen 2 × 11,4 = 22,8 mmol Na⁺ ein. Die Pumpe befördert drei Na⁺ je ATP hinaus. Das ergibt 22,8 ÷ 3 = 7,6 mmol ATP."
+      },
+      {
+        "chapter": "fermentation",
+        "prompt": "In einer Modellkultur verschwinden 10 mmol Glukose. Diese ist die einzige Kohlenstoffquelle. Netto entstehen 8 mmol Acetat (2 C), 4 mmol Propionat (3 C), 5 mmol Butyrat (4 C) und 6 mmol CO₂. Welchen Anteil des eingesetzten Kohlenstoffs findest du wieder? Nenne eine mögliche Senke und eine Messung dazu. Kann eine niedrige Butyratkonzentration im Stuhl allein eine geringe Bildung im Dickdarm belegen?",
+        "solution": "10 mmol Glukose bringen 10 × 6 = 60 mmol C ein. Erfasst sind 8 × 2 + 4 × 3 + 5 × 4 + 6 = 54 mmol C. Das sind 54/60 = 90 %. Die übrigen 6 mmol C könnten zum Teil in neuen Mikrobenzellen stecken. Miss den Kohlenstoffgehalt der gesamten Zellmasse vor und nach dem Versuch. Im Darm nehmen Zellen der Darmwand Butyrat auf und nutzen es als Brennstoff. Auch bei hoher Produktion kann daher wenig im Stuhl verbleiben.",
+        "rubric": [
+          "Ich bilanziere den Einsatz mit 60 mmol C und die erfassten Produkte mit 54 mmol C.",
+          "Ich berechne 90 % Wiederfindung und 6 mmol fehlenden Kohlenstoff.",
+          "Ich schlage eine mögliche Senke und eine dazu passende Messung vor.",
+          "Ich unterscheide Bildung im Darm und Konzentration im Stuhl anhand eines weiteren Prozesses."
+        ]
+      },
+      {
+        "chapter": "respiration",
+        "prompt": "Zellen oxidieren 10 µmol freie Glukose vollständig. 60 % der Elektronenpaare aus dem NADH der Glykolyse nehmen den Malat-Aspartat-Weg, 40 % den Glycerin-3-phosphat-Weg. Rechne pro NADH in der Matrix mit 2,5 ATP und pro FADH₂-Äquivalent mit 1,5 ATP. Ein GTP zählt als ein ATP. Leite den gesamten Nettogewinn her. Wie verändert er sich, wenn alle Elektronenpaare aus der Glykolyse den zweiten Weg nehmen? Nenne eine Grenze der Rechnung.",
+        "solution": "Pro Glukose bleiben aus der Glykolyse zwei ATP. Aus zwei Pyruvat entstehen bei der Umwandlung zu Acetyl-CoA zwei NADH. Zwei Runden Citratzyklus tragen sechs NADH, zwei FADH₂ und zwei GTP bei. Das ergibt 4 + 8 × 2,5 + 2 × 1,5 = 27 ATP-Äquivalente. Die zwei NADH der Glykolyse bringen zusätzlich 2 × (0,6 × 2,5 + 0,4 × 1,5) = 4,2. Bei 10 µmol Glukose sind es 312 µmol ATP-Äquivalente. Über den zweiten Weg allein wären es 10 × (27 + 3) = 300 µmol, also 12 µmol weniger. Die Faktoren sind Modellwerte. Protonen, die an der ATP-Synthase vorbei zurückfließen, können die Ausbeute verringern.",
+        "rubric": [
+          "Ich bilanziere die direkte Bildung von ATP und GTP sowie die Elektronenträger im Mitochondrium.",
+          "Ich gewichte die beiden Wege für die zwei NADH der Glykolyse.",
+          "Ich berechne beide Gesamtwerte und ihre Differenz mit Einheiten.",
+          "Ich benenne eine Grenze der modellierten Ausbeute."
+        ]
+      },
+      {
+        "chapter": "fasting",
+        "prompt": "Ein Muskel setzt 6 mmol freie Blutglukose zu Laktat um. Die Leber nutzt drei Viertel dieses Laktats zur Glukoseneubildung. Wie viel Glukose kann sie zurückliefern? Bilanziere für diesen geschlossenen Teil des Cori-Zyklus Gewinn und Verbrauch in ATP-Äquivalenten. Welche Aussage über das restliche Laktat erlaubt die Rechnung?",
+        "solution": "Aus 6 mmol Glukose entstehen 12 mmol Laktat. Die Leber erhält für diesen Weg 9 mmol und bildet daraus 4,5 mmol Glukose. Auf den geschlossenen Anteil entfallen im Muskel 4,5 × 2 = 9 mmol ATP Gewinn. Die Leber verbraucht pro Glukose vier ATP und zwei GTP, zusammen 4,5 × 6 = 27 mmol ATP-Äquivalente. Netto kostet dieser Teil 18 mmol ATP-Äquivalente. Für die übrigen 3 mmol Laktat kennen wir weder Zielorgan noch weiteren Umsatz.",
+        "rubric": [
+          "Ich berechne die 9 mmol zurückgeführtes Laktat und 4,5 mmol Glukose.",
+          "Ich grenze den Kreislauf ab und bilanziere 9 mmol Gewinn gegenüber 27 mmol Aufwand.",
+          "Ich beziffere den Rest und erkenne, dass sein weiterer Weg offen ist."
+        ]
+      },
+      {
+        "chapter": "fructose",
+        "prompt": "In einer Mahlzeit ist nur die Fruktose mit dem schweren Kohlenstoffisotop ¹³C markiert. Später misst du im Blut mehr ¹³C in der Glukose als vor dem Versuch. Die gesamte Glukosekonzentration ist unverändert. Welche Aussage ist durch die Daten gedeckt?",
+        "options": [
+          "Alle aufgenommenen Fruktosemoleküle wurden vollständig in Glukose umgewandelt.",
+          "Kohlenstoff aus der Fruktose ist in Glukose gelangt. Gleichzeitig kann Glukose aus dem Blut verschwunden sein.",
+          "Die konstante Konzentration schließt eine Neubildung von Glukose aus.",
+          "Die Messung beweist, dass die gesamte Umwandlung in der Leber stattfand."
+        ],
+        "correct": 1,
+        "solution": "Aus Fruktose können Zwischenprodukte mit drei C-Atomen entstehen, aus denen sich Glukose bilden lässt. Die Markierung belegt einen Kohlenstofftransfer. Bei gleichem Blutvolumen können sich Zu- und Abfluss ausgleichen. Eine einzelne Blutprobe bestimmt weder den umgesetzten Anteil der Fruktose noch den Ort aller Reaktionen."
+      },
+      {
+        "chapter": "curve",
+        "prompt": "Berechne für die Messreihe die zusätzliche Fläche unter der Glukosekurve (iAUC) über dem Ausgangswert. Verbinde die Punkte geradlinig. Zähle ausschließlich Flächen oberhalb des Ausgangswerts und beachte beide Übertritte. Runde auf eine Nachkommastelle.",
+        "table": [
+          [
+            "Minute",
+            "Glukose in mmol/L"
+          ],
+          [
+            "0",
+            "5,2"
+          ],
+          [
+            "30",
+            "7,6"
+          ],
+          [
+            "60",
+            "6,4"
+          ],
+          [
+            "90",
+            "4,6"
+          ],
+          [
+            "120",
+            "5,8"
+          ]
+        ],
+        "answer": 106.5,
+        "tolerance": 0.05,
+        "unit": "mmol·min/L",
+        "solution": "Nach Abzug von 5,2 bleiben 0, 2,4, 1,2, −0,6 und 0,6 mmol/L. Die ersten beiden Flächen betragen 30 × 2,4/2 = 36 und 30 × (2,4 + 1,2)/2 = 54. Bei Minute 60 beginnt der Abfall um 1,8. Bis zum Ausgangswert vergehen 30 × 1,2/1,8 = 20 Minuten. Das Dreieck liefert 20 × 1,2/2 = 12. Der erneute Anstieg kreuzt bei Minute 105. Übrig bleiben 15 × 0,6/2 = 4,5. Die Summe ist 106,5 mmol·min/L."
+      },
+      {
+        "chapter": "index",
+        "prompt": "Je Person liegen drei iAUC-Werte in mmol·min/L vor. Jede Portion lieferte 50 g verfügbare Kohlenhydrate. Berechne den glykämischen Index der Testmahlzeit in diesem vereinfachten Beispiel. Ein Kollege teilt stattdessen den Gruppenmittelwert der Testflächen durch den Gruppenmittelwert der persönlichen Referenzflächen und multipliziert mit 100. Wie verändert sich das Ergebnis? Begründe die Abweichung und beurteile die Übertragbarkeit.",
+        "table": [
+          [
+            "Person",
+            "Glukose 1",
+            "Glukose 2",
+            "Test"
+          ],
+          [
+            "A",
+            "90",
+            "110",
+            "90"
+          ],
+          [
+            "B",
+            "180",
+            "220",
+            "140"
+          ],
+          [
+            "C",
+            "310",
+            "290",
+            "150"
+          ]
+        ],
+        "solution": "Die beiden Glukosemessungen ergeben je Person im Mittel 100, 200 und 300. Die individuellen Indexwerte sind 100 × 90/100 = 90, 100 × 140/200 = 70 und 100 × 150/300 = 50. Ihr Mittel ist 70. Die alternative Rechnung ergibt 100 × 380/600 ≈ 63,3. Dabei zählt C mit der größten Referenzfläche dreimal so stark wie A und hat den niedrigsten Index. Beim Mittel der persönlichen Indexwerte zählt jede Person gleich. Drei Personen reichen für eine belastbare Verallgemeinerung nicht aus.",
+        "rubric": [
+          "Ich bilde für jede Person die mittlere Glukosereferenz.",
+          "Ich berechne die drei individuellen Verhältnisse und den GI von 70.",
+          "Ich berechne das alternative Ergebnis und erkläre die unterschiedliche Gewichtung.",
+          "Ich nenne eine Grenze der Verallgemeinerung."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "Vier Personen essen am ersten Termin frisch gekochte Kartoffeln und am zweiten nach dem Kochen gekühlte Kartoffeln derselben Sorte. Nur am zweiten Termin gehen alle nach dem Essen spazieren. Die Tabelle zeigt die iAUC über zwei Stunden in mmol·min/L. Berechne für jede Person „gekühlt minus frisch“ und den Mittelwert. Wie verändert sich dieser ohne D? Beurteile die Behauptung, das Kühlen habe die Stärkeverdauung verlangsamt. Schlage einen besser kontrollierten Versuch und eine zusätzliche Messung zum Mechanismus vor.",
+        "table": [
+          [
+            "Person",
+            "Frisch",
+            "Gekühlt"
+          ],
+          [
+            "A",
+            "150",
+            "130"
+          ],
+          [
+            "B",
+            "110",
+            "100"
+          ],
+          [
+            "C",
+            "140",
+            "125"
+          ],
+          [
+            "D",
+            "100",
+            "165"
+          ]
+        ],
+        "solution": "Die Differenzen sind −20, −10, −15 und +65. Im Mittel ergeben sich +5 mmol·min/L. Ohne D sind es −15 mmol·min/L. Das Vorzeichen hängt an einer Beobachtung. Das allein rechtfertigt keinen Ausschluss. Vergleiche bei jeder Person gleiche Ausgangsportionen aus derselben Charge, halte Bewegung und Begleitmahlzeit konstant und lose die Reihenfolge aus. Die Blutkurve hängt auch davon ab, wie schnell Gewebe Glukose aufnimmt. Schon der Spaziergang könnte die Aufnahme im Muskel erhöhen. Prüfe zusätzlich, wie schnell gleiche Stärkemengen beider Zubereitungen unter identischen Bedingungen mit Verdauungsenzymen Glukose freisetzen. Eine langsamere Freisetzung nach dem Kühlen würde den vorgeschlagenen Mechanismus im Modell stützen.",
+        "rubric": [
+          "Ich berechne die vier Differenzen mit Vorzeichen und den Mittelwert.",
+          "Ich prüfe den Einfluss von D und unterscheide die Prüfung von einem begründeten Ausschluss.",
+          "Ich halte Bewegung und Portionen vergleichbar und variiere die Reihenfolge zufällig.",
+          "Ich unterscheide Glukosezufluss und Aufnahme ins Gewebe und schlage eine gezieltere Messung vor."
+        ]
+      }
+    ]
+  }
+]

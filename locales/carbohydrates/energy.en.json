@@ -1,0 +1,381 @@
+[
+  {
+    "id": "glucose",
+    "short": "Blood glucose",
+    "title": "How can blood glucose stay constant while muscles take up glucose?",
+    "lead": "Digestion releases glucose from potato starch in your small intestine. The blood takes it to your liver first. Some of it continues to your muscles.",
+    "body": "Blood sugar refers to the concentration of glucose in the blood. Concentration tells you how much of a substance a given volume contains. Can it also tell you how quickly molecules are replaced?",
+    "steps": [
+      [
+        "From concentration to amount",
+        "Imagine a single well-mixed compartment holding 5 litres. Each litre initially contains 5 millimoles of glucose, written as 5 mmol/L. That gives 5 mmol/L × 5 L = 25 mmol. One millimole of glucose weighs about 180 mg. The total is 4,500 mg or 4.5 g."
+      ],
+      [
+        "Where to draw the boundary",
+        "Consider the general circulation after the first passage through the liver. Input includes glucose from the meal that reaches this circulation. The liver itself can release glucose, as can the kidneys. Removal includes glucose taken up from the circulation by tissues such as muscle, brain and liver."
+      ],
+      [
+        "Two rates determine the change",
+        "A rate here tells you how many millimoles appear or disappear each minute. Subtract the removal rate from the input rate. If both stay constant, multiplying the difference by the elapsed time gives the change in amount. When the rates match, the concentration stays constant even as molecules come and go."
+      ],
+      [
+        "Limits of the model",
+        "The volume and rates are teaching examples. In your body, glucose also spreads through the fluid between cells. Uptake and release change continually. The size of a portion of potatoes alone cannot tell you a later blood glucose value."
+      ]
+    ],
+    "example": [
+      "Ten minutes in the model",
+      "With 1.5 mmol/min entering and 1.0 mmol/min leaving, the amount in circulation increases by 0.5 mmol each minute. Ten minutes add 5 mmol. The new total of 30 mmol in 5 L gives 6 mmol/L."
+    ],
+    "check": [
+      "Again the concentration rises from 5 to 6 mmol/L in ten minutes. This time the removal rate is 1.5 mmol/min. What was the constant input rate?",
+      "The same rise requires the same surplus of 0.5 mmol/min. The input rate was 1.5 + 0.5 = 2.0 mmol/min. Different pairs of rates can produce the same curve."
+    ],
+    "related": [
+      [
+        "Dimensional analysis",
+        "Time cancels in (mmol/min) × min ÷ L. That leaves mmol/L, the unit of the change in concentration."
+      ],
+      [
+        "Balance equations",
+        "When rates vary, divide the time into short intervals. Add the change during each interval to the amount present at its start."
+      ]
+    ],
+    "sources": [
+      [
+        "First passage through the liver",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4191916/"
+      ],
+      [
+        "Glucose concentration, appearance and disappearance",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9576168/"
+      ],
+      [
+        "Sources of glucose and how to measure them",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657587/"
+      ]
+    ]
+  },
+  {
+    "id": "glycolysis",
+    "short": "Glycolysis",
+    "title": "Why does a muscle spend ATP before it gains ATP?",
+    "lead": "A muscle cell has taken up a glucose molecule. In the fluid inside the cell, the cytosol, ten reactions can break it down into two smaller molecules. This sequence is called glycolysis.",
+    "body": "Adenosine triphosphate, or ATP, carries three phosphate groups. Each contains a phosphorus atom surrounded by four oxygen atoms. When ATP transfers the outermost group to another molecule, adenosine diphosphate (ADP) remains with two groups. Certain intermediate products can in turn transfer a phosphate to ADP, forming ATP again.",
+    "steps": [
+      [
+        "Attaching two phosphates",
+        "An enzyme called hexokinase transfers a phosphate from ATP to the OH group at C6. The product is glucose 6-phosphate. The glucose transporter cannot carry this charged sugar back out. After rearrangement to fructose 6-phosphate, the enzyme phosphofructokinase 1 uses a second ATP. The product, fructose 1,6-bisphosphate, now carries one phosphate at C1 and another at C6."
+      ],
+      [
+        "One path becomes two",
+        "An enzyme splits the sugar between C3 and C4. Now you can see the effect of adding that second phosphate. Each three-carbon fragment carries a phosphate. One fragment is glyceraldehyde 3-phosphate, the other dihydroxyacetone phosphate. Rearranging the second gives two identical molecules of glyceraldehyde 3-phosphate. Every subsequent step therefore runs twice per glucose molecule."
+      ],
+      [
+        "Transferring electrons and forming ATP",
+        "Each fragment gives up two electrons. This is oxidation. A carrier called NAD⁺ accepts the electron pair and a positively charged hydrogen ion (H⁺), becoming NADH. At the same time the intermediate incorporates a free phosphate. Each fragment now carries two phosphates. In two separate steps it transfers one at a time to ADP. The final product is pyruvate, with three carbons."
+      ],
+      [
+        "Why cells make lactate",
+        "If all NAD⁺ became NADH, glycolysis would stop. One way to replenish NAD⁺ is to transfer the electron pair from NADH to pyruvate. This forms lactate and regenerates NAD⁺. It can happen even when oxygen is plentiful. Other cells can take up lactate and convert it back to pyruvate."
+      ]
+    ],
+    "example": [
+      "The balance for one free glucose molecule",
+      "Each three-carbon fragment yields two ATP. Subtract the two spent at the start from the 2 × 2 = 4 ATP produced. At the pyruvate stage the net yield is two ATP and two NADH. Converting both pyruvate molecules to lactate uses both NADH. The two ATP remain."
+    ],
+    "check": [
+      "A cell converts three glucose molecules entirely to lactate. What are the net gains in lactate, ATP and NADH?",
+      "The 18 carbons give six lactate molecules of three carbons each. The net ATP gain is 3 × 2 = 6. All six NADH formed give up their electrons again. The net gain in NADH is zero."
+    ],
+    "related": [
+      [
+        "Redox chemistry",
+        "When one substance loses electrons, another must gain them. This gain is reduction. Glycolysis reduces NAD⁺. Lactate formation oxidises NADH."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Reactions of glycolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7778149/"
+      ],
+      [
+        "ATP and electron accounting during lactate production",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409486/"
+      ],
+      [
+        "Brooks · Lactate formation when oxygen is plentiful",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7284908/"
+      ]
+    ]
+  },
+  {
+    "id": "respiration",
+    "short": "Cellular respiration",
+    "title": "How can one glucose molecule yield either 30 or 32 ATP?",
+    "lead": "After glycolysis, all six carbons of glucose are still present in two molecules of pyruvate. This time we follow their complete breakdown using oxygen.",
+    "body": "Both pyruvate molecules enter a mitochondrion. This part of the cell has an outer and an inner membrane. In the space enclosed by the inner membrane, the matrix, each pyruvate releases one carbon as carbon dioxide (CO₂). One NADH forms. The remaining two-carbon group attaches to a carrier, coenzyme A, forming acetyl-CoA.",
+    "steps": [
+      [
+        "One turn per acetyl group",
+        "The two-carbon group joins a four-carbon molecule, oxaloacetate. This forms citrate with six carbons. A sequence of reactions releases CO₂ twice and regenerates oxaloacetate. Each turn of this citric acid cycle produces three NADH, one FADH₂ carrying another electron pair, and one ATP or guanosine triphosphate (GTP). GTP can transfer its outer phosphate to ADP, so it counts as one ATP."
+      ],
+      [
+        "Electron transfer drives H⁺ movement",
+        "Proteins in the inner membrane pass electrons along in stages. At the end of this respiratory chain, oxygen accepts the electrons and forms water with H⁺. Energy released along the way drives pumps that move H⁺ out of the matrix. The space between the membranes gains positive charge and a higher H⁺ concentration relative to the matrix. Both favour a return flow. This flow drives ATP synthase, the enzyme that joins ADP and phosphate. This is oxidative phosphorylation."
+      ],
+      [
+        "Where the electrons enter matters",
+        "An electron pair from NADH powers the movement of about ten H⁺. Electrons from FADH₂ bypass the first pump, so only about six H⁺ move. Including transport costs, we use a rounded estimate of four H⁺ per ATP. That gives an average of 10 / 4 = 2.5 or 6 / 4 = 1.5 ATP."
+      ],
+      [
+        "Two routes from the cytosol",
+        "The two NADH made in glycolysis cannot cross the inner membrane. A system of carriers and enzymes transfers their electrons. The malate–aspartate shuttle uses them to generate NADH in the matrix. With the glycerol 3-phosphate shuttle the electrons enter the chain after the first pump."
+      ]
+    ],
+    "example": [
+      "Accounting for one whole glucose molecule",
+      "Direct production gives two ATP from glycolysis and two ATP or GTP from the cycle. The matrix produces 2 + 2 × 3 = 8 NADH and two FADH₂. That adds up to 4 + 8 × 2.5 + 2 × 1.5 = 27. The two cytosolic NADH add five or three ATP depending on the route. The totals of 32 and 30 are model estimates. For instance, some H⁺ can flow back without passing through ATP synthase."
+    ],
+    "check": [
+      "One oxygen molecule (O₂) accepts four electrons. How many O₂ molecules does each route require per glucose molecule?",
+      "Eight electron pairs from matrix NADH, two from FADH₂ and two from the cytosol give 24 electrons. Both routes require 24 / 4 = 6 O₂. Only the number of pumps used changes."
+    ],
+    "related": [
+      [
+        "Electrochemistry",
+        "The voltage and the concentration difference across the membrane together determine how much work the return flow of H⁺ can do."
+      ],
+      [
+        "Atom balance",
+        "Check the overall equation C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O by counting each type of atom. This alone cannot establish the ATP yield."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Citric acid cycle and respiratory chain",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7919390/"
+      ],
+      [
+        "Ferguson · ATP yield per electron pair",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2947903/"
+      ],
+      [
+        "Boston University · Electron transport and both ATP balances",
+        "https://www.bu.edu/aldolase/biochemistry2/16_OxPhos_4.pdf#page=6"
+      ]
+    ]
+  },
+  {
+    "id": "glycogen",
+    "short": "Glycogen stores",
+    "title": "Why can the liver share its glucose stores more easily than muscle can?",
+    "lead": "A cell can also use glucose 6-phosphate to build up a reserve. Liver and muscle cells store glucose units in the same branched polysaccharide, glycogen.",
+    "body": "When either tissue breaks glycogen down, most of the sugar it releases carries a phosphate. Who can use the reserve depends on what the cell can do with this phosphate.",
+    "steps": [
+      [
+        "Extending a chain",
+        "After a meal a cell can rearrange glucose 6-phosphate to glucose 1-phosphate. The number tells you which carbon carries the phosphate. The cell spends energy to attach the sugar to a carrier, uridine diphosphate (UDP). This produces UDP-glucose. An enzyme called glycogen synthase adds the glucose unit to a non-reducing end by forming an α(1→4) bond. This releases UDP. A branching enzyme moves whole sections of the chain, creating α(1→6) bonds."
+      ],
+      [
+        "Splitting a bond with phosphate",
+        "When the cell needs glucose, glycogen phosphorylase can act at many ends at once. It uses free phosphate to break α(1→4) bonds, producing glucose 1-phosphate directly. This process is called phosphorolysis. In hydrolysis in the gut, the reaction partner was water."
+      ],
+      [
+        "Removing a branch",
+        "Phosphorylase stops when only four units remain on a branch. A second enzyme transfers three of them to another chain end. It then uses water to break the remaining α(1→6) bond. This releases one free glucose molecule."
+      ],
+      [
+        "Two uses for the same reserve",
+        "Glucose 1-phosphate can convert back to glucose 6-phosphate. In the liver, the enzyme glucose-6-phosphatase removes the phosphate. A transporter can then release the free glucose into the blood. Skeletal muscle cells have very little capacity to do this. They can feed glucose 6-phosphate directly into glycolysis during exercise."
+      ]
+    ],
+    "example": [
+      "A step already paid for",
+      "Start with a unit released by phosphorylase. Breaking it down to lactate produces four ATP. The cell skips the hexokinase step, leaving just the second investment of one ATP. The net yield is 4 − 1 = 3 ATP. This calculation excludes the earlier cost of building the store."
+    ],
+    "check": [
+      "A muscle cell converts nine molecules of glucose 1-phosphate and one free glucose molecule from its stores to lactate. How much ATP does it gain overall?",
+      "Nine units yield three ATP each. Hexokinase has to add the first phosphate to the free glucose molecule, so its net yield is two ATP. The total is 9 × 3 + 2 = 29 ATP."
+    ],
+    "related": [
+      [
+        "Osmosis",
+        "Glucose units linked together form far fewer dissolved particles than the same number of free glucose molecules. Storing them this way has less effect on water movement across the membrane."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Glycogen in liver and muscle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7778149/"
+      ],
+      [
+        "Building and breaking down a glycogen granule",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5949993/"
+      ],
+      [
+        "Energy from glycogen during exercise",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6071548/"
+      ]
+    ]
+  },
+  {
+    "id": "regulation",
+    "short": "Insulin and glucagon",
+    "title": "How does a muscle know that glucose is entering the blood?",
+    "lead": "After a meal of potatoes, glucose may initially enter the blood faster than tissues take it up. The rising concentration itself affects how much glucose enters and leaves the blood.",
+    "body": "Groups of cells in the pancreas release chemical messengers called hormones into the blood. Beta cells make insulin. Alpha cells make glucagon.",
+    "steps": [
+      [
+        "How glucose triggers a signal",
+        "As beta cells process more glucose, the ratio of ATP to ADP rises. This closes certain channels in the cell membrane. Fewer positively charged potassium ions flow out, so the inside of the cell becomes less negative. Other channels open in response to this change in voltage. Calcium ions flow in and trigger the release of insulin from tiny sacs."
+      ],
+      [
+        "More transporters at the surface",
+        "Insulin binds to a protein on the outside of a muscle cell, the insulin receptor. Proteins inside the cell relay the signal to small membrane sacs containing the glucose transporter GLUT4. The sacs fuse with the cell membrane. More glucose can now enter down its concentration gradient. Hexokinase keeps the concentration of free glucose low inside the cell."
+      ],
+      [
+        "How the liver responds",
+        "Insulin encourages the liver to store glycogen and reduces glucose output. When glucose concentration falls between meals, insulin levels usually fall too. Glucagon has more influence. When it binds to its receptor on a liver cell, a second messenger called cAMP forms inside the cell. It triggers a series of enzyme reactions that activate glycogen phosphorylase and inhibit glycogen synthase. The liver can release more glucose again."
+      ],
+      [
+        "A second route to GLUT4",
+        "Muscle fibres contract when you climb stairs. Contraction can also bring GLUT4 to the surface through a different set of signals. This can happen even if the insulin concentration in the blood stays the same."
+      ]
+    ],
+    "example": [
+      "Counting transporters",
+      "Imagine a muscle cell with 100 GLUT4 transporters. Initially 20 are in the cell membrane. Another 30 join them. The fraction at the surface rises from 20% to 50%. With the same concentration gradient and the same rate per transporter, glucose entry through GLUT4 would increase by a factor of 50 / 20 = 2.5."
+    ],
+    "check": [
+      "A working muscle takes up more glucose while insulin stays constant. How could you test whether extra GLUT4 at the surface contributes?",
+      "Compare resting and contracting fibres under the same insulin and glucose conditions. Measure both glucose uptake and the fraction of GLUT4 at the surface. More GLUT4 there with the same total amount suggests redistribution. Measuring the total alone would miss this change."
+    ],
+    "related": [
+      [
+        "Control theory",
+        "Negative feedback counteracts a change. Rising blood glucose promotes insulin release. Increased uptake and reduced output then limit the rise."
+      ]
+    ],
+    "sources": [
+      [
+        "Glucose and hormone release in the pancreas",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7462922/"
+      ],
+      [
+        "GLUT4 in response to insulin and muscle contraction",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3579147/"
+      ],
+      [
+        "Regulation of glucose metabolism in the liver",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5777172/"
+      ]
+    ]
+  },
+  {
+    "id": "fasting",
+    "short": "Gluconeogenesis",
+    "title": "Where does glucose come from as liver glycogen runs low?",
+    "lead": "Overnight the intestine finishes absorbing the last meal. Red blood cells, for example, still need glucose. They lack mitochondria, so they make ATP by glycolysis and release lactate.",
+    "body": "The breakdown of glycogen is called glycogenolysis. While this is happening, the liver also makes new glucose from smaller molecules. This process, gluconeogenesis, becomes increasingly important as liver glycogen runs low. The kidneys contribute too.",
+    "steps": [
+      [
+        "Recovering six carbon atoms",
+        "Follow two lactate molecules from a working muscle to the liver. There each one transfers an electron pair to NAD⁺. This produces two NADH and two molecules of pyruvate. Together the two pyruvate molecules contain the six carbons needed to make one glucose molecule."
+      ],
+      [
+        "Why the return route costs energy",
+        "Many steps in glycolysis can run in either direction. Three so strongly favour breakdown under conditions inside the cell that the reverse route requires different enzymes. The first bypass takes pyruvate through oxaloacetate to an intermediate called phosphoenolpyruvate. One carbon joins temporarily and leaves again as CO₂. This costs one ATP and one GTP per pyruvate."
+      ],
+      [
+        "Joining the two halves",
+        "To process the two three-carbon fragments further, the liver spends two more ATP and both NADH. The fragments join to form fructose 1,6-bisphosphate, a six-carbon sugar with two phosphates. At the two remaining bypasses, enzymes use water to remove the phosphates. The liver can now release free glucose."
+      ],
+      [
+        "The Cori cycle",
+        "If this glucose returns to the muscle through the blood and becomes lactate again, it completes the Cori cycle. Fatty acids can supply the energy the liver needs. Other tissues can also break down some of the lactate directly to obtain energy."
+      ]
+    ],
+    "example": [
+      "Accounting for both organs",
+      "For one glucose molecule the liver spends 2 × (1 ATP + 1 GTP) + 2 ATP = 4 ATP + 2 GTP. That is six ATP equivalents. The muscle gains two ATP from free glucose. The whole cycle costs a net four ATP equivalents. The muscle gets ATP quickly and the liver pays the cost of rebuilding the glucose."
+    ],
+    "check": [
+      "A muscle releases ten lactate molecules made from five free glucose molecules. Only six of the lactate molecules take the return route in the liver. How many glucose molecules does this make and what does their synthesis alone cost?",
+      "Six lactate molecules provide 6 × 3 = 18 carbons for three glucose molecules. The liver needs 3 × 6 = 18 ATP equivalents. The fate of the other four lactate molecules remains open."
+    ],
+    "related": [
+      [
+        "Thermodynamics",
+        "An enzyme speeds up a reaction in both directions. Coupling it to another reaction such as ATP hydrolysis can change which direction is energetically favourable overall."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Gluconeogenesis and glycogen breakdown",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7778149/"
+      ],
+      [
+        "Stanford University · The energy cost of gluconeogenesis",
+        "https://cmgm-new.stanford.edu/biochem/biochem200/OVERHEADS_GN.html"
+      ],
+      [
+        "Lactate and glucose in the Cori cycle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2948921/"
+      ]
+    ]
+  },
+  {
+    "id": "fructose",
+    "short": "Fructose and galactose",
+    "title": "How can carbon from the fructose in an apple end up in blood glucose?",
+    "lead": "An apple contains fructose as well as glucose. The two sugars have the same molecular formula. Their different structures determine which enzymes can process them.",
+    "body": "Intestinal cells already process some of the fructose. Here we follow one molecule that reaches a liver cell via the portal vein.",
+    "steps": [
+      [
+        "Splitting fructose in two",
+        "Fructokinase uses one ATP to add a phosphate at C1. The enzyme aldolase B splits this fructose 1-phosphate into two three-carbon fragments. One is dihydroxyacetone phosphate, familiar from glycolysis. This time the other is glyceraldehyde without a phosphate. It gets its phosphate from a second ATP. The cell can now process both fragments as glyceraldehyde 3-phosphate."
+      ],
+      [
+        "Where the pathways meet",
+        "When breaking down glucose, the cell can adjust the activity of phosphofructokinase 1 to control how much sugar it splits into three-carbon fragments. For instance, high ATP concentrations can inhibit this enzyme. The fructose pathway described here bypasses that step. The fragments can continue towards pyruvate and lactate or help build glucose and glycogen. They can also supply carbon for fatty acids. The proportions depend in part on the dose and the rest of the meal."
+      ],
+      [
+        "How galactose enters",
+        "Digesting lactose also releases galactose. In the Leloir pathway it receives a phosphate at C1. The UDP carrier then switches from glucose to galactose, producing glucose 1-phosphate and UDP-galactose. An enzyme reverses the spatial arrangement at C4 of the bound galactose. This restores UDP-glucose. The released glucose 1-phosphate can become glucose 6-phosphate."
+      ],
+      [
+        "Following an atom",
+        "Carbon atoms come in forms of different mass called isotopes. If researchers enrich fructose with the stable isotope ¹³C, they can later measure which other molecules show an increase in the proportion of ¹³C above its starting value."
+      ]
+    ],
+    "example": [
+      "Comparing two liquid test meals",
+      "Theytaz and colleagues studied eight people for six hours after each meal. After a meal of labelled fructose, fat and protein, they estimated that 26.5% of the fructose carbon appeared in blood plasma glucose. With added glucose the estimate was 19.0%, a difference of 7.5 percentage points. These results cannot give a fixed conversion factor for a whole apple."
+    ],
+    "check": [
+      "An experiment finds more ¹³C in blood glucose than before. Does this prove that the liver converted every labelled fructose molecule into glucose in one piece?",
+      "The label traces the origin of carbon. A labelled three-carbon fragment could join an unlabelled one. The resulting glucose would also carry the label. This measurement alone leaves open where conversion occurred and how much fructose took other routes."
+    ],
+    "related": [
+      [
+        "Mass spectrometry",
+        "Giving molecules an electric charge makes it possible to measure their mass-to-charge ratio. This helps distinguish glucose molecules containing different numbers of ¹³C atoms in a sample."
+      ]
+    ],
+    "sources": [
+      [
+        "Enzymes of fructose metabolism in the intestine and liver",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10611622/"
+      ],
+      [
+        "Galactose and the Leloir pathway",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7282196/"
+      ],
+      [
+        "Theytaz et al. (2014) · Labelled fructose in a mixed meal",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4113761/"
+      ]
+    ]
+  }
+]
