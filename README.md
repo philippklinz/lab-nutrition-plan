@@ -20,12 +20,13 @@ work without JavaScript.
 | 07 | [Vitamine](07_vitamine.html) | [Vitamins](07_vitamins.html) |
 | 08 | [Mineralstoffe und Spurenelemente](08_mineralstoffe.html) | [Minerals and trace elements](08_minerals.html) |
 | 09 | [Ballaststoffe und Darmmikrobiom](09_ballaststoffe.html) | [Fibre and the gut microbiome](09_fibre.html) |
+| 10 | [Wasser und Elektrolyte](10_wasser.html) | [Water and electrolytes](10_water.html) |
 
-The two remaining science topics, food explorer and meal planner are planned.
+Nutrient requirements, the food explorer and the meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 The nutrition mark returns to the current lab’s entry in the overview.
-Labs 01 through 09 share a chapter menu in the masthead. The menu follows the
+Labs 01 through 10 share a chapter menu in the masthead. The menu follows the
 current chapter while scrolling and shows the full list on demand. The
 content keeps the full page width. On smaller screens the button keeps
 the chapter number and the menu still lists every title.
@@ -330,6 +331,36 @@ The classroom examples and test datasets are illustrative. The three
 marks numerical and choice responses. Readers assess their reasoning
 against explicit criteria and worked solutions.
 
+## Lab 10 · Water and electrolytes
+
+After a hot walk you drink a glass of water. What did you lose in sweat,
+and what did the water replace? Start with a drying drop on the skin.
+By the [last chapter](10_water.html#walk) you can calculate how the same
+body weight can hide a change in the distribution of water between cells
+and their surroundings.
+
+| Chapters | Question |
+| --- | --- |
+| [01–08](10_water.html#water) | What dissolves in water? How do we count particles and predict which way water moves? |
+| [09–16](10_water.html#tonicity) | What determines cell volume? How do ions and water cross membranes and enter the circulation? |
+| [17–24](10_water.html#nephron) | How can the kidneys filter so much plasma water yet release so little urine? |
+| [25–32](10_water.html#thirst) | How do thirst, hormones and sweating change the balance of water and sodium? |
+| [33–40](10_water.html#day) | What can we infer from tracers, urine samples, a scale, a food label or a clinical trial? |
+
+Each chapter includes a worked example, a self-check, related knowledge
+and sources. The course has 31 adjustable models, seven sets of alternate
+views and two fixed illustrations. Start with [osmosis](10_water.html#osmosis)
+and change the number of particles trapped on each side. Then let one
+solute cross a [cell membrane](10_water.html#tonicity). Compare the results
+before tracing the separate paths of blood and filtrate through a
+[nephron](10_water.html#nephron).
+
+The [reference values](10_water.html#reference) and [trial results](10_water.html#trial)
+have their own populations and endpoints. The examples illustrate mechanisms
+and do not set personal intake targets. The three [final tests](10_water.html#assessment)
+have ten tasks each. The browser marks choices and calculations. Readers
+score their explanations against criteria and worked answers.
+
 ## How we build a learning lab
 
 Two foods each provide 8 g of protein. Do they contain the same proteins?
@@ -513,7 +544,8 @@ breaks down, find the earliest missing step and improve the teaching there.
   [metabolism](templates/metabolism.html), [energy](templates/energy.html),
   [carbohydrates](templates/carbohydrates.html), [fats](templates/fats.html),
   [proteins](templates/protein.html), [vitamins](templates/vitamins.html),
-  [minerals](templates/minerals.html) and [fibre](templates/fibre.html) templates share a [page shell](templates/page.html).
+  [minerals](templates/minerals.html), [fibre](templates/fibre.html) and
+  [water](templates/water.html) templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
   chapter openings from the same IDs and short titles. Shared presentation
@@ -559,9 +591,9 @@ breaks down, find the earliest missing step and improve the teaching there.
   [tools/fat-figures.mjs](tools/fat-figures.mjs) draws the illustrations.
   Both language editions use [fats-model.js](fats-model.js).
   Run `node --test tests/fats.test.cjs` to check the models and assessment keys.
-- Labs 01, 02, 07, 08 and 09 share the [numeric exercise renderer](tools/experiment.mjs)
+- Labs 01, 02, 07, 08, 09 and 10 share the [numeric exercise renderer](tools/experiment.mjs)
   and [interactive controls](experiments.js).
-- Labs 01–09 share the [course layout](tools/course.mjs),
+- Labs 01–10 share the [course layout](tools/course.mjs),
   [styles](course.css), [test renderer](tools/assessment.mjs) and
   [browser scoring](assessment.js). Each lab has its own chapters and tasks.
 - Protein chapter texts, figure labels and tests are in [locales/proteins](locales/proteins/).
@@ -577,7 +609,7 @@ breaks down, find the earliest missing step and improve the teaching there.
   [tools/minerals.mjs](tools/minerals.mjs) renders the directory, lessons and figures.
   The static and live examples share [calculations](minerals-model.js)
   and [chart geometry](minerals-charts.js). The alternate views in Labs 07,
-  08 and 09 use the same [renderer](tools/experiment.mjs).
+  08, 09 and 10 use the same [renderer](tools/experiment.mjs).
   Run `node --test tests/minerals.test.mjs` to check the element index, models,
   conservation rules, study results and assessment keys.
 - Edit the fibre chapters, labels and tests in [locales/fibre](locales/fibre/).
@@ -585,7 +617,12 @@ breaks down, find the earliest missing step and improve the teaching there.
   [calculations](fibre-model.js) and [chart geometry](fibre-charts.js) as the browser.
   Run `node --test tests/fibre.test.mjs` to check the directory, every control
   setting, balance equations, study figures and assessment keys.
-- Run `node tools/render-overview.mjs` to refresh all twenty HTML files and
+- Edit the water chapters, labels, experiments and tests in [locales/water](locales/water/).
+  [tools/water.mjs](tools/water.mjs) renders both languages. The static examples
+  and [browser](water.js) share [calculations](water-model.js) and
+  [chart geometry](water-charts.js). Run `node --test tests/water.test.mjs`
+  to check the models, balance equations, trial data and assessment keys.
+- Run `node tools/render-overview.mjs` to refresh all twenty-two HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 

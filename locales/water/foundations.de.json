@@ -1,0 +1,386 @@
+[
+  {
+    "id": "water",
+    "short": "Wasser und Salz",
+    "title": "Was ersetzt ein Glas Wasser nach einem Spaziergang in der Hitze?",
+    "lead": "Nach einem Spaziergang in der Hitze greifst du zum Wasserglas. Auf deiner Haut trocknet ein Tropfen Schweiß und hinterlässt einen hellen Salzrand. Mit dem Schweiß hast du sowohl Wasser als auch Salz verloren.",
+    "body": "Wasser ist eine chemische Verbindung aus Wasserstoff und Sauerstoff. Wenn sich ein anderer Stoff darin in winzigen Teilchen gleichmäßig verteilt, entsteht eine Lösung. Schweiß ist eine solche Lösung, die Drüsen in der Haut abgeben. Er enthält unter anderem Natrium und Chlorid in Form elektrisch geladener Teilchen. Solche geladenen Teilchen in Körperflüssigkeiten nennt man Elektrolyte.",
+    "steps": [
+      [
+        "Was auf der Haut bleibt",
+        "Die Schweißdrüsen entnehmen der Flüssigkeit im Körper Wasser und Salze. Auf der Haut kann flüssiges Wasser als unsichtbarer Wasserdampf in die Luft übergehen. Das heißt Verdunstung. Die dafür nötige Energie kommt zum Teil aus der Haut, die dabei abkühlt. Das Salz bleibt auf der Haut oder gelangt mit Tropfen ins T-Shirt."
+      ],
+      [
+        "Wohin das Wasser aus dem Glas gelangt",
+        "Nach dem Schlucken fließt das Wasser über die Speiseröhre in den Magen und weiter in den Dünndarm. Durch die Darmwand gelangt es ins Blut. Auch gelöste Salze können diese Grenze passieren. Später bestimmen die Nieren mit, wie viel Wasser und wie viel von jedem Salz der Körper mit dem Urin abgibt."
+      ],
+      [
+        "Wie du Veränderungen erfasst",
+        "Für eine Bilanz wählst du einen Zeitraum und ziehst von der aufgenommenen Menge die abgegebene ab. Das Ergebnis sagt dir, um wie viel sich der Vorrat geändert hat. Wasser, Natrium und Chlorid brauchen jeweils eine eigene Rechnung. Schon zwei gleich große Schweißtropfen können unterschiedlich viel Natrium enthalten."
+      ]
+    ],
+    "example": [
+      "Ein Liter Schweiß",
+      "Im Modell verliert der Körper beim Spaziergang einen Liter Schweiß und damit Wasser, Natrium und Chlorid. Ein Liter (L) ist eine Einheit für das Volumen, also den Platz, den die Flüssigkeit einnimmt. Der Darm nimmt später genau die verlorene Wassermenge auf, im Modell ohne Salze. Ohne weitere Zu- und Abgänge ist die Wasserbilanz jetzt null. Die Bilanzen für Natrium und Chlorid bleiben negativ."
+    ],
+    "check": [
+      "Im selben Modell gelangt Wasser aus dem Blut in einen Muskel. Wie ändert das die Wasserbilanz des ganzen Körpers?",
+      "Sie bleibt bei null. Das Blut hat Wasser abgegeben, der Muskel hat genau diese Menge aufgenommen. Das Wasser ist im Körper geblieben."
+    ],
+    "related": [
+      [
+        "Geografie · Wasserbilanz eines Sees",
+        "Beim Verdunsten sinkt der Wasserspiegel, während gelöste Salze im See bleiben. Ein Abfluss kann beides mitnehmen. Der Wasserstand allein verrät deshalb wenig über den Salzvorrat."
+      ]
+    ],
+    "sources": [
+      [
+        "Baker · Wie Schweiß entsteht und welche Salze er enthält",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773238/"
+      ],
+      [
+        "NIDDK · Der Weg durch den Verdauungstrakt und die Aufnahme ins Blut",
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+      ],
+      [
+        "OpenStax · Aufnahme und Ausscheidung von Elektrolyten",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance"
+      ]
+    ]
+  },
+  {
+    "id": "polarity",
+    "short": "Das Wassermolekül",
+    "title": "Wie kann ein neutrales Wasserteilchen eine positive und eine negative Seite haben?",
+    "lead": "Stell dir ein einziges Wasserteilchen aus dem Glas vor. Es besteht aus drei winzigen Bausteinen, den Atomen. Eine solche Gruppe chemisch miteinander verbundener Atome heißt Molekül.",
+    "body": "H steht für Wasserstoff, O für Sauerstoff. Die kleine Zwei in H₂O zählt die beiden Wasserstoffatome. Zum Sauerstoff gehört keine Zahl, denn er kommt im Wassermolekül nur einmal vor.",
+    "steps": [
+      [
+        "Wie die Atome zusammenhalten",
+        "Ein Atom hat einen positiv geladenen Kern. Um ihn herum halten sich negativ geladene Teilchen auf, die Elektronen. Entgegengesetzte elektrische Ladungen ziehen sich an. Im Wasser teilt das Sauerstoffatom mit jedem Wasserstoffatom ein Paar Elektronen. Beide beteiligten Kerne ziehen das gemeinsame Paar an. Eine solche Verbindung heißt Elektronenpaarbindung."
+      ],
+      [
+        "Wo sich die Elektronen häufiger aufhalten",
+        "Sauerstoff zieht die gemeinsamen Elektronen stärker an als Wasserstoff. So entstehen am Sauerstoff eine negative Teilladung und an jedem Wasserstoff eine positive Teilladung. Die Bindungen bilden am Sauerstoff einen Winkel von etwa 104,5 Grad. Die Mitte zwischen den beiden positiven Teilladungen liegt deshalb ein Stück vom Sauerstoff entfernt. Ein solches Molekül mit zwei elektrisch unterschiedlichen Seiten heißt polar."
+      ],
+      [
+        "Was zwei Nachbarn verbindet",
+        "Beide positiven Teilladungen zusammen gleichen die negative aus. Das Molekül ist elektrisch neutral. Trotzdem kann der leicht positive Wasserstoff eines Moleküls den leicht negativen Sauerstoff eines Nachbarn anziehen. Diesen Kontakt nennt man Wasserstoffbrücke. Im flüssigen Wasser lösen sich solche Brücken laufend und neue entstehen. Die Bindungen innerhalb der Wassermoleküle sind viel stärker."
+      ]
+    ],
+    "example": [
+      "Ein Molekül verlässt den Schweißtropfen",
+      "Um in die Luft zu entweichen, muss ein Wassermolekül die Anziehung seiner Nachbarn überwinden. Das kostet Energie. Seine beiden eigenen Elektronenpaarbindungen bleiben beim Verdunsten erhalten. Auch im Wasserdampf enthält ein Molekül zwei H und ein O."
+    ],
+    "check": [
+      "Denk dir die beiden H genau gegenüber an den Enden einer geraden Linie mit O in der Mitte. Bliebe bei gleicher Elektronenverteilung in jeder Bindung eine positive Seite am Molekül?",
+      "Nein. Die beiden gleich großen positiven Teilladungen lägen jetzt symmetrisch um O. Ihr gemeinsamer Schwerpunkt läge beim Sauerstoff. Die beiden Bindungen wären noch polar, das gesamte Molekül hätte aber keine bevorzugte positive Seite mehr."
+    ],
+    "related": [
+      [
+        "Geometrie · Mittelpunkt einer Strecke",
+        "Verbinde die beiden Wasserstoffatome gedanklich durch eine Strecke. In ihrer Mitte liegt der Schwerpunkt der beiden gleich großen positiven Teilladungen. Beim gewinkelten Molekül liegt dieser Punkt neben dem Sauerstoff."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Aufbau eines Atoms und elektrische Ladung",
+        "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism"
+      ],
+      [
+        "OpenStax · Räumliche Form und Polarität von Molekülen",
+        "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity"
+      ],
+      [
+        "OpenStax · Wasserstoffbrücken und Verdunstung",
+        "https://openstax.org/books/biology-2e/pages/2-2-water"
+      ]
+    ]
+  },
+  {
+    "id": "ions",
+    "short": "Ionen im Wasser",
+    "title": "Warum leitet Salzwasser Strom, obwohl es insgesamt neutral ist?",
+    "lead": "Elektrischer Strom fließt, wenn sich Ladung gerichtet bewegt. In Salzwasser können positiv und negativ geladene Teilchen in entgegengesetzte Richtungen wandern. Beide tragen zum Strom bei.",
+    "body": "Ein Atom oder eine Gruppe von Atomen mit einer elektrischen Gesamtladung ungleich null heißt Ion. Beim Wassermolekül gleichen die positiven und negativen Ladungen einander aus. Trotz seiner Teilladungen ist es also kein Ion.",
+    "steps": [
+      [
+        "Was ein einziges Elektron ändert",
+        "Ein Elektron trägt eine negative Ladungseinheit. Die Größe dieser Ladung heißt Elementarladung. Ein neutrales Natriumatom (Na) hat elf positive Ladungseinheiten im Kern und elf Elektronen. Gibt es eines ab, bleiben elf positive und zehn negative Ladungen. Für die Differenz von +1 steht das hochgestellte Plus in Na⁺. Ein Chloratom (Cl) mit einem zusätzlichen Elektron ist ein Chloridion, Cl⁻. Positive Ionen heißen Kationen, negative Anionen."
+      ],
+      [
+        "Wie Wasser die Ionen umhüllt",
+        "Kochsalz heißt Natriumchlorid (NaCl). Im festen Salzkorn halten sich Na⁺ und Cl⁻ durch ihre Anziehung in einer regelmäßigen Anordnung, dem Kristallgitter. Die Ionen sind also schon da. An der Oberfläche wenden Wassermoleküle den Natriumionen bevorzugt die Sauerstoffseite zu, den Chloridionen die Wasserstoffseite. Die umgebenden Wassermoleküle stabilisieren auch abgelöste Ionen. Diese Umhüllung heißt Hydratation."
+      ],
+      [
+        "Wie die Ladung beweglich wird",
+        "Die getrennten Ionen können sich nun durch die Flüssigkeit bewegen. Unter einer elektrischen Spannung wandern im Mittel die Kationen zum negativen Pol, die Anionen zum positiven. In der Chemie heißt ein Stoff wie NaCl, der in Wasser bewegliche Ionen liefert, Elektrolyt. Wenn es um Körperflüssigkeiten geht, bezeichnet man auch die Ionen selbst so."
+      ]
+    ],
+    "example": [
+      "Acht bewegliche Ionen",
+      "Die Formel NaCl gibt das Zahlenverhältnis im Kristall an. Auf ein Na⁺ kommt ein Cl⁻. Diese Zähleinheit heißt Formeleinheit. Trennen sich die Ionen von vier Formeleinheiten vollständig, gibt es vier Na⁺ und vier Cl⁻. Acht bewegliche Teilchen tragen zusammen die Ladung 4 − 4 = 0."
+    ],
+    "check": [
+      "Ein Tropfen soll im Modell als einzige Ionen sieben Na⁺ und fünf Cl⁻ enthalten und neutral sein. Passt das zusammen?",
+      "Nein. Es bleiben 7 − 5 = 2 positive Ladungseinheiten übrig. Für eine neutrale Mischung mit diesen sieben Na⁺ wären zum Beispiel zwei weitere Cl⁻ nötig."
+    ],
+    "related": [
+      [
+        "Physik · Stromrichtung",
+        "Die Stromrichtung ist als Bewegungsrichtung positiver Ladung festgelegt. Eine negative Ladung, die sich nach links bewegt, trägt genauso zu einem Strom nach rechts bei wie eine positive Ladung auf dem Weg nach rechts."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Elektronen, Ionen und Formeleinheiten",
+        "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"
+      ],
+      [
+        "OpenStax · Gelöste Elektrolyte und elektrische Leitfähigkeit",
+        "https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes"
+      ],
+      [
+        "OpenStax · Wassermoleküle um Natrium- und Chloridionen",
+        "https://openstax.org/books/biology-2e/pages/2-2-water"
+      ]
+    ]
+  },
+  {
+    "id": "amount",
+    "short": "Mol und Milligramm",
+    "title": "Wie viel Natrium steckt in 585 Milligramm Kochsalz?",
+    "lead": "Im Kochsalz gibt es gleich viele Natrium- und Chloridionen. Trotzdem entfällt weniger als die Hälfte der Masse auf Natrium. Ein Natriumion ist leichter als ein Chloridion.",
+    "body": "Eine Waage erfasst die Masse. Für die Rechnung interessiert uns auch, wie viele Teilchen zu dieser Masse gehören. Schon in einem Salzkorn sind so viele Ionen, dass wir sie am besten in großen Gruppen zählen.",
+    "steps": [
+      [
+        "Vom Dutzend zum Mol",
+        "Ein Dutzend steht für zwölf Stück. Ein Mol (mol) steht für rund 6 × 10²³ Stück, also eine Sechs mit 23 Nullen. Gib immer an, was du zählst. Ein Mol Formeleinheiten NaCl enthält ein Mol Na⁺ und ein Mol Cl⁻. Die in Mol gemessene Größe heißt Stoffmenge."
+      ],
+      [
+        "Was ein Mol wiegt",
+        "Die Masse pro Mol heißt molare Masse. Wir rechnen mit gerundeten Werten in Gramm pro Mol (g/mol). Aus den mittleren Atommassen ergeben sich für Natrium 23 g/mol und für Chlor 35,5 g/mol. Die kleine Masse des übertragenen Elektrons können wir hier vernachlässigen. Für Natriumchlorid addierst du die beiden Beiträge und erhältst 58,5 g/mol."
+      ],
+      [
+        "Beide Einheiten verkleinern",
+        "Ein Millimol (mmol) ist ein Tausendstel Mol. Ein Milligramm (mg) ist ein Tausendstel Gramm (g). Wenn ein Mol Salz 58,5 g wiegt, wiegt ein Tausendstel davon 58,5 mg. Die Zahl für die molare Masse bleibt beim Wechsel von g/mol zu mg/mmol also gleich."
+      ]
+    ],
+    "example": [
+      "Die Masse aufteilen",
+      "Wie oft passen 58,5 mg in 585 mg? Die Rechnung 585 mg ÷ (58,5 mg/mmol) ergibt 10 mmol NaCl. Darin stecken 10 mmol Na⁺. Ihre Masse beträgt 10 mmol × 23 mg/mmol = 230 mg. Die Chloridionen tragen 10 mmol × 35,5 mg/mmol = 355 mg bei. Zur Kontrolle ergeben 230 mg + 355 mg wieder 585 mg."
+    ],
+    "check": [
+      "Eine zweite Probe enthält 46 mg Natrium, das vollständig aus NaCl stammt. Wie viel Milligramm NaCl sind das? Rechne mit 23 mg/mmol für Natrium und 58,5 mg/mmol für NaCl.",
+      "46 mg ÷ (23 mg/mmol) = 2 mmol Natrium. Dazu gehören 2 mmol NaCl. Die Salzmasse beträgt also 2 mmol × 58,5 mg/mmol = 117 mg."
+    ],
+    "related": [
+      [
+        "Mathematik · Einheiten kürzen",
+        "In der Rechnung mmol × mg/mmol kürzt sich mmol weg. Bleibt am Ende mg übrig, hat das Ergebnis die richtige Einheit für eine Masse."
+      ]
+    ],
+    "sources": [
+      [
+        "Internationales Büro für Maß und Gewicht · Die genaue Definition des Mols",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ],
+      [
+        "CIAAW · Standardatomgewichte von Natrium und Chlor",
+        "https://ciaaw.org/abridged-atomic-weights.htm"
+      ],
+      [
+        "OpenStax · Von der Formel zur Masse eines Mols",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ]
+    ]
+  },
+  {
+    "id": "concentration",
+    "short": "Menge pro Liter",
+    "title": "Wie kann die Natriumkonzentration sinken, ohne dass Natrium verloren geht?",
+    "lead": "Die 10 mmol Natrium aus der Salzprobe können in einem halben Liter Flüssigkeit verteilt sein oder in einem ganzen. In einer gleich großen Probe der zweiten Lösung steckt dann nur halb so viel Natrium.",
+    "body": "Die Stoffmenge sagt dir, wie viele Natriumionen insgesamt da sind. Die Stoffmengenkonzentration sagt dir, wie viele es bezogen auf ein bestimmtes Volumen sind. Hier verwenden wir dafür kurz das Wort Konzentration.",
+    "steps": [
+      [
+        "Was unter dem Bruchstrich steht",
+        "Wir nennen die Stoffmenge der Natriumionen n und das Volumen der gesamten Lösung V. Für die Konzentration c teilen wir die Stoffmenge durch das Volumen. Kurz geschrieben gilt c = n/V. Mit n in Millimol und V in Litern erhältst du Millimol pro Liter (mmol/L). Steht das Volumen in Millilitern (mL), teile die Zahl zuerst durch 1 000, denn 1 000 mL sind 1 L."
+      ],
+      [
+        "Vom halben Liter auf einen Liter hochrechnen",
+        "In 0,5 L einer gleichmäßig gemischten Lösung sind 10 mmol Natrium enthalten. Das entspricht 10 mmol ÷ 0,5 L = 20 mmol/L. Stell dir zwei solcher Portionen nebeneinander vor. Zusammen wären es 1 L mit 20 mmol. Die ursprüngliche Portion enthält weiterhin 10 mmol."
+      ],
+      [
+        "Vom Literwert zurück zur Menge",
+        "Multiplizierst du beide Seiten von c = n/V mit V, erhältst du n = c × V. Für die ursprüngliche Portion stimmt die Gegenprobe mit 20 mmol/L × 0,5 L = 10 mmol. Um aus der mittleren Natriumkonzentration im Schweiß den Natriumverlust beim Spaziergang zu berechnen, brauchst du auch das Schweißvolumen."
+      ]
+    ],
+    "example": [
+      "Wasser kommt hinzu",
+      "Im Modell kommen zu den 0,5 L Lösung noch 0,5 L reines Wasser. Wir nehmen an, dass sich die Volumina addieren. Die 10 mmol Natrium verteilen sich jetzt auf 1 L. Damit fällt die Konzentration von 20 auf 10 mmol/L. Diese Abnahme durch zugesetztes Wasser heißt Verdünnung."
+    ],
+    "check": [
+      "Die verdünnte Lösung enthält 10 mmol in 1 L. Du entfernst die Hälfte der gut gemischten Lösung. Wie viel Natrium bleibt und wie hoch ist seine Konzentration?",
+      "Du entfernst die Hälfte des Natriums mit der Hälfte der Flüssigkeit. Es bleiben 5 mmol in 0,5 L. Die Konzentration bleibt bei 5 mmol ÷ 0,5 L = 10 mmol/L."
+    ],
+    "related": [
+      [
+        "Geografie · Bevölkerungsdichte",
+        "Die Einwohnerzahl geteilt durch die Fläche ergibt die Zahl der Menschen pro Quadratkilometer. Zwei Regionen mit gleicher Dichte können bei unterschiedlicher Fläche sehr verschiedene Einwohnerzahlen haben."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Stoffmengenkonzentration und Verdünnung",
+        "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+      ],
+      [
+        "Baker · Natriumkonzentration im Schweiß und Schweißmenge",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773238/"
+      ]
+    ]
+  },
+  {
+    "id": "particles",
+    "short": "Gelöste Teilchen",
+    "title": "Warum liefern 10 mmol Kochsalz mehr gelöste Teilchen als 10 mmol Zucker?",
+    "lead": "Für die Natriumkonzentration haben wir nur die Natriumionen gezählt. Wenn es darum geht, wie sich Wasser verteilt, spielen auch die Chloridionen und sogar ungeladene Moleküle mit. Entscheidend ist, wie viele Teilchen nach dem Lösen getrennt vorliegen.",
+    "body": "Vergleiche drei Lösungen mit je 1 L Endvolumen. Jede enthält 10 mmol eines anderen Stoffes. Wir betrachten zunächst ein ideales Modell, in dem sich die Ionen der Salze vollständig voneinander trennen und alle gelösten Teilchen unabhängig voneinander verhalten.",
+    "steps": [
+      [
+        "Ein Molekül oder zwei Ionen",
+        "Glukose heißt auch Traubenzucker. Beim Lösen bleiben die Glukosemoleküle intakt. Aus 10 mmol Glukose erhältst du 10 mmol gelöste Moleküle. Kochsalz hingegen trennt sich beim Lösen in seine Ionen. Diese Trennung heißt Dissoziation. 10 mmol NaCl liefern 10 mmol Na⁺ und 10 mmol Cl⁻, zusammen also 20 mmol gelöste Teilchen."
+      ],
+      [
+        "Drei Ionen und zwei Ladungen am Calcium",
+        "Ein Calciumion (Ca²⁺) trägt zwei positive Ladungen. Zum Ausgleich braucht es zwei Cl⁻. Deshalb steht in der Formel für Calciumchlorid, CaCl₂, die Zwei unten beim Chlor. Aus 10 mmol CaCl₂ entstehen 10 mmol Ca²⁺ und 20 mmol Cl⁻. Das ergibt 30 mmol Teilchen. Ein Ca²⁺ zählt trotz seiner doppelten Ladung nur einmal."
+      ],
+      [
+        "Was ein Osmol zählt",
+        "Ein Mol unabhängig wirkender gelöster Teilchen entspricht im idealen Modell einem Osmol (Osm), ein Millimol einem Milliosmol (mOsm). Die Wassermoleküle selbst zählen wir dabei nicht mit. In echten Lösungen ziehen sich entgegengesetzt geladene Ionen weiterhin an. Ihre gemeinsame Wirkung auf das Wasser kann deshalb kleiner ausfallen als aus der Teilchenzahl berechnet."
+      ]
+    ],
+    "example": [
+      "Pro Liter Lösung oder pro Kilogramm Wasser",
+      "Die Osmolarität gibt an, wie viele Milliosmol in einem Liter fertiger Lösung stecken. Für Glukose, NaCl und CaCl₂ ergeben sich der Reihe nach 10, 20 und 30 mOsm/L. Teilst du die Milliosmol durch die Masse des Wassers in Kilogramm (kg), erhältst du die Osmolalität in mOsm/kg. Ein Liter Lösung enthält je nach Zusammensetzung unterschiedlich viel Wasser."
+    ],
+    "check": [
+      "Eine ideale Lösung enthält 5 mmol CaCl₂ und 5 mmol Glukose in insgesamt 0,5 L. Wie hoch ist ihre Osmolarität?",
+      "Das Calciumchlorid liefert 3 × 5 = 15 mOsm, die Glukose weitere 5 mOsm. Zusammen ergeben sie 20 mOsm ÷ 0,5 L = 40 mOsm/L."
+    ],
+    "related": [
+      [
+        "Physikalische Chemie · Gefrierpunktserniedrigung",
+        "Gelöste Salze und Zucker senken den Gefrierpunkt von Wasser. Wie weit er sinkt, hängt in verdünnten Lösungen von der Teilchenzahl pro Kilogramm Wasser ab. So lässt sich die Osmolalität messen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Warum Calciumchlorid zwei Chloridionen enthält",
+        "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"
+      ],
+      [
+        "OpenStax · Gefrierpunkt und Wechselwirkungen zwischen gelösten Ionen",
+        "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties"
+      ],
+      [
+        "US National Library of Medicine · Osmolarität und Osmolalität",
+        "https://www.ncbi.nlm.nih.gov/mesh?term=Osmolar+Concentration"
+      ]
+    ]
+  },
+  {
+    "id": "diffusion",
+    "short": "Diffusion",
+    "title": "Wie entsteht aus zufälligen Bewegungen ein Transport in eine bestimmte Richtung?",
+    "lead": "In einem Glas mit ruhigem Wasser ist anfangs links mehr Glukose gelöst als rechts. Mit der Zeit verteilt sie sich auch ohne Rühren. Diese Ausbreitung durch zufällige Teilchenbewegung heißt Diffusion.",
+    "body": "Betrachte ein einzelnes Glukosemolekül. Die umgebenden Wassermoleküle sind ständig in Bewegung und stoßen von allen Seiten dagegen. Durch diese Wärmebewegung ändert das Molekül immer wieder seine Richtung. Es kann dabei auch in einen Bereich gelangen, in dem schon viel Glukose ist.",
+    "steps": [
+      [
+        "Wie ein Zufallsweg entsteht",
+        "Als einfaches Modell zeichnest du nach jedem kurzen Zeitabschnitt einen Schritt nach links oder rechts. Ein Münzwurf entscheidet über die Richtung. Der nächste Schritt kann den vorigen wieder rückgängig machen. Auf einem solchen Zufallsweg kann ein einzelnes Teilchen lange in der Nähe seines Startpunkts bleiben."
+      ],
+      [
+        "Warum die Zahl der Startpunkte zählt",
+        "Wie stark und in welcher Richtung die Konzentration von Ort zu Ort ansteigt, beschreibt der Konzentrationsgradient. In einer verdünnten Lösung ungeladener Teilchen betrachten wir zwei gleich große Bereiche direkt links und rechts einer gedachten Grenze. Jedes Teilchen hat dieselbe Chance, die Grenze zu überqueren. Deshalb kommen im Mittel mehr von der Seite mit der höheren Konzentration. Ziehst du die Wechsel in Gegenrichtung ab, erhältst du den Nettotransport."
+      ],
+      [
+        "Was eine Trennschicht ändert",
+        "Eine dünne Trennschicht heißt Membran. Eine solche Schicht umschließt jede Zelle, eine winzige lebende Einheit des Körpers. Kann ein Stoff die Membran passieren, ist sie für ihn durchlässig. Ist der Weg versperrt, kann ein Konzentrationsunterschied trotz ständiger Bewegung der Teilchen bestehen bleiben."
+      ]
+    ],
+    "example": [
+      "Zwölf links und vier rechts",
+      "In zwei gleich großen Kammern sind links zwölf, rechts vier Teilchen. In jedem Schritt hat jedes Teilchen eine Wahrscheinlichkeit von einem Viertel, die Seite zu wechseln. Im Mittel gelangen 12 ÷ 4 = 3 nach rechts und 4 ÷ 4 = 1 nach links. Netto wechseln zwei nach rechts. Danach erwarten wir links zehn und rechts sechs. Ein einzelner Durchgang kann anders ausgehen."
+    ],
+    "check": [
+      "In zwei gleich großen Kammern starten je acht Teilchen. In einem Fall kann jedes mit einer Wahrscheinlichkeit von einem Viertel wechseln, im anderen sperrt eine Membran den Weg. Wie unterscheiden sich die Fälle, wenn der Nettotransport im Mittel beide Male null ist?",
+      "Im ersten Fall wechseln im Mittel je zwei in jede Richtung. Ein solches Gleichgewicht mit fortlaufendem Austausch heißt dynamisches Gleichgewicht. Im zweiten Fall wechselt kein einziges Teilchen. Die Zahl aller Wechsel zusammen verrät also den Unterschied."
+    ],
+    "related": [
+      [
+        "Wahrscheinlichkeitsrechnung · Erwartungswert",
+        "Bei zehn Teilchen und einer Wechselchance von einem Viertel ergibt sich ein Erwartungswert von 2,5. Dieser Mittelwert über viele Wiederholungen ist sinnvoll, obwohl in einem einzelnen Schritt nur ganze Teilchen wechseln."
+      ]
+    ],
+    "sources": [
+      [
+        "MIT · Die Verteilung von Teilchen auf Zufallswegen",
+        "https://web.mit.edu/1.061/www/diffuse/theory.htm"
+      ],
+      [
+        "OpenStax · Diffusion und Durchlässigkeit der Zellmembran",
+        "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      ]
+    ]
+  },
+  {
+    "id": "osmosis",
+    "short": "Osmose",
+    "title": "Wohin fließt Wasser, wenn nur das Wasser die Membran passieren kann?",
+    "lead": "Zwei Kammern enthalten unterschiedlich konzentrierte Zuckerlösungen. Die Membran dazwischen hält alle Zuckermoleküle zurück. Bei gleichem Druck und gleicher Temperatur gelangt netto Wasser zur stärker konzentrierten Lösung. Diesen Wassertransport nennt man Osmose.",
+    "body": "Wassermoleküle wechseln in beide Richtungen. In vielen Zellmembranen bilden bestimmte Eiweiße schmale Wasserkanäle. Diese Eiweiße heißen Aquaporine. Sie beschleunigen den Austausch. Die Richtung des Nettotransports ergibt sich aus den Bedingungen auf beiden Seiten.",
+    "steps": [
+      [
+        "Warum sich Wasser verteilt",
+        "Wo mehr Zucker auf dieselbe Wassermenge kommt, schafft zusätzliches Wasser besonders viele neue Möglichkeiten, die Teilchen anzuordnen. In einer idealen Lösung begünstigt das den Zustrom zur konzentrierteren Seite. Dort verdünnt sich die Lösung. Auf der Gegenseite bleibt der Zucker in weniger Wasser zurück."
+      ],
+      [
+        "Wie sich die Richtung bestimmen lässt",
+        "Die Gibbs-Energie berücksichtigt den Energiegehalt und die möglichen Anordnungen der Teilchen. Bei fester Temperatur und festem Druck sinkt sie, wenn ein Vorgang von selbst abläuft. Gib gedanklich ganz wenig Wasser hinzu und halte die Zuckermenge fest. Teile die Änderung der Gibbs-Energie durch die zugegebene Stoffmenge Wasser. Der Wert, dem sich dieser Quotient bei immer kleinerer Zugabe nähert, heißt chemisches Potenzial des Wassers."
+      ],
+      [
+        "Wann der Nettostrom endet",
+        "Gelöster Zucker senkt das chemische Potenzial des Wassers. Wechselt Wasser vom höheren zum niedrigeren Potenzial, fällt sein Beitrag zur Gibbs-Energie am Ziel kleiner aus als am Ausgangsort. Die Summe sinkt. Bei gleichem Potenzial endet der Nettostrom. Ein höherer Druck, also mehr Kraft pro Fläche, hebt das Potenzial an. Genügend Gegendruck auf der konzentrierteren Seite kann daher den Zustrom stoppen."
+      ]
+    ],
+    "example": [
+      "Zwei Liter bei stets gleichem Druck",
+      "Beide Kammern enthalten anfangs je 1 L Lösung, links mit 6 mOsm und rechts mit 4 mOsm. Die Membran ist frei beweglich. Druck und Temperatur bleiben auf beiden Seiten gleich. Wasser wechselt netto nach links, bis in diesem idealen Modell beide Osmolaritäten gleich sind. Insgesamt sind es 10 mOsm in 2 L, also 5 mOsm/L. Links braucht es dafür 6 mOsm ÷ (5 mOsm/L) = 1,2 L, rechts 4 mOsm ÷ (5 mOsm/L) = 0,8 L. Netto sind 0,2 L gewandert."
+    ],
+    "check": [
+      "Links bleiben 6 und rechts 4 mOsm eingeschlossen. Beide Seiten starten wieder mit je 1 L. Wie könnte der Nettostrom schon bei diesen Volumina null sein?",
+      "Links müsste der Druck so viel höher sein, dass er die stärkere Senkung des chemischen Potenzials durch den Zucker genau ausgleicht. Die Wassermoleküle wechseln dann im Mittel gleich häufig in beide Richtungen."
+    ],
+    "related": [
+      [
+        "Physik · Osmotischer Druck",
+        "Der nötige Gegendruck gegenüber reinem Wasser heißt osmotischer Druck. Bei fester Temperatur ist er in verdünnten idealen Lösungen proportional zur Osmolarität. Zwischen zwei Lösungen zählt die Differenz. Anfangs beträgt der Unterschied in der Osmolarität 6 − 4 = 2 mOsm/L, am Ende bei frei beweglicher Membran 5 − 5 = 0 mOsm/L."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Wasserkanäle und Osmose",
+        "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      ],
+      [
+        "IUPAC · Definition des chemischen Potenzials",
+        "https://goldbook.iupac.org/terms/view/C01032/html"
+      ],
+      [
+        "California State University, East Bay · Chemisches Potenzial und osmotischer Druck",
+        "https://chemistry.csueastbay.edu/~pfleming/chem/351/chap08/ospres.htm"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,501 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "After a walk on a hot day, a pale mark appears on a T-shirt. Follow the water and salt to find out where they go. Explain your answers in your own words. The examples and amounts are fictional.",
+    "tasks": [
+      {
+        "chapter": "water",
+        "prompt": "A patch of sweat dries on a T-shirt. Tiny salt crystals remain around the edge. How did they get there? What happened to the water?",
+        "solution": "The sweat contained dissolved salts. The sweat carried them from the skin into the fabric. The water evaporated and entered the air as water vapour. The salts stayed in the fabric and could form crystals there.",
+        "rubric": [
+          "I trace the salt from the skin to the crystals.",
+          "I explain where the water goes as the T-shirt dries."
+        ]
+      },
+      {
+        "chapter": "polarity",
+        "prompt": "A drawing of a water molecule shows a small minus sign by the oxygen and a small plus sign by each of the two hydrogen atoms. What do the signs show?",
+        "options": [
+          "The whole molecule has a positive charge because there are more plus signs.",
+          "The electrical charge is unevenly distributed. The molecule as a whole is neutral.",
+          "The drawing shows three separate ions that can move freely.",
+          "The molecule has gained an extra electron on the oxygen side."
+        ],
+        "correct": 1,
+        "solution": "Oxygen attracts the shared electrons more strongly. This makes its side slightly negative and the hydrogen side slightly positive. The signs stand for partial charges. Together the two positive partial charges balance the negative one."
+      },
+      {
+        "chapter": "diffusion",
+        "prompt": "In a model, dye particles can pass through a partition. In one minute nine cross from left to right and four from right to left. By how many particles does the number on the right increase in that minute?",
+        "answer": 5,
+        "tolerance": 0,
+        "unit": "particles",
+        "solution": "Nine particles arrive on the right and four leave that side. The right side ends up with 9 − 4 = 5 more particles. Counting both directions, there were 13 crossings in total."
+      },
+      {
+        "chapter": "osmosis",
+        "prompt": "Two chambers start with equal volumes of liquid. There are eight dissolved sugar particles on the left and four on the right. Only water can cross the partition. The pressure is the same on both sides. What happens at first?",
+        "options": [
+          "More water moves to the right because there is more space between the sugar particles there.",
+          "Sugar particles cross from left to right until they are evenly distributed.",
+          "The amount of water on each side stays the same because both sides were equally full.",
+          "Water moves in both directions. Overall, more of it moves to the left."
+        ],
+        "correct": 3,
+        "solution": "At first, the left side has more sugar particles in the same volume of liquid. At equal pressure the overall movement of water is towards the more concentrated solution. The sugar on that side then spreads through a larger amount of water."
+      },
+      {
+        "chapter": "compartments",
+        "prompt": "In a picture, twelve blue counters represent all the water in the body. Eight are inside cells and four are outside. One of the four stands for water in plasma, the liquid part of blood. How many counters are left for water between cells if the picture shows only these three places? Why would it be wrong to add a thirteenth counter for plasma?",
+        "solution": "One of the four counters outside the cells represents plasma water. That leaves 4 − 1 = 3 for the space between cells. Eight inside cells, three between them and one in plasma account for all twelve. An extra counter for plasma would count the same water twice.",
+        "rubric": [
+          "I work out the number of counters for the space between cells.",
+          "I explain which group already includes the water in plasma."
+        ]
+      },
+      {
+        "chapter": "nephron",
+        "prompt": "In the kidney a water molecule passes from the blood through a filter into a tiny tube. Which route can it take from there?",
+        "options": [
+          "It can cross the wall of the tube into the surrounding tissue and return to the blood.",
+          "It must now leave the body in the urine.",
+          "It stays in the tube until all the water in the blood has arrived there.",
+          "It must reach the bladder before the kidney can take it back."
+        ],
+        "correct": 0,
+        "solution": "Much of the filtered water can cross the wall as it travels along the tiny tubes. Small blood vessels nearby take it up again. Only some of the filtered water reaches the bladder."
+      },
+      {
+        "chapter": "thirst",
+        "prompt": "After the walk, the first few sips already ease your thirst. A child thinks all the water from the glass must have reached the blood by now. How can thirst ease so quickly? What route does the swallowed water still have to take to reach the blood?",
+        "solution": "The mouth and throat can signal to the brain that water is on its way. This can ease thirst early on. The water travels down the oesophagus to the stomach and on to the intestine. There it can pass through the intestinal wall into the blood. That takes longer than the first signal.",
+        "rubric": [
+          "I explain where the early signal to the brain comes from.",
+          "I describe the rest of the water’s journey into the blood."
+        ]
+      },
+      {
+        "chapter": "cooling",
+        "prompt": "The body produces the same amount of sweat on two walks. On the first walk three out of every four equal-sized drops evaporate on the skin. On the second only one out of four does. The rest drip off. When does the skin lose more heat through evaporation?",
+        "options": [
+          "The same amount each time because the body produces the same amount of sweat.",
+          "On the second walk because more drops fall off the skin.",
+          "On the first walk because more water turns into vapour on the skin.",
+          "On the second walk because one drop needs more heat to evaporate than three drops of the same size put together."
+        ],
+        "correct": 2,
+        "solution": "Water needs heat to evaporate. Three times as much water evaporates on the skin during the first walk. With other conditions the same, evaporation therefore draws three times as much heat from the skin."
+      },
+      {
+        "chapter": "day",
+        "prompt": "In a story the body holds as much water in the evening as it did in the morning. During that time 2 400 mL entered the body in total. How much water left in the stool if the table covers every route out?",
+        "table": [
+          [
+            "Route",
+            "Water in mL"
+          ],
+          [
+            "Urine",
+            "1 370"
+          ],
+          [
+            "Skin",
+            "490"
+          ],
+          [
+            "Breath",
+            "300"
+          ],
+          [
+            "Stool",
+            "?"
+          ]
+        ],
+        "answer": 240,
+        "tolerance": 0,
+        "unit": "mL",
+        "solution": "If the amount stored stays the same, 2 400 mL must also have left. The three known routes account for 1 370 + 490 + 300 = 2 160 mL. That leaves 2 400 − 2 160 = 240 mL in the stool."
+      },
+      {
+        "chapter": "samples",
+        "prompt": "Two drawings show all the urine passed on two days. Day A shows two equal cups, each with twelve dissolved particles. Day B shows four cups of the same size, each with six particles. On which day was the urine more concentrated? On which day did more particles leave the body in the urine?",
+        "solution": "One cup from day A contains twice as many particles as an equal cup from day B. The urine was more concentrated on day A. Over the whole day the total is 24 particles both times because 2 × 12 gives the same result as 4 × 6.",
+        "rubric": [
+          "I compare the particle counts in equal volumes.",
+          "I calculate and compare the totals for both days."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Connect the particles in a solution with transport across the intestine, kidney and skin. Show your working and units in open calculations. All measurements and product details are fictional. They provide no personal guidance on how much to drink.",
+    "tasks": [
+      {
+        "chapter": "amount",
+        "prompt": "A sample contains 351 mg of pure sodium chloride. Use 58.5 mg per mmol of sodium chloride and 23 mg per mmol of sodium. How many milligrams of sodium does the sample contain?",
+        "answer": 138,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "351 mg ÷ (58.5 mg/mmol) gives 6 mmol of sodium chloride. Each formula unit contains one sodium ion. The sample therefore contains 6 mmol of sodium. This gives 6 mmol × 23 mg/mmol = 138 mg. Chloride accounts for the remaining 213 mg."
+      },
+      {
+        "chapter": "particles",
+        "prompt": "The table describes an ideal solution with a final volume of 250 mL. Both salts dissociate completely into ions and glucose remains uncharged. Calculate the amount of each type of particle after dissolution and the osmolarity. Check electrical neutrality by counting positive and negative charges separately.",
+        "table": [
+          [
+            "Substance",
+            "Amount before dissolution"
+          ],
+          [
+            "NaCl",
+            "4 mmol"
+          ],
+          [
+            "CaCl₂",
+            "3 mmol"
+          ],
+          [
+            "Glucose",
+            "5 mmol"
+          ]
+        ],
+        "solution": "NaCl supplies 4 mmol of Na⁺ and 4 mmol of Cl⁻. CaCl₂ supplies 3 mmol of Ca²⁺ and 6 mmol of Cl⁻. Together we have 4 mmol of Na⁺, 3 mmol of Ca²⁺, 10 mmol of Cl⁻ and 5 mmol of glucose. The 22 mOsm in 0.25 L give 88 mOsm/L. Each Ca²⁺ counts twice for charge. The 4 + 2 × 3 = 10 mmol of positive elementary charges balance the 10 mmol of negative elementary charges on chloride. For osmolarity each calcium ion counts as one particle.",
+        "rubric": [
+          "I find the amounts of all four types of particle and combine the chloride from both salts.",
+          "I calculate osmolarity from the total amount of particles and the final volume.",
+          "I check the charge balance, taking the double charge of calcium into account."
+        ]
+      },
+      {
+        "chapter": "membrane",
+        "prompt": "A sodium–potassium pump uses six ATP molecules to complete six transport cycles. The model ignores all other transport. Which balance is correct?",
+        "options": [
+          "12 Na⁺ leave the cell and 18 K⁺ enter. The net movement is six positive charges inwards.",
+          "18 Na⁺ leave the cell and 18 K⁺ enter. The net movement of charge is zero.",
+          "18 Na⁺ leave the cell and 12 K⁺ enter. The net movement is six positive charges outwards.",
+          "18 Na⁺ enter the cell and 12 K⁺ leave. The net movement is six positive charges inwards."
+        ],
+        "correct": 2,
+        "solution": "For each ATP the pump moves three sodium ions outwards and two potassium ions inwards. Both types of ion carry one positive charge each. After six cycles the net movement is 6 × (3 − 2) = 6 positive charges outwards."
+      },
+      {
+        "chapter": "intestine",
+        "prompt": "In a model a human SGLT1 transporter has access to 15 Na⁺ and nine glucose molecules on the gut side. No more particles arrive. How many complete transport cycles into the cell are possible at most and what remains in the gut? Explain the role of the sodium–potassium pump on the opposite side of the cell. Can you also calculate the amount of water absorbed from the number of cycles?",
+        "solution": "SGLT1 carries two Na⁺ with each glucose molecule. Seven cycles use 14 Na⁺ and eight would need 16. One Na⁺ and two glucose molecules remain in the gut. On the side facing the blood, the pump uses ATP to move sodium out of the cell. This keeps the sodium concentration low inside, allowing the inward movement of sodium to drive glucose uptake. Total water absorption also depends on osmotic differences and the permeability of the intestinal wall to water. The seven cycles do not determine these quantities.",
+        "rubric": [
+          "I justify the maximum number of complete cycles and find both amounts left over.",
+          "I connect ATP use by the pump with the driving force for SGLT1.",
+          "I identify a further factor and explain why the amount of water remains uncertain."
+        ]
+      },
+      {
+        "chapter": "load",
+        "prompt": "Together the two kidneys produce filtrate at a steady 110 mL per minute. In this model sodium filters freely and its plasma concentration is 138 mmol/L. How much sodium passes through the filters into the kidney tubules in one hour in total?",
+        "answer": 910.8,
+        "tolerance": 1e-06,
+        "unit": "mmol",
+        "solution": "110 mL/min is 0.110 L/min. Each minute 0.110 L × 138 mmol/L = 15.18 mmol enters the filtrate. Over 60 minutes this gives 15.18 × 60 = 910.8 mmol. The tubules reabsorb much of this sodium. The calculation counts what crosses the filters."
+      },
+      {
+        "chapter": "collecting",
+        "prompt": "In two identical collecting ducts the surrounding fluid in the renal medulla is more concentrated than the fluid in the duct. The effect of antidiuretic hormone (ADH) increases only in A. Which immediate change would you expect in A?",
+        "options": [
+          "More aquaporin-2 water channels enter the membrane facing the inside of the duct. Water can move more easily from the duct into the tissue.",
+          "ADH closes water channels facing the inside of the duct. This makes the fluid in the duct lose water faster.",
+          "ADH builds the entire concentration gradient in the medulla from scratch without changing the permeability of the duct.",
+          "Aquaporin-2 uses ATP to pump water from the tissue into the duct."
+        ],
+        "correct": 0,
+        "solution": "ADH promotes insertion of aquaporin-2 into the membrane facing the lumen. Water can enter the cell through these channels and leave for the surrounding tissue through other channels on the opposite side. The existing osmotic gradient determines the direction here."
+      },
+      {
+        "chapter": "feedback",
+        "prompt": "The table covers all sodium inputs and outputs over three days. Find each day’s net balance and the change in the amount of sodium in the body since the start of day 1. Someone claims that the initial amount must have been restored on day 3. Assess this claim and describe how negative feedback could account for the rise in excretion.",
+        "table": [
+          [
+            "Day",
+            "Intake in mmol",
+            "Urine in mmol",
+            "Other losses in mmol"
+          ],
+          [
+            "1",
+            "145",
+            "110",
+            "15"
+          ],
+          [
+            "2",
+            "145",
+            "138",
+            "15"
+          ],
+          [
+            "3",
+            "145",
+            "130",
+            "15"
+          ]
+        ],
+        "solution": "After other losses, 145 − 15 = 130 mmol remains each day before subtracting urinary losses. Daily balances are +20, −8 and 0 mmol. Compared with the start, there are an extra 20, 12 and 12 mmol in the body on the respective evenings. Day 3 maintains the higher amount. One explanation for day 2 is that the sodium gain also led to more water being retained outside cells. Greater stretching of the atria of the heart can promote release of the hormone ANP. This can increase sodium excretion by the kidneys. The table alone cannot establish that mechanism.",
+        "rubric": [
+          "I calculate the three daily balances with the correct signs.",
+          "I track the amount in the body over all three days and assess the claim.",
+          "I explain a possible feedback mechanism linking the change in the amount stored to excretion."
+        ]
+      },
+      {
+        "chapter": "sweat",
+        "prompt": "A sweat gland doubles the volume of primary sweat it produces per minute. The sodium concentration in this initial fluid stays the same. The duct now reabsorbs more sodium per minute, but less than twice the previous amount. Almost all the water flows through the duct to the skin. Assume for the calculation that none is lost along the way. What must follow for the sodium concentration of sweat at the skin?",
+        "options": [
+          "It falls because the gland reabsorbs more sodium per minute.",
+          "It stays the same because the concentration of the primary sweat stays the same.",
+          "It must exactly double because twice as much sodium enters the duct.",
+          "It rises because the duct reabsorbs a smaller fraction of the incoming sodium."
+        ],
+        "correct": 3,
+        "solution": "Both the amount of sodium and the volume of water entering the duct double. For concentration at the outlet to stay the same, the amount of sodium reabsorbed would have to double as well. Since it rises by less, more sodium leaves the duct per litre."
+      },
+      {
+        "chapter": "scale",
+        "prompt": "The table describes a 90-minute walk in a model. Only a drink, urine and sweat change body mass. What is the mean rate of sweat loss in kilograms per hour?",
+        "table": [
+          [
+            "Quantity",
+            "Mass in kg"
+          ],
+          [
+            "Body before",
+            "68.00"
+          ],
+          [
+            "Body after",
+            "67.40"
+          ],
+          [
+            "Drink",
+            "0.45"
+          ],
+          [
+            "Urine",
+            "0.15"
+          ]
+        ],
+        "answer": 0.6,
+        "tolerance": 1e-06,
+        "unit": "kg/h",
+        "solution": "Body mass falls by 0.60 kg. The drink adds 0.45 kg. Of the 1.05 kg lost in total, urine accounts for 0.15 kg. This leaves 0.90 kg of sweat in 1.5 h, or 0.60 kg/h. In a real measurement, water might also be lost in exhaled air, for example."
+      },
+      {
+        "chapter": "label",
+        "prompt": "The EU nutrition declaration for a soup lists 0.40 g of salt per 100 mL. An analysis of a mineral water lists 160 mg of sodium per litre. How much sodium does 250 mL of each contain? Does the salt declaration for the soup tell you how much table salt was added during production?",
+        "solution": "The declared salt equivalent for 250 mL of soup is 2.5 × 0.40 g = 1.00 g. The EU figure is obtained by multiplying the mass of sodium by 2.5. Working backwards gives 1.00 g ÷ 2.5 = 0.40 g or 400 mg of sodium. The water contains 0.25 L × 160 mg/L = 40 mg of sodium. The soup supplies ten times as much in this comparison. Its declared value includes sodium already present in the ingredients. The amount of table salt added remains unknown.",
+        "rubric": [
+          "I convert both declarations to the amount of sodium in 250 mL.",
+          "I explain why the salt declaration leaves the source of the sodium open."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Use the data to reconstruct how much moves between compartments. Show your working and state the assumptions you need for open questions. All data sets and studies in this test are fictional. They cannot provide a diagnosis or personal guidance on how much to drink.",
+    "tasks": [
+      {
+        "chapter": "tonicity",
+        "prompt": "A model cell starts with only trapped particles at 280 mOsm/L. The large bath stays at 350 mOsm/L, made up of urea and particles confined to the bath. Water crosses the membrane rapidly and urea only after a delay. At equilibrium the cell has 1.12 times its starting volume. There is no pressure difference or active volume regulation. Calculate the relative cell volume when only water has had time to equilibrate. Use the final volume to reconstruct both contributions to the bath osmolarity. How can the cell shrink at first and eventually grow larger than it was at the start?",
+        "solution": "Before any urea enters, the trapped particles occupy 280 ÷ 350 = 0.80 times the starting volume. At the end they contribute 280 ÷ 1.12 = 250 mOsm/L inside. Urea then has the same concentration on both sides, so the particles confined to the bath must also contribute 250 mOsm/L. This leaves 350 − 250 = 100 mOsm/L of urea in the bath. At first the more concentrated bath draws water out of the cell. Once urea enters, water follows. In the long run the bath is hypotonic because only 250 mOsm/L outside remain effective compared with the initial 280 mOsm/L inside.",
+        "rubric": [
+          "I calculate the first volume ratio assuming that only water crosses initially.",
+          "I use conservation of the trapped particles in the cell to find their final concentration.",
+          "I explain how equilibration of urea gives both contributions in the bath.",
+          "I explain the reversal of water movement and assess tonicity."
+        ]
+      },
+      {
+        "chapter": "tracer",
+        "prompt": "Two ideal tracers distribute in the same model body. A reaches all body water and B reaches only the space outside cells. After the losses shown, each tracer is evenly mixed throughout its own compartment. The concentration increases have already been corrected for baseline values. How many litres of water are inside cells?",
+        "table": [
+          [
+            "Tracer",
+            "Initial mass in mg",
+            "Loss in mg",
+            "Rise in mg/L"
+          ],
+          [
+            "A",
+            "108",
+            "8",
+            "2.5"
+          ],
+          [
+            "B",
+            "45",
+            "3",
+            "3.0"
+          ]
+        ],
+        "answer": 26,
+        "tolerance": 0,
+        "unit": "L",
+        "solution": "For A, 108 − 8 = 100 mg remains. For B, 45 − 3 = 42 mg remains. Total volume is 100 mg ÷ (2.5 mg/L) = 40 L. The volume outside cells is 42 mg ÷ (3.0 mg/L) = 14 L. The second space is part of the first. That leaves 40 − 14 = 26 L inside cells."
+      },
+      {
+        "chapter": "potential",
+        "prompt": "Two model cells each contain 125 mmol/L of K⁺. Outside the concentration is 5 mmol/L for A and 10 mmol/L for B. In both cases the voltage is held at −78 mV, inside relative to outside. Calculate the K⁺ equilibrium potentials at 37 °C using the factor 61.5 mV. Which way does K⁺ initially flow overall through open potassium channels? Explain the result given that both concentration gradients point the same way. Can you infer the actual resting voltage of a cell free to change its voltage from these concentrations alone?",
+        "solution": "For A we get 61.5 mV × log₁₀(5 ÷ 125) ≈ −86.0 mV and for B, 61.5 mV × log₁₀(10 ÷ 125) ≈ −67.5 mV. In A the inside at −78 mV is less negative than required for equilibrium. The inward electrical pull is too weak and the net movement of K⁺ is outwards. In B the outward concentration gradient is weaker. At −78 mV the inward electrical pull now dominates and the net movement of K⁺ is inwards. Resting voltage also depends on other ions and the membrane’s permeability to them.",
+        "rubric": [
+          "I calculate both equilibrium potentials with the correct concentration ratio and sign.",
+          "I derive both directions of flow from the opposing electrical and chemical forces.",
+          "I explain what information is missing for the actual resting voltage."
+        ]
+      },
+      {
+        "chapter": "balance",
+        "prompt": "A model substance has a plasma concentration of 2 mmol/L and filters freely. The glomerular filtration rate is 100 mL/min. Each minute 0.170 mmol of the substance is reabsorbed and 0.018 mmol is secreted into the tubules. The kidney neither produces nor consumes the substance, all flows are constant and there is no accumulation. What is the renal clearance of the substance?",
+        "answer": 24,
+        "tolerance": 1e-06,
+        "unit": "mL/min",
+        "solution": "The filter delivers 0.100 L/min × 2 mmol/L = 0.200 mmol/min. The amount leaving the kidney in urine is 0.200 − 0.170 + 0.018 = 0.048 mmol/min. Divide this rate by the plasma concentration. The result is 0.048 mmol/min ÷ (2 mmol/L) = 0.024 L/min or 24 mL/min. This volume of plasma contains as much of the substance as is excreted in one minute."
+      },
+      {
+        "chapter": "loop",
+        "prompt": "In a model the thick ascending limb of the loop of Henle continues to transport salt into the tissue. Its wall now lets enough water out for water and dissolved particles to leave in equal proportions at each level. All other transport pathways stay the same. Which consequence for the outer renal medulla is best supported?",
+        "options": [
+          "The fluid in the limb becomes more dilute. This strengthens the gradient in the medulla.",
+          "Dilution in the limb ceases. This segment makes a smaller contribution to building the medullary gradient.",
+          "Unchanged salt transport guarantees the same gradient however much water follows the salt.",
+          "The vasa recta restore the original gradient through countercurrent exchange alone."
+        ],
+        "correct": 1,
+        "solution": "If three quarters of both the particles and the water remain in the tubule, for example, their ratio stays the same. The separation of salt and water that normally produces a small concentration difference at each level is lost here. This removes an important driving force for countercurrent multiplication. The vasa recta limit removal of solutes from the medulla. That does not imply full restoration of the gradient."
+      },
+      {
+        "chapter": "clearance",
+        "prompt": "Plasma osmolality stays at 288 mOsm/kg. The table shows two successive periods with constant values in each. Assume 1 kg of water per litre of urine. Calculate osmolar clearance and free water clearance for both periods. A team averages the two free water clearances and obtains zero. Check the result for the full period using the actual urine volume and the equivalent volume at plasma osmolality. Can you also tell which period had the higher rate of sodium excretion?",
+        "table": [
+          [
+            "Period",
+            "Time in min",
+            "Flow in mL/min",
+            "Urine osmolality in mOsm/kg"
+          ],
+          [
+            "A",
+            "30",
+            "0.8",
+            "720"
+          ],
+          [
+            "B",
+            "10",
+            "3.2",
+            "180"
+          ]
+        ],
+        "solution": "Osmolar clearance is 0.8 × 720 ÷ 288 = 2 mL/min in A and 3.2 × 180 ÷ 288 = 2 mL/min in B. Free water clearance is 0.8 − 2 = −1.2 and 3.2 − 2 = +1.2 mL/min respectively. The actual urine volume is 30 × 0.8 + 10 × 3.2 = 56 mL. At plasma osmolality the same solute load would require 40 × 2 = 80 mL. The difference of −24 mL over 40 minutes gives a mean of −0.6 mL/min. The simple average gives too much weight to the shorter period. Osmolality includes other solutes such as urea. For sodium we would also need its urine concentration in each period, which we would multiply by urine flow.",
+        "rubric": [
+          "I calculate osmolar clearance in both periods.",
+          "I calculate both free water clearances with the correct signs.",
+          "I check the mean using the two total volumes, taking the time spent in each period into account.",
+          "I explain what extra measurement would allow a comparison of sodium excretion."
+        ]
+      },
+      {
+        "chapter": "renin",
+        "prompt": "In a model, pressure falls in the vessel supplying the glomerulus. Plasma sodium concentration stays the same. Trace the signal from the fall in pressure through renin to the effect of aldosterone on sodium transport. Previously 80 mmol of sodium per hour reached the final nephron segment in the model. It reabsorbed 95 % of that amount. All remaining sodium passes directly into the urine. Excretion has now fallen to 2 mmol per hour. Calculate two possible explanations, one with unchanged sodium delivery and one with an unchanged percentage reabsorbed. What measurement could distinguish them?",
+        "solution": "Less stretch in the incoming vessel can promote renin release even at the same plasma sodium concentration. Renin cleaves angiotensin I from angiotensinogen. The enzyme ACE converts it to angiotensin II. This promotes release of aldosterone from the adrenal cortex. More sodium can then enter cells through ENaC channels in the late nephron. Previously 80 × 0.05 = 4 mmol/h left in urine. With delivery unchanged at 80 mmol/h, reabsorption would now have to reach 78 mmol/h or 97.5 %. With reabsorption unchanged at 95 %, delivery of 2 ÷ 0.05 = 40 mmol/h would suffice. Measuring sodium concentration and volume flow at the entrance to the segment would give a product of 80 or 40 mmol/h. Urinary output alone cannot establish increased aldosterone action.",
+        "rubric": [
+          "I link reduced vessel stretch to renin and explain the formation of angiotensin II.",
+          "I trace the effect through aldosterone to sodium transport in the late nephron.",
+          "I calculate the required reabsorption at fixed delivery and the required delivery at a fixed fraction reabsorbed.",
+          "I identify a measurement and predict different results for the two explanations."
+        ]
+      },
+      {
+        "chapter": "turnover",
+        "prompt": "A fictional observational study compares two groups in different climates. The table describes one model person from each group with stable body water. Daily water turnover was estimated using an isotope tracer. The only inputs here are drinks, water in food and water from metabolism. Calculate daily turnover as a fraction of body water and the contribution from drinks. Does the ranking by absolute turnover also hold for these two quantities? Assess the claim that the warmer climate alone explains the difference in turnover. How could a comparison account for another influence?",
+        "table": [
+          [
+            "Quantity",
+            "A, cooler",
+            "B, warmer"
+          ],
+          [
+            "Body water in L",
+            "30",
+            "48"
+          ],
+          [
+            "Turnover in L/day",
+            "3.0",
+            "3.6"
+          ],
+          [
+            "Water in food in L/day",
+            "0.7",
+            "1.4"
+          ],
+          [
+            "Metabolic water in L/day",
+            "0.3",
+            "0.4"
+          ]
+        ],
+        "solution": "Daily turnover corresponds to 3.0 ÷ 30 = 10 % of body water for A and 3.6 ÷ 48 = 7.5 % for B. At constant body water the inputs cover the entire output. Drinks account for 3.0 − 0.7 − 0.3 = 2.0 L/day for A and 3.6 − 1.4 − 0.4 = 1.8 L/day for B. B has higher absolute turnover but also a larger water pool as the denominator and more water from other sources. This puts A ahead on both calculated measures. The tracer cannot distinguish the sources. Body size and physical activity can also influence turnover. Comparing people of similar size and activity levels in both climates could reduce the influence of those factors.",
+        "rubric": [
+          "I calculate daily turnover relative to the body water pool for both people.",
+          "I derive both contributions from drinks using the balance at constant body water.",
+          "I explain both reversals in the ranking.",
+          "I identify a possible additional influence and describe how to account for it in a comparison."
+        ]
+      },
+      {
+        "chapter": "trial",
+        "prompt": "A fictional study randomly assigns workers to two groups. Group A gains access to an extra water dispenser at work and B keeps the existing facilities. The workers are asked about thirst at the end of their shift. Among respondents, calculate the proportions reporting thirst, the absolute difference B minus A and the relative reduction compared with B. What are the lowest and highest possible proportions in the whole of group A? Assess the headline ‘Water dispensers halve the risk of kidney stones’.",
+        "table": [
+          [
+            "Group",
+            "Assigned",
+            "Respondents",
+            "Reporting thirst"
+          ],
+          [
+            "A",
+            "80",
+            "60",
+            "6"
+          ],
+          [
+            "B",
+            "80",
+            "80",
+            "16"
+          ]
+        ],
+        "solution": "Among respondents 6 out of 60 = 10 % in A report thirst, compared with 16 out of 80 = 20 % in B. The absolute difference is 20 % − 10 % = 10 percentage points. Relative to B this is a reduction of 10 ÷ 20 = 50 %. If none of the 20 non-respondents felt thirsty, A would have 6 out of 80 = 7.5 %. If all felt thirsty, A would have 26 out of 80 = 32.5 %. Even the direction of the difference could reverse. Random assignment cannot rule out bias from missing responses. The study recorded thirst at the end of a shift. There are no data on new kidney stones.",
+        "rubric": [
+          "I use the respondents as denominators and calculate both proportions.",
+          "I distinguish the absolute difference in percentage points from the relative reduction compared with B.",
+          "I calculate both bounds for A and explain a possible effect of missing responses.",
+          "I check the headline against the event actually recorded."
+        ]
+      },
+      {
+        "chapter": "walk",
+        "prompt": "In a model of a walk on a hot day, 24 L of water starts inside cells and 12 L outside. Both compartments have an effective solute concentration of 288 mOsm/L. The extracellular compartment loses 0.60 L of sweat at 120 mOsm/L. Then 0.60 L of pure water is fully absorbed from the gut. Only water can move between the compartments. Osmotic equilibrium is reached after each step with no pressure difference. There are no other inputs or outputs. Find the shared concentration after each step and both final volumes. Assess the claim that everything is back to its starting state. What additional quantity would you need to determine sodium loss as well?",
+        "solution": "Initially there are 36 × 288 = 10 368 mOsm in total, including 24 × 288 = 6 912 mOsm inside cells. Sweat removes 0.60 × 120 = 72 mOsm from outside the cells. This leaves 10 296 mOsm in 35.40 L, or about 290.85 mOsm/L. After water absorption there are 10 296 mOsm in 36 L, or 286 mOsm/L. All 6 912 mOsm stay inside the cells. The final volumes are therefore 6 912 ÷ 286 ≈ 24.17 L inside and 36 − 24.17 ≈ 11.83 L outside. Total body water is back to its starting value, but there are fewer particles outside and about 0.17 L more water inside cells. Other particles also contribute to the 72 mOsm. To find the sodium loss in mmol, multiply the mean sodium concentration of all the sweat in mmol/L by 0.60 L.",
+        "rubric": [
+          "I account for water and effective solutes and calculate the concentration after sweating.",
+          "I calculate the concentration after absorption and compare it with the starting value.",
+          "I use conservation of particles inside cells to derive both final volumes and assess redistribution.",
+          "I explain what additional information is needed for the sodium balance and how I would use it."
+        ]
+      }
+    ]
+  }
+]

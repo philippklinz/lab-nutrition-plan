@@ -1,0 +1,386 @@
+[
+  {
+    "id": "water",
+    "short": "Water and salt",
+    "title": "What does a glass of water replace after a walk in the heat?",
+    "lead": "After a walk in the heat you reach for a glass of water. A drop of sweat dries on your skin, leaving a faint ring of salt. You have lost both water and salt in your sweat.",
+    "body": "Water is a chemical compound made of hydrogen and oxygen. When another substance spreads evenly through liquid water as tiny particles, the mixture is called a solution. Sweat is a solution released by glands in the skin. It contains electrically charged particles of sodium and chloride. Charged particles like these in our body fluids are called electrolytes.",
+    "steps": [
+      [
+        "What stays on the skin",
+        "Sweat glands draw water and salts from the fluid inside the body. Liquid water on the skin can escape into the air as invisible water vapour. This is called evaporation. Some of the energy it takes comes from the skin, cooling it down. The salt stays on the skin or reaches your T-shirt in drops of sweat."
+      ],
+      [
+        "Where the water in the glass goes",
+        "Once you swallow, water travels down the oesophagus into the stomach and on to the small intestine. It crosses the gut wall into the blood. Dissolved salts can also cross this boundary. The kidneys help control how much water and how much of each salt the body passes out in urine."
+      ],
+      [
+        "How to keep track of changes",
+        "To work out the balance over a period of time, subtract the amount lost from the amount gained. The result tells you how much the amount in the body has changed. Keep separate accounts for water, sodium and chloride. Even two drops of sweat of the same size can contain different amounts of sodium."
+      ]
+    ],
+    "example": [
+      "A litre of sweat",
+      "In our model the body loses a litre of sweat on the walk, and with it water, sodium and chloride. A litre (L) is a unit of volume, the space the liquid takes up. The gut later absorbs exactly as much water as was lost, with no salts in this model. With no other gains or losses, water balance is now zero. Both sodium and chloride balances are still negative."
+    ],
+    "check": [
+      "In the same model, water moves from the blood into a muscle. How does this affect the water balance of the whole body?",
+      "It stays at zero. The muscle has gained exactly the amount the blood has lost. The water is still in the body."
+    ],
+    "related": [
+      [
+        "Geography · Water balance of a lake",
+        "Evaporation lowers the water level and leaves dissolved salts behind. An outlet can carry both away. The water level alone tells you little about how much salt the lake contains."
+      ]
+    ],
+    "sources": [
+      [
+        "Baker · How sweat forms and which salts it contains",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773238/"
+      ],
+      [
+        "NIDDK · The journey through the digestive tract and absorption into the blood",
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+      ],
+      [
+        "OpenStax · How electrolytes enter and leave the body",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance"
+      ]
+    ]
+  },
+  {
+    "id": "polarity",
+    "short": "The water molecule",
+    "title": "How can a neutral particle of water have a positive side and a negative side?",
+    "lead": "Picture a single particle of water from the glass. It contains three tiny building blocks called atoms. A group of atoms chemically bonded together like this is called a molecule.",
+    "body": "H stands for hydrogen and O for oxygen. The small 2 in H₂O counts the two hydrogen atoms. The O has no number because each water molecule contains just one oxygen atom.",
+    "steps": [
+      [
+        "What holds the atoms together",
+        "An atom has a positively charged centre called the nucleus. Around it are negatively charged particles called electrons. Opposite electric charges attract each other. In water the oxygen atom shares a pair of electrons with each hydrogen atom. The nuclei of both atoms attract the pair they share. This connection is called a covalent bond."
+      ],
+      [
+        "Where the electrons are more likely to be",
+        "Oxygen attracts the shared electrons more strongly than hydrogen does. This gives the oxygen a partial negative charge and each hydrogen a partial positive charge. The two bonds meet at the oxygen at an angle of about 104.5 degrees. The midpoint between the positive charges therefore lies some distance from the oxygen. A molecule with two electrically distinct sides like this is polar."
+      ],
+      [
+        "What connects two neighbours",
+        "The two partial positive charges together balance the negative one. The molecule is electrically neutral. Even so, a slightly positive hydrogen on one molecule can attract the slightly negative oxygen of a neighbour. This contact is called a hydrogen bond. In liquid water these bonds continually break and new ones form. The bonds within each molecule are much stronger."
+      ]
+    ],
+    "example": [
+      "A molecule escapes from a drop of sweat",
+      "A water molecule needs energy to overcome the attraction of its neighbours and escape into the air. Its own two covalent bonds stay intact during evaporation. Each molecule of water vapour still contains two H atoms and one O atom."
+    ],
+    "check": [
+      "Imagine the two H atoms at opposite ends of a straight line with O in the middle. If the electrons were still shared in the same way within each bond, would the molecule still have a positive side?",
+      "No. The two equal partial positive charges would be arranged symmetrically around O. Their midpoint would be at the oxygen. The two bonds would still be polar, but the molecule as a whole would no longer have a positive side."
+    ],
+    "related": [
+      [
+        "Geometry · Midpoint of a line segment",
+        "Imagine a line joining the hydrogen atoms. Its midpoint is the centre of their two equal partial positive charges. In a bent molecule this point is offset from the oxygen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Atomic structure and electric charge",
+        "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism"
+      ],
+      [
+        "OpenStax · Molecular shape and polarity",
+        "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity"
+      ],
+      [
+        "OpenStax · Hydrogen bonds and evaporation",
+        "https://openstax.org/books/biology-2e/pages/2-2-water"
+      ]
+    ]
+  },
+  {
+    "id": "ions",
+    "short": "Ions in water",
+    "title": "Why does salt water conduct electricity if it is neutral overall?",
+    "lead": "An electric current flows when charge moves in a particular direction. In salt water, positively and negatively charged particles can travel in opposite directions. Both contribute to the current.",
+    "body": "An atom or group of atoms with a net electric charge is called an ion. The positive and negative charges of a water molecule balance one another. Despite its partial charges, a water molecule is therefore not an ion.",
+    "steps": [
+      [
+        "The difference one electron makes",
+        "An electron carries one negative unit of charge. The size of this charge is called the elementary charge. A neutral sodium atom (Na) has eleven positive units of charge in its nucleus and eleven electrons. If it loses one electron, eleven positive charges and ten negative charges remain. The raised plus sign in Na⁺ shows the difference of +1. A chlorine atom (Cl) with an extra electron is a chloride ion, Cl⁻. Positive ions are cations and negative ions are anions."
+      ],
+      [
+        "How water surrounds the ions",
+        "Table salt is sodium chloride (NaCl). In a grain of salt, attraction between Na⁺ and Cl⁻ holds them in a regular arrangement called a crystal lattice. The ions are already there. Water molecules at the surface tend to turn their oxygen side towards sodium ions and their hydrogen side towards chloride ions. Surrounding water molecules also stabilise ions that come loose. The formation of this layer of water is called hydration."
+      ],
+      [
+        "How charge can move",
+        "The separated ions can now move through the liquid. Under an applied voltage, cations tend to move towards the negative terminal and anions towards the positive one. In chemistry a substance like NaCl that supplies mobile ions in water is called an electrolyte. When discussing body fluids we also call the ions themselves electrolytes."
+      ]
+    ],
+    "example": [
+      "Eight mobile ions",
+      "The formula NaCl gives the ratio of ions in the crystal. There is one Cl⁻ for each Na⁺. This unit for counting is called a formula unit. If all the ions from four formula units separate, you have four Na⁺ and four Cl⁻. Their eight charges add up to 4 − 4 = 0."
+    ],
+    "check": [
+      "A model of a neutral drop of water shows seven Na⁺ and five Cl⁻ as its only ions. Does that add up?",
+      "No. That leaves 7 − 5 = 2 positive units of charge. Two more Cl⁻, for instance, would balance the seven Na⁺."
+    ],
+    "related": [
+      [
+        "Physics · Conventional current",
+        "By convention, the direction of current is the direction in which positive charge moves. A negative charge moving left contributes to a current to the right just as a positive charge moving right does."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Electrons, ions and formula units",
+        "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"
+      ],
+      [
+        "OpenStax · Dissolved electrolytes and electrical conductivity",
+        "https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes"
+      ],
+      [
+        "OpenStax · Water molecules around sodium and chloride ions",
+        "https://openstax.org/books/biology-2e/pages/2-2-water"
+      ]
+    ]
+  },
+  {
+    "id": "amount",
+    "short": "Moles and milligrams",
+    "title": "How much sodium is there in 585 milligrams of table salt?",
+    "lead": "Table salt contains equal numbers of sodium and chloride ions. Yet less than half its mass comes from sodium. A sodium ion is lighter than a chloride ion.",
+    "body": "A balance measures mass. We also need to know how many particles make up that mass. Even one grain of salt contains so many ions that it makes sense to count them in large groups.",
+    "steps": [
+      [
+        "From a dozen to a mole",
+        "A dozen means twelve of something. A mole (mol) means about 6 × 10²³, a six followed by 23 zeros. Always say what you are counting. One mole of NaCl formula units contains one mole of Na⁺ and one mole of Cl⁻. The quantity measured in moles is called amount of substance."
+      ],
+      [
+        "The mass of a mole",
+        "Mass per mole is called molar mass. We use rounded values in grams per mole (g/mol). The average atomic masses give us 23 g/mol for sodium and 35.5 g/mol for chlorine. We can neglect the tiny mass of the transferred electron here. Adding the two contributions gives 58.5 g/mol for sodium chloride."
+      ],
+      [
+        "Scaling down both units",
+        "A millimole (mmol) is one thousandth of a mole. A milligram (mg) is one thousandth of a gram (g). If a mole of salt weighs 58.5 g, a thousandth of it weighs 58.5 mg. The number for molar mass therefore stays the same when you switch from g/mol to mg/mmol."
+      ]
+    ],
+    "example": [
+      "Dividing up the mass",
+      "How many lots of 58.5 mg are there in 585 mg? We get 585 mg ÷ (58.5 mg/mmol) = 10 mmol of NaCl. This contains 10 mmol of Na⁺ with a mass of 10 mmol × 23 mg/mmol = 230 mg. The chloride ions contribute 10 mmol × 35.5 mg/mmol = 355 mg. As a check, 230 mg + 355 mg gives the original 585 mg."
+    ],
+    "check": [
+      "A second sample contains 46 mg of sodium, all of it from NaCl. What mass of NaCl is that? Use 23 mg/mmol for sodium and 58.5 mg/mmol for NaCl.",
+      "46 mg ÷ (23 mg/mmol) = 2 mmol of sodium. This corresponds to 2 mmol of NaCl. The mass of salt is therefore 2 mmol × 58.5 mg/mmol = 117 mg."
+    ],
+    "related": [
+      [
+        "Mathematics · Cancelling units",
+        "In the calculation mmol × mg/mmol, the two mmol units cancel. If you are left with mg, the answer has the right unit for a mass."
+      ]
+    ],
+    "sources": [
+      [
+        "International Bureau of Weights and Measures · The exact definition of the mole",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ],
+      [
+        "CIAAW · Standard atomic weights of sodium and chlorine",
+        "https://ciaaw.org/abridged-atomic-weights.htm"
+      ],
+      [
+        "OpenStax · From a chemical formula to the mass of one mole",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ]
+    ]
+  },
+  {
+    "id": "concentration",
+    "short": "Amount per litre",
+    "title": "How can the sodium concentration fall without any loss of sodium?",
+    "lead": "The 10 mmol of sodium from the salt sample could be spread through half a litre of fluid or a whole litre. If you take equal samples of the two solutions, the second sample contains only half as much sodium as the first.",
+    "body": "The amount of substance tells you how many sodium ions there are in total. The amount per unit volume tells you how closely packed they are. We call this the molar concentration, or simply the concentration here.",
+    "steps": [
+      [
+        "Which volume to divide by",
+        "Let n stand for the amount of sodium ions and V for the volume of the entire solution. To find the concentration c, divide the amount by the volume. In symbols, c = n/V. With n in millimoles and V in litres you get millimoles per litre (mmol/L). If the volume is in millilitres (mL), divide the number by 1 000 first because 1 000 mL make 1 L."
+      ],
+      [
+        "Scaling up from half a litre",
+        "A well-mixed solution contains 10 mmol of sodium in 0.5 L. This gives 10 mmol ÷ 0.5 L = 20 mmol/L. Picture two such portions side by side. Together they would make 1 L containing 20 mmol. The original portion still contains 10 mmol."
+      ],
+      [
+        "From concentration back to amount",
+        "Multiplying both sides of c = n/V by V gives n = c × V. We can check this for the original portion with 20 mmol/L × 0.5 L = 10 mmol. To find the total sodium lost on the walk, you need both the average sodium concentration in sweat and the volume of sweat."
+      ]
+    ],
+    "example": [
+      "Water enters the mixture",
+      "In the model, 0.5 L of pure water joins the 0.5 L of solution. We assume the volumes add up. The 10 mmol of sodium are now spread through 1 L. The concentration falls from 20 to 10 mmol/L. Lowering the concentration by adding water is called dilution."
+    ],
+    "check": [
+      "The diluted solution contains 10 mmol in 1 L. You remove half of the well-mixed solution. How much sodium remains and what is its concentration?",
+      "You take away half the sodium with half the liquid. That leaves 5 mmol in 0.5 L. The concentration stays at 5 mmol ÷ 0.5 L = 10 mmol/L."
+    ],
+    "related": [
+      [
+        "Geography · Population density",
+        "Dividing the population by the area gives the number of people per square kilometre. Two regions of different sizes can have the same population density and very different numbers of inhabitants."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Molar concentration and dilution",
+        "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+      ],
+      [
+        "Baker · The sodium concentration and volume of sweat",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773238/"
+      ]
+    ]
+  },
+  {
+    "id": "particles",
+    "short": "Dissolved particles",
+    "title": "Why do 10 mmol of table salt yield more dissolved particles than 10 mmol of sugar?",
+    "lead": "For the sodium concentration we counted just the sodium ions. The way water moves also depends on chloride ions and even uncharged molecules. What matters here is how many separate particles are present after a substance dissolves.",
+    "body": "Compare three solutions, each with a final volume of 1 L. Each contains 10 mmol of a different substance. We start with an ideal model in which the ions in the salts separate completely and all dissolved particles behave independently.",
+    "steps": [
+      [
+        "One molecule or two ions",
+        "Glucose is a type of sugar. Its molecules stay intact when it dissolves. So 10 mmol of glucose give 10 mmol of dissolved molecules. Table salt separates into its ions as it dissolves. This separation is called dissociation. From 10 mmol of NaCl we get 10 mmol of Na⁺ and 10 mmol of Cl⁻, making 20 mmol of dissolved particles."
+      ],
+      [
+        "Three ions and a double charge on calcium",
+        "A calcium ion (Ca²⁺) carries two positive charges. It takes two Cl⁻ to balance them. This is why the formula for calcium chloride, CaCl₂, has a small 2 after Cl. From 10 mmol of CaCl₂ we get 10 mmol of Ca²⁺ and 20 mmol of Cl⁻. That makes 30 mmol of particles. Despite its double charge, a Ca²⁺ ion counts only once."
+      ],
+      [
+        "What an osmole counts",
+        "In the ideal model one mole of independently acting dissolved particles corresponds to one osmole (Osm), and one millimole to one milliosmole (mOsm). We leave the water molecules themselves out of this count. In real solutions oppositely charged ions still attract one another. Their combined effect on water can therefore be smaller than the particle count suggests."
+      ]
+    ],
+    "example": [
+      "Per litre of solution or per kilogram of water",
+      "The number of milliosmoles per litre of solution is the osmolarity. For glucose, NaCl and CaCl₂ we get 10, 20 and 30 mOsm/L respectively. Dividing the milliosmoles by the mass of water in kilograms (kg) gives the osmolality in mOsm/kg. The mass of water in a litre of solution depends on its composition."
+    ],
+    "check": [
+      "An ideal solution contains 5 mmol of CaCl₂ and 5 mmol of glucose in a total of 0.5 L. What is its osmolarity?",
+      "The calcium chloride contributes 3 × 5 = 15 mOsm and the glucose another 5 mOsm. Together they give 20 mOsm ÷ 0.5 L = 40 mOsm/L."
+    ],
+    "related": [
+      [
+        "Physical chemistry · Freezing point depression",
+        "Dissolved salts and sugars lower the freezing point of water. In dilute solutions the size of the drop depends on the number of particles per kilogram of water. This gives us a way to measure osmolality."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Why calcium chloride has two chloride ions per calcium ion",
+        "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"
+      ],
+      [
+        "OpenStax · Freezing point and interactions between dissolved ions",
+        "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties"
+      ],
+      [
+        "US National Library of Medicine · Osmolarity and osmolality",
+        "https://www.ncbi.nlm.nih.gov/mesh?term=Osmolar+Concentration"
+      ]
+    ]
+  },
+  {
+    "id": "diffusion",
+    "short": "Diffusion",
+    "title": "How can random movements produce transport in one direction?",
+    "lead": "A glass of still water starts with more glucose dissolved on the left than on the right. Over time the glucose spreads out even without stirring. This spreading by random particle movement is called diffusion.",
+    "body": "Follow a single glucose molecule. Water molecules around it are constantly moving and striking it from all sides. This thermal motion keeps changing the direction of the glucose molecule. It can even end up in a region that already has plenty of glucose.",
+    "steps": [
+      [
+        "How a random walk works",
+        "In a simple model, draw a step to the left or right after each short interval of time. Toss a coin to decide the direction. Each step can undo the previous one. On a random walk like this, a single particle can stay close to its starting point for a long time."
+      ],
+      [
+        "Why the starting numbers matter",
+        "The concentration gradient describes how steeply the concentration rises and in which direction. In a dilute solution of uncharged particles, consider two equal volumes just to the left and right of an imaginary boundary. Each particle has the same chance of crossing. On average, more cross from the side with the higher concentration. Subtract the crossings in the opposite direction to find the net movement."
+      ],
+      [
+        "What a barrier can change",
+        "A thin separating layer is called a membrane. A membrane surrounds every cell, a tiny living unit of the body. If a substance can cross the membrane, the membrane is permeable to it. If the way is blocked, a difference in concentration can persist even though the particles keep moving."
+      ]
+    ],
+    "example": [
+      "Twelve on the left and four on the right",
+      "Two chambers of equal size hold twelve particles on the left and four on the right. Each particle has a one in four chance of switching sides at each step. On average, 12 ÷ 4 = 3 particles move right and 4 ÷ 4 = 1 particle moves left. That gives a net movement of two to the right. We now expect ten on the left and six on the right. Any one run can turn out differently."
+    ],
+    "check": [
+      "Two equal chambers start with eight particles each. In one case each has a one in four chance of crossing. In the other a membrane blocks the way. How can you tell the cases apart if the average net movement is zero in both?",
+      "In the first case two particles cross each way on average. A balance with continuing exchange is called dynamic equilibrium. In the second case no particle can cross. The total number of crossings reveals the difference."
+    ],
+    "related": [
+      [
+        "Probability · Expected value",
+        "With ten particles and a one in four chance of crossing, the expected number of crossings is 2.5. This average over many repetitions makes sense even though only whole particles can cross in any one step."
+      ]
+    ],
+    "sources": [
+      [
+        "MIT · How random walks explain the spread of particles",
+        "https://web.mit.edu/1.061/www/diffuse/theory.htm"
+      ],
+      [
+        "OpenStax · Diffusion and the permeability of the cell membrane",
+        "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      ]
+    ]
+  },
+  {
+    "id": "osmosis",
+    "short": "Osmosis",
+    "title": "Which way does water flow when only water can cross the membrane?",
+    "lead": "Two chambers contain sugar solutions of different concentrations. The membrane between them holds back all the sugar molecules. At equal pressure and temperature, the net movement of water is towards the more concentrated solution. This movement of water is called osmosis.",
+    "body": "Water molecules cross in both directions. In many cell membranes, proteins called aquaporins form narrow water channels. They speed up the exchange. Conditions on the two sides determine the direction of net flow.",
+    "steps": [
+      [
+        "Why the water redistributes",
+        "Where there is more sugar for the same amount of water, adding water opens up more ways to arrange the particles. In an ideal solution this favours a net flow towards the more concentrated side. As water enters, it dilutes that side. The sugar on the other side is left in less water."
+      ],
+      [
+        "How to work out the direction",
+        "A quantity called Gibbs energy takes account of energy content and the possible arrangements of the particles. At fixed temperature and pressure it falls when a process occurs spontaneously. Imagine adding a tiny amount of water while keeping the amount of sugar fixed. Divide the change in Gibbs energy by the amount of water added in moles. The value this ratio approaches for ever smaller additions is the chemical potential of water."
+      ],
+      [
+        "When net flow stops",
+        "Dissolved sugar lowers the chemical potential of water. When water moves from higher to lower potential, its contribution to Gibbs energy is smaller at its destination than at its starting point. The total falls. Net flow stops when the potentials are equal. Higher pressure, meaning more force per unit area, raises the potential. Enough opposing pressure on the more concentrated side can therefore stop the inflow."
+      ]
+    ],
+    "example": [
+      "Two litres at equal pressure throughout",
+      "Each chamber starts with 1 L of solution, with 6 mOsm on the left and 4 mOsm on the right. The membrane moves freely. Pressure and temperature stay equal on both sides. Water moves to the left overall until the two osmolarities are equal in this ideal model. In total we have 10 mOsm in 2 L, giving 5 mOsm/L. This requires 6 mOsm ÷ (5 mOsm/L) = 1.2 L on the left and 4 mOsm ÷ (5 mOsm/L) = 0.8 L on the right. A net 0.2 L has crossed."
+    ],
+    "check": [
+      "The left side still holds 6 mOsm and the right side 4 mOsm. Both start with 1 L again. How could there be zero net flow at these volumes?",
+      "The pressure on the left would have to be higher by just enough to offset the greater drop in chemical potential due to the sugar. Water molecules would then cross at the same average rate in both directions."
+    ],
+    "related": [
+      [
+        "Physics · Osmotic pressure",
+        "The opposing pressure needed when the other side contains pure water is called osmotic pressure. At fixed temperature it is proportional to osmolarity in ideal dilute solutions. Between two solutions the difference matters. The difference in osmolarity starts at 6 − 4 = 2 mOsm/L and falls to 5 − 5 = 0 mOsm/L with a freely moving membrane."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Water channels and osmosis",
+        "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      ],
+      [
+        "IUPAC · Definition of chemical potential",
+        "https://goldbook.iupac.org/terms/view/C01032/html"
+      ],
+      [
+        "California State University, East Bay · Chemical potential and osmotic pressure",
+        "https://chemistry.csueastbay.edu/~pfleming/chem/351/chap08/ospres.htm"
+      ]
+    ]
+  }
+]

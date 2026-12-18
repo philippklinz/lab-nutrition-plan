@@ -1,0 +1,170 @@
+{
+  "title": "Water and electrolytes – Lab 10 – Nutrition",
+  "label": "Lab 10 / Water and electrolytes",
+  "back": "Back to overview",
+  "headline": "Where does the",
+  "accent": "water go?",
+  "intro": "After a walk in the heat you drink a glass of water. How does it get into your cells? Why does thirst begin to fade while you drink? And what happens to the salt you lost in sweat?",
+  "descriptionArt": "A glass of water and a magnified view of water molecules around a sodium ion and a chloride ion.",
+  "path": "40 chapters · 3 final tests",
+  "jump": "Explore the kidney",
+  "interpret": "Explain the result",
+  "parts": [
+    "Water and dissolved particles",
+    "Fluid spaces and transport",
+    "How kidneys work",
+    "Thirst, salt and sweat",
+    "Balances and studies"
+  ],
+  "testTitle": "How well do you understand water and salt balance?",
+  "connections": {
+    "water": [
+      [
+        "Lab 08 · Sodium and potassium",
+        "08_minerals.html#electrolytes"
+      ]
+    ],
+    "polarity": [
+      [
+        "Lab 04 · Atoms and bonds",
+        "04_carbohydrates.html#atoms"
+      ]
+    ],
+    "ions": [
+      [
+        "Lab 08 · Salts and charges",
+        "08_minerals.html#salts"
+      ]
+    ],
+    "amount": [
+      [
+        "Lab 08 · Amount of substance and mass",
+        "08_minerals.html#mole"
+      ]
+    ],
+    "concentration": [
+      [
+        "Lab 08 · Particles per litre",
+        "08_minerals.html#concentration"
+      ]
+    ],
+    "diffusion": [
+      [
+        "Lab 01 · Diffusion in the gut",
+        "01_digestion.html#diffusion"
+      ]
+    ],
+    "osmosis": [
+      [
+        "Lab 01 · Water uptake in the gut",
+        "01_digestion.html#water"
+      ]
+    ],
+    "tracer": [
+      [
+        "Lab 02 · Tracing substances",
+        "02_metabolism.html#tracer"
+      ]
+    ],
+    "capillary": [
+      [
+        "Lab 01 · Lymph",
+        "01_digestion.html#lymph"
+      ]
+    ],
+    "membrane": [
+      [
+        "Lab 02 · How ATP powers work",
+        "02_metabolism.html#atp"
+      ]
+    ],
+    "potential": [
+      [
+        "Lab 04 · Electrochemical gradients",
+        "04_carbohydrates.html#gradient"
+      ]
+    ],
+    "intestine": [
+      [
+        "Lab 01 · Sodium transport",
+        "01_digestion.html#sodium"
+      ],
+      [
+        "Lab 04 · Sugar absorption",
+        "04_carbohydrates.html#absorption"
+      ]
+    ],
+    "balance": [
+      [
+        "Lab 08 · Intake and excretion",
+        "08_minerals.html#balance"
+      ]
+    ],
+    "collecting": [
+      [
+        "Lab 02 · Signals and receptors",
+        "02_metabolism.html#signals"
+      ]
+    ],
+    "aldosterone": [
+      [
+        "Lab 08 · The sodium–potassium pump",
+        "08_minerals.html#electrolytes"
+      ]
+    ],
+    "cooling": [
+      [
+        "Lab 03 · Heat loss through evaporation",
+        "03_energy.html#evaporation"
+      ],
+      [
+        "Lab 03 · Energy and power",
+        "03_energy.html#power"
+      ]
+    ],
+    "day": [
+      [
+        "Lab 03 · System boundaries",
+        "03_energy.html#boundary"
+      ]
+    ],
+    "turnover": [
+      [
+        "Lab 07 · Turnover",
+        "07_vitamins.html#turnover"
+      ]
+    ],
+    "samples": [
+      [
+        "Lab 09 · Interpreting a concentration",
+        "09_fibre.html#sample"
+      ]
+    ],
+    "scale": [
+      [
+        "Lab 03 · Measurement uncertainty",
+        "03_energy.html#uncertainty"
+      ]
+    ],
+    "label": [
+      [
+        "Lab 08 · Sodium and salt",
+        "08_minerals.html#label"
+      ]
+    ],
+    "reference": [
+      [
+        "Lab 07 · Reference values",
+        "07_vitamins.html#reference"
+      ]
+    ],
+    "trial": [
+      [
+        "Lab 07 · Interpreting trial results",
+        "07_vitamins.html#evidence"
+      ]
+    ]
+  },
+  "waterLabel": "Water",
+  "saltLabel": "Dissolved ions"
+}

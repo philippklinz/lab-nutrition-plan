@@ -1,0 +1,370 @@
+[
+  {
+    "id": "nephron",
+    "short": "Das Nephron",
+    "title": "Wie findet Wasser aus dem Glas seinen Weg in den Urin?",
+    "lead": "Ein Wassermolekül aus dem Glas hat die Darmwand passiert. Mit dem Blut erreicht es eine der beiden Nieren. Sie regeln, wie viel Wasser und Salz der Körper mit dem Urin ausscheidet.",
+    "body": "In der Niere kann das Molekül aus dem Blut austreten und schon kurz darauf wieder ins Blut zurückkehren. Verfolge dazu zwei Wege, die dicht nebeneinander liegen.",
+    "steps": [
+      [
+        "Wo sich die Wege trennen",
+        "In der äußeren Schicht der Niere, der Nierenrinde, bilden feine Blutgefäße ein Knäuel. Dieses Knäuel aus Kapillaren heißt Glomerulus. Eine Hülle, die Bowman-Kapsel, umgibt es. Wasser und kleine gelöste Teilchen gelangen durch einen Filter aus den Kapillaren in den Kapselraum. Die dort aufgefangene Flüssigkeit heißt Filtrat oder Primärharn."
+      ],
+      [
+        "Wo das Blut weiterfließt",
+        "Eine kleine Arterie führt Blut zum Glomerulus. Eine zweite leitet das verbleibende Blut weiter in ein neues Netz von Kapillaren. Diese umgeben ein feines Nierenkanälchen, den Tubulus. Treten Wasser und gelöste Stoffe aus dem Kanälchen ins Gewebe über, können diese Kapillaren sie wieder aufnehmen. Das heißt Rückresorption. Das Blut verlässt die Niere über die Nierenvene."
+      ],
+      [
+        "Wo das Filtrat weiterfließt",
+        "Der Kapselraum öffnet sich in den Tubulus. Glomerulus, Kapsel und Tubulus bilden zusammen eine Funktionseinheit, das Nephron. Jede Niere enthält etwa eine Million davon. Auf den ersten, proximalen Tubulus folgt die Henle-Schleife. Sie führt ins Innere der Niere, das Nierenmark, und zurück zur Rinde. Es folgt der letzte, distale Abschnitt des Tubulus. Danach fließt die Flüssigkeit mehrerer Nephrone in einem Sammelrohr zusammen. Der fertige Urin gelangt über das Nierenbecken und den Harnleiter zur Blase."
+      ]
+    ],
+    "example": [
+      "Zwei Moleküle aus einem Glas",
+      "Beide gelangen in den Kapselraum. Das erste tritt schon im proximalen Tubulus durch die Wand und gelangt über das Gewebe in eine Kapillare. Das zweite bleibt bis zum Ende im Flüssigkeitsstrom und erreicht die Blase. Nur das zweite verlässt bei diesem Durchgang den Körper mit dem Urin."
+    ],
+    "check": [
+      "Ein rotes Blutkörperchen bleibt beim Durchfluss durch den Glomerulus im Blut. Kann es danach an der Außenseite des Tubulus vorbeikommen?",
+      "Ja. Das abführende Blutgefäß leitet es in das zweite Kapillarnetz. Dafür muss es den Filter nie passieren."
+    ],
+    "related": [
+      [
+        "Graphentheorie · Gerichtete Netze",
+        "Ein Pfeil gibt an, in welcher Richtung eine Verbindung durchlaufen werden kann. Mit zwei Farben für die Strömungswege lässt sich unterscheiden, wo Flüssigkeiten zusammenfließen und wo einzelne Teilchen eine Wand überqueren müssen."
+      ]
+    ],
+    "sources": [
+      [
+        "NIDDK · Wie die Nieren Blut filtern und Urin bilden",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
+      ],
+      [
+        "OpenStax · Wege durch Nephron und Kapillarnetz",
+        "https://openstax.org/books/biology-ap-courses/pages/32-2-the-kidneys-and-osmoregulatory-organs"
+      ]
+    ]
+  },
+  {
+    "id": "filtration",
+    "short": "Filtrationsrate",
+    "title": "Wie können die Nieren an einem Tag 180 Liter Filtrat bilden?",
+    "lead": "Vom Körperwasser im Modell mit 42 Litern entfallen nur etwa 3 Liter auf das Blutplasma. Trotzdem können in 24 Stunden rund 180 Liter Primärharn entstehen.",
+    "body": "Die 3 Liter beschreiben die Wassermenge im Plasma zu einem Zeitpunkt. Bei den 180 Litern zählst du jeden Durchtritt durch den Filter. Zurückgewonnenes Wasser kann mit dem Blut immer wieder zu den Nieren gelangen.",
+    "steps": [
+      [
+        "Was den Filter passiert",
+        "Die Innenschicht der Kapillare hat kleine Öffnungen. Dahinter liegen eine dünne Stützschicht und die ineinandergreifenden Fortsätze spezialisierter Zellen, der sogenannten Podozyten. Feine Spalten zwischen den Fortsätzen sind von dünnen Membranen überspannt. Diese Schichten zusammen lassen Wasser, Natriumionen und Glukose leicht passieren. Blutzellen und fast alle großen Plasmaproteine bleiben zurück."
+      ],
+      [
+        "Was das Wasser antreibt",
+        "Der Flüssigkeitsdruck in der Kapillare drückt Wasser nach außen. Der Druck im Kapselraum wirkt dagegen. Auch die zurückgehaltenen Proteine wirken der Filtration entgegen, weil sie auf der Blutseite einen höheren kolloidosmotischen Druck erzeugen. Die Summe dieser Wirkungen ergibt den Nettofiltrationsdruck. Je höher er ist, desto mehr Wasser passiert bei gleicher Filterfläche und Durchlässigkeit pro Minute die Wand."
+      ],
+      [
+        "Welcher Anteil des Plasmas filtriert wird",
+        "Das Volumen an Primärharn, das beide Nieren zusammen pro Minute bilden, heißt glomeruläre Filtrationsrate, kurz GFR. Im Rechenbeispiel fließen pro Minute 625 mL Plasma durch die Nieren und es entstehen 125 mL Filtrat. Die Filtrationsfraktion beträgt 125 ÷ 625 = 0,20 oder 20 %. Im Nenner steht nur der Plasmastrom. Das Volumen der Blutzellen zählt hier nicht mit."
+      ]
+    ],
+    "example": [
+      "Von einer Minute zu einem Tag",
+      "Ein Tag hat 24 × 60 = 1 440 Minuten. Bleibt die GFR im Modell gleich, ergeben 125 mL/min × 1 440 min = 180 000 mL, also 180 L Filtrat. Fast das gesamte Wasser kehrt auf dem Weg durch Tubuli und Sammelrohre ins Blut zurück."
+    ],
+    "check": [
+      "Im Modell steigt der Druck im Kapselraum. Alles andere bleibt gleich. Was geschieht mit der GFR?",
+      "Sie sinkt. Der stärkere Gegendruck lässt weniger Druck für die Filtration übrig."
+    ],
+    "related": [
+      [
+        "Hydraulik · Volumenstrom",
+        "Ein Volumenstrom gibt an, wie viel Flüssigkeit je Zeiteinheit eine Fläche passiert. Bei wechselndem Strom liefert die Fläche unter der Kurve im Zeitdiagramm das gesamte Volumen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Filterdruck, Plasmastrom und tägliches Filtratvolumen",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+      ],
+      [
+        "OpenStax · Aufbau der Filtrationsbarriere",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
+      ]
+    ]
+  },
+  {
+    "id": "load",
+    "short": "Filtrierte Menge",
+    "title": "Wie viel Natrium gelangt pro Minute in den Primärharn?",
+    "lead": "Die Filtrationsrate sagt dir, wie viele Liter Flüssigkeit in die Tubuli gelangen. Wie viele Natriumionen diese Flüssigkeit mitbringt, hängt zusätzlich von der Konzentration ab.",
+    "body": "Die Stoffmenge, die pro Zeiteinheit durch den Filter tritt, heißt filtrierte Last des Stoffes. Für Natrium geben wir sie in Millimol pro Minute an.",
+    "steps": [
+      [
+        "Wann die Plasmakonzentration genügt",
+        "Kleine Teilchen, die der Filter ebenso leicht durchlässt wie Wasser, heißen frei filtrierbar. Dazu gehören Natriumionen. Wir setzen ihre Konzentration im frischen Filtrat näherungsweise gleich der im Plasma. Dann gelangen bei einer Filtrationsfraktion von 20 % auch 20 % der ankommenden Natriumionen ins Filtrat. Der Rest fließt mit dem Blut weiter."
+      ],
+      [
+        "Vom Liter zum Millimol",
+        "In jedem Liter Filtrat stecken im Modell 140 mmol Natrium. Wenn in einer Minute nur ein Teil eines Liters entsteht, enthält das Filtrat denselben Anteil von 140 mmol. Daraus ergibt sich für frei filtrierbare Stoffe die Näherungsformel „filtrierte Last = GFR × Plasmakonzentration“. Bei L/min × mmol/L kürzt sich der Liter heraus. Übrig bleibt mmol/min."
+      ],
+      [
+        "Wo die Rechnung eine Korrektur braucht",
+        "Manche kleinen Teilchen binden an große Plasmaproteine. Solange sie gebunden sind, bleiben sie mit dem Protein im Blut. Kann der freie Anteil den Filter ungehindert passieren, verwendest du nur seine Konzentration. Die gesamte Plasmakonzentration würde die filtrierte Last überschätzen."
+      ]
+    ],
+    "example": [
+      "Ein Tag mit gleichbleibenden Werten",
+      "125 mL/min entsprechen 0,125 L/min. Damit gelangen 0,125 L/min × 140 mmol/L = 17,5 mmol/min in den Primärharn. In 1 440 Minuten sind das 25 200 mmol. Zur Kontrolle ergeben auch 180 L × 140 mmol/L dieselbe Menge. Ein zurückgewonnenes Ion kann mehrfach gezählt werden. Aus der Summe lässt sich daher kein täglicher Bedarf ableiten."
+    ],
+    "check": [
+      "Von einem anderen Stoff mit 10 mmol/L im Plasma ist die Hälfte an große Proteine gebunden. Wie groß ist seine filtrierte Last bei 0,1 L/min GFR, wenn der freie Anteil ungehindert passiert?",
+      "Frei sind 10 ÷ 2 = 5 mmol/L. Durch den Filter gelangen 0,1 L/min × 5 mmol/L = 0,5 mmol/min."
+    ],
+    "related": [
+      [
+        "Verfahrenstechnik · Stoffstrom",
+        "Durch eine Leitung kann trotz sinkender Konzentration gleich viel Salz pro Minute fließen. Dazu muss der Volumenstrom im umgekehrten Verhältnis steigen."
+      ]
+    ],
+    "sources": [
+      [
+        "Freie Filtration und Rückresorption von Natrium entlang des Nephrons",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3516049/"
+      ],
+      [
+        "Wie die Bindung an Plasmaproteine die Filtration begrenzt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7041931/"
+      ]
+    ]
+  },
+  {
+    "id": "balance",
+    "short": "Ausscheidung",
+    "title": "Wie viel von einem Stoff erscheint im fertigen Urin?",
+    "lead": "Mit dem Primärharn gelangt ein Stoff ins Kanälchen. Auf dem Weg zum fertigen Urin kann die Niere ihn zurückholen oder zusätzlich in die Flüssigkeit abgeben.",
+    "body": "Für die Bilanz betrachten wir einen erfundenen Stoff X, den die Niere weder bildet noch abbaut. Alle Ströme bleiben gleich und in den Kanälchen sammelt sich nichts an.",
+    "steps": [
+      [
+        "Zwei Richtungen durch die Wand",
+        "Der Innenraum des Kanälchens heißt Lumen. Bei der Rückresorption gelangt X aus dem Lumen über das Gewebe zurück ins Blut. Gelangt zusätzliches X aus dem Blut über die Tubuluswand ins Lumen, heißt das Sekretion. Aus Sicht der Flüssigkeit im Lumen zählt die erste Bewegung negativ, die zweite positiv."
+      ],
+      [
+        "Die Bilanz pro Minute",
+        "Vergleichst du alle Mengen für denselben Zeitraum, gilt die Bilanz „Ausscheidung = Filtration − Rückresorption + Sekretion“. Im Modell filtrieren die Nieren pro Minute 100 mg X, holen 94 mg zurück und geben zusätzlich 2 mg ins Lumen ab. Damit erscheinen 100 − 94 + 2 = 8 mg pro Minute im Urin. Netto kehren 92 mg pro Minute zurück."
+      ],
+      [
+        "Vom Urin zurück zum Plasma",
+        "Die Urinkonzentration U gibt an, wie viel X in jedem Milliliter Urin steckt. Hier steht V für den Urinfluss in mL/min. Das Produkt U × V ergibt die Ausscheidungsrate. Welches Plasmavolumen enthält ebenso viel X, wie in einer Minute ausgeschieden wird? Teile dazu die Rate durch die Plasmakonzentration P. Dieses rechnerische Plasmavolumen pro Zeit heißt renale Clearance von X, kurz C. Es gilt C = U × V ÷ P."
+      ]
+    ],
+    "example": [
+      "8 Milligramm und 8 Milliliter",
+      "Mit U = 4 mg/mL und V = 2 mL/min erhältst du wieder 8 mg/min. Bei P = 1 mg/mL entspricht das 8 mg/min ÷ (1 mg/mL) = 8 mL/min Clearance. Die Niere entnimmt dem vorbeiströmenden Plasma so viel X, wie in 8 mL enthalten ist. Tatsächlich entstehen nur 2 mL Urin pro Minute."
+    ],
+    "check": [
+      "Nun verdoppelt sich U auf 8 mg/mL und V halbiert sich auf 1 mL/min. Was ändert sich bei gleichem P an Ausscheidungsrate und Clearance?",
+      "Beide bleiben gleich. Der doppelte Gehalt je Milliliter gleicht die halbierte Urinmenge je Minute genau aus."
+    ],
+    "related": [
+      [
+        "Mathematik · Gleichungen mit zwei Unbekannten",
+        "Kennst du nur die Differenz zwischen Rückresorption und Sekretion, passen viele Wertepaare. Sowohl 94 − 2 als auch 97 − 5 ergeben 92. Für beide Einzelwerte brauchst du eine weitere unabhängige Angabe."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Orte von Rückresorption und Sekretion",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+      ],
+      [
+        "Brady und Kollegen · Berechnung der Clearance aus Urin und Plasma",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844100/"
+      ]
+    ]
+  },
+  {
+    "id": "proximal",
+    "short": "Proximaler Tubulus",
+    "title": "Warum bleibt die Teilchenkonzentration fast gleich, wenn so viel Wasser austritt?",
+    "lead": "Schon im ersten Abschnitt des Tubulus gelangen ungefähr zwei Drittel des filtrierten Wassers zurück ins Blut. Trotzdem ähnelt die Teilchenkonzentration der weiterfließenden Flüssigkeit noch der des Plasmas.",
+    "body": "Würde nur Wasser das Lumen verlassen, müssten sich die gelösten Teilchen auf immer weniger Wasser verteilen. Tatsächlich nimmt die Tubuluswand auch große Mengen gelöster Stoffe auf.",
+    "steps": [
+      [
+        "Dieselbe Pumpe wie im Darm",
+        "Auch bei der Tubuluszelle heißt die Seite zum Lumen apikal. Die Seiten zum Gewebe und zu den Nachbarzellen heißen basolateral. Dort sitzt wie in der Darmwand die Natrium-Kalium-Pumpe. Sie nutzt Energie aus ATP, um Natrium aus der Zelle zu befördern. Die niedrige Natriumkonzentration im Inneren begünstigt den Einstrom aus dem Lumen."
+      ],
+      [
+        "Wie Wasser folgt",
+        "Auf der apikalen Seite bringen manche Transporter mit Natrium auch Glukose in die Zelle. Andere Wege holen zusätzlich Chlorid zurück. Gelöste Stoffe gelangen ins umliegende Gewebe. Schon ein kleiner örtlicher Konzentrationsunterschied genügt hier, um durch Osmose viel Wasser nachzuziehen. Die Wand ist sehr durchlässig. Wasser durchquert die Zellen über Wasserkanäle vom Typ Aquaporin 1 und kann auch zwischen den Zellen hindurchtreten. Benachbarte Kapillaren nehmen die Flüssigkeit auf."
+      ],
+      [
+        "Was beim gleichen Verhältnis gleich bleibt",
+        "Verlassen Wasser und gelöste Teilchen das Lumen in ähnlichen Anteilen, bleibt die Flüssigkeit annähernd isoosmotisch zum Plasma. Das heißt, ihre gesamte osmotische Teilchenkonzentration ist etwa gleich hoch. Die Zusammensetzung kann sich stark ändern. Beispielsweise wird unter üblichen Bedingungen fast die gesamte filtrierte Glukose schon hier zurückgewonnen."
+      ]
+    ],
+    "example": [
+      "Von 180 Litern bleiben 63",
+      "Im vereinfachten Tagesmodell verlassen 65 % des Volumens und 65 % der gelösten Teilchen den proximalen Tubulus durch seine Wand. Von 180 L kehren 0,65 × 180 L = 117 L zurück. Es bleiben 63 L. Anfangs waren es 180 L × 300 mOsm/L = 54 000 mOsm. Davon bleiben 35 %, also 18 900 mOsm. Geteilt durch 63 L ergeben sich wieder 300 mOsm/L."
+    ],
+    "check": [
+      "Was ergäbe sich bei denselben 18 900 mOsm, wenn 90 L weiterflössen?",
+      "18 900 mOsm ÷ 90 L = 210 mOsm/L. Der Tubulus hätte anteilig weniger Wasser als gelöste Teilchen zurückgewonnen. Die Flüssigkeit wäre verdünnt."
+    ],
+    "related": [
+      [
+        "Mathematik · Bruchrechnung",
+        "Ein Bruch behält seinen Wert, wenn du Zähler und Nenner mit derselben positiven Zahl multiplizierst. Hier ist dieser Faktor für Teilchenmenge und Volumen jeweils 0,35."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Anteile der Rückresorption nach Tubulusabschnitt",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+      ],
+      [
+        "Transportwege für Salze, Wasser und Glukose im proximalen Tubulus",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3018279/"
+      ]
+    ]
+  },
+  {
+    "id": "loop",
+    "short": "Henle-Schleife",
+    "title": "Wie verdünnt sich die Flüssigkeit im Kanälchen, während sich im Mark Salz anreichert?",
+    "lead": "Im proximalen Tubulus folgte Wasser dem Salz. In der Henle-Schleife liegen nun zwei Abschnitte nebeneinander, in denen Wasser die Wand ganz unterschiedlich gut passieren kann.",
+    "body": "Die Flüssigkeit fließt in einem Schenkel ins Mark hinab und im anderen zur Rinde hinauf. Diese Anordnung heißt Gegenstrom. Betrachte zunächst das äußere Nierenmark.",
+    "steps": [
+      [
+        "Salz verlässt den aufsteigenden Schenkel",
+        "Im dicken aufsteigenden Abschnitt kann kaum Wasser durch die Wand treten. Ein Transportprotein namens NKCC2 nimmt aus dem Lumen jeweils ein Na⁺, ein K⁺ und zwei Cl⁻ zusammen auf. Den Antrieb liefert das von der Natrium-Kalium-Pumpe aufrechterhaltene Natriumgefälle. Kalium kann ins Lumen zurückkehren. Natrium und Chlorid gelangen ins Gewebe. Dort steigt die Teilchenkonzentration, während die Flüssigkeit im Lumen verdünnt wird."
+      ],
+      [
+        "Wie sich der Unterschied mit der Tiefe verstärkt",
+        "Über weite Strecken des benachbarten absteigenden Schenkels kann Wasser leicht austreten. Es folgt osmotisch dem Salz im Gewebe. Die Flüssigkeit im Schenkel wird dadurch konzentrierter. Nachströmende Flüssigkeit schiebt sie tiefer ins Mark und um die Biegung. So erreicht wieder salzreiche Flüssigkeit den aufsteigenden Schenkel. Der Salztransport stellt auf jeder Höhe erneut einen kleinen Unterschied zwischen beiden Seiten her. Durch das fortlaufende Verschieben und Trennen entsteht entlang der Schleife ein großes Konzentrationsgefälle. Das heißt Gegenstrommultiplikation."
+      ],
+      [
+        "Was die Blutgefäße bewirken",
+        "Die geraden Blutgefäße im Mark heißen Vasa recta. Abwärts nimmt das Blut gelöste Stoffe auf und verliert Wasser. Aufwärts gibt es wieder gelöste Stoffe ab und nimmt Wasser auf. Dieser Gegenstromaustausch führt zurückgewonnenes Wasser ab und begrenzt zugleich den Verlust gelöster Stoffe aus dem Mark."
+      ],
+      [
+        "Ein Kreislauf im inneren Mark",
+        "Auch Harnstoff, ein Abbauprodukt des Eiweißstoffwechsels, trägt zur hohen Teilchenkonzentration bei. Ein Teil gelangt aus dem Ende des Sammelrohrs ins Gewebe, von dort in dünne Schleifenabschnitte und mit der Flüssigkeit wieder zum Sammelrohr. Wie das Gefälle im innersten Mark genau entsteht, ist noch nicht vollständig geklärt."
+      ]
+    ],
+    "example": [
+      "Salzverlust bei gleichem Volumen",
+      "Im Modell fließt insgesamt 1 L mit 300 mOsm/L durch den dicken aufsteigenden Abschnitt. Verlassen netto 100 mOsm an Salzteilchen und kein Wasser das Lumen, bleiben 300 − 100 = 200 mOsm in 1 L, also 200 mOsm/L."
+    ],
+    "check": [
+      "Welche Konzentration ergäbe sich, wenn mit den 100 mOsm auch ein Drittel des Liters austräte?",
+      "Zwei Drittel eines Liters bleiben übrig. 200 mOsm ÷ (2/3 L) = 300 mOsm/L. Bei anteilig gleichem Wasserverlust fiele die Verdünnung aus."
+    ],
+    "related": [
+      [
+        "Wärmelehre · Gegenstromwärmetauscher",
+        "Auch zwischen zwei entgegengesetzt strömenden Flüssigkeiten kann auf der ganzen Strecke Wärme übertragen werden. Das veranschaulicht den Austausch in den Vasa recta. Für die Anreicherung im äußeren Mark kommt der energieabhängige Salztransport hinzu."
+      ]
+    ],
+    "sources": [
+      [
+        "Transport von Natrium, Kalium und Chlorid im dicken aufsteigenden Schenkel",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3018279/"
+      ],
+      [
+        "Gegenstrommultiplikation, Gefäßaustausch und Harnstoffkreisläufe",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2709207/"
+      ]
+    ]
+  },
+  {
+    "id": "collecting",
+    "short": "ADH und Sammelrohr",
+    "title": "Wann kann Wasser das Sammelrohr verlassen?",
+    "lead": "Nach der Henle-Schleife und dem ersten Teil des distalen Tubulus kann die Flüssigkeit deutlich verdünnter sein als das Plasma. Das Sammelrohr führt sie jetzt durch das Nierenmark, wo die Flüssigkeit im Gewebe mit der Tiefe immer konzentrierter wird.",
+    "body": "Dieses Mal kann sich die Wasserdurchlässigkeit der Wand stark ändern. Dazu trägt ein Hormon bei, also ein Botenstoff, der mit dem Blut zu seinen Zielzellen gelangt. Es heißt Vasopressin oder antidiuretisches Hormon, kurz ADH. Antidiuretisch bedeutet, dass es die ausgeschiedene Urinmenge vermindert.",
+    "steps": [
+      [
+        "Wie die Zelle das Signal empfängt",
+        "Ein häufiger Zelltyp in der Sammelrohrwand heißt Hauptzelle. Auf ihrer basolateralen Seite bindet ADH an ein passendes Eiweiß, den V2-Rezeptor. Ein Rezeptor übersetzt die Bindung in ein Signal im Zellinneren. Daraufhin verschmelzen kleine Membranbläschen mit der apikalen Membran. Sie bringen zusätzliche Wasserkanäle vom Typ Aquaporin 2, kurz AQP2, an die Seite zum Lumen."
+      ],
+      [
+        "Der Weg durch beide Membranen",
+        "Ist die Konzentration osmotisch wirksamer Teilchen im Gewebe höher als im Lumen, strömt Wasser durch AQP2 in die Hauptzelle. Über weitere Wasserkanäle, AQP3 und AQP4, gelangt es auf der basolateralen Seite ins Gewebe und von dort ins Blut. Das osmotische Gefälle treibt den Wasserstrom an. Die Kanäle bestimmen mit, wie leicht das Wasser diesem Gefälle folgen kann."
+      ],
+      [
+        "Wenn das Signal nachlässt",
+        "Bei schwacher ADH-Wirkung befinden sich weniger AQP2-Kanäle an der Oberfläche zum Lumen. Mehr Wasser bleibt im Sammelrohr und der Urin kann verdünnt bleiben. Bei starker Wirkung und ausreichend ausgeprägtem Gefälle kann so viel Wasser austreten, dass der Urin konzentrierter wird als das Plasma."
+      ]
+    ],
+    "example": [
+      "Doppelte Konzentration ohne zusätzliches Salz",
+      "Im Modell enthält 1 L Flüssigkeit 200 mOsm. Die Umgebung ist so konzentriert, dass 0,5 L Wasser austreten können. Bleiben alle gelösten Teilchen im Lumen, ergibt sich 200 mOsm ÷ 0,5 L = 400 mOsm/L. Im echten Sammelrohr können auch gelöste Stoffe die Wand passieren, etwa Harnstoff."
+    ],
+    "check": [
+      "Was bewirken zusätzliche AQP2-Kanäle, wenn auf beiden Seiten der Wand derselbe Druck und dieselbe osmotisch wirksame Konzentration herrschen?",
+      "Wasser kann leichter in beide Richtungen passieren. Ohne antreibenden Unterschied entsteht dadurch kein Nettostrom."
+    ],
+    "related": [
+      [
+        "Zellbiologie · Exozytose",
+        "Wenn die Hülle eines Bläschens mit der Zellmembran verschmilzt, werden seine Membranproteine Teil der Zelloberfläche. So kann eine Zelle die Zahl verfügbarer Kanäle rasch verändern."
+      ]
+    ],
+    "sources": [
+      [
+        "V2-Rezeptor und die Wasserkanäle der Hauptzelle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/"
+      ],
+      [
+        "Wie Nierenmark und Sammelrohr zusammen die Urinkonzentration bestimmen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2709207/"
+      ]
+    ]
+  },
+  {
+    "id": "clearance",
+    "short": "Freies Wasser",
+    "title": "Wie können die Nieren dieselbe Teilchenmenge mit viermal so viel Wasser ausscheiden?",
+    "lead": "Vergleiche zwei Urinströme, die pro Minute gleich viele osmotisch wirksame Teilchen abführen. Einer ist konzentrierter als das Plasma, der andere verdünnter.",
+    "body": "Als Vergleich dient ein gedachter Urin mit derselben Osmolalität wie das Plasma. Wie viel davon wäre pro Minute nötig, um genau diese Teilchenmenge auszuscheiden?",
+    "steps": [
+      [
+        "Die osmolare Clearance",
+        "V bezeichnet den Urinfluss in mL/min. Uosm und Posm stehen für die Osmolalität von Urin und Plasma in mOsm pro Kilogramm Wasser. Für die Rechnung setzen wir näherungsweise 1 kg Wasser pro Liter Flüssigkeit an. Den gesuchten Vergleichsstrom nennt man osmolare Clearance, kurz Cosm. Beide Ströme sollen gleich viele Teilchen pro Minute abführen. Daher gilt Uosm × V = Posm × Cosm. Teile beide Seiten durch Posm und du erhältst Cosm = Uosm × V ÷ Posm."
+      ],
+      [
+        "Was das Vorzeichen bedeutet",
+        "Ziehe den Vergleichsstrom vom tatsächlichen Urinfluss ab. Die Differenz heißt freie Wasserclearance, kurz CH₂O. Es gilt CH₂O = V − Cosm = V − Uosm × V ÷ Posm. Ein positiver Wert bedeutet, dass mehr Wasser als im Vergleichsstrom ausgeschieden wird. Bei einem negativen Wert scheidet die Niere dieselbe Teilchenmenge mit weniger Wasser aus. Der Urin fließt in beiden Fällen zur Blase."
+      ],
+      [
+        "Welche Teilchen zählen",
+        "Die Rechnung erfasst alle Beiträge zur Osmolalität, auch den von Harnstoff. Die elektrolytfreie Wasserclearance ist eine andere Größe. Sie bezieht sich auf die Ausscheidung von Natrium und Kalium. Aus der gesamten Osmolalität allein kennst du deren Anteil nicht."
+      ]
+    ],
+    "example": [
+      "Zwei Wege, 0,6 mOsm pro Minute auszuscheiden",
+      "Im Modell beträgt Posm 300 mOsm/kg. Bei Uosm = 600 mOsm/kg und V = 1 mL/min gehen 600 mOsm/kg × 0,001 kg/min = 0,6 mOsm/min ab. Cosm beträgt 1 × 600 ÷ 300 = 2 mL/min und CH₂O damit 1 − 2 = −1 mL/min. Bei 150 mOsm/kg und 4 mL/min ergeben 150 × 0,004 wieder 0,6 mOsm/min. Cosm bleibt bei 2 mL/min, doch CH₂O beträgt nun 4 − 2 = +2 mL/min."
+    ],
+    "check": [
+      "Urin und Plasma haben beide 300 mOsm/kg. Wie groß ist die freie Wasserclearance bei 3 mL/min Urinfluss?",
+      "Das Verhältnis beträgt 1. Damit sind Cosm und V gleich groß und CH₂O = 3 − 3 = 0 mL/min. Trotzdem scheidet die Niere 3 mL Urin pro Minute aus."
+    ],
+    "related": [
+      [
+        "Mathematik · Umgekehrte Proportionalität",
+        "Bei festem Produkt vervierfacht sich ein Faktor, wenn der andere auf ein Viertel sinkt. So können Urinfluss und Osmolalität gemeinsam dieselbe Ausscheidungsrate ergeben."
+      ],
+      [
+        "Statistik · Zeitgewichtetes Mittel",
+        "Bei wechselnden Raten multiplizierst du jede Rate mit ihrer Dauer. Addiere die so berechneten Volumina und teile durch die Gesamtzeit. Eine längere Phase trägt dann entsprechend mehr zum Mittel bei."
+      ]
+    ],
+    "sources": [
+      [
+        "Berechnung der osmolaren und freien Wasserclearance in einer Humanstudie",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11933718/"
+      ],
+      [
+        "Warum Harnstoff bei den beiden Maßen für freies Wasser einen Unterschied macht",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7213928/"
+      ]
+    ]
+  }
+]

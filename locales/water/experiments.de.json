@@ -1,0 +1,244 @@
+{
+  "amount": {
+    "mass": "Natriumchlorid",
+    "salt": "Stoffmenge NaCl",
+    "sodium": "Masse Natrium",
+    "chloride": "Masse Chlorid",
+    "task": "Stelle 1 170 mg ein. Wie viele Millimol jeder Ionensorte erhältst du? Wieso sind die Massen verschieden?",
+    "solution": "1 170 ÷ 58,5 = 20 mmol NaCl. Das ergibt je 20 mmol Na⁺ und Cl⁻. Wegen der unterschiedlichen molaren Massen entfallen 460 mg auf Natrium und 710 mg auf Chlorid."
+  },
+  "concentration": {
+    "added": "Wasserzugabe",
+    "volume": "Gesamtvolumen",
+    "concentration": "Natriumkonzentration",
+    "task": "Beginne ohne Zusatz. Wie viel Wasser musst du im Modell hinzufügen, um die Konzentration auf ein Viertel zu senken?",
+    "solution": "Aus 0,5 L müssen 2 L werden. Nach Zugabe von 1,5 L verteilen sich die gleichen 10 mmol auf das Vierfache des Volumens. Aus 20 werden 5 mmol/L."
+  },
+  "particles": {
+    "amount": "Stoffmenge je Gefäß",
+    "glucose": "Aus Glukose",
+    "sodium": "Aus NaCl",
+    "calcium": "Aus CaCl₂",
+    "task": "Finde eine Menge Calciumchlorid, die ideal genauso viele Teilchen liefert wie 12 mmol Glukose. Vergleiche mit Natriumchlorid.",
+    "solution": "Aus 4 mmol CaCl₂ entstehen 4 mmol Ca²⁺ und 8 mmol Cl⁻. Für dieselben 12 mOsm braucht man 6 mmol NaCl. Die zweifache Ladung macht aus einem Calciumion keine zwei Teilchen."
+  },
+  "diffusion": {
+    "start": "Anfangs links",
+    "forward": "Nach rechts",
+    "back": "Nach links",
+    "net": "Netto nach rechts",
+    "left": "Danach links",
+    "right": "Danach rechts",
+    "task": "Verteile die Teilchen gleich. Woran erkennst du, dass sich bei einem Nettostrom von null noch Teilchen bewegen?",
+    "solution": "Von acht Teilchen je Seite wechseln im Mittel je zwei die Seite. Zwei minus zwei ergibt null. Die Bilanz bleibt gleich, obwohl einzelne Teilchen die Grenze überqueren."
+  },
+  "osmosis": {
+    "left": "Teilchen links",
+    "right": "Teilchen rechts",
+    "first": "Endvolumen links",
+    "second": "Endvolumen rechts",
+    "task": "Verteile die 10 mOsm so, dass links am Ende dreimal so viel Wasser liegt wie rechts. Geht das mit ganzen mOsm? Vergleiche 7 und 8.",
+    "solution": "Für das Verhältnis 3 zu 1 wären 7,5 und 2,5 mOsm nötig. Bei 7 links ergeben sich 1,4 und 0,6 L, bei 8 links 1,6 und 0,4 L. Die exakte Lösung liegt zwischen zwei Einstellungen."
+  },
+  "tonicity": {
+    "permeant": "Harnstoff außen",
+    "trapped": "Wirksam verbleibend",
+    "relative": "Endvolumen der Zelle",
+    "task": "Vergleiche 0 und 60 mOsm/L durchlässige Teilchen. Warum nimmt das Zellvolumen trotz gleicher Gesamtosmolarität zu?",
+    "solution": "Nach dem Ausgleich des durchlässigen Stoffes zählen außen noch 240 statt 300 mOsm/L für den bleibenden Unterschied. Die Zelle braucht 300/240 = 1,25 ihres Anfangsvolumens. Das Modell lässt unbegrenzte Dehnung zu."
+  },
+  "compartments": {
+    "total": "Körperwasser",
+    "inside": "In den Zellen",
+    "outside": "Außerhalb der Zellen",
+    "plasma": "Davon im Plasma",
+    "tissue": "Davon im Gewebe",
+    "task": "Wähle 48 L. Welche zwei Summen ergeben 48 L, ohne Wasser doppelt zu zählen?",
+    "solution": "32 L innen plus 16 L außen ergeben 48 L. Ersetze die 16 L durch rund 3,43 L Plasmawasser und 12,57 L Gewebewasser. Das Modell hält die Anteile des Beispiels fest."
+  },
+  "tracer": {
+    "total": "Marker im gesamten Wasser",
+    "extra": "Marker im Außenraum",
+    "water": "Gesamtes Wasser",
+    "outside": "Außerhalb der Zellen",
+    "inside": "In den Zellen",
+    "task": "Erhöhe die Menge des zweiten Markers um 4 mg bei unveränderter Messkonzentration. Was passiert mit dem berechneten Innenraum?",
+    "solution": "4 mg ÷ 2 mg/L ergeben 2 L mehr für den Außenraum. Der Innenraum fällt rechnerisch von 28 auf 26 L. Die Differenz übernimmt den Fehler des zweiten Messwerts mit umgekehrtem Vorzeichen."
+  },
+  "distribution": {
+    "gain": "Aufgenommenes Wasser",
+    "osm": "Wirksame Osmolarität",
+    "cells": "In den Zellen",
+    "outside": "Außerhalb der Zellen",
+    "task": "Wie verteilen sich 1,5 L zusätzliches Wasser im Gleichgewicht? Begründe den Anteil mit der Zahl der eingeschlossenen Teilchen.",
+    "solution": "Von 12 600 mOsm sind 8 400 innen. Bei gleicher Endkonzentration liegen dort zwei Drittel des Wassers, also 29 L. Die Zellen gewinnen 1 L, der Außenraum 0,5 L."
+  },
+  "capillary": {
+    "lymph": "Lymphabfluss",
+    "net": "Änderung im Gewebe",
+    "task": "Finde den Abfluss, bei dem die Gewebemenge konstant bleibt. Was würde ein negativer Wert bedeuten?",
+    "solution": "Bei 3 L/d gleichen sich Filtration und Abfluss aus. Bei 3,2 L/d sinkt die Menge im Gewebe rechnerisch um 0,2 L pro Tag, solange die Ströme so bleiben."
+  },
+  "membrane": {
+    "cycles": "Pumpzyklen",
+    "na": "Na⁺ hinaus",
+    "k": "K⁺ hinein",
+    "atp": "Verbrauchte ATP",
+    "net": "Positive Ladungen netto hinaus",
+    "task": "Wie viele Ionen bewegen sich bei sechs Zyklen insgesamt? Vergleiche mit der Nettoladung.",
+    "solution": "18 Na⁺ hinaus und 12 K⁺ hinein ergeben 30 einzelne Übertritte. Für den Ladungstransport zählen die Richtungen. Netto wandern sechs positive Elementarladungen nach außen."
+  },
+  "potential": {
+    "outside": "K⁺ außen",
+    "ratio": "Außen / innen",
+    "voltage": "Gleichgewichtspotenzial",
+    "task": "Vergleiche 2, 4 und 8 mmol/L außen. Was bleibt bei jeder Verdopplung gleich?",
+    "solution": "Jede Verdopplung verschiebt das Potenzial um 61,5 mV × log₁₀(2) ≈ 18,5 mV in die positive Richtung. Gleiche Faktoren erzeugen beim Logarithmus gleiche Abstände."
+  },
+  "intestine": {
+    "sugar": "Glukosemoleküle",
+    "sodium": "Natriumionen",
+    "pairs": "Gemeinsame Transporte",
+    "left": "Glukose übrig",
+    "free": "Na⁺ übrig",
+    "task": "Erhöhe bei sechs Glukosemolekülen das Angebot von zehn auf elf und dann auf zwölf Natriumionen. Wann gelingt der nächste Transport?",
+    "solution": "Elf Ionen reichen für fünf vollständige Transporte. Das sechste Glukosemolekül kann erst mit dem zwölften Ion folgen. Eine Wassermenge lässt sich daraus allein nicht berechnen."
+  },
+  "filtration": {
+    "gfr": "Filtrationsrate",
+    "fraction": "Filtrationsfraktion",
+    "daily": "Filtrat pro Tag",
+    "task": "Wähle 100 mL/min. Welcher Anteil des Plasmastroms tritt in den Kapselraum über? Wie viel Filtrat entsteht pro Tag?",
+    "solution": "100 von 625 mL entsprechen 16 %. In 1 440 Minuten entstehen 144 000 mL oder 144 L Filtrat. Dasselbe Wasser kann nach der Rückresorption erneut zur Niere gelangen."
+  },
+  "load": {
+    "gfr": "Filtrationsrate",
+    "sodium": "Natrium im Plasma",
+    "minute": "Filtriert pro Minute",
+    "daily": "Filtriert pro Tag",
+    "task": "Suche zwei verschiedene Kombinationen mit 18 mmol/min. Wodurch entsteht dieselbe Last?",
+    "solution": "120 mL/min bei 150 mmol/L und 125 mL/min bei 144 mmol/L ergeben beide 18 mmol/min. Das Produkt bleibt gleich, wenn der eine Faktor die Änderung des anderen ausgleicht."
+  },
+  "balance": {
+    "back": "Rückresorption von X",
+    "secreted": "Sekretion von X",
+    "excreted": "Ausscheidung von X",
+    "clearance": "Clearance von X",
+    "task": "Halte die Ausscheidung bei 8 mg/min und erhöhe die Sekretion auf 6 mg/min. Was muss sich gleichzeitig ändern?",
+    "solution": "Bei 100 mg/min Filtration müssen nun 98 mg/min zurück ins Blut. 100 − 98 + 6 = 8. Bei 1 mg/mL im Plasma bleibt die Clearance 8 mL/min. Diese Zahl verrät die beiden Transporte allein nicht."
+  },
+  "proximal": {
+    "recovered": "Anteil zurück",
+    "returned": "Wasser zurück",
+    "left": "Wasser im Tubulus",
+    "osmoles": "Teilchen im Tubulus",
+    "task": "Wechsle von 65 auf 75 %. Prüfe durch Division, ob sich die Konzentration im Tubulus verändert.",
+    "solution": "45 L und 13 500 mOsm bleiben pro Tag übrig. 13 500 ÷ 45 ergibt wieder 300 mOsm/L, weil Wasser und Teilchen im Modell im selben Verhältnis abnehmen."
+  },
+  "loop": {
+    "salt": "Teilchen ins Gewebe",
+    "left": "Im Tubulus übrig",
+    "concentration": "Im Tubulus je Liter",
+    "task": "Wie viel muss aus dem betrachteten Liter austreten, damit seine Konzentration halb so groß wird? Warum folgt kein Wasser?",
+    "solution": "150 von 300 mOsm müssen den Abschnitt verlassen. Der dicke aufsteigende Schenkel ist für Wasser kaum durchlässig. Im Modell bleibt deshalb genau 1 L zurück."
+  },
+  "clearance": {
+    "urine": "Urinosmolalität",
+    "flow": "Urinfluss",
+    "osm": "Osmolare Clearance",
+    "free": "Freie Wasserclearance",
+    "task": "Vergleiche 600 mOsm/kg bei 1 mL/min mit 150 mOsm/kg bei 4 mL/min. Welche Größe wechselt das Vorzeichen?",
+    "solution": "Beide Produkte ergeben bei gleicher Näherung eine osmolare Clearance von 2 mL/min. Subtrahierst du sie vom Urinfluss, erhältst du zuerst −1, dann +2 mL/min. In beiden Fällen fließt Urin ab."
+  },
+  "volume": {
+    "space": "Volumen des Außenraums",
+    "concentration": "Natriumkonzentration",
+    "task": "Wechsle von 14 auf 15 L. Wie viel Natrium ist verschwunden, wenn die Konzentration dabei fällt?",
+    "solution": "Keines. 1 960 mmol geteilt durch 14 L ergeben 140 mmol/L, geteilt durch 15 L rund 130,67 mmol/L. Hier betrachten wir nur einen Behälter ohne Austausch mit den Zellen."
+  },
+  "aldosterone": {
+    "percent": "Rückresorbierter Anteil",
+    "back": "Zurück ins Blut",
+    "lost": "Ausgeschieden",
+    "task": "Erhöhe die Rückresorption von 95 auf 98 %. Um wie viel Prozent sinkt die Ausscheidung?",
+    "solution": "Statt 5 bleiben 2 mmol. Die Abnahme um 3 mmol entspricht 3/5 = 60 % der alten Ausscheidung. Die Rückresorption stieg um drei Prozentpunkte. Beide Vergleiche haben verschiedene Bezugsgrößen."
+  },
+  "feedback": {
+    "urine": "Natrium im Urin",
+    "output": "Gesamte Abgabe",
+    "change": "Bestandsänderung",
+    "task": "Stelle nach einem Tag mit +10 mmol die Bilanz auf null. Sind die 10 mmol damit wieder abgegeben?",
+    "solution": "Bei 110 mmol im Urin und 10 mmol sonstigen Verlusten gleicht die Abgabe nur die neue Zufuhr aus. Für den ursprünglichen Bestand braucht es anschließend auch eine negative Bilanz, etwa einen Tag mit −10 mmol."
+  },
+  "sweat": {
+    "litres": "Schweißvolumen",
+    "concentration": "Natrium im Schweiß",
+    "amount": "Stoffmenge Natrium",
+    "sodium": "Natriummasse",
+    "task": "Halbiere das Volumen und verdopple die Konzentration. Wie verändern sich Wasser- und Natriumverlust?",
+    "solution": "0,5 L × 80 mmol/L ergeben wieder 40 mmol Natrium oder 920 mg. Der Wasserverlust ist etwa halb so groß. Die Konzentration allein sagt wenig über die verlorene Masse."
+  },
+  "cooling": {
+    "sweat": "Schweiß in einer Stunde",
+    "percent": "Davon verdunstet",
+    "mass": "Verdunstetes Wasser",
+    "heat": "Verdunstungswärme",
+    "power": "Mittlere Leistung",
+    "task": "Vergleiche 0,5 kg bei 60 % mit 1 kg bei 30 %. Wie kann der Wasserverlust doppelt so groß sein und die Kühlung gleich bleiben?",
+    "solution": "Beide Male verdunsten 300 g. Das bindet rund 720 kJ in einer Stunde oder 200 W im Mittel. Die zusätzliche Flüssigkeit, die abtropft, trägt zu dieser Verdunstungsleistung nichts bei."
+  },
+  "losses": {
+    "osm": "Teilchen im verlorenen Liter",
+    "left": "Im Körper verbleibend",
+    "concentration": "Neue Osmolarität",
+    "task": "Vergleiche den Verlust eines Liters mit 0, 80 und 300 mOsm/L. Wann bleibt die Konzentration trotz Volumenverlust gleich?",
+    "solution": "Nur bei 300 mOsm/L sinken Teilchenmenge und Volumen im selben Verhältnis. Bei 0 und 80 verliert der Körper relativ mehr Wasser. Die verbleibende Flüssigkeit ist konzentrierter."
+  },
+  "day": {
+    "drink": "Getränke",
+    "skin": "Verlust über die Haut",
+    "input": "Wasserzugang",
+    "output": "Wasserabgabe",
+    "change": "Tagesbilanz",
+    "task": "Erhöhe die Abgabe über die Haut um 0,4 L. Wie müsste sich bei sonst gleichen Größen der Urinverlust ändern, um die Bilanz auch ohne zusätzliche Getränke auszugleichen?",
+    "solution": "Die Bilanz fällt auf −0,4 L. Sinkt die Urinmenge von 1,5 auf 1,1 L, geht die Rechnung wieder auf. Das ist eine rechnerische Möglichkeit. Die Urinmenge ist hier fest vorgegeben."
+  },
+  "turnover": {
+    "days": "Vergangene Zeit",
+    "times": "Umsatz als Vielfaches des Vorrats",
+    "fraction": "Anfängliche Markierung übrig",
+    "task": "Vergleiche Tag 12 und Tag 24. Wieso ist nach einem vollständigen Volumenumsatz noch Markierung da?",
+    "solution": "Auch neu hinzugekommenes Wasser verlässt den gut durchmischten Vorrat wieder. Nach 12 Tagen bleibt der Anteil e⁻¹ ≈ 37 %, nach 24 Tagen e⁻² ≈ 14 %. Der Vorrat selbst bleibt bei 42 L."
+  },
+  "samples": {
+    "water": "Wasser im Tagesurin",
+    "concentration": "Urinosmolalität",
+    "task": "Wie sieht dieselbe Teilchenmenge in 0,5 statt 2 kg Wasser aus? Welche Größe vervierfacht sich?",
+    "solution": "600 mOsm verteilt auf 0,5 kg ergeben 1 200 mOsm/kg, auf 2 kg nur 300 mOsm/kg. Vervierfacht hat sich die Konzentration bezogen auf die Wassermasse. Die Tagesmenge an Teilchen bleibt gleich."
+  },
+  "scale": {
+    "after": "Masse am Ende",
+    "other": "Weitere Nettoverluste",
+    "difference": "Abnahme auf der Waage",
+    "sweat": "Geschätzter Schweiß",
+    "task": "Stelle die Endmasse auf 70 kg. Wie kann bei unveränderter Anzeige trotzdem Schweiß abgegeben worden sein?",
+    "solution": "Bei 0,4 kg Zufuhr und 0,1 kg Urin bleiben ohne weitere Verluste 0,3 kg für Schweiß. Berücksichtigt man 0,1 kg weitere Nettoverluste, sinkt die Schätzung auf 0,2 kg."
+  },
+  "label": {
+    "volume": "Volumen",
+    "sodium": "Natrium",
+    "equivalent": "Salzäquivalent",
+    "task": "Welches Volumen enthält bei 120 mg Natrium pro Liter ein Salzäquivalent von 150 mg?",
+    "solution": "150 ÷ 2,5 = 60 mg Natrium. Bei 120 mg/L entspricht das 0,5 L. Die Rechenkonvention verrät dir nicht, welche Gegenionen im Wasser vorliegen."
+  },
+  "walk": {
+    "absorbed": "Aufgenommenes Wasser",
+    "pool": "Körperwasser",
+    "osm": "Wirksame Osmolarität",
+    "missing": "Natriumverlust",
+    "inside": "In den Zellen",
+    "outside": "Außerhalb der Zellen",
+    "task": "Gehe von 0 bis 1 L. Wann erreichst du ungefähr die ursprünglichen 300 mOsm/L? Vergleiche diesen Punkt mit dem Moment, an dem wieder 42 L im Körper sind.",
+    "solution": "Bei rund 0,73 L Aufnahme ist 12 520 ÷ 41,73 ≈ 300. Die nächsten Reglerwerte sind 0,70 und 0,75 L. Bei 1 L sind es wieder 42 L, aber nur 298,1 mOsm/L. Innen liegen rund 28,18 L, außen 13,82 L. Die 40 mmol Natrium fehlen an beiden Punkten."
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "water": [
+    "Schweißtropfen",
+    "Wasserdampf",
+    "Salz auf der Haut",
+    "Die türkisen Punkte verfolgen das Wasser beim Verdunsten. Die goldenen Punkte stehen für das Salz, das auf der Haut zurückbleibt. Die Größen sind schematisch."
+  ],
+  "polarity": [
+    "Vergleiche die Bindungen innerhalb eines Wassermoleküls mit der Anziehung zwischen zwei Molekülen.",
+    [
+      "Sauerstoff",
+      "Wasserstoff",
+      "Wasserstoffbrücke"
+    ],
+    [
+      "Ein Molekül",
+      "Die beiden H-Atome liegen auf derselben Seite. Das Zeichen δ steht für eine Teilladung. Die Teilladungen gleichen sich insgesamt aus."
+    ],
+    [
+      "Zwei Moleküle",
+      "Die gestrichelte Linie verbindet das schwach positive H eines Moleküls mit dem schwach negativen O des Nachbarn."
+    ]
+  ],
+  "ions": [
+    "Beobachte, welche Seite der Wassermoleküle jeweils zum Ion zeigt.",
+    [
+      "Salzkristall",
+      "Natriumion",
+      "Chloridion"
+    ],
+    [
+      "Kristall",
+      "Im Ausschnitt wechseln sich positive Natriumionen und negative Chloridionen ab. Die Ladungen gleichen sich aus."
+    ],
+    [
+      "Gelöst",
+      "Zum Na⁺ zeigt die größere Sauerstoffseite, zum Cl⁻ die Seite der beiden kleinen Wasserstoffatome. Die Zahl der Wassermoleküle ist beispielhaft."
+    ]
+  ],
+  "amount": [
+    "Natriumchlorid",
+    "Natrium und Chlorid",
+    "Jeweils 0 bis 1 170 mg",
+    "Im unteren Balken steht Gold für Natrium und Türkis für Chlorid. Die Längen zeigen Massen, obwohl beide Ionensorten gleich oft vorkommen."
+  ],
+  "concentration": [
+    "10 mmol Natrium",
+    "Volumen in Litern",
+    "Jeder Punkt steht für 1 mmol Natriumionen. Die ausgleichenden Gegenionen sind ausgeblendet. Die Wasserzugabe verändert die Füllhöhe."
+  ],
+  "particles": [
+    "Glukose · 1 Teilchen",
+    "NaCl · 2 Ionen",
+    "CaCl₂ · 3 Ionen",
+    "Jeweils in 1 L fertiger Lösung",
+    "Ein heller Punkt zählt 1 mOsm. Die Gruppen zeigen, was aus je 1 mmol Ausgangsstoff wird. Wir nehmen vollständige Trennung und ideales Verhalten an."
+  ],
+  "diffusion": [
+    "Gleiche Volumina vor dem Schritt",
+    "Erwartete Verteilung danach",
+    "16 Teilchen insgesamt",
+    "Jedes Teilchen hat in diesem Zeitschritt eine Wechselchance von einem Viertel. Die untere Reihe zeigt den Mittelwert vieler Wiederholungen. Ein einzelner Verlauf kann abweichen."
+  ],
+  "osmosis": [
+    "Links und rechts zusammen 2 L",
+    "Gleichgewicht bei gleichem Druck",
+    "Die Trennwand lässt Wasser durch. Gestrichelt ist ihre Startposition, Türkis zeigt ihre Endposition. Jeder Punkt steht für 1 mOsm eingeschlossener Teilchen. Die Breite zeigt das Volumen."
+  ],
+  "tonicity": [
+    "Im Bad insgesamt 300 mOsm/L",
+    "Anfang",
+    "Ende",
+    "Gold bleibt außen, violetter Harnstoff kann die Seite wechseln. Die Kreise zeigen Schnitte durch dieselbe kugelförmige Zelle vor und nach dem Ausgleich."
+  ],
+  "compartments": [
+    "Gesamt · 0 bis 54 L",
+    "Außenraum vergrößert · 0 bis 18 L",
+    "Plasma · Gewebe",
+    "Oben siehst du Wasser in Zellen in Türkis und außerhalb in Blau. Unten ist nur der Außenraum aufgeteilt. Gold steht für Plasmawasser, Blau für Gewebewasser."
+  ],
+  "tracer": [
+    "Gesamtraum",
+    "Außenraum",
+    "Innenraum als Differenz",
+    "Jeweils 0 bis 50 L",
+    "Die Konzentration jedes Markers ist um 2 mg/L gestiegen. Die Regler stehen für die jeweils noch vorhandene Masse. Nur die beiden oberen Räume werden direkt über die Verdünnung geschätzt."
+  ],
+  "distribution": [
+    "Vorher · 28 L innen und 14 L außen",
+    "Nach dem Ausgleich",
+    "Körperwasser · 0 bis 45 L",
+    "Türkis steht für den Innenraum, Blau für den Außenraum. Die goldenen Marken halten die alten Grenzen fest. In diesem Modell geht kein Wasser über die Niere verloren."
+  ],
+  "capillary": [
+    "Ins Gewebe · 0 bis 4 L/d",
+    "Mit der Lymphe zurück · 0 bis 4 L/d",
+    "Änderung · −1 bis +1 L/d",
+    "Abnahme links · Zunahme rechts",
+    "Der untere Balken beginnt bei null in der Mitte. Er zeigt die Differenz der oberen Ströme auf einer eigenen Skala."
+  ],
+  "membrane": [
+    "Außen · Na⁺",
+    "Innen · K⁺",
+    "Jede helle Spalte zeigt einen Pumpzyklus. Von der Membran in der Mitte weisen die Pfeile zum Ziel der Ionen. Die beiden Richtungen gehören zum selben Zyklus."
+  ],
+  "potential": [
+    "Gleichgewichtspotenzial in mV",
+    "K⁺ außen in mmol/L",
+    "Die Kurve gilt für 140 mmol/L K⁺ innen und 37 °C. Sie beginnt bei 1 mmol/L außen. Der Logarithmus von null ist nicht definiert. Der Punkt zeigt das K⁺-Gleichgewicht, keine gemessene Zellspannung."
+  ],
+  "intestine": [
+    "Angebot im Darmlumen",
+    "In der Darmzelle",
+    "Ein goldener Punkt steht für Glukose, zwei kleine türkise für zwei Na⁺. Nur eine vollständige Gruppe löst hier einen Transport aus. Andere Wege sind ausgeblendet."
+  ],
+  "nephron": [
+    "Folge dem Blut und danach der Flüssigkeit im Kanälchen. Der Verlauf ist vereinfacht.",
+    [
+      "Blut",
+      "Filter",
+      "Gefäßnetz",
+      "Blut zurück",
+      "Kapsel",
+      "Proximal",
+      "Schleife",
+      "Distal",
+      "Sammelrohr",
+      "Wasser zurück ins Blut"
+    ],
+    [
+      "Blutweg",
+      "Im Filter bleibt ein Teil des Plasmas mit den Blutzellen im Gefäß. Das abführende Gefäß verzweigt sich erneut um die Kanälchen."
+    ],
+    [
+      "Filtratweg",
+      "Aus dem Kapselraum fließt das Filtrat erst durch den proximalen Tubulus, dann durch die Schleife und den distalen Abschnitt ins Sammelrohr."
+    ],
+    [
+      "Rückresorption",
+      "Die goldenen Pfeile zeigen, wie Wasser aus dem proximalen Tubulus und dem Sammelrohr über das Gewebe zurück ins Blut gelangt."
+    ]
+  ],
+  "filtration": [
+    "In den Kapselraum",
+    "Im Blutgefäß geblieben",
+    "Jeweils 0 bis 625 mL/min",
+    "Beide Balken teilen den gleichen Plasmazustrom auf. Was nach der Filtration zurück ins Blut gelangt, ist hier noch offen."
+  ],
+  "load": [
+    "Filtration · 0 bis 150 mL/min",
+    "Natrium · 0 bis 150 mmol/L",
+    "Last · 0 bis 22,5 mmol/min",
+    "Frei filtrierbares Natrium",
+    "Die beiden oberen Werte ergeben nach Umrechnung von Milliliter in Liter als Produkt den unteren Wert. Die Tageslast setzt einen gleichbleibenden Strom voraus."
+  ],
+  "balance": [
+    "Rest aus der Filtration und Sekretion",
+    "Ausgeschiedene Menge von X",
+    "Jeweils 0 bis 25 mg/min",
+    "Blau ist der Rest der filtrierten 100 mg/min nach Rückresorption. Gold kommt durch Sekretion hinzu. Die Clearance gilt für 1 mg/mL im Plasma."
+  ],
+  "proximal": [
+    "Wasser · 180 L pro Tag",
+    "Teilchen · 54 000 mOsm pro Tag",
+    "Zurück im Blut · im Tubulus",
+    "Türkis ist die zurückgeholte Menge, Blau die verbleibende. Oben und unten bleibt jeweils derselbe Anteil im Tubulus."
+  ],
+  "loop": [
+    "Tubulus · 1 L",
+    "Ins Gewebe",
+    "Je Punkt 10 mOsm",
+    "Links bleibt das Wasservolumen fest. Rechts zählen wir nur die aus diesem Liter entfernten Teilchen. Die rechte Fläche gibt kein Gewebevolumen an."
+  ],
+  "collecting": [
+    "Vergleiche bei gleichem Gefälle die Zahl der Wasserkanäle auf der Seite zum Harn. Goldene Punkte stehen für gelöste Teilchen im Gewebe. Durch die violetten Kanäle verlässt Wasser die Zelle.",
+    [
+      "Harnseite",
+      "Hauptzelle",
+      "Gewebe",
+      "Wasser",
+      "AQP2",
+      "Austritt"
+    ],
+    [
+      "Wenig ADH",
+      "Sind nur wenige Wasserkanäle in die Membran eingebaut, kann im gleichen Zeitraum weniger Wasser zurück ins Gewebe strömen."
+    ],
+    [
+      "Mehr ADH",
+      "Mehr AQP2 erhöht die Durchlässigkeit. Die Pfeile weisen zum stärker konzentrierten Gewebe. Ohne antreibendes Gefälle bewirken zusätzliche Kanäle allein keinen Nettostrom."
+    ]
+  ],
+  "clearance": [
+    "Urinfluss · 0 bis 12 mL/min",
+    "Osmolare Clearance · 0 bis 12 mL/min",
+    "Differenz · −8 bis +8 mL/min",
+    "Negativ links · positiv rechts",
+    "Bei 300 mOsm/kg im Plasma vergleichen wir den wirklichen Urinfluss mit dem Volumenstrom, der die Teilchen in Plasmakonzentration enthielte. Die Differenz ist eine Rechengröße."
+  ],
+  "thirst": [
+    "Verfolge, was sich beim ersten Schluck und nach der Aufnahme unterscheidet.",
+    [
+      "Mund und Rachen",
+      "Darm",
+      "Blut",
+      "Durstsignal",
+      "Schlucken",
+      "Aufnahme"
+    ],
+    [
+      "Beim Trinken",
+      "Die ersten Signale aus Mund und Rachen erreichen das Gehirn schon bevor das getrunkene Wasser im Blut angekommen ist."
+    ],
+    [
+      "Nach der Aufnahme",
+      "Wasser hat die Darmwand passiert. Die veränderte Konzentration im Körper kann nun auf die Durstsignale zurückwirken."
+    ]
+  ],
+  "volume": [
+    "Volumen · 0 bis 16 L",
+    "Konzentration · 0 bis 170 mmol/L",
+    "Natriummenge fest bei 1 960 mmol",
+    "Der obere Balken zeigt das Volumen eines einzelnen Raums, der untere die Konzentration darin. Zellverschiebungen und Nierenfunktion bleiben hier außen vor."
+  ],
+  "renin": [
+    "Verfolge zwei aufeinanderfolgende Spaltungen und die Wirkung des Produkts.",
+    [
+      "Angiotensinogen",
+      "Renin",
+      "Angiotensin I",
+      "ACE",
+      "Angiotensin II",
+      "Gefäße enger",
+      "Durst",
+      "Aldosteron"
+    ],
+    [
+      "Spaltung",
+      "Die Niere gibt Renin ab. Es spaltet Angiotensin I vom Ausgangsprotein ab. ACE verkürzt dieses Stück weiter zu Angiotensin II."
+    ],
+    [
+      "Wirkung",
+      "Angiotensin II beeinflusst Gefäße, Gehirn und Nebennieren. Die einzelnen Wege wirken mit unterschiedlicher Verzögerung."
+    ]
+  ],
+  "aldosterone": [
+    "Ausscheidung im Modell",
+    "Vergleich bei 95 % Rückresorption",
+    "Jedes helle Feld zählt 1 mmol",
+    "Beide Reihen zeigen den Rest aus 100 mmol Natrium im gleichen Zeitraum. Der Regler gibt den Anteil vor, den die Zellen zurückholen. Er misst keinen Hormonspiegel."
+  ],
+  "feedback": [
+    "Zufuhr · 0 bis 150 mmol/d",
+    "Abgabe · 0 bis 150 mmol/d",
+    "Änderung · −30 bis +30 mmol/d",
+    "Verlust links · Gewinn rechts",
+    "In der mittleren Zeile steht Türkis für die Ausscheidung im Urin. Weitere 10 mmol/d gehen über andere Wege verloren, hier in Gold."
+  ],
+  "sweat": [
+    "Schweiß · 0 bis 2 L",
+    "Natrium · 0 bis 90 mmol/L",
+    "Verlust · 0 bis 180 mmol",
+    "Volumen × Konzentration",
+    "Der untere Balken zeigt die Natriummenge im gesamten Schweiß des Beispiels. Der Wert je Liter ist ein angenommener Mittelwert."
+  ],
+  "cooling": [
+    "Schweiß · 0 bis 1 000 g",
+    "Leistung · 0 bis rund 667 W",
+    "Eine Stunde im Modell",
+    "Türkis zeigt den verdunsteten Anteil, Blau den übrigen Schweiß. Für die Wärmebilanz rechnen wir mit 2 400 kJ je verdunstetem Kilogramm."
+  ],
+  "losses": [
+    "Verlust · 0 bis 300 mOsm",
+    "Änderung · −8 bis +8 mOsm/L",
+    "Anfangs 42 L mit 300 mOsm/L",
+    "Oben siehst du die verlorene Teilchenmenge. Unten zeigt der Ausschlag nach rechts den Anstieg der Konzentration in den übrigen 41 L. Beide Größen beziehen sich auf osmotisch wirksame Teilchen."
+  ],
+  "day": [
+    "Zugang · 0 bis 3,5 L",
+    "Abgabe · 0 bis 3,5 L",
+    "Bilanz · −2 bis +2 L",
+    "Jeweils über einen Tag",
+    "Oben von links nach rechts kommen Getränke, Essen und Stoffwechsel zusammen. In der Mitte stehen Urin, Haut, Atem und Stuhl. Der untere Balken beginnt bei null in der Mitte. Die Werte sind erfunden."
+  ],
+  "turnover": [
+    "Übrige Markierung in %",
+    "Zeit in Tagen",
+    "Aus dem gleichmäßig gemischten Vorrat fließen 3,5 L pro Tag ab und ebenso viel unmarkiertes Wasser nach. Die Kurve zeigt ein Rechenmodell mit konstantem Austausch."
+  ],
+  "samples": [
+    "600 mOsm in der Tagesprobe",
+    "Wassermasse · 0 bis 3 kg",
+    "Ein Punkt steht für 50 mOsm. Bei gleicher Tagesmenge verteilen sich die Punkte je nach Wassermasse auf unterschiedlich viel Wasser."
+  ],
+  "scale": [
+    "Abnahme auf der Waage",
+    "Geschätzte Schweißmasse",
+    "Jeweils 0 bis 1,3 kg",
+    "Das fiktive Beispiel beginnt bei 70 kg. In einer Stunde kommen 0,4 kg hinzu und 0,1 kg gehen als Urin ab. Den übrigen Verlust teilst du zwischen Schweiß und anderen Wegen auf."
+  ],
+  "label": [
+    "Natrium aus der Analyse",
+    "Salzäquivalent · Faktor 2,5",
+    "Jeweils 0 bis 300 mg",
+    "Das Beispielwasser enthält 120 mg Natrium je Liter. Beide Balken beziehen sich auf dieselbe Portion. Addiere sie nicht."
+  ],
+  "reference": [
+    "Getränke",
+    "Wasser im Essen",
+    "Wasser im Stoffwechsel",
+    "Zufuhr",
+    "Bilanz",
+    "Fiktiver Tag in Litern",
+    "Bei der Wasserzufuhr zählen Getränke und Wasser im Essen. In der vollständigen Bilanz des Körpers kommt das dort gebildete Wasser hinzu. Die Zahlen sind keine Trinkvorgabe."
+  ],
+  "trial": [
+    "Vergleiche, wie sich die Darstellung ändert, wenn du aus Anzahlen Anteile machst.",
+    [
+      "Mehr Wasser",
+      "Vergleich",
+      "Erneuter Stein in fünf Jahren",
+      "Risiko in % · Skala 0 bis 30"
+    ],
+    [
+      "Personen",
+      "Jeder Punkt steht für eine Person mit vollständiger Nachbeobachtung. Gold markiert Personen mit mindestens einem erneuten Stein. Die Positionen sind frei gewählt."
+    ],
+    [
+      "Anteile",
+      "Beide Balken beziehen sich jeweils auf die eigene Gruppe. Der Unterschied beträgt rund 14,9 Prozentpunkte. Die Werte stammen aus der Studie von Borghi und Kollegen."
+    ]
+  ],
+  "walk": [
+    "Wirksame Osmolarität in mOsm/L",
+    "Aufgenommenes Wasser in Litern",
+    "Nach 1 L Schweißverlust verfolgen wir die Aufnahme von reinem Wasser. Die waagrechte Linie markiert 300 mOsm/L vor dem Spaziergang. Die Kurve zeigt gedachte Gleichgewichte ohne weitere Ausscheidung und keinen Trinkplan."
+  ]
+}

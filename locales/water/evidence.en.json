@@ -1,0 +1,378 @@
+[
+  {
+    "id": "day",
+    "short": "Daily water balance",
+    "title": "How can the body lose more water than we drink?",
+    "lead": "After the walk, there is a glass of water on the table and a pear beside it. The juice of the pear provides water too. To find a third source, follow the sugar in the pear into the cells.",
+    "body": "To find the water balance for one day, compare the amount of water in the body at the start and 24 hours later. The change equals all the water gained minus all the water lost. Here we assume the gut and the bladder each hold as much water at the end as at the start.",
+    "steps": [
+      [
+        "Water from metabolism",
+        "When cells break down glucose completely using oxygen, they produce carbon dioxide and water. Breaking down fat also produces water. We count the water formed in metabolism after subtracting the water used up in other reactions. The water already present in the pear counts as water from food."
+      ],
+      [
+        "Four routes out",
+        "Water leaves the body in urine and stool. We lose sweat through the skin, and some water evaporates through the skin even when there is no visible sweat. The airways add moisture to the air we breathe. The amount of water vapour we breathe out minus the amount we breathe in gives the net loss through breathing."
+      ],
+      [
+        "Counting each loss once",
+        "Water that the kidneys filter and return to the blood cancels out of the balance. Sweat that evaporates on the skin counts just once. Evaporation cools the body without costing it the same water a second time."
+      ]
+    ],
+    "example": [
+      "A fictional day when gains match losses",
+      "Water from drinks (1.5 L), food (0.7 L) and metabolism (0.3 L) adds up to 2.5 L. Losses through urine, skin, breathing and stool total 1.5 + 0.5 + 0.4 + 0.1 = 2.5 L. The amount of body water ends where it started, although it may have varied throughout the day. These figures are for illustration only."
+    ],
+    "check": [
+      "The next day the body loses 0.4 L more through the skin and 0.1 L less in urine. Everything else stays the same. What happens to the amount of body water?",
+      "Losses rise by 0.4 − 0.1 = 0.3 L overall. With gains unchanged, the body holds 0.3 L less water at the end of those 24 hours."
+    ],
+    "related": [
+      [
+        "Hydrology · The water balance of a lake",
+        "Rainfall and inflowing streams can exactly match outflow and evaporation. A steady water level then tells us little about how much water flows through the lake."
+      ]
+    ],
+    "sources": [
+      [
+        "German Nutrition Society · Components of the daily water balance (in German)",
+        "https://www.dge.de/wissenschaft/referenzwerte/wasser/"
+      ],
+      [
+        "Nordic Nutrition Recommendations · Water sources, losses and metabolism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710856/"
+      ]
+    ]
+  },
+  {
+    "id": "turnover",
+    "short": "Water turnover",
+    "title": "How quickly does the body exchange water?",
+    "lead": "Two people may each have the same amount of body water in the evening as they did in the morning. Yet twice as much water could have passed through one person as through the other.",
+    "body": "When the total stays constant, daily water turnover is the amount of water entering the body each day, matched by an equal amount leaving it. We count this flow once. Food and metabolism supply some of the water, so turnover alone cannot tell us how much someone drinks.",
+    "steps": [
+      [
+        "A trace of heavier hydrogen",
+        "In 2022 Yosuke Yamada and colleagues analysed data from 5,604 people in 23 countries. The measurements used deuterium (²H), a heavier, non-radioactive form of hydrogen. Water enriched with deuterium mixes with the water in the body. The extent of dilution reveals the size of the body water pool."
+      ],
+      [
+        "How the trace fades",
+        "Incoming water contains only the natural proportion of deuterium. Each litre lost from a well-mixed pool carries away a fraction of the label still present. With continuous exchange at a steady rate, the excess above the natural level falls by the same fraction in each equal interval of time. This is called exponential decay."
+      ],
+      [
+        "What the study found",
+        "The team estimated turnover from the rate of decay and the size of the pool. Turnover varied with body size, body composition and physical activity. In 72 people measured in both spring and summer, average turnover was higher in summer. To help isolate the effect of temperature, one could compare days with similar levels of activity."
+      ]
+    ],
+    "example": [
+      "42 litres pass through in twelve days",
+      "In the model, 3.5 L passes through a 42 L pool each day. The fractional turnover rate is 3.5 ÷ 42 = 1/12 per day, about 8.3% per day. In twelve days a total of 42 L leaves, including some new water. To approximate the exchange, split the period into 120 steps. At each step 1/120 of the well-mixed pool leaves, so 119/120 of the label remains. Multiplying 120 such factors gives about 37%."
+    ],
+    "check": [
+      "A second model contains 30 L and has the same fractional turnover rate of 1/12 per day. What is its daily turnover?",
+      "30 L × 1/12 per day gives 2.5 L per day. The same fraction of a smaller pool represents fewer litres."
+    ],
+    "related": [
+      [
+        "Mathematics · Exponential functions",
+        "As the steps get shorter, the fraction remaining after one pool volume has passed through approaches 1/e. Here e is Euler’s number, about 2.718. For two such periods multiply the fractions. This gives e⁻¹ × e⁻¹ = e⁻², about 14%."
+      ]
+    ],
+    "sources": [
+      [
+        "Yamada and colleagues · Water turnover in 23 countries, Science 2022",
+        "https://pubmed.ncbi.nlm.nih.gov/36423296/"
+      ],
+      [
+        "Original paper · Isotope method and seasonal comparison in Figures 1 and 4 (PDF)",
+        "https://pure.tue.nl/ws/files/240201254/science.abm8668.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": "samples",
+    "short": "Urine and blood",
+    "title": "What can a dark urine sample tell us about body water?",
+    "lead": "After the walk, urine may still look dark even though a glass of water has already quenched the thirst. Some of that urine may have been in the bladder before the first sip.",
+    "body": "Urine passed on one occasion provides a spot sample. Its composition depends on what the kidneys have excreted since the bladder was last emptied. Samples taken at different times reflect different parts of the day.",
+    "steps": [
+      [
+        "From colour to concentration",
+        "The yellow pigments in urine may look stronger in less water. Foods and medicines can also change the colour. Osmolality reflects the effect of all dissolved particles per kilogram of water. Colourless substances such as urea and dissolved salts contribute too."
+      ],
+      [
+        "A whole day of urine",
+        "A 24-hour urine collection combines all the portions passed during a full day. To find the number of milliosmoles excreted, multiply the osmolality of the mixture by the mass of water it contains. If a portion is missing, so are its particles. A high concentration alone tells us little about the total number of particles excreted."
+      ],
+      [
+        "What happens in the blood",
+        "Plasma osmolality describes the concentration in blood plasma at the time the blood sample was taken. Under the influence of ADH, the kidneys can reclaim more water, concentrating the urine. This very response can keep plasma concentration almost unchanged. Neither reading measures litres of body water directly."
+      ]
+    ],
+    "example": [
+      "Twice the concentration in half the water",
+      "Two complete daily collections in a model contain different amounts of water. Sample A contains 600 mOsm/kg × 1 kg of water = 600 mOsm. For sample B, 300 mOsm/kg × 2 kg of water also gives 600 mOsm. We still cannot tell how much sodium ions contribute in either sample."
+    ],
+    "check": [
+      "Two portions contain 0.5 kg of water at 600 mOsm/kg and 1.5 kg of water at 200 mOsm/kg. What is the osmolality of the ideal mixture?",
+      "Each contributes 300 mOsm. Together they give 600 mOsm ÷ 2 kg = 300 mOsm/kg. A simple average of 400 mOsm/kg would give the smaller portion too much weight."
+    ],
+    "related": [
+      [
+        "Statistics · Weighted mean",
+        "Each portion contributes to the mean in proportion to its share of the total water. The same principle gives the average speed of a journey when different legs of the trip take different lengths of time."
+      ]
+    ],
+    "sources": [
+      [
+        "Perrier and colleagues · Time of day, urine samples and plasma osmolality",
+        "https://pubmed.ncbi.nlm.nih.gov/23604869/"
+      ],
+      [
+        "Review · Spot urine, 24-hour collections and the limitations of colour",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10097240/"
+      ],
+      [
+        "MedlinePlus · Which particles contribute to osmolality",
+        "https://medlineplus.gov/lab-tests/osmolality-tests/"
+      ]
+    ]
+  },
+  {
+    "id": "scale",
+    "short": "Sweat and scales",
+    "title": "How could someone lose 800 grams of sweat and end up only 500 grams lighter?",
+    "lead": "In a fictional field study, the scales read 70.0 kg before the walk and 69.5 kg an hour later. During that hour the person had a drink and went to the toilet.",
+    "body": "The scales register the mass of everything on them at the time. Even a sip of water still in the stomach contributes to that reading. To estimate sweat loss, we need to account for the other gains and losses over the same hour.",
+    "steps": [
+      [
+        "All masses in kilograms",
+        "For now we count only the drink, urine and sweat. Final mass then equals starting mass plus the drink minus urine and sweat. If the person had drunk exactly as much as they lost in urine and sweat, the two readings would have been identical."
+      ],
+      [
+        "Why the signs change",
+        "The drink masks some of the losses. Add the mass of the drink to the observed fall in mass to recover the total loss in this model. Then subtract the mass of urine. We attribute the rest to sweat."
+      ],
+      [
+        "What can bias the estimate",
+        "Water also leaves the body in the breath. Attributing that loss to sweat makes the estimate too high. The body also gains mass from oxygen taken in and loses mass in carbon dioxide breathed out. Including a sweat-soaked shirt on the scales makes the estimate too low. Sweat trapped in the fabric is missing from the measured fall in mass."
+      ]
+    ],
+    "example": [
+      "One hour with a drink and a toilet break",
+      "The fall in mass is 70.0 − 69.5 = 0.5 kg. With 0.4 kg of drink and 0.1 kg of urine, estimated sweat loss is 0.5 + 0.4 − 0.1 = 0.8 kg. Dividing by one hour gives a mean rate of 0.8 kg per hour. The scales cannot tell us how much evaporated to cool the body."
+    ],
+    "check": [
+      "The same study now accounts for a net loss of 0.06 kg through breathing. Everything else stays the same. How does the estimate change?",
+      "This leaves 0.8 − 0.06 = 0.74 kg for sweat. The 0.06 kg already contributed to the fall in mass on the scales."
+    ],
+    "related": [
+      [
+        "Measurement science · Propagation of error",
+        "If the scales read exactly 0.1 kg too high both times, this error cancels out in the difference. If the error changes between the two readings, it affects the estimated sweat loss."
+      ]
+    ],
+    "sources": [
+      [
+        "Baker · Methods and sources of error in estimating sweat loss",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5371639/"
+      ],
+      [
+        "Baker and colleagues · How sweat trapped in clothing affects the estimate",
+        "https://pubmed.ncbi.nlm.nih.gov/28963129/"
+      ]
+    ]
+  },
+  {
+    "id": "label",
+    "short": "Salt on labels",
+    "title": "How do you compare ‘salt’ on a loaf of bread with ‘sodium’ on a bottle of water?",
+    "lead": "The bread label shows grams of salt per 100 grams of bread. An analysis of natural mineral water lists milligrams of sodium per litre. To compare the two portions you need the mass of the same substance in each.",
+    "body": "Table salt is sodium chloride. Of every 58.5 g of sodium chloride, about 23 g is sodium. That works out at 58.5 ÷ 23 ≈ 2.54 g of table salt per gram of sodium. This ratio helps explain the figure on the bread label.",
+    "steps": [
+      [
+        "What ‘salt’ means on the label",
+        "A standard EU nutrition declaration gives a salt equivalent. This is a figure for comparison, calculated by multiplying the total mass of sodium by a fixed factor of 2.5. Sodium from other compounds such as sodium bicarbonate counts too. The figure alone cannot tell you how much table salt went into the dough."
+      ],
+      [
+        "From loaf to slice",
+        "The figures usually refer to 100 g or 100 mL. A fictional loaf lists 1.0 g of salt per 100 g. A 40 g slice therefore contains 0.40 g of salt equivalent. Working backwards, this gives 0.40 g ÷ 2.5 = 0.16 g or 160 mg of sodium."
+      ],
+      [
+        "What is on the bottle",
+        "Natural mineral water falls outside the section of the EU regulation on nutrition declarations. A separate directive on natural mineral water requires the label to give the analytical composition, including the characteristic constituents. A figure for sodium in mg/L already tells you the sodium mass per litre."
+      ]
+    ],
+    "example": [
+      "A glass alongside the slice of bread",
+      "The fictional analysis gives 120 mg of sodium per litre. A glass of 250 mL, or 0.25 L, contains 120 mg/L × 0.25 L = 30 mg of sodium. This corresponds to 30 mg × 2.5 = 75 mg of salt equivalent. Together the bread and water provide 160 + 30 = 190 mg of sodium."
+    ],
+    "check": [
+      "A salad dressing lists 0.75 g of salt per 100 mL. How much sodium does that imply for 20 mL?",
+      "The portion contains a fifth of 0.75 g, giving 0.15 g of salt equivalent. Dividing by 2.5 gives 0.06 g or 60 mg of sodium."
+    ],
+    "related": [
+      [
+        "Analytical chemistry · Ion balance",
+        "Chloride or bicarbonate, for example, can balance the positive charge of sodium ions. Measuring sodium alone cannot tell us which negative ions are present in the water."
+      ]
+    ],
+    "sources": [
+      [
+        "EU Regulation 1169/2011 · Articles 29 to 32 and Annex I, point 11 (PDF)",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02011R1169-20250401#page=21"
+      ],
+      [
+        "EU Directive 2009/54/EC · Article 7 on labelling natural mineral water (PDF)",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32009L0054#page=4"
+      ]
+    ]
+  },
+  {
+    "id": "reference",
+    "short": "Reference values",
+    "title": "Why are there different figures for litres of water per day for adults?",
+    "lead": "One figure refers to drinks. Another includes the water in the pear. Both can appear in litres per day. Before comparing them, it helps to know what each counts and who it applies to.",
+    "body": "Water needs depend in part on losses. Even on the same walk, two people can lose different amounts of sweat. A reference value summarises evidence for a group under particular conditions.",
+    "steps": [
+      [
+        "Where the estimate comes from",
+        "For water, there is too little evidence to determine a group’s average requirement reliably. The European Food Safety Authority (EFSA) therefore gives an estimate called an Adequate Intake, or AI. For adults, EFSA considered both observed water intakes and how concentrated the urine should be."
+      ],
+      [
+        "What EFSA includes",
+        "For adults at moderate temperatures and moderate levels of physical activity, EFSA gives 2.0 L per day for women and 2.5 L for men. Separate values apply during pregnancy and breastfeeding. Total water intake includes drinking water, water in all other drinks and moisture in food. Water produced later by metabolism falls outside this definition."
+      ],
+      [
+        "What the German guidance covers",
+        "The German Nutrition Society (DGE) gives a figure of around 1.5 L of drinks per day. Its guidance is for healthy adults aged 18 to 65 in Germany who eat both plant and animal foods. Drinks provide only part of the water that EFSA counts."
+      ]
+    ],
+    "example": [
+      "Three figures from the same daily balance",
+      "On our fictional day, 1.5 L of plain drinking water and 0.7 L of water in food give a total water intake of 2.2 L by EFSA’s definition. With 0.3 L from metabolism, the body has 2.5 L available. None of these figures shows how much water someone loses on a particular walk."
+    ],
+    "check": [
+      "A daily record shows an intake 0.2 L below the relevant EFSA value. Has the person lost 0.2 L of body water?",
+      "We cannot tell. The gap between an intake and a reference value leaves out actual water losses and water produced by metabolism. Both are needed for a water balance. The reference value also sets no individual minimum."
+    ],
+    "related": [
+      [
+        "Statistics · Distribution of requirements",
+        "In nutrition, the average requirement is the intake that meets the needs of half the people in a defined group. When an Adequate Intake is used, too little is known about the distribution of requirements."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Scientific opinion on dietary reference values for water",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/1459"
+      ],
+      [
+        "EFSA · Average requirement and Adequate Intake",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "German Nutrition Society · Drinks and the population covered by the guidance (in German)",
+        "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/"
+      ]
+    ]
+  },
+  {
+    "id": "trial",
+    "short": "Comparing risks",
+    "title": "What did five years of follow-up show after a first kidney stone?",
+    "lead": "Substances dissolved in urine can form crystals that can grow into a kidney stone. The same amount of dissolved material in more water gives a lower concentration. To find out whether people actually develop fewer repeat stones, we need to count the events.",
+    "body": "An event a study sets out to measure is called an endpoint. Borghi and colleagues counted how many people developed another stone within five years of a first calcium stone with no particular cause identified. Stones detected only by ultrasound or X-ray counted too.",
+    "steps": [
+      [
+        "Who was compared",
+        "Chance determined who was asked to drink more water and who received no special instructions. This random allocation, called randomisation, helps to balance even unknown risk factors between groups. Of the original 110 people in each group, 99 and 100 completed the study. Outcomes are missing for the other 21."
+      ],
+      [
+        "Risk in each group",
+        "The observed risk is the proportion of people who developed at least one further stone. In the group asked to drink more water, 12 of 99 people did so, about 12.1%. In the comparison group the figure was 27 of 100, or 27.0%. Each person counts at most once even if they had several stones."
+      ],
+      [
+        "What the missing data mean",
+        "Eleven outcomes are missing from the group asked to drink more water. If none of those eleven had another stone, the total would be 12 of 110. If all eleven did, it would be 23 of 110. A Cochrane systematic review rated the certainty of the evidence as low because of limitations in the methods and imprecision in the estimate. The trial leaves open how to prevent a first stone."
+      ]
+    ],
+    "example": [
+      "Two ways to express the same difference",
+      "The absolute risk difference is 12.1% − 27.0% = −14.9 percentage points. Dividing the first proportion by the second gives a relative risk of (12 ÷ 99) ÷ (27 ÷ 100) ≈ 0.45. The observed risk was about 45% of that in the comparison group, a relative reduction of about 55%."
+    ],
+    "check": [
+      "In a fictional comparison, the risks are 5% and 10%. What is the absolute gap and what is the relative reduction from 10%?",
+      "The gap is 5 percentage points. The relative risk is 5 ÷ 10 = 0.5. The risk is half that in the 10% group, a reduction of 50%."
+    ],
+    "related": [
+      [
+        "Study design · Choice of comparison group",
+        "The later PUSH trial compared extra support for increasing fluid intake with usual care based on guidelines. It found no clear difference in repeat stones causing symptoms over two years. Comparing the trials requires knowing both the endpoint and the care given to the comparison group."
+      ]
+    ],
+    "sources": [
+      [
+        "Borghi and colleagues · Original five-year trial of kidney stone recurrence, 1996",
+        "https://pubmed.ncbi.nlm.nih.gov/8583588/"
+      ],
+      [
+        "Cochrane · Random allocation, missing data and certainty of evidence",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7012319/"
+      ],
+      [
+        "PUSH · Two-year comparison with guideline-based care",
+        "https://pubmed.ncbi.nlm.nih.gov/41864748/"
+      ]
+    ]
+  },
+  {
+    "id": "walk",
+    "short": "Back to the glass",
+    "title": "What has the glass of water replaced after a walk in the heat?",
+    "lead": "You feel less thirsty. The scales show the same reading as in the morning. Could there still be less water and less sodium outside the cells than before the walk?",
+    "body": "Return to the model with 42 L of body water and 12,600 mOsm. The starting concentration is 300 mOsm/L both inside and outside the cells. We count only particles that stay on their side of the cell membrane. For now we consider only sweat and plain water.",
+    "steps": [
+      [
+        "After sweating",
+        "The model loses 1 L of sweat containing 80 mOsm from the fluid outside the cells. Here that means 40 mmol each of sodium and chloride. This leaves 12,520 mOsm in 41 L. Once water has redistributed between compartments, the concentration is 12,520 ÷ 41 ≈ 305.4 mOsm/L. Water has moved out of the cells."
+      ],
+      [
+        "From the first sip to absorption",
+        "Signals from the mouth and throat can already ease thirst. Water still in the gut contributes to the reading on the scales. In this model it counts as body water once it crosses the gut wall. Over several glasses the model gains a total of 1 L of pure water. After redistribution, the concentration is 12,520 ÷ 42 ≈ 298.1 mOsm/L. The sodium loss of 40 mmol remains."
+      ],
+      [
+        "When the kidneys respond",
+        "As concentration falls, the osmotic stimulus for ADH release weakens. The collecting ducts may reclaim less water. At the same time, a low effective circulating volume can promote ADH release. To calculate the later balance we would need the urine volume, amounts of electrolytes excreted and any further gains and losses."
+      ]
+    ],
+    "example": [
+      "The same 42 litres, distributed differently",
+      "Leave kidney losses out of the calculation for now. The cells still contain 28 L × 300 mOsm/L = 8,400 mOsm. At the new concentration the volume inside the cells is 8,400 mOsm ÷ 298.1 mOsm/L ≈ 28.18 L. This leaves 42 − 28.18 = 13.82 L outside, down from 14 L. The scales cannot detect this shift."
+    ],
+    "check": [
+      "With 12,520 mOsm in total and 8,400 mOsm inside the cells, the concentration is back at 300 mOsm/L. Where is water still missing?",
+      "The total volume is 12,520 ÷ 300 ≈ 41.73 L. Inside the cells we are back to 8,400 ÷ 300 = 28 L. That leaves 13.73 L outside. The fluid outside the cells is still 0.27 L short despite the return to the original concentration."
+    ],
+    "related": [
+      [
+        "Mathematics · Equations with two unknowns",
+        "Concentration equals amount divided by volume. Knowing concentration gives just one equation for two unknowns. A second, independent piece of information such as the volume of distribution lets us find the amount."
+      ]
+    ],
+    "sources": [
+      [
+        "Body water and the distribution of osmotically effective particles",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5760509/"
+      ],
+      [
+        "Thirst and early signals during drinking",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5955721/"
+      ],
+      [
+        "Temperature, water loss and regulation by vasopressin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3798796/"
+      ]
+    ]
+  }
+]

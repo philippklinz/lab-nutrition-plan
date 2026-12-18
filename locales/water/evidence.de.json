@@ -1,0 +1,378 @@
+[
+  {
+    "id": "day",
+    "short": "Tagesbilanz",
+    "title": "Wie kann der Körper mehr Wasser abgeben, als wir trinken?",
+    "lead": "Nach dem Spaziergang steht ein Glas Wasser auf dem Tisch. Daneben liegt eine Birne. Auch ihr Saft bringt Wasser in den Körper. Eine dritte Quelle findest du erst, wenn du den Zucker der Birne in die Zellen verfolgst.",
+    "body": "Für die Tagesbilanz vergleichen wir den Wasservorrat zu Beginn und nach 24 Stunden. Die Änderung ist die Differenz zwischen Zugängen und Verlusten. Dabei nehmen wir an, dass der Verdauungstrakt und die Blase am Ende jeweils so viel Wasser enthalten wie zu Beginn.",
+    "steps": [
+      [
+        "Wasser aus dem Stoffwechsel",
+        "Beim vollständigen Abbau von Glukose mit Sauerstoff entstehen Kohlendioxid und Wasser. Auch beim Abbau von Fett entsteht Wasser. Von dieser Wasserbildung ziehen wir ab, was andere Reaktionen an Wasser verbrauchen. Den Rest zählen wir als Wasser aus dem Stoffwechsel. Das schon in der Birne enthaltene Wasser zählt zum Essen."
+      ],
+      [
+        "Vier Wege nach außen",
+        "Wasser verlässt den Körper mit Urin und Stuhl. Über die Haut verlieren wir Schweiß und selbst ohne sichtbaren Schweiß verdunstet Wasser. Beim Atmen befeuchten die Atemwege die Luft. Als Verlust zählt die Differenz zwischen dem Wasserdampf in der ausgeatmeten und der eingeatmeten Luft."
+      ],
+      [
+        "Was du nur einmal zählst",
+        "Wasser, das die Niere filtriert und gleich wieder ins Blut zurückholt, fällt aus der Rechnung heraus. Auch Schweiß, der auf der Haut verdunstet, zählt nur einmal. Das Verdunsten kühlt den Körper, kostet ihn aber kein zweites Mal dasselbe Wasser."
+      ]
+    ],
+    "example": [
+      "Ein erfundener Tag mit ausgeglichener Bilanz",
+      "1,5 L Wasser aus Getränken, 0,7 L aus dem Essen und 0,3 L aus dem Stoffwechsel ergeben 2,5 L. Über Urin, Haut, Atmung und Stuhl gehen 1,5 + 0,5 + 0,4 + 0,1 = 2,5 L verloren. Am Ende ist der Vorrat so groß wie am Anfang. Dazwischen kann er geschwankt haben. Die Zahlen dienen nur der Rechnung."
+    ],
+    "check": [
+      "Am nächsten Tag verliert der Körper über die Haut 0,4 L mehr und im Urin 0,1 L weniger. Alles andere bleibt gleich. Was ändert sich am Vorrat?",
+      "Die Verluste steigen insgesamt um 0,4 − 0,1 = 0,3 L. Bei unveränderten Zugängen sinkt der Vorrat in den 24 Stunden um 0,3 L."
+    ],
+    "related": [
+      [
+        "Hydrologie · Wasserhaushalt eines Sees",
+        "Niederschlag und Zuflüsse können die Abflüsse und die Verdunstung genau ausgleichen. Ein gleichbleibender Pegel verrät dann wenig darüber, wie viel Wasser den See durchströmt."
+      ]
+    ],
+    "sources": [
+      [
+        "Deutsche Gesellschaft für Ernährung · Die Posten einer Wasserbilanz",
+        "https://www.dge.de/wissenschaft/referenzwerte/wasser/"
+      ],
+      [
+        "Nordische Ernährungsempfehlungen · Wasserquellen, Verluste und Stoffwechsel",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710856/"
+      ]
+    ]
+  },
+  {
+    "id": "turnover",
+    "short": "Wasserumsatz",
+    "title": "Wie schnell wird das Wasser im Körper ausgetauscht?",
+    "lead": "Zwei Menschen haben abends jeweils genauso viel Körperwasser wie morgens. Trotzdem können bei einem doppelt so viele Liter durch den Körper geflossen sein wie beim anderen.",
+    "body": "Bei gleichbleibendem Vorrat ist der tägliche Wasserumsatz die Menge, die pro Tag hinzukommt und in gleicher Menge wieder abgeht. Wir zählen diesen Durchfluss einmal. Nahrung und Stoffwechsel liefern einen Teil davon. Deshalb verrät der Umsatz allein noch keine Trinkmenge.",
+    "steps": [
+      [
+        "Eine Spur im Wasser",
+        "Yosuke Yamada und sein Team werteten 2022 Daten von 5 604 Menschen aus 23 Ländern aus. Die Messungen nutzten Deuterium (²H), eine schwerere Form des Wasserstoffs, die nicht radioaktiv ist. Mit Deuterium angereichertes Wasser mischt sich mit dem Körperwasser. Wie stark sich die Markierung dabei verdünnt, verrät die Größe des Wasservorrats."
+      ],
+      [
+        "Wie die Spur verblasst",
+        "Neu hinzukommendes Wasser enthält nur den natürlichen Anteil an Deuterium. Aus einem gut durchmischten Vorrat geht mit jedem Liter ein Anteil der noch vorhandenen Markierung verloren. Bei stetigem, gleichbleibendem Austausch sinkt der Überschuss über den natürlichen Wert in gleichen Zeitabschnitten um denselben Bruchteil. Das heißt exponentielle Abnahme."
+      ],
+      [
+        "Was die Studie beobachtete",
+        "Aus Abnahmerate und Vorrat schätzte das Team den Umsatz. Er hing unter anderem mit Körperbau und körperlicher Aktivität zusammen. Bei 72 Menschen mit Messungen im Frühjahr und im Sommer war er im Sommer im Mittel höher. Um den Einfluss der Temperatur einzugrenzen, könnte man Tage mit ähnlicher Aktivität vergleichen."
+      ]
+    ],
+    "example": [
+      "Einmal 42 Liter in zwölf Tagen",
+      "Im Modell fließen 3,5 L pro Tag durch einen Vorrat von 42 L. Die Austauschrate beträgt 3,5 ÷ 42 = 1/12 pro Tag, rund 8,3 % pro Tag. In zwölf Tagen fließen 42 L ab, darunter auch neues Wasser. Für eine Näherung teilen wir diesen Zeitraum in 120 Schritte. Mit jedem Schritt geht 1/120 des gut durchmischten Vorrats ab. Der Anteil der Markierung, der übrig bleibt, ist also 119/120. Multiplizierst du 120 solcher Faktoren, erhältst du rund 37 %."
+    ],
+    "check": [
+      "Ein zweites Modell enthält 30 L und hat dieselbe Austauschrate von 1/12 pro Tag. Wie groß ist der Umsatz?",
+      "30 L × 1/12 pro Tag ergeben 2,5 L pro Tag. Derselbe Bruchteil eines kleineren Vorrats entspricht weniger Litern."
+    ],
+    "related": [
+      [
+        "Mathematik · Exponentialfunktion",
+        "Bei immer kürzeren Schritten nähert sich der Restanteil nach einem vollständigen Volumenumsatz dem Wert 1/e. Dabei ist e die Eulersche Zahl, etwa 2,718. Für zwei solche Zeitspannen multiplizierst du die Anteile. Aus e⁻¹ × e⁻¹ wird e⁻², also rund 14 %."
+      ]
+    ],
+    "sources": [
+      [
+        "Yamada und Team · Wasserumsatz in 23 Ländern, Science 2022",
+        "https://pubmed.ncbi.nlm.nih.gov/36423296/"
+      ],
+      [
+        "Originalarbeit · Isotopenmethode und Jahreszeitenvergleich in Abbildungen 1 und 4 (PDF)",
+        "https://pure.tue.nl/ws/files/240201254/science.abm8668.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": "samples",
+    "short": "Urin und Blut",
+    "title": "Was verrät eine dunkle Urinprobe über das Körperwasser?",
+    "lead": "Nach dem Spaziergang kann der Urin noch dunkel sein, obwohl ein Glas Wasser den Durst schon gestillt hat. Ein Teil des Urins war womöglich schon vor dem ersten Schluck in der Blase.",
+    "body": "Eine einzelne Portion heißt Spontanurin. Ihre Zusammensetzung hängt davon ab, was die Nieren seit der letzten Blasenentleerung ausgeschieden haben. Je nachdem, wann die Probe anfällt, erfasst sie einen anderen Abschnitt des Tages.",
+    "steps": [
+      [
+        "Von der Farbe zur Konzentration",
+        "In wenig Wasser können die gelben Farbstoffe des Urins kräftiger erscheinen. Auch Lebensmittel und Medikamente können die Farbe ändern. Die Osmolalität dagegen erfasst die Wirkung aller gelösten Teilchen pro Kilogramm Wasser. Auch farblose Stoffe wie Harnstoff und gelöste Salze tragen dazu bei."
+      ],
+      [
+        "Eine ganze Tagesmenge",
+        "Im 24-Stunden-Sammelurin sind alle Portionen eines vollen Tages vereint. Um die ausgeschiedenen Milliosmol zu berechnen, multiplizierst du die Osmolalität der Mischung mit der Masse des darin enthaltenen Wassers. Fehlt eine Portion, fehlen auch ihre Teilchen. Eine hohe Konzentration allein sagt wenig darüber aus, wie viele Teilchen insgesamt ausgeschieden wurden."
+      ],
+      [
+        "Im Blut herrschen andere Bedingungen",
+        "Die Osmolalität des Blutplasmas beschreibt die Konzentration im Plasma zum Zeitpunkt der Blutentnahme. Die Nieren können unter dem Einfluss von ADH mehr Wasser zurückholen und so den Urin konzentrieren. Gerade dadurch kann die Konzentration im Plasma fast gleich bleiben. Keiner der beiden Werte zeigt direkt, wie viele Liter Wasser der Körper enthält."
+      ]
+    ],
+    "example": [
+      "Doppelte Konzentration bei halber Wassermenge",
+      "Zwei vollständige Tagesproben im Modell enthalten unterschiedlich viel Wasser. Probe A enthält 600 mOsm/kg × 1 kg Wasser = 600 mOsm. Für B ergeben 300 mOsm/kg × 2 kg Wasser ebenfalls 600 mOsm. Wie viel davon jeweils auf Natriumionen entfällt, bleibt offen."
+    ],
+    "check": [
+      "Zwei Portionen enthalten 0,5 kg Wasser mit 600 mOsm/kg und 1,5 kg Wasser mit 200 mOsm/kg. Welche Osmolalität ergibt sich im idealen Gemisch?",
+      "Beide liefern je 300 mOsm. Für die Mischung erhältst du 600 mOsm ÷ 2 kg = 300 mOsm/kg. Ein einfacher Mittelwert von 400 mOsm/kg würde die kleinere Portion zu stark gewichten."
+    ],
+    "related": [
+      [
+        "Statistik · Gewichtetes Mittel",
+        "Jede Portion geht mit ihrem Anteil am gesamten Wasser in den Mittelwert ein. Das gleiche Prinzip gilt für die mittlere Geschwindigkeit einer Reise, wenn die einzelnen Abschnitte unterschiedlich lange dauern."
+      ]
+    ],
+    "sources": [
+      [
+        "Perrier und Team · Tageszeit, Urinproben und Osmolalität im Plasma",
+        "https://pubmed.ncbi.nlm.nih.gov/23604869/"
+      ],
+      [
+        "Übersichtsarbeit · Spontanurin, Sammelurin und Grenzen der Farbbeurteilung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10097240/"
+      ],
+      [
+        "MedlinePlus · Welche Teilchen zur Osmolalität beitragen",
+        "https://medlineplus.gov/lab-tests/osmolality-tests/"
+      ]
+    ]
+  },
+  {
+    "id": "scale",
+    "short": "Schweiß und Waage",
+    "title": "Wie kann jemand 800 Gramm Schweiß verlieren und nur 500 Gramm leichter sein?",
+    "lead": "In einer erfundenen Feldstudie zeigt die Waage vor dem Spaziergang 70,0 kg und eine Stunde später 69,5 kg. Unterwegs hat die Person etwas getrunken und war auf der Toilette.",
+    "body": "Die Waage erfasst alles, was zum Zeitpunkt der Messung auf ihr steht. Sogar ein Schluck, der noch im Magen ist, trägt schon zur gemessenen Masse bei. Um den Schweißverlust zu schätzen, müssen wir die übrigen Zu- und Abgänge der gleichen Stunde berücksichtigen.",
+    "steps": [
+      [
+        "Alle Massen in Kilogramm",
+        "Wir zählen vorerst nur Getränk, Urin und Schweiß. Zur Anfangsmasse kommt die Masse des Getränks hinzu. Ziehst du die Massen von Urin und Schweiß ab, erhältst du die Endmasse. Hätte die Person genauso viel getrunken, wie sie an Urin und Schweiß abgegeben hat, hätte die Waage beide Male dasselbe angezeigt."
+      ],
+      [
+        "Warum die Vorzeichen wechseln",
+        "Das Getränk verdeckt einen Teil der Verluste. Zur gemessenen Abnahme addierst du deshalb die Masse des Getränks und erhältst den gesamten Verlust im Modell. Davon ziehst du den Urin ab. Den verbleibenden Rest schreiben wir dem Schweiß zu."
+      ],
+      [
+        "Was die Schätzung verfälscht",
+        "Auch mit der Atemluft geht Wasser verloren. Schreiben wir diesen Verlust dem Schweiß zu, fällt die Schätzung zu hoch aus. Hinzu kommt der Massenaustausch durch eingeatmeten Sauerstoff und ausgeatmetes Kohlendioxid. Bei einem mitgewogenen nassen Hemd fällt die Schätzung zu niedrig aus. Der darin festgehaltene Schweiß fehlt in der gemessenen Abnahme."
+      ]
+    ],
+    "example": [
+      "Eine Stunde mit Getränk und Toilettenpause",
+      "Die Abnahme beträgt 70,0 − 69,5 = 0,5 kg. Mit 0,4 kg Getränk und 0,1 kg Urin ergeben sich 0,5 + 0,4 − 0,1 = 0,8 kg Schweiß. Geteilt durch eine Stunde sind das im Mittel 0,8 kg pro Stunde. Wie viel davon zur Kühlung verdunstete, lässt sich an der Waage nicht ablesen."
+    ],
+    "check": [
+      "In denselben Daten werden nachträglich 0,06 kg Nettoverlust über die Atmung berücksichtigt. Alles andere bleibt gleich. Wie verändert sich die Schätzung?",
+      "Es bleiben 0,8 − 0,06 = 0,74 kg für den Schweiß. Die 0,06 kg haben schon zur Abnahme auf der Waage beigetragen."
+    ],
+    "related": [
+      [
+        "Messtechnik · Fehlerfortpflanzung",
+        "Zeigt eine Waage beide Male genau 0,1 kg zu viel an, hebt sich dieser Fehler in der Differenz auf. Ändert sich der Fehler zwischen den Messungen, verändert er auch den geschätzten Schweißverlust."
+      ]
+    ],
+    "sources": [
+      [
+        "Baker · Messverfahren und Fehlerquellen bei der Schätzung von Schweißverlusten",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5371639/"
+      ],
+      [
+        "Baker und Team · Einfluss von Schweiß in der Kleidung auf das Messergebnis",
+        "https://pubmed.ncbi.nlm.nih.gov/28963129/"
+      ]
+    ]
+  },
+  {
+    "id": "label",
+    "short": "Salz auf dem Etikett",
+    "title": "Wie vergleichst du „Salz“ auf der Brotpackung mit „Natrium“ auf der Wasserflasche?",
+    "lead": "Auf der Brotpackung stehen Gramm Salz je 100 Gramm Brot. Die Analyse eines natürlichen Mineralwassers nennt Milligramm Natrium je Liter. Für einen Vergleich brauchst du die Masse desselben Stoffes in den beiden Portionen.",
+    "body": "Kochsalz ist Natriumchlorid. Von rund 58,5 g Natriumchlorid entfallen 23 g auf Natrium. Auf 1 g Natrium kommen also 58,5 ÷ 23 ≈ 2,54 g Kochsalz. Dieser Zusammenhang hilft, die Angabe auf dem Brot zu verstehen.",
+    "steps": [
+      [
+        "Was „Salz“ in der Tabelle bedeutet",
+        "In der üblichen EU-Nährwerttabelle steht ein Salzäquivalent. Für diesen Vergleichswert multipliziert man die gesamte Natriummasse mit dem festgelegten Faktor 2,5. Auch Natrium aus anderen Verbindungen wie Natriumhydrogencarbonat zählt mit. Wie viel Kochsalz beim Backen hinzukam, lässt sich daraus allein nicht bestimmen."
+      ],
+      [
+        "Vom Brot zur Scheibe",
+        "Die Tabelle bezieht sich in der Regel auf 100 g oder 100 mL. Ein erfundenes Brot enthält laut Tabelle 1,0 g Salz je 100 g. Eine Scheibe von 40 g enthält damit 0,40 g Salzäquivalent. Zurückgerechnet sind das 0,40 g ÷ 2,5 = 0,16 g oder 160 mg Natrium."
+      ],
+      [
+        "Was auf der Flasche steht",
+        "Für natürliches Mineralwasser gilt der Abschnitt der EU-Verordnung über die Nährwertdeklaration nicht. Die eigene Richtlinie für Mineralwasser verlangt Angaben zur analysierten Zusammensetzung mit den charakteristischen Bestandteilen. Steht dort Natrium in mg/L, kennst du die Natriummasse je Liter schon."
+      ]
+    ],
+    "example": [
+      "Ein Glas neben der Scheibe Brot",
+      "Die erfundene Analyse nennt 120 mg Natrium pro Liter. In 250 mL, also 0,25 L, stecken 120 mg/L × 0,25 L = 30 mg Natrium. Das entspricht 30 mg × 2,5 = 75 mg Salzäquivalent. Brot und Wasser liefern zusammen 160 + 30 = 190 mg Natrium."
+    ],
+    "check": [
+      "Auf einem Salatdressing stehen 0,75 g Salz je 100 mL. Wie viel Natrium steckt rechnerisch in 20 mL?",
+      "Die Portion enthält ein Fünftel von 0,75 g, also 0,15 g Salzäquivalent. Geteilt durch 2,5 ergibt das 0,06 g oder 60 mg Natrium."
+    ],
+    "related": [
+      [
+        "Analytische Chemie · Ionenbilanz",
+        "Die positive Ladung der Natriumionen kann beispielsweise durch Chlorid oder Hydrogencarbonat ausgeglichen werden. Eine Messung von Natrium allein verrät deshalb nicht, welche negativen Ionen im Wasser vorkommen."
+      ]
+    ],
+    "sources": [
+      [
+        "EU-Verordnung 1169/2011 · Artikel 29 bis 32 und Anhang I Nr. 11 (PDF)",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A02011R1169-20250401#page=21"
+      ],
+      [
+        "EU-Richtlinie 2009/54/EG · Artikel 7 zur Kennzeichnung von natürlichem Mineralwasser (PDF)",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32009L0054#page=4"
+      ]
+    ]
+  },
+  {
+    "id": "reference",
+    "short": "Referenzwerte",
+    "title": "Warum gibt es für Erwachsene unterschiedliche Literangaben pro Tag?",
+    "lead": "Eine Zahl bezieht sich auf Getränke, eine andere schließt das Wasser der Birne mit ein. Beide können in Litern pro Tag stehen. Vor dem Vergleich lohnt sich ein Blick darauf, was genau gezählt wird und für wen die Zahl gilt.",
+    "body": "Der Wasserbedarf hängt unter anderem von den Verlusten ab. Schon auf demselben Spaziergang können zwei Menschen unterschiedlich viel schwitzen. Ein Referenzwert fasst Erkenntnisse für eine Gruppe unter bestimmten Bedingungen zusammen.",
+    "steps": [
+      [
+        "Wie ein Schätzwert entsteht",
+        "Für Wasser lässt sich der durchschnittliche Bedarf einer Gruppe nicht zuverlässig bestimmen. Die Europäische Behörde für Lebensmittelsicherheit (EFSA) gibt deshalb eine als angemessen eingeschätzte Zufuhr an. Der englische Begriff dafür ist Adequate Intake, kurz AI. Die EFSA berücksichtigte bei Erwachsenen beobachtete Aufnahmemengen und Überlegungen dazu, wie konzentriert der Urin sein sollte."
+      ],
+      [
+        "Was die EFSA zusammenzählt",
+        "Für Erwachsene bei mäßiger körperlicher Aktivität und gemäßigten Temperaturen nennt die EFSA 2,0 L pro Tag für Frauen und 2,5 L für Männer. Für Schwangerschaft und Stillzeit gelten eigene Werte. In die Gesamtwasserzufuhr gehen Trinkwasser, das Wasser aus allen anderen Getränken und der Wassergehalt von Speisen ein. Das erst im Stoffwechsel gebildete Wasser bleibt bei dieser Zufuhr außen vor."
+      ],
+      [
+        "Was die DGE meint",
+        "Die Deutsche Gesellschaft für Ernährung (DGE) nennt rund 1,5 L Getränke pro Tag. Diese Empfehlung richtet sich an gesunde Erwachsene von 18 bis 65 Jahren in Deutschland, die pflanzliche und tierische Lebensmittel essen. Die Getränkemenge ist nur ein Teil dessen, was die EFSA erfasst."
+      ]
+    ],
+    "example": [
+      "Drei Zahlen aus derselben Tagesbilanz",
+      "Am erfundenen Tag liefern 1,5 L reines Wasser als Getränk und 0,7 L Wasser im Essen zusammen 2,2 L nach der Definition der EFSA. Mit 0,3 L aus dem Stoffwechsel stehen dem Körper 2,5 L zur Verfügung. Keiner dieser Werte zeigt, wie viel bei einem bestimmten Spaziergang verloren geht."
+    ],
+    "check": [
+      "Eine Tagesaufzeichnung liegt 0,2 L unter dem passenden EFSA-Wert. Ist der Wasservorrat dieser Person um 0,2 L gesunken?",
+      "Das ist offen. Der Abstand zu einem Schätzwert ist keine Wasserbilanz. Dafür fehlen die tatsächlichen Verluste und die Wasserbildung im Stoffwechsel. Aus dem Schätzwert folgt auch keine persönliche Mindestmenge."
+    ],
+    "related": [
+      [
+        "Statistik · Verteilung des Bedarfs",
+        "Der durchschnittliche Bedarf in der Ernährungswissenschaft bezeichnet die Zufuhr, die den Bedarf der Hälfte einer definierten Gruppe deckt. Bei einer als angemessen eingeschätzten Zufuhr ist diese Verteilung nicht ausreichend bekannt."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Gutachten zu Referenzwerten für Wasser",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/1459"
+      ],
+      [
+        "EFSA · Durchschnittlicher Bedarf und angemessene Zufuhr",
+        "https://www.efsa.europa.eu/de/topics/topic/dietary-reference-values"
+      ],
+      [
+        "DGE · Getränke und Zielgruppe der Ernährungsempfehlungen",
+        "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/"
+      ]
+    ]
+  },
+  {
+    "id": "trial",
+    "short": "Risiken vergleichen",
+    "title": "Was zeigen fünf Jahre Beobachtung nach einem ersten Nierenstein?",
+    "lead": "Im Urin können gelöste Stoffe Kristalle bilden, aus denen ein Nierenstein wachsen kann. Verteilt sich die gleiche Stoffmenge auf mehr Wasser, sinkt ihre Konzentration. Ob Menschen dadurch tatsächlich seltener einen weiteren Stein bekommen, lässt sich nur an den Ereignissen selbst prüfen.",
+    "body": "Das Ereignis, das eine Studie untersucht, heißt Endpunkt. An der Studie von Borghi und seinem Team nahmen Menschen nach einem ersten calciumhaltigen Nierenstein ohne erkennbare besondere Ursache teil. Wie viele von ihnen bekamen in fünf Jahren erneut einen Stein? Auch Steine, die erst auf Ultraschall- oder Röntgenbildern auffielen, zählten mit.",
+    "steps": [
+      [
+        "Wer mit wem verglichen wurde",
+        "Der Zufall entschied, wer mehr Wasser trinken sollte und wer keine besondere Vorgabe erhielt. Eine solche Zufallszuteilung heißt Randomisierung. Sie soll auch unbekannte Risikofaktoren möglichst gleichmäßig verteilen. Von den ursprünglich je 110 Personen beendeten 99 und 100 die Studie. Die Ergebnisse der übrigen 21 fehlen."
+      ],
+      [
+        "Das Risiko jeder Gruppe",
+        "Das beobachtete Risiko ist der Anteil der Personen mit mindestens einem erneuten Stein. In der Gruppe mit mehr Wasser waren es 12 von 99, also rund 12,1 %. In der Vergleichsgruppe waren es 27 von 100, also 27,0 %. Jede Person zählt höchstens einmal, auch wenn sie mehrere Steine hatte."
+      ],
+      [
+        "Was die fehlenden Daten bedeuten",
+        "In der Gruppe mit mehr Wasser fehlen elf Ergebnisse. Hatte niemand von diesen elf einen weiteren Stein, wären es insgesamt 12 von 110. Hatten alle elf einen, wären es 23 von 110. Eine systematische Auswertung von Cochrane stufte die Evidenz wegen methodischer Grenzen und der Unsicherheit der Schätzung als gering ein. Die Studie lässt offen, wie sich ein erster Stein verhindern lässt."
+      ]
+    ],
+    "example": [
+      "Zwei Arten, denselben Unterschied auszudrücken",
+      "Die absolute Risikodifferenz beträgt 12,1 % − 27,0 % = −14,9 Prozentpunkte. Für das relative Risiko teilst du den ersten Anteil durch den zweiten und erhältst (12 ÷ 99) ÷ (27 ÷ 100) ≈ 0,45. Das beobachtete Risiko lag damit bei rund 45 % des Vergleichswerts, also relativ um rund 55 % niedriger."
+    ],
+    "check": [
+      "In einem erfundenen Vergleich liegen die Risiken bei 5 % und 10 %. Wie groß sind der absolute Unterschied und die relative Abnahme gegenüber 10 %?",
+      "Der Abstand beträgt 5 Prozentpunkte. Das relative Risiko beträgt 5 ÷ 10 = 0,5. Gegenüber 10 % ist das Risiko also um die Hälfte oder 50 % niedriger."
+    ],
+    "related": [
+      [
+        "Studienplanung · Vergleichsgruppe",
+        "Die spätere PUSH-Studie verglich zusätzliche Unterstützung beim Trinken mit der üblichen Versorgung nach Leitlinie. Sie fand über zwei Jahre keinen klaren Unterschied bei erneuten Steinen mit Beschwerden. Um beide Studien zu vergleichen, muss man auch die Behandlung der Vergleichsgruppe und den Endpunkt kennen."
+      ]
+    ],
+    "sources": [
+      [
+        "Borghi und Team · Originalstudie zu erneuten Nierensteinen nach fünf Jahren, 1996",
+        "https://pubmed.ncbi.nlm.nih.gov/8583588/"
+      ],
+      [
+        "Cochrane · Zufallszuteilung, fehlende Daten und Sicherheit der Evidenz",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7012319/"
+      ],
+      [
+        "PUSH · Vergleich mit leitliniengerechter Versorgung über zwei Jahre",
+        "https://pubmed.ncbi.nlm.nih.gov/41864748/"
+      ]
+    ]
+  },
+  {
+    "id": "walk",
+    "short": "Zurück zum Glas",
+    "title": "Was hat das Glas Wasser nach dem Spaziergang in der Hitze ausgeglichen?",
+    "lead": "Der Durst lässt nach. Auf der Waage steht wieder die Zahl vom Morgen. Könnten trotzdem außerhalb der Zellen weniger Wasser und weniger Natrium vorhanden sein als vor dem Spaziergang?",
+    "body": "Wir greifen das Modell mit 42 L Körperwasser und 12 600 mOsm auf. Innerhalb und außerhalb der Zellen liegen anfangs 300 mOsm/L vor. Wir zählen nur Teilchen, die auf ihrer Seite der Zellmembran bleiben. Zunächst berücksichtigen wir allein Schweiß und reines Wasser.",
+    "steps": [
+      [
+        "Nach dem Schwitzen",
+        "Mit 1 L Schweiß gehen im Modell 80 mOsm aus dem Raum außerhalb der Zellen verloren, hier je 40 mmol Natrium und Chlorid. Es bleiben 12 520 mOsm in 41 L. Nach dem Wasserausgleich zwischen den Räumen ergeben sich 12 520 ÷ 41 ≈ 305,4 mOsm/L. Wasser ist aus den Zellen geströmt."
+      ],
+      [
+        "Vom ersten Schluck bis zur Aufnahme",
+        "Schon Signale aus Mund und Rachen können den Durst dämpfen. Solange das Wasser im Verdauungstrakt liegt, trägt es zur Masse auf der Waage bei. Erst nach dem Übertritt durch die Darmwand zählt es in unserem Modell zum Körperwasser. Über mehrere Gläser hinweg kommt im Beispiel insgesamt 1 L reines Wasser hinzu. Nach der Verteilung ergeben sich 12 520 ÷ 42 ≈ 298,1 mOsm/L. Die 40 mmol Natrium fehlen weiterhin."
+      ],
+      [
+        "Wenn die Niere reagiert",
+        "Mit sinkender Konzentration lässt der osmotische Reiz für die ADH-Freisetzung nach. Die Sammelrohre können weniger Wasser zurückholen. Zugleich kann eine schwache Füllung des Kreislaufs die ADH-Freisetzung fördern. Für die spätere Bilanz fehlen unter anderem die Urinmenge, die ausgeschiedenen Elektrolytmengen und weitere Zu- und Abgänge."
+      ]
+    ],
+    "example": [
+      "Wieder 42 Liter, anders verteilt",
+      "Wir lassen die Ausscheidung über die Niere noch einmal außer Betracht. Die Zellen enthalten weiterhin 28 L × 300 mOsm/L = 8 400 mOsm. Bei der neuen Konzentration beanspruchen sie 8 400 mOsm ÷ 298,1 mOsm/L ≈ 28,18 L. Außerhalb bleiben 42 − 28,18 = 13,82 L statt ursprünglich 14 L. Die Waage erkennt diese Verschiebung nicht."
+    ],
+    "check": [
+      "Bei 12 520 mOsm insgesamt und 8 400 mOsm in den Zellen beträgt die Konzentration wieder 300 mOsm/L. Wo fehlt noch Wasser?",
+      "Insgesamt sind es 12 520 ÷ 300 ≈ 41,73 L. In den Zellen sind wieder 8 400 ÷ 300 = 28 L. Außerhalb bleiben 13,73 L. Dort fehlen 0,27 L, obwohl die Konzentration wieder stimmt."
+    ],
+    "related": [
+      [
+        "Mathematik · Gleichungen mit zwei Unbekannten",
+        "Bei bekannter Konzentration liefert die Formel Konzentration = Menge ÷ Volumen nur eine Gleichung für zwei unbekannte Größen. Erst eine zweite, unabhängige Angabe wie das Verteilungsvolumen legt die Menge fest."
+      ]
+    ],
+    "sources": [
+      [
+        "Körperwasser und Verteilung der osmotisch wirksamen Teilchen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5760509/"
+      ],
+      [
+        "Durst und frühe Signale beim Trinken",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5955721/"
+      ],
+      [
+        "Temperatur, Wasserverlust und Regulation durch Vasopressin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3798796/"
+      ]
+    ]
+  }
+]

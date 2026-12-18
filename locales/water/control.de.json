@@ -1,0 +1,378 @@
+[
+  {
+    "id": "thirst",
+    "short": "Durst und Vasopressin",
+    "title": "Warum lässt der Durst schon beim Trinken nach?",
+    "lead": "Nach dem Spaziergang in der Hitze nimmst du die ersten Schlucke Wasser. Schon bevor sich das Wasser aus dem Glas im Körper verteilt hat, kann der Durst nachlassen.",
+    "body": "Signale aus Mund und Rachen melden dem Gehirn schon beim Schlucken, dass Wasser unterwegs ist. Diese frühe Meldung trifft dort auf Signale über die Zusammensetzung des Blutes.",
+    "steps": [
+      [
+        "Wenn Nervenzellen schrumpfen",
+        "Geht im Verhältnis zu den Salzen viel Wasser verloren, steigt die wirksame Osmolalität außerhalb der Zellen. Pro Kilogramm Wasser gibt es mehr Teilchen, die auf dieser Zeitskala die Zellmembran kaum überwinden. Durch Osmose verlieren auch bestimmte Nervenzellen im Vorderhirn Wasser. Diese Osmorezeptoren ändern beim Schrumpfen ihre elektrische Aktivität und geben das Signal weiter."
+      ],
+      [
+        "Zwei Wege, Wasser zu bewahren",
+        "Das Signal fördert den Durst und erreicht den Hypothalamus, eine Region an der Basis des Gehirns. Dort bilden Nervenzellen das Hormon Arginin-Vasopressin (AVP), das du als antidiuretisches Hormon (ADH) kennst. Ihre Fortsätze geben im Hinterlappen der Hirnanhangsdrüse mehr AVP ins Blut ab. Im Sammelrohr kann dadurch mehr Wasser zurück in den Körper gelangen."
+      ],
+      [
+        "Was sich nach dem Schlucken ändert",
+        "Die frühen Signale können Durst und AVP-Freisetzung schon dämpfen. Später gelangt Wasser aus dem Darm ins Blut. Sinkt dadurch die wirksame Osmolalität, nehmen die Osmorezeptoren wieder Wasser auf. Der ursprüngliche Reiz wird schwächer. Eine solche Antwort, die ihren eigenen Auslöser abschwächt, heißt negative Rückkopplung."
+      ]
+    ],
+    "example": [
+      "Durst und Blutwerte zu verschiedenen Zeitpunkten",
+      "Thompson und Kollegen untersuchten sieben Menschen mit vorübergehend erhöhter Natriumkonzentration im Blut. Schon innerhalb von fünf Minuten nach Trinkbeginn sanken Durst und AVP-Spiegel. Selbst nach 20 Minuten war die Änderung der mittleren Plasmaosmolalität von 306 auf 304 mOsm/kg statistisch nicht eindeutig. Das spricht für ein frühes Signal. Wie viel Wasser bereits aufgenommen war, bleibt damit offen."
+    ],
+    "check": [
+      "Ein Stoff erhöht die gemessene Osmolalität. Er durchquert die Membran der Osmorezeptoren so rasch, dass seine Konzentration bald auf beiden Seiten gleich ist. Was erwartest du nach diesem Ausgleich?",
+      "Der Stoff allein hält die Zellen nicht geschrumpft. Sein Beitrag zur gemessenen Osmolalität liefert daher keinen anhaltenden osmotischen Durstreiz."
+    ],
+    "related": [
+      [
+        "Regelungstechnik · Vorsteuerung",
+        "Wer eine erwartete Änderung schon vor ihrem Eintreten berücksichtigt, kann Verzögerungen ausgleichen. Das Schlucken liefert einen solchen Hinweis, die spätere Osmolalität zeigt das Ergebnis."
+      ]
+    ],
+    "sources": [
+      [
+        "Endotext · Bildung und Freisetzung von Vasopressin",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/"
+      ],
+      [
+        "Leib und Kollegen · Wie das Gehirn Signale aus Blut und Rachen verbindet",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5957508/"
+      ],
+      [
+        "Thompson und Kollegen · Durst und Vasopressin nach Trinkbeginn",
+        "https://pubmed.ncbi.nlm.nih.gov/3591984/"
+      ]
+    ]
+  },
+  {
+    "id": "volume",
+    "short": "Kreislauf und Volumen",
+    "title": "Warum kann der Körper bei gleichbleibender Salzkonzentration Wasser sparen?",
+    "lead": "Stell dir vor, der Körper verliert Flüssigkeit mit derselben Zusammensetzung wie die Flüssigkeit außerhalb der Zellen. Die Konzentrationen bleiben zunächst gleich. Trotzdem kann dem Kreislauf Volumen fehlen.",
+    "body": "Die Blutgefäße, die vom Herzen wegführen, heißen Arterien. Durch sie pumpt das Herz Blut zu den Organen. Wie gut die Arterien für diese Aufgabe gefüllt sind, beschreibt der Begriff effektives arterielles Blutvolumen. Dafür zählen auch die Pumpleistung des Herzens und die Weite der Gefäße.",
+    "steps": [
+      [
+        "Was die Gefäßwand meldet",
+        "Steigt der Blutdruck, dehnt sich die Wand einer elastischen Arterie. Nervenendigungen an den Halsschlagadern und am Bogen der Hauptschlagader reagieren auf diese Dehnung. Sie heißen Barorezeptoren. Sinkt der Druck, nimmt die Dehnung ab. Die Rezeptoren senden weniger elektrische Impulse pro Sekunde zum Gehirn."
+      ],
+      [
+        "Wie der Kreislauf reagiert",
+        "Daraufhin verstärkt das Gehirn die Aktivität des Sympathikus, eines Teils des unwillkürlichen Nervensystems. Das Herz schlägt schneller und viele Gefäße verengen sich. Beides stützt den Blutdruck. Ein deutlicher Druckabfall kann außerdem die Freisetzung von Vasopressin erhöhen, auch wenn die wirksame Osmolalität unverändert ist. So kann die Niere Wasser zurückhalten."
+      ],
+      [
+        "Wie Natrium das Volumen beeinflusst",
+        "Natrium und seine Gegenionen bleiben überwiegend außerhalb der Zellen. Angenommen, die Niere hält mehr davon zurück. Nimmt der Körper zugleich so viel Wasser auf und hält es zurück, dass die Konzentration annähernd gleich bleibt, wächst das Volumen außerhalb der Zellen. Das kann auch das Plasmavolumen erhöhen. Die Natriumkonzentration allein verrät dir deshalb wenig über die Füllung der Arterien."
+      ]
+    ],
+    "example": [
+      "Gleiche Natriummenge in zwei Modellräumen",
+      "Verteile gedanklich 1 960 mmol Natrium einmal auf 14 L und einmal auf 15 L. Du erhältst 1 960 mmol ÷ 14 L = 140 mmol/L und 1 960 mmol ÷ 15 L ≈ 130,67 mmol/L. Im zweiten Raum ist genauso viel Natrium vorhanden. Das ist ein Vergleich zweier Lösungen. Im Körper würde sich getrunkenes Wasser auch auf die Zellen verteilen."
+    ],
+    "check": [
+      "Ein Modellraum enthält 14 L mit 140 mmol/L Natrium. Ein Liter dieser Lösung geht verloren. Welche Änderung entgeht einer reinen Konzentrationsmessung?",
+      "Es fehlen 1 L Flüssigkeit und 140 mmol Natrium. Die übrigen 1 820 mmol in 13 L ergeben weiterhin 140 mmol/L. Eine geringere Gefäßdehnung könnte den Verlust dennoch anzeigen."
+    ],
+    "related": [
+      [
+        "Mechanik · Nachgiebigkeit von Gefäßen",
+        "Wie stark sich das Volumen eines Gefäßes bei einer bestimmten Druckänderung ändert, hängt von seiner Wand ab. Deshalb sind Druck und Volumen keine austauschbaren Messgrößen."
+      ]
+    ],
+    "sources": [
+      [
+        "Körperflüssigkeiten und Salzhaushalt · Effektives Kreislaufvolumen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2784783/"
+      ],
+      [
+        "StatPearls · Dehnung der Halsschlagader und Kreislaufreflex",
+        "https://www.ncbi.nlm.nih.gov/books/NBK537223/"
+      ],
+      [
+        "Endotext · Blutdruck als Reiz für die Vasopressinfreisetzung",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/"
+      ]
+    ]
+  },
+  {
+    "id": "renin",
+    "short": "Renin und Angiotensin",
+    "title": "Wie kann die Niere den Blutdruck im ganzen Körper beeinflussen?",
+    "lead": "Am Ende des aufsteigenden Schenkels der Henle-Schleife kommt das Nierenkanälchen wieder ganz nah an sein eigenes Filterknäuel heran. So können Zellen im Kanälchen den Nachbarzellen am Blutgefäß melden, wie konzentriert die Salzlösung dort ist.",
+    "body": "In der Wand des Gefäßes, das Blut zum Filter bringt, sitzen Zellen, die Renin freisetzen. Renin ist ein Enzym, also ein Eiweiß, das eine bestimmte chemische Reaktion beschleunigt. Es setzt im Blut eine Kette von Reaktionen in Gang.",
+    "steps": [
+      [
+        "Drei Anlässe für mehr Renin",
+        "Sinkt der Druck im zuführenden Gefäß oder sendet der Sympathikus stärkere Signale zur Niere, können die Zellen mehr Renin abgeben. Ein dritter Reiz kommt von einer Gruppe spezialisierter Zellen im Kanälchen, der Macula densa. Sie nimmt über den Transporter NKCC2 unter anderem Natrium und Chlorid auf. Bei geringem Salztransport setzt sie örtlich Botenstoffe frei, die die Reninabgabe fördern."
+      ],
+      [
+        "Zwei Schnitte im Blut",
+        "Die Leber gibt das Eiweiß Angiotensinogen ins Blut ab. Renin spaltet davon ein kurzes Stück ab, Angiotensin I. Ein zweites Enzym, das Angiotensin umwandelnde Enzym (ACE), kürzt dieses Stück weiter. So entsteht der wirksame Botenstoff Angiotensin II."
+      ],
+      [
+        "Gefäße, Gehirn und Nebenniere",
+        "Angiotensin II verengt kleine Arterien. Das erhöht den Widerstand gegen den Blutfluss und stützt den Druck. Im Gehirn kann Angiotensin II zum Durst beitragen. Wie stark dieser Beitrag beim Menschen ist, bleibt unsicher. Oberhalb der Nieren sitzen kleine Drüsen, die Nebennieren. Angiotensin II regt ihre äußere Schicht zur Abgabe des Hormons Aldosteron an. Der ganze Weg heißt Renin-Angiotensin-Aldosteron-System (RAAS)."
+      ]
+    ],
+    "example": [
+      "Weniger Salz an der Macula densa",
+      "Im Modell gelangen in derselben Zeit jeweils 100 Einheiten Salz in das Kanälchen. Einmal holt die Niere vor der Macula densa 80 Einheiten zurück, einmal 90. Bei gleichem Flüssigkeitsstrom erreichen die Messstelle 20 oder 10 Einheiten. Im zweiten Fall halbiert sich die örtliche Salzkonzentration. So kann der Reiz für Renin zunehmen, obwohl die filtrierte Salzmenge gleich bleibt."
+    ],
+    "check": [
+      "In einem Modell arbeitet Renin weiter, aber der zweite Schnitt fällt aus. Welches Produkt entsteht noch, und welche Wirkung fehlt dadurch an den Gefäßen?",
+      "Renin bildet weiterhin Angiotensin I. Ohne den Schnitt durch ACE entsteht auf diesem Weg kein neues Angiotensin II. Damit fehlt dessen Beitrag zur Gefäßverengung."
+    ],
+    "related": [
+      [
+        "Biochemie · Proteolyse",
+        "Beim Spalten einer Eiweißkette können kurze Stücke mit eigener Wirkung entstehen. Die Schnittstelle bestimmt, welches Stück ein Enzym freisetzt."
+      ]
+    ],
+    "sources": [
+      [
+        "Macula densa · Salztransport und örtliche Signale für die Reninfreisetzung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577295/"
+      ],
+      [
+        "StatPearls · Reaktionsfolge und Wirkungen des Renin-Angiotensin-Systems",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK470410/"
+      ],
+      [
+        "Leib und Kollegen · Angiotensin II und Durst bei Mensch und Tier",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5957508/"
+      ]
+    ]
+  },
+  {
+    "id": "aldosterone",
+    "short": "Aldosteron und Kalium",
+    "title": "Wie hängt die Rückgewinnung von Natrium mit der Abgabe von Kalium zusammen?",
+    "lead": "Bis die Flüssigkeit den letzten Teil des distalen Tubulus erreicht, hat die Niere schon den größten Teil des filtrierten Natriums zurückgeholt. Eine kleine Änderung auf dem letzten Stück kann daher die Ausscheidung stark verändern.",
+    "body": "Aldosteron wirkt im späten distalen Tubulus und im Sammelrohr. Betrachte wieder eine Hauptzelle im Sammelrohr. Durch dieselbe Zelle kann Natrium aus der Flüssigkeit im Rohr zurück ins Gewebe und Kalium in die Gegenrichtung gelangen.",
+    "steps": [
+      [
+        "Zwei Seiten der Hauptzelle",
+        "Auf der Gewebeseite, also basolateral, pumpt die Natrium-Kalium-Pumpe Natrium aus der Zelle und Kalium hinein. Das hält die Natriumkonzentration in der Zelle niedrig. Auf der apikalen Seite strömt Natrium aus dem Lumen durch den epithelialen Natriumkanal (ENaC) in die Zelle. Damit kann die Pumpe fortlaufend Natrium ans Gewebe weitergeben."
+      ],
+      [
+        "Was Aldosteron verändert",
+        "Aldosteron bindet im Zellinneren an ein passendes Eiweiß, seinen Rezeptor. Dieser beeinflusst, welche Eiweiße die Zelle herstellt. Einige davon sorgen dafür, dass mehr ENaC-Kanäle in der Membran bleiben. So kann mehr Natrium zurückkehren. ADH steuert hier vor allem die Durchlässigkeit für Wasser über den Einbau von Aquaporin 2. Pro zurückgeholtem Natriumion folgt deshalb keine feste Menge Wasser."
+      ],
+      [
+        "Wie eine Spannung die Kaliumabgabe begünstigt",
+        "Mit Natrium verlässt positive Ladung das Lumen. Es wird gegenüber dem Gewebe elektrisch negativer. Das erleichtert positiv geladenen Kaliumionen den Weg aus der kaliumreichen Zelle durch eigene Kanäle wie ROMK ins Rohr. Wie viel Kalium tatsächlich hineingelangt, hängt auch davon ab, wie viel Natrium hier ankommt und wie rasch die Flüssigkeit abgegebenes Kalium fortträgt."
+      ]
+    ],
+    "example": [
+      "Drei Millimol mehr zurückgewonnen",
+      "Im Modell erreichen in einem festen Zeitraum 100 mmol Natrium den letzten Abschnitt. Bei 95 mmol Rückgewinnung bleiben 100 − 95 = 5 mmol für den Urin. Bei 98 mmol bleiben 2 mmol. Die Ausscheidung sinkt um 3 von 5 mmol, also um 3 ÷ 5 = 0,60 oder 60 %. Wir nehmen an, dass kein Natrium hinzukommt."
+    ],
+    "check": [
+      "Bedeutet die zusätzliche Rückgewinnung von 3 mmol Natrium, dass genau 3 mmol mehr Kalium im Urin landen?",
+      "Nein. Natrium und Kalium passieren getrennte Kanäle. Die elektrische Spannung verbindet beide Ströme, doch auch die Kaliumkonzentrationen und der Flüssigkeitsstrom beeinflussen die Abgabe."
+    ],
+    "related": [
+      [
+        "Elektrophysik · Strom und Spannung",
+        "Verschiedene Ionen können elektrische Ladung transportieren. Eine gemeinsame Spannung koppelt ihre Ströme, ohne für zwei einzelne Ionenarten ein festes Mengenverhältnis zu erzwingen."
+      ]
+    ],
+    "sources": [
+      [
+        "Hauptzellen im Sammelrohr · Aldosteron, ENaC und Wasserkanäle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/"
+      ],
+      [
+        "Kaliumtransport · Spannung, Natriumangebot und Flüssigkeitsstrom im Nephron",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7769543/"
+      ]
+    ]
+  },
+  {
+    "id": "feedback",
+    "short": "Natriumbilanz",
+    "title": "Was veranlasst die Niere, wieder mehr Natrium auszuscheiden?",
+    "lead": "Bleibt heute mehr Natrium im Körper, kann die Niere morgen mehr davon ausscheiden. Dabei wirken auch Signale aus dem Herzen mit.",
+    "body": "Die Ausscheidung von Natrium über den Urin heißt Natriurese. Für die Natriumbilanz des ganzen Körpers ziehst du von der aufgenommenen Menge alle Verluste im selben Zeitraum ab. Dazu gehören auch Natrium im Schweiß und im Stuhl.",
+    "steps": [
+      [
+        "Eine Nachricht aus den Herzvorhöfen",
+        "Bleiben mehr Salz und Wasser im Körper, kann mehr Blut zum Herzen zurückströmen. Dabei dehnen sich die Wände der Vorhöfe, der beiden Räume, die das Blut zuerst aufnehmen. Ihre Muskelzellen setzen vermehrt ein Hormon frei, das atriale natriuretische Peptid (ANP). Es hemmt die Rückgewinnung von Natrium im Nierenkanälchen und kann die Freisetzung von Renin drosseln."
+      ],
+      [
+        "Wenn der Druck in der Niere steigt",
+        "Steigt der Druck, mit dem Blut durch die Niere fließt, kann sie mehr Natrium ausscheiden. Das heißt Drucknatriurese. Dafür muss die Filtration nicht steigen. Schon wenn die Kanälchen bei gleicher filtrierter Menge einen kleineren Anteil zurückholen, bleibt mehr im Urin. Örtliche Botenstoffe im Nierengewebe können den Rücktransport bremsen."
+      ],
+      [
+        "Wie der Rückhalt nachlässt",
+        "Mit der erhöhten Ausscheidung von Natrium und Wasser kann die Füllung der Vorhöfe wieder abnehmen. Das schwächt den Reiz für ANP. Diese negative Rückkopplung braucht Zeit. Nach einer Änderung der Zufuhr kann es mehrere Tage dauern, bis sich die mittlere Ausscheidung angepasst hat."
+      ]
+    ],
+    "example": [
+      "Zwei Tage mit derselben Zufuhr",
+      "An einem fiktiven Tag gelangen 120 mmol Natrium in den Körper. Über den Urin gehen 100 mmol verloren, über andere Wege 10 mmol. Die Bilanz beträgt 120 − 100 − 10 = +10 mmol. Am zweiten Tag steigen allein die Urinverluste auf 110 mmol. Nun gilt 120 − 110 − 10 = 0 mmol. Der Bestand bleibt an diesem Tag konstant und liegt noch 10 mmol über dem Anfangswert."
+    ],
+    "check": [
+      "Am dritten Tag bleiben Zufuhr und andere Verluste bei 120 und 10 mmol. Wie viel müsste im Urin erscheinen, damit die Bilanz über alle drei Tage null ergibt?",
+      "120 mmol. Die Tagesbilanz wäre dann 120 − 120 − 10 = −10 mmol. Zusammen ergeben die drei Tage +10 + 0 − 10 = 0 mmol."
+    ],
+    "related": [
+      [
+        "Mathematik · Bestand und Änderungsrate",
+        "Die Steigung einer Kurve des Natriumbestands zeigt die Bilanz pro Zeit. Eine waagerechte Strecke kann auf jeder Höhe liegen, auch oberhalb des Ausgangswerts."
+      ]
+    ],
+    "sources": [
+      [
+        "ANP · Freisetzung im Herzen und Wirkung in der Niere",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8950497/"
+      ],
+      [
+        "Drucknatriurese · Wie die Niere die Rückgewinnung von Natrium verändert",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4198007/"
+      ],
+      [
+        "Systematische Übersicht · Zeitlicher Zusammenhang zwischen Natriumzufuhr und Urinausscheidung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8030843/"
+      ]
+    ]
+  },
+  {
+    "id": "sweat",
+    "short": "Salz im Schweiß",
+    "title": "Warum enthält Schweiß meist weniger Salz als Blutplasma?",
+    "lead": "Beim Spaziergang bilden sich kleine Tropfen auf der Stirn. Auf dem kurzen Weg durch die Haut haben die Schweißdrüsen der Flüssigkeit schon einen Teil ihres Salzes wieder entzogen.",
+    "body": "Für die Kühlung sind vor allem die ekkrinen Schweißdrüsen zuständig. Jede ist ein dünner Schlauch. Sein aufgeknäueltes Ende bildet tief in der Haut die Flüssigkeit. Ein Ausführungsgang leitet sie zur Hautoberfläche.",
+    "steps": [
+      [
+        "Wie der erste Schweiß entsteht",
+        "Auf ein Nervensignal hin geben Zellen im Drüsenknäuel Chlorid in den Hohlraum ab. Natrium folgt vor allem zwischen den Zellen hindurch. Die gelösten Ionen ziehen durch Osmose Wasser aus dem umliegenden Gewebe nach. Dieser erste Schweiß, der Primärschweiß, ist etwa isoton zum Blutplasma."
+      ],
+      [
+        "Was der Gang zurückholt",
+        "Im Ausführungsgang gelangt Natrium über den Kanal ENaC in die Zellen der Gangwand. Ihre Natrium-Kalium-Pumpen befördern es weiter ins Gewebe. Chlorid gelangt über Chloridkanäle namens CFTR zurück. Die Gangwand lässt kaum Wasser folgen. Dem Schweiß fehlen nun Salze, während sein Volumen fast gleich bleibt. Deshalb ist er an der Oberfläche meist hypoton gegenüber dem Plasma."
+      ],
+      [
+        "Warum die Konzentration schwankt",
+        "Fließt bei derselben Person mehr Schweiß pro Minute durch den Gang, steigt der Nachschub an Natrium oft stärker als die Rückgewinnung. Ein kleinerer Anteil wird zurückgeholt. Gewöhnt sich der Körper über längere Zeit an Hitze, können die Drüsen bei gleichem Fluss mehr Salz zurückgewinnen. Auch zwischen Menschen bestehen Unterschiede."
+      ]
+    ],
+    "example": [
+      "Natrium in einem Liter Schweiß",
+      "Der Schweiß des ganzen Körpers enthält im Beispiel durchschnittlich 40 mmol Natrium pro Liter. Mit 1 L Schweiß gehen 1 L × 40 mmol/L = 40 mmol Natrium verloren. Ein Millimol Natrium wiegt rund 23 mg. Das ergibt 40 mmol × 23 mg/mmol = 920 mg Natrium. Die Chloridmenge kann von 40 mmol abweichen, denn auch andere Ionen tragen zur Ladungsbilanz bei."
+    ],
+    "check": [
+      "In einem zweiten Beispiel gehen 1,5 L Schweiß mit 30 mmol/L Natrium verloren. Ist der Natriumverlust kleiner als bei 1 L mit 40 mmol/L?",
+      "Er ist größer. 1,5 L × 30 mmol/L ergeben 45 mmol. Das höhere Volumen gleicht die niedrigere Konzentration mehr als aus."
+    ],
+    "related": [
+      [
+        "Analytische Chemie · Mischproben",
+        "Bei einer Mischung trägt jede Teilprobe entsprechend ihrem Volumen zum Mittelwert bei. Aus einer einzelnen Probe von der Stirn kannst du daher die mittlere Zusammensetzung des gesamten Schweißes kaum ableiten."
+      ]
+    ],
+    "sources": [
+      [
+        "Baker und Wolfe · Ionenkanäle, Schweißfluss und Anpassung an Hitze",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7125257/"
+      ],
+      [
+        "Baker · Messung und Unterschiede der Natriumkonzentration im Schweiß",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5371639/"
+      ]
+    ]
+  },
+  {
+    "id": "cooling",
+    "short": "Verdunstung und Wärme",
+    "title": "Warum kühlt ein Tropfen auf der Haut anders als einer, der abtropft?",
+    "lead": "Beide Tropfen kosten den Körper Wasser. Wie viel Wärme sie ihm entziehen, hängt davon ab, welcher Anteil des Wassers direkt auf der Haut verdunstet.",
+    "body": "Beim Gehen wandeln die Muskeln einen Teil der Energie aus Nährstoffen in Bewegung um. Viel Energie wird als Wärme frei. Blut bringt Wärme aus dem Körperinneren zur Haut. Dort kann sie auf den Schweiß übergehen.",
+    "steps": [
+      [
+        "Wasser wird zu Dampf",
+        "Um die Flüssigkeit zu verlassen, müssen Wassermoleküle die Anziehung ihrer Nachbarn überwinden. Dafür nehmen sie Energie aus der Umgebung auf, zum Beispiel aus der Haut. Diese Energie für den Übergang in die Gasphase heißt Verdampfungswärme, auch latente Wärme genannt. Bei Hauttemperatur rechnen wir gerundet mit 2 400 Kilojoule (kJ) pro Kilogramm Wasser. Verdunstet der Tropfen erst auf dem Boden, liefert vor allem seine dortige Umgebung diese Energie."
+      ],
+      [
+        "Was feuchte Luft ändert",
+        "Moleküle verlassen die nasse Haut, andere kehren aus der Luft zurück. Der Druckanteil des Wasserdampfs in der Luft heißt Wasserdampfdruck. Je näher er bei gleicher Hauttemperatur dem Wert an der nassen Haut kommt, desto weniger Wasser verdunstet netto. In feuchter, stiller Luft kann deshalb selbst bei starkem Schwitzen viel Schweiß ablaufen."
+      ],
+      [
+        "Wärme in der Bilanz",
+        "Zähle zur Wärme aus dem Stoffwechsel die Wärme hinzu, die der Körper etwa durch Sonnenstrahlung aufnimmt. Ziehe alle Wärmeverluste ab, darunter die Verdunstung an der Haut. Ein positiver Rest bedeutet, dass der Körper Wärme speichert. Ob er sich erwärmt, lässt sich also auch bei bekannter Verdunstung erst aus der gesamten Bilanz ableiten."
+      ]
+    ],
+    "example": [
+      "Kühlleistung während einer Stunde",
+      "Von 0,5 kg Schweiß verdunsten im Modell 60 % an der Haut. Wir behandeln Schweiß wie Wasser und ordnen die Verdampfungswärme ganz der Haut zu. Es verdunsten 0,5 kg × 0,60 = 0,30 kg. Das entzieht ihr 0,30 kg × 2 400 kJ/kg = 720 kJ. Leistung ist Energie pro Zeit. Ein Watt (W) entspricht einem Joule pro Sekunde. 1 kJ entspricht 1 000 J, eine Stunde hat 3 600 Sekunden. Im Mittel ergeben sich 720 000 J ÷ 3 600 s = 200 W."
+    ],
+    "check": [
+      "Wieder entstehen in einer Stunde 0,5 kg Schweiß. Nur 30 % verdunsten an der Haut. Wie ändern sich Wasserverlust und mittlere Kühlleistung durch Verdunstung?",
+      "Der Wasserverlust bleibt im Modell bei 0,5 kg. Die verdunstete Masse halbiert sich auf 0,15 kg. Damit halbiert sich die Kühlleistung auf 100 W."
+    ],
+    "related": [
+      [
+        "Meteorologie · Feuchtkugeltemperatur",
+        "Ein feuchtes, belüftetes Thermometer kühlt durch Verdunstung ab. Der Abstand zur Temperatur eines trockenen Thermometers hängt davon ab, wie viel Wasserdampf die Luft bereits enthält."
+      ]
+    ],
+    "sources": [
+      [
+        "Wärmebilanz des Menschen · Verdampfungswärme und abtropfender Schweiß",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397408/"
+      ],
+      [
+        "Temperaturregulation · Wärmeproduktion, Luftfeuchte und Grenzen der Verdunstung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/"
+      ]
+    ]
+  },
+  {
+    "id": "losses",
+    "short": "Verluste vergleichen",
+    "title": "Wie kann der Körper Salz verlieren und die Flüssigkeit dennoch konzentrierter werden?",
+    "lead": "Auf dem Spaziergang in der Hitze verliert der Körper mit jedem Tropfen Schweiß auch Salz. Entscheidend für die verbleibende Konzentration ist, wie viele gelöste Teilchen mit jedem Liter Wasser verschwinden.",
+    "body": "Wir kehren zum Modell mit 42 L Körperwasser zurück. In 28 L innerhalb und 14 L außerhalb der Zellen liegen jeweils 300 mOsm/L wirksame Teilchen vor. Das ergibt zusammen 42 L × 300 mOsm/L = 12 600 mOsm. Wir betrachten jeweils genau einen Verlust, ohne Trinken oder weitere Ausscheidung.",
+    "steps": [
+      [
+        "Zwei Grenzfälle für einen Liter",
+        "Geht nur Wasser verloren, verteilen sich alle 12 600 mOsm auf 41 L. Das ergibt rund 307,3 mOsm/L. Geht stattdessen 1 L isotone Flüssigkeit verloren, fehlen auch 300 mOsm. Dann ergeben 12 300 mOsm ÷ 41 L wieder 300 mOsm/L. Hier sinkt das Volumen, während die Konzentration gleich bleibt."
+      ],
+      [
+        "Schweiß zwischen den Grenzfällen",
+        "Vereinfacht enthält der Liter Schweiß nur 40 mmol ideal gelöstes Natriumchlorid. Die 40 mmol Natriumionen und 40 mmol Chloridionen ergeben zusammen 80 mOsm. Die Natriumionen sind darin schon mitgezählt. Pro Liter gehen also 220 mOsm weniger verloren als im isotonen Fall. Diese 220 mOsm bleiben zusätzlich in den 41 L zurück."
+      ],
+      [
+        "Wie die Zellen Wasser abgeben",
+        "Die Schweißdrüsen entnehmen dem Raum außerhalb der Zellen eine hypotone Flüssigkeit. Dort steigt die Konzentration wirksamer Teilchen. Wasser tritt aus den Zellen aus, bis sich die Konzentrationen im Modell ohne Druckunterschied angeglichen haben. Dann darfst du die gesamte verbliebene Teilchenmenge durch das gesamte Wasser teilen. Aus dieser Summe aller wirksamen Teilchen lässt sich die Natriumkonzentration im Blut allein nicht ablesen."
+      ]
+    ],
+    "example": [
+      "Wie sich der Verlust auf beide Räume verteilt",
+      "Es bleiben 12 600 − 80 = 12 520 mOsm in 41 L, also rund 305,4 mOsm/L. In den Zellen bleiben 28 L × 300 mOsm/L = 8 400 mOsm. Ihr neues Volumen ergibt sich aus Menge geteilt durch Konzentration. 8 400 mOsm ÷ (305,4 mOsm/L) ≈ 27,5 L. Außerhalb bleiben 41 − 27,5 = 13,5 L. Beide Räume haben hier rund einen halben Liter verloren."
+    ],
+    "check": [
+      "Eine andere Modellflüssigkeit enthält 150 mOsm/L. Wo liegt die Konzentration nach Verlust von 1 L im Vergleich zum Schweiß mit 80 mOsm/L und zur isotonen Flüssigkeit?",
+      "Dazwischen. Es bleiben 12 450 mOsm in 41 L, also rund 303,7 mOsm/L. Bei gleichem Wasserverlust bleiben weniger Teilchen als im Schweißbeispiel, aber mehr als beim isotonen Verlust."
+    ],
+    "related": [
+      [
+        "Mathematik · Gewichtetes Mittel",
+        "Die Anfangskonzentration ist der nach Volumen gewichtete Mittelwert aus verlorener und verbleibender Flüssigkeit. Liegt der verlorene Anteil unter dem Mittelwert, muss der Rest darüber liegen."
+      ]
+    ],
+    "sources": [
+      [
+        "Nose und Kollegen · Verschiebungen von Wasser zwischen den Körperräumen beim Schwitzen",
+        "https://pubmed.ncbi.nlm.nih.gov/3403475/"
+      ],
+      [
+        "Körperflüssigkeiten und Salzhaushalt · Tonizität und unterschiedliche Flüssigkeitsverluste",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2784783/"
+      ]
+    ]
+  }
+]
