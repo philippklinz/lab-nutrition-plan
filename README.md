@@ -16,12 +16,13 @@ work without JavaScript.
 | 03 | [Energiehaushalt](03_energiehaushalt.html) | [Energy balance](03_energy.html) |
 | 04 | [Kohlenhydrate](04_kohlenhydrate.html) | [Carbohydrates](04_carbohydrates.html) |
 | 05 | [Fette](05_fette.html) | [Fats](05_fats.html) |
+| 06 | [Proteine](06_proteine.html) | [Proteins](06_proteins.html) |
 
-The six remaining science topics, food explorer and meal planner are planned.
+The five remaining science topics, food explorer and meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 The nutrition mark returns to the current lab’s entry in the overview.
-Labs 02 through 05 share a chapter menu in the masthead. The menu follows the
+Labs 02 through 06 share a chapter menu in the masthead. The menu follows the
 current chapter while scrolling and shows the full list on demand. The
 content keeps the full page width. On smaller screens the button keeps
 the chapter number and the menu still lists every title.
@@ -115,11 +116,32 @@ fatty acid and trace long-chain lipids from the intestine to muscle.
   the ratio of butter to rapeseed oil changes. The model uses two cited
   Matvaretabellen entries and the EU labelling factors for energy from fat.
 
+## Lab 06 · Proteins
+
+32 chapters connect amino acids and peptide bonds to folding, enzyme activity,
+protein synthesis and human nutrition. Each chapter pairs a worked example with
+a question, a solution, background topics and sources. Follow a change in
+[haemoglobin](06_proteins.html#mutation) back to its genetic information or
+compare measured synthesis rates with claims about [muscle growth](06_proteins.html#evidence).
+
+Eleven interactive models include a [peptide builder](06_proteins.html#sequence),
+[enzyme inhibition](06_proteins.html#inhibition) and [protein quality](06_proteins.html#quality).
+The plots use explicit teaching assumptions. The two amino acid groups in the
+mixture example illustrate a limiting ratio. A full DIAAS requires the complete
+reference pattern. The food and nitrogen calculations give no personal advice.
+
+The [final tests](06_proteins.html#assessment) have ten tasks at each of three
+levels. The page marks choices and numerical answers locally. Readers assess
+written explanations with criteria and worked solutions. Separate scores show
+both contributions. No answers or marks are stored by the lab. Static examples,
+questions and solutions remain readable when JavaScript is disabled.
+
 ## Editing
 
 - The [overview](templates/overview.html), [digestion](templates/digestion.html),
   [metabolism](templates/metabolism.html), [energy](templates/energy.html),
-  [carbohydrates](templates/carbohydrates.html) and [fats](templates/fats.html) templates share a [page shell](templates/page.html).
+  [carbohydrates](templates/carbohydrates.html), [fats](templates/fats.html)
+  and [proteins](templates/protein.html) templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
   chapter openings from the same IDs and short titles. Shared presentation
@@ -146,7 +168,11 @@ fatty acid and trace long-chain lipids from the intestine to muscle.
 - Edit the fat chapters in [tools/fats.mjs](tools/fats.mjs) and illustrations
   in [tools/fat-figures.mjs](tools/fat-figures.mjs). Both language editions use
   [fats-model.js](fats-model.js). Run `node --test tests/fats.test.cjs` to check the model.
-- Run `node tools/render-overview.mjs` to refresh all twelve HTML files and
+- Protein chapter texts, figure labels and tests are in [locales/proteins](locales/proteins/).
+  [tools/protein.mjs](tools/protein.mjs) assembles the sections from that content.
+  The renderer and browser share [protein-model.js](protein-model.js).
+  Run `node --test tests/protein.test.cjs` for the model and assessment checks.
+- Run `node tools/render-overview.mjs` to refresh all fourteen HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 
@@ -159,8 +185,8 @@ The emblems are visual identifiers, not chemical structure diagrams.
 The [Modern Objectivity stylesheet](vendor/modern-objectivity-overview/modern-objectivity.css)
 is the unchanged starter at revision `18a78bc5509bf8407600e87c19b5825fbc6cbf63`,
 as vendored by Early Earth. Its [GPL-2.0-only license](vendor/modern-objectivity-overview/LICENSE) is included.
-The shared manifest includes five Latin Liberation webfonts. [energy.css](energy.css)
-also loads the Regular Latin and Math and Italic Greek subsets of Liberation Serif Web
+The shared manifest includes five Latin Liberation webfonts. [energy.css](energy.css) and
+[protein.css](protein.css) also load the Regular Latin and Math and Italic Greek subsets of Liberation Serif Web
 from [LiberationFontsWeb](https://github.com/philippklinz/LiberationFontsWeb/tree/991e89ba225875d100b5bc4048626e8b6ac93927).
 See [font authors](vendor/modern-objectivity-overview/fonts/liberation/AUTHORS)
 and the [SIL Open Font License](vendor/modern-objectivity-overview/fonts/liberation/LICENSE).

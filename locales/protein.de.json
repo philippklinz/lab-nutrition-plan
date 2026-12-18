@@ -1,0 +1,124 @@
+{
+  "title": "Proteine – Labor 06 – Ernährung",
+  "label": "Labor 06 / Proteine",
+  "footer": "Ernährung / 06 Proteine",
+  "back": "Zur Übersicht",
+  "headline": "Was ist ein",
+  "accent": "Protein?",
+  "intro": "Ein Protein besteht aus einer oder mehreren Ketten von Aminosäuren. Das Band im Bild zeigt, wie sich so eine Kette falten kann. Wie entsteht daraus ein Stoff, der Sauerstoff transportiert, eine Sehne zusammenhält oder Nahrung zerlegt?",
+  "descriptionArt": "Ein gefaltetes Protein als Bändermodell. Das Band folgt einer Kette durch mehrere spiralförmige Abschnitte. Schematische Darstellung.",
+  "path": "32 Kapitel · 3 Abschlusstests",
+  "noScript": "Alle Erklärungen, Beispielwerte und Tests mit Musterlösungen sind lesbar. Für veränderbare Modelle und die Auswertung brauchst du JavaScript.",
+  "parts": [
+    "Bausteine und Bindungen",
+    "Räumlicher Aufbau",
+    "Wie Proteine arbeiten",
+    "Aufbau und Abbau in der Zelle",
+    "Proteine in der Ernährung"
+  ],
+  "sources": "Quellen und Vertiefung",
+  "related": "Querwissen",
+  "reveal": "Antwort und Herleitung",
+  "check": "Verständnisfrage",
+  "reset": "Zurücksetzen",
+  "exam": {
+    "short": "Abschlusstests",
+    "title": "Wie gut verstehst du Proteine?",
+    "lead": "Wähle eine Stufe und löse die Aufgaben ohne Nachschlagen. Vergleiche anschließend deine Antworten mit den Lösungswegen. Bei jeder Lösung findest du das passende Kapitel zum Wiederholen.",
+    "body": "Mit JavaScript prüft das Labor Auswahlantworten und Zahlen. Bei offenen Antworten vergibst du selbst einen Punkt je erfülltem Kriterium. Die Tests dienen zur Selbsteinschätzung. Beim Neuladen gehen die Eingaben verloren.",
+    "tasks": "Aufgaben",
+    "item": "Aufgabe",
+    "answer": "Deine Antwort",
+    "decimal": "Komma oder Punkt als Dezimalzeichen",
+    "mark": "Test auswerten",
+    "restart": "Neu beginnen",
+    "clear": "Antworten löschen",
+    "cancel": "Abbrechen",
+    "result": "Auswertung",
+    "sol": "Musterlösung",
+    "flag": "Bewerte deine Antwort",
+    "empty": "Unbeantwortet",
+    "correct": "Richtig",
+    "incorrect": "Noch nicht richtig",
+    "invalid": "Gib eine Zahl ohne Einheit ein.",
+    "retry": "Antworten bearbeiten",
+    "auto": "Automatisch",
+    "self": "Selbst bewertet",
+    "total": "Gesamt",
+    "hint": "Vergleiche deine Antworten mit den Lösungen. Markiere nur Kriterien, die deine eigene Antwort bereits erfüllt hat. Leere Antworten zählen als null Punkte.",
+    "progress": "Beantwortet",
+    "points": "Punkte",
+    "goBack": "Zur Auswertung",
+    "unanswered": "Leere Antworten zählen als null Punkte.",
+    "review": "Wiederholen"
+  },
+  "labs": {
+    "sub": "Letzten Baustein entfernen",
+    "bonds": "Peptidbindungen",
+    "sum": "Freie Aminosäuren",
+    "product": "Nach Verknüpfung",
+    "codon": "Zweites Codon",
+    "peptide": "Gebildete Kette",
+    "stop": "Stopp",
+    "minimum": "Kleinerer Wert",
+    "rice": "Reis",
+    "lentils": "Linsen",
+    "total": "Protein gesamt",
+    "eaten": "Protein in der Nahrung",
+    "urine": "Stickstoff im Urin",
+    "input": "Aufnahme",
+    "loss": "Abgabe",
+    "balance": "Bilanz",
+    "chainTask": "Baue aus Glycin (G), Alanin (A) und Serin (S) eine Kette mit bis zu acht Bausteinen. Vergleiche GAS mit SAG. Die Massen sind ganzzahlig gerundet.",
+    "translateTask": "Ändere das zweite Codon. Welcher Wechsel lässt die Aminosäurefolge gleich? Welcher beendet die Übersetzung vorzeitig? Das Modell zeigt einen Ausschnitt des Standardcodes.",
+    "portionTask": "Verändere das Gewicht der gekochten Lebensmittel. Die Rechnung verwendet 7,8 g Protein pro 100 g Linsen und 3,0 g pro 100 g Reis aus den angegebenen Tabelleneinträgen.",
+    "balanceTask": "Verändere Zufuhr und Ausscheidung in einem fiktiven Tag. Die übrigen Verluste betragen zusammen 2 g Stickstoff. Der Umrechnungsfaktor beträgt 6,25."
+  },
+  "charts": {
+    "charge": [
+      "pH",
+      "–COO⁻ in %",
+      "Anteil –COO⁻",
+      "Verändere den pH-Wert. Bei welchem Wert hat die Hälfte der Carboxylgruppen ihr H⁺ abgegeben? Für diese Gruppen gilt im Modell pKₐ = 4."
+    ],
+    "stability": [
+      "T in K",
+      "ΔG in kJ/mol",
+      "ΔG der Faltung",
+      "Suche den Vorzeichenwechsel. Im Modell bleiben ΔH = −100 kJ/mol und ΔS = −0,300 kJ/(mol·K) konstant. Es beschreibt einen kleinen Temperaturbereich näherungsweise."
+    ],
+    "binding": [
+      "Freier Ligand in µmol/L",
+      "Belegte Plätze in %",
+      "Belegung",
+      "Verdopple die freie Konzentration von 2 auf 4 µmol/L. Verdoppelt sich die Belegung? Alle Bindungsstellen sind unabhängig und haben Kd = 2 µmol/L."
+    ],
+    "kinetics": [
+      "Substrat in mmol/L",
+      "v in µmol/(L·min)",
+      "Anfangsrate",
+      "Stelle die Hälfte der maximalen Rate von 120 µmol/(L·min) ein. Lies die dafür nötige Substratkonzentration ab."
+    ],
+    "inhibition": [
+      "Substrat in mmol/L",
+      "v in µmol/(L·min)",
+      "Ohne Hemmstoff",
+      "Vergleiche bei wenig und bei viel Substrat. Im kompetitiven Modell verdoppelt sich der scheinbare Km. Im rein nichtkompetitiven Modell halbiert sich die maximale Rate.",
+      "Kompetitiv",
+      "Rein nichtkompetitiv"
+    ],
+    "tracing": [
+      "Zeit in h",
+      "Signal in relativen Einheiten",
+      "Signal",
+      "Suche die Zeitpunkte, an denen sich das Signal jeweils halbiert. Das Modell nimmt eine konstante Abbaurate pro Molekül an."
+    ],
+    "quality": [
+      "Getreideanteil am Protein in %",
+      "Anteil am Referenzwert in %",
+      "Lysin",
+      "Verschiebe den Proteinanteil vom Hülsenfruchtprotein zum Getreideprotein. Finde die Mischung mit dem höchsten Wert für die jeweils knappere Gruppe. Die zwei Gruppen sind ein Rechenbeispiel.",
+      "Methionin + Cystein"
+    ]
+  }
+}

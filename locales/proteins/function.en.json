@@ -1,0 +1,312 @@
+[
+  {
+    "id": "binding",
+    "short": "Binding and affinity",
+    "title": "When is a binding site occupied?",
+    "lead": "The protein myoglobin stores oxygen in muscle. An oxygen molecule can attach to the iron in the protein’s haem group and later detach. A binding process that can run in either direction is called reversible.",
+    "body": "A substance that binds to a protein is called a ligand. Oxygen is the ligand in this example. Haemoglobin has four subunits. Myoglobin has a single oxygen binding site, which makes the calculation simpler.",
+    "steps": [
+      [
+        "Which partner binds?",
+        "A binding site can favour certain molecules. This selectivity is called specificity. Shape, charge and the positions of side chains help determine which contacts a ligand can make. The tendency of a particular partner to bind under given conditions is called its affinity."
+      ],
+      [
+        "Binding and release occur simultaneously",
+        "Let P stand for free protein and L for free ligand. Together they form a complex, PL. The equation P + L ⇌ PL allows movement in both directions. At equilibrium, on average, as many complexes form per second as break apart. Individual sites still switch between free and occupied."
+      ],
+      [
+        "How much ligand remains free?",
+        "Square brackets denote concentrations, meaning amounts of substance per unit volume. One micromole per litre is written as 1 µM. At equilibrium the dissociation constant is Kd = [P] · [L] / [PL]. Rearranging gives [PL] / [P] = [L] / Kd. At the same free ligand concentration, a smaller Kd means more complexes per free protein and therefore higher affinity."
+      ],
+      [
+        "From a ratio to a fraction",
+        "With one site per protein, the fraction of occupied sites θ (theta) is [PL] / ([P] + [PL]). Divide numerator and denominator by [PL] and substitute [P] / [PL] = Kd / [L]. This gives θ = [L] / (Kd + [L]). At [L] = Kd, half of the sites are occupied. The cooperative binding sites of haemoglobin require a more elaborate model."
+      ]
+    ],
+    "example": [
+      "Three occupied sites for every free one",
+      "A model protein has Kd = 2 µM. At [L] = 6 µM, θ = 6 / (2 + 6) = 0.75. On average, 75 out of 100 sites are occupied. At a total protein concentration of 4 µM, the bound ligand concentration is 0.75 · 4 µM = 3 µM. Adding the free 6 µM gives a total of 9 µM of ligand, provided no other partners bind it."
+    ],
+    "check": [
+      "At what free ligand concentration are exactly 90% of the sites occupied if Kd = 2 µM?",
+      "For every nine occupied sites, one is free. This gives [PL] / [P] = 9 = [L] / Kd. The required concentration is [L] = 9 · 2 µM = 18 µM."
+    ],
+    "related": [
+      [
+        "Chemical equilibrium",
+        "The law of mass action explains why a particular ratio of concentrations stays constant at equilibrium."
+      ],
+      [
+        "Fractions",
+        "A ratio of occupied to free sites can be converted into a fraction of all sites."
+      ]
+    ],
+    "sources": [
+      [
+        "RCSB PDB-101 · Myoglobin",
+        "https://pdb101.rcsb.org/motm/1"
+      ],
+      [
+        "Biology LibreTexts · Ligand binding",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Supplemental_Modules_(Biochemistry)/6._Lab_Notes_Part_2/6.3%253A_Ligand_binding"
+      ]
+    ]
+  },
+  {
+    "id": "catalysis",
+    "short": "Enzymes and catalysis",
+    "title": "How does a protein speed up a reaction?",
+    "lead": "Lactase, a protein on the lining of the small intestine, binds milk sugar, also known as lactose. It then helps break the bond between the two sugar units. The reaction consumes water and releases glucose and galactose.",
+    "body": "A substance that speeds up a reaction and is available for reuse at the end is called a catalyst. Biological catalysts are called enzymes. Most of them are proteins. The substance an enzyme acts on is called a substrate.",
+    "steps": [
+      [
+        "From binding to reaction",
+        "The active site is the region of an enzyme where the substrate binds and the reaction takes place. Folding can bring side chains together that are far apart along the sequence. One may hold the substrate in position while another positions water to attack a bond."
+      ],
+      [
+        "Why is there a barrier?",
+        "As bonds break and new ones form, the atoms pass briefly through a particularly unfavourable arrangement called the transition state. The difference in free energy between the starting state and the transition state is the free energy of activation, ΔG‡. When this barrier is high, few particles reach the transition state per second."
+      ],
+      [
+        "An alternative pathway",
+        "An enzyme can stabilise electrical charges that develop during the reaction. This makes the transition state more favourable relative to the starting state. More particles cross the barrier per unit time. If an enzyme only stabilised the bound substrate very strongly, the barrier measured from that bound state could even increase."
+      ],
+      [
+        "Which way does the reaction go?",
+        "The free energy change of the reaction, ΔG, is the difference between the final and initial states. A catalyst speeds up both forward and reverse reactions. At the same temperature and starting amounts, a closed system reaches the same chemical equilibrium sooner."
+      ]
+    ],
+    "example": [
+      "One barrier approached from two sides",
+      "In a simplified energy profile the reactants are at 0 and the products at −12 kJ/mol. Catalysis lowers the highest point from +80 to +55 kJ/mol. The forward barrier drops by 25 kJ/mol. The reverse barrier falls from 80 − (−12) = 92 to 55 − (−12) = 67 kJ/mol. The difference between the endpoints stays at −12 kJ/mol."
+    ],
+    "check": [
+      "You add a tiny amount of enzyme to a reaction at equilibrium. What changes if the enzyme binds a negligible fraction of the substances present?",
+      "More forward and reverse reactions can occur per second. Their rates remain equal, so the concentrations stay constant on average."
+    ],
+    "related": [
+      [
+        "Physical chemistry",
+        "A reaction profile plots free energy against the progress of a molecular rearrangement. The horizontal axis shows how far the rearrangement has progressed. The time it takes may vary."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax Biology 2e · Enzymes",
+        "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      ],
+      [
+        "OpenStax Organic Chemistry · Disaccharides",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ]
+    ]
+  },
+  {
+    "id": "kinetics",
+    "short": "Enzyme kinetics",
+    "title": "When is an enzyme working at full capacity?",
+    "lead": "Compare equal volumes containing the same enzyme concentration and different amounts of substrate. Measure how fast the product concentration rises at the start. This increase per unit time is the initial rate v₀. The study of such rates is called kinetics.",
+    "body": "When many active sites are free, adding substrate helps. When almost all sites are occupied, the time needed to complete each reaction largely determines the rate of further product formation. The enzyme is approaching saturation.",
+    "steps": [
+      [
+        "A model with one substrate",
+        "E stands for enzyme, S for substrate and P here for product. In the model E + S ⇌ ES → E + P the complex ES can fall apart or yield product. We measure shortly after the reaction starts, with substrate in large excess. At this stage [S] changes very little and the reverse reaction from product is negligible."
+      ],
+      [
+        "How many complexes remain at work?",
+        "The rate constant k₁ describes association. ES forms at the rate k₁ · [E] · [S]. The rate constants for release of substrate and formation of product are k₋₁ and kcat respectively. Together these processes remove ES at the rate (k₋₁ + kcat) · [ES]. Soon, almost as many complexes form as disappear per second. In this steady state, [ES] remains nearly constant while product keeps forming."
+      ],
+      [
+        "The Michaelis constant",
+        "Set the rates equal and divide by k₁. This gives [E] · [S] = Km · [ES] with Km = (k₋₁ + kcat) / k₁. The dissociation constant for binding alone would be Kd = k₋₁ / k₁. The approximation Km ≈ Kd holds here only when conversion is much slower than substrate release."
+      ],
+      [
+        "The Michaelis–Menten equation",
+        "Total enzyme concentration is [E]total = [E] + [ES]. Substitute [E] = [E]total − [ES]. Expanding and rearranging gives [E]total · [S] = [ES] · (Km + [S]). Since v₀ = kcat · [ES], the result is v₀ = Vmax · [S] / (Km + [S]). The limiting rate Vmax = kcat · [E]total describes full saturation. Setting [S] = Km gives exactly Vmax / 2."
+      ]
+    ],
+    "example": [
+      "Tripling the substrate concentration",
+      "The turnover number kcat gives the average number of molecules converted per active site per unit time at saturation. Here that is 60 per minute, or one per second. At 2 µmol of sites per litre, Vmax = 60 min⁻¹ · 2 µmol/L = 120 µmol/(L·min). For Km = 4 mmol/L, a substrate concentration of 4 mmol/L gives a rate of 60 µmol/(L·min). At 12 mmol/L the rate is 120 · 12 / 16 = 90 µmol/(L·min). That is 50% more product per unit time."
+    ],
+    "check": [
+      "What substrate concentration gives exactly 90% of Vmax if Km = 4 mmol/L?",
+      "Set 0.9 = [S] / (Km + [S]). It follows that 0.9 · Km = 0.1 · [S]. The required concentration is [S] = 9 · Km = 36 mmol/L."
+    ],
+    "related": [
+      [
+        "Calculus",
+        "The local slope of a concentration curve gives a rate. The limit of the rate at very high [S] describes saturation."
+      ],
+      [
+        "Dimensional analysis",
+        "Multiplying a concentration by a frequency per minute gives a change in concentration per minute."
+      ]
+    ],
+    "sources": [
+      [
+        "Biology LibreTexts · Enzyme kinetics",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Supplemental_Modules_(Biochemistry)/6._Lab_Notes_Part_2/6.2%3A_Enzyme_kinetics"
+      ],
+      [
+        "Chemistry LibreTexts · The Michaelis-Menten Mechanism",
+        "https://chem.libretexts.org/Courses/University_of_Wisconsin_Oshkosh/Chem_370%3A_Physical_Chemistry_1_-_Thermodynamics_%28Gutow%29/07%3A_Kinetic_Mechanisms_2/7.02%3A_The_Michaelis-Menten_Mechanism"
+      ]
+    ]
+  },
+  {
+    "id": "inhibition",
+    "short": "Enzyme inhibition",
+    "title": "How can we recognise enzyme inhibition?",
+    "lead": "You repeat the measurement with an additional substance. The initial rate falls. A substance that reduces enzyme activity is called an inhibitor. Here we consider inhibitors that can detach again.",
+    "body": "Measure rates at several substrate concentrations, both with and without inhibitor. Keep the amount of enzyme per unit volume, pH and temperature constant. Compare Vmax and the substrate concentration needed for half the maximum rate.",
+    "steps": [
+      [
+        "When two partners compete",
+        "In competitive inhibition, substrate and inhibitor binding are mutually exclusive. One possible reason is a shared binding site. The more substrate there is, the more often it binds to newly available enzyme. At very high substrate concentrations, the rate approaches the same Vmax as without inhibitor. Reaching half the maximum rate now requires more substrate."
+      ],
+      [
+        "When the inhibitor blocks turnover",
+        "In pure noncompetitive inhibition, the inhibitor binds equally well to free enzyme and to the ES complex. As long as the inhibitor is bound, the affected enzyme makes no product. Even abundant substrate cannot restore this lost activity. Vmax falls. The concentration required for half the new Vmax stays the same. With unequal affinities, mixed inhibition can change both values."
+      ],
+      [
+        "Calculating the changes",
+        "The values observed under inhibition are called apparent parameters. For these two ideal cases the factor α = 1 + [I] / Ki describes the change. [I] is the free inhibitor concentration and Ki is its dissociation constant for free enzyme. In competitive inhibition replace Km with α · Km. In pure noncompetitive inhibition replace Vmax with Vmax / α. Use the adjusted value in the Michaelis–Menten equation."
+      ]
+    ],
+    "example": [
+      "Two routes to a slower reaction",
+      "Without inhibition, Km = 4 mmol/L and Vmax = 120 µmol/(L·min). At [I] = Ki, α = 2. With 4 mmol/L substrate, competitive inhibition gives v₀ = 120 · 4 / (8 + 4) = 40 µmol/(L·min). Pure noncompetitive inhibition gives v₀ = 60 · 4 / (4 + 4) = 30 µmol/(L·min). Without inhibitor the rate would be 60 µmol/(L·min)."
+    ],
+    "check": [
+      "Under otherwise identical conditions Vmax drops from 120 to 60 and Km remains constant. Which model fits? What else could produce the same result?",
+      "Pure noncompetitive inhibition fits. Half as much functional enzyme also halves Vmax, since Vmax = kcat · [E]total. Check enzyme amount and stability in a control sample. A curve alone cannot establish the exact binding site."
+    ],
+    "related": [
+      [
+        "Experimental design",
+        "A control sample contains the same amount of the same solvent as the test sample. This helps separate the effects of solvent and inhibitor."
+      ],
+      [
+        "Curve fitting",
+        "Nonlinear regression estimates Km and Vmax together from data. Measurements near saturation help constrain the limiting rate."
+      ]
+    ],
+    "sources": [
+      [
+        "NCBI Assay Guidance Manual · Models of enzyme inhibition",
+        "https://www.ncbi.nlm.nih.gov/books/NBK92001/table/enzymemoa.T.summary_of_competitive_nonco/"
+      ],
+      [
+        "Chemistry LibreTexts · Enzyme inhibition",
+        "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_for_the_Biosciences_%28LibreTexts%29/10%3A_Enzyme_Kinetics/10.05%3A_Enzyme_Inhibition"
+      ],
+      [
+        "Biology LibreTexts · Enzyme kinetics",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Supplemental_Modules_(Biochemistry)/6._Lab_Notes_Part_2/6.2%3A_Enzyme_kinetics"
+      ]
+    ]
+  },
+  {
+    "id": "transport",
+    "short": "Membrane transport",
+    "title": "How does glucose cross the intestinal wall?",
+    "lead": "After milk sugar is broken down, glucose is present in the small intestine. To reach the blood it must enter an intestinal cell and leave on the other side. Another property of proteins helps here. They can change shape when they bind a molecule.",
+    "body": "The basic structure of a cell membrane is a double layer of fat-like molecules called lipids. Their water-repelling tails face the interior of the layer. Polar glucose molecules and charged particles called ions cross this region very slowly on their own.",
+    "steps": [
+      [
+        "A binding site switches sides",
+        "A transport protein called a carrier opens its binding site to each side of the membrane in turn. Under typical conditions after a meal, glucose concentration is higher inside the intestinal cell than on the blood side. The carrier GLUT2 then lets more glucose molecules out than in. This transport follows the concentration gradient and is called passive."
+      ],
+      [
+        "What drives uptake?",
+        "On the side facing the intestine, the cell can also absorb glucose against its concentration gradient. The carrier SGLT1 couples the entry of one glucose molecule to the entry of two positively charged sodium ions (Na⁺). Inside the cell, sodium concentration is lower and electrical potential more negative than outside. Both favour sodium entry. Together these differences form the electrochemical gradient."
+      ],
+      [
+        "A pump maintains the gradient",
+        "Each influx adds sodium to the cell. The sodium–potassium pump on the blood side transports three Na⁺ out and two potassium ions (K⁺) in per cycle. Breaking down one molecule of adenosine triphosphate (ATP) supplies the energy. The pump uses ATP directly, a process called primary active transport. SGLT1 uses the resulting gradient for secondary active transport."
+      ]
+    ],
+    "example": [
+      "Accounting for three glucose molecules",
+      "Three transport cycles through SGLT1 bring 3 · 2 = 6 Na⁺ into the cell. To remove those six ions the pump requires 6 / 3 = 2 cycles. This consumes two ATP molecules and brings four K⁺ into the cell. This partial calculation leaves out other ion currents and the rest of the cell’s energy expenditure."
+    ],
+    "check": [
+      "The pump stops, but the sodium gradient remains for a while. How does this affect the ability of SGLT1 to take up glucose against its gradient?",
+      "At first the existing gradient can still drive transport. As the electrochemical gradient weakens, less energy becomes available. Eventually it can no longer drive uptake against the given glucose gradient."
+    ],
+    "related": [
+      [
+        "Electrostatics",
+        "A voltage difference across a membrane influences the direction in which charged particles move."
+      ],
+      [
+        "Diffusion",
+        "Random movements in both directions can add up to a net flow in one direction."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax Biology · Active transport",
+        "https://openstax.org/books/biology/pages/5-3-active-transport"
+      ],
+      [
+        "SLC5 family · Sodium-coupled glucose transport",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7462921/"
+      ],
+      [
+        "OpenStax Anatomy and Physiology · The cell membrane",
+        "https://openstax.org/books/anatomy-and-physiology/pages/3-1-the-cell-membrane"
+      ]
+    ]
+  },
+  {
+    "id": "mutation",
+    "short": "Mutation and function",
+    "title": "How can one amino acid change the shape of a blood cell?",
+    "lead": "Red blood cells change shape to pass through narrow vessels. Inside them, haemoglobin binds oxygen and releases it in tissues. A change on the protein surface can cause problems at the very moment oxygen is released.",
+    "body": "A permanent change in the sequence of the units that make up genetic material is called a mutation. It can cause a different amino acid to be incorporated at a specific position during protein synthesis. Haemoglobin shows how the consequences can extend to an entire cell.",
+    "steps": [
+      [
+        "From sequence to surface",
+        "The most common adult haemoglobin, HbA, contains two α and two β chains. Position 6 of the mature β chain is occupied by glutamate (Glu). Its side chain carries a negative charge at blood pH and is in contact with water. The HbS variant has valine (Val) at this position. Its side chain is uncharged and water-repelling. The shorthand β6 Glu → Val describes this substitution."
+      ],
+      [
+        "From contact to fibre",
+        "When haemoglobin releases oxygen, its subunits shift relative to each other. In the low-oxygen form, the valine on HbS fits into a water-repelling pocket on another haemoglobin molecule. At a sufficiently high HbS concentration, these contacts can repeat. Many individual haemoglobin molecules assemble into long fibres. This process is called polymerisation."
+      ],
+      [
+        "From fibre to cell",
+        "Bundles of fibres stiffen the red blood cell and can bend it into a sickle shape. This can impede blood flow in small vessels. The amount of HbS present and the amount of oxygen bound to it both influence this effect. The amino acid substitution alone cannot predict the course of sickle cell disease."
+      ]
+    ],
+    "example": [
+      "Four samples separate two influences",
+      "Compare solutions of HbA and HbS at the same protein concentration under high and low oxygen conditions. Keep temperature, pH and observation time the same. Examine all four samples with the same microscopy technique. If fibres appear only in the low-oxygen HbS sample, this supports an interaction between protein variant and oxygen availability. The low-oxygen HbA sample tests whether low oxygen alone explains the effect."
+    ],
+    "check": [
+      "Building an amino acid chain and forming an HbS fibre both produce long structures. How do the bonds differ?",
+      "Covalent peptide bonds join the units of the amino acid chain. Many weaker, noncovalent contacts hold already assembled haemoglobin molecules together in the HbS fibre. A substitution within a chain thus changes the contacts between molecules."
+    ],
+    "related": [
+      [
+        "Genetics",
+        "Numbering in a mature protein can differ from numbering in the newly made chain if an amino acid is removed from the beginning."
+      ],
+      [
+        "Fluid mechanics",
+        "A cell’s ability to deform affects how easily it can pass through a narrow section of a vessel."
+      ]
+    ],
+    "sources": [
+      [
+        "RCSB PDB-101 · Hemoglobin",
+        "https://pdb101.rcsb.org/motm/41"
+      ],
+      [
+        "Pathophysiology of Sickle Cell Disease · HbS polymerization",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053558/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,145 @@
+{
+  "protein": [
+    "One amino acid",
+    "One chain",
+    "The same chain folded",
+    "Each bead represents one unit. Matching colours identify the same kind of unit. Both chain views have the same sequence."
+  ],
+  "amino": [
+    "Amino group",
+    "Carboxyl group",
+    "Side chain",
+    "General structure with a variable group R. This drawing shows connectivity. In water, charge depends on pH."
+  ],
+  "side-chains": [
+    "Glycine",
+    "Alanine",
+    "Serine",
+    "Aspartate",
+    "Lysine",
+    "Only side chains are shown. The dash on the left connects each group to the α-carbon. Charges show typical forms at pH 7."
+  ],
+  "peptide": [
+    "Glycine",
+    "Alanine",
+    "Glycylalanine",
+    "The gold bond joins the two residues. The overall balance includes one molecule of water. The scheme omits the reaction mechanism at the ribosome."
+  ],
+  "backbone": [
+    "Rotatable",
+    "Nearly rigid",
+    "Rotatable",
+    "The shaded peptide group is nearly planar. The diagram marks φ on the left residue and ψ on the right. Each internal residue has both angles."
+  ],
+  "secondary": [
+    "α-helix",
+    "β-sheet",
+    "Dashed lines show selected hydrogen bonds. They form within one helix or between adjacent strands. Arrows mark chain direction."
+  ],
+  "folding": [
+    "Cysteine 8",
+    "Cysteine 60",
+    "One disulfide bridge",
+    "Distant parts of one chain come into contact. The two gold sulphur atoms form a covalent bond."
+  ],
+  "assembly": [
+    "Four subunits",
+    "Haem with O₂",
+    "The haemoglobin molecule shown has two alpha and two beta chains. Here all four haem groups carry oxygen."
+  ],
+  "heat": [
+    "Folded",
+    "Unfolded",
+    "Cleaved",
+    "Follow the links between beads. Unfolding keeps them intact. Only the bottom row shows cleavage of a peptide bond."
+  ],
+  "catalysis": [
+    "Free energy",
+    "Without enzyme",
+    "With enzyme",
+    "Reaction progress",
+    "Both paths start and end at the same levels. These profiles simplify the reaction to one barrier. The horizontal axis does not show time."
+  ],
+  "transport": [
+    "Gut",
+    "Intestinal cell",
+    "Blood side",
+    "Glucose",
+    "SGLT1 moves two sodium ions with each glucose. GLUT2 allows glucose to leave down its gradient. The pump at the lower right uses ATP."
+  ],
+  "mutation": [
+    "Position 6",
+    "Glutamate",
+    "Valine",
+    "Part of the mature beta chain. Each letter represents an amino acid. The substitution at position six changes the side chain charge."
+  ],
+  "information": [
+    "Same position",
+    "Glutamate",
+    "Valine",
+    "Read the mRNA from 5′ to 3′. The middle letter changes from A to U. These are alternative codons at the same position."
+  ],
+  "transcription": [
+    "Coding DNA strand",
+    "DNA template strand",
+    "RNA transcript",
+    "Read each line from left to right. The template runs from 3′ to 5′ in this drawing. The new RNA grows from 5′ to 3′."
+  ],
+  "targeting": [
+    "Cytosol",
+    "Channel",
+    "ER",
+    "Golgi",
+    "Vesicle",
+    "Outside",
+    "The gold dot represents the future secreted protein. After passing through the ER channel, it stays inside the compartments until the vesicle fuses with the cell membrane."
+  ],
+  "turnover": [
+    "Synthesis",
+    "Pool",
+    "Breakdown",
+    "Cell A",
+    "Cell B",
+    "The cells contain the same number of molecules of this protein. Arrow labels show molecules per hour."
+  ],
+  "digestion": [
+    "Stomach",
+    "Small intestine",
+    "Gut wall",
+    "Follow twelve units of one chain. Proteases produce shorter peptides. Single amino acids and short peptides remain for uptake."
+  ],
+  "uptake": [
+    "Gut lumen",
+    "Gut cell",
+    "Portal vein",
+    "Amino acid",
+    "Peptide",
+    "Amino acids and small peptides use distinct routes into the intestinal cell. Most absorbed peptides are further broken down there."
+  ],
+  "essential": [
+    "Histidine",
+    "Isoleucine",
+    "Leucine",
+    "Lysine",
+    "Methionine",
+    "Phenylalanine",
+    "Threonine",
+    "Tryptophan",
+    "Valine",
+    "The nine indispensable amino acids for adults and their one-letter codes."
+  ],
+  "nitrogen": [
+    "Alanine",
+    "Glutamate",
+    "Pyruvate",
+    "α-Ketoglutarate",
+    "Amino group transfer",
+    "The gold path traces nitrogen. Alanine’s carbon skeleton remains in pyruvate. This reaction can run in either direction."
+  ],
+  "evidence": [
+    "Milk",
+    "Plant blend",
+    "Synthesis rate in % per hour",
+    "Means over five hours. The gap between bar lengths shows the observed difference. Variability is omitted."
+  ]
+}

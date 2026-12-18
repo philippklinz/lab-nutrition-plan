@@ -1,0 +1,320 @@
+[
+  {
+    "id": "information",
+    "short": "Genetischer Code",
+    "title": "Woher kommt die Reihenfolge der Aminosäuren?",
+    "lead": "Beim Hämoglobin kann der Austausch eines einzigen Bausteins das Verhalten des ganzen Proteins verändern. Was legt fest, welcher Baustein an diese Stelle kommt?",
+    "body": "Die Zelle speichert die Information für die Reihenfolge in einem zweiten Kettentyp, der DNA. Die Aminosäuren für den Bau entnimmt sie ihrem Vorrat. Wie kann eine Kette die Reihenfolge einer anderen festlegen?",
+    "steps": [
+      [
+        "Vier Zeichen für die Erbinformation",
+        "DNA steht für Desoxyribonukleinsäure. Ein Baustein der DNA heißt Nukleotid und besteht aus Zucker, Phosphat und einer chemischen Gruppe, der Base. Zucker und Phosphat bilden das Rückgrat. Die vier üblichen Basen heißen Adenin, Cytosin, Guanin und Thymin. Ihre Abfolge schreiben wir mit A, C, G und T."
+      ],
+      [
+        "Eine Nachricht aus RNA",
+        "Ein proteincodierendes Gen ist ein DNA-Abschnitt, der die Information für eine Aminosäurekette enthält. Die Zelle stellt davon eine Arbeitskopie aus Ribonukleinsäure her. Diese RNA enthält einen etwas anderen Zucker und verwendet Uracil (U) anstelle von Thymin. Die fertig verarbeitete Nachricht heißt Boten-RNA oder mRNA."
+      ],
+      [
+        "Warum drei Buchstaben zusammengehören",
+        "Für 20 verschiedene Aminosäuren wären einzelne Buchstaben zu wenig. Auch Paare ergeben nur 4 × 4 = 16 Möglichkeiten. Dreiergruppen erlauben 4 × 4 × 4 = 64. Im übersetzten Abschnitt der mRNA bildet jeweils eine solche Gruppe ein Codon. Im genetischen Standardcode stehen 61 Codons für Aminosäuren, drei signalisieren das Ende. Mehrere Codons können dieselbe Aminosäure bezeichnen."
+      ]
+    ],
+    "example": [
+      "Ein Buchstabe verändert das Hämoglobin",
+      "Im Gen für die β-Kette des Hämoglobins kann sich die DNA so ändern, dass in der mRNA aus GAG die Folge GUG wird. GAG steht für Glutamat, GUG für Valin. Damit wird an dieser Stelle eine negativ geladene Seitenkette durch eine wasserabweisende ersetzt. Das erklärt den Zusammenhang zwischen der Änderung im Erbgut und der veränderten Oberfläche des Proteins."
+    ],
+    "check": [
+      "GAA und GAG stehen beide für Glutamat. Was lässt sich aus einem Wechsel von GAA zu GAG über diese Stelle der Kette sagen?",
+      "Wenn das Codon im selben Zusammenhang gelesen wird, bleibt dort Glutamat. Eine Änderung der Basenfolge kann also die Aminosäurefolge unverändert lassen. Ob sich die Menge des gebildeten Proteins ändert, lässt sich daraus allein nicht schließen."
+    ],
+    "related": [
+      [
+        "Kombinatorik",
+        "Mit der Produktregel kannst du zählen, wie viele verschiedene Wörter einer festen Länge ein Alphabet erlaubt."
+      ],
+      [
+        "Organische Chemie",
+        "Am zweiten Kohlenstoffatom trägt Ribose eine OH-Gruppe. Bei der Desoxyribose der DNA steht an dieser Stelle ein H-Atom."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · From DNA to RNA",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26887/"
+      ],
+      [
+        "Alberts et al. · From RNA to Protein",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      ],
+      [
+        "Structure-function relations of human hemoglobins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1484532/"
+      ]
+    ]
+  },
+  {
+    "id": "transcription",
+    "short": "Transkription",
+    "title": "Wie entsteht aus einem DNA-Abschnitt eine lesbare Nachricht?",
+    "lead": "Im Zellkern einer menschlichen Drüsenzelle liegt der größte Teil ihrer DNA. Die Aminosäureketten für ihre Verdauungsenzyme entstehen außerhalb des Kerns. Die mRNA bringt die Information dorthin.",
+    "body": "Das Umschreiben eines DNA-Abschnitts in RNA heißt Transkription. Um die RNA selbst herzuleiten, musst du zwei Dinge wissen. Welcher DNA-Strang dient als Vorlage und in welche Richtung verläuft er?",
+    "steps": [
+      [
+        "Zwei Stränge mit entgegengesetzter Richtung",
+        "Die DNA besteht meist aus zwei Strängen. Dabei paart sich A mit T und G mit C. Jeder Strang hat zwei unterschiedliche Enden. Man nennt sie 5′ und 3′, gesprochen fünf Strich und drei Strich, nach den nummerierten Kohlenstoffatomen im Zucker. Liegt links am einen Strang das 5′-Ende, liegt dort am anderen das 3′-Ende. Die Stränge verlaufen antiparallel."
+      ],
+      [
+        "Nur ein Strang dient dem Gen als Vorlage",
+        "Der Vorlagenstrang heißt auch Matrizenstrang. Das Enzym RNA-Polymerase II liest ihn von 3′ nach 5′. Es setzt am 3′-Ende der wachsenden RNA jeweils das passende Nukleotid an. Gegenüber A steht U, gegenüber T steht A, gegenüber G steht C und gegenüber C steht G. Die RNA wächst also von 5′ nach 3′."
+      ],
+      [
+        "Aus der ersten Abschrift wird reife mRNA",
+        "Bei vielen menschlichen Genen werden Abschnitte der Abschrift entfernt. Diese heißen Introns. Beim Spleißen werden die verbleibenden Stücke, die Exons, verbunden. Unterschiedliche Kombinationen können aus demselben Gen verschiedene Proteine hervorbringen. Eine Schutzkappe am 5′-Ende und meist eine Kette aus A-Bausteinen am 3′-Ende helfen, die Nachricht zu stabilisieren. Die reife mRNA gelangt durch eine Kernpore nach außen."
+      ]
+    ],
+    "example": [
+      "Eine Abschrift mit zwölf Buchstaben",
+      "Nimm als vereinfachte Vorlage ohne Intron den Abschnitt 3′–TAC CTT CCA ATT–5′. Aus TAC wird AUG, aus CTT wird GAA. Insgesamt entsteht 5′–AUG GAA GGU UAA–3′. Der gegenüberliegende DNA-Strang heißt codierender Strang. In 5′-nach-3′-Richtung stimmt er hier bis auf T statt U mit der RNA überein."
+    ],
+    "check": [
+      "Diesmal ist die DNA-Vorlage als 5′–TTC–3′ angegeben. Wie lautet die RNA in der üblichen Schreibweise von 5′ nach 3′?",
+      "Lies die Vorlage vom 3′-Ende aus, hier also von rechts nach links. Du erhältst C, T, T. Die passenden RNA-Basen ergeben 5′–GAA–3′."
+    ],
+    "related": [
+      [
+        "Strukturchemie",
+        "Die Nummerierung der Kohlenstoffatome in einem Zuckerring erklärt die Bezeichnungen 3′ und 5′."
+      ],
+      [
+        "Zellbiologie",
+        "Kernhülle und Kernporen erklären, wie große Moleküle zwischen Zellkern und Zellplasma wechseln."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · From DNA to RNA",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26887/"
+      ]
+    ]
+  },
+  {
+    "id": "translation",
+    "short": "Translation",
+    "title": "Wie wird aus der Nachricht eine Aminosäurekette?",
+    "lead": "Die mRNA enthält eine Folge von Basen. Zwischen einem Codon und seiner Aminosäure fehlt noch die physische Verbindung. Diese Aufgabe übernimmt eine kleine Transport-RNA, die tRNA.",
+    "body": "Die Übersetzung der Nachricht in eine Kette heißt Translation. Sie findet am Ribosom statt, einem Komplex aus RNA und Proteinen. Dort treffen die mRNA und die mit Aminosäuren beladenen tRNAs zusammen.",
+    "steps": [
+      [
+        "Die tRNA verbindet zwei Arten von Erkennung",
+        "Eine tRNA trägt an einem Ende eine Aminosäure. Drei Basen an einer anderen Stelle bilden das Anticodon. Es kann sich antiparallel an ein passendes Codon der mRNA anlagern. Zum Beispiel paart sich 3′–UAC–5′ mit 5′–AUG–3′. Ein spezielles Enzym, eine Aminoacyl-tRNA-Synthetase, erkennt die passende tRNA und koppelt die richtige Aminosäure an sie. Dazu nutzt es den Energieträger ATP."
+      ],
+      [
+        "Der Start legt das Leseraster fest",
+        "Meist beginnt die Translation an einem AUG in passender Umgebung. Die erste tRNA bringt Methionin. Das Ribosom rückt auf der mRNA vom 5′- zum 3′-Ende jeweils drei Basen weiter. So bestimmt der Start, welche Buchstaben zusammen ein Codon bilden. Diese Einteilung heißt Leseraster."
+      ],
+      [
+        "Die Kette wechselt ihren Träger",
+        "Im Ribosom liegen die tRNA mit der bisherigen Kette und die nächste beladene tRNA nebeneinander. Ribosomale RNA katalysiert die Übertragung der Kette auf die Aminogruppe des neuen Bausteins. Eine Peptidbindung entsteht. Die Kette wächst am C-Ende. Die entladene tRNA kann erneut beladen werden."
+      ],
+      [
+        "Ein Stopp gibt die Kette frei",
+        "Bei UAA, UAG oder UGA bindet im Standardfall ein Freisetzungsfaktor. Mit seiner Hilfe spaltet Wasser die Bindung zwischen Kette und letzter tRNA. Das Stoppcodon selbst liefert keine Aminosäure."
+      ]
+    ],
+    "example": [
+      "Zwölf Basen, drei Bausteine, zwei Peptidbindungen",
+      "Im verkürzten Modell 5′–AUG GAA GGU UAA–3′ ergibt AUG Methionin, GAA Glutamat und GGU Glycin. UAA beendet die Translation. Vom N- zum C-Ende liest sich das kurze Peptid Met–Glu–Gly. Drei Bausteine sind durch zwei Peptidbindungen verbunden."
+    ],
+    "check": [
+      "Eine tRNA passt zu GAA, trägt aber versehentlich Valin. Was geschieht, wenn das Ribosom sie so akzeptiert?",
+      "Es wird Valin anstelle von Glutamat eingebaut. Die Paarung von Codon und Anticodon stimmt trotzdem. Daher ist das richtige Beladen der tRNA ein eigener entscheidender Schritt."
+    ],
+    "related": [
+      [
+        "Energetik",
+        "Die Kopplung chemischer Reaktionen erklärt, wie der Verbrauch von ATP das Beladen der tRNA ermöglicht."
+      ],
+      [
+        "Katalyse",
+        "Katalytisch aktive RNA heißt Ribozym. Das Ribosom ist ein Beispiel für Katalyse durch RNA."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · From RNA to Protein",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      ],
+      [
+        "Basic Neurochemistry · Amino Acids in Proteins",
+        "https://www.ncbi.nlm.nih.gov/books/NBK20381/"
+      ]
+    ]
+  },
+  {
+    "id": "targeting",
+    "short": "Sortierung und Faltung",
+    "title": "Wie gelangt ein Verdauungsenzym aus der Zelle nach draußen?",
+    "lead": "Das Enzym Amylase spaltet Stärke im Speichel. Es entsteht aber im Inneren einer Drüsenzelle. Wie überwindet ein so großes, wasserlösliches Protein die Zellmembran?",
+    "body": "Membranen teilen das Zellinnere in Räume, sogenannte Kompartimente. Für Amylase beginnt der Weg nach draußen schon während der Translation. Ein kurzer Abschnitt ihrer Kette legt fest, in welchen Raum sie zuerst gelangt.",
+    "steps": [
+      [
+        "Ein Signal an der wachsenden Kette",
+        "Die Translation beginnt im Zytosol. So heißt die wässrige Umgebung zwischen den spezialisierten Strukturen der Zelle, den Organellen. Am N-Ende der entstehenden Kette erscheint ein Abschnitt mit vielen wasserabweisenden Seitenketten, das Signalpeptid. Ein Komplex aus RNA und Proteinen erkennt es. Dieses Signalerkennungspartikel (SRP) führt das Ribosom zu einem passenden Rezeptor an einem Membrannetz, dem endoplasmatischen Retikulum (ER)."
+      ],
+      [
+        "Durch einen Kanal ins ER",
+        "Das Ribosom dockt an einen Kanal in der ER-Membran an. Während die Kette wächst, gelangt sie durch den Kanal in den Innenraum des ER. Das Signalpeptid wird dabei abgespalten. Andere Proteine, sogenannte Chaperone, binden vorübergehend an die unfertige Kette. So können sie verhindern, dass freiliegende wasserabweisende Bereiche verschiedener Ketten zusammenkleben."
+      ],
+      [
+        "Qualitätskontrolle vor dem Weitertransport",
+        "Bleiben normalerweise verborgene Abschnitte zugänglich, können Chaperone ein Protein länger im ER zurückhalten. Es erhält weitere Gelegenheit zur Faltung. Dauerhaft fehlgefaltete Ketten können ins Zytosol zurückgelangen und dort abgebaut werden."
+      ],
+      [
+        "Der Innenraum öffnet sich nach außen",
+        "Kleine membranumhüllte Bläschen, die Vesikel, transportieren gefaltete Amylase zum Golgi-Apparat. Dort wird die Fracht weiterverarbeitet und sortiert. Schließlich verschmilzt die Membran eines gefüllten Vesikels mit der Zellmembran. Sein Innenraum öffnet sich nach außen und setzt die Amylase frei. Dieser Vorgang heißt Exozytose."
+      ]
+    ],
+    "example": [
+      "Welche Membran durchquert die Kette?",
+      "Verfolge eine einzelne Amylase. Auf dem Weg vom Zytosol in den Innenraum des ER tritt sie durch einen Membrankanal. Beim Transport zum Golgi-Apparat und zur Zelloberfläche bleibt sie im jeweiligen Innenraum. Auf diesem Weg durchquert die Kette also nur einmal eine Membran."
+    ],
+    "check": [
+      "Eine Kette gelangt ins ER, häuft sich dort aber fehlgefaltet an. Hat die Erkennung des Signalpeptids versagt?",
+      "Die Ankunft im ER spricht für eine erfolgreiche Zielsteuerung. Die Ansammlung passt zu einem Problem der Faltung oder Qualitätskontrolle. Welcher Schritt genau betroffen ist, bleibt offen."
+    ],
+    "related": [
+      [
+        "Membranphysik",
+        "Die Anordnung wasserliebender und wasserabweisender Bereiche in einer Lipiddoppelschicht erklärt die Barriere für wasserlösliche Proteine."
+      ],
+      [
+        "Topologie",
+        "Wenn sich Membranen verbinden, kannst du verfolgen, welche vorher getrennten Innenräume miteinander verbunden werden."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · The Endoplasmic Reticulum",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26841/"
+      ],
+      [
+        "Alberts et al. · Transport from the ER through the Golgi Apparatus",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26941/"
+      ],
+      [
+        "Disposing of misfolded ER proteins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6911830/"
+      ]
+    ]
+  },
+  {
+    "id": "turnover",
+    "short": "Proteinumsatz",
+    "title": "Wie kann die Proteinmenge gleich bleiben, obwohl Proteine zerfallen?",
+    "lead": "Eine Zelle enthält heute und morgen gleich viel von einem Enzym. Sind es noch dieselben Moleküle? Um das zu beurteilen, musst du den Bestand und die laufenden Veränderungen auseinanderhalten.",
+    "body": "Zellen stellen ständig Proteine her und bauen andere ab. Zusammen nennt man diese Vorgänge Proteinumsatz. Der Abbau ermöglicht es der Zelle, beschädigte Moleküle zu entfernen, Abläufe zu regulieren und Aminosäuren erneut zu verwenden.",
+    "steps": [
+      [
+        "Ein Protein wird zum Abbau markiert",
+        "Ein Merkmal an einem Protein, etwa ein freigelegter Abschnitt einer fehlgefalteten Kette, kann als Abbausignal dienen. Ein Enzymsystem erkennt solche Merkmale und hängt ein kleines Protein namens Ubiquitin an die Kette. Weitere Ubiquitinmoleküle können daran anschließen. Bestimmte Verknüpfungen dieser Markierungen lenken das Protein zum Proteasom."
+      ],
+      [
+        "Ein geschützter Ort zum Spalten",
+        "Das Proteasom ist ein großer Proteinkomplex. Es entfernt die Ubiquitinmarkierung zur Wiederverwendung, entfaltet das ausgewählte Protein unter ATP-Verbrauch und zieht die Kette ins Innere. Dort spalten Enzyme Peptidbindungen. Die entstehenden kurzen Peptide werden von weiteren Enzymen zu freien Aminosäuren zerlegt."
+      ],
+      [
+        "Ein Weg für größere Bestandteile",
+        "Eine Zelle kann ganze Ansammlungen von Proteinen oder beschädigte Zellorganellen mit einer Doppelmembran umschließen. Das entstandene Bläschen verschmilzt mit einem Lysosom, einem sauren Zellraum mit abbauenden Enzymen. Diese Form des Abbaus eigener Zellbestandteile heißt Makroautophagie. Frei werdende Aminosäuren gelangen wieder ins Zytosol."
+      ]
+    ],
+    "example": [
+      "Gleicher Bestand bei unterschiedlichem Umsatz",
+      "Betrachte eine Zelle, die sich in einer Stunde weder teilt noch das betrachtete Protein aufnimmt oder abgibt. Dann gilt für diese Stunde die Bilanz Endbestand = Anfangsbestand + Neubildung − Abbau. In Zelle A sind das 1 000 + 40 − 40 = 1 000 Moleküle. In Zelle B sind es 1 000 + 300 − 300 = 1 000. Zelle B setzt in dieser Stunde 7,5-mal so viele Moleküle um."
+    ],
+    "check": [
+      "Eine Drüsenzelle stellt in einer Stunde 120 Amylasemoleküle her und gibt 90 ab. Der Bestand steigt um 10. Wie viele wurden abgebaut, wenn sonst keine Zu- oder Abgänge auftreten?",
+      "Aus 10 = 120 − 90 − Abbau folgen 20 abgebaute Moleküle. Bei einem abgegebenen Protein musst du den Export als eigenen Abgang berücksichtigen."
+    ],
+    "related": [
+      [
+        "Bilanzrechnung",
+        "Die Unterscheidung zwischen Bestand und Fluss hilft auch beim Vergleich von Energiemenge und Leistung."
+      ],
+      [
+        "Säure-Base-Chemie",
+        "Der pH-Wert beeinflusst die Ladungen im aktiven Zentrum und damit die Aktivität lysosomaler Enzyme."
+      ]
+    ],
+    "sources": [
+      [
+        "Cooper · Protein Degradation",
+        "https://www.ncbi.nlm.nih.gov/books/NBK9957/"
+      ],
+      [
+        "Organismal Protein Homeostasis Mechanisms",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7404231/"
+      ],
+      [
+        "Toward Understanding the Biochemical Determinants of Protein Degradation Rates",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7931188/"
+      ]
+    ]
+  },
+  {
+    "id": "tracing",
+    "short": "Halbwertszeit",
+    "title": "Wie lässt sich der Abbau einer Gruppe von Proteinmolekülen messen?",
+    "lead": "Die Gesamtmenge eines Proteins kann trotz schnellen Abbaus unverändert bleiben. Wenn du nur die Moleküle verfolgst, die in einem kurzen Zeitraum entstanden sind, kannst du sie von später gebildeten unterscheiden.",
+    "body": "Eine solche Messung heißt Pulse-Chase-Experiment. Entscheidend für die Auswertung ist, ob der Verlust des Messsignals tatsächlich dem Abbau des markierten Proteins entspricht.",
+    "steps": [
+      [
+        "Eine Gruppe verfolgen",
+        "Während einer kurzen Phase, dem Puls, enthalten neue Proteine markierte Aminosäuren. Als Markierung eignen sich beispielsweise schwerere Varianten eines Elements, sogenannte Isotope. In der anschließenden Verfolgungsphase, dem Chase, kommen überwiegend unmarkierte Bausteine hinzu. Wir betrachten nur das Signal des intakten markierten Zielproteins. Es soll proportional zur Anzahl seiner Moleküle sein."
+      ],
+      [
+        "Ein konstanter Anteil verschwindet",
+        "Nehmen wir an, dass jedes markierte Molekül in jeder Stunde dieselbe Abbauwahrscheinlichkeit hat. Dann bleibt nach gleich langen Zeitabschnitten im Mittel derselbe Anteil übrig. Die Zeit, in der die Hälfte verschwindet, heißt Halbwertszeit T. Aus dem Anfangssignal F₀ wird nach der Zeit t das Signal F(t) = F₀ · (½)^(t/T). Das Zeichen ^ bedeutet „hoch“. Der Exponent t/T zählt die verstrichenen Halbwertszeiten."
+      ],
+      [
+        "Die Rate aus Messwerten berechnen",
+        "Nach dem Umstellen steht F₀/F(t) = 2^(t/T). Der natürliche Logarithmus ln holt den Exponenten als Faktor nach vorn. Damit gilt ln(F₀/F(t)) = (t/T) · ln 2. Teilen durch t ergibt die Abbaukonstante k = ln(F₀/F(t)) / t = ln 2 / T. Umgekehrt ist T = ln 2 / k. Wenn t in Stunden angegeben ist, hat k die Einheit h⁻¹."
+      ],
+      [
+        "Andere Ursachen für einen Signalverlust prüfen",
+        "Teilt sich eine Zelle in zwei, kann sich das Signal pro Zelle halbieren, obwohl die Summe über beide Zellen gleich bleibt. Erfasse deshalb auch die Zellzahl. Prüfe bei abgegebenen Proteinen zusätzlich das Signal außerhalb der Zellen. Wiederverwendete markierte Aminosäuren können den Abbau langsamer erscheinen lassen."
+      ]
+    ],
+    "example": [
+      "Modellwerte für sechs Stunden",
+      "Ein Signal fällt in 3 h von 80 auf 40 Einheiten und in weiteren 3 h auf 20. Das sind zwei Halbierungen. Die Rechnung ergibt k = ln(80/20) / (6 h) ≈ 0,231 h⁻¹ und T ≈ 3 h. Das Modell sagt für 9 h ein Signal von 10 Einheiten voraus."
+    ],
+    "check": [
+      "Eine zweite Messreihe ergibt nach 0, 3 und 6 h die Werte 80, 40 und 35. Genügt eine einzige Halbwertszeit von 3 h?",
+      "Sie erklärt die erste Halbierung, würde danach aber 20 statt 35 erwarten lassen. Prüfe die Messstreuung mit Wiederholungen und die Stabilität des Signals mit einer gleichbleibenden Referenz. Auch Gruppen mit unterschiedlichen Abbauraten wären denkbar."
+    ],
+    "related": [
+      [
+        "Exponentialfunktionen",
+        "Die Schreibweise F(t) = F₀ · e^(−kt) beschreibt dieselbe Kurve. e ist die Basis des natürlichen Logarithmus."
+      ],
+      [
+        "Messstatistik",
+        "Wiederholungen, Messunsicherheit und Abweichungen zwischen Messwert und Modell helfen dir, die Aussagekraft einer Halbwertszeit zu beurteilen."
+      ]
+    ],
+    "sources": [
+      [
+        "Out with the Old, In with the New? Comparing Methods for Measuring Protein Degradation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3727619/"
+      ],
+      [
+        "Determining and interpreting protein lifetimes in mammalian tissues",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9868050/"
+      ],
+      [
+        "A Critical Appraisal of Quantitative Studies of Protein Degradation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3483835/"
+      ]
+    ]
+  }
+]

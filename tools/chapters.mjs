@@ -5,8 +5,10 @@ export function chapterMenu(copy, ids, rows) {
   if (rows.length !== ids.length || new Set(ids).size !== ids.length) {
     throw new Error('Chapter IDs and titles must match');
   }
-  const links = rows.map(({ short }, i) =>
-    `<li><a href="#${ids[i]}"><b>${chapterNumber(i)}</b> <span>${short}</span></a></li>`);
+  const links = rows.map(({ short, group }, i) => {
+    const heading = group ? `<strong class="menu-group">${group}</strong>` : '';
+    return `<li>${heading}<a href="#${ids[i]}"><b>${chapterNumber(i)}</b> <span>${short}</span></a></li>`;
+  });
   return `
       <details class="chapter-menu" name="masthead">
         <summary class="mo-btn" data-theme="dark"><span>${copy.chapter}<span class="chapter-position"></span><span class="chapter-name"></span></span></summary>

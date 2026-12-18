@@ -1,0 +1,440 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Erkläre die ersten Zusammenhänge in eigenen Worten. Für die Rechnungen genügen die vier Grundrechenarten.",
+    "tasks": [
+      {
+        "chapter": "protein",
+        "prompt": "„In Linsen ist doch gar kein Ei. Wie kann da Eiweiß drin sein?“ Erkläre das einem Freund. Nenne außerdem ein Protein aus dem menschlichen Körper und seine Aufgabe.",
+        "solution": "Eiweiß ist ein anderes Wort für Protein. Auch die Zellen einer Linsenpflanze bilden Proteine aus Ketten von Aminosäuren. Im Menschen transportiert zum Beispiel das Protein Hämoglobin Sauerstoff im Blut.",
+        "rubric": [
+          "Ich erkläre, dass Eiweiß Protein bedeutet und auch in Pflanzen vorkommt.",
+          "Ich nenne ein Protein im Körper und beschreibe seine Aufgabe richtig."
+        ]
+      },
+      {
+        "chapter": "peptide",
+        "prompt": "Lege neun Perlen in eine Reihe. Jede Perle steht für einen Baustein einer kurzen Kette. Je zwei direkte Nachbarn sind durch eine Peptidbindung verbunden. Wie viele Bindungen brauchst du insgesamt?",
+        "answer": 8,
+        "tolerance": 0,
+        "unit": "Bindungen",
+        "solution": "Für die erste Perle brauchst du noch keine Verbindung. Jede der acht weiteren Perlen fügt eine hinzu. Die offene Kette hat also 9 − 1 = 8 Bindungen."
+      },
+      {
+        "chapter": "folding",
+        "prompt": "In zwei Modellen liegen dieselben Bausteine in derselben Reihenfolge vor. In einem Modell ist die Kette anders gefaltet. Was kann sich dadurch ändern?",
+        "options": [
+          "Wie viele Bausteine die Kette enthält.",
+          "Welche Bausteine sich im Raum berühren.",
+          "Welcher Baustein am Anfang der Kette steht."
+        ],
+        "correct": 1,
+        "solution": "Biege eine Schnur so, dass sich ihre Enden treffen. Die Reihenfolge bleibt gleich, aber vorher weit entfernte Stellen liegen jetzt nebeneinander. Solche Kontakte können für die Aufgabe eines Proteins wichtig sein."
+      },
+      {
+        "chapter": "heat",
+        "prompt": "Beim Kochen wird klares Eiklar weiß und fest. Was geschieht mit der Form der Proteine und wie entsteht der feste Zusammenhalt?",
+        "solution": "Durch die Hitze verlieren viele Proteine ihre ursprüngliche Faltung. Jetzt können sich Teile verschiedener Ketten berühren, die vorher im Inneren lagen. Viele Proteinmoleküle bilden zusammen ein Netz, das Wasser festhält.",
+        "rubric": [
+          "Ich beschreibe die Änderung der räumlichen Form durch Hitze.",
+          "Ich erkläre, wie Kontakte zwischen vielen Proteinen ein Netz bilden."
+        ]
+      },
+      {
+        "chapter": "catalysis",
+        "prompt": "Drei Gläser enthalten gleich viel Ausgangsstoff. Nur der Zusatz unterscheidet sich. Welche Aussage passt zu diesen erfundenen Messwerten nach einer Minute?",
+        "table": [
+          [
+            "Zusatz",
+            "Entstandenes Produkt"
+          ],
+          [
+            "Keiner",
+            "2 mg"
+          ],
+          [
+            "Enzym A",
+            "12 mg"
+          ],
+          [
+            "Enzym B",
+            "2 mg"
+          ]
+        ],
+        "options": [
+          "Enzym A hat die Bildung dieses Produkts beschleunigt.",
+          "Enzym B hat die Bildung vollständig gestoppt.",
+          "Nach einer Stunde enthält Glas A genau 720 mg Produkt."
+        ],
+        "correct": 0,
+        "solution": "Mit A sind in derselben Zeit 12 statt 2 mg entstanden. Mit B entstand ebenso viel wie ohne Zusatz. Wie lange der Vorrat an Ausgangsstoff reicht, verrät die Messung nicht."
+      },
+      {
+        "chapter": "information",
+        "prompt": "Zwei Zellen haben dieselben Arten von Aminosäuren zur Verfügung. Was legt fest, in welcher Reihenfolge eine Zelle sie beim Bau eines bestimmten Proteins verknüpft?",
+        "options": [
+          "Die Reihenfolge der Lebensmittel bei der letzten Mahlzeit.",
+          "Die Größe der einzelnen Aminosäuren.",
+          "Die Abfolge der Zeichen in der Bauanleitung, die das Ribosom liest."
+        ],
+        "correct": 2,
+        "solution": "Die Zelle schreibt die passende Information der DNA in eine Boten-RNA um. Das Ribosom liest sie in Dreiergruppen. Sie geben vor, welche Aminosäuren nacheinander eingebaut werden."
+      },
+      {
+        "chapter": "turnover",
+        "prompt": "Eine Zelle hat zu Beginn 40 Moleküle eines bestimmten Proteins. Sie baut 12 neue auf und zerlegt 7. Wie viele sind jetzt vorhanden, wenn keine die Zelle verlassen oder von außen dazukommen?",
+        "answer": 45,
+        "tolerance": 0,
+        "unit": "Moleküle",
+        "solution": "Der Bestand steigt zuerst rechnerisch auf 40 + 12 = 52. Ziehst du die 7 abgebauten Moleküle ab, bleiben 45 übrig. Aufbau und Abbau können gleichzeitig stattfinden."
+      },
+      {
+        "chapter": "digestion",
+        "prompt": "Ein Protein aus Linsen liefert einer Muskelzelle Baumaterial. Beschreibe den Weg vom Magen über den Dünndarm bis zur neuen Proteinkette im Muskel.",
+        "solution": "Im Magen und Dünndarm zerlegen Verdauungsenzyme das Protein in kleinere Stücke und einzelne Aminosäuren. Darmzellen nehmen diese auf und zerlegen die kleinen Stücke weiter. Aminosäuren gelangen über das Blut zunächst zur Leber. Ein Teil erreicht die Muskeln. Dort kann die Zelle aus den Bausteinen nach eigener Anleitung ein Muskelprotein bilden.",
+        "rubric": [
+          "Ich erkläre, wie die Proteinkette bei der Verdauung zerlegt wird.",
+          "Ich beschreibe die Aufnahme im Dünndarm und den Transport über das Blut.",
+          "Ich beschreibe den Zusammenbau eines neuen Proteins in der Muskelzelle."
+        ]
+      },
+      {
+        "chapter": "essential",
+        "prompt": "Eine für ein Protein benötigte Aminosäure ist essenziell. Was bedeutet das für den Menschen?",
+        "options": [
+          "Sie kommt nur in Eiern vor.",
+          "Der Körper kann sie nicht in ausreichender Menge herstellen und braucht sie aus der Nahrung.",
+          "Der Körper kann sie durch jede andere Aminosäure ersetzen."
+        ],
+        "correct": 1,
+        "solution": "Essenziell heißt, dass die eigene Herstellung den Bedarf nicht deckt. Die Nahrung muss diese Aminosäure liefern. An einer bestimmten Stelle der Kette ist der verlangte Baustein vorgegeben."
+      },
+      {
+        "chapter": "portions",
+        "prompt": "100 g einer fertigen Erbsensuppe enthalten im Beispiel 4 g Protein. Wie viel Protein steckt in einer 250-g-Portion derselben gut durchmischten Suppe?",
+        "answer": 10,
+        "tolerance": 0,
+        "unit": "g",
+        "solution": "200 g enthalten zweimal 4 g, also 8 g. Die weiteren 50 g liefern die Hälfte von 4 g, also 2 g. Zusammen sind das 10 g Protein."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Verbinde Struktur und Funktion. Gib bei offenen Aufgaben deinen Gedankengang an und beachte die Richtung von Ketten und Transportwegen.",
+    "tasks": [
+      {
+        "chapter": "side-chains",
+        "prompt": "Im vereinfachten Strukturmodell steht H₂N–CH(CH₂OH)–C(=O)–OH. Bestimme die Seitenkette. Erkläre, weshalb sie leichter Wasserstoffbrücken mit Wasser bilden kann als die Seitenkette –CH₃ von Alanin.",
+        "solution": "Das zentrale C-Atom ist an die Aminogruppe, die Carboxylgruppe, ein H-Atom und den Rest –CH₂OH gebunden. Der Rest gehört zu Serin. In der polaren OH-Gruppe kann der Sauerstoff eine Wasserstoffbrücke von Wasser annehmen oder die OH-Gruppe selbst eine spenden. Der unpolaren Methylgruppe von Alanin fehlt eine solche Gruppe.",
+        "rubric": [
+          "Ich identifiziere –CH₂OH als Seitenkette und trenne sie von den beiden gemeinsamen Gruppen.",
+          "Ich begründe den Unterschied mit der polaren OH-Gruppe und ihrer Wechselwirkung mit Wasser."
+        ]
+      },
+      {
+        "chapter": "sequence",
+        "prompt": "Berechne die molare Masse des linearen Peptids G–S–S–A–G mit unveränderten Enden. Verwende für die freien Aminosäuren A = 89, S = 105 und G = 75 sowie für Wasser 18, jeweils in g/mol.",
+        "answer": 377,
+        "tolerance": 0,
+        "unit": "g/mol",
+        "solution": "Die freien Bausteine ergeben 2 × 75 + 2 × 105 + 89 = 449 g/mol. Für fünf Bausteine gibt es vier Peptidbindungen. In der Atombilanz ziehst du dafür 4 × 18 = 72 g/mol ab. Es bleiben 377 g/mol."
+      },
+      {
+        "chapter": "backbone",
+        "prompt": "Im Modell lassen sich die Bindungen neben dem α-Kohlenstoff drehen. Warum wäre es irreführend, auch die C–N-Bindung der Peptidgruppe als frei drehbares Gelenk zu bauen? Was folgt für die Anordnung der Atome?",
+        "solution": "Elektronen sind über O–C–N verteilt. Die C–N-Bindung hat dadurch teilweise Doppelbindungscharakter. Eine Verdrehung würde diese Verteilung stören und kostet Energie. Die Atome der Peptidgruppe liegen deshalb annähernd in einer Ebene. Die benachbarten Drehwinkel ermöglichen trotzdem viele Kettenformen.",
+        "rubric": [
+          "Ich leite die eingeschränkte Drehbarkeit aus der Elektronenverteilung oder dem partiellen Doppelbindungscharakter her.",
+          "Ich beschreibe die Peptidgruppe als annähernd eben."
+        ]
+      },
+      {
+        "chapter": "secondary",
+        "prompt": "Ein idealer α-Helix-Abschnitt besitzt genau neun interne Wasserstoffbrücken nach der Regel i → i + 4. Alle möglichen Brücken sind vorhanden. Aus wie vielen Aminosäureresten besteht der Abschnitt?",
+        "answer": 13,
+        "tolerance": 0,
+        "unit": "Reste",
+        "solution": "Die erste mögliche Brücke verbindet die Positionen 1 und 5. Die neunte reicht von 9 bis 13. Die letzten vier Positionen haben keinen weiteren Partner in Richtung des Kettenendes. Damit umfasst der Abschnitt 9 + 4 = 13 Reste."
+      },
+      {
+        "chapter": "assembly",
+        "prompt": "Ein Hämoglobinmolekül bindet Sauerstoff. Welche Beobachtung zeigt positive Kooperativität zwischen den Untereinheiten?",
+        "options": [
+          "Das Molekül hat vier mögliche Bindungsstellen.",
+          "Die Untereinheiten haben verschiedene Aminosäuresequenzen.",
+          "Nach der ersten Bindung steigt die Sauerstoffaffinität weiterer Stellen.",
+          "Bei höherem Sauerstoffangebot sind mehr Bindungsstellen besetzt."
+        ],
+        "correct": 2,
+        "solution": "Kooperativität bedeutet, dass die Belegung einer Stelle die Bindung an anderen beeinflusst. Bei positiver Kooperativität binden weitere Stellen leichter. Auch unabhängige Stellen könnten mit höherem Sauerstoffangebot häufiger besetzt sein."
+      },
+      {
+        "chapter": "transport",
+        "prompt": "Eine Darmzelle enthält mehr Glukose als der Darminhalt und auch mehr als das angrenzende Blut. Das Natriumgefälle nach innen liefert genug Antrieb. Erkläre, wie Glukose unter diesen Bedingungen vom Darminhalt durch die Zelle ins Blut gelangen kann. Nenne für beide Membranen den Transporter und den Antrieb.",
+        "solution": "SGLT1 koppelt auf der Darmseite die Glukoseaufnahme gegen das Glukosegefälle an den Einstrom von Natrium entlang seines Gefälles. Die Natrium-Kalium-Pumpe hält dieses Gefälle mit ATP aufrecht. Auf der Blutseite verlässt Glukose die Zelle über GLUT2 entlang ihres eigenen Konzentrationsgefälles.",
+        "rubric": [
+          "Ich erkläre, wie SGLT1 den Natriumeinstrom für die Glukoseaufnahme gegen deren Gefälle nutzt.",
+          "Ich nenne GLUT2 und erkläre die Abgabe ins Blut mit dem Glukosegefälle."
+        ]
+      },
+      {
+        "chapter": "transcription",
+        "prompt": "Der DNA-Matrizenstrang eines vereinfachten Gens lautet 3′–TAC CCA CTC ATT–5′. Schreibe die mRNA mit Richtung auf und übersetze sie. Was ändert sich am Peptid, wenn auf der Matrize CTC durch CTT ersetzt wird? Verwende den angegebenen Code.",
+        "table": [
+          [
+            "mRNA-Codon",
+            "Bedeutung"
+          ],
+          [
+            "AUG",
+            "Start, Methionin"
+          ],
+          [
+            "GAG, GAA",
+            "Glutamat"
+          ],
+          [
+            "GGU",
+            "Glycin"
+          ],
+          [
+            "UAA",
+            "Stopp"
+          ]
+        ],
+        "solution": "Die komplementäre RNA verläuft 5′–AUG GGU GAG UAA–3′. Das Ribosom erzeugt Methionin–Glycin–Glutamat. UAA beendet die Synthese. Aus CTT wird in der RNA GAA. GAA und GAG bedeuten beide Glutamat, die Peptidsequenz bleibt also gleich.",
+        "rubric": [
+          "Ich schreibe die vollständige komplementäre mRNA mit korrekter Richtung auf.",
+          "Ich übersetze die drei Aminosäuren in der richtigen Reihenfolge und beende bei UAA.",
+          "Ich leite GAA aus CTT ab und erkläre die unveränderte Aminosäuresequenz."
+        ]
+      },
+      {
+        "chapter": "targeting",
+        "prompt": "Ein Protein wird normalerweise aus der Zelle ausgeschleust. Nur sein Signal für den Eintritt in das endoplasmatische Retikulum fehlt. Die mRNA bleibt stabil und das Ribosom kann die Kette vollständig herstellen. Welche unmittelbare Folge erwartest du im üblichen Sekretionsweg?",
+        "options": [
+          "Dem Protein fehlt die Anweisung für den Eintritt in den Sekretionsweg.",
+          "Das Ribosom kann kein Stoppcodon mehr erkennen.",
+          "Das fertige Protein wird automatisch durch die Zellmembran gepumpt."
+        ],
+        "correct": 0,
+        "solution": "Das Signal lenkt die entstehende Kette zum endoplasmatischen Retikulum. Ohne dieses Signal ist der reguläre Eintritt gestört. Die Translation kann trotzdem enden. Was anschließend mit dem fehlgeleiteten Protein geschieht, erfordert weitere Beobachtungen."
+      },
+      {
+        "chapter": "uptake",
+        "prompt": "An der Darmwand beobachtest du, dass kleine Peptide aus zwei Aminosäuren aufgenommen werden. Im abfließenden Pfortaderblut findest du vorwiegend freie Aminosäuren. Wie passen beide Beobachtungen zusammen?",
+        "options": [
+          "Das Blut transportiert ausschließlich vollständig erhaltene Nahrungsproteine.",
+          "Die Darmzelle spaltet die aufgenommenen Peptide weiter und gibt freie Aminosäuren ab.",
+          "Erst die Leber spaltet die Peptide, bevor das Blut die Pfortader erreicht."
+        ],
+        "correct": 1,
+        "solution": "Ein Transporter kann die kurzen Peptide aus dem Darminhalt aufnehmen. Enzyme in der Darmzelle zerlegen sie. Freie Aminosäuren treten auf der Blutseite aus und gelangen mit dem Pfortaderblut zur Leber."
+      },
+      {
+        "chapter": "nitrogen",
+        "prompt": "Alanin überträgt seine Aminogruppe auf α-Ketoglutarat. Welche beiden Produkte entstehen? Verfolge den Stickstoff auf einem möglichen Weg bis zur Ausscheidung und nenne eine mögliche Verwendung des Kohlenstoffgerüsts.",
+        "solution": "Aus Alanin entsteht Pyruvat, aus α-Ketoglutarat Glutamat. Das Glutamat kann in der Leber Stickstoff als Ammonium abgeben. Dieser Stickstoff kann im Harnstoffzyklus in Harnstoff gelangen, den die Niere ausscheidet. Das Pyruvat kann beispielsweise zur Energiegewinnung weiter abgebaut werden.",
+        "rubric": [
+          "Ich ordne Pyruvat und Glutamat ihren jeweiligen Ausgangsstoffen zu.",
+          "Ich beschreibe einen plausiblen Weg des Stickstoffs über die Leber zum ausgeschiedenen Harnstoff.",
+          "Ich nenne eine mögliche weitere Nutzung des Pyruvats."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Nutze einen Taschenrechner und begründe bei offenen Aufgaben deine Annahmen, Rechenschritte und Schlussfolgerungen. Alle Messreihen sind für diesen Test konstruiert.",
+    "tasks": [
+      {
+        "chapter": "charge",
+        "prompt": "Eine saure Seitenkette liegt als COOH oder COO⁻ vor. In ihrer lokalen Umgebung beträgt der pKₐ-Wert 6,4. Welcher Anteil der Gruppen liegt bei pH 7,2 im einfachen Gleichgewichtsmodell als COO⁻ vor? Gib den Prozentsatz auf eine Nachkommastelle an.",
+        "answer": 86.3,
+        "tolerance": 0.06,
+        "unit": "%",
+        "solution": "Das Verhältnis von COO⁻ zu COOH ist r = 10^(7,2 − 6,4) ≈ 6,31. Der Anteil an allen Gruppen ist r/(1 + r) ≈ 6,31/7,31 = 0,863. Damit tragen etwa 86,3 % dieser Seitenketten eine negative Ladung."
+      },
+      {
+        "chapter": "stability",
+        "prompt": "Ein Protein hat im Modell zwei Zustände. Für die Faltung gelten im betrachteten Bereich konstant ΔH = −84 kJ/mol und ΔS = −250 J/(mol·K). Berechne ΔG der Faltung bei 310 K und 340 K sowie die Temperatur gleicher Stabilität. Beurteile die Behauptung, bei 340 K sei jede Kette sofort entfaltet.",
+        "solution": "ΔS entspricht −0,250 kJ/(mol·K). Mit ΔG = ΔH − TΔS erhältst du bei 310 K den Wert −84 + 77,5 = −6,5 kJ/mol und bei 340 K den Wert −84 + 85 = +1 kJ/mol. Bei ΔG = 0 ist T = ΔH/ΔS = 336 K. Bei 340 K ist der entfaltete Zustand im Gleichgewicht begünstigt. Auch gefaltete Moleküle können vorliegen. Über die Geschwindigkeit sagt die freie Energiedifferenz allein nichts aus.",
+        "rubric": [
+          "Ich rechne ΔS in passende Einheiten um und erhalte −6,5 und +1 kJ/mol.",
+          "Ich bestimme die Übergangstemperatur 336 K aus der Bedingung ΔG = 0.",
+          "Ich unterscheide einen begünstigten Zustand im Gleichgewicht von vollständiger Entfaltung.",
+          "Ich erkläre, warum sich die Geschwindigkeit aus diesen Angaben allein nicht ableiten lässt."
+        ]
+      },
+      {
+        "chapter": "binding",
+        "prompt": "Eine Lösung enthält insgesamt 10 µmol/L Protein mit je einer unabhängigen Bindungsstelle. Die Dissoziationskonstante beträgt 3 µmol/L. Welche gesamte Ligandenkonzentration brauchst du im Gleichgewicht für 80 % Belegung? Der Ligand liegt ausschließlich frei oder am Protein gebunden vor.",
+        "answer": 20,
+        "tolerance": 0.01,
+        "unit": "µmol/L",
+        "solution": "In θ = [L]/(Kd + [L]) steht [L] für den freien Liganden. Auflösen ergibt [L] = Kd × θ/(1 − θ) = 3 × 0,8/0,2 = 12 µmol/L. Zusätzlich sind 0,8 × 10 = 8 µmol/L gebunden. Die gesamte Konzentration ist 12 + 8 = 20 µmol/L."
+      },
+      {
+        "chapter": "kinetics",
+        "prompt": "Ein Enzym folgt der Michaelis-Menten-Gleichung. Bei einer Substratkonzentration von Km misst du eine Anfangsgeschwindigkeit von 72 µmol/(L·min). Es liegen 0,080 µmol/L aktive Enzymmoleküle mit je einem aktiven Zentrum vor. Berechne die Wechselzahl kcat pro Sekunde.",
+        "answer": 30,
+        "tolerance": 0.01,
+        "unit": "s⁻¹",
+        "solution": "Bei [S] = Km ist die Geschwindigkeit halbmaximal. Damit gilt Vmax = 144 µmol/(L·min). Die Division durch 0,080 µmol/L ergibt 1 800 Umsätze pro Minute und aktivem Zentrum. Teile durch 60 und du erhältst 30 s⁻¹."
+      },
+      {
+        "chapter": "inhibition",
+        "prompt": "Ein Enzym wird in gleicher Menge mit und ohne Hemmstoff gemessen. Separate Sättigungsversuche ergeben für beide Reihen Vmax = 120 µmol/(L·min). Die Tabelle zeigt Anfangsgeschwindigkeiten in dieser Einheit. Bestimme beide scheinbaren Km-Werte, ordne das Muster der kompetitiven oder rein nichtkompetitiven Hemmung zu und prüfe deine Zuordnung rechnerisch an der letzten Zeile. Was bleibt über die Bindungsstelle offen?",
+        "table": [
+          [
+            "[S] in mmol/L",
+            "Ohne Hemmstoff",
+            "Mit Hemmstoff"
+          ],
+          [
+            "2",
+            "60",
+            "30"
+          ],
+          [
+            "6",
+            "90",
+            "60"
+          ],
+          [
+            "18",
+            "108",
+            "90"
+          ]
+        ],
+        "solution": "Das halbe Maximum ist 60. Es wird ohne Hemmstoff bei 2 mmol/L und mit Hemmstoff bei 6 mmol/L erreicht. Der Anstieg des scheinbaren Km bei gleichem Vmax passt zur kompetitiven Hemmung. Eine rein nichtkompetitive Hemmung würde Vmax senken. Für [S] = 18 ergeben sich 120 × 18/20 = 108 und 120 × 18/24 = 90. Die Kinetik ist mit dem Modell vereinbar, lokalisiert aber die Bindungsstelle des Hemmstoffs nicht direkt.",
+        "rubric": [
+          "Ich leite beide Km-Werte aus dem halben Maximum ab und gebe Einheiten an.",
+          "Ich begründe die kompetitive Zuordnung durch beide Parameter und grenze die rein nichtkompetitive Hemmung ab.",
+          "Ich sage die Werte 108 und 90 mit der Geschwindigkeitsgleichung voraus.",
+          "Ich trenne die kinetische Zuordnung von einer Aussage über den genauen Bindungsort."
+        ]
+      },
+      {
+        "chapter": "mutation",
+        "prompt": "Bei der Hämoglobinvariante HbS ersetzt Valin ein Glutamat an Position 6 der reifen β-Kette. Erkläre vom Austausch der Seitenkette bis zur Verformung der roten Blutzelle, warum ein niedriger Sauerstoffgehalt problematisch ist. Wie würdest du mit gereinigtem HbA und HbS testen, ob die Faserbildung von Variante und Sauerstoffzustand abhängt? Gib auch an, welche Messung du planst, was du konstant hältst und welches Ergebnis du erwartest.",
+        "solution": "An die Stelle einer bei physiologischem pH negativ geladenen Gruppe tritt eine unpolare Seitenkette. Im sauerstoffarmen Zustand kann das Valin an eine hydrophobe Stelle eines benachbarten Hämoglobinmoleküls binden. Viele solcher Kontakte lassen Fasern wachsen, die Zellen verformen und versteifen. Vergleiche HbA und HbS jeweils bei hoher und niedriger Sauerstoffsättigung. Halte die ausreichend hohe Proteinkonzentration, Temperatur, den pH-Wert und die Beobachtungszeit gleich. Erfasse mikroskopisch die Faserbildung. Besonders viele Fasern wären bei sauerstoffarmem HbS zu erwarten.",
+        "rubric": [
+          "Ich beschreibe den Wechsel von einer geladenen zu einer unpolaren Seitenkette.",
+          "Ich verbinde sauerstoffabhängige Kontakte zwischen Molekülen mit Fasern und Zellverformung.",
+          "Ich schlage vier Ansätze mit beiden Varianten bei jeweils zwei Sauerstoffzuständen vor.",
+          "Ich nenne eine passende Messung, kontrollierte Bedingungen und das erwartete Muster."
+        ]
+      },
+      {
+        "chapter": "tracing",
+        "prompt": "Nach einer kurzen Markierung bestimmst du die Menge intakten markierten Proteins in einer Zellkultur und im umgebenden Medium. Die Werte sind vergleichbare Gesamtmengen in gleichen Einheiten. Die Markierung wird weder neu eingebaut noch wiederverwendet. Berechne unter Annahme eines exponentiellen Verlaufs die scheinbare Halbwertszeit für die Zellen allein und für beide Bereiche zusammen. Was verfälscht die erste Schätzung als Maß für den Abbau? Nenne eine Messkontrolle.",
+        "table": [
+          [
+            "Zeit in h",
+            "In Zellen",
+            "Im Medium"
+          ],
+          [
+            "0",
+            "80",
+            "0"
+          ],
+          [
+            "2",
+            "40",
+            "20"
+          ],
+          [
+            "4",
+            "20",
+            "25"
+          ]
+        ],
+        "solution": "In den Zellen halbiert sich die Menge alle 2 h. Insgesamt verbleiben 80, 60 und 45 Einheiten. In 2 h bleibt jeweils der Faktor 0,75. Somit ist T = 2 h × ln(2)/ln(80/60) ≈ 4,82 h. Intaktes Protein gelangt ins Medium. Die Messung nur in den Zellen zählt auch diesen Verlust als vermeintlichen Abbau. Ein zugesetzter Standard bekannter Menge in beiden Probenarten kann unterschiedliche Wiederfindung aufdecken. Drei Zeitpunkte allein sichern das Modell nicht ab.",
+        "rubric": [
+          "Ich ermittle 2 h für das zelluläre Signal.",
+          "Ich bilde die Summen 80, 60 und 45 und berechne etwa 4,82 h für das Gesamtsignal.",
+          "Ich erkläre, wie der Übertritt ins Medium die scheinbare Halbwertszeit verkürzt.",
+          "Ich beschreibe eine Kontrolle, mit der sich ein Messfehler oder eine alternative Erklärung prüfen lässt."
+        ]
+      },
+      {
+        "chapter": "quality",
+        "prompt": "Zwei Proteinquellen werden gemischt. Die Angaben sind bereits verdauliche Mengen in mg je g Protein. Welcher Anteil des Mischproteins muss aus A stammen, damit der kleinere der beiden Erfüllungsgrade möglichst groß wird? Begründe das Maximum und erkläre, weshalb du daraus keinen vollständigen DIAAS ableiten kannst.",
+        "table": [
+          [
+            "Aminosäuren",
+            "A",
+            "B",
+            "Referenz"
+          ],
+          [
+            "Lysin",
+            "20",
+            "65",
+            "50"
+          ],
+          [
+            "Methionin + Cystein",
+            "35",
+            "20",
+            "25"
+          ]
+        ],
+        "solution": "Für den Proteinanteil x aus A ergeben sich die Erfüllungsgrade (65 − 45x)/50 für Lysin und (20 + 15x)/25 für Methionin plus Cystein. Der erste fällt und der zweite steigt. Das Minimum erreicht im Schnittpunkt sein Maximum. Aus 65 − 45x = 40 + 30x folgt x = 25/75 = 1/3. Beide erreichen dort 100 %. Andere unentbehrliche Aminosäuren könnten stärker begrenzen. Für einen vollständigen DIAAS müsste das gesamte erforderliche Muster geprüft werden.",
+        "rubric": [
+          "Ich gewichte nach Proteinanteil und normiere beide Mengen auf die jeweilige Referenz.",
+          "Ich begründe das Maximum des kleineren Werts durch die gegenläufigen Verläufe.",
+          "Ich errechne ein Drittel aus A und je 100 % für die beiden Gruppen.",
+          "Ich erläutere, warum die fehlenden Aminosäuredaten den vollständigen DIAAS offenlassen."
+        ]
+      },
+      {
+        "chapter": "balance",
+        "prompt": "Eine Tagesbilanz erfasst 87,5 g Nahrungsprotein. Rechne mit 6,25 g Protein je g Stickstoff. Gemessen wurden 11 g Stickstoff im Urin, 1,5 g im Stuhl und 0,5 g über andere Wege. Später wird eine fehlende Urinprobe mit weiteren 2 g Stickstoff entdeckt. Berechne die Bilanz vor und nach der Korrektur. Lässt sich daraus der Verlust von Muskelprotein beziffern?",
+        "solution": "Die Zufuhr beträgt 87,5/6,25 = 14 g Stickstoff. Zunächst ergeben sich 14 − (11 + 1,5 + 0,5) = +1 g pro Tag. Mit der zusätzlichen Probe steigen die Verluste auf 15 g und die Bilanz sinkt auf −1 g pro Tag. Eine solche Gesamtbilanz umfasst viele Gewebe und andere stickstoffhaltige Stoffe. Sie gibt keinen spezifischen Messwert für Muskelprotein.",
+        "rubric": [
+          "Ich berechne 14 g Stickstoffzufuhr und die erste Bilanz von +1 g Stickstoff pro Tag.",
+          "Ich korrigiere die Bilanz auf −1 g Stickstoff pro Tag.",
+          "Ich erkläre, weshalb die Bilanz kein einzelnes Gewebe erfasst."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "In einer achtwöchigen Beobachtungsstudie wählen die Teilnehmenden ihr Mittagessen selbst. Die Tabelle zeigt Gruppenmittelwerte. Eine Veröffentlichung behauptet, die Proteinquelle A verursache größeren Kraftzuwachs. Berechne den beobachteten Unterschied im Zuwachs, prüfe die Behauptung und entwirf einen aussagekräftigeren Vergleich der Proteinquellen. Wie würdest du den Effekt und seine Unsicherheit beurteilen?",
+        "table": [
+          [
+            "Quelle",
+            "Training/Woche",
+            "Last vorher",
+            "Last nachher"
+          ],
+          [
+            "A",
+            "4 Einheiten",
+            "50 kg",
+            "60 kg"
+          ],
+          [
+            "B",
+            "2 Einheiten",
+            "45 kg",
+            "51 kg"
+          ]
+        ],
+        "solution": "Die mittlere bewältigte Last steigt mit A um 10 kg und mit B um 6 kg. Der Unterschied im Zuwachs beträgt 4 kg. Die Gruppen trainierten unterschiedlich viel und wählten die Mahlzeiten selbst. Der Beitrag der Quelle bleibt daher unklar. Teile Teilnehmende nach dem Zufallsprinzip zu, gleiche die gesamte Protein- und Energiezufuhr an und verwende denselben Trainingsplan. Vergleiche die Änderung in einem standardisierten Krafttest und berichte die Streuung oder ein Unsicherheitsintervall.",
+        "rubric": [
+          "Ich vergleiche die Veränderungen und erhalte 4 kg Unterschied.",
+          "Ich erkläre, warum die Trainingshäufigkeit oder die Selbstwahl eine kausale Zuordnung stört.",
+          "Ich schlage Zufallszuteilung sowie gleiche Gesamtproteinmenge, Energiezufuhr und Trainingsbedingungen vor.",
+          "Ich nenne eine einheitliche Ergebnismessung und eine Möglichkeit, die Unsicherheit zu beurteilen."
+        ]
+      }
+    ]
+  }
+]

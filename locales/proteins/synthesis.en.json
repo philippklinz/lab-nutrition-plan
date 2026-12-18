@@ -1,0 +1,320 @@
+[
+  {
+    "id": "information",
+    "short": "The genetic code",
+    "title": "What determines the order of amino acids?",
+    "lead": "In haemoglobin, replacing just one amino acid can change the behaviour of the entire protein. What determines which amino acid goes in that position?",
+    "body": "The cell stores the sequence information in a second kind of chain, DNA. It draws amino acids from its available supply. How can one chain specify the sequence of another?",
+    "steps": [
+      [
+        "Four letters for genetic information",
+        "DNA stands for deoxyribonucleic acid. Its building blocks are nucleotides. Each contains a sugar, a phosphate and a chemical group called a base. The sugars and phosphates form the backbone. The four usual bases are adenine, cytosine, guanine and thymine. We write their sequence using A, C, G and T."
+      ],
+      [
+        "A message made of RNA",
+        "A protein-coding gene is a stretch of DNA containing the information for an amino acid chain. The cell makes a working copy out of ribonucleic acid. This RNA contains a slightly different sugar and uses uracil (U) in place of thymine. The processed message is called messenger RNA, or mRNA."
+      ],
+      [
+        "Why group the letters in threes?",
+        "Four single letters cannot specify 20 amino acids. Even pairs give only 4 × 4 = 16 possibilities. Groups of three offer 4 × 4 × 4 = 64. Each group in the translated part of the mRNA is a codon. In the standard genetic code, 61 codons specify amino acids and three signal a stop. Several codons can specify the same amino acid."
+      ]
+    ],
+    "example": [
+      "One letter changes haemoglobin",
+      "A change in the gene for the β chain of haemoglobin can turn GAG into GUG in the mRNA. GAG specifies glutamate and GUG specifies valine. That replaces a negatively charged side chain with a hydrophobic one at this position. This links the genetic change to a change in the surface of the protein."
+    ],
+    "check": [
+      "GAA and GAG both specify glutamate. What can you infer about this position in the chain if GAA changes to GAG?",
+      "If the cell reads the codon in the same context, the amino acid remains glutamate. The base sequence can therefore change while the amino acid sequence stays the same. This alone cannot tell you whether the amount of protein produced changes."
+    ],
+    "related": [
+      [
+        "Combinatorics",
+        "The multiplication rule lets you count how many words of fixed length an alphabet can encode."
+      ],
+      [
+        "Organic chemistry",
+        "Ribose has an OH group on its second carbon atom. The deoxyribose in DNA has an H atom in this position."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · From DNA to RNA",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26887/"
+      ],
+      [
+        "Alberts et al. · From RNA to Protein",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      ],
+      [
+        "Structure-function relations of human hemoglobins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1484532/"
+      ]
+    ]
+  },
+  {
+    "id": "transcription",
+    "short": "Transcription",
+    "title": "How does a stretch of DNA become a readable message?",
+    "lead": "A human gland cell stores most of its DNA in the nucleus. It makes the amino acid chains for its digestive enzymes outside the nucleus. The mRNA carries the information there.",
+    "body": "Copying a stretch of DNA into RNA is called transcription. To work out the RNA sequence yourself, you need to know which DNA strand serves as the template and which way it runs.",
+    "steps": [
+      [
+        "Two strands running in opposite directions",
+        "DNA usually consists of two strands. A pairs with T and G with C. Each strand has two distinct ends. They are called 5′ and 3′, pronounced five prime and three prime, after the numbered carbon atoms in the sugar. If one strand has its 5′ end on the left, the other has its 3′ end there. The strands are antiparallel."
+      ],
+      [
+        "One strand serves as the template for the gene",
+        "An enzyme called RNA polymerase II reads the template strand from 3′ to 5′. It adds each matching nucleotide to the 3′ end of the growing RNA. U goes opposite A, A opposite T, C opposite G and G opposite C. The RNA therefore grows from 5′ to 3′."
+      ],
+      [
+        "Processing the first copy into mature mRNA",
+        "For many human genes, the cell removes parts of the initial copy. These parts are called introns. Splicing joins the remaining sections, called exons. Different combinations can give rise to different proteins from the same gene. A protective cap at the 5′ end and usually a string of A nucleotides at the 3′ end help stabilise the message. The mature mRNA leaves through a nuclear pore."
+      ]
+    ],
+    "example": [
+      "Copying twelve letters",
+      "Consider a simplified template without an intron, 3′–TAC CTT CCA ATT–5′. TAC yields AUG and CTT yields GAA. The whole stretch gives 5′–AUG GAA GGU UAA–3′. The opposite DNA strand is called the coding strand. When read from 5′ to 3′, it matches this RNA except for T in place of U."
+    ],
+    "check": [
+      "This time the DNA template is written as 5′–TTC–3′. How would you write the RNA in the usual 5′ to 3′ direction?",
+      "Read the template from the 3′ end, which in this case means right to left. That gives C, T, T. The corresponding RNA bases yield 5′–GAA–3′."
+    ],
+    "related": [
+      [
+        "Structural chemistry",
+        "Numbering the carbon atoms in a sugar ring explains the labels 3′ and 5′."
+      ],
+      [
+        "Cell biology",
+        "The nuclear envelope and its pores explain how large molecules pass between the nucleus and the cytoplasm."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · From DNA to RNA",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26887/"
+      ]
+    ]
+  },
+  {
+    "id": "translation",
+    "short": "Translation",
+    "title": "How does the message become an amino acid chain?",
+    "lead": "The mRNA contains a sequence of bases. What physically connects a codon to its amino acid? A small molecule called transfer RNA, or tRNA, makes that connection.",
+    "body": "Converting the message into a chain is called translation. It takes place at the ribosome, a complex of RNA and proteins. This is where the mRNA meets the tRNAs carrying amino acids.",
+    "steps": [
+      [
+        "A tRNA links two recognition events",
+        "A tRNA carries an amino acid at one end. Elsewhere it has three consecutive bases called the anticodon. These can pair with a matching codon on the mRNA in the opposite direction. For example, 3′–UAC–5′ pairs with 5′–AUG–3′. A specialised enzyme called an aminoacyl-tRNA synthetase recognises the appropriate tRNA and attaches the right amino acid. It uses the energy carrier ATP for this step."
+      ],
+      [
+        "The start sets the reading frame",
+        "Translation usually starts at an AUG in the right context. The first tRNA brings methionine. The ribosome moves along the mRNA from the 5′ end towards the 3′ end, three bases at a time. The starting point therefore determines which letters form each codon. This grouping is called the reading frame."
+      ],
+      [
+        "The chain changes carriers",
+        "The ribosome holds the tRNA bearing the growing chain next to the incoming tRNA carrying the next amino acid. Ribosomal RNA catalyses the transfer of the chain to the amino group of the new residue. A peptide bond forms. The chain grows at its C-terminus. The empty tRNA can be loaded again."
+      ],
+      [
+        "A stop releases the chain",
+        "Under the standard code, a release factor binds at UAA, UAG or UGA. This protein allows water to split the bond between the chain and the final tRNA. The stop codon itself contributes no amino acid."
+      ]
+    ],
+    "example": [
+      "Twelve bases, three residues, two peptide bonds",
+      "In the shortened model 5′–AUG GAA GGU UAA–3′, AUG specifies methionine, GAA glutamate and GGU glycine. UAA ends translation. From the N-terminus to the C-terminus, the short peptide reads Met–Glu–Gly. Two peptide bonds join the three residues."
+    ],
+    "check": [
+      "A tRNA matches GAA but carries valine by mistake. What happens if the ribosome accepts it?",
+      "Valine takes the place of glutamate. The codon and anticodon still match. This is why loading the tRNA correctly is a separate, crucial step."
+    ],
+    "related": [
+      [
+        "Energetics",
+        "Coupling chemical reactions explains how consuming ATP can drive the loading of a tRNA."
+      ],
+      [
+        "Catalysis",
+        "Catalytically active RNA is called a ribozyme. The ribosome is an example of RNA catalysis."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · From RNA to Protein",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      ],
+      [
+        "Basic Neurochemistry · Amino Acids in Proteins",
+        "https://www.ncbi.nlm.nih.gov/books/NBK20381/"
+      ]
+    ]
+  },
+  {
+    "id": "targeting",
+    "short": "Targeting and folding",
+    "title": "How does a digestive enzyme get out of the cell?",
+    "lead": "The enzyme amylase breaks down starch in saliva. Yet it originates inside a gland cell. How does such a large, water-soluble protein get past the cell membrane?",
+    "body": "Membranes divide the cell into spaces called compartments. For amylase, the journey out of the cell begins during translation. A short stretch of its chain determines which compartment it enters first.",
+    "steps": [
+      [
+        "A signal on the growing chain",
+        "The ribosome starts in the cytosol, the watery environment between the cell's specialised structures, or organelles. A segment rich in hydrophobic side chains emerges at the N-terminus of the growing chain. This is the signal peptide. A complex of RNA and proteins called the signal recognition particle (SRP) recognises it. The SRP guides the ribosome to a matching receptor on a membrane network called the endoplasmic reticulum (ER)."
+      ],
+      [
+        "Through a channel into the ER",
+        "The ribosome docks at a channel in the ER membrane. As the chain grows, it passes through the channel into the interior of the ER. The signal peptide is cleaved off. Other proteins called chaperones bind temporarily to the unfinished chain. They can prevent exposed hydrophobic regions on different chains from sticking together."
+      ],
+      [
+        "Quality control before transport",
+        "If normally hidden regions remain accessible, chaperones can retain a protein in the ER for longer. This gives it another chance to fold. Persistently misfolded chains can return to the cytosol for breakdown."
+      ],
+      [
+        "Opening the interior to the outside",
+        "Small membrane-bound sacs called vesicles carry folded amylase to the Golgi apparatus. This is where the cargo undergoes further processing and sorting. Eventually, a filled vesicle fuses with the cell membrane. Its interior opens to the outside and releases the amylase. This process is called exocytosis."
+      ]
+    ],
+    "example": [
+      "Which membrane does the chain cross?",
+      "Follow a single amylase molecule. It passes through a membrane channel on its way from the cytosol into the ER. On the way to the Golgi apparatus and the cell surface, it stays inside the respective compartments. The chain therefore crosses a membrane only once along this route."
+    ],
+    "check": [
+      "A chain reaches the ER but accumulates there in a misfolded state. Did signal peptide recognition fail?",
+      "Arrival in the ER suggests that targeting succeeded. Accumulation is consistent with a problem in folding or quality control. The observation leaves the exact step unresolved."
+    ],
+    "related": [
+      [
+        "Membrane physics",
+        "The arrangement of hydrophilic and hydrophobic regions in a lipid bilayer explains the barrier to water-soluble proteins."
+      ],
+      [
+        "Topology",
+        "When membranes fuse, you can trace which previously separate spaces become connected."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · The Endoplasmic Reticulum",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26841/"
+      ],
+      [
+        "Alberts et al. · Transport from the ER through the Golgi Apparatus",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26941/"
+      ],
+      [
+        "Disposing of misfolded ER proteins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6911830/"
+      ]
+    ]
+  },
+  {
+    "id": "turnover",
+    "short": "Protein turnover",
+    "title": "How can the amount of protein stay constant during breakdown?",
+    "lead": "A cell contains the same amount of an enzyme today and tomorrow. Are these still the same molecules? To find out, distinguish the amount present from the changes that take place over time.",
+    "body": "Cells continually make new proteins and break down others. Together these processes constitute protein turnover. Breakdown lets the cell remove damaged molecules, regulate its activities and reuse amino acids.",
+    "steps": [
+      [
+        "Tagging a protein for breakdown",
+        "A feature on a protein, such as an exposed stretch of a misfolded chain, can act as a degradation signal. A system of enzymes recognises these features and attaches a small protein called ubiquitin to the chain. More ubiquitin molecules may be added. Certain patterns of linkage between these tags direct the protein to the proteasome."
+      ],
+      [
+        "A sheltered place to break bonds",
+        "The proteasome is a large protein complex. It removes the ubiquitin tag for reuse, consumes ATP to unfold the selected protein and draws the chain inside. Enzymes there split peptide bonds. Other enzymes break the resulting short peptides down into free amino acids."
+      ],
+      [
+        "A route for larger components",
+        "A cell can wrap an entire cluster of proteins or a damaged organelle in a double membrane. The resulting sac fuses with a lysosome, an acidic compartment containing digestive enzymes. This form of breakdown of the cell's own components is called macroautophagy. The released amino acids return to the cytosol."
+      ]
+    ],
+    "example": [
+      "Same amount, different turnover",
+      "Consider a cell that does not divide, import or export the protein in question. Over one hour the final amount equals the starting amount plus production minus breakdown. Cell A has 1,000 + 40 − 40 = 1,000 molecules. Cell B has 1,000 + 300 − 300 = 1,000. Cell B turns over 7.5 times as many molecules during that hour."
+    ],
+    "check": [
+      "A gland cell makes 120 amylase molecules and releases 90 in one hour. Its stock rises by 10. How many did it break down if there were no other gains or losses?",
+      "From 10 = 120 − 90 − breakdown, we find that the cell broke down 20 molecules. For a secreted protein, count export as a separate loss."
+    ],
+    "related": [
+      [
+        "Balance equations",
+        "The distinction between an amount and a rate of flow also helps you compare energy and power."
+      ],
+      [
+        "Acid–base chemistry",
+        "The pH affects charges at the active site and therefore the activity of lysosomal enzymes."
+      ]
+    ],
+    "sources": [
+      [
+        "Cooper · Protein Degradation",
+        "https://www.ncbi.nlm.nih.gov/books/NBK9957/"
+      ],
+      [
+        "Organismal Protein Homeostasis Mechanisms",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7404231/"
+      ],
+      [
+        "Toward Understanding the Biochemical Determinants of Protein Degradation Rates",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7931188/"
+      ]
+    ]
+  },
+  {
+    "id": "tracing",
+    "short": "Half-life",
+    "title": "How can you measure the breakdown of a group of protein molecules?",
+    "lead": "The total amount of a protein can stay constant despite rapid breakdown. By following only molecules made in a short time window, you can distinguish them from those made later.",
+    "body": "This is called a pulse-chase experiment. The key to interpreting it is whether loss of the measured signal really corresponds to breakdown of the labelled protein.",
+    "steps": [
+      [
+        "Following a group of molecules",
+        "During a short period called the pulse, new proteins incorporate labelled amino acids. Heavier forms of an element, known as isotopes, can serve as labels. During the subsequent chase, most new units are unlabelled. We consider only the signal from the intact labelled target protein. We assume it is proportional to the number of these molecules."
+      ],
+      [
+        "A constant fraction disappears",
+        "Suppose each labelled molecule has the same probability of breaking down in each hour. On average, the same fraction will remain after equal time intervals. The time it takes half of the molecules to disappear is the half-life T. After time t, the initial signal F₀ becomes F(t) = F₀ · (½)^(t/T). The ^ symbol means “raised to the power of”. The exponent t/T counts the number of half-lives that have elapsed."
+      ],
+      [
+        "Calculating the rate from measurements",
+        "Rearranging gives F₀/F(t) = 2^(t/T). The natural logarithm ln brings the exponent down as a multiplier. This gives ln(F₀/F(t)) = (t/T) · ln 2. Dividing by t yields the degradation rate constant k = ln(F₀/F(t)) / t = ln 2 / T. Conversely, T = ln 2 / k. If t is in hours, k has units of h⁻¹."
+      ],
+      [
+        "Checking other reasons for signal loss",
+        "If a cell divides in two, the signal per cell can halve while the sum over both cells stays the same. Therefore track cell number too. For secreted proteins, also check the signal outside the cells. Reuse of labelled amino acids can make breakdown appear slower."
+      ]
+    ],
+    "example": [
+      "Model values over six hours",
+      "A signal falls from 80 units to 40 in 3 h, then to 20 in another 3 h. That is two halvings. We obtain k = ln(80/20) / (6 h) ≈ 0.231 h⁻¹ and T ≈ 3 h. The model predicts a signal of 10 units at 9 h."
+    ],
+    "check": [
+      "A second series gives 80, 40 and 35 at 0, 3 and 6 h. Can a single half-life of 3 h explain these data?",
+      "It accounts for the first halving but predicts 20 instead of 35 at the next time point. Check measurement variability with repeats and test signal stability with a constant reference. Groups with different degradation rates could also be involved."
+    ],
+    "related": [
+      [
+        "Exponential functions",
+        "The expression F(t) = F₀ · e^(−kt) describes the same curve. The number e is the base of natural logarithms."
+      ],
+      [
+        "Statistics of measurement",
+        "Replicates, measurement uncertainty and deviations between data and model help you judge the evidence for a particular half-life."
+      ]
+    ],
+    "sources": [
+      [
+        "Out with the Old, In with the New? Comparing Methods for Measuring Protein Degradation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3727619/"
+      ],
+      [
+        "Determining and interpreting protein lifetimes in mammalian tissues",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9868050/"
+      ],
+      [
+        "A Critical Appraisal of Quantitative Studies of Protein Degradation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3483835/"
+      ]
+    ]
+  }
+]
