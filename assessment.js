@@ -1,4 +1,4 @@
-// Both courses mark answers on the page. No responses leave the document.
+// The courses mark answers on the page. No responses leave the document.
 (() => {
   'use strict';
 

@@ -86,22 +86,40 @@ intake or weight prediction. Chapter 09 lists the sources and model limits.
 
 ## Lab 04 · Carbohydrates
 
-Ten chapters compare a raw apple with a boiled potato. Start with
-[sugars and starch](04_carbohydrates.html#basics) and follow eight glucose
-units through digestion. Chapter 02 locates sugars and starch in
-[plant cells](04_carbohydrates.html#stores). Later chapters connect molecular
-structure to cooking, digestion and absorption. The diagrams use simplified
-projections and symbols. All explanations and worked examples are available offline.
+Thirty-two chapters start with [sugars, starch and cellulose](04_carbohydrates.html#basics).
+The five parts cover molecular building blocks, the bonds between them,
+digestion and absorption, metabolism, and the interpretation of food and
+study data. Each chapter includes a worked example, a self-check with an
+answer, related knowledge and sources. All ten original chapter links still work.
 
-- [Enzymes](04_carbohydrates.html#pairs) tests three substrates against three
-  intestinal enzymes. Two of these enzymes can split maltose.
-- [Hydrolysis](04_carbohydrates.html#hydrolysis) releases one unit at a time
-  from an unbranched chain of two to ten glucose units. The example uses
-  nominal molar masses and keeps track of the water incorporated.
-- [Portions](04_carbohydrates.html#portions) uses two food entries from
-  Matvaretabellen. The fixed scale compares grams per edible portion.
-  Matching uses the nearest whole gram of potato. The comparison makes
-  no prediction about individual blood glucose or dietary needs.
+Fourteen experiments share the page with seven sets of illustrations and
+eleven fixed diagrams. A few useful paths through them are listed below.
+
+- Locate sugar, starch and cellulose in a [plant cell](04_carbohydrates.html#stores).
+  Follow the bonds through [hydrolysis](04_carbohydrates.html#hydrolysis),
+  including the water used for each cut. [Branching](04_carbohydrates.html#branching)
+  rearranges the same 24 glucose units while keeping 23 bonds.
+- Compare [enzyme specificity](04_carbohydrates.html#pairs) with
+  [reaction speed](04_carbohydrates.html#kinetics). Count sodium ions and
+  pump cycles during [intestinal transport](04_carbohydrates.html#gradient).
+- Balance the inflow and outflow of a [model glucose pool](04_carbohydrates.html#glucose).
+  Trace the assumptions behind the [ATP yield](04_carbohydrates.html#respiration)
+  for complete oxidation of one glucose molecule.
+- Compare edible [portions](04_carbohydrates.html#portions) of apple and boiled
+  potato using Matvaretabellen data. The matching control rounds to the nearest
+  gram of potato. The separate [label example](04_carbohydrates.html#labels)
+  applies EU energy factors to a fictional product containing sorbitol.
+- Measure the positive [incremental area](04_carbohydrates.html#curve), average
+  individual [ratios](04_carbohydrates.html#index) and vary the carbohydrate
+  content of a [serving](04_carbohydrates.html#load). The final
+  [paired comparison](04_carbohydrates.html#evidence) separates fictional
+  observations from a published study. These models cannot predict an
+  individual glucose response.
+
+The [final tests](04_carbohydrates.html#assessment) have ten tasks each at
+three levels. Choice and numerical responses are scored locally. Written
+answers use worked solutions and a criterion-by-criterion self-assessment.
+The reading path, starting values and solutions are available without JavaScript.
 
 ## Lab 05 · Fats
 
@@ -356,16 +374,20 @@ breaks down, find the earliest missing step and improve the teaching there.
 - Edit the chapter structure in [tools/energy.mjs](tools/energy.mjs) and the
   shared numerical model in [energy-model.js](energy-model.js). Run
   `node --test tests/energy.test.cjs` to validate the calculations.
-- Edit the carbohydrate chapters in [tools/carbohydrates.mjs](tools/carbohydrates.mjs)
-  and diagrams in [tools/carbohydrate-figures.mjs](tools/carbohydrate-figures.mjs).
-  The initial examples and the interactive controls share the same
-  [model](carbohydrates-model.js). Run `node --test tests/carbohydrates.test.cjs` for the calculations.
+- Edit carbohydrate chapters, diagram labels, experiments and tests in
+  [locales/carbohydrates](locales/carbohydrates/). The cover and original
+  activity labels are in [German](locales/carbohydrates.de.json) and
+  [English](locales/carbohydrates.en.json). [tools/carbohydrates.mjs](tools/carbohydrates.mjs)
+  combines the [figures](tools/carbohydrate-figures.mjs) and
+  [experiments](tools/carbohydrate-experiments.mjs). Both the renderer and
+  browser use [carbohydrates-model.js](carbohydrates-model.js).
+  Run `node --test tests/carbohydrates.test.cjs` to check the models and assessment keys.
 - Edit fat chapters, figure labels and tests in [locales/fats](locales/fats/).
   [tools/fats.mjs](tools/fats.mjs) assembles the activities and
   [tools/fat-figures.mjs](tools/fat-figures.mjs) draws the illustrations.
   Both language editions use [fats-model.js](fats-model.js).
   Run `node --test tests/fats.test.cjs` to check the models and assessment keys.
-- Labs 05 and 06 share the [course layout](tools/course.mjs),
+- Labs 04–06 share the [course layout](tools/course.mjs),
   [styles](course.css), [test renderer](tools/assessment.mjs) and
   [browser scoring](assessment.js). Each lab has its own chapters and tasks.
 - Protein chapter texts, figure labels and tests are in [locales/proteins](locales/proteins/).

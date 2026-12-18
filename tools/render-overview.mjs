@@ -11,6 +11,13 @@ const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
 const shell = read('templates/page.html');
 const labs = { digestion: digestionFields, metabolism: metabolismFields, energy: energyFields, carbohydrates: carbohydrateFields, fats: fatFields, protein: proteinFields };
+// Blocks three and four are subject-specific. Every course opens with
+// foundations and structure and finishes with nutrition and assessment.
+const courses = {
+  carbohydrates: ['digestion','energy'],
+  fats: ['transport','energy'],
+  protein: ['function','synthesis']
+};
 const pages = ['overview', ...Object.keys(labs)];
 const symbols = read('assets/topics.svg');
 const illustrations = [...symbols.matchAll(/<symbol id="([a-z]+)"[^>]*>([\s\S]*?)<\/symbol>/g)];
@@ -35,17 +42,16 @@ function render(edition, page) {
   }
   const lab = Object.hasOwn(labs, page);
   const extra = lab ? JSON.parse(read(`locales/${page}.${edition.lang}.json`)) : {};
-  const course = page === 'protein' || page === 'fats';
+  const course = courses[page];
   if (course) {
-    const folder = page === 'protein' ? 'proteins' : 'fats';
-    const blocks = page === 'protein' ? ['function','synthesis'] : ['transport','energy'];
+    const folder = page === 'protein' ? 'proteins' : page;
     const part = name => JSON.parse(read(`locales/${folder}/${name}.${edition.lang}.json`));
     const common = JSON.parse(read(`locales/course.${edition.lang}.json`));
     Object.assign(extra,common,{exam:{ ...common.exam, title: extra.testTitle }});
-    extra.modules = ['foundations','structure',...blocks,'nutrition'].map(part);
+    extra.modules = ['foundations','structure',...course,'nutrition'].map(part);
     extra.tests = part('assessment');
     extra.figures = part('figures');
-    if (page === 'fats') extra.exercises = part('experiments');
+    if (page !== 'protein') extra.exercises = part('experiments');
   }
   const fields = escape({ ...copy, ...extra });
   fields.description = lab ? fields.intro : fields.note + ' ' + fields.toolsNote;

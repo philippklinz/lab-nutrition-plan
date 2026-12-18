@@ -3,24 +3,22 @@
   "label": "Lab 04 / Carbohydrates",
   "footer": "Nutrition / 04 Carbohydrates",
   "back": "Lab overview",
-  "headline": "What do apples and potatoes have",
-  "accent": "in common?",
-  "afterAccent": "",
-  "intro": "An apple tastes sweet and a boiled potato barely does. Yet the potato can contain more carbohydrate for the same weight. How is that possible?",
+  "headline": "What are",
+  "accent": "carbohydrates?",
+  "intro": "You can taste the sugar in an apple. A potato contains many more glucose units than its taste suggests. Follow them from a plant cell into muscle and investigate what a blood glucose curve can tell you.",
   "descriptionArt": "Sections of an apple and a potato. The insets compare single and paired sugar units with a branched starch chain.",
-  "noScript": "All explanations and worked examples are available here. Enable JavaScript to switch views and run the experiments.",
   "art": [
     "Apple",
     "Potato",
     "Dissolved sugars",
     "Starch"
   ],
-  "read": "Sources and further reading",
-  "reset": "Reset",
   "links": [
     "Lab 01 · Small intestine",
     "Lab 02 · The muscle cell",
-    "Lab 03 · Energy and power"
+    "Lab 03 · Energy and power",
+    "Lab 05 · ATP yield",
+    "Lab 06 · Enzyme kinetics"
   ],
   "sugars": {
     "Glc": "Glucose",
@@ -72,12 +70,17 @@
     "Difference in carbohydrate",
     "Closest match in whole grams."
   ],
-  "chapters": [
-    {
-      "short": "Sugars and starch",
-      "title": "What are carbohydrates?",
-      "lead": "Carbohydrates are a family of substances that includes sugars and starch. The simplest carbohydrate consists of a single sugar unit. Glucose, also called dextrose, is one example.",
-      "body": "Starch is also a carbohydrate. Plants use it as a reserve. A plant links many glucose units into long chains and stores them in places such as a potato tuber. When the potato sprouts, it draws on that reserve.",
+  "path": "32 chapters · 3 final tests",
+  "parts": [
+    "Sugar and its building blocks",
+    "Bonds and chains",
+    "Digestion and absorption",
+    "Glucose metabolism",
+    "Food and measurements"
+  ],
+  "testTitle": "How well do you understand carbohydrates?",
+  "activities": {
+    "basics": {
       "examples": {
         "glucose": [
           "Glucose is a simple sugar",
@@ -118,17 +121,9 @@
           "Glucose can enter the bloodstream",
           "Enzymes on the surface of the small intestine split the remaining bonds. The section shown yields eight separate glucose molecules. They pass through the intestinal wall into the blood. Muscle cells can take up glucose and use it to release energy for movement."
         ]
-      ],
-      "insight": [
-        "Why does the apple taste sweeter?",
-        "Many sugars in a ripe apple are already dissolved in its juice. Much of the carbohydrate in a potato is starch. Sweetness alone therefore tells you little about the total amount of carbohydrate."
       ]
     },
-    {
-      "short": "Plant cells",
-      "title": "Where do plant cells store sugars and starch?",
-      "lead": "The flesh of an apple and the inside of a potato consist of many tiny cells. A cell is the smallest living unit of a plant. Imagine slicing through one of these cells and looking inside.",
-      "body": "In the apple, much of the sugar is dissolved in cell sap. In the potato, starch is packed into tiny granules. Both cells also have a rigid wall. It contains another carbohydrate, cellulose.",
+    "stores": {
       "anatomy": "A plant cell from the outside in",
       "parts": {
         "wall": [
@@ -178,17 +173,9 @@
         "granule": "Starch granule",
         "cellulose": "Cellulose chains",
         "residue": "Glucose unit"
-      },
-      "insight": [
-        "How can the same unit serve as fuel and building material?",
-        "The potato can break down starch when it sprouts. Cellulose in the wall supports the plant. Both consist of glucose units. The way the units are linked helps determine what the chain can do. To see how these links work, we first need to look inside individual sugars."
-      ]
+      }
     },
-    {
-      "short": "Simple sugars",
-      "title": "How can three sugars share a formula?",
-      "lead": "A monosaccharide is a single sugar unit. Glucose, fructose and galactose all have the molecular formula C₆H₁₂O₆. It gives the number of atoms of each element. To see how those atoms are arranged, we need their structures.",
-      "body": "The drawings show open chains as Fischer projections. The vertical line connects six carbon atoms. Each cross has a carbon atom at its centre. H stands for hydrogen and O for oxygen. Each OH group contains one atom of each. The subscripts in the formula count atoms. The numbers to the left of the chain identify the individual carbon atoms.",
+    "sugars": {
       "task": "Find the double bond to oxygen (C=O). Then compare the OH group at carbon four in glucose and galactose.",
       "views": [
         [
@@ -206,17 +193,9 @@
           "The orientation at C4 changes",
           "The OH group at C4 points left in D-galactose and right in D-glucose. The atoms are connected in the same order but arranged differently in space. We will meet galactose again as a component of milk sugar."
         ]
-      ],
-      "insight": [
-        "How do you read a cross in three dimensions?",
-        "In a Fischer projection, horizontal bonds point towards you and vertical bonds away from you. Molecules with the same formula and different structures are called isomers. In water, these three sugars mostly form rings."
       ]
     },
-    {
-      "short": "Ring forms",
-      "title": "How does glucose form a ring?",
-      "lead": "Imagine the open glucose chain bending. The OH group at C5 can react with the aldehyde group at C1. Its oxygen makes a new bond to C1 and becomes part of the ring. The sixth carbon stays outside.",
-      "body": "The common six-membered ring contains five carbon atoms and one oxygen. Two arrangements are now possible at C1. In this view of D-glucose, the CH₂OH group attached to C5 always points up.",
+    "rings": {
       "task": "Switch between α and β. Compare the highlighted OH group at C1 with the CH₂OH group across the ring.",
       "views": [
         [
@@ -229,23 +208,15 @@
           "β (beta) means the same side here",
           "The OH group at C1 is on the same side as CH₂OH. The formula is still C₆H₁₂O₆. These two forms are called anomers. In water, free glucose can switch between them via the open chain."
         ]
-      ],
-      "insight": [
-        "Is the ring really flat?",
-        "A Haworth projection emphasises the front edge. Unlabelled corners represent carbon atoms. Most hydrogens attached to carbon are omitted. In three dimensions the ring resembles a folded chair. No water is lost when a glucose molecule forms a ring."
       ]
     },
-    {
-      "short": "Sugar pairs",
-      "title": "Which enzyme can split each pair?",
-      "lead": "The sucrose in an apple consists of a glucose unit and a fructose unit. An oxygen atom links the two. This connection is called a glycosidic bond. A pair of linked simple sugars forms a disaccharide.",
-      "body": "Splitting the pair involves water. One side gains H and the other an OH group. This reaction is called hydrolysis. An enzyme speeds it up when the sugar and the bond to be split fit its active site.",
+    "pairs": {
       "task": "Choose a disaccharide and try to split it. Find two enzymes that produce the same result for maltose.",
       "views": [
         [
           "Sucrose",
           "Table sugar",
-          "Glucose and fructose are joined through C1 of glucose and C2 of fructose. The numbers in the drawing identify the two positions.The α refers to the glucose unit and the β to the fructose unit."
+          "Glucose and fructose are joined through C1 of glucose and C2 of fructose. The numbers in the drawing identify the two positions. The α refers to the glucose unit and the β to the fructose unit."
         ],
         [
           "Maltose",
@@ -257,17 +228,9 @@
           "Milk sugar",
           "Galactose is linked to glucose through a β(1→4) bond. The orientation at C4 distinguishes galactose from the glucose unit in maltose."
         ]
-      ],
-      "insight": [
-        "Do the atoms balance?",
-        "For all three pairs, C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆. The structures tell you which two sugars are released. The experiment covers selected small intestinal enzyme activities. It does not predict rates."
       ]
     },
-    {
-      "short": "Starch and cellulose",
-      "title": "Why can we digest starch but not cellulose?",
-      "lead": "Repeat the link in maltose and you get a chain. The notation α(1→4) means that C1 of one glucose unit in the alpha orientation connects through oxygen to C4 of the next. A branch can attach at C6.",
-      "body": "A potato stores two types of starch molecule together, amylose and amylopectin. Its cell walls contain chains with β(1→4) bonds. This change in orientation affects the shape of the chain and the enzymes that can act on it.",
+    "polymers": {
       "task": "Follow the main chain. Where does a branch start? Compare the outer ends of the segments shown.",
       "views": [
         [
@@ -288,34 +251,14 @@
         [
           "Cellulose",
           "Straight chains form fibres",
-          "The β(1→4) bonds give an extended chain with alternating units turned around. Several chains pack into strong fibres. Humans lack a digestive enzyme that breaks down these cellulose chains efficiently.Dots mark the alternating orientations."
+          "The β(1→4) bonds give an extended chain with alternating units turned around. Several chains pack into strong fibres. Humans lack a digestive enzyme that breaks down these cellulose chains efficiently. Dots mark the alternating orientations."
         ]
-      ],
-      "insight": [
-        "Where does amylase cut?",
-        "Our α-amylase splits internal α(1→4) links in starch. The α(1→6) branches remain at first. Enzymes on the small intestinal surface, including isomaltase, break down the remaining fragments. The branch spacing is schematic."
       ]
     },
-    {
-      "short": "Bonds and water",
-      "title": "How much water does a chain need?",
-      "lead": "Place six glucose molecules side by side in your mind. Five links connect them into a single unbranched chain. Complete hydrolysis consumes one water molecule per link.",
-      "body": "For clarity, we release one unit at a time from the left end. Each cut adds one fragment. Notice how many free glucose molecules appear together at the very last cut.",
-      "task": "Start with six units and split four bonds. Predict the number of free glucose molecules after the last cut. Then check another chain length.",
-      "insight": [
-        "Where does the extra mass come from?",
-        "An unbranched chain of n glucose units has n − 1 bonds between them. To get its formula, take n × C₆H₁₂O₆ and subtract (n − 1) × H₂O. Six units give C₃₆H₆₂O₃₁. Fully splitting one mole of these chains gives 990 g of chains + 90 g of water = 1,080 g of glucose."
-      ],
-      "detail": [
-        "The calculation for any chain length",
-        "One mole is a counting unit for about 6.022 × 10²³ particles. With rounded molar masses of 180 g/mol for glucose and 18 g/mol for water, the chain has M = 180n − 18(n − 1) = 162n + 18 in g/mol. The water balance is independent of the order of the cuts. The experiment illustrates one sequence. Amylase can cut within a chain, and plants use activated sugar units to make starch."
-      ]
+    "hydrolysis": {
+      "task": "Start with six units and split four bonds. Predict the number of free glucose molecules after the last cut. Then check another chain length."
     },
-    {
-      "short": "Cooking starch",
-      "title": "What changes in the cooking pot?",
-      "lead": "Chains are packed closely together in a potato. Parts of a starch granule are highly ordered. To act on a bond an enzyme must be able to reach it. This helps explain why preparation matters.",
-      "body": "When heated with enough water the granules swell. Some order is lost and the chains become more mobile. This process is called gelatinisation. Most of the bonds joining sugar units remain intact.",
+    "cooking": {
       "task": "Compare the arrangement of the chains before heating, after cooking and after cooling. Blue dots indicate water.",
       "views": [
         [
@@ -333,17 +276,9 @@
           "Some order returns",
           "During cooling and storage some chain segments pack together again. This retrogradation can increase the resistant fraction. The original granule does not re-form."
         ]
-      ],
-      "insight": [
-        "What does resistant mean?",
-        "Resistant starch largely escapes digestion in the small intestine and reaches the large intestine. The proportion varies with the variety, water content, temperature and time. The diagrams cannot give a fixed percentage."
       ]
     },
-    {
-      "short": "From gut to blood",
-      "title": "What actually reaches the liver?",
-      "lead": "A starch chain in a potato is a single large molecule. In the small intestine, enzymes act on many of its bonds. Individual sugar units must be released before they can be absorbed through the gut wall.",
-      "body": "The surface of an intestinal cell has many tiny projections, together called the brush border. Enzymes here carry out the final splits. Transport proteins take the sugars into the cell. Another transporter on the blood-facing side lets them out into the blood.",
+    "absorption": {
       "task": "Follow four starting materials. Where does the last split happen? Which route leads to the large intestine?",
       "views": [
         [
@@ -376,26 +311,10 @@
         "Large intestine",
         "Microorganisms",
         "Little breakdown"
-      ],
-      "insight": [
-        "How does this connect to the muscle?",
-        "Glucose, fructose and galactose leave the intestinal cell mainly via GLUT2. Blood from the intestine first reaches the liver via the portal vein. The liver processes some of the sugars. A muscle fibre can take up glucose that continues into the general circulation."
       ]
     },
-    {
-      "short": "Portions and labels",
-      "title": "How much of that is sugars?",
-      "lead": "On an EU label, “of which sugars” is part of the carbohydrate figure. It includes the simple sugars and disaccharides present in the food, even those occurring naturally in apples. Fibre is listed separately when declared.",
-      "body": "Compare two specific entries from Matvaretabellen, the Norwegian food composition table. Masses refer to the edible portion. The bars show grams in the selected portions. Both examples have separate values for sugars and starch.",
-      "task": "Compare 100 g of each. Then set the apple to 150 g and match the potato portion. How different are their sugar amounts at nearly equal carbohydrate?",
-      "insight": [
-        "Why look at both lines?",
-        "Here 100 g of apple contains 11 g of carbohydrate, including 10.6 g of sugars. In 100 g of boiled storage potato there are 19.9 g of carbohydrate, including 2 g of sugars. Many glucose units are still bound in starch. Digestion releases them as individual molecules."
-      ],
-      "detail": [
-        "Calculation and limits",
-        "Portion value = value per 100 g × portion weight / 100 g. A 150 g apple portion gives 16.5 g of carbohydrate. A similar amount comes from 16.5 / 19.9 × 100 g ≈ 83 g of potato. The display rounds to at most two decimal places. These examples vary with variety, ripeness and preparation. Other labels may include polyols in carbohydrate. Subtracting sugars alone is therefore an unreliable way to determine starch. These bars do not predict an individual blood glucose response."
-      ]
+    "portions": {
+      "task": "Compare 100 g of each. Then set the apple to 150 g and match the potato portion. How different are their sugar amounts at nearly equal carbohydrate?"
     }
-  ]
+  }
 }

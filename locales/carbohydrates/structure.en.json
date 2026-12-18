@@ -1,0 +1,361 @@
+[
+  {
+    "id": "linkage",
+    "short": "Glycosidic bonds",
+    "title": "How do two glucose rings join?",
+    "lead": "Breaking down potato starch can produce pairs of linked glucose units. Each pair of this kind is a molecule of maltose. An oxygen atom links the two rings.",
+    "body": "Each glucose ring has its own C1. In the open chain, this was the carbon of the aldehyde group. In the ring it is the anomeric carbon, where the α and β forms differ. Only one of the two anomeric carbons takes part in the link in maltose.",
+    "steps": [
+      [
+        "Tracing the path through oxygen",
+        "Start at C1 of the first ring, follow the bridging oxygen and arrive at C4 of the second ring. A link from an anomeric carbon to another unit through oxygen is called an O-glycosidic bond. The bridging oxygen sits outside both rings. Each ring also contains an oxygen of its own."
+      ],
+      [
+        "Reading α(1→4)",
+        "The 1 and 4 identify the two carbon positions. The arrow shows which way to read the link. The α describes the orientation of the bond at C1 of the first ring. In D-glucose it points to the opposite face of the ring from the CH₂OH group attached to C5. A β in the same position would mean the same face as CH₂OH."
+      ],
+      [
+        "Counting the atoms that remain",
+        "Compare the two OH groups at the linking positions with the finished bridge. Of two oxygen and two hydrogen atoms, one oxygen remains between the carbons. The difference amounts to one H₂O. Joining molecules with the loss of a small molecule is called condensation. Here this accounts for the atoms. When plants make starch they transfer a glucose unit from a carrier molecule to an existing chain."
+      ],
+      [
+        "Why only one ring can open",
+        "The second ring still has a free OH group at C1. That ring can open and close again. In a chemical test the resulting aldehyde group can donate electrons to metal ions. These electrically charged particles accept the electrons and are thereby reduced. This gives the reducing end its name. At C1 of the first ring the bridge holds the ring closed. This is the non-reducing end."
+      ]
+    ],
+    "example": [
+      "Counting two glucose molecules",
+      "Twice C₆H₁₂O₆ gives a total of 12 C, 24 H and 12 O. Subtract 2 H and 1 O for the single link. The molecular formula of maltose is C₁₂H₂₂O₁₁."
+    ],
+    "check": [
+      "The second ring in maltose opens and closes. Can this turn the α(1→4) bond into a β(1→4) bond?",
+      "No. The orientation can change at the free C1 of the second ring. The α in the link describes C1 of the first ring. Its bond remains in place."
+    ],
+    "related": [
+      [
+        "Redox chemistry",
+        "An electron gain is a reduction and an electron loss is an oxidation. When the sugar reduces the metal ions, the sugar itself is oxidised."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Disaccharides and reducing ends",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ],
+      [
+        "OpenStax · How sugars can act as reducing agents",
+        "https://openstax.org/books/organic-chemistry/pages/25-6-reactions-of-monosaccharides"
+      ],
+      [
+        "Pfister and Zeeman · Formation of starch in plant cells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919380/"
+      ]
+    ]
+  },
+  {
+    "id": "pairs",
+    "short": "Disaccharides",
+    "title": "Why does lactase split milk sugar but leave maltose intact?",
+    "lead": "Two linked simple sugars form a disaccharide. Examples include sucrose in an apple, maltose from the breakdown of starch and lactose in milk.",
+    "body": "All three have the molecular formula C₁₂H₂₂O₁₁. What matters for digestion is which units are joined, where they meet and how they are arranged in space at that point.",
+    "steps": [
+      [
+        "Using water to recover the units",
+        "Splitting a glycosidic bond consumes one water molecule. This reaction is called hydrolysis. One side gains an OH group and the bridging oxygen on the other side gains H. That restores two free OH groups. The atoms balance as C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆."
+      ],
+      [
+        "The contacts an enzyme needs",
+        "The substance an enzyme acts on is called its substrate. It binds to a region of the enzyme called the active site. Contacts with specific OH groups hold the sugar in a favourable position for cleavage. In lactose, a β(1→4) bond links galactose to glucose. In maltose, an α(1→4) bond links two glucose units. Both the position of the OH group at C4 of the first unit and the direction of the bridge differ."
+      ],
+      [
+        "Three enzymes on the small intestinal wall",
+        "Lactase splits lactose. Sucrase-isomaltase can split both sucrose and maltose. Maltase-glucoamylase can also act on maltose. Two different enzymes can therefore speed up the same reaction. The experiment covers selected reactions. It cannot predict how fast or how completely these sugars will be digested in your intestine."
+      ]
+    ],
+    "example": [
+      "Two occupied centres in table sugar",
+      "In open-chain fructose the C=O group is at C2. That makes C2 the anomeric carbon in the ring. In sucrose the bridge connects both anomeric centres, C1 of α-glucose and C2 of β-fructose. This is what α(1↔2)β means. No reducing end remains. In lactose, C1 of glucose is free."
+    ],
+    "check": [
+      "Complete hydrolysis of an unknown disaccharide in the experiment yields glucose and galactose. Which sugar was it? Would its molecular formula alone tell you?",
+      "It was lactose. Of the three samples only lactose contains galactose. The molecular formula is identical for all three pairs."
+    ],
+    "related": [
+      [
+        "Experimental controls",
+        "A sample containing lactose tests whether lactase is active at all. If this sample also stays unchanged, a failure to split maltose tells you little about substrate recognition."
+      ]
+    ],
+    "sources": [
+      [
+        "Amiri and Naim · Characterization of mucosal disaccharidases from human intestine",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5691722/"
+      ],
+      [
+        "OpenStax · Disaccharides and reducing ends",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ],
+      [
+        "OpenStax · Enzymes and their active sites",
+        "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      ]
+    ]
+  },
+  {
+    "id": "hydrolysis",
+    "short": "Water balance",
+    "title": "How can 990 g of glucose chains yield 1,080 g of free glucose?",
+    "lead": "During hydrolysis, atoms from water become part of the products. The longer the chain, the more bonds you need to split to release all the individual glucose molecules.",
+    "body": "Let n be the number of units in one molecule. Start with a single unbranched chain with one reducing and one non-reducing end. The model splits off one unit at a time from the left.",
+    "steps": [
+      [
+        "It takes two units to make the first link",
+        "A single unit has no neighbour yet. Each additional unit brings exactly one link. That makes n − 1 links in total. Six units need five links, so complete hydrolysis consumes five water molecules per chain."
+      ],
+      [
+        "Finding the formula of a chain",
+        "Six free glucose molecules contain a total of 36 C, 72 H and 36 O. Subtract five H₂O for the five links, removing 10 H and 5 O from the count. The chain has the formula C₃₆H₆₂O₃₁. In general all 6n carbon atoms remain. The hydrogen count is 12n − 2(n − 1) = 10n + 2 and the oxygen count is 6n − (n − 1) = 5n + 1."
+      ],
+      [
+        "From molecules to grams",
+        "Using rounded atomic masses gives a molar mass of 180 g/mol for glucose and 18 g/mol for water. The molar mass of the chain is therefore M = [180n − 18(n − 1)] g/mol = (162n + 18) g/mol. The final 18 remains because the chain has one fewer link than units."
+      ],
+      [
+        "Fragments or free glucose?",
+        "Each cut adds one fragment. After four cuts in the six-unit chain the model gives four individual glucose molecules and one pair. The last cut separates the pair and releases two glucose molecules at once. Cutting within the chain can give different intermediate products."
+      ]
+    ],
+    "example": [
+      "One mole of six-unit chains",
+      "Set n = 6. One mole of these chains weighs 162 × 6 + 18 = 990 g in the model. Five moles of water contribute a further 5 × 18 = 90 g. The total is 1,080 g. Check it against six moles of glucose, which give 6 × 180 = 1,080 g."
+    ],
+    "check": [
+      "One cut divides an eight-unit chain into two chains of four. How many links remain and how many glucose molecules are free?",
+      "Each four-unit chain has three links, leaving six of the original seven in total. Both fragments are still chains. There is no free glucose, even though the cut consumed one water molecule."
+    ],
+    "related": [
+      [
+        "Conservation of mass",
+        "Set the system boundary before calculating. Count the starting chain and the water consumed together and the mass matches that of the products."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Synthesis and hydrolysis of macromolecules",
+        "https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules"
+      ],
+      [
+        "BIPM · The mole",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ],
+      [
+        "Pfister and Zeeman · Formation of starch in plant cells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919380/"
+      ]
+    ]
+  },
+  {
+    "id": "polymers",
+    "short": "Starch and cellulose",
+    "title": "How does the stored fuel in a potato differ from its cell walls?",
+    "lead": "You find the same building block, D-glucose, in the starch granules of a potato and in the cellulose fibres of its cell walls. Breaking both substances down completely in the laboratory can therefore give you identical sugar molecules.",
+    "body": "A molecule made of many linked units is a polymer. A sugar unit incorporated into a chain is called a sugar residue. A polymer of many such residues is a polysaccharide. Its properties depend on how the link repeats along the chain.",
+    "steps": [
+      [
+        "The two components of starch",
+        "The starch in a granule is a mixture. Amylose consists mainly of long chains with very few branches and α(1→4) links. These links allow a chain to coil. Amylopectin also has many α(1→6) links that attach side chains. Stretches of neighbouring chains can wind around one another in pairs to form double helices."
+      ],
+      [
+        "A change in orientation at C1",
+        "Imagine replacing every α(1→4) link in an unbranched chain with a β(1→4) link. The bridge now leaves the first ring on the opposite face. As this pattern repeats in cellulose, each glucose unit turns by roughly half a revolution relative to the preceding one. The result is an extended chain."
+      ],
+      [
+        "Why a cell wall resists pulling",
+        "Extended chains can lie close together over long distances. The hydrogen of an OH group can be attracted to the oxygen of a neighbouring group. Many of these hydrogen bonds and other contacts stabilise the bundles of chains. The resulting fibres help the cell wall withstand tension."
+      ],
+      [
+        "Which links humans can split",
+        "Human α-amylase splits accessible α(1→4) bonds inside starch chains. We lack a digestive enzyme suited to the long β(1→4)-linked glucose chains in cellulose. Lactase does recognise a β(1→4) bond, but in lactose the first unit is galactose. The β alone cannot tell you whether a particular enzyme will split a bond."
+      ]
+    ],
+    "example": [
+      "Comparing a single link",
+      "Partial hydrolysis of cellulose can leave two glucose units linked by a β(1→4) bond. This pair is called cellobiose. Compare it with maltose. Two glucose units and one bridge give C₁₂H₂₂O₁₁ in both cases. Here only the orientation at the link differs."
+    ],
+    "check": [
+      "A plant makes fewer branches in its amylopectin. Does that turn it into cellulose?",
+      "No. The number of branches changes, but the stretches of chain still contain α(1→4) links. Cellulose would require β(1→4) links between the glucose units."
+    ],
+    "related": [
+      [
+        "Materials science",
+        "Tensile strength describes how much tensile stress a material can withstand before breaking. The direction of fibres in a cell wall also affects how the tissue deforms under load."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Cellulose, starch and glycogen",
+        "https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis"
+      ],
+      [
+        "Pfister and Zeeman · Formation of starch in plant cells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919380/"
+      ],
+      [
+        "OpenStax · Carbohydrates, especially figures 3.9 and 3.10",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ]
+    ]
+  },
+  {
+    "id": "branching",
+    "short": "Branch points",
+    "title": "How many ends can a chain of 24 units have?",
+    "lead": "Like a potato, your body can store glucose in branched molecules. In your liver and muscles, the storage molecule is called glycogen. Its branches are usually closer together than those in potato amylopectin.",
+    "body": "Consider a model molecule made of 24 glucose units. They are all connected, and no path through the units loops back on itself. Each glucose ring counts as one unit.",
+    "steps": [
+      [
+        "Two ways to go at a branch point",
+        "Start at the end with the free C1. Follow the chain towards the other end. Usually, C1 of the next unit is linked through an oxygen atom to C4 of the unit you are on. At a branch point, the first unit of a side chain is also attached, this time to C6. That link is called α(1→6). You now have two ways to continue."
+      ],
+      [
+        "Counting the tips",
+        "At each outer tip, C1 of the last unit is already involved in a linkage. This tip is a non-reducing end. A straight chain has exactly one such tip. Each fork turns one path into two, adding one more tip. A molecule with b forks therefore has b + 1 non-reducing ends."
+      ],
+      [
+        "Why the number of bonds stays the same",
+        "Even at the start of a side chain, just one bond attaches the new unit to the existing molecule. The total is still n − 1. For a given number of units, branching leaves both the molecular formula and the amount of water needed for complete hydrolysis unchanged."
+      ],
+      [
+        "What this means for glycogen",
+        "Enzymes can extend or break down glycogen at several tips at once. The number of tips tells you how many sites they could work on. How many enzymes actually get to work also depends on their availability and the space between branches. In glycogen the innermost C1 can be linked to a protein called glycogenin. Our model leaves this protein out."
+      ]
+    ],
+    "example": [
+      "Three branches at the same mass",
+      "24 units give 23 bonds. If three are α(1→6) bonds at branch points, that leaves 23 − 3 = 20 α(1→4) bonds. On the outside you have 3 + 1 = 4 non-reducing ends. The model also has a single reducing end."
+    ],
+    "check": [
+      "You cut only the three bonds that attach the side chains. How many separate chains and how many reducing ends do you get?",
+      "Each cut increases the number of molecules by one, taking you from one to four. Breaking each branch linkage frees one C1. Counting the original reducing end, you now have four."
+    ],
+    "related": [
+      [
+        "Graph theory",
+        "Represent each unit as a vertex and each link as an edge. A connected network without cycles is called a tree. A tree with n vertices has exactly n − 1 edges."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Glycogen synthesis and breakdown",
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      [
+        "Pfister and Zeeman · Formation of starch in plant cells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919380/"
+      ],
+      [
+        "OpenStax · Carbohydrates, especially figures 3.9 and 3.10",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ]
+    ]
+  },
+  {
+    "id": "cooking",
+    "short": "Cooking starch",
+    "title": "What changes during cooking if the glucose chains stay intact?",
+    "lead": "A raw potato already contains the α(1→4) bonds that our amylase can split. Yet the enzyme struggles to break down some of that raw starch.",
+    "body": "A suitable bond has to reach the enzyme’s active site. This depends on how tightly the chains pack together inside a starch granule. Cooking and subsequent cooling change this arrangement.",
+    "steps": [
+      [
+        "Two ways of holding things together",
+        "Within a chain, glycosidic bonds join individual glucose units. Weaker forces, including hydrogen bonds, act between neighbouring stretches of chain. Some stretches of amylopectin form regular, repeating patterns in the granule. Regions with this kind of order are called crystalline."
+      ],
+      [
+        "How hot water changes the arrangement",
+        "When heated in enough water, the chains move more freely. Water itself forms hydrogen bonds with OH groups on the starch. Some of the regular packing breaks down, the granule swells and some chains escape. This process is called gelatinisation. Most glycosidic bonds remain intact. Amylase can now reach more of them."
+      ],
+      [
+        "What remains after cooling",
+        "As starch cools and is stored, mobile stretches of chain can line up again and pack closely together. This process is called retrogradation. As a result, some starch may escape digestion in the small intestine and reach the colon. This fraction is called resistant starch. A raw potato also contains resistant starch because of the original structure of its granules."
+      ]
+    ],
+    "example": [
+      "What researchers measured in potatoes",
+      "Raatz and colleagues tested three varieties of potato, each boiled or baked. Averaged across varieties and cooking methods, hot samples contained 3.00 g of resistant starch per 100 g of potato and chilled samples 4.27 g. That is an increase of 4.27 − 3.00 = 1.27 g per 100 g. The researchers measured the composition of the samples. How blood glucose changes after eating them remains an open question."
+    ],
+    "check": [
+      "One sample yields fewer breakdown products than another after ten minutes with amylase. Does that prove that more starch reaches the colon?",
+      "No. Digestion could be slower at first and catch up later. You would need to compare how much starch remains at the end of small intestinal digestion under otherwise comparable conditions."
+    ],
+    "related": [
+      [
+        "Crystallography",
+        "X-ray diffraction can reveal regularly ordered regions in starch granules. This lets you detect a change in packing independently of the amount of sugar."
+      ]
+    ],
+    "sources": [
+      [
+        "Potato starch · Gelatinisation and retrogradation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6267054/"
+      ],
+      [
+        "The SPUD project · Processing and resistant starch",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7984060/"
+      ],
+      [
+        "Raatz et al. (2016) · Resistant starch in potatoes, Table 1",
+        "https://pubmed.ncbi.nlm.nih.gov/27132853/"
+      ]
+    ]
+  },
+  {
+    "id": "fibre",
+    "short": "Dietary fibre",
+    "title": "Why does cellulose count as fibre if it is made of glucose?",
+    "lead": "Your cells can use glucose. Yet your digestive enzymes have little access to the glucose units in the cellulose of an apple’s cell walls. Cellulose is a type of dietary fibre.",
+    "body": "For EU food labelling, carbohydrate chains of at least three units that occur naturally in a food as eaten count as fibre if the human small intestine can neither digest nor absorb them. For chains extracted from raw materials or made synthetically, there must also be scientific evidence of a beneficial effect on the body.",
+    "steps": [
+      [
+        "What dissolves in water",
+        "Cellulose remains as insoluble fibres. Apple cell walls also contain pectins, a group of polysaccharides. Some of these dissolve in water. Solubility describes whether individual chains can disperse in water. Their glycosidic bonds can stay intact throughout."
+      ],
+      [
+        "How thick the liquid becomes",
+        "Viscosity measures how much a liquid resists flow. Long dissolved chains can get in each other’s way and thicken the liquid. This depends in part on their length and on the amount present per unit volume. Short soluble chains may leave the liquid almost as runny as it was before."
+      ],
+      [
+        "How gut bacteria use fibre",
+        "Some bacteria in the colon have enzymes that can break bonds our own enzymes cannot split. They can process the released units further without oxygen. This is called fermentation. The extent to which a substance can be broken down in this way is called its fermentability. It also depends on which bacteria are present."
+      ]
+    ],
+    "example": [
+      "A soluble fibre with low viscosity",
+      "Inulin from chicory root consists mainly of linked fructose units. Its shorter chains dissolve readily in water and do little to thicken it. Many gut bacteria can use these chains. High solubility, low viscosity and high fermentability can therefore go together."
+    ],
+    "check": [
+      "Two samples each contain 5 g of fibre in 200 ml of water. One flows much more slowly. What can you infer if the temperature and measurement method are the same?",
+      "Under these conditions, the slower-flowing sample has a higher viscosity. You would have to test separately how much of the fibre is dissolved and how much can be fermented in the colon."
+    ],
+    "related": [
+      [
+        "Rheology",
+        "The study of flow and deformation explains why the measured viscosity of some mixtures changes with stirring speed. Valid comparisons require matching measurement conditions."
+      ]
+    ],
+    "sources": [
+      [
+        "Regulation (EU) No 1169/2011 · Annex I, point 12",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ],
+      [
+        "Dietary fibre · Beyond the soluble and insoluble categories",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6537190/"
+      ],
+      [
+        "Fibre in the gut · Properties of different fibres",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6770883/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "atoms": {
+    "task": "Go from 25 to 50 mmol. How does the mass of oxygen in the sample change? The drawing counts atoms in one glucose molecule. The mass calculation covers the whole sample.",
+    "amount": "Amount of glucose",
+    "mol": "In moles",
+    "carbon": "Carbon",
+    "hydrogen": "Hydrogen",
+    "oxygen": "Oxygen",
+    "mass": "Glucose mass"
+  },
+  "branching": {
+    "task": "Rearrange the same 24 units into a main chain with side branches. The main chain starts on the left and can turn back along the second row. Count the circled tips. Which bond type does each new branch add and which does it replace?",
+    "branches": "Branches",
+    "linearBonds": "α(1→4) bonds",
+    "branchBonds": "α(1→6) bonds",
+    "ends": "Non-reducing ends",
+    "legend": "Circled · non-reducing ends"
+  },
+  "kinetics": {
+    "task": "First double maltose concentration from 4 to 8 mmol/L. Return to 4 and double the amount of enzyme instead. The dot shows the modelled rate of cleavage.",
+    "substrate": "Maltose",
+    "enzyme": "Amount of enzyme",
+    "maximum": "Maximum rate",
+    "rate": "Maltose split",
+    "released": "Glucose released",
+    "y": "Cleavage rate in µmol/min",
+    "x": "Maltose in mmol/L"
+  },
+  "gradient": {
+    "task": "Move glucose into the cell via SGLT1. How many pump cycles balance the incoming sodium? The model excludes all other sodium flows.",
+    "transported": "Glucose molecules",
+    "sodium": "Sodium in",
+    "potassium": "Potassium in",
+    "cycles": "ATP used by the pump"
+  },
+  "glucose": {
+    "task": "Keep the concentration in a fictional 5 L pool constant, first with a high and then a low inflow. Rates remain fixed for ten minutes. The model omits hormonal regulation.",
+    "inflow": "Inflow",
+    "outflow": "Outflow",
+    "net": "Net change per minute",
+    "total": "Amount after 10 min",
+    "concentration": "Concentration after 10 min",
+    "y": "Glucose in mmol/L",
+    "x": "Minutes"
+  },
+  "respiration": {
+    "task": "Compare the routes for electron pairs from the cytosol at 0 and 100%. The remaining pairs use the glycerol 3-phosphate shuttle. Intermediate values are averages over many glucose molecules.",
+    "malate": "Share via malate and aspartate",
+    "direct": "Direct production",
+    "matrix": "Matrix NADH and FADH₂",
+    "cytosol": "Cytosolic NADH",
+    "yield": "Net per glucose"
+  },
+  "labels": {
+    "task": "Per 100 g this fictional product contains 30 g carbohydrate including 9 g sugars and 6 g sorbitol, plus 5 g fibre. Scale to a serving. Energy here only covers the components shown.",
+    "serving": "Serving size",
+    "other": "Carbohydrate excluding polyols",
+    "sorbitol": "Sorbitol",
+    "fibre": "Fibre",
+    "kJ": "Energy in kilojoules",
+    "kcal": "Energy in kilocalories"
+  },
+  "curve": {
+    "task": "Change the readings at 60 and 90 minutes. The yellow line marks the baseline. Only the shaded area above it counts. How can the area change while the peak stays the same? All readings are invented.",
+    "at60": "After 60 minutes",
+    "at90": "After 90 minutes",
+    "peak": "Highest reading",
+    "area": "Incremental area",
+    "y": "Glucose in mmol/L",
+    "x": "Minutes"
+  },
+  "index": {
+    "task": "Two fictional participants have mean reference areas of 170 (A) and 80 (B). Set their test areas in mmol·min/L. When do both calculations agree? GI uses the mean of the individual ratios.",
+    "testA": "Test area A",
+    "testB": "Test area B",
+    "a": "A · Test / reference × 100",
+    "b": "B · Test / reference × 100",
+    "average": "Mean of ratios × 100",
+    "pooled": "Ratio of means × 100"
+  },
+  "load": {
+    "task": "Double the available carbohydrate in a fictional portion, then halve the GI. Where is the dot now? The calculated load does not predict an individual blood glucose reading.",
+    "gi": "Glycaemic index",
+    "available": "Available carbohydrate",
+    "load": "Glycaemic load",
+    "y": "Glycaemic load",
+    "x": "Available carbohydrate in g"
+  },
+  "evidence": {
+    "task": "Each row joins two fictional readings for one person. Change only the chilled potato result for person 6. When does the mean difference change sign? Count how many people still have a lower reading.",
+    "last": "Person 6 · chilled iAUC",
+    "lastChange": "Change for person 6",
+    "lower": "Lower after chilling · out of 6",
+    "average": "Mean · chilled − fresh",
+    "fresh": "Fresh",
+    "chilled": "Chilled"
+  }
+}

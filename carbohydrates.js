@@ -122,10 +122,84 @@
     render();
   }
 
+  // Update only the geometry that changes, leaving axes and captions in place.
+  function plot(stage,id,input,result) {
+    const find = selector => stage.querySelector(selector);
+    function marker(x,y) {
+      find('[data-marker]').setAttribute('cx',x);
+      find('[data-marker]').setAttribute('cy',y);
+    }
+    function line(name,points) {
+      find(`[data-line="${name}"]`).setAttribute('points',points.join(' '));
+    }
+    switch (id) {
+      case 'branching':
+        for (const layer of stage.querySelectorAll('[data-branches]')) {
+          layer.setAttribute('opacity',Number(layer.dataset.branches)===input.branches ? 1 : 0);
+        }
+        break;
+      case 'kinetics':
+        find('[data-enzyme-scale]').setAttribute('transform',`scale(1 ${input.enzyme/100})`);
+        marker(58+10.5*input.substrate,201-.6*result.rate);
+        break;
+      case 'glucose':
+        line('glucose',[[0,5],[10,result.concentration]]);
+        marker(394,219-18*result.concentration);
+        break;
+      case 'curve': {
+        const {points} = model.timeCourse(input);
+        line('curve',points);
+        find('[data-area]').setAttribute('points',points.map(([x,y])=>[x,Math.max(0,y)]).join(' '));
+        for (const [x,y] of points) {
+          if (x%30===0) find(`[data-sample="${x}"]`).setAttribute('cy',165-36*y);
+        }
+        break;
+      }
+      case 'load':
+        line('load',[[0,0],[80,.8*input.gi]]);
+        marker(58+4.2*input.available,201-1.8*result.load);
+        break;
+      case 'evidence': {
+        const x = 42+1.9*(input.last-60);
+        find('[data-pair="5"]').setAttribute('x2',x);
+        find('[data-chilled="5"]').setAttribute('x',x-5);
+        break;
+      }
+    }
+  }
+
+  function investigation(stage,id) {
+    const fields = stage.querySelectorAll('input');
+    const format = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: id === 'atoms' ? 3 : 2 });
+    function update() {
+      const input = {};
+      for (const field of fields) {
+        const value = field.valueAsNumber;
+        const reading = format.format(value)+field.dataset.unit;
+        input[field.id] = value;
+        field.setAttribute('aria-valuetext',reading);
+        stage.querySelector(`output[for="${field.id}"]`).value = reading;
+      }
+      const result = model.exercises[id](input);
+      plot(stage,id,input,result);
+      for (const item of stage.querySelectorAll('[data-result]')) {
+        item.textContent = format.format(result[item.dataset.result]);
+      }
+    }
+    stage.addEventListener('input',update);
+    stage.querySelector('[data-restore]').addEventListener('click',()=>{
+      for (const field of fields) field.value = field.defaultValue;
+      update();
+    });
+    update();
+  }
+
   for (const stage of document.querySelectorAll('.carb-stage')) {
-    if (stage.querySelector('.split-chain')) hydrolysis(stage);
+    const id = stage.closest('.chapter').id;
+    if (model.exercises[id]) investigation(stage,id);
+    else if (stage.querySelector('.split-chain')) hydrolysis(stage);
     else if (stage.querySelector('.food-chart')) portions(stage);
-    else illustrations(stage);
+    else if (stage.querySelector('[data-view]')) illustrations(stage);
     for (const controls of stage.querySelectorAll('[data-controls]')) controls.hidden = false;
   }
 })();

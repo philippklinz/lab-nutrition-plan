@@ -1,0 +1,84 @@
+{
+  "groups": [
+    "Glukose",
+    "Fruktose",
+    "Aldehyd an C1",
+    "Keton an C2",
+    "Gezeigt sind die ersten drei C-Atome der offenen Ketten. Die gelbe Doppelbindung zum Sauerstoff liegt einmal am Kettenende und einmal im Inneren. Türkis markiert die OH-Gruppen."
+  ],
+  "linkage": [
+    "Sauerstoffbrücke",
+    "Freies C1",
+    "Maltose",
+    "Die beiden Sechsecke stehen für Glukosebausteine. Eine Brücke aus einem O-Atom verbindet C1 links mit C4 rechts. Am rechten C1 ist die OH-Gruppe noch frei. Die Zeichnung markiert die Bindungsstellen und lässt die räumliche Form weg."
+  ],
+  "fibre": [
+    "Cellulose",
+    "Pektin",
+    "Inulin",
+    "In Wasser",
+    "Cellulose bleibt als Faser erhalten. Gelöstes Pektin kann die Flüssigkeit zäh machen. Kürzere Inulinketten können sich lösen, ohne sie stark zu verdicken. Die Linien stehen für Ketten, die blauen Punkte für Wasser."
+  ],
+  "digestion": [
+    "Vier plus zwei Bausteine",
+    "Vollständige Spaltung",
+    "Die goldenen Verbindungen liegen innerhalb der beiden Ketten. Die türkise Verbindung setzt den Ast an die Hauptkette. Die Bilanz fasst mehrere Enzymschritte zusammen."
+  ],
+  "gradient": [
+    "Darminhalt",
+    "Darmzelle",
+    "Gewebe",
+    "Glukose",
+    "Pumpe",
+    "Links siehst du einen Transport durch SGLT1, rechts einen Pumpzyklus. Die Pumpe verbraucht ATP und hält das Natriumgefälle aufrecht. Die beiden Vorgänge laufen unterschiedlich oft ab."
+  ],
+  "lactose": [
+    "Laktose vor der Spaltung",
+    "Aufgenommen",
+    "Übrig",
+    "Ein Paar steht für 1 mmol Laktose. Sieben Paare werden gespalten. In diesem Rechenbeispiel gelangen alle frei gewordenen Glukose- und Galaktosemoleküle in die Darmzellen."
+  ],
+  "fermentation": [
+    "Glukose",
+    "Buttersäure",
+    "Kohlendioxid",
+    "Jeder Punkt steht für ein C-Atom. In dieser vereinfachten Gärungsbilanz bleiben vier im Säuremolekül und zwei gehen als CO₂ ab. Wasserstoff und Sauerstoff sind ausgeblendet."
+  ],
+  "glycolysis": [
+    "Glukose",
+    "Einsatz",
+    "Ertrag",
+    "Pyruvat",
+    "Jeder goldene Punkt steht für ein C-Atom. Nach der Spaltung laufen die weiteren Schritte zweimal ab. Die zwei eingesetzten ATP ziehst du vom gemeinsamen Ertrag beider Wege ab."
+  ],
+  "glycogen": [
+    "Freie Glukose",
+    "Glykogen",
+    "Glukose-6-phosphat",
+    "2 Laktat",
+    "Die Rechnung rechts startet mit einem durch Phosphorylase freigesetzten Glukoserest. Er trägt schon ein Phosphat. Bis zum Laktat kostet sein Abbau deshalb ein ATP weniger."
+  ],
+  "regulation": [
+    "Zellmembran",
+    "Im Zellinneren",
+    "Vorher",
+    "Nachher",
+    "Jeder türkise Balken steht für zehn GLUT4-Transporter. Nach dem Signal sitzen fünf statt zwei dieser Gruppen in der Zellmembran. Zähle die übrigen Gruppen in den Bläschen."
+  ],
+  "fasting": [
+    "Muskel",
+    "Leber",
+    "1 Glukose",
+    "2 Laktat",
+    "Der Cori-Zyklus transportiert Kohlenstoff über das Blut zwischen den Organen. Die Muskelzelle gewinnt zwei ATP. Die Leber setzt für den Rückweg vier ATP und zwei GTP ein."
+  ],
+  "fructose": [
+    "Glukose",
+    "Fruktose",
+    "Fruktose-6-P",
+    "Fruktose-1-P",
+    "Zwei Dreierstücke",
+    "Pyruvat",
+    "In der Leber gelangen die beiden Zucker auf unterschiedlichen Wegen zu Molekülen mit drei C-Atomen. P steht hier für eine Phosphatgruppe. PFK-1 ist die Phosphofruktokinase 1. Die Pfeile fassen Reaktionen zusammen."
+  ]
+}

@@ -1,0 +1,312 @@
+[
+  {
+    "id": "digestion",
+    "short": "Digesting starch",
+    "title": "Why can amylase only partly digest potato starch?",
+    "lead": "As you chew a cooked potato, an enzyme in your saliva called α-amylase starts to split long starch chains. One cut can give two shorter chains without releasing a single glucose molecule.",
+    "body": "Your small intestine absorbs glucose one molecule at a time. Follow the bonds that survive the first cuts and find out which enzymes can break them.",
+    "steps": [
+      [
+        "A cut inside a chain",
+        "In the small intestine, the pancreas supplies more α-amylase to the partly digested food. A groove on the enzyme can hold several neighbouring glucose units. When the chain fits into this groove, the enzyme can use water to split an internal α(1→4) bond. An exposed, flexible chain fits into the groove more readily than a tightly packed one."
+      ],
+      [
+        "What remains at a branch",
+        "Products include maltose with two glucose units and maltotriose with three. Amylopectin also leaves short branched fragments. Human α-amylase cannot break the α(1→6) bond where the branch starts. Some nearby α(1→4) bonds are also hard for the enzyme to reach. The remaining branched fragments are called α-limit dextrins."
+      ],
+      [
+        "The final bonds at the brush border",
+        "The cells lining the small intestine have tiny finger-like projections. Together they form the brush border. Two enzyme complexes sit here, maltase-glucoamylase and sucrase-isomaltase. Both can work from the non-reducing ends of chains, splitting α(1→4) bonds to release glucose. The isomaltase part of the second complex can also split exposed α(1→6) bonds."
+      ]
+    ],
+    "example": [
+      "Six units with a side branch",
+      "A main chain of four units has three α(1→4) bonds. The two units of the branch have an α(1→4) bond of their own. An α(1→6) bond attaches the branch to the main chain. Complete hydrolysis therefore needs 3 + 1 + 1 = 5 water molecules and releases six glucose molecules."
+    ],
+    "check": [
+      "Compare the branched fragment with two separate molecules of maltotriose. How much water does it take to split both molecules completely?",
+      "Each chain of three units has two bonds. Together the chains require 2 × 2 = 4 water molecules. You still obtain six glucose molecules. Starting with two separate pieces saves one cut."
+    ],
+    "related": [
+      [
+        "Graph theory",
+        "Draw a dot for each unit and a line for each bond. In chains without closed loops, removing any line divides one connected piece into two. This gives you a way to check the number of cuts even in a heavily branched structure."
+      ]
+    ],
+    "sources": [
+      [
+        "Carbohydrate digestion · Products of amylase action",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10867469/"
+      ],
+      [
+        "Measuring the accessibility of starch chains to amylase",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4429494/"
+      ],
+      [
+        "Le Huërou-Luron · Brush border enzymes, Table 1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148966/"
+      ]
+    ]
+  },
+  {
+    "id": "kinetics",
+    "short": "Enzyme kinetics",
+    "title": "What limits the rate of maltose hydrolysis?",
+    "lead": "In this model just one type of enzyme splits maltose. Compare samples of equal volume containing the same amount of enzyme. The substrate concentration S tells you how many millimoles of maltose are present in a litre of solution.",
+    "body": "We measure how much maltose the enzyme splits per minute near the start of the reaction. We express this initial rate v in µmol/min. One micromole (µmol) is a thousandth of a millimole. All numerical values in this experiment are invented for the model.",
+    "steps": [
+      [
+        "When a site becomes free",
+        "Maltose binds at the active site of the enzyme. It can leave intact or split into two glucose molecules. Either process frees the site. Maltose molecules greatly outnumber active sites in the experiment, so S changes very little during the initial measurement. So little glucose has formed that we can neglect the reverse reaction."
+      ],
+      [
+        "How many sites are occupied?",
+        "Call the fraction of occupied sites f. The free fraction is 1 − f. In this model, doubling S doubles the rate at which maltose molecules encounter each free site. Binding increases the occupied fraction at a rate of a × S × (1 − f). Release or hydrolysis reduces it at a rate of b × f. The constant a describes binding. The constant b accounts for both release and hydrolysis."
+      ],
+      [
+        "When sites fill and empty at equal rates",
+        "While f stays nearly constant, a × S × (1 − f) = b × f. Divide by a and call the ratio b/a the Michaelis constant Km. This gives S − S × f = Km × f. Collecting terms gives S = (Km + S) × f, so f = S / (Km + S). At S = Km, half of the sites are occupied."
+      ],
+      [
+        "From occupancy to rate",
+        "Each occupied site splits the same amount of maltose per unit time on average. At full occupancy the rate would be Vmax. Multiply this maximum rate by the occupied fraction f to obtain the Michaelis–Menten equation v = Vmax × f = Vmax × S / (Km + S). At very low S the denominator is close to Km, so the rate is almost proportional to S. At very high S the fraction f approaches one. The enzyme is almost saturated."
+      ]
+    ],
+    "example": [
+      "From 4 to 8 mmol/L",
+      "For the starting amount of enzyme, Vmax = 120 µmol/min and Km = 4 mmol/L. At S = 4 mmol/L, v = 120 × 4 / 8 = 60 µmol/min. At 8 mmol/L the rate is 120 × 8 / 12 = 80 µmol/min, an increase of one third. Each maltose molecule yields two glucose molecules, so the initial glucose production rate is now 2 × 80 = 160 µmol/min."
+    ],
+    "check": [
+      "At 8 mmol/L maltose you halve the amount of enzyme. What happens to Km, Vmax and v?",
+      "Each site retains its properties, so Km stays at 4 mmol/L. There are half as many sites and Vmax falls to 60 µmol/min. The enzyme still works at two thirds of this rate, giving v = 40 µmol/min."
+    ],
+    "related": [
+      [
+        "Dimensional analysis",
+        "The fraction f has no units. With S in mmol/L and time in minutes, the units of a are L/(mmol·min) and those of b are 1/min. The ratio b/a has the same units as S, mmol/L."
+      ],
+      [
+        "Calculus",
+        "The slope of a graph of the amount hydrolysed against time gives the rate at that moment. A saturation curve compares the initial rates in several samples."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Washington · Enzyme kinetics and saturation",
+        "https://faculty.washington.edu/jcv2/CHEM452_WI2023/html/enzyme_kinetics.html"
+      ],
+      [
+        "Portland State University · Deriving the Michaelis–Menten equation",
+        "https://web.pdx.edu/~rueterj/algae/notes/mm_derivation.html"
+      ]
+    ]
+  },
+  {
+    "id": "absorption",
+    "short": "From gut to blood",
+    "title": "How does a sugar molecule cross the intestinal wall?",
+    "lead": "Sucrase-isomaltase has split a molecule of sucrose from an apple. Glucose and fructose are now free in the small intestine. Taking them up through the gut wall is called absorption.",
+    "body": "An absorptive cell of the small intestine is called an enterocyte. The side with the brush border faces the contents of the gut. On the other side lies tissue fluid and, just beyond it, tiny blood vessels. To pass through the cell, a sugar must cross the cell membrane twice.",
+    "steps": [
+      [
+        "How a sugar crosses a membrane",
+        "The OH groups of a sugar interact readily with water. The water-repelling core of the membrane is hard for the sugar to cross on its own. Certain proteins in the membrane bind the sugar, change shape and release it on the other side. These proteins are called transporters."
+      ],
+      [
+        "Two routes at the brush border",
+        "Fructose uses the transporter GLUT5. At a higher fructose concentration in the gut than in the cell, more molecules enter than leave. Movement down a concentration gradient with the help of a protein is called facilitated diffusion. For glucose and galactose there is SGLT1. This transporter couples the entry of a sugar molecule to the inflow of charged sodium particles. This allows it to move sugar even against its concentration gradient."
+      ],
+      [
+        "From the enterocyte to the liver",
+        "On the tissue side, all three sugars can leave the cell through GLUT2, each moving down its own gradient. They pass from the tissue fluid into the blood. The portal vein collects blood from the gut and carries it to the liver. The enterocyte itself can process some of the sugars it takes up."
+      ]
+    ],
+    "example": [
+      "Two different gradients",
+      "Suppose glucose concentrations are 2 mmol/L in the gut, 7 mmol/L in the cell and 5 mmol/L in the tissue fluid. Moving from 2 to 7 means going against the gradient. SGLT1 needs the driving force provided by sodium. The next step, from 7 to 5, runs down the gradient. GLUT2 can release glucose by facilitated diffusion here."
+    ],
+    "check": [
+      "Free glucose is at 5 mmol/L both inside the cell and in the tissue fluid. Does GLUT2 still transport glucose?",
+      "Individual molecules can move in both directions. At equal concentrations the two flows balance in this simple model. There is no net release of glucose by the cell through GLUT2."
+    ],
+    "related": [
+      [
+        "Diffusion",
+        "Random thermal motion lets particles move in both directions. The difference between the two opposing flows is the net flow."
+      ],
+      [
+        "Portal circulation",
+        "The blood passes through two networks of tiny vessels in sequence, first in the gut and then in the liver. The portal vein connects them."
+      ]
+    ],
+    "sources": [
+      [
+        "Nordic Nutrition Recommendations · Monosaccharide absorption",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710865/"
+      ],
+      [
+        "Intestinal fructose transport · GLUT5 and GLUT2",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6457363/"
+      ],
+      [
+        "Intestinal transport proteins · Sugar uptake and possible additional routes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10494301/"
+      ]
+    ]
+  },
+  {
+    "id": "gradient",
+    "short": "Sodium and energy",
+    "title": "What powers glucose uptake against a concentration gradient?",
+    "lead": "The transporter SGLT1 at the brush border moves two sodium ions into an enterocyte with each glucose molecule. An ion is a particle with an electrical charge. A sodium ion, Na⁺, has one positive charge.",
+    "body": "By travelling with sodium, glucose can reach a higher concentration inside the cell than in the gut. Where does the energy for this come from?",
+    "steps": [
+      [
+        "Two forces acting in the same direction",
+        "The sodium concentration inside the cell is usually lower than in the gut. The inside of the cell is also electrically negative relative to the outside. Both the concentration difference and the voltage across the membrane favour the entry of Na⁺. Together they form the electrochemical gradient for sodium."
+      ],
+      [
+        "How the two movements are coupled",
+        "Two Na⁺ ions and one glucose molecule bind to SGLT1 from the outside. The transporter opens towards the inside of the cell and releases all three particles there. The energetically favourable movement of sodium can drive the uphill movement of glucose. Each cycle, however, adds sodium to the cell."
+      ],
+      [
+        "How the cell maintains the gradient",
+        "The sodium–potassium pump on the tissue side moves three Na⁺ ions out and two positively charged potassium ions (K⁺) in per cycle. One molecule of adenosine triphosphate (ATP) powers each cycle. ATP carries three phosphate groups. Splitting it into adenosine diphosphate (ADP) and phosphate releases energy that the pump uses to change shape. This direct use of ATP is primary active transport. SGLT1 uses the resulting gradient. This is called secondary active transport."
+      ]
+    ],
+    "example": [
+      "Six glucose molecules",
+      "Six glucose molecules enter with 6 × 2 = 12 Na⁺ ions. To remove that much sodium the pump needs 12 / 3 = 4 cycles. It consumes four ATP and brings in eight K⁺ ions. That averages 4 / 6 = ⅔ ATP per glucose. This calculation only accounts for removing the sodium entering via SGLT1. Other ion flows occur in the cell as well."
+    ],
+    "check": [
+      "The pump suddenly stops. Must SGLT1 stop taking up glucose against its gradient at that very instant?",
+      "The sodium gradient initially persists. As Na⁺ enters without the pump removing it, the driving force weakens. Eventually it becomes too weak to sustain uptake against the given glucose gradient."
+    ],
+    "related": [
+      [
+        "Voltage",
+        "A positive charge loses energy when it moves to a lower electrical potential. A negative ion exposed to the same voltage experiences a force in the opposite direction."
+      ]
+    ],
+    "sources": [
+      [
+        "Sodium and glucose · Transport ratio of SGLT1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10494301/"
+      ],
+      [
+        "Alberts et al. · Coupled transport and the sodium–potassium pump",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26896/"
+      ],
+      [
+        "Cooper · Small molecule transport and the pump cycle",
+        "https://www.ncbi.nlm.nih.gov/books/NBK9847/"
+      ]
+    ]
+  },
+  {
+    "id": "lactose",
+    "short": "Lactose and lactase",
+    "title": "What if the small intestine splits only some of the lactose?",
+    "lead": "In a potato, long chains had to be broken down into single units. Lactose, the sugar in milk, needs just one cut per molecule. Lactase at the brush border breaks the bond between galactose and glucose.",
+    "body": "SGLT1 can take up both products. An intact lactose molecule does not fit this transporter. What difference does the speed of lactase make?",
+    "steps": [
+      [
+        "A limited time for hydrolysis",
+        "The contents of the gut keep moving. How much lactose has been split by the end of the small intestine depends in part on the starting amount, the available lactase and the time they spend in contact. When some lactose passes undigested into the large intestine, this is called lactose malabsorption."
+      ],
+      [
+        "Why water can stay in the gut",
+        "Imagine two lactose solutions separated by a barrier that lets water pass but holds back lactose. At equal pressure the net flow of water is towards the side with the higher lactose concentration. This is osmosis. Lactose remaining in the gut can therefore retain water there. Hydrolysis initially produces two particles from one, but both simple sugars can then be absorbed rapidly."
+      ],
+      [
+        "What the breath can reveal",
+        "Bacteria in the large intestine can break down the remaining lactose. Their products include gases such as hydrogen (H₂). Some hydrogen enters the blood, travels to the lungs and leaves in the breath. A rise in breath H₂ after a dose of lactose can therefore suggest incomplete absorption."
+      ],
+      [
+        "What the measurement leaves open",
+        "Extra water and gas can stretch the gut wall. People differ in how they respond to this stretching. When malabsorption causes symptoms such as bloating or abdominal pain, it is called lactose intolerance. A breath reading alone cannot tell you whether someone experienced these symptoms."
+      ]
+    ],
+    "example": [
+      "Ten millimoles of lactose",
+      "In the model, lactase splits 7 out of 10 mmol of lactose. This yields 7 mmol of glucose and 7 mmol of galactose. If both products are completely absorbed, 10 − 7 = 3 mmol of lactose remain. This is 30% of the starting amount."
+    ],
+    "check": [
+      "A second sample contains 20 mmol of lactose, of which 85% is split. Which sample has more lactose left?",
+      "In the second sample, 15% of 20 mmol remains, or 0.15 × 20 = 3 mmol. Both samples have the same amount left. A percentage alone cannot tell you how much remains."
+    ],
+    "related": [
+      [
+        "Physical chemistry of osmosis",
+        "In dilute solutions, osmotic pressure depends primarily on the number of dissolved particles per unit volume. Hydrolysis changes this number while conserving all the atoms."
+      ],
+      [
+        "Measurement methods",
+        "Breath tests use an indirect signal. Some microorganisms consume hydrogen. That also affects the amount of H₂ reaching the breath."
+      ]
+    ],
+    "sources": [
+      [
+        "Misselwitz et al. · Lactose malabsorption and intolerance",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6839734/"
+      ],
+      [
+        "European guideline · Breath tests and symptom assessment",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8830282/"
+      ],
+      [
+        "NIDDK · Lactase and the effects of incomplete digestion",
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/symptoms-causes"
+      ]
+    ]
+  },
+  {
+    "id": "fermentation",
+    "short": "Colonic fermentation",
+    "title": "How can resistant starch still provide energy?",
+    "lead": "Some of the starch in a cooled potato can pass through the small intestine intact. Its bound glucose units have yet to supply the body with energy.",
+    "body": "Many different microorganisms live in the large intestine. Some possess enzymes that can break down even hard-to-reach starch structures. What happens to the carbon in the glucose units?",
+    "steps": [
+      [
+        "Obtaining energy without oxygen",
+        "Very little oxygen is available inside the large intestine. Many bacteria obtain energy by breaking down sugars into smaller organic molecules without oxygen. This process is called fermentation. The products still contain usable chemical energy. Some bacteria can use the products of others."
+      ],
+      [
+        "Two, three or four carbon atoms",
+        "Three short-chain fatty acids are among the most common products. Acetic acid has two carbon atoms, propionic acid three and butyric acid four. Each count includes the carbon atom in the acid group –COOH at the end of the chain. When this group releases a positively charged hydrogen ion, –COO⁻ remains. In this form the products are called acetate, propionate and butyrate. Some pathways also produce carbon dioxide (CO₂) and hydrogen (H₂)."
+      ],
+      [
+        "How the body uses the products",
+        "Cells lining the large intestine take up much of the short-chain fatty acid supply. They use butyrate in particular as fuel. Some of the absorbed products travel through the portal vein to the liver. This provides a second route for energy from the potato to reach the body. The actual yield depends on which products the microorganisms make and how they use them."
+      ]
+    ],
+    "example": [
+      "One possible atom balance",
+      "Consider a single pathway and write the product as uncharged butyric acid. Starting with glucose already released from the chain, the simplified balance is C₆H₁₂O₆ → C₄H₈O₂ + 2 CO₂ + 2 H₂. Four of the six carbon atoms remain in the acid, and two enter CO₂. On the right you can also count 8 + 4 = 12 H and 2 + 4 = 6 O. This balance describes one possible pathway. It cannot tell us the actual proportions of products formed in the gut."
+    ],
+    "check": [
+      "Two people have the same concentration of butyrate in their stool. Did their gut bacteria produce the same amount?",
+      "There is not enough information to tell. Higher production could have been matched by higher uptake through the gut wall. Water content and movement of material through the gut also affect the concentration measured."
+    ],
+    "related": [
+      [
+        "Material balances",
+        "Define the region and time interval that the measurement covers. The final amount depends on the initial amount, production, consumption and movement across the boundaries."
+      ]
+    ],
+    "sources": [
+      [
+        "Microorganisms and short-chain fatty acids in the human gut",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/"
+      ],
+      [
+        "Butyric acid from glucose · Balance for one fermentation pathway",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5516221/"
+      ],
+      [
+        "Limits of measurements in short-chain fatty acid research",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6587520/"
+      ]
+    ]
+  }
+]

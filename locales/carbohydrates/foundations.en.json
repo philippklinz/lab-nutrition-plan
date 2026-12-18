@@ -1,0 +1,300 @@
+[
+  {
+    "id": "basics",
+    "short": "Sugars and starch",
+    "title": "What do sugars, starch and cellulose have in common?",
+    "lead": "Carbohydrates are a family of substances. They include simple sugars such as glucose, also called dextrose, and compounds built from several sugar units joined together.",
+    "body": "A potato contains a lot of starch. This is the plant’s food reserve, made of long chains of glucose units. Another substance made of long chains of glucose units is cellulose. It forms tough fibres in the potato. How can your body release glucose from starch while cellulose passes through the small intestine largely intact?",
+    "steps": [
+      [
+        "What are you counting?",
+        "A molecule is a single particle made up of several atoms. The forces holding those atoms together are called chemical bonds. Imagine eight separate glucose molecules sitting side by side. You have eight units and eight molecules. Join the units into a single chain and you still have eight units, but only one molecule. The glucose units are now part of it. A single sugar unit on its own is a monosaccharide. A linked pair is a disaccharide, and a long chain of sugar units is a polysaccharide."
+      ],
+      [
+        "Which links can be broken?",
+        "Digestive enzymes speed up the breaking of chemical bonds. Each enzyme has a site that holds the molecules in a favourable position for the reaction. The units around the bond must fit into that site. In cellulose one of the two units at each link has a different orientation from the one in starch. None of our own digestive enzymes can split the links between the glucose units in cellulose. This makes cellulose a form of dietary fibre."
+      ],
+      [
+        "What counts as sugar?",
+        "In everyday life, sugar might mean the white crystals in your kitchen. On a nutrition label, “of which sugars” includes the monosaccharides and disaccharides present in the food. That includes the fructose dissolved in an apple. The long chains of starch make it a polysaccharide, which falls outside this category. Sweetness alone cannot tell you how much carbohydrate a food contains."
+      ]
+    ],
+    "example": [
+      "Eight units after two cuts",
+      "Every cut in a straight chain turns one piece into two. After two cuts you have three pieces. In the example they contain 3 + 3 + 2 = 8 units. Two bonds have been broken, yet there is still no free glucose."
+    ],
+    "check": [
+      "This time, remove one unit from the end of the original chain and then another from the same end. How many pieces and how many individual glucose molecules do you now have?",
+      "The pieces contain 1 + 1 + 6 units. Again there are three pieces, this time including two free glucose molecules. Where you cut the chain matters."
+    ],
+    "related": [
+      [
+        "Sensory physiology",
+        "How can we tell whether two tastes involve the same receptor on the tongue? Lapis and colleagues blocked the sweet taste receptor. Participants could still taste short glucose chains."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Carbohydrate structures and functions",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      [
+        "Austrian Health Portal · Carbohydrates and fibre (in German)",
+        "https://www.gesundheit.gv.at/leben/ernaehrung/info/kohlenhydrate.html"
+      ],
+      [
+        "Lapis et al. · How humans taste short glucose chains",
+        "https://pubmed.ncbi.nlm.nih.gov/27553043/"
+      ]
+    ]
+  },
+  {
+    "id": "stores",
+    "short": "Plant cells",
+    "title": "How does carbon from the air end up in a potato?",
+    "lead": "Very little light reaches a potato tuber underground. Much of the material for its starch comes from the green leaves of the plant.",
+    "body": "A potato tuber and the flesh of an apple consist of many tiny cells. A cell is the smallest living unit of the plant. Inside it, chemical reactions build, transform and break down substances. Together these reactions make up the cell’s metabolism. First, look at where the different carbohydrates are located in the cell.",
+    "steps": [
+      [
+        "What enters the leaf",
+        "Carbon dioxide (CO₂) from the air enters through tiny pores in the leaf. Each CO₂ molecule contains one carbon atom. Inside green structures in leaf cells called chloroplasts, the plant uses light energy to make carbohydrates from carbon dioxide and water. Oxygen is released in the process. This is photosynthesis."
+      ],
+      [
+        "Supplying the tuber",
+        "Leaf cells use the first products of photosynthesis to make the disaccharide sucrose, also known as table sugar. Sucrose dissolves in water and travels with the sap through a transport tissue called phloem to the tuber. Enzymes there break down the sucrose. Several reactions yield glucose units that other enzymes join into starch chains inside the amyloplasts."
+      ],
+      [
+        "What changes in an apple",
+        "Along with sucrose, apple trees transport large amounts of sorbitol, a compound related to sugars. The fruit can convert it into fructose. A young apple also stores starch. As it ripens, enzymes break much of that starch down again. Soluble sugars accumulate in the vacuoles. Meanwhile, cellulose fibres in the wall support the cell."
+      ]
+    ],
+    "example": [
+      "Two points in the life of an apple",
+      "In a study of “Fuji” apples, starch was accumulating particularly rapidly 77 days after bloom. By day 160, almost all the starch had been converted into sugars. The observations were 160 − 77 = 83 days apart. If you examined only ripe apples, you would miss the earlier role of starch."
+    ],
+    "check": [
+      "Ripe apples on a tree contain more sugar than they did earlier in development. Does that prove that all the extra sugar came from starch?",
+      "No. While an apple is growing on the tree, sucrose and sorbitol can still arrive from the leaves. You would also have to measure this input to distinguish the contributions."
+    ],
+    "related": [
+      [
+        "Plant anatomy",
+        "Sugar-rich sap flows through the phloem from a source to a site of use or storage. A tuber that receives sugars as it grows can later supply a new shoot as it sprouts."
+      ],
+      [
+        "Time series",
+        "The fastest increase in a store can occur well before the store reaches its maximum size. Compare the change per day with the total amount stored."
+      ]
+    ],
+    "sources": [
+      [
+        "Starch metabolism in potato · From leaf to starch granule",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9168746/"
+      ],
+      [
+        "PNAS · Sorbitol and sucrose in apple trees",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1693749/"
+      ],
+      [
+        "Plant Physiology · Ripening of “Fuji” apples, Figure 1",
+        "https://academic.oup.com/plphys/article/195/4/2772/7668395"
+      ]
+    ]
+  },
+  {
+    "id": "atoms",
+    "short": "Atoms and moles",
+    "title": "How much do 25 millimoles of glucose weigh?",
+    "lead": "One glucose molecule is far too light to weigh on kitchen scales. Its formula still lets you calculate how many grams of glucose correspond to a given number of molecules.",
+    "body": "The molecular formula C₆H₁₂O₆ counts the atoms in a molecule. C stands for carbon, H for hydrogen and O for oxygen. Each subscript belongs to the symbol immediately before it. A subscript of one is left out. A water molecule, H₂O, therefore contains two H atoms and one O atom.",
+    "steps": [
+      [
+        "What a bond line means",
+        "An atom has a positively charged nucleus and negatively charged particles called electrons. When two atoms share a pair of electrons, both nuclei attract that pair. This kind of chemical bond is called a covalent bond. One line represents one shared pair, two lines a double bond."
+      ],
+      [
+        "How many lines meet at each atom?",
+        "In the simple neutral molecules here, count one line at H, two at O and four at C. This number is called the atom’s valence. In H–O–H each H has one line, and O has two. In O=C=O the carbon has two neighbours and, with two double bonds, four lines in all."
+      ],
+      [
+        "A fixed number of particles",
+        "The amount of substance measures how many particles of a specified kind you have. Its unit is the mole (mol). One mole of glucose contains about 6.022 × 10²³ glucose molecules. The number 10²³ is a one followed by 23 zeros. Each molecule contains six carbon atoms. One mole of glucose therefore contains six moles of carbon atoms."
+      ],
+      [
+        "From number to mass",
+        "The mass per mole is the molar mass. We use rounded values of 12 grams per mole (g/mol) for C, 1 g/mol for H and 16 g/mol for O. For glucose this gives 6 × 12 + 12 × 1 + 6 × 16 = 72 + 12 + 96 = 180 g/mol."
+      ]
+    ],
+    "example": [
+      "From moles to millimoles",
+      "A millimole (mmol) is one thousandth of a mole. So 1 mmol of glucose weighs 180 g ÷ 1,000 = 0.180 g. For 25 mmol the calculation gives 25 × 0.180 g = 4.50 g. To check, convert 25 mmol to 0.025 mol first, then multiply by 180 g/mol."
+    ],
+    "check": [
+      "How many millimoles of glucose are in 0.90 g? How many millimoles of carbon atoms does that represent?",
+      "Divide the mass by the mass per millimole. We get 0.90 g ÷ (0.180 g/mmol) = 5 mmol of glucose. Each molecule contains six carbon atoms, giving 5 × 6 = 30 mmol of carbon atoms."
+    ],
+    "related": [
+      [
+        "Dimensional analysis",
+        "In 0.025 mol × 180 g/mol the units of mol cancel, leaving g. You can use this to check whether multiplying or dividing will give the quantity you want."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Chemical bonds and valence",
+        "https://openstax.org/books/organic-chemistry/pages/1-4-development-of-chemical-bonding-theory"
+      ],
+      [
+        "International Bureau of Weights and Measures · Definition of the mole",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ],
+      [
+        "OpenStax · From molecular formula to molar mass",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ]
+    ]
+  },
+  {
+    "id": "groups",
+    "short": "OH and C=O",
+    "title": "Why does glucose dissolve so readily in water?",
+    "lead": "In the vacuole of an apple cell, each glucose molecule is surrounded by water. Which parts of the sugar make this close contact possible?",
+    "body": "The molecular formula tells us there are six O atoms. To find out how they are bonded, consider the open chain of glucose. In water, this chain usually closes to form a ring. The difference between glucose and fructose is particularly easy to see in the open forms. The symbols for the atoms and the lines between them make up a structural formula.",
+    "steps": [
+      [
+        "Five places with O–H",
+        "An O atom and an H atom bonded to it form a hydroxyl group, or OH group. Its oxygen has one bond left to make with a carbon atom. In open-chain glucose, five of the six carbon atoms each carry an OH group. In –CH(OH)– the brackets indicate that the OH group is attached directly to this carbon."
+      ],
+      [
+        "What attracts water",
+        "O attracts the shared electron pair more strongly than H does. This gives O a small negative charge and H a small positive one. Such a bond is called polar. The partly positive H of an OH group can form a weak attraction called a hydrogen bond with the partly negative O of a water molecule. Water can also use its H to form a hydrogen bond with an O of glucose. These many possible contacts help the molecules disperse in water."
+      ],
+      [
+        "The sixth oxygen atom",
+        "In the open chain, the remaining O is double-bonded to a C. The C=O group is called a carbonyl group. Number the carbon atoms starting at the end closest to this group. In glucose the carbonyl is at the first carbon, C1 for short. This C also bonds to H and C2. The end group H–C(=O)– is an aldehyde group. A monosaccharide with this group is called an aldose."
+      ]
+    ],
+    "example": [
+      "The second carbon of fructose",
+      "In open-chain fructose the carbonyl group is at C2. The double bond to O accounts for two lines and the bonds to C1 and C3 for one each. No bond remains for an H directly attached to C2. A carbonyl group between two carbon atoms is a ketone group. Fructose is a ketose."
+    ],
+    "check": [
+      "Both ends of an open sugar chain are –CH₂OH. You know the sugar has a carbonyl group. Is it an aldose or a ketose?",
+      "Each terminal carbon carries two H atoms, one OH group and a bond to the next carbon. That accounts for all four lines. The carbonyl must therefore be inside the chain. The sugar is a ketose."
+    ],
+    "related": [
+      [
+        "Electrostatics",
+        "Opposite charges attract. Even in molecules that are neutral overall, regions of different charge can influence how neighbouring molecules orient themselves."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Classifying monosaccharides by their carbonyl groups",
+        "https://openstax.org/books/organic-chemistry/pages/25-1-classification-of-carbohydrates"
+      ],
+      [
+        "Chemistry LibreTexts · Hydrogen bonding and solubility of monosaccharides",
+        "https://chem.libretexts.org/Courses/University_of_Illinois_Springfield/CHE_124%3A_General_Chemistry_for_the_Health_Professions_%28Morsch_and_Andrews%29/16%3A_Carbohydrates/16.5_Properties_of_Monosaccharides"
+      ]
+    ]
+  },
+  {
+    "id": "sugars",
+    "short": "Spatial arrangement",
+    "title": "How can three different sugars share a molecular formula?",
+    "lead": "Glucose, fructose and galactose all have the molecular formula C₆H₁₂O₆. Galactose is a monosaccharide found, for example, as part of milk sugar. A mole of each of the three sugars has the same mass.",
+    "body": "Compounds with the same molecular formula and different structures are called isomers. To tell them apart, first check which atoms are connected. If even the connections match, examine how the groups are arranged in space.",
+    "steps": [
+      [
+        "How to read a cross",
+        "These drawings are called Fischer projections. The vertical line represents the carbon chain with the carbonyl group as close to the top as possible. Each cross has a carbon at the centre. Look at one cross at a time. Horizontal bonds point towards you and vertical bonds away from you. HO on the left and OH on the right denote the same group. The O is written closer to the C on either side."
+      ],
+      [
+        "Which atoms are neighbours?",
+        "In open-chain glucose the double-bonded O is attached to C1, while in open-chain fructose it is attached to C2. The atoms are connected differently. Such compounds are constitutional isomers. Rotating a molecule cannot transfer a bond to a different carbon."
+      ],
+      [
+        "When only the spatial arrangement changes",
+        "If a carbon atom carries four different groups, those groups can have two spatial arrangements. The carbon is a centre of chirality. At C4 of open-chain glucose the four groups are H, OH and the two chain segments of different lengths. Exchange H and OH there and you obtain galactose. Such spatial variants are called stereoisomers. If they differ at just one of several centres of chirality, they are epimers."
+      ],
+      [
+        "What D and L mean",
+        "Find the centre of chirality furthest along the chain from the carbonyl group in the Fischer projection. In all three sugars shown here it is C5. An OH on the right at this centre puts the sugar in the D series, an OH on the left in the L series. C6 carries two identical H atoms and therefore does not count as a centre of chirality."
+      ]
+    ],
+    "example": [
+      "D-glucose and D-galactose",
+      "Read the OH positions in D-glucose from C2 to C5. They are right, left, right, right. For D-galactose they are right, left, left, right. Only C4 differs. The sugars are C4 epimers, and both are D sugars because of the arrangement at C5."
+    ],
+    "check": [
+      "Starting with D-glucose, exchange H and OH at both C2 and C4 in the drawing. Does the new sugar belong to the D series? Is it an epimer of D-glucose?",
+      "The OH at C5 still points right, so it remains a D sugar. Two centres have changed. The new sugar is a stereoisomer of D-glucose. It would have to differ at just one centre to be an epimer."
+    ],
+    "related": [
+      [
+        "Combinatorics",
+        "Each of the four centres of chirality in a six-carbon open-chain aldose allows two arrangements. This gives 2 × 2 × 2 × 2 = 16 possibilities. Specifying the D arrangement at C5 leaves eight."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Reading a Fischer projection in three dimensions",
+        "https://openstax.org/books/organic-chemistry/pages/25-2-representing-carbohydrate-stereochemistry-fischer-projections"
+      ],
+      [
+        "OpenStax · D and L sugars",
+        "https://openstax.org/books/organic-chemistry/pages/25-3-d-l-sugars"
+      ],
+      [
+        "IUPAC Gold Book · Definition of epimers",
+        "https://goldbook.iupac.org/terms/view/E02167"
+      ]
+    ]
+  },
+  {
+    "id": "rings",
+    "short": "Ring forms",
+    "title": "How does open-chain glucose form a ring?",
+    "lead": "In water almost all glucose is in ring form. How can a molecule with six carbon atoms form a ring containing only five of them?",
+    "body": "Imagine the chain of D-glucose bending. The OH group at C5 comes close to the aldehyde group at C1. The oxygen of that OH group can form a new bond to C1. This closes the ring. C6 stays attached to C5 on the outside.",
+    "steps": [
+      [
+        "Following the two oxygen atoms",
+        "At C1 the double bond to the original O becomes a single bond. This allows C1 to make the new bond to the O at C5. This O gives up an H and now links C5 to C1. The original O at C1 gains an H, forming an OH group. Water can help transfer the H. All the atoms are accounted for."
+      ],
+      [
+        "A new centre of chirality",
+        "C1 now carries an OH group and is also connected to another carbon via the ring oxygen. With an H on C1, this arrangement is called a hemiacetal. Four different groups meet at C1. The new bond can form from either face of the initially flat aldehyde group. The two ring forms differ only at C1. They are called anomers, and C1 is the anomeric carbon here."
+      ],
+      [
+        "From the cross to the ring",
+        "The Haworth projection emphasises the front edge of the ring with a thick line. Each unlabelled corner represents a carbon. Hydrogens attached to those carbons are omitted. In this view the OH groups at C2 through C4 point down, up and down. This corresponds to right, left and right in the Fischer projection. The CH₂OH group attached to C5 points up. An OH pointing down at C1 gives α-D-glucose. An OH pointing up there gives β-D-glucose."
+      ],
+      [
+        "What happens at equilibrium?",
+        "When the ring opens, the aldehyde group reappears. Either form can arise when the ring closes again. Once as many molecules switch from α to β per second as switch back, the proportions remain constant. This is a dynamic equilibrium. Individual molecules keep changing form. The actual ring is folded. In the most common folded shape of the β form, all the larger groups extend out to the sides. This reduces crowding and favours the β form."
+      ]
+    ],
+    "example": [
+      "Two forms in one solution",
+      "At room temperature about 37% of D-glucose in water is in six-membered α rings and 63% in six-membered β rings. For this estimate we ignore the other, rare forms. In 10 mmol that gives 10 × 0.37 = 3.7 mmol of α and 10 × 0.63 = 6.3 mmol of β. Even if you start with pure β-glucose, the same proportions emerge."
+    ],
+    "check": [
+      "Imagine labelling the oxygen of the aldehyde group at C1. Where would you find it immediately after ring closure, assuming no oxygen atoms have been exchanged with water?",
+      "The label is in the OH group at C1. The ring oxygen came from the OH group at C5. The two oxygen atoms play different roles."
+    ],
+    "related": [
+      [
+        "Optics and mutarotation",
+        "In linearly polarised light the electric field oscillates in a particular direction. The two ring forms rotate that direction by different amounts. After a pure form dissolves, the measured angle changes until equilibrium is reached. This change is called mutarotation."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Ring closure, anomers and mutarotation of glucose",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,381 @@
+[
+  {
+    "id": "glucose",
+    "short": "Glukose im Blut",
+    "title": "Wie kann der Blutzucker gleich bleiben, während Muskeln Glukose aufnehmen?",
+    "lead": "Aus der Stärke einer Kartoffel entsteht im Dünndarm Glukose. Das Blut bringt sie zuerst zur Leber. Ein Teil gelangt weiter zu deinen Muskeln.",
+    "body": "Mit Blutzucker meinen wir die Konzentration von Glukose im Blut. Eine Konzentration sagt dir, wie viel von einem Stoff in einem bestimmten Volumen enthalten ist. Kannst du daran auch erkennen, wie schnell die Moleküle wechseln?",
+    "steps": [
+      [
+        "Von der Konzentration zur Menge",
+        "Rechne mit einem einzigen, gut durchmischten Raum von 5 Litern. Jeder Liter enthält anfangs 5 Millimol Glukose, kurz 5 mmol/L. Das ergibt 5 mmol/L × 5 L = 25 mmol. Ein Millimol Glukose wiegt rund 180 mg. Insgesamt sind das 4 500 mg oder 4,5 g."
+      ],
+      [
+        "Welche Grenze wir ziehen",
+        "Wir betrachten den Körperkreislauf nach der ersten Passage durch die Leber. Zum Zufluss zählt die Glukose aus der Mahlzeit, die diesen Kreislauf erreicht. Die Leber kann selbst Glukose abgeben, ebenso die Nieren. Zum Abfluss zählt, was Gewebe wie Muskel, Gehirn und Leber aus dem Kreislauf aufnehmen."
+      ],
+      [
+        "Zwei Raten bestimmen die Änderung",
+        "Eine Rate gibt hier an, wie viele Millimol in einer Minute hinzukommen oder verschwinden. Ziehe den Abfluss vom Zufluss ab. Bleiben beide Raten konstant, ergibt die Differenz mal Zeit die Änderung der Menge. Bei gleichen Raten bleibt die Konzentration trotz laufenden Austauschs gleich."
+      ],
+      [
+        "Wo das Modell endet",
+        "Volumen und Raten sind Rechenbeispiele. Im Körper verteilt sich Glukose auch in der Flüssigkeit zwischen den Zellen. Aufnahme und Freisetzung ändern sich laufend. Aus einer Kartoffelportion allein lässt sich daher kein späterer Blutwert berechnen."
+      ]
+    ],
+    "example": [
+      "Zehn Minuten im Modell",
+      "Bei 1,5 mmol/min Zufluss und 1,0 mmol/min Abfluss bleiben je Minute 0,5 mmol mehr im Kreislauf. In zehn Minuten kommen 5 mmol hinzu. Die neuen 30 mmol verteilen sich auf 5 L. Das ergibt 6 mmol/L."
+    ],
+    "check": [
+      "Der Wert steigt in zehn Minuten wieder von 5 auf 6 mmol/L. Diesmal fließen 1,5 mmol/min ab. Wie groß war der konstante Zufluss?",
+      "Für denselben Anstieg brauchst du wieder 0,5 mmol/min Überschuss. Der Zufluss betrug also 1,5 + 0,5 = 2,0 mmol/min. Derselbe Verlauf passt zu verschiedenen Raten."
+    ],
+    "related": [
+      [
+        "Dimensionsanalyse",
+        "In (mmol/min) × min ÷ L kürzt sich die Zeit heraus. Übrig bleibt mmol/L, die Einheit der Konzentrationsänderung."
+      ],
+      [
+        "Bilanzgleichungen",
+        "Bei wechselnden Raten kannst du die Zeit in kurze Abschnitte teilen. Addiere jeweils die Änderung zum bisherigen Bestand."
+      ]
+    ],
+    "sources": [
+      [
+        "Die erste Passage durch die Leber",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4191916/"
+      ],
+      [
+        "Glukosekonzentration, Zufluss und Abfluss",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9576168/"
+      ],
+      [
+        "Glukosequellen und ihre Messung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657587/"
+      ]
+    ]
+  },
+  {
+    "id": "glycolysis",
+    "short": "Glykolyse",
+    "title": "Warum muss der Muskel zuerst ATP ausgeben, um ATP zu gewinnen?",
+    "lead": "Eine Muskelzelle hat ein Glukosemolekül aufgenommen. In der Flüssigkeit im Zellinneren, dem Cytosol, kann sie es in zehn Reaktionsschritten in zwei kleinere Moleküle zerlegen. Diese Folge heißt Glykolyse.",
+    "body": "Adenosintriphosphat, kurz ATP, trägt drei Phosphatgruppen. Jede besteht aus einem Phosphoratom, umgeben von vier Sauerstoffatomen. Überträgt ATP die äußerste Gruppe auf ein anderes Molekül, bleibt Adenosindiphosphat (ADP) mit zwei Gruppen zurück. Bestimmte Zwischenprodukte können ihrerseits ein Phosphat auf ADP übertragen. So entsteht wieder ATP.",
+    "steps": [
+      [
+        "Zwei Phosphate anbringen",
+        "Das Enzym Hexokinase überträgt ein Phosphat von ATP auf die OH-Gruppe an C6. Es entsteht Glukose-6-phosphat. Der Glukosetransporter kann diesen geladenen Zucker nicht zurückbefördern. Nach einer Umlagerung zu Fruktose-6-phosphat setzt das Enzym Phosphofruktokinase 1 ein zweites ATP ein. Das Produkt heißt Fruktose-1,6-bisphosphat. Es trägt nun je ein Phosphat an C1 und C6."
+      ],
+      [
+        "Aus einem Weg werden zwei",
+        "Ein Enzym spaltet den Zucker zwischen C3 und C4. Jetzt zeigt sich der Nutzen der zweiten Phosphatgruppe. Jedes der beiden Dreierstücke trägt ein Phosphat. Das eine Stück heißt Glycerinaldehyd-3-phosphat, das andere Dihydroxyacetonphosphat. Durch Umlagerung des zweiten entstehen zwei gleiche Moleküle Glycerinaldehyd-3-phosphat. Alle folgenden Schritte laufen daher zweimal pro Glukose ab."
+      ],
+      [
+        "Elektronen übertragen und ATP bilden",
+        "Jedes Stück gibt zwei Elektronen ab. Das nennt man Oxidation. Der Träger NAD⁺ nimmt das Elektronenpaar und ein positiv geladenes Wasserstoffion (H⁺) auf. Er wird zu NADH. Zugleich wird freies Phosphat in das Zwischenprodukt eingebaut. So trägt jedes Stück nun zwei Phosphate. In zwei getrennten Schritten gibt es je eines an ADP ab. Am Ende steht Pyruvat mit drei C-Atomen."
+      ],
+      [
+        "Warum Laktat entsteht",
+        "Wäre alles NAD⁺ zu NADH geworden, käme die Glykolyse zum Stillstand. Ein Ausweg ist, das Elektronenpaar von NADH auf Pyruvat zu übertragen. Dabei entstehen Laktat und wieder NAD⁺. Diese Reaktion kann auch bei genügend Sauerstoff ablaufen. Andere Zellen können Laktat aufnehmen und wieder zu Pyruvat umsetzen."
+      ]
+    ],
+    "example": [
+      "Bilanz für eine freie Glukose",
+      "Beide Dreierstücke liefern je zwei ATP. Von 2 × 2 = 4 ATP ziehst du die zwei eingesetzten ab. Bis zum Pyruvat bleiben zwei ATP und zwei NADH. Die Umwandlung beider Pyruvatmoleküle in Laktat verbraucht beide NADH. Die zwei ATP bleiben."
+    ],
+    "check": [
+      "Eine Zelle bildet aus drei Glukosemolekülen ausschließlich Laktat. Wie viele Laktatmoleküle, ATP und NADH kommen netto hinzu?",
+      "Aus 18 C-Atomen entstehen sechs Laktatmoleküle mit je drei C. Netto bleiben 3 × 2 = 6 ATP. Alle sechs gebildeten NADH geben ihre Elektronen wieder ab. Der Nettozuwachs an NADH ist null."
+    ],
+    "related": [
+      [
+        "Redoxchemie",
+        "Zur Elektronenabgabe gehört immer eine Elektronenaufnahme, die Reduktion. In der Glykolyse wird NAD⁺ reduziert. Bei der Laktatbildung wird NADH oxidiert."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Die Reaktionen der Glykolyse",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7778149/"
+      ],
+      [
+        "ATP- und Elektronenbilanz der Laktatbildung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409486/"
+      ],
+      [
+        "Brooks · Laktatbildung bei ausreichendem Sauerstoff",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7284908/"
+      ]
+    ]
+  },
+  {
+    "id": "respiration",
+    "short": "Zellatmung",
+    "title": "Wie werden aus einer Glukose rechnerisch 30 oder 32 ATP?",
+    "lead": "Alle sechs C-Atome der Glukose stecken nach der Glykolyse noch in zwei Pyruvatmolekülen. Diesmal verfolgen wir ihren vollständigen Abbau mit Sauerstoff.",
+    "body": "Beide Pyruvatmoleküle gelangen in ein Mitochondrium. Dieser Zellbestandteil hat eine äußere und eine innere Membran. Im Raum innerhalb der inneren Membran, der Matrix, gibt jedes Pyruvat ein C als Kohlendioxid (CO₂) ab. Ein NADH entsteht. Der Rest mit zwei C bindet an den Träger Coenzym A und heißt nun Acetyl-CoA.",
+    "steps": [
+      [
+        "Eine Runde pro Acetylgruppe",
+        "Die Gruppe mit zwei C verbindet sich mit einem Molekül mit vier C, dem Oxalacetat. Es entsteht Citrat mit sechs C. Eine Folge von Reaktionen setzt zweimal CO₂ frei und stellt Oxalacetat wieder her. Pro Runde dieses Citratzyklus entstehen drei NADH, ein FADH₂ als weiterer Träger eines Elektronenpaars und ein ATP oder ein Guanosintriphosphat (GTP). GTP kann sein äußeres Phosphat auf ADP übertragen und zählt daher wie ein ATP."
+      ],
+      [
+        "Von Elektronen zur Bewegung von H⁺",
+        "In der inneren Membran geben Proteine Elektronen schrittweise weiter. Diese Atmungskette überträgt die Elektronen zuletzt auf Sauerstoff, der mit H⁺ Wasser bildet. Die frei werdende Energie treibt Pumpen an, die H⁺ aus der Matrix befördern. Im Raum zwischen den Membranen steigen die H⁺-Konzentration und die positive Ladung gegenüber der Matrix. Beides begünstigt den Rückstrom. Er treibt das Enzym ATP-Synthase an, das ADP mit Phosphat verbindet. Das ist oxidative Phosphorylierung."
+      ],
+      [
+        "Die Eintrittsstelle zählt",
+        "Ein Elektronenpaar aus NADH treibt den Transport von rund zehn H⁺ an. Die Elektronen aus FADH₂ umgehen die erste Pumpe. Dann sind es etwa sechs. Mit Transportkosten rechnen wir vereinfacht mit vier H⁺ je ATP. Im Mittel ergeben sich 10 / 4 = 2,5 oder 6 / 4 = 1,5 ATP."
+      ],
+      [
+        "Zwei Wege aus dem Cytosol",
+        "Die beiden NADH der Glykolyse können die innere Membran nicht durchqueren. Ein System aus Trägern und Enzymen überträgt ihre Elektronen. Der Malat-Aspartat-Shuttle erzeugt damit NADH in der Matrix. Beim Glycerin-3-phosphat-Shuttle gelangen die Elektronen hinter der ersten Pumpe in die Kette."
+      ]
+    ],
+    "example": [
+      "ATP-Bilanz für eine Glukose",
+      "Direkt erhältst du zwei ATP aus der Glykolyse und zwei ATP oder GTP aus dem Zyklus. In der Matrix entstehen 2 + 2 × 3 = 8 NADH und zwei FADH₂. Das ergibt zusammen 4 + 8 × 2,5 + 2 × 1,5 = 27. Die zwei NADH aus dem Cytosol bringen je nach Weg fünf oder drei weitere ATP. Die Summen 32 und 30 sind Modellwerte. H⁺ können etwa auch an der ATP-Synthase vorbei zurückfließen."
+    ],
+    "check": [
+      "Ein Sauerstoffmolekül (O₂) nimmt vier Elektronen auf. Wie viele O₂-Moleküle brauchst du pro Glukose bei jeder der beiden ATP-Bilanzen?",
+      "Acht Elektronenpaare aus NADH der Matrix, zwei aus FADH₂ und zwei aus dem Cytosol ergeben 24 Elektronen. Es sind 24 / 4 = 6 O₂. Nur die Zahl der genutzten Pumpen ändert sich."
+    ],
+    "related": [
+      [
+        "Elektrochemie",
+        "Die Spannung und der Konzentrationsunterschied an der Membran bestimmen zusammen, wie viel Arbeit der Rückstrom von H⁺ leisten kann."
+      ],
+      [
+        "Stoffbilanz",
+        "Die Gesamtgleichung C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O lässt sich durch Abzählen jeder Atomsorte prüfen. Sie verrät allein noch keine ATP-Ausbeute."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Citratzyklus und Atmungskette",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7919390/"
+      ],
+      [
+        "Ferguson · Wie viele ATP pro Elektronenpaar entstehen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2947903/"
+      ],
+      [
+        "Boston University · Elektronentransport und beide ATP-Bilanzen",
+        "https://www.bu.edu/aldolase/biochemistry2/16_OxPhos_4.pdf#page=6"
+      ]
+    ]
+  },
+  {
+    "id": "glycogen",
+    "short": "Glykogenspeicher",
+    "title": "Warum kann die Leber ihren Glukosevorrat teilen, der Muskel aber kaum?",
+    "lead": "Aus Glukose-6-phosphat kann die Zelle auch einen Vorrat anlegen. Leber und Muskeln speichern Glukosereste in demselben verzweigten Vielfachzucker, dem Glykogen.",
+    "body": "Beim Abbau entsteht in beiden Geweben vor allem ein Zucker mit Phosphat. Was die Zelle mit diesem Phosphat machen kann, entscheidet darüber, wem der Vorrat zugutekommt.",
+    "steps": [
+      [
+        "Eine Kette verlängern",
+        "Nach einer Mahlzeit kann die Zelle Glukose-6-phosphat zu Glukose-1-phosphat umlagern. Die Zahl gibt an, an welchem C das Phosphat sitzt. Unter Energieaufwand wird der Zucker mit dem Träger Uridindiphosphat (UDP) verbunden. Es entsteht UDP-Glukose. Das Enzym Glykogensynthase hängt den Glukoserest über eine α(1→4)-Bindung an ein nicht reduzierendes Ende. Der Träger UDP wird frei. Ein Verzweigungsenzym versetzt ganze Kettenstücke und schafft so α(1→6)-Bindungen."
+      ],
+      [
+        "Mit Phosphat spalten",
+        "Bei Bedarf greift an vielen Enden gleichzeitig die Glykogenphosphorylase an. Sie nutzt freies Phosphat zur Spaltung der α(1→4)-Bindungen. So entsteht direkt Glukose-1-phosphat. Diese Spaltung heißt Phosphorolyse. Bei der Hydrolyse im Darm war Wasser der Reaktionspartner."
+      ],
+      [
+        "Den Seitenast entfernen",
+        "Sobald am Ast nur vier Reste übrig sind, stoppt die Phosphorylase. Ein zweites Enzym überträgt drei davon auf ein anderes Kettenende. Die verbliebene α(1→6)-Bindung spaltet es mit Wasser. Hier wird eine freie Glukose abgegeben."
+      ],
+      [
+        "Zwei Verwendungen",
+        "Glukose-1-phosphat lässt sich wieder in Glukose-6-phosphat umwandeln. In der Leber spaltet das Enzym Glukose-6-Phosphatase das Phosphat ab. Freie Glukose kann über einen Transporter ins Blut gelangen. Skelettmuskelzellen fehlt diese Möglichkeit weitgehend. Sie können das Glukose-6-phosphat bei Muskelarbeit direkt in die Glykolyse einschleusen."
+      ]
+    ],
+    "example": [
+      "Ein bereits bezahlter Schritt",
+      "Beginne mit einem Rest, den die Phosphorylase freisetzt. Bis zum Laktat entstehen vier ATP. Die Hexokinase entfällt, nur der zweite Einsatz von einem ATP bleibt. Netto sind das 4 − 1 = 3 ATP. Der frühere Aufbau des Speichers liegt außerhalb dieser Rechnung."
+    ],
+    "check": [
+      "Eine Muskelzelle baut neun Moleküle Glukose-1-phosphat und eine freie Glukose aus ihrem Vorrat bis zum Laktat ab. Wie viel ATP gewinnt sie netto?",
+      "Neun Bausteine liefern je drei ATP. Bei der freien Glukose kostet die Reaktion der Hexokinase ein zusätzliches ATP. Der Abbau dieser Glukose bringt netto zwei ATP. Das ergibt 9 × 3 + 2 = 29 ATP."
+    ],
+    "related": [
+      [
+        "Osmose",
+        "Miteinander verknüpfte Glukosereste zählen als viel weniger gelöste Teilchen als dieselbe Menge freier Glukose. So belastet der Vorrat den Wasserhaushalt der Zelle weniger."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Glykogen in Leber und Muskel",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7778149/"
+      ],
+      [
+        "Aufbau und Abbau eines Glykogenkorns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5949993/"
+      ],
+      [
+        "Energie aus Glykogen bei Muskelarbeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6071548/"
+      ]
+    ]
+  },
+  {
+    "id": "regulation",
+    "short": "Insulin und Glukagon",
+    "title": "Wie erfährt der Muskel, dass gerade Glukose ins Blut gelangt?",
+    "lead": "Nach einer Kartoffelmahlzeit kann der Zufluss an Glukose zunächst größer sein als die Aufnahme ins Gewebe. Die steigende Konzentration verändert selbst, wie viel Glukose nachkommt und wie viel verschwindet.",
+    "body": "In der Bauchspeicheldrüse liegen Gruppen von Zellen, die Botenstoffe ins Blut abgeben. Solche Botenstoffe heißen Hormone. Die Betazellen bilden Insulin, die Alphazellen Glukagon.",
+    "steps": [
+      [
+        "Wie Glukose ein Signal auslöst",
+        "Verarbeiten Betazellen mehr Glukose, steigt das Verhältnis von ATP zu ADP. Dadurch schließen sich bestimmte Kanäle in der Zellmembran. Weniger positiv geladene Kaliumionen strömen hinaus. Das Zellinnere wird elektrisch weniger negativ. Auf diese Spannungsänderung reagieren andere Kanäle, indem sie sich öffnen. Einströmende Calciumionen lösen die Freisetzung von Insulin aus kleinen Bläschen aus."
+      ],
+      [
+        "Mehr Transporter an der Oberfläche",
+        "Insulin bindet außen an ein Empfängerprotein der Muskelzelle, den Insulinrezeptor. Über mehrere Proteine im Zellinneren erreicht das Signal kleine Membranbläschen, die den Glukosetransporter GLUT4 enthalten. Die Bläschen verschmelzen mit der Zellmembran. Jetzt kann mehr Glukose entlang ihres Konzentrationsgefälles eintreten. Die Hexokinase hält die Konzentration freier Glukose innen niedrig."
+      ],
+      [
+        "Wie die Leber gegensteuert",
+        "Insulin begünstigt in der Leber die Einlagerung von Glykogen und vermindert die Glukoseabgabe. Sinkt die Glukosekonzentration zwischen Mahlzeiten, fällt meist auch der Insulinspiegel. Der Einfluss von Glukagon nimmt zu. Bindet es an seinen Rezeptor auf einer Leberzelle, entsteht im Inneren ein zweiter Botenstoff, kurz cAMP. Er setzt eine Folge von Enzymreaktionen in Gang. Sie aktiviert die Glykogenphosphorylase und hemmt die Glykogensynthase. Die Leber kann wieder mehr Glukose liefern."
+      ],
+      [
+        "Ein zweiter Weg zu GLUT4",
+        "Beim Treppensteigen ziehen sich Muskelfasern zusammen. Auch diese Kontraktion kann über andere Signale GLUT4 an die Oberfläche bringen. Dafür muss die Insulinkonzentration im Blut nicht steigen."
+      ]
+    ],
+    "example": [
+      "Was eine Zählung verrät",
+      "Eine gedachte Muskelzelle hat 100 GLUT4-Transporter. Zuerst sitzen 20 in der Zellmembran. Weitere 30 kommen hinzu. Der Anteil an der Oberfläche steigt von 20 auf 50 %. Bei gleichem Gefälle und gleicher Leistung pro Transporter wäre der GLUT4-vermittelte Einstrom 50 / 20 = 2,5-mal so groß."
+    ],
+    "check": [
+      "Bei unverändertem Insulin steigt die Glukoseaufnahme in einem arbeitenden Muskel. Wie prüfst du, ob mehr GLUT4 an der Oberfläche dazu beiträgt?",
+      "Vergleiche bei gleichem Insulin und Glukoseangebot ruhende mit kontrahierenden Muskelfasern. Miss die Aufnahme und den Anteil von GLUT4 an der Oberfläche. Mehr GLUT4 dort bei gleicher Gesamtmenge spricht für eine Umverteilung. Die Gesamtmenge allein würde sie übersehen."
+    ],
+    "related": [
+      [
+        "Regelungstechnik",
+        "Eine negative Rückkopplung wirkt einer Änderung entgegen. Steigende Glukose fördert die Insulinfreisetzung. Die daraufhin erhöhte Aufnahme und gedrosselte Abgabe begrenzen den Anstieg."
+      ]
+    ],
+    "sources": [
+      [
+        "Glukose und Hormonausschüttung in der Bauchspeicheldrüse",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7462922/"
+      ],
+      [
+        "GLUT4 bei Insulinwirkung und Muskelarbeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3579147/"
+      ],
+      [
+        "Regelung des Glukosestoffwechsels in der Leber",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5777172/"
+      ]
+    ]
+  },
+  {
+    "id": "fasting",
+    "short": "Glukoseneubildung",
+    "title": "Woher kommt Glukose, wenn die Leber immer weniger Glykogen hat?",
+    "lead": "Nachts endet die Aufnahme aus der letzten Mahlzeit. Trotzdem verbrauchen zum Beispiel die roten Blutkörperchen weiterhin Glukose. Ihnen fehlen Mitochondrien. Sie gewinnen ihr ATP durch Glykolyse und geben Laktat ab.",
+    "body": "Der Abbau von Glykogen heißt Glykogenolyse. Schon während dieses Abbaus stellt die Leber auch neue Glukose aus kleineren Molekülen her. Diese Glukoneogenese wird umso wichtiger, je knapper das Leberglykogen wird. Auch die Nieren tragen dazu bei.",
+    "steps": [
+      [
+        "Sechs Kohlenstoffatome zurückholen",
+        "Verfolge zwei Laktatmoleküle aus einem arbeitenden Muskel zur Leber. Dort gibt jedes ein Elektronenpaar an NAD⁺ ab. Es entstehen zwei NADH und zwei Pyruvatmoleküle. Die beiden Pyruvatmoleküle enthalten zusammen die sechs C-Atome für eine Glukose."
+      ],
+      [
+        "Warum der Rückweg Energie kostet",
+        "Viele Schritte der Glykolyse können in beide Richtungen laufen. Drei sind unter den Bedingungen der Zelle in Richtung Abbau so günstig, dass für den Rückweg andere Enzyme nötig sind. Der erste Umweg führt von Pyruvat über Oxalacetat zum Zwischenprodukt Phosphoenolpyruvat. Ein C kommt vorübergehend hinzu und geht wieder als CO₂ ab. Das kostet pro Pyruvat ein ATP und ein GTP."
+      ],
+      [
+        "Die beiden Hälften verbinden",
+        "Um die beiden Dreierstücke weiter umzubauen, verbraucht die Leber zwei weitere ATP und beide NADH. Aus den Stücken entsteht wieder Fruktose-1,6-bisphosphat mit sechs C und zwei Phosphaten. An den beiden übrigen Umwegen spalten Enzyme die Phosphate mit Wasser ab. Am Ende kann die Leber freie Glukose abgeben."
+      ],
+      [
+        "Der Cori-Zyklus",
+        "Gelangt diese Glukose über das Blut zurück zum Muskel und wird wieder zu Laktat, schließt sich der Cori-Zyklus. Die Leber kann die dafür nötige Energie unter anderem aus Fettsäuren gewinnen. Ein Teil des Laktats wird auch direkt in anderen Geweben zur Energiegewinnung abgebaut."
+      ]
+    ],
+    "example": [
+      "Die Rechnung über beide Organe",
+      "Für eine Glukose zahlt die Leber 2 × (1 ATP + 1 GTP) + 2 ATP = 4 ATP + 2 GTP. Das sind sechs ATP-Äquivalente. Der Muskel gewinnt aus freier Glukose zwei ATP. Der gesamte Umlauf kostet netto vier ATP-Äquivalente. Die Muskelzelle erhält dabei rasch ATP und die Leber übernimmt den Aufwand des Wiederaufbaus."
+    ],
+    "check": [
+      "Ein Muskel gibt zehn Laktatmoleküle aus fünf freien Glukosemolekülen ab. Nur sechs Laktatmoleküle durchlaufen den Rückweg in der Leber. Wie viele Glukosemoleküle entstehen und was kostet allein ihr Aufbau?",
+      "Sechs Laktatmoleküle liefern 6 × 3 = 18 C-Atome für drei Glukosemoleküle. Die Leber braucht 3 × 6 = 18 ATP-Äquivalente. Was mit den anderen vier Laktatmolekülen passiert, ist offen."
+    ],
+    "related": [
+      [
+        "Thermodynamik",
+        "Ein Enzym beschleunigt eine Reaktion in beiden Richtungen. Die Kopplung an eine weitere Reaktion wie die Spaltung von ATP kann verändern, welche Richtung insgesamt energetisch günstig ist."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Glukoseneubildung und Glykogenabbau",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7778149/"
+      ],
+      [
+        "Stanford University · Die Energiekosten der Glukoneogenese",
+        "https://cmgm-new.stanford.edu/biochem/biochem200/OVERHEADS_GN.html"
+      ],
+      [
+        "Laktat und Glukose im Cori-Zyklus",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2948921/"
+      ]
+    ]
+  },
+  {
+    "id": "fructose",
+    "short": "Fruktose und Galaktose",
+    "title": "Wie gelangt Kohlenstoff aus der Fruktose eines Apfels in die Blutglukose?",
+    "lead": "Ein Apfel enthält neben Glukose auch Fruktose. Die beiden Zucker haben dieselbe Summenformel. Ihre unterschiedlichen Strukturen entscheiden darüber, welche Enzyme sie verarbeiten.",
+    "body": "Ein Teil der Fruktose wird schon in Darmzellen umgesetzt. Verfolge hier ein Molekül, das über die Pfortader eine Leberzelle erreicht.",
+    "steps": [
+      [
+        "Fruktose in zwei Teile spalten",
+        "Die Fruktokinase verwendet ein ATP und setzt ein Phosphat an C1. Das Enzym Aldolase B spaltet dieses Fruktose-1-phosphat in zwei Dreierstücke. Das Dihydroxyacetonphosphat kennst du aus der Glykolyse. Das zweite Stück ist diesmal Glycerinaldehyd ohne Phosphat. Erst mit einem zweiten ATP erhält auch er ein Phosphat. Jetzt kann die Zelle beide Stücke als Glycerinaldehyd-3-phosphat weiterverarbeiten."
+      ],
+      [
+        "Wo die Wege zusammenlaufen",
+        "Beim Glukoseabbau kann die Zelle über die Aktivität der Phosphofruktokinase 1 steuern, wie viel Zucker in Dreierstücke zerlegt wird. Eine hohe ATP-Konzentration kann dieses Enzym zum Beispiel hemmen. Der beschriebene Fruktoseweg umgeht diesen Schritt. Die Stücke können in Richtung Pyruvat und Laktat weiterlaufen oder zum Aufbau von Glukose und Glykogen dienen. Auch Fettsäuren können daraus entstehen. Die Verteilung hängt unter anderem von der aufgenommenen Menge und der übrigen Mahlzeit ab."
+      ],
+      [
+        "Wie Galaktose einsteigt",
+        "Bei der Verdauung von Milchzucker entsteht auch Galaktose. Im Leloir-Weg erhält sie an C1 ein Phosphat. Anschließend wechselt der UDP-Träger von der Glukose zur Galaktose. Es entstehen Glukose-1-phosphat und UDP-Galaktose. Ein Enzym kehrt die räumliche Anordnung an C4 der gebundenen Galaktose um. Damit ist wieder UDP-Glukose verfügbar. Das freigesetzte Glukose-1-phosphat kann in Glukose-6-phosphat übergehen."
+      ],
+      [
+        "Einem Atom folgen",
+        "Kohlenstoff kommt in unterschiedlich schweren Varianten vor, den Isotopen. Reichert man Fruktose mit der stabilen Variante ¹³C an, lässt sich später messen, in welchen anderen Molekülen der Anteil von ¹³C gegenüber dem Ausgangswert steigt."
+      ]
+    ],
+    "example": [
+      "Zwei flüssige Testmahlzeiten im Vergleich",
+      "Theytaz und ihr Team untersuchten acht Personen über jeweils sechs Stunden. Nach einer Mahlzeit mit markierter Fruktose, Fett und Eiweiß schätzten sie den Anteil des Fruktosekohlenstoffs, der in Glukose im Blutplasma erschien, auf 26,5 %. Bei zusätzlicher Glukose waren es 19,0 %. Das sind 7,5 Prozentpunkte weniger. Für einen ganzen Apfel lässt sich daraus kein fester Umrechnungsfaktor ableiten."
+    ],
+    "check": [
+      "Ein Versuch zeigt mehr ¹³C als zuvor in der Blutglukose. Beweist das, dass die Leber jedes markierte Fruktosemolekül als Ganzes in Glukose verwandelt hat?",
+      "Die Markierung belegt die Herkunft von Kohlenstoff. Ein markiertes Dreierstück kann sich mit einem unmarkierten verbinden. Dann trägt auch die neue Glukose eine Markierung. Wo die Umwandlung stattfand und wie viel Fruktose andere Wege nahm, bleibt mit dieser Messung allein offen."
+    ],
+    "related": [
+      [
+        "Massenspektrometrie",
+        "Nach der elektrischen Aufladung von Molekülen lässt sich ihr Verhältnis von Masse zu Ladung messen. So kann man unterschiedlich viele ¹³C-Atome in einer Glukoseprobe erkennen."
+      ]
+    ],
+    "sources": [
+      [
+        "Enzyme des Fruktoseabbaus in Darm und Leber",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10611622/"
+      ],
+      [
+        "Galaktose und der Leloir-Weg",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7282196/"
+      ],
+      [
+        "Theytaz et al. (2014) · Markierte Fruktose in einer gemischten Mahlzeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4113761/"
+      ]
+    ]
+  }
+]

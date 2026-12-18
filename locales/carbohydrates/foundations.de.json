@@ -1,0 +1,300 @@
+[
+  {
+    "id": "basics",
+    "short": "Zucker und Stärke",
+    "title": "Was haben Zucker, Stärke und Cellulose gemeinsam?",
+    "lead": "Kohlenhydrate sind eine Familie von Stoffen. Zu ihr gehören einfache Zucker wie Glukose, auch Traubenzucker genannt, und Stoffe, in denen solche Zucker als Bausteine miteinander verbunden sind.",
+    "body": "In einer Kartoffel steckt viel Stärke. Das ist der Vorratsstoff der Pflanze. Er besteht aus langen Ketten von Glukosebausteinen. Ein anderer Stoff aus langen Ketten von Glukosebausteinen heißt Cellulose. Er bildet feste Fasern in der Kartoffel. Wie kann dein Körper aus der Stärke Glukose gewinnen, während die Cellulose den Dünndarm weitgehend unverändert verlässt?",
+    "steps": [
+      [
+        "Was du beim Zählen unterscheidest",
+        "Ein Molekül ist ein einzelnes Teilchen aus mehreren Atomen. Die Kräfte, die diese Atome zusammenhalten, heißen chemische Bindungen. Stell dir acht Glukosemoleküle vor. Du hast acht Bausteine und acht Moleküle. Verbindest du die Bausteine zu einer einzigen Kette, hast du noch immer acht Bausteine, aber nur ein Molekül. Ein Zucker aus einem Baustein heißt Einfachzucker oder Monosaccharid, einer aus zwei verbundenen Bausteinen Zweifachzucker oder Disaccharid. Lange Ketten nennen wir Vielfachzucker oder Polysaccharide."
+      ],
+      [
+        "Welche Verbindungen sich lösen lassen",
+        "Verdauungsenzyme beschleunigen die Spaltung von Bindungen. Jedes Enzym hat eine Stelle, an der es die beteiligten Moleküle in eine günstige Lage für die Reaktion bringt. Dazu müssen die Bausteine rund um die Bindung räumlich hineinpassen. Bei Cellulose ist jeweils einer der beiden Bausteine an der Verbindungsstelle anders ausgerichtet als bei Stärke. Keines unserer Verdauungsenzyme kann die Bindungen zwischen den Glukosebausteinen der Cellulose spalten. Cellulose zählt deshalb zu den Ballaststoffen."
+      ],
+      [
+        "Wofür das Wort Zucker steht",
+        "Im Alltag meinst du mit Zucker vielleicht die weißen Kristalle in der Küche. In einer Nährwerttabelle umfasst „davon Zucker“ die im Lebensmittel vorhandenen Einfach- und Zweifachzucker. Dazu gehört auch die im Apfel gelöste Fruktose. Stärke zählt wegen ihrer langen Ketten zu den Vielfachzuckern und bleibt in dieser Zeile außen vor. Wie süß etwas schmeckt, ist dafür kein Maß."
+      ]
+    ],
+    "example": [
+      "Acht Bausteine nach zwei Schnitten",
+      "Jeder Schnitt in einer geraden Kette macht aus einem Stück zwei. Aus einer Kette werden nach zwei Schnitten also drei Stücke. Im gezeigten Beispiel sind das 3 + 3 + 2 = 8 Bausteine. Obwohl zwei Bindungen gespalten sind, liegt noch kein einziger Baustein frei vor."
+    ],
+    "check": [
+      "Du löst von derselben Kette zweimal nacheinander den äußersten Baustein ab. Wie viele Stücke und wie viele einzelne Glukosemoleküle hast du jetzt?",
+      "Die Stücke enthalten 1 + 1 + 6 Bausteine. Es sind wieder drei Stücke, diesmal mit zwei freien Glukosemolekülen. Entscheidend ist, wo die Kette gespalten wird."
+    ],
+    "related": [
+      [
+        "Sinnesphysiologie",
+        "Wie lässt sich prüfen, ob zwei Geschmacksreize denselben Empfänger auf der Zunge ansprechen? Lapis und ihr Team blockierten den Empfänger für Süße. Die Testpersonen konnten kurze Glukoseketten weiterhin schmecken."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Aufbau und Aufgaben der Kohlenhydrate",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      [
+        "Gesundheitsportal Österreich · Kohlenhydrate und Ballaststoffe",
+        "https://www.gesundheit.gv.at/leben/ernaehrung/info/kohlenhydrate.html"
+      ],
+      [
+        "Lapis et al. · Wie Menschen kurze Glukoseketten schmecken",
+        "https://pubmed.ncbi.nlm.nih.gov/27553043/"
+      ]
+    ]
+  },
+  {
+    "id": "stores",
+    "short": "Pflanzenzellen",
+    "title": "Wie kommt der Kohlenstoff aus der Luft in die Kartoffel?",
+    "lead": "In der Erde erreicht die Kartoffelknolle kaum Licht. Das Material für ihre Stärke stammt zum großen Teil aus den grünen Blättern der Pflanze.",
+    "body": "Eine Knolle und das Fruchtfleisch eines Apfels bestehen aus vielen winzigen Zellen. Eine Zelle ist die kleinste lebende Einheit der Pflanze. In ihr laufen chemische Reaktionen ab, die Stoffe aufbauen, umbauen und abbauen. Zusammen bilden diese Reaktionen den Stoffwechsel. Schau zuerst, wo in der Zelle die verschiedenen Kohlenhydrate liegen.",
+    "steps": [
+      [
+        "Was das Blatt aufnimmt",
+        "Durch kleine Öffnungen im Blatt gelangt Kohlendioxid (CO₂) aus der Luft ins Innere. Jedes CO₂-Molekül enthält ein Kohlenstoffatom. In den grünen Bestandteilen der Blattzellen, den Chloroplasten, nutzt die Pflanze Lichtenergie, um aus Kohlendioxid und Wasser Kohlenhydrate aufzubauen. Dabei setzt sie Sauerstoff frei. Diesen Vorgang nennt man Fotosynthese."
+      ],
+      [
+        "Wie die Knolle versorgt wird",
+        "Aus den ersten Produkten der Fotosynthese bilden Blattzellen unter anderem den Zweifachzucker Saccharose. Das ist der gewöhnliche Haushaltszucker. Er löst sich in Wasser und gelangt mit dem Saft durch ein Leitgewebe, das Phloem, bis zur Knolle. Dort zerlegen Enzyme die Saccharose. In mehreren Schritten entstehen daraus Glukosebausteine, die andere Enzyme in den Amyloplasten zu Stärkeketten verknüpfen."
+      ],
+      [
+        "Was sich im Apfel ändert",
+        "Der Apfelbaum transportiert neben Saccharose viel Sorbit, einen mit den Zuckern verwandten Stoff. Die Frucht kann daraus Fruktose bilden. Auch ein junger Apfel lagert Stärke ein. Während der Reifung bauen Enzyme einen großen Teil davon wieder ab. In den Vakuolen sammeln sich lösliche Zucker. Die Cellulosefasern in der Zellwand stützen unterdessen die Zelle."
+      ]
+    ],
+    "example": [
+      "Zwei Zeitpunkte im Leben eines Apfels",
+      "In einer Studie an Äpfeln der Sorte „Fuji“ nahm der Stärkevorrat 77 Tage nach der Blüte besonders schnell zu. Nach 160 Tagen war die Stärke fast vollständig in Zucker umgewandelt. Dazwischen liegen 160 − 77 = 83 Tage. Wer nur den reifen Apfel untersucht, übersieht die frühere Rolle der Stärke."
+    ],
+    "check": [
+      "Du misst in Äpfeln bei der Ernte mehr Zucker als einige Wochen zuvor. Beweist das, dass der gesamte zusätzliche Zucker aus Stärke stammt?",
+      "Nein. Solange der Apfel am Baum wächst, können weiter Saccharose und Sorbit aus den Blättern eintreffen. Um die Beiträge zu trennen, müsstest du auch diesen Zustrom erfassen."
+    ],
+    "related": [
+      [
+        "Pflanzenanatomie",
+        "Im Phloem fließt zuckerreicher Saft von einem Ort der Bereitstellung zu einem Ort des Verbrauchs oder der Speicherung. Eine Knolle, die beim Wachsen Zucker aufnimmt, kann beim Austreiben einen jungen Spross versorgen."
+      ],
+      [
+        "Messreihen",
+        "Der Zeitpunkt, an dem ein Vorrat am schnellsten wächst, kann deutlich vor dem Zeitpunkt liegen, an dem er am größten ist. Vergleiche dazu die Änderung pro Tag mit der insgesamt gespeicherten Menge."
+      ]
+    ],
+    "sources": [
+      [
+        "Starch metabolism in potato · Vom Blatt zum Stärkekorn",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9168746/"
+      ],
+      [
+        "PNAS · Sorbit und Saccharose im Apfelbaum",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1693749/"
+      ],
+      [
+        "Plant Physiology · Reifung von „Fuji“-Äpfeln, Abbildung 1",
+        "https://academic.oup.com/plphys/article/195/4/2772/7668395"
+      ]
+    ]
+  },
+  {
+    "id": "atoms",
+    "short": "Atome und Mol",
+    "title": "Wie viel wiegen 25 Millimol Glukose?",
+    "lead": "Ein einzelnes Glukosemolekül ist für eine Küchenwaage viel zu leicht. Aus seiner Formel kannst du trotzdem berechnen, wie viele Gramm Glukose zu einer bestimmten Anzahl von Molekülen gehören.",
+    "body": "Die Summenformel C₆H₁₂O₆ zählt die Atome in einem Molekül. C steht für Kohlenstoff, H für Wasserstoff und O für Sauerstoff. Die tiefgestellte Zahl gehört zum Zeichen unmittelbar davor. Bei einer Eins lässt man die Zahl weg. In Wasser, H₂O, stecken also zwei H-Atome und ein O-Atom.",
+    "steps": [
+      [
+        "Was ein Bindungsstrich bedeutet",
+        "Ein Atom hat einen positiv geladenen Kern und negativ geladene Teilchen, die Elektronen. Teilen sich zwei Atome ein Elektronenpaar, ziehen beide Kerne dieses Paar an. Eine solche chemische Bindung heißt kovalent. Ein Strich steht für ein gemeinsames Paar, zwei Striche für eine Doppelbindung."
+      ],
+      [
+        "Wie viele Striche an ein Atom gehören",
+        "In den einfachen ungeladenen Molekülen hier zählst du an H einen Strich, an O zwei und an C vier. Diese Zahl heißt Wertigkeit. In H–O–H hat jedes H einen Strich, das O hat zwei. In O=C=O hat das C zwei Nachbarn und mit zwei Doppelbindungen insgesamt vier Striche."
+      ],
+      [
+        "Eine feste Anzahl von Teilchen",
+        "Die Stoffmenge gibt an, wie viele Teilchen einer bestimmten Art du hast. Ihre Einheit ist das Mol (mol). Ein Mol Glukose enthält rund 6,022 × 10²³ Glukosemoleküle. 10²³ bedeutet eine Eins mit 23 Nullen. Jedes Molekül enthält sechs C-Atome. Ein Mol Glukose enthält deshalb sechs Mol C-Atome."
+      ],
+      [
+        "Von der Anzahl zur Masse",
+        "Die Masse pro Mol heißt molare Masse. Wir rechnen gerundet mit 12 Gramm pro Mol (g/mol) für C, 1 g/mol für H und 16 g/mol für O. Für Glukose ergeben sich 6 × 12 + 12 × 1 + 6 × 16 = 72 + 12 + 96 = 180 g/mol."
+      ]
+    ],
+    "example": [
+      "Vom Mol zum Millimol",
+      "Ein Millimol (mmol) ist ein Tausendstel Mol. Also wiegt 1 mmol Glukose 180 g ÷ 1 000 = 0,180 g. Für 25 mmol ergibt sich 25 × 0,180 g = 4,50 g. Zur Kontrolle kannst du zuerst 25 mmol in 0,025 mol umrechnen und dann mit 180 g/mol multiplizieren."
+    ],
+    "check": [
+      "Wie viele Millimol Glukose sind 0,90 g? Wie viele Millimol C-Atome stecken darin?",
+      "Teile die Masse durch die Masse pro Millimol. 0,90 g ÷ (0,180 g/mmol) = 5 mmol Glukose. Auf jedes Molekül kommen sechs C-Atome, also sind es 5 × 6 = 30 mmol C-Atome."
+    ],
+    "related": [
+      [
+        "Einheitenrechnung",
+        "Schreibst du 0,025 mol × 180 g/mol, kürzt sich mol weg. Übrig bleibt g. So erkennst du, ob eine Multiplikation oder eine Division zur gesuchten Größe führt."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Chemische Bindungen und Wertigkeit",
+        "https://openstax.org/books/organic-chemistry/pages/1-4-development-of-chemical-bonding-theory"
+      ],
+      [
+        "Internationales Büro für Maß und Gewicht · Definition des Mols",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ],
+      [
+        "OpenStax · Von der Summenformel zur molaren Masse",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ]
+    ]
+  },
+  {
+    "id": "groups",
+    "short": "OH und C=O",
+    "title": "Warum löst sich Glukose so gut in Wasser?",
+    "lead": "In der Vakuole einer Apfelzelle sind die einzelnen Glukosemoleküle von Wasser umgeben. Welche Stellen am Zucker ermöglichen diesen engen Kontakt?",
+    "body": "Die Summenformel zählt sechs O-Atome. Um herauszufinden, wie sie gebunden sind, betrachten wir die offene Kette der Glukose. In Wasser schließt sich diese Kette meist zu einem Ring. An der offenen Form kannst du besonders gut erkennen, wie sich Glukose und Fruktose unterscheiden. Die Kurzformen für die Atome und die Striche dazwischen bilden eine Strukturformel.",
+    "steps": [
+      [
+        "Fünf Stellen mit O–H",
+        "Eine Gruppe aus einem O-Atom und einem daran gebundenen H-Atom heißt Hydroxygruppe, kurz OH-Gruppe. Ihr O hat noch einen Bindungsstrich für ein C-Atom. Bei der offenen Glukose tragen fünf der sechs C-Atome je eine OH-Gruppe. In der Schreibweise –CH(OH)– zeigt die Klammer, dass die Gruppe direkt an diesem C sitzt."
+      ],
+      [
+        "Was das Wasser anzieht",
+        "O zieht das gemeinsame Elektronenpaar stärker an als H. So ist das O etwas negativ und das H etwas positiv geladen. Eine solche Bindung heißt polar. Das teilweise positive H einer OH-Gruppe kann mit dem teilweise negativen O eines Wassermoleküls einen schwachen Kontakt bilden, eine Wasserstoffbrücke. Auch umgekehrt kann Wasser mit seinem H an ein O der Glukose binden. Die vielen möglichen Kontakte erleichtern es den Molekülen, sich im Wasser zu verteilen."
+      ],
+      [
+        "Das sechste Sauerstoffatom",
+        "In der offenen Kette ist das übrige O doppelt an ein C gebunden. Die Gruppe C=O heißt Carbonylgruppe. Nummeriere die C-Atome von dem Ende aus, das ihr am nächsten liegt. Bei Glukose sitzt sie am ersten C-Atom, kurz C1. Dieses C ist außerdem an ein H und an C2 gebunden. Die Endgruppe H–C(=O)– heißt Aldehydgruppe. Einen Einfachzucker mit dieser Gruppe nennt man Aldose."
+      ]
+    ],
+    "example": [
+      "Das zweite C-Atom der Fruktose",
+      "In der offenen Fruktose liegt die Carbonylgruppe an C2. Die Doppelbindung zum O beansprucht zwei Striche, die Bindungen zu C1 und C3 je einen. Für ein H direkt an C2 bleibt kein Strich übrig. Eine Carbonylgruppe zwischen zwei C-Atomen heißt Ketogruppe. Fruktose ist eine Ketose."
+    ],
+    "check": [
+      "Beide Enden einer offenen Zuckerkette lauten –CH₂OH. Du weißt, dass der Zucker eine Carbonylgruppe hat. Ist er eine Aldose oder eine Ketose?",
+      "Jedes endständige C trägt zwei H, eine OH-Gruppe und eine Bindung zum nächsten C. Alle vier Striche sind belegt. Die Carbonylgruppe muss also im Inneren der Kette liegen. Der Zucker ist eine Ketose."
+    ],
+    "related": [
+      [
+        "Elektrostatik",
+        "Entgegengesetzte elektrische Ladungen ziehen sich an. Auch bei insgesamt neutralen Molekülen können unterschiedlich geladene Bereiche die gegenseitige Ausrichtung beeinflussen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Einteilung der Einfachzucker nach ihren Carbonylgruppen",
+        "https://openstax.org/books/organic-chemistry/pages/25-1-classification-of-carbohydrates"
+      ],
+      [
+        "Chemistry LibreTexts · Wasserstoffbrücken und Löslichkeit von Einfachzuckern",
+        "https://chem.libretexts.org/Courses/University_of_Illinois_Springfield/CHE_124%3A_General_Chemistry_for_the_Health_Professions_%28Morsch_and_Andrews%29/16%3A_Carbohydrates/16.5_Properties_of_Monosaccharides"
+      ]
+    ]
+  },
+  {
+    "id": "sugars",
+    "short": "Räumlicher Aufbau",
+    "title": "Wie können drei verschiedene Zucker dieselbe Formel haben?",
+    "lead": "Glukose, Fruktose und Galaktose haben alle die Summenformel C₆H₁₂O₆. Galaktose ist ein Einfachzucker, der unter anderem im Milchzucker gebunden vorkommt. Die Masse eines Mols ist bei allen dreien gleich.",
+    "body": "Stoffe mit derselben Summenformel und unterschiedlichem Aufbau heißen Isomere. Um sie auseinanderzuhalten, prüfe zuerst, welche Atome verbunden sind. Stimmen auch diese Verbindungen überein, schau dir an, wie die Gruppen im Raum angeordnet sind.",
+    "steps": [
+      [
+        "Wie du ein Kreuz liest",
+        "Die Zeichnungen heißen Fischer-Projektionen. Die senkrechte Linie zeigt die Kohlenstoffkette mit der Carbonylgruppe möglichst weit oben. An jedem Kreuz sitzt ein C-Atom. Stell dir vor, du schaust auf ein einzelnes Kreuz. Die waagrechten Bindungen zeigen auf dich zu, die senkrechten von dir weg. HO links und OH rechts bezeichnen dieselbe Gruppe. Das O steht jeweils näher am C."
+      ],
+      [
+        "Welche Atome Nachbarn sind",
+        "Bei offener Glukose hängt das doppelt gebundene O an C1, bei offener Fruktose an C2. Die Atome sind unterschiedlich verknüpft. Solche Stoffe heißen Konstitutionsisomere. Eine bloße Drehung des Moleküls kann die Bindung zu einem anderen C-Atom nicht herstellen."
+      ],
+      [
+        "Wenn nur die räumliche Anordnung wechselt",
+        "Trägt ein C-Atom vier verschiedene Gruppen, gibt es zwei räumliche Anordnungen dieser Gruppen. Das C ist ein Chiralitätszentrum. Bei C4 der offenen Glukose sind die vier Gruppen H, OH und die beiden unterschiedlich langen Kettenabschnitte. Tauschst du dort H und OH, erhältst du Galaktose. Solche räumlichen Varianten heißen Stereoisomere. Unterscheiden sie sich an genau einem von mehreren Chiralitätszentren, heißen sie Epimere."
+      ],
+      [
+        "Wofür D und L stehen",
+        "Suche in der Fischer-Projektion das Chiralitätszentrum, das entlang der Kette am weitesten von der Carbonylgruppe entfernt ist. Bei allen drei gezeigten Zuckern ist das C5. Zeigt sein OH nach rechts, gehört der Zucker zur D-Reihe, zeigt es nach links, zur L-Reihe. C6 trägt zwei gleiche H und zählt daher nicht als Chiralitätszentrum."
+      ]
+    ],
+    "example": [
+      "D-Glukose und D-Galaktose",
+      "Lies bei D-Glukose die OH-Gruppen von C2 bis C5. Sie stehen rechts, links, rechts, rechts. Bei D-Galaktose liest du rechts, links, links, rechts. Genau eine Stelle weicht ab, C4. Die beiden Zucker sind C4-Epimere und gehören wegen C5 beide zur D-Reihe."
+    ],
+    "check": [
+      "Ausgehend von D-Glukose vertauschst du in der Zeichnung an C2 und C4 jeweils H und OH. Gehört der neue Zucker zur D-Reihe? Ist er ein Epimer der D-Glukose?",
+      "Das OH an C5 zeigt immer noch nach rechts, also bleibt es ein D-Zucker. Zwei Zentren haben sich geändert. Der neue Zucker ist ein Stereoisomer der D-Glukose, aber kein Epimer."
+    ],
+    "related": [
+      [
+        "Kombinatorik",
+        "Die vier Chiralitätszentren einer offenen Aldose mit sechs C-Atomen erlauben je zwei Anordnungen. Es gibt 2 × 2 × 2 × 2 = 16 Möglichkeiten. Legst du C5 auf die D-Reihe fest, bleiben acht."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Die Fischer-Projektion räumlich lesen",
+        "https://openstax.org/books/organic-chemistry/pages/25-2-representing-carbohydrate-stereochemistry-fischer-projections"
+      ],
+      [
+        "OpenStax · D- und L-Zucker",
+        "https://openstax.org/books/organic-chemistry/pages/25-3-d-l-sugars"
+      ],
+      [
+        "IUPAC Gold Book · Definition von Epimeren",
+        "https://goldbook.iupac.org/terms/view/E02167"
+      ]
+    ]
+  },
+  {
+    "id": "rings",
+    "short": "Ringformen",
+    "title": "Wie entsteht aus der offenen Glukose ein Ring?",
+    "lead": "In Wasser liegt fast die gesamte Glukose in Ringform vor. Wie kann ein Molekül mit sechs Kohlenstoffatomen einen Ring bilden, in dem nur fünf Kohlenstoffatome sitzen?",
+    "body": "Stell dir die offene D-Glukose gebogen vor. Die OH-Gruppe an C5 kommt nahe an die Aldehydgruppe an C1. Der Sauerstoff dieser OH-Gruppe kann eine neue Bindung zu C1 bilden. Das schließt den Ring. C6 bleibt außen an C5 hängen.",
+    "steps": [
+      [
+        "Was aus den beiden O-Atomen wird",
+        "Am C1 wird aus der Doppelbindung zum ursprünglichen O eine Einfachbindung. So hat C1 Platz für die neue Bindung zum O an C5. Dieses O gibt ein H ab und verbindet jetzt C5 mit C1. Das ursprüngliche O an C1 nimmt ein H auf und bildet eine OH-Gruppe. Die Übertragung kann über Wasser laufen. Insgesamt bleiben alle Atome erhalten."
+      ],
+      [
+        "Ein neues Chiralitätszentrum",
+        "C1 trägt jetzt eine OH-Gruppe und ist zugleich über das Ring-O mit einem weiteren C verbunden. Eine solche Anordnung mit einem H an C1 heißt Halbacetal. An C1 treffen vier verschiedene Gruppen zusammen. Die neue Bindung kann von zwei Seiten der zuvor flachen Aldehydgruppe entstehen. Die beiden Ringformen unterscheiden sich nur an C1. Solche Formen heißen Anomere, C1 heißt hier anomeres C-Atom."
+      ],
+      [
+        "Vom Kreuz zum Ring",
+        "Die Haworth-Projektion zeigt die Vorderkante des Rings als dicken Strich. Jede unbeschriftete Ecke steht für ein C. Die daran gebundenen H fehlen in der Zeichnung. In dieser Ansicht zeigen die OH-Gruppen von C2 bis C4 nach unten, oben und unten. Das entspricht rechts, links und rechts in der Fischer-Projektion. Die Gruppe CH₂OH an C5 zeigt nach oben. Zeigt das OH an C1 nach unten, hast du α-D-Glukose. Zeigt es ebenfalls nach oben, hast du β-D-Glukose."
+      ],
+      [
+        "Was im Gleichgewicht geschieht",
+        "Öffnet sich der Ring, entsteht wieder die Aldehydgruppe. Beim erneuten Schließen kann jede der beiden Formen entstehen. Sobald pro Zeiteinheit gleich viele Moleküle von α nach β wechseln wie zurück, bleiben die Anteile konstant. Ein solches Gleichgewicht ist dynamisch. Einzelne Moleküle wechseln weiterhin die Form. Der Ring ist im Raum gefaltet. In der häufigsten Faltung der β-Form weisen alle größeren Gruppen seitlich nach außen. Sie kommen sich so weniger in die Quere. Das begünstigt die β-Form."
+      ]
+    ],
+    "example": [
+      "Zwei Formen in einer Lösung",
+      "Bei Raumtemperatur findest du in Wasser ungefähr 37 % der D-Glukose als α-Sechserringe und 63 % als β-Sechserringe. Für eine Überschlagsrechnung vernachlässigen wir die seltenen übrigen Formen. Bei 10 mmol sind das 10 × 0,37 = 3,7 mmol α und 10 × 0,63 = 6,3 mmol β. Auch wenn du mit reiner β-Glukose beginnst, stellt sich dasselbe Verhältnis ein."
+    ],
+    "check": [
+      "Du markierst gedanklich den Sauerstoff der Aldehydgruppe an C1. Wo findest du ihn unmittelbar nach dem Ringschluss, wenn kein O-Atom mit dem Wasser ausgetauscht wird?",
+      "Die Markierung sitzt in der OH-Gruppe an C1. Das O im Ring stammt aus der OH-Gruppe an C5. Die beiden Sauerstoffatome haben unterschiedliche Aufgaben."
+    ],
+    "related": [
+      [
+        "Optik und Mutarotation",
+        "Bei linear polarisiertem Licht schwingt das elektrische Feld in einer bestimmten Richtung. Beide Ringformen drehen diese Richtung unterschiedlich stark. Nach dem Auflösen einer reinen Form ändert sich der gemessene Drehwinkel bis zum Gleichgewicht. Diese Änderung heißt Mutarotation."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Ringschluss, Anomere und Mutarotation der Glukose",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers"
+      ]
+    ]
+  }
+]

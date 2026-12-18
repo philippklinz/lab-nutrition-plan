@@ -13,6 +13,8 @@ const grain = (x, y, scale) => group(x, y, scale,
   `<g transform="rotate(-26)"><ellipse rx="39" ry="27" fill="#82633e" stroke="#ffe2a0" stroke-width="2"/>
    ${repeat(6, i => `<ellipse cx="${12 - 2*i}" rx="${4 + i*5.7}" ry="${3 + i*3.8}" stroke="#ffda91" stroke-width="1.35"/>`)}</g>`);
 
+export { svg, label, edge, repeat };
+
 function symbols() {
   const gradient = (id, start, end) => `<radialGradient id="tone-${id}" cx=".34" cy=".2" r=".84">
     <stop stop-color="${start}"/><stop offset="1" stop-color="${end}"/></radialGradient>`;
@@ -52,7 +54,7 @@ export function cover(names) {
 }
 
 // Keep atom counts distinct from the unit symbols used throughout the lab.
-function glucoseAtoms(name) {
+export function atomCounts(name) {
   const atoms = (y, count, element, colour) =>
     label(35,y+7,`${count} ${element}`) +
     repeat(count, i => `<circle cx="${79+15*i}" cy="${y}" r="5.6" fill="${colour}"/>`);
@@ -65,7 +67,7 @@ function glucoseAtoms(name) {
 export function buildingBlocks({sugars}, {labels}) {
   const main = Array.from({length:8}, (_,i) => [42+i*48,79]);
   return {
-    glucose: glucoseAtoms(sugars.Glc),
+    glucose: atomCounts(sugars.Glc),
     sucrose: svg(126, edge('M129 42H291','#ffda91',5) +
       unit('Glc',129,42,1.9) + unit('Fru',291,42,1.9) +
       label(129,113,sugars.Glc) + label(291,113,sugars.Fru)),
@@ -186,7 +188,7 @@ function fischer(i) {
     const right = j!==2 && !(i===2 && j===3);
     const tone = oxo ? 'gold-text' : j===3 ? 'mint-text' : '';
     let row = label(97,y+6,j+1,'number');
-    if (end) row += label(210,y+7,'C')+label(240,y+7,'H₂OH');
+    if (end) row += label(234,y+7,'CH₂OH');
     else if (oxo) row += edge('M223 '+(y-3)+'h36m-36 6h36','#ffca72',2.4) +
       label(210,y+7,'C',tone)+label(277,y+7,'O',tone) +
       (keto ? '' : edge('M156 33H196')+label(141,40,'H'));
@@ -202,7 +204,7 @@ function ring(i) {
   const beta = i===1;
   return svg(280, `${edge('M329 137L283 91M251 82H147L86 137L147 193H268L329 137','#f8ca83',4)}
     ${edge('M147 193H268','#f8ca83',9)}${edge('M86 137V185M147 193V138M267 193V231M147 82V43','#f8ca83',3)}
-    ${label(267,89,'O') }${label(147,30,'C','mint-text')+label(177,30,'H₂OH','mint-text')}
+    ${label(267,89,'O') }${label(171,30,'CH₂OH','mint-text')}
     ${label(86,211,'OH') }${label(147,127,'OH') }${label(267,258,'OH')}
     ${edge('M329 137V'+(beta?90:185),'#7aefda',4)}
     ${label(329,beta?78:211,'OH','mint-text')}
@@ -289,4 +291,155 @@ export function picture(copy, chapter, row, view, substrate) {
     case 'absorption': return absorption(copy,row,view);
     default: throw new Error('Unknown carbohydrate plate');
   }
+}
+
+// Additional plates use the same local symbols and colour conventions.
+const gold = '#ffcd72', mint = '#76f0d7', blue = '#82c6ed';
+const dot = (x,y,r,colour=gold) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${colour}"/>`;
+const arrow = (x,y,length,angle=90) => `<g transform="translate(${x} ${y}) rotate(${angle})">${
+  edge(`M0 0h${length}m-7 -6 7 6 -7 6`,mint,2.5)}</g>`;
+const tag = (x,y,width,text,colour=mint) =>
+  `<rect x="${x-width/2}" y="${y-21}" width="${width}" height="42" stroke="${colour}" fill="#173745"/>`+
+  label(x,y+7,text,colour===gold?'gold-text':'mint-text');
+const carbons = (x,y,n) => repeat(n,i=>dot(x+24*(i-(n-1)/2),y,9));
+
+function groups(t) {
+  function chain(x,keto) {
+    const y = keto ? 137 : 74;
+    return label(x,23,t[Number(keto)])+
+      edge(`M${x} 90v31m0 32v31m0 32v25`)+
+      repeat(3,i=>{
+        const top = 74+63*i;
+        const carbonyl = y===top;
+        const left = i===2;
+        if (keto && i===0) return label(x+24,top+7,'CH₂<tspan class="mint-text">OH</tspan>');
+        const h = 'H';
+        return label(x,top+7,'C',carbonyl?'gold-text':'')+
+          (carbonyl ? edge(`M${x+15} ${top-3}h30m-30 6h30`,gold,3)+label(x+63,top+7,'O','gold-text')+
+            (keto?'':edge(`M${x-15} ${top}h-31`)+label(x-62,top+7,h)) :
+            edge(`M${x-45} ${top}h30m30 0h30`)+
+            label(x-69,top+7,left?'HO':h,left?'mint-text':'')+label(x+69,top+7,left?h:'OH',left?'':'mint-text'));
+      })+label(x,266,'⋮')+label(x,309,t[2+Number(keto)],'gold-text');
+  }
+  return svg(325,chain(103,false)+chain(317,true));
+}
+
+function linkage(t) {
+  return svg(263,label(210,24,t[2]+' · α(1→4)','gold-text')+
+    unit('Glc',84,135,2.65)+unit('Glc',289,135,2.65)+
+    edge('M140 135H169M201 135H233',mint,4)+label(185,142,'O','mint-text')+
+    label(144,113,'C1')+label(228,113,'C4')+
+    edge('M344 135H365',gold,3)+label(388,142,'OH','gold-text')+
+    label(185,71,t[0],'mint-text')+edge('M185 82V113',mint,2)+
+    label(336,243,t[1],'gold-text')+edge('M343 149V215',gold,2));
+}
+
+function fibre(t) {
+  return svg(254,label(210,23,t[3])+
+    [74,210,346].map((x,i)=>group(x,0,1,
+      edge('M-58 52V203H58V52',blue,2)+
+      repeat(26,j=>dot(-47+j*37%95,70+j*29%124,2.8,blue))+
+      (i===0?repeat(4,j=>edge(`M-39 ${155+j*9}l78 -15`,gold,4)):
+        i===1?repeat(3,j=>edge(`M-43 ${86+38*j}q41 -44 56 10t32 -7`,gold,4)):
+        repeat(8,j=>edge(`M${-42+j%2*57} ${77+33*Math.floor(j/2)+(j%2)*9}q13 -15 26 6`,gold,4)))+
+      label(0,240,t[i]))).join(''));
+}
+
+function digestion(t) {
+  return svg(327,label(210,24,t[0])+
+    edge('M168 151V79',mint,5)+strand([[168,79],[252,79]])+
+    strand([[84,151],[168,151],[252,151],[336,151]])+
+    label(98,116,'α(1→6)','mint-text')+label(296,116,'α(1→4)','gold-text')+
+    arrow(210,181,45)+label(284,211,'+ 5 H₂O')+
+    repeat(6,i=>unit('Glc',60+60*i,261,.82))+label(210,316,t[1]));
+}
+
+function gradient(t) {
+  const membrane = x=>repeat(14,i=>{
+    const y=59+i*16;
+    return edge(`M${x-8} ${y}h16`,'#397183',5)+dot(x-9,y,5,blue)+dot(x+9,y,5,blue);
+  });
+  // Both arrows of a carrier pass through the same highlighted membrane region.
+  const carrier = (x,name)=>
+    `<rect x="${x-42}" y="84" width="84" height="115" fill="#173745" stroke="${mint}"/>`+
+    label(x,148,name,'mint-text');
+  return svg(290,label(65,24,t[0])+label(208,24,t[1])+label(354,24,t[2])+
+    membrane(124)+membrane(296)+carrier(124,'SGLT1')+carrier(296,t[4])+
+    label(45,76,t[3],'gold-text')+unit('Glc',44,105,.78)+arrow(66,105,109,0)+
+    label(44,184,'2 Na⁺','mint-text')+arrow(77,178,98,0)+
+    label(223,87,'3 Na⁺','mint-text')+arrow(233,105,132,0)+
+    arrow(367,178,134,180)+label(375,208,'2 K⁺','mint-text')+
+    label(209,249,'1 ATP','gold-text')+edge('M238 234L267 199',gold,2));
+}
+
+function lactose(t) {
+  const pair = x=>edge(`M${x} 69h21`,gold,3)+unit('Gal',x,69,.45)+unit('Glc',x+21,69,.45);
+  return svg(278,label(210,23,t[0])+
+    repeat(10,i=>pair(19+i*40))+
+    edge('M11 96v9H280v-9M294 96v9H409v-9')+arrow(146,108,31)+arrow(351,108,31)+
+    repeat(7,i=>unit('Gal',30+i*38,170,.62)+unit('Glc',30+i*38,209,.62))+
+    repeat(3,i=>group(0,119,1,pair(301+i*40)))+
+    label(146,259,t[1],'mint-text')+label(351,259,t[2],'gold-text'));
+}
+
+function fermentation(t) {
+  return svg(271,label(210,30,t[0]+' · 6 C')+carbons(210,69,6)+
+    edge('M210 89V112H113M210 112H318',mint,2.5)+arrow(113,112,35)+arrow(318,112,35)+
+    carbons(113,179,4)+carbons(318,179,2)+
+    label(113,220,t[1])+label(318,220,t[2])+label(113,257,'C₄H₈O₂','gold-text')+label(318,257,'2 CO₂','gold-text'));
+}
+
+function glycolysis(t) {
+  return svg(314,label(210,24,t[0]) + carbons(210,55,6) +
+    arrow(210,77,49)+label(102,106,t[1])+label(302,106,'−2 ATP','gold-text')+
+    edge('M105 132H315',mint,2)+
+    [105,315].map(x=>arrow(x,132,33)+carbons(x,194,3)+label(x,234,t[3])+
+      label(x,274,'+2 ATP','mint-text')+label(x,304,'+1 NADH','mint-text')).join('')+
+    label(210,276,t[2],'number'));
+}
+
+function glycogen(t) {
+  return svg(339,tag(104,32,188,t[0],gold)+tag(316,32,188,t[1],gold)+
+    [104,316].map(x=>arrow(x,61,73)+arrow(x,188,68)).join('')+
+    label(51,106,'−1 ATP','gold-text')+label(254,106,'0 ATP','gold-text')+
+    tag(210,161,406,t[2])+
+    label(210,230,'−1 ATP + 4 ATP')+
+    [104,316].map((x,i)=>tag(x,284,188,t[3])+label(x,334,'+'+(2+i)+' ATP','mint-text')).join(''));
+}
+
+function regulation(t) {
+  const transporter = (x,y,angle=0)=>`<g transform="rotate(${angle} ${x} ${y})">${edge(`M${x} ${y-10}v20`,mint,7)}</g>`;
+  const snapshot = (x,count)=>group(x,0,1,
+    edge('M-87 91H87M-87 103H87',blue,2)+repeat(count,i=>transporter((i-(count-1)/2)*29,97))+
+    `<circle cy="190" r="51" stroke="${blue}" stroke-width="3"/>`+
+    repeat(10-count,i=>{
+      const a=i*360/(10-count), r=a*Math.PI/180;
+      return transporter(51*Math.sin(r),190-51*Math.cos(r),a);
+    }));
+  return svg(323,label(210,22,t[0])+label(108,61,t[2])+label(312,61,t[3])+
+    snapshot(108,2)+snapshot(312,5)+arrow(184,191,52,0)+
+    label(108,275,'8 × 10','mint-text')+label(312,275,'5 × 10','mint-text')+label(210,313,t[1]));
+}
+
+function fasting(t) {
+  return svg(305,label(210,25,t[2],'gold-text')+
+    edge('M342 109V54H78',mint,3)+arrow(78,54,49)+
+    tag(78,132,132,t[0])+tag(342,132,132,t[1])+
+    edge('M78 158V251H342',mint,3)+arrow(342,251,93,-90)+
+    label(156,191,'+2 ATP','mint-text')+label(224,87,'−4 ATP','gold-text')+
+    label(224,115,'−2 GTP','gold-text')+label(210,291,t[3],'gold-text'));
+}
+
+function fructose(t) {
+  return svg(336,tag(104,25,186,t[0],gold)+tag(316,25,186,t[1],gold)+
+    [104,316].map((x,i)=>arrow(x,51,36)+tag(x,114,186,t[2+i])+arrow(x,141,55)).join('')+
+    label(56,172,'PFK-1','gold-text')+tag(210,223,406,t[4])+arrow(210,250,42)+label(210,325,t[5],'gold-text'));
+}
+
+const plates = { groups, linkage, fibre, digestion, gradient, lactose, fermentation,
+  glycolysis, glycogen, regulation, fasting, fructose };
+
+export function staticPlate(id,t) {
+  if (!plates[id] || !t) throw new Error('Missing carbohydrate plate for '+id);
+  return plates[id](t)+`<figcaption>${t.at(-1)}</figcaption>`;
 }

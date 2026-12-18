@@ -1,50 +1,10 @@
-import { chapterMenu, chapterOpening } from './chapters.mjs';
-import { buildingBlocks, cover, picture, plantAnatomy, unit } from './carbohydrate-figures.mjs';
+import { courseFields } from './course.mjs';
+import { calculation, range } from './carbohydrate-experiments.mjs';
+import { buildingBlocks, cover, picture, plantAnatomy, unit, staticPlate } from './carbohydrate-figures.mjs';
 import model from '../carbohydrates-model.js';
 
-const ids = ['basics', 'stores', 'sugars', 'rings', 'pairs', 'polymers', 'hydrolysis', 'cooking', 'absorption', 'portions'];
 const substrates = Object.keys(model.pairs);
 const button = (text, action) => `<button type="button" class="mo-btn" ${action}>${text}</button>`;
-
-function references(c, id) {
-  const article = (id, name) => [`https://pmc.ncbi.nlm.nih.gov/articles/PMC${id}/`, name];
-  const chemistry = (slug, name) => ['https://openstax.org/books/organic-chemistry/pages/25-' + slug, 'OpenStax · ' + name];
-  const digestion = article(10710865, 'Nordic Nutrition Recommendations · Carbohydrates');
-  const pairs = chemistry('8-disaccharides', 'Disaccharides');
-  const sources = {
-    basics: [
-      ['https://openstax.org/books/biology/pages/3-2-carbohydrates', 'OpenStax · Carbohydrates'],
-      ['https://www.gesundheit.gv.at/leben/ernaehrung/info/kohlenhydrate.html', 'Gesundheitsportal Österreich · Kohlenhydrate und Ballaststoffe'],
-      ['https://pubmed.ncbi.nlm.nih.gov/27553043/', 'Lapis et al. · Taste of glucose chains'],
-      digestion
-    ],
-    stores: [
-      ['https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells', 'OpenStax · Eukaryotic cells'],
-      article(4220645, 'Malus domestica · Sugar transport'),
-      article(4405334, 'Potato tuber · Plastids'),
-      chemistry('9-polysaccharides-and-their-synthesis', 'Cellulose and starch')
-    ],
-    sugars: [chemistry('2-representing-carbohydrate-stereochemistry-fischer-projections', 'Fischer projections'),
-      chemistry('4-configurations-of-the-aldoses', 'Configurations of the aldoses')],
-    rings: [chemistry('5-cyclic-structures-of-monosaccharides-anomers', 'Anomers')],
-    pairs: [pairs, article(7148966, 'Intestinal disaccharidases · Table 1')],
-    polymers: [chemistry('9-polysaccharides-and-their-synthesis', 'Polysaccharides'), digestion],
-    hydrolysis: [pairs, ['https://www.bipm.org/en/si-base-units/mole', 'BIPM · Mole']],
-    cooking: [article(6267054, 'Starchy carbohydrates in a healthy diet'), article(7984060, 'SPUD · Resistant starch')],
-    absorption: [digestion, article(4956471, 'Physiology of intestinal absorption and secretion')],
-    portions: [['https://www.matvaretabellen.no/en/apple-norwegian-raw/', 'Matvaretabellen · Apple, Norwegian, raw'],
-      ['https://www.matvaretabellen.no/en/potatoes-storage-boiled/', 'Matvaretabellen · Potatoes, storage, boiled'],
-      [`https://eur-lex.europa.eu/legal-content/${c.lang.toUpperCase()}/TXT/?uri=CELEX%3A02011R1169-20250401`,
-        c.lang==='de' ? 'Verordnung (EU) 1169/2011 · Anhänge I und XV' : 'Regulation (EU) 1169/2011 · Annexes I and XV']]
-  };
-  const labs = c.lang==='de' ? ['01_verdauung.html#small','02_stoffwechsel.html#muscle','03_energiehaushalt.html#power']
-    : ['01_digestion.html#small','02_metabolism.html#muscle','03_energy.html#power'];
-  const links = (id==='absorption' ? [0,1] : id==='portions' ? [2] : []).map(i =>
-    `<li><a data-local href="${labs[i]}">${c.links[i]}</a></li>`);
-  return `<details><summary>${c.read}</summary><ul>
-      ${links.concat(sources[id].map(([href,name])=>`<li><a href="${href}">${name}</a></li>`)).join('\n      ')}
-    </ul></details>`;
-}
 
 function legend(c, keys) {
   return `<div class="unit-key">${keys.map(key =>
@@ -55,7 +15,7 @@ function legend(c, keys) {
 function assay(c) {
   const [, enzyme, start, miss, hit, alternatives, more] = c.assay;
   const buttons = Object.entries(c.enzymes).map(([id,name])=>button(name,`data-enzyme="${id}"`));
-  return `<div class="assay" data-controls hidden>
+  return `<div class="assay">
       <h3>${enzyme}</h3>
       <div class="carb-buttons" role="group" aria-label="${enzyme}">${buttons.join('')}</div>
       <p class="reaction" role="status" data-miss="${miss}" data-hit="${hit}" data-both="${alternatives}" data-more="${more}">${start}</p>
@@ -94,30 +54,27 @@ function cellIntroduction(row) {
 
 function views(c, id, row) {
   const trial = id==='pairs';
-  const choices = [], pictures = [], captions = [];
+  const choices = [], pictures = [];
   row.views.forEach(([name,heading,explanation], j) => {
     const pair = trial ? model.pairs[substrates[j]] : null;
     const meta = pair ? ` data-substrate="${substrates[j]}" data-products="${pair.units.map(k=>c.sugars[k]).join(' + ')}"` : '';
     choices.push(button(name, `data-view="${j}"${meta}`));
-    pictures.push(`<div data-picture="${j}"><noscript><strong>${name}</strong></noscript>${picture(c,id,row,j,pair)}</div>`);
-    captions.push(`<div data-copy="${j}"><h3><noscript>${name} · </noscript>${heading}</h3><p>${explanation}</p></div>`);
+    pictures.push(`<div data-picture="${j}">${picture(c,id,row,j,pair)}
+          <div data-copy="${j}"><strong><noscript>${name} · </noscript>${heading}</strong><p>${explanation}</p></div></div>`);
   });
   const units = {pairs:['Glc','Fru','Gal'], polymers:['Glc'], absorption:['Glc','Fru','Gal']};
+  const action = `<p class="assignment"><strong>${trial ? c.tryIt : c.observe}</strong> ${row.task}</p>`;
   return {
-    plate: pictures.join('\n        ') + (units[id] ? legend(c,units[id]) : ''),
-    controls: `<div class="carb-buttons" role="group" aria-label="${trial ? c.assay[0] : row.short}" data-controls hidden>
-        ${choices.join('\n        ')}
-      </div>
-      <div aria-live="polite">${captions.join('\n        ')}</div>
-      ${trial ? assay(c) : ''}`
+    plate: `<div aria-live="polite">${pictures.join('\n        ')}</div>
+        ${units[id] ? legend(c,units[id]) : ''}
+        <div data-controls hidden>
+          <div class="carb-buttons" role="group" aria-label="${trial ? c.assay[0] : row.short}">${choices.join('\n          ')}</div>
+          ${trial ? action+assay(c) : ''}
+        </div>
+        ${trial ? '' : action}`,
+    stepsBeside: trial ? 3 : 2,
+    interactive:trial
   };
-}
-
-function range(id, name, min, max, start, suffix='') {
-  return `<div class="carb-range">
-      <label for="${id}">${name}</label><output for="${id}">${start}${suffix}</output>
-      <input id="${id}" type="range" min="${min}" max="${max}" value="${start}">
-    </div>`;
 }
 
 function hydrolysis(c) {
@@ -131,7 +88,7 @@ function hydrolysis(c) {
           `<div><dt>${t[3+i]}</dt><dd data-quantity="${key}">${model.chainValues(state)[key]}</dd></div>`
         ).join('\n        ')}
       </dl>`,
-    controls: `<div data-controls hidden>
+    controls: `<div>
       ${range('length',t[0],2,10,6)}
       <div class="carb-buttons">
         ${button(t[1],'data-cut') }${button(t[2],'data-finish') }${button(t[10],'data-rebuild')}
@@ -156,9 +113,9 @@ function portions(c) {
       </div>`);
   return {
     plate: `<div class="food-chart">${bars.join('\n      ')}<p>${c.compare[3]}</p></div>`,
-    controls: `<div data-controls hidden>
+    controls: `<div>
       <h3>${c.compare[2]}</h3>
-      ${foods.map((id,i)=>range(id,c.foods[i],i===0?50:10,300,100,' g')).join('\n      ')}
+      ${foods.map((id,i)=>range(id,c.foods[i],i===0?50:10,300,100,1,' g')).join('\n      ')}
       <div class="carb-buttons">${button(c.compare[1],'data-match') }${button(c.compare[0],'data-reset')}</div>
       <p class="reaction" role="status">${c.compare[4]} <strong data-difference></strong> <span data-matched hidden>${c.compare[5]}</span></p>
       <p class="sugar-comparison">${c.nutrients[1]} · ${c.art[0]} <strong data-sugar="apple"></strong> · ${c.art[1]} <strong data-sugar="potato"></strong></p>
@@ -166,32 +123,41 @@ function portions(c) {
   };
 }
 
-function article(c, row, i) {
-  const id = ids[i];
-  const intro = id==='basics' ? basicsIntroduction(c,row) : id==='stores' ? cellIntroduction(row) : '';
-  const {plate, controls} = id==='hydrolysis' ? hydrolysis(c) : id==='portions' ? portions(c) : views(c,id,row);
-  const action = ['pairs','hydrolysis','portions'].includes(id) ? c.tryIt : c.observe;
-  const [heading, text] = row.insight;
-  const detail = row.detail ? `<details><summary>${row.detail[0]}</summary><p>${row.detail[1]}</p></details>` : '';
-  return `${chapterOpening(id, 'heading-'+id, i, row)}${intro}
-    <div class="carb-stage">
-      <div class="carb-plate" data-theme="dark">
-        ${plate}
-      </div>
-      <div class="carb-reading">
-        <p class="assignment"><strong>${action}</strong> ${row.task}</p>
-        ${controls}
-      </div>
-    </div>
-    <div class="carb-note"><h3>${heading}</h3><p>${text}</p></div>
-    <div class="notes">${detail}${references(c,id)}</div>
-  </section>`;
+function display(c,chapter) {
+  const {id,short} = chapter;
+  const activity = c.activities[id];
+  if (!activity) {
+    if (model.exercises[id]) return calculation(c,id);
+    return { plate:staticPlate(id,c.figures[id]) };
+  }
+  if (activity.views) {
+    const introduction = id==='basics' ? basicsIntroduction(c,activity)
+      : id==='stores' ? cellIntroduction(activity) : '';
+    return { introduction, ...views(c,id,{...activity,short}) };
+  }
+  const {plate,controls} = id==='hydrolysis' ? hydrolysis(c) : portions(c);
+  return {
+    plate:`${plate}
+        <div data-controls hidden><p class="assignment"><strong>${c.tryIt}</strong> ${activity.task}</p>
+          ${controls}</div>`,
+    stepsBeside: id==='portions' ? 3 : 2,
+    interactive:true
+  };
 }
 
 export function carbohydrateFields(c) {
-  return {
-    chapterMenu: chapterMenu(c,ids,c.chapters),
-    specimens: cover(c.art),
-    articles: c.chapters.map((row,i)=>article(c,row,i)).join('\n      ')
-  };
+  const de = c.lang==='de';
+  const labs = [
+    de ? '01_verdauung.html#small' : '01_digestion.html#small',
+    de ? '02_stoffwechsel.html#muscle' : '02_metabolism.html#muscle',
+    de ? '03_energiehaushalt.html#power' : '03_energy.html#power',
+    de ? '05_fette.html#yield' : '05_fats.html#yield',
+    de ? '06_proteine.html#kinetics' : '06_proteins.html#kinetics'
+  ];
+  const links = { absorption:[0,1], portions:[2], respiration:[3], kinetics:[4] };
+  const modules = c.modules.map(rows=>rows.map(row=>{
+    const others = (links[row.id] || []).map(i=>[c.links[i],labs[i]]);
+    return {...row,sources:[...row.sources,...others]};
+  }));
+  return courseFields({...c,modules},cover(c.art),'carb',display);
 }
