@@ -1,0 +1,501 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Nach einem Spaziergang an einem heißen Tag bleibt ein heller Rand am T-Shirt. Verfolge, wohin das Wasser und das Salz gelangen. Erkläre deine Antworten in eigenen Worten. Die Beispiele und Mengen sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "water",
+        "prompt": "Ein Schweißfleck auf dem T-Shirt trocknet. Am Rand bleiben kleine Salzkristalle zurück. Wie sind sie dorthin gekommen? Was ist mit dem Wasser passiert?",
+        "solution": "Im Schweiß waren Salze gelöst. Mit dem Schweiß gelangten sie von der Haut in den Stoff. Das Wasser verdunstete und ging als Wasserdampf in die Luft über. Die Salze blieben im Stoff zurück und konnten dort Kristalle bilden.",
+        "rubric": [
+          "Ich beschreibe den Weg des Salzes von der Haut bis zu den Kristallen.",
+          "Ich erkläre, wohin das Wasser beim Trocknen gelangt."
+        ]
+      },
+      {
+        "chapter": "polarity",
+        "prompt": "Auf einer Zeichnung eines Wassermoleküls steht beim Sauerstoff ein kleines Minus und bei jedem der beiden Wasserstoffatome ein kleines Plus. Was sollen die Zeichen zeigen?",
+        "options": [
+          "Das ganze Molekül ist positiv geladen, weil es mehr Pluszeichen gibt.",
+          "Die elektrische Ladung ist ungleich verteilt. Insgesamt ist das Molekül neutral.",
+          "Die Zeichnung zeigt drei getrennte, frei bewegliche Ionen.",
+          "Das Molekül hat auf der Sauerstoffseite ein zusätzliches Elektron aufgenommen."
+        ],
+        "correct": 1,
+        "solution": "Der Sauerstoff zieht die gemeinsamen Elektronen stärker zu sich. Seine Seite ist deshalb etwas negativ, die Wasserstoffseite etwas positiv. Die Zeichen stehen für Teilladungen. Die beiden positiven Teilladungen gleichen die negative zusammen aus."
+      },
+      {
+        "chapter": "diffusion",
+        "prompt": "In einem Modell können Farbteilchen durch eine Trennwand wandern. In einer Minute wechseln neun von links nach rechts und vier von rechts nach links. Um wie viele Teilchen wächst die Zahl auf der rechten Seite in dieser Minute?",
+        "answer": 5,
+        "tolerance": 0,
+        "unit": "Teilchen",
+        "solution": "Rechts kommen neun Teilchen an und vier verlassen die Seite wieder. Rechts sind es am Ende 9 − 4 = 5 Teilchen mehr. Insgesamt gab es 13 Übertritte in beide Richtungen zusammen."
+      },
+      {
+        "chapter": "osmosis",
+        "prompt": "Zwei Kammern enthalten anfangs gleich viel Flüssigkeit. Links sind acht Zuckerteilchen gelöst, rechts vier. Durch die Trennwand passt nur Wasser. Auf beiden Seiten herrscht derselbe Druck. Was passiert zu Beginn?",
+        "options": [
+          "Mehr Wasser wandert nach rechts, weil dort mehr Platz zwischen den Zuckerteilchen ist.",
+          "Die Zuckerteilchen wechseln von links nach rechts, bis sie gleich verteilt sind.",
+          "Auf beiden Seiten bleibt gleich viel Wasser, weil beide gleich voll waren.",
+          "Wasser bewegt sich in beide Richtungen. Insgesamt gelangt mehr nach links."
+        ],
+        "correct": 3,
+        "solution": "Links stecken anfangs mehr Zuckerteilchen in der gleichen Flüssigkeitsmenge. Bei gleichem Druck wandert insgesamt Wasser zur stärker konzentrierten Lösung. Dort verteilt sich der Zucker dann auf mehr Wasser."
+      },
+      {
+        "chapter": "compartments",
+        "prompt": "Auf einem Bild liegen zwölf blaue Steine für das gesamte Körperwasser. Acht liegen in den Zellen, vier außerhalb. Einer der vier steht für Wasser im Blutplasma, dem flüssigen Teil des Blutes. Wie viele Steine bleiben für das Wasser zwischen den Zellen, wenn es im Bild nur diese drei Orte gibt? Warum wäre ein dreizehnter Stein für das Plasma falsch?",
+        "solution": "Von den vier Steinen außerhalb der Zellen gehört einer zum Plasma. Für den Raum zwischen den Zellen bleiben 4 − 1 = 3. Mit acht in den Zellen, drei dazwischen und einem im Plasma sind alle zwölf verteilt. Ein weiterer Stein für das Plasma würde dasselbe Wasser doppelt zählen.",
+        "rubric": [
+          "Ich bestimme die Zahl der Steine für den Raum zwischen den Zellen.",
+          "Ich erkläre, in welcher Gruppe das Plasmawasser schon mitgezählt wurde."
+        ]
+      },
+      {
+        "chapter": "nephron",
+        "prompt": "Ein Wasserteilchen gelangt in der Niere aus dem Blut durch einen Filter in ein feines Röhrchen. Welchen Weg kann es von dort aus nehmen?",
+        "options": [
+          "Es kann durch die Wand des Röhrchens zurück ins Gewebe und von dort ins Blut gelangen.",
+          "Es muss nun mit dem Urin den Körper verlassen.",
+          "Es bleibt im Röhrchen, bis der gesamte Wasservorrat des Blutes dort angekommen ist.",
+          "Es muss erst die Harnblase erreichen, bevor die Niere es zurückholen kann."
+        ],
+        "correct": 0,
+        "solution": "Schon auf dem Weg durch die Röhrchen kann viel vom gefilterten Wasser die Wand passieren. Kleine Blutgefäße in der Nähe nehmen es wieder auf. Nur ein Teil des gefilterten Wassers gelangt bis in die Harnblase."
+      },
+      {
+        "chapter": "thirst",
+        "prompt": "Nach dem Spaziergang lässt der Durst schon bei den ersten Schlucken nach. Ein Kind meint, jetzt sei das ganze Wasser aus dem Glas bereits im Blut. Wie kann der Durst so schnell nachlassen? Welchen Weg muss das geschluckte Wasser bis ins Blut noch zurücklegen?",
+        "solution": "Schon Mund und Rachen melden dem Gehirn, dass Wasser unterwegs ist. Der Durst kann dadurch früh nachlassen. Das Wasser gelangt durch die Speiseröhre in den Magen und weiter in den Darm. Dort kann es durch die Darmwand ins Blut gelangen. Das dauert länger als die erste Meldung.",
+        "rubric": [
+          "Ich erkläre, woher das Gehirn schon früh eine Meldung bekommt.",
+          "Ich beschreibe den weiteren Weg des Wassers bis ins Blut."
+        ]
+      },
+      {
+        "chapter": "cooling",
+        "prompt": "Bei zwei Spaziergängen entsteht gleich viel Schweiß. Beim ersten verdunsten drei von vier gleich großen Tropfen auf der Haut, beim zweiten nur einer von vier. Der Rest tropft ab. Wann verliert die Haut durch Verdunstung mehr Wärme?",
+        "options": [
+          "Beide Male gleich viel, weil die gleiche Menge Schweiß entsteht.",
+          "Beim zweiten Mal, weil mehr Tropfen von der Haut abfallen.",
+          "Beim ersten Mal, weil mehr Wasser auf der Haut zu Wasserdampf wird.",
+          "Beim zweiten Mal, weil ein einzelner Tropfen zum Verdunsten mehr Wärme braucht als drei gleich große Tropfen zusammen."
+        ],
+        "correct": 2,
+        "solution": "Wasser braucht zum Verdunsten Wärme. Auf der Haut verdunstet beim ersten Spaziergang dreimal so viel Wasser. Unter sonst gleichen Bedingungen entzieht die Verdunstung der Haut damit dreimal so viel Wärme."
+      },
+      {
+        "chapter": "day",
+        "prompt": "In einer Geschichte hat der Körper am Abend genauso viel Wasser wie am Morgen. Dazwischen sind insgesamt 2 400 mL hinzugekommen. Wie viel Wasser hat den Körper mit dem Stuhl verlassen, wenn die Tabelle alle Wege nach draußen enthält?",
+        "table": [
+          [
+            "Weg",
+            "Wasser in mL"
+          ],
+          [
+            "Urin",
+            "1 370"
+          ],
+          [
+            "Haut",
+            "490"
+          ],
+          [
+            "Atemluft",
+            "300"
+          ],
+          [
+            "Stuhl",
+            "?"
+          ]
+        ],
+        "answer": 240,
+        "tolerance": 0,
+        "unit": "mL",
+        "solution": "Wenn der Vorrat gleich bleibt, müssen auch 2 400 mL hinausgelangt sein. Drei Wege ergeben zusammen 1 370 + 490 + 300 = 2 160 mL. Für den Stuhl bleiben 2 400 − 2 160 = 240 mL."
+      },
+      {
+        "chapter": "samples",
+        "prompt": "Zwei Zeichnungen zeigen den gesamten Urin von zwei Tagen. An Tag A sind es zwei gleich große Becher mit je zwölf gelösten Teilchen. An Tag B sind es vier solche Becher mit je sechs Teilchen. An welchem Tag war der Urin stärker konzentriert? An welchem Tag verließen mehr Teilchen den Körper mit dem Urin?",
+        "solution": "Ein Becher von Tag A enthält doppelt so viele Teilchen wie ein gleich großer Becher von Tag B. Der Urin war an Tag A stärker konzentriert. Über den ganzen Tag sind es aber beide Male 24 Teilchen, denn 2 × 12 ergibt genauso viel wie 4 × 6.",
+        "rubric": [
+          "Ich vergleiche die Teilchenzahlen in gleich großen Bechern.",
+          "Ich berechne und vergleiche die Gesamtzahlen für beide Tage."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Verknüpfe die Teilchen in einer Lösung mit dem Transport durch Darm, Niere und Haut. Zeige bei offenen Rechnungen den Rechenweg mit Einheiten. Alle Messwerte und Produktangaben sind erfunden. Aus ihnen ergibt sich keine persönliche Trinkempfehlung.",
+    "tasks": [
+      {
+        "chapter": "amount",
+        "prompt": "Eine Probe enthält 351 mg reines Natriumchlorid. Rechne mit 58,5 mg je mmol Natriumchlorid und 23 mg je mmol Natrium. Wie viel Natrium enthält die Probe in Milligramm?",
+        "answer": 138,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "351 mg ÷ (58,5 mg/mmol) ergeben 6 mmol Natriumchlorid. Zu jeder Formeleinheit gehört ein Natriumion. Die Probe enthält also 6 mmol Natrium. Das sind 6 mmol × 23 mg/mmol = 138 mg. Die übrigen 213 mg entfallen auf Chlorid."
+      },
+      {
+        "chapter": "particles",
+        "prompt": "Die Tabelle beschreibt eine ideale Lösung mit einem Endvolumen von 250 mL. Beide Salze zerfallen vollständig in Ionen, Glukose bleibt ungeladen. Berechne die Stoffmenge jeder Teilchenart nach dem Lösen und die Osmolarität. Prüfe die elektrische Neutralität, indem du die positiven und negativen Ladungen getrennt zählst.",
+        "table": [
+          [
+            "Stoff",
+            "Stoffmenge vor dem Lösen"
+          ],
+          [
+            "NaCl",
+            "4 mmol"
+          ],
+          [
+            "CaCl₂",
+            "3 mmol"
+          ],
+          [
+            "Glukose",
+            "5 mmol"
+          ]
+        ],
+        "solution": "NaCl liefert 4 mmol Na⁺ und 4 mmol Cl⁻. CaCl₂ liefert 3 mmol Ca²⁺ und 6 mmol Cl⁻. Zusammen sind das 4 mmol Na⁺, 3 mmol Ca²⁺, 10 mmol Cl⁻ und 5 mmol Glukose. Die 22 mOsm in 0,25 L ergeben 88 mOsm/L. Für die Ladung zählt jedes Ca²⁺ doppelt. 4 + 2 × 3 = 10 mmol positive Elementarladungen gleichen die 10 mmol negativen Elementarladungen des Chlorids aus. Für die Osmolarität zählt jedes Calciumion als ein Teilchen.",
+        "rubric": [
+          "Ich bestimme die Mengen aller vier Teilchenarten und fasse das Chlorid beider Salze zusammen.",
+          "Ich berechne die Osmolarität aus der gesamten Teilchenmenge und dem Endvolumen.",
+          "Ich prüfe die Ladungsbilanz und berücksichtige dabei die zweifache Ladung von Calcium."
+        ]
+      },
+      {
+        "chapter": "membrane",
+        "prompt": "Eine Natrium-Kalium-Pumpe verbraucht für sechs vollständige Transportzyklen sechs ATP-Moleküle. Alle anderen Transporte bleiben im Modell außen vor. Welche Bilanz stimmt?",
+        "options": [
+          "12 Na⁺ verlassen die Zelle und 18 K⁺ gelangen hinein. Netto wandern sechs positive Ladungen hinein.",
+          "18 Na⁺ verlassen die Zelle und 18 K⁺ gelangen hinein. Die Bilanz der Ladungen ist null.",
+          "18 Na⁺ verlassen die Zelle und 12 K⁺ gelangen hinein. Netto wandern sechs positive Ladungen hinaus.",
+          "18 Na⁺ gelangen hinein und 12 K⁺ verlassen die Zelle. Netto wandern sechs positive Ladungen hinein."
+        ],
+        "correct": 2,
+        "solution": "Pro ATP befördert die Pumpe drei Natriumionen nach außen und zwei Kaliumionen nach innen. Beide Ionensorten tragen je eine positive Ladung. Nach sechs Zyklen ergibt sich ein Überschuss von 6 × (3 − 2) = 6 positiven Ladungen nach außen."
+      },
+      {
+        "chapter": "intestine",
+        "prompt": "Im Modell stehen einem menschlichen SGLT1-Transporter auf der Darmseite 15 Na⁺ und neun Glukosemoleküle zur Verfügung. Es kommen keine weiteren Teilchen dazu. Wie viele vollständige Transporte in die Zelle sind höchstens möglich und was bleibt zurück? Erkläre die Rolle der Natrium-Kalium-Pumpe auf der anderen Zellseite. Lässt sich aus der Zahl der Transporte auch die aufgenommene Wassermenge berechnen?",
+        "solution": "SGLT1 nimmt pro Glukosemolekül zwei Na⁺ mit. Für sieben Transporte reichen 14 Na⁺, für acht wären 16 nötig. Ein Na⁺ und zwei Glukosemoleküle bleiben im Darminhalt. Auf der dem Blut zugewandten Seite befördert die Pumpe unter ATP-Verbrauch Natrium aus der Zelle. So bleibt die Natriumkonzentration innen niedrig und der Einstrom von Natrium kann die Glukoseaufnahme antreiben. Wie viel Wasser insgesamt folgt, hängt auch von osmotischen Unterschieden und der Wasserdurchlässigkeit der Darmwand ab. Die sieben Transporte legen diese Größen nicht fest.",
+        "rubric": [
+          "Ich begründe die Höchstzahl vollständiger Transporte und bestimme beide Restmengen.",
+          "Ich verknüpfe den ATP-Verbrauch der Pumpe mit dem Antrieb für SGLT1.",
+          "Ich nenne eine weitere Einflussgröße und erkläre, weshalb die Wassermenge offenbleibt."
+        ]
+      },
+      {
+        "chapter": "load",
+        "prompt": "Beide Nieren zusammen bilden konstant 110 mL Filtrat pro Minute. Im Modell ist Natrium frei filtrierbar und liegt im Plasma mit 138 mmol/L vor. Wie viel Natrium gelangt in einer Stunde insgesamt durch die Filter in die Nierenkanälchen?",
+        "answer": 910.8,
+        "tolerance": 1e-06,
+        "unit": "mmol",
+        "solution": "110 mL/min entsprechen 0,110 L/min. Pro Minute gelangen 0,110 L × 138 mmol/L = 15,18 mmol ins Filtrat. In 60 Minuten sind es 15,18 × 60 = 910,8 mmol. Einen großen Teil davon holen die Nierenkanälchen wieder zurück. Die Rechnung erfasst den Durchtritt durch die Filter."
+      },
+      {
+        "chapter": "collecting",
+        "prompt": "Bei zwei identischen Sammelrohren ist die umgebende Flüssigkeit im Nierenmark stärker konzentriert als die Flüssigkeit im Rohr. Nur bei A steigt die Wirkung des antidiuretischen Hormons ADH. Welche unmittelbare Änderung ist bei A zu erwarten?",
+        "options": [
+          "Mehr Wasserkanäle vom Typ Aquaporin 2 gelangen in die Membran zum Rohrinneren. Wasser kann leichter aus dem Rohr ins Gewebe gelangen.",
+          "ADH schließt die Wasserkanäle zum Rohrinneren. Die Flüssigkeit im Rohr verliert dadurch schneller Wasser.",
+          "ADH baut das gesamte Konzentrationsgefälle im Nierenmark neu auf, ohne die Durchlässigkeit des Rohrs zu ändern.",
+          "Aquaporin 2 pumpt Wasser unter ATP-Verbrauch aus dem Gewebe in das Rohr."
+        ],
+        "correct": 0,
+        "solution": "ADH fördert den Einbau von Aquaporin 2 auf der Seite zum Rohrinneren. Durch diese Kanäle kann Wasser in die Zelle und über weitere Kanäle auf der Gegenseite ins Gewebe gelangen. Das vorhandene osmotische Gefälle gibt hier die Richtung vor."
+      },
+      {
+        "chapter": "feedback",
+        "prompt": "Die Tabelle erfasst sämtliche Zu- und Abgänge von Natrium über drei Tage. Bestimme für jeden Tag die Nettobilanz und die Änderung des Natriumvorrats gegenüber dem Beginn von Tag 1. Jemand meint, an Tag 3 müsse der Ausgangsvorrat wieder erreicht sein. Prüfe die Aussage und beschreibe, wie eine negative Rückkopplung den Anstieg der Ausscheidung erklären könnte.",
+        "table": [
+          [
+            "Tag",
+            "Zufuhr in mmol",
+            "Urin in mmol",
+            "Weitere Verluste in mmol"
+          ],
+          [
+            "1",
+            "145",
+            "110",
+            "15"
+          ],
+          [
+            "2",
+            "145",
+            "138",
+            "15"
+          ],
+          [
+            "3",
+            "145",
+            "130",
+            "15"
+          ]
+        ],
+        "solution": "Täglich bleiben nach den weiteren Verlusten 145 − 15 = 130 mmol für die Bilanz mit dem Urin. Die Tagesbilanzen sind +20, −8 und 0 mmol. Gegenüber dem Start sind am jeweiligen Abend +20, +12 und +12 mmol im Körper. Am dritten Tag bleibt der erhöhte Vorrat erhalten. Eine mögliche Erklärung für Tag 2 wäre, dass nach dem Natriumgewinn auch mehr Wasser außerhalb der Zellen blieb. Eine stärkere Dehnung der Herzvorhöfe kann die Freisetzung des Hormons ANP fördern. Dadurch können die Nieren mehr Natrium ausscheiden. Die Tabelle allein belegt diesen Mechanismus nicht.",
+        "rubric": [
+          "Ich berechne die drei Tagesbilanzen mit richtigem Vorzeichen.",
+          "Ich verfolge den Vorrat über alle drei Tage und prüfe die Aussage.",
+          "Ich erkläre eine mögliche Rückkopplung vom veränderten Vorrat zur Ausscheidung."
+        ]
+      },
+      {
+        "chapter": "sweat",
+        "prompt": "Bei einer Schweißdrüse verdoppelt sich die Menge des zuerst gebildeten Schweißes pro Minute. Seine Natriumkonzentration bleibt gleich. Der Ausführungsgang holt jetzt pro Minute mehr Natrium zurück, aber weniger als das Doppelte. Fast das gesamte Wasser fließt durch den Gang bis zur Haut. Nimm für die Rechnung an, dass unterwegs kein Wasser verloren geht. Was folgt daraus zwingend für die Natriumkonzentration im Schweiß an der Haut?",
+        "options": [
+          "Sie sinkt, weil die Drüse pro Minute mehr Natrium zurückholt.",
+          "Sie bleibt gleich, weil die Konzentration im zuerst gebildeten Schweiß gleich bleibt.",
+          "Sie muss sich genau verdoppeln, weil doppelt so viel Natrium in den Gang eintritt.",
+          "Sie steigt, weil der Gang einen kleineren Anteil des zugeführten Natriums zurückholt."
+        ],
+        "correct": 3,
+        "solution": "Die einströmende Natriummenge und das Wasservolumen verdoppeln sich. Damit die Konzentration am Ausgang gleich bliebe, müsste auch die zurückgeholte Natriummenge auf das Doppelte steigen. Weil sie weniger stark steigt, verlässt pro Liter mehr Natrium den Gang."
+      },
+      {
+        "chapter": "scale",
+        "prompt": "Die Tabelle gehört zu einem 90-minütigen Spaziergang im Modell. Nur Getränk, Urin und Schweiß verändern die Körpermasse. Wie hoch ist der mittlere Schweißverlust in Kilogramm pro Stunde?",
+        "table": [
+          [
+            "Größe",
+            "Masse in kg"
+          ],
+          [
+            "Körper vorher",
+            "68,00"
+          ],
+          [
+            "Körper nachher",
+            "67,40"
+          ],
+          [
+            "Getränk",
+            "0,45"
+          ],
+          [
+            "Urin",
+            "0,15"
+          ]
+        ],
+        "answer": 0.6,
+        "tolerance": 1e-06,
+        "unit": "kg/h",
+        "solution": "Die Körpermasse sinkt um 0,60 kg. Mit dem Getränk kommen 0,45 kg hinzu. Von den insgesamt abgegebenen 1,05 kg entfallen 0,15 kg auf Urin. Für den Schweiß bleiben 0,90 kg in 1,5 h, also 0,60 kg/h. In einer echten Messung könnte zum Beispiel auch Wasser über die Atemluft verloren gehen."
+      },
+      {
+        "chapter": "label",
+        "prompt": "Für eine Suppe weist die EU-Nährwerttabelle 0,40 g Salz je 100 mL aus. Die Analyse eines Mineralwassers nennt 160 mg Natrium je Liter. Wie viel Natrium enthalten jeweils 250 mL? Belegt die Salzangabe der Suppe, wie viel Kochsalz bei der Herstellung zugesetzt wurde?",
+        "solution": "250 mL Suppe enthalten laut Tabelle 2,5 × 0,40 g = 1,00 g Salz als Rechenwert. Für die EU-Angabe wird die Natriummasse mit 2,5 multipliziert. Rückwärts ergeben sich 1,00 g ÷ 2,5 = 0,40 g oder 400 mg Natrium. Das Wasser enthält 0,25 L × 160 mg/L = 40 mg Natrium. Die Suppe liefert in diesem Vergleich zehnmal so viel. In ihren Rechenwert geht auch das Natrium ein, das schon in den Zutaten vorkam. Die zugesetzte Kochsalzmenge bleibt offen.",
+        "rubric": [
+          "Ich rechne beide Angaben auf Natrium in je 250 mL um.",
+          "Ich erkläre, warum die Herkunft des Natriums aus der Salzangabe nicht hervorgeht."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Rekonstruiere aus den Daten, welche Mengen sich zwischen den Räumen verschieben. Gib bei offenen Aufgaben deinen Rechenweg und die nötigen Annahmen an. Alle Datensätze und Studien in diesem Test sind erfunden. Sie dienen weder der Diagnose noch der persönlichen Trinkberatung.",
+    "tasks": [
+      {
+        "chapter": "tonicity",
+        "prompt": "Eine Modellzelle enthält anfangs nur eingeschlossene Teilchen mit 280 mOsm/L. Das große Bad hat konstant 350 mOsm/L, verteilt auf Harnstoff und Teilchen, die draußen bleiben. Wasser passiert die Membran rasch, Harnstoff erst mit Verzögerung. Im Gleichgewicht beträgt das Zellvolumen das 1,12-Fache des Anfangswerts. Es gibt keinen Druckunterschied und keine aktive Volumenregulation. Berechne das relative Zellvolumen, wenn zunächst nur Wasser zum Ausgleich gekommen ist. Rekonstruiere aus dem Endwert beide Anteile im Bad. Wie kann die Zelle in diesem Bad erst schrumpfen und schließlich größer werden als zu Beginn?",
+        "solution": "Solange noch kein Harnstoff eingetreten ist, verteilen sich die eingeschlossenen Teilchen auf das 280 ÷ 350 = 0,80-Fache des Anfangsvolumens. Am Ende tragen sie innen 280 ÷ 1,12 = 250 mOsm/L bei. Da Harnstoff dann innen wie außen gleich konzentriert ist, müssen die im Bad zurückgehaltenen Teilchen ebenfalls 250 mOsm/L beitragen. Im Bad entfallen somit 350 − 250 = 100 mOsm/L auf Harnstoff. Anfangs entzieht das stärker konzentrierte Bad der Zelle Wasser. Sobald Harnstoff einströmt, folgt ihm Wasser. Auf Dauer wirkt das Bad hypoton, weil außen nur 250 mOsm/L dauerhaft wirksam sind, gegenüber ursprünglich 280 mOsm/L innen.",
+        "rubric": [
+          "Ich berechne den ersten Volumenfaktor unter der Annahme, dass zunächst nur Wasser die Seite wechselt.",
+          "Ich ermittle die Endkonzentration der in der Zelle eingeschlossenen Teilchen aus ihrer erhaltenen Menge.",
+          "Ich begründe, wie sich beide Beiträge im Bad aus dem Harnstoffausgleich ergeben.",
+          "Ich erkläre die Umkehr der Wasserverschiebung und beurteile die Tonizität."
+        ]
+      },
+      {
+        "chapter": "tracer",
+        "prompt": "Zwei ideale Markierstoffe verteilen sich im selben Modellkörper. A erreicht das gesamte Körperwasser, B nur den Raum außerhalb der Zellen. Nach den angegebenen Verlusten ist jeder Stoff gleichmäßig in seinem Raum verteilt. Die Konzentrationsanstiege sind bereits um die Ausgangswerte bereinigt. Wie viele Liter Wasser befinden sich in den Zellen?",
+        "table": [
+          [
+            "Markierstoff",
+            "Anfangs in mg",
+            "Verlust in mg",
+            "Anstieg in mg/L"
+          ],
+          [
+            "A",
+            "108",
+            "8",
+            "2,5"
+          ],
+          [
+            "B",
+            "45",
+            "3",
+            "3,0"
+          ]
+        ],
+        "answer": 26,
+        "tolerance": 0,
+        "unit": "L",
+        "solution": "Für A bleiben 108 − 8 = 100 mg, für B bleiben 45 − 3 = 42 mg. Das Gesamtvolumen beträgt 100 mg ÷ (2,5 mg/L) = 40 L. Außerhalb der Zellen liegen 42 mg ÷ (3,0 mg/L) = 14 L. Der zweite Raum ist im ersten enthalten. In den Zellen bleiben 40 − 14 = 26 L."
+      },
+      {
+        "chapter": "potential",
+        "prompt": "In zwei Modellzellen liegen innen je 125 mmol/L K⁺ vor. Außen sind es bei A 5 mmol/L und bei B 10 mmol/L. Die Spannung wird in beiden Fällen bei −78 mV gehalten, innen gegenüber außen. Berechne bei 37 °C die Gleichgewichtspotentiale für K⁺ mit dem Faktor 61,5 mV. In welche Richtung fließt K⁺ anfangs netto durch offene Kaliumkanäle? Erkläre das Ergebnis trotz gleicher Richtung beider Konzentrationsgefälle. Kannst du die tatsächliche Ruhespannung einer frei reagierenden Zelle allein aus diesen Konzentrationen ableiten?",
+        "solution": "Für A ergeben sich 61,5 mV × log₁₀(5 ÷ 125) ≈ −86,0 mV, für B 61,5 mV × log₁₀(10 ÷ 125) ≈ −67,5 mV. In A ist die Innenseite bei −78 mV weniger negativ als für das Gleichgewicht nötig. Der elektrische Zug nach innen reicht nicht aus und K⁺ fließt netto hinaus. In B ist das Konzentrationsgefälle nach außen schwächer. Bei −78 mV überwiegt nun der elektrische Zug nach innen und K⁺ fließt netto hinein. Die Ruhespannung hängt auch von weiteren Ionen und den Durchlässigkeiten der Membran für sie ab.",
+        "rubric": [
+          "Ich berechne beide Gleichgewichtspotentiale mit passendem Konzentrationsverhältnis und Vorzeichen.",
+          "Ich leite beide Flussrichtungen aus der Konkurrenz von elektrischem und chemischem Antrieb ab.",
+          "Ich begründe, welche Information für die tatsächliche Ruhespannung fehlt."
+        ]
+      },
+      {
+        "chapter": "balance",
+        "prompt": "Ein Modellstoff liegt im Plasma mit 2 mmol/L vor und ist frei filtrierbar. Die glomeruläre Filtrationsrate beträgt 100 mL/min. Pro Minute werden 0,170 mmol des Stoffes rückresorbiert und 0,018 mmol in die Kanälchen sezerniert. Die Niere bildet und verbraucht den Stoff nicht, alle Ströme sind konstant und es sammelt sich nichts an. Wie groß ist die renale Clearance des Stoffes?",
+        "answer": 24,
+        "tolerance": 1e-06,
+        "unit": "mL/min",
+        "solution": "Der Filter liefert 0,100 L/min × 2 mmol/L = 0,200 mmol/min. Mit dem Urin verlassen 0,200 − 0,170 + 0,018 = 0,048 mmol/min die Niere. Teile diese Rate durch die Plasmakonzentration. 0,048 mmol/min ÷ (2 mmol/L) ergeben 0,024 L/min oder 24 mL/min. Dieses Plasmavolumen enthält so viel Stoff, wie in einer Minute ausgeschieden wird."
+      },
+      {
+        "chapter": "loop",
+        "prompt": "In einem Modell transportiert der dicke aufsteigende Schenkel der Henle-Schleife weiter Salz ins Gewebe. Seine Wand lässt nun auch so viel Wasser austreten, dass auf jeder Höhe derselbe Anteil des Wassers wie der gelösten Teilchen verloren geht. Alle übrigen Transportwege bleiben unverändert. Welche Folge ist für das äußere Nierenmark am besten begründet?",
+        "options": [
+          "Die Flüssigkeit im Schenkel wird stärker verdünnt. Dadurch verstärkt sich das Gefälle im Mark.",
+          "Die Verdünnung im Schenkel entfällt. Der Beitrag dieses Abschnitts zum Aufbau des Gefälles im Mark wird schwächer.",
+          "Der unveränderte Salztransport garantiert dasselbe Gefälle, unabhängig von der Wassermenge, die dem Salz folgt.",
+          "Die Vasa recta erzeugen durch Gegenstromaustausch allein das ursprüngliche Gefälle erneut."
+        ],
+        "correct": 1,
+        "solution": "Bleiben zum Beispiel jeweils drei Viertel der Teilchen und des Wassers im Rohr, ändert sich ihr Verhältnis nicht. Die Trennung von Salz und Wasser, die sonst auf jeder Höhe einen kleinen Konzentrationsunterschied erzeugt, fällt hier aus. Damit fehlt der Gegenstrommultiplikation ein wichtiger Antrieb. Die Vasa recta begrenzen den Abtransport gelöster Stoffe aus dem Mark. Daraus folgt keine vollständige Wiederherstellung des Gefälles."
+      },
+      {
+        "chapter": "clearance",
+        "prompt": "Die Plasmaosmolalität bleibt bei 288 mOsm/kg. Die Tabelle zeigt zwei aufeinanderfolgende Zeiträume mit jeweils konstanten Werten. Setze 1 kg Wasser pro Liter Urin an. Berechne für beide Zeiträume die osmolare und die freie Wasserclearance. Ein Team mittelt die beiden Werte der freien Wasserclearance und erhält null. Prüfe das Ergebnis für den gesamten Zeitraum anhand des tatsächlichen Urinvolumens und des Vergleichsvolumens bei Plasmaosmolalität. Kannst du auch sagen, in welchem Zeitraum mehr Natrium pro Minute ausgeschieden wurde?",
+        "table": [
+          [
+            "Zeitraum",
+            "Dauer in min",
+            "Fluss in mL/min",
+            "Osmolalität des Urins in mOsm/kg"
+          ],
+          [
+            "A",
+            "30",
+            "0,8",
+            "720"
+          ],
+          [
+            "B",
+            "10",
+            "3,2",
+            "180"
+          ]
+        ],
+        "solution": "Die osmolare Clearance beträgt in A 0,8 × 720 ÷ 288 = 2 mL/min und in B 3,2 × 180 ÷ 288 = 2 mL/min. Für die freie Wasserclearance ergeben sich 0,8 − 2 = −1,2 und 3,2 − 2 = +1,2 mL/min. Tatsächlich fließen 30 × 0,8 + 10 × 3,2 = 56 mL Urin ab. Bei Plasmaosmolalität wären für dieselbe Teilchenmenge 40 × 2 = 80 mL nötig. Die Differenz von −24 mL ergibt über 40 Minuten im Mittel −0,6 mL/min. Das einfache Mittel gewichtet den kürzeren Zeitraum zu stark. Die Osmolalität umfasst auch andere Stoffe wie Harnstoff. Für Natrium bräuchten wir zusätzlich seine jeweilige Urinkonzentration, die wir mit dem Urinfluss multiplizieren würden.",
+        "rubric": [
+          "Ich berechne die osmolare Clearance in beiden Zeiträumen.",
+          "Ich berechne beide freien Wasserclearances mit den richtigen Vorzeichen.",
+          "Ich prüfe das Mittel anhand der beiden Gesamtvolumina und berücksichtige die Zeitanteile.",
+          "Ich erkläre, welche zusätzliche Messung einen Vergleich der Natriumausscheidung ermöglicht."
+        ]
+      },
+      {
+        "chapter": "renin",
+        "prompt": "Im Modell sinkt der Druck im zuführenden Nierengefäß. Die Natriumkonzentration im Plasma bleibt gleich. Verfolge das Signal vom Druckabfall über Renin bis zur Wirkung von Aldosteron auf den Natriumtransport. Vorher erreichten pro Stunde 80 mmol Natrium den letzten betrachteten Abschnitt des Nephrons. Er holte 95 % davon zurück. Das restliche Natrium gelangt im Modell direkt in den Urin. Jetzt werden nur noch 2 mmol pro Stunde ausgeschieden. Berechne zwei mögliche Erklärungen, einmal bei gleichem Zufluss an Natrium und einmal bei gleicher prozentualer Rückresorption. Welche Messung könnte beide unterscheiden?",
+        "solution": "Die geringere Dehnung im zuführenden Gefäß kann die Reninfreisetzung fördern, auch bei gleicher Natriumkonzentration im Plasma. Renin spaltet aus Angiotensinogen Angiotensin I ab. Das Enzym ACE bildet daraus Angiotensin II. Dieses fördert die Freisetzung von Aldosteron aus der Nebennierenrinde. Dadurch kann im späten Nephron mehr Natrium über ENaC-Kanäle aufgenommen werden. Zuvor gingen 80 × 0,05 = 4 mmol/h ab. Bei unveränderten 80 mmol/h Zufluss müssten jetzt 78 mmol/h oder 97,5 % zurückgewonnen werden. Bei unverändert 95 % Rückresorption genügen hingegen 2 ÷ 0,05 = 40 mmol/h Zufluss. Eine Messung von Natriumkonzentration und Volumenstrom am Eingang des Abschnitts würde über ihr Produkt 80 oder 40 mmol/h ergeben. Der Urinwert allein beweist keine verstärkte Aldosteronwirkung.",
+        "rubric": [
+          "Ich verknüpfe die geringere Gefäßdehnung mit Renin und erkläre die Bildung von Angiotensin II.",
+          "Ich verfolge die Wirkung über Aldosteron bis zum Natriumtransport im späten Nephron.",
+          "Ich berechne die erforderliche Rückresorption bei gleichem Zufluss und den erforderlichen Zufluss bei gleichem Rückresorptionsanteil.",
+          "Ich nenne eine Messung und sage für beide Erklärungen unterschiedliche Ergebnisse voraus."
+        ]
+      },
+      {
+        "chapter": "turnover",
+        "prompt": "Eine fiktive Beobachtungsstudie vergleicht zwei Gruppen in verschiedenen Klimazonen. Die Tabelle beschreibt je eine Modellperson mit gleichbleibendem Körperwasser. Der tägliche Wasserumsatz wurde aus einer Isotopenmarkierung geschätzt. Als Zuflüsse zählen hier nur Getränke, Wasser im Essen und Wasser aus dem Stoffwechsel. Berechne den Umsatz als Anteil des Körperwassers pro Tag und den Wasserbeitrag der Getränke. Gilt die Rangfolge des absoluten Umsatzes auch für diese beiden Größen? Beurteile die Behauptung, allein das wärmere Klima erkläre den Unterschied im Umsatz. Wie ließe sich ein weiterer Einfluss im Vergleich berücksichtigen?",
+        "table": [
+          [
+            "Größe",
+            "A, kühler",
+            "B, wärmer"
+          ],
+          [
+            "Körperwasser in L",
+            "30",
+            "48"
+          ],
+          [
+            "Umsatz in L/Tag",
+            "3,0",
+            "3,6"
+          ],
+          [
+            "Wasser im Essen in L/Tag",
+            "0,7",
+            "1,4"
+          ],
+          [
+            "Stoffwechselwasser in L/Tag",
+            "0,3",
+            "0,4"
+          ]
+        ],
+        "solution": "Bei A entsprechen 3,0 ÷ 30 = 10 % des Körperwassers dem täglichen Umsatz, bei B sind es 3,6 ÷ 48 = 7,5 %. Bei konstantem Vorrat decken die Zuflüsse den gesamten Abgang. Aus Getränken stammen bei A 3,0 − 0,7 − 0,3 = 2,0 L/Tag und bei B 3,6 − 1,4 − 0,4 = 1,8 L/Tag. B hat den größeren absoluten Umsatz, aber einen größeren Wasservorrat als Bezugsgröße und mehr Wasser aus anderen Quellen. Daher liegt A bei beiden berechneten Größen vorn. Die Markierung unterscheidet die Quellen nicht. Auch Körpergröße und Aktivität können den Umsatz beeinflussen. Ein Vergleich bei ähnlicher Körpergröße und Aktivität in beiden Klimazonen könnte diese Einflüsse eingrenzen.",
+        "rubric": [
+          "Ich berechne für beide Personen den täglichen Umsatz bezogen auf den Wasservorrat.",
+          "Ich leite beide Getränkebeiträge aus der Bilanz bei konstantem Vorrat ab.",
+          "Ich erkläre die beiden Umkehrungen der Rangfolge.",
+          "Ich nenne eine mögliche weitere Einflussgröße und beschreibe, wie ein Vergleich sie berücksichtigen könnte."
+        ]
+      },
+      {
+        "chapter": "trial",
+        "prompt": "Eine fiktive Studie teilt Beschäftigte per Zufall zwei Gruppen zu. Gruppe A erhält Zugang zu einem zusätzlichen Wasserspender am Arbeitsplatz, B behält die bisherigen Möglichkeiten. Am Schichtende wird nach Durst gefragt. Berechne unter den Antwortenden die Anteile mit Durst, die absolute Differenz B minus A und die relative Verringerung gegenüber B. Wie groß könnte der Anteil in der gesamten Gruppe A mindestens und höchstens sein? Prüfe die Schlagzeile „Wasserspender halbieren das Risiko für Nierensteine“.",
+        "table": [
+          [
+            "Gruppe",
+            "Zugeteilt",
+            "Antworten",
+            "Davon mit Durst"
+          ],
+          [
+            "A",
+            "80",
+            "60",
+            "6"
+          ],
+          [
+            "B",
+            "80",
+            "80",
+            "16"
+          ]
+        ],
+        "solution": "Unter den Antwortenden melden in A 6 von 60 = 10 % Durst, in B 16 von 80 = 20 %. Die absolute Differenz beträgt 20 % − 10 % = 10 Prozentpunkte. Relativ zu B sind das 10 ÷ 20 = 50 % weniger. Waren alle 20 Personen ohne Antwort durstfrei, liegt A bei 6 von 80 = 7,5 %. Hatten alle Durst, liegt A bei 26 von 80 = 32,5 %. Damit könnte sich sogar die Richtung des Unterschieds umkehren. Die zufällige Zuteilung schließt eine Verzerrung durch fehlende Antworten nicht aus. Erfasst wurde Durst am Schichtende. Über neu aufgetretene Nierensteine gibt es keine Daten.",
+        "rubric": [
+          "Ich verwende die Antwortenden als Nenner und berechne beide Anteile.",
+          "Ich unterscheide die absolute Differenz in Prozentpunkten von der relativen Verringerung gegenüber B.",
+          "Ich berechne beide Grenzen für A und erkläre die mögliche Folge fehlender Antworten.",
+          "Ich prüfe die Schlagzeile anhand des tatsächlich erfassten Ereignisses."
+        ]
+      },
+      {
+        "chapter": "walk",
+        "prompt": "Im Modell eines heißen Spaziergangs liegen anfangs 24 L Wasser in den Zellen und 12 L außerhalb. In beiden Räumen beträgt die Konzentration der wirksamen Teilchen 288 mOsm/L. Aus dem Außenraum gehen 0,60 L Schweiß mit 120 mOsm/L verloren. Danach werden 0,60 L reines Wasser vollständig aus dem Darm aufgenommen. Nur Wasser kann zwischen den Räumen wechseln. Nach jedem Schritt stellt sich ohne Druckunterschied ein osmotisches Gleichgewicht ein. Weitere Zu- und Abgänge fehlen. Bestimme die gemeinsame Konzentration nach jedem Schritt und beide Endvolumina. Prüfe die Behauptung, am Ende sei alles wieder wie vorher. Welche zusätzliche Größe bräuchtest du, um auch den Natriumverlust zu bestimmen?",
+        "solution": "Anfangs liegen 36 × 288 = 10 368 mOsm vor, davon 24 × 288 = 6 912 mOsm in den Zellen. Mit dem Schweiß gehen außen 0,60 × 120 = 72 mOsm ab. Es bleiben 10 296 mOsm in 35,40 L, also rund 290,85 mOsm/L. Nach der Aufnahme des Wassers sind es 10 296 mOsm in 36 L oder 286 mOsm/L. In den Zellen bleiben alle 6 912 mOsm. Damit liegen am Ende 6 912 ÷ 286 ≈ 24,17 L innen und 36 − 24,17 ≈ 11,83 L außen. Der Gesamtwasservorrat ist wieder gleich groß, doch außen fehlen Teilchen und rund 0,17 L Wasser befinden sich zusätzlich in den Zellen. Zu den 72 mOsm tragen auch andere Teilchen bei. Für den Natriumverlust in mmol müsste man die mittlere Natriumkonzentration des gesamten Schweißes in mmol/L mit 0,60 L multiplizieren.",
+        "rubric": [
+          "Ich bilanziere Wasser und wirksame Teilchen und berechne die Konzentration nach dem Schwitzen.",
+          "Ich berechne die Konzentration nach der Wasseraufnahme und vergleiche sie mit dem Anfangswert.",
+          "Ich leite aus der erhaltenen Teilchenmenge in den Zellen beide Endvolumina ab und beurteile die Umverteilung.",
+          "Ich erkläre, welche zusätzliche Angabe für die Natriumbilanz nötig ist und wie ich sie verwenden würde."
+        ]
+      }
+    ]
+  }
+]

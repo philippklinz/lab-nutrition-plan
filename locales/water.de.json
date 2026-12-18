@@ -1,0 +1,170 @@
+{
+  "title": "Wasser und Elektrolyte – Labor 10 – Ernährung",
+  "label": "Labor 10 / Wasser und Elektrolyte",
+  "back": "Zur Übersicht",
+  "headline": "Wohin geht das",
+  "accent": "Wasser?",
+  "intro": "Nach einem Spaziergang in der Hitze trinkst du ein Glas Wasser. Wie kommt es in deine Zellen? Warum lässt der Durst schon beim Trinken nach? Und was passiert mit dem Salz, das du beim Schwitzen verloren hast?",
+  "descriptionArt": "Ein Glas Wasser und ein vergrößerter Ausschnitt mit Wassermolekülen um ein Natriumion und ein Chloridion.",
+  "path": "40 Kapitel · 3 Abschlusstests",
+  "jump": "Zum Aufbau der Niere",
+  "interpret": "Versuch auflösen",
+  "parts": [
+    "Wasser und gelöste Teilchen",
+    "Flüssigkeitsräume und Transport",
+    "Die Arbeit der Niere",
+    "Durst, Salz und Schweiß",
+    "Bilanzen und Studien"
+  ],
+  "testTitle": "Wie gut verstehst du den Wasser- und Salzhaushalt?",
+  "connections": {
+    "water": [
+      [
+        "Labor 08 · Natrium und Kalium",
+        "08_mineralstoffe.html#electrolytes"
+      ]
+    ],
+    "polarity": [
+      [
+        "Labor 04 · Atome und Bindungen",
+        "04_kohlenhydrate.html#atoms"
+      ]
+    ],
+    "ions": [
+      [
+        "Labor 08 · Salze und Ladungen",
+        "08_mineralstoffe.html#salts"
+      ]
+    ],
+    "amount": [
+      [
+        "Labor 08 · Stoffmenge und Masse",
+        "08_mineralstoffe.html#mole"
+      ]
+    ],
+    "concentration": [
+      [
+        "Labor 08 · Teilchen pro Liter",
+        "08_mineralstoffe.html#concentration"
+      ]
+    ],
+    "diffusion": [
+      [
+        "Labor 01 · Diffusion im Darm",
+        "01_verdauung.html#diffusion"
+      ]
+    ],
+    "osmosis": [
+      [
+        "Labor 01 · Wasseraufnahme im Darm",
+        "01_verdauung.html#water"
+      ]
+    ],
+    "tracer": [
+      [
+        "Labor 02 · Stoffe mit Markierungen verfolgen",
+        "02_stoffwechsel.html#tracer"
+      ]
+    ],
+    "capillary": [
+      [
+        "Labor 01 · Die Lymphe",
+        "01_verdauung.html#lymph"
+      ]
+    ],
+    "membrane": [
+      [
+        "Labor 02 · Wie ATP Arbeit ermöglicht",
+        "02_stoffwechsel.html#atp"
+      ]
+    ],
+    "potential": [
+      [
+        "Labor 04 · Elektrochemische Gradienten",
+        "04_kohlenhydrate.html#gradient"
+      ]
+    ],
+    "intestine": [
+      [
+        "Labor 01 · Natriumtransport",
+        "01_verdauung.html#sodium"
+      ],
+      [
+        "Labor 04 · Aufnahme von Zucker",
+        "04_kohlenhydrate.html#absorption"
+      ]
+    ],
+    "balance": [
+      [
+        "Labor 08 · Aufnahme und Ausscheidung",
+        "08_mineralstoffe.html#balance"
+      ]
+    ],
+    "collecting": [
+      [
+        "Labor 02 · Signale und Rezeptoren",
+        "02_stoffwechsel.html#signals"
+      ]
+    ],
+    "aldosterone": [
+      [
+        "Labor 08 · Die Natrium-Kalium-Pumpe",
+        "08_mineralstoffe.html#electrolytes"
+      ]
+    ],
+    "cooling": [
+      [
+        "Labor 03 · Wärmeabgabe durch Verdunstung",
+        "03_energiehaushalt.html#evaporation"
+      ],
+      [
+        "Labor 03 · Energie und Leistung",
+        "03_energiehaushalt.html#power"
+      ]
+    ],
+    "day": [
+      [
+        "Labor 03 · Systemgrenzen",
+        "03_energiehaushalt.html#boundary"
+      ]
+    ],
+    "turnover": [
+      [
+        "Labor 07 · Stoffumsatz",
+        "07_vitamine.html#turnover"
+      ]
+    ],
+    "samples": [
+      [
+        "Labor 09 · Aussagekraft einer Konzentration",
+        "09_ballaststoffe.html#sample"
+      ]
+    ],
+    "scale": [
+      [
+        "Labor 03 · Messunsicherheit",
+        "03_energiehaushalt.html#uncertainty"
+      ]
+    ],
+    "label": [
+      [
+        "Labor 08 · Natrium und Salz",
+        "08_mineralstoffe.html#label"
+      ]
+    ],
+    "reference": [
+      [
+        "Labor 07 · Referenzwerte",
+        "07_vitamine.html#reference"
+      ]
+    ],
+    "trial": [
+      [
+        "Labor 07 · Studienergebnisse verstehen",
+        "07_vitamine.html#evidence"
+      ]
+    ]
+  },
+  "waterLabel": "Wasser",
+  "saltLabel": "Gelöste Ionen"
+}

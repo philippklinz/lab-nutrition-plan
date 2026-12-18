@@ -1,0 +1,394 @@
+[
+  {
+    "id": "tonicity",
+    "short": "Tonicity",
+    "title": "How can a cell swell if there are just as many dissolved particles per litre outside as inside?",
+    "lead": "Imagine a cell in a large bath of fluid. Initially the fluid inside the cell and the fluid in the bath have the same osmolarity. We call such solutions iso-osmotic.",
+    "body": "Water passes quickly through the cell membrane. This time one of the dissolved substances can cross too. It is urea, a small, uncharged molecule the body makes as it breaks down the building blocks of proteins. In our model urea crosses more slowly than water.",
+    "steps": [
+      [
+        "At the very start",
+        "Inside the cell, all the particles making up the initial 300 mOsm/L are trapped. In the bath, particles that stay outside account for 240 mOsm/L and urea for another 60 mOsm/L. That also gives 300 mOsm/L. With equal pressure on both sides, there is no osmotic gradient to drive water flow at this instant."
+      ],
+      [
+        "As urea enters",
+        "There is no urea inside at first, so net diffusion carries it into the cell. At a given volume each extra molecule raises the concentration of dissolved particles inside. Water follows, diluting the trapped particles as well. The bath is so large that its concentrations barely change."
+      ],
+      [
+        "Which particles have a lasting effect",
+        "Eventually urea contributes 60 mOsm/L on each side. These contributions cancel when we compare the two sides. Only the trapped particles now determine the final volume. Which particles are osmotically effective therefore depends on the membrane and the time allowed. Tonicity describes the effect of a solution on cell volume once equilibrium is reached. A cell swells in a hypotonic solution, shrinks in a hypertonic one and retains its original volume in an isotonic one."
+      ]
+    ],
+    "example": [
+      "A quarter more volume",
+      "The model cell can expand without building up pressure and has no way to regulate its own volume. At equilibrium its trapped particles must contribute 300 − 60 = 240 mOsm/L. Their number stays the same, so volume increases by the same factor by which concentration falls. The volume factor is 300 ÷ 240 = 1.25. As a check, 240 × 1.25 gives 300 again. The iso-osmotic bath is hypotonic."
+    ],
+    "check": [
+      "What happens to the final volume if the same membrane also blocks urea?",
+      "The cell keeps its original volume. All the dissolved particles now stay on their own side. For this cell the bath at 300 mOsm/L is isotonic."
+    ],
+    "related": [
+      [
+        "Mathematics · Inverse proportion",
+        "When concentration falls to four fifths of its original value at a fixed amount, volume must rise to five quarters of its original value. The two factors multiply to give one."
+      ]
+    ],
+    "sources": [
+      [
+        "Silverthorn · Osmolarity, tonicity and membrane permeability (PDF)",
+        "https://www.ableweb.org/biologylabs/wp-content/uploads/volumes/vol-32/Silverthorn.pdf#page=5"
+      ],
+      [
+        "Cell study · How urea affects cell volume at constant osmolarity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4118695/"
+      ],
+      [
+        "National Library of Medicine · Where urea comes from",
+        "https://www.ncbi.nlm.nih.gov/mesh/D014508"
+      ]
+    ]
+  },
+  {
+    "id": "compartments",
+    "short": "Body water",
+    "title": "Is the water in blood inside or outside cells?",
+    "lead": "Both are possible. A water molecule travelling past a muscle cell in the bloodstream could itself be inside a cell.",
+    "body": "Follow a water molecule from the glass after the walk. We pick up its journey just as it enters the blood from the gut. To describe where it goes, we divide body water into regions called compartments. Boundaries such as cell membranes separate them.",
+    "steps": [
+      [
+        "The boundary of a cell",
+        "All the water inside the cells of the body is called intracellular water. This includes the water inside a muscle cell and the water in a red blood cell, a cell that carries oxygen. For our calculations we group the separate interiors of all the cells into one compartment."
+      ],
+      [
+        "The boundary of a blood vessel",
+        "The fluid flowing between blood cells is called plasma. All the water outside the body's cells is called extracellular water. That includes the water in plasma. Whole blood comprises both plasma and blood cells. Water can leave the plasma through the wall of a tiny blood vessel called a capillary and enter the fluid between the cells of a tissue."
+      ],
+      [
+        "As far as the muscle",
+        "This tissue fluid is also called interstitial fluid. It surrounds the muscle cell. The water molecule has stayed in the extracellular compartment as it left the capillary. Only when it crosses the muscle cell membrane does it enter the intracellular compartment."
+      ]
+    ],
+    "example": [
+      "Where the three litres are already counted",
+      "In a simplified example, cells contain 28 L of a total of 42 L of body water. This leaves 42 − 28 = 14 L outside. We assign 3 L to plasma and the remaining 11 L to interstitial fluid, grouping smaller fluid spaces with it. That gives 28 + 3 + 11 = 42 L. The actual proportion of the body made up of water varies with factors such as age and the mix of tissues."
+    ],
+    "check": [
+      "The molecule moves from inside a red blood cell into plasma. Which boundary has it crossed? Has it left the blood?",
+      "It has crossed a cell membrane and is now part of the extracellular water. Both locations are still inside the blood vessel."
+    ],
+    "related": [
+      [
+        "Set theory · Subsets",
+        "Plasma water is a subset of extracellular water. Adding it to the 14 L would count the same molecules twice."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Body water, tissues and fluid compartments",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments"
+      ],
+      [
+        "StatPearls · The composition of whole blood and plasma",
+        "https://www.ncbi.nlm.nih.gov/books/NBK531504/"
+      ],
+      [
+        "StatPearls · The simplified model with 42 L of body water",
+        "https://www.ncbi.nlm.nih.gov/books/NBK541059/"
+      ]
+    ]
+  },
+  {
+    "id": "tracer",
+    "short": "Dilution",
+    "title": "How can we measure the water in all the cells put together?",
+    "lead": "You can work out the volume of water in a closed container without emptying it. You need to know how much of an easily detectable substance is dissolved in it and how much there is in each litre.",
+    "body": "A substance used in this way is called a tracer. How far it has been diluted tells us how much water it has reached. Two different tracers can help us work out how much water is inside cells.",
+    "steps": [
+      [
+        "From a measurement back to a volume",
+        "Mass per litre is a mass concentration. For a uniformly mixed tracer, mass = mass concentration × volume. Divide the mass still present by the concentration. Milligrams divided by milligrams per litre gives litres. If some tracer was present to begin with, subtract that background concentration from the final reading."
+      ],
+      [
+        "Two different spaces",
+        "The first ideal tracer spreads like water both inside and outside cells. The second can pass from plasma through capillary walls into the tissues but stays outside cells. It therefore reaches a smaller volume of water. Subtract this volume from the total and what remains is the water in all the cells combined."
+      ],
+      [
+        "Why real measurements need a correction",
+        "A form of an element with a different atomic mass is called an isotope. Deuterium is a heavier isotope of hydrogen. It is stable, meaning it does not undergo radioactive decay. We can detect deuterium in water, but it can also exchange places with hydrogen in proteins. That leaves less of the label in the water than we assumed. Without a correction the volume of water looks too large."
+      ]
+    ],
+    "example": [
+      "Two identical readings",
+      "In a fictional data set, 84 mg of the first tracer and 28 mg of the second remain. Both show a concentration increase of 2 mg/L. The first reaches 84 mg ÷ (2 mg/L) = 42 L and the second 28 mg ÷ (2 mg/L) = 14 L. That leaves 42 − 14 = 28 L inside cells."
+    ],
+    "check": [
+      "After a loss of 6 mg, 84 mg of the first tracer remains. What error would you make by using the original mass and the rise of 2 mg/L?",
+      "Using 84 + 6 = 90 mg gives 45 L instead of 42 L. If the measured extracellular volume stays at 14 L, you also overestimate the water inside cells by 3 L."
+    ],
+    "related": [
+      [
+        "Measurement science · Systematic error",
+        "Overlooking a loss every time shifts the results in the same direction. Even the mean of many readings retains the error."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Indicator dilution and calculating intracellular water",
+        "https://www.ncbi.nlm.nih.gov/books/NBK541059/"
+      ],
+      [
+        "IAEA · Deuterium and isotope exchange with other substances in the body (PDF)",
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1450_web.pdf#page=83"
+      ],
+      [
+        "Review · Limits of extracellular volume measurements",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5760509/"
+      ]
+    ]
+  },
+  {
+    "id": "distribution",
+    "short": "Water distribution",
+    "title": "How much of a gain in water stays outside cells?",
+    "lead": "Water absorbed from the glass through the gut first enters the extracellular compartment. There it dilutes the dissolved substances. The resulting osmotic gradient drives water into cells.",
+    "body": "We will isolate this redistribution. To make the changes easy to see in the calculations, we scale up the gain to 2 L of pure water. After this single addition the system is closed. We leave absorption in the gut, sweating and losses through the kidneys out of the calculation.",
+    "steps": [
+      [
+        "What stays on each side",
+        "At first, the 28 L inside and the 14 L outside each contain 300 mOsm/L of effective particles. We assume that only water changes sides. This leaves 28 L × 300 mOsm/L = 8 400 mOsm inside and 14 L × 300 mOsm/L = 4 200 mOsm outside."
+      ],
+      [
+        "How far water moves",
+        "If all the extra water were still outside, the concentration there would be 4 200 mOsm ÷ 16 L = 262.5 mOsm/L. Inside it would still be 300 mOsm/L. As water enters by osmosis, volume rises inside the cells and concentration falls. The reverse happens outside. With no pressure difference, net flow stops once the concentrations match."
+      ],
+      [
+        "One final concentration",
+        "Together the two compartments now contain 8 400 + 4 200 = 12 600 mOsm in 44 L. Since each litre ends up with the same number of effective particles, the concentration in both compartments is 12 600 mOsm ÷ 44 L ≈ 286.36 mOsm/L."
+      ]
+    ],
+    "example": [
+      "Working back to the two volumes",
+      "Inside, 8 400 mOsm divided by about 286.36 mOsm/L gives roughly 29.33 L. That leaves 44 − 29.33 = 14.67 L outside. Of the extra 2 L, about 1.33 L goes into cells and 0.67 L stays outside. The cells receive two thirds of the gain here because they contain two thirds of all the effective particles."
+    ],
+    "check": [
+      "What changes if the extra 2 L is a salt solution at 300 mOsm/L and all the added ions stay outside?",
+      "The extra particles stay outside and amount to 2 L × 300 mOsm/L = 600 mOsm. That gives 4 800 mOsm ÷ 16 L = 300 mOsm/L again. No osmotic gradient develops. The entire increase in volume stays outside the cells."
+    ],
+    "related": [
+      [
+        "Mathematics · Weighted mean",
+        "The final concentration lies closer to 300 than to 262.5 mOsm/L because the 28 L carries more weight than the 16 L."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Water distribution when extracellular osmolarity changes",
+        "https://www.ncbi.nlm.nih.gov/books/NBK541059/"
+      ],
+      [
+        "Review · Body water, dissolved particles and cell volume",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5760509/"
+      ]
+    ]
+  },
+  {
+    "id": "capillary",
+    "short": "Capillaries and lymph",
+    "title": "How does fluid return to the blood from the tissues?",
+    "lead": "Water crosses two boundaries on the way from the blood into a muscle cell. The first, the capillary wall, is more permeable to many dissolved substances than the cell membrane is.",
+    "body": "Water and small ions such as Na⁺ and Cl⁻ pass quite readily through the walls of many capillaries. Large plasma proteins such as albumin mostly stay in the vessel. Here it is mainly the proteins that exert an osmotic effect opposing fluid loss.",
+    "steps": [
+      [
+        "Pressure on both sides",
+        "Fluid presses against the vessel wall. The force per unit area acting at right angles to the wall is called hydrostatic pressure. When pressure inside a capillary exceeds that in the tissue, the difference favours outward flow. The passage of fluid and small dissolved particles through the vessel wall into the tissue is called filtration."
+      ],
+      [
+        "Where the protein difference matters",
+        "The cells lining a blood vessel have a fine coat of sugar-bearing molecules called the glycocalyx. It holds back many proteins. During filtration the fluid immediately beneath the coat is especially low in protein. The osmotic pressure due to large dissolved molecules is called colloid osmotic pressure. It is higher in plasma than in this thin layer of fluid. The difference slows filtration."
+      ],
+      [
+        "A separate return route",
+        "Blood pressure falls along a capillary. Under steady conditions in many tissues, the revised Starling principle predicts a small net outward flow even at the far end. A sudden fall in pressure inside the vessel can briefly reverse the flow. Tiny lymphatic vessels provide the lasting return route. They collect excess fluid and any proteins that have escaped. This fluid, now called lymph, returns to the bloodstream through larger vessels."
+      ]
+    ],
+    "example": [
+      "A day with unequal flows",
+      "In a fictional example, net filtration adds 3.0 L per day to the tissues. Lymphatic vessels drain 2.8 L per day. With no other flows, tissue fluid increases by 3.0 − 2.8 = 0.2 L that day. This shift leaves total body water unchanged."
+    ],
+    "check": [
+      "The next day 3.0 L enters and 3.0 L drains away. Has the extra fluid now gone?",
+      "No. The volume stays at the higher level. For it to fall, outflow would have to exceed inflow for a time."
+    ],
+    "related": [
+      [
+        "Fluid mechanics · Pressure and resistance to flow",
+        "At the same driving pressure a less permeable wall lets less fluid through per unit time. Pressure alone cannot tell you the number of litres per day."
+      ]
+    ],
+    "sources": [
+      [
+        "Levick and Michel · The revised Starling principle and exceptions in the intestine and kidney",
+        "https://academic.oup.com/cardiovascres/article/87/2/198/442215"
+      ],
+      [
+        "Review · Protein concentration just beneath the glycocalyx",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7783323/"
+      ],
+      [
+        "Review · How the lymphatic system returns fluid",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5551392/"
+      ]
+    ]
+  },
+  {
+    "id": "membrane",
+    "short": "Ions and voltage",
+    "title": "Why does so much potassium stay in a cell when it can get out?",
+    "lead": "There can be just as many dissolved particles per litre inside and outside a cell even when the main ions differ. In a muscle cell the most abundant positive ion is potassium (K⁺). In tissue fluid it is sodium (Na⁺).",
+    "body": "Ions can cross the cell membrane only by specific routes. An ion channel is a protein with a pore that lets particular ions through. In many resting cells the membrane is especially permeable to K⁺ because some potassium channels are open.",
+    "steps": [
+      [
+        "A tiny imbalance is enough",
+        "Imagine there is initially no voltage across the membrane. The higher concentration inside drives net diffusion of K⁺ out of the cell. Negative charges on large proteins and other molecules stay behind. A tiny excess of negative charge builds up just inside the membrane and a matching positive excess just outside. Away from these thin layers, positive and negative charges almost exactly balance. Chloride (Cl⁻) is a major source of negative charge outside."
+      ],
+      [
+        "Two influences on one ion",
+        "Separating charges creates a voltage. The voltage inside relative to outside is called the membrane potential. The cell interior is now negative and attracts K⁺. This electrical effect opposes outward movement down the concentration gradient. Together the two influences make up the electrochemical gradient. For Na⁺ both favour entry here as soon as a suitable route opens."
+      ],
+      [
+        "How the cell maintains the differences",
+        "A sodium–potassium pump in the membrane expels Na⁺ that has entered and brings K⁺ back in. Splitting a molecule called adenosine triphosphate, or ATP, supplies the energy. This ability to split ATP gives the pump its name, Na⁺/K⁺-ATPase. For every ATP molecule it splits, the pump moves three Na⁺ out and two K⁺ in."
+      ]
+    ],
+    "example": [
+      "Four pump cycles",
+      "Four cycles use four ATP molecules. The pump moves 4 × 3 = 12 Na⁺ out and 4 × 2 = 8 K⁺ in. The net transfer outwards is twelve minus eight, or four positive elementary charges. One elementary charge is the charge carried by a single K⁺ ion."
+    ],
+    "check": [
+      "Why does the voltage persist at first if the pump briefly stops?",
+      "The charge transfer by the pump stops immediately. The concentration differences persist for a while. K⁺ can still move through open channels and maintain much of the voltage."
+    ],
+    "related": [
+      [
+        "Electrical engineering · Capacitors",
+        "Two conducting regions separated by a thin insulating layer can store opposite charges. This helps explain how moving very few ions can generate a measurable voltage."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts and colleagues · Ion channels, charge separation and resting potential",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26910/"
+      ],
+      [
+        "Alberts and colleagues · Energy use and the sodium–potassium pump cycle",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26896/"
+      ]
+    ]
+  },
+  {
+    "id": "potential",
+    "short": "Nernst equation",
+    "title": "At what voltage does net flow through open potassium channels stop?",
+    "lead": "The concentration gradient favours movement outwards and the negative interior favours movement inwards. The voltage at which these influences on K⁺ exactly balance is the potassium equilibrium potential.",
+    "body": "Call this voltage E and measure it inside relative to outside. One millivolt (mV) is a thousandth of a volt. Consider a K⁺ ion moving from outside to inside. As with osmosis, we track the change in Gibbs energy per mole. Here we have both chemical and electrical contributions.",
+    "steps": [
+      [
+        "Why a ratio matters",
+        "At a fixed temperature in an ideal solution, each step up to a tenfold higher concentration costs the same amount of energy. Going from 1 to 100 mmol/L takes two such steps. The base-ten logarithm log₁₀ tells you the power to which you must raise 10 to obtain a given ratio. So log₁₀(100) = 2 and log₁₀(0.1) = −1. Fractions of a step are possible too."
+      ],
+      [
+        "Calculating the chemical contribution",
+        "Call the K⁺ concentrations inside and outside cᵢ and cₒ respectively. The natural logarithm ln counts steps by a factor of 2.718… and is about 2.303 × log₁₀. The gas constant R relates absolute temperature T in kelvin to an energy per mole. Each such step increases the chemical potential by R × T. For the inward move the change is R × T × ln(cᵢ/cₒ)."
+      ],
+      [
+        "Adding the electrical contribution",
+        "Voltage is energy change per unit charge. One mole of K⁺ carries a charge F, the Faraday constant. The electrical contribution is therefore F × E. At equilibrium R × T × ln(cᵢ/cₒ) + F × E = 0. Move the chemical term to the other side and divide by F. A minus sign in front of a logarithm reverses the fraction inside it. This gives the Nernst equation for K⁺, E = (R × T ÷ F) × ln(cₒ/cᵢ)."
+      ],
+      [
+        "From the equation to the direction of flow",
+        "At 37 °C, about 310 kelvin, R × T ÷ F is roughly 26.7 mV. With the factor of 2.303 this gives E ≈ 61.5 mV × log₁₀(cₒ/cᵢ). The actual voltage of a resting cell is its resting potential. It also depends on how easily other ions cross the membrane and the currents they carry."
+      ]
+    ],
+    "example": [
+      "4 mmol/L outside and 140 mmol/L inside",
+      "Here cₒ/cᵢ = 4 ÷ 140 ≈ 0.0286. The base-ten logarithm is about −1.544. So E ≈ 61.5 mV × (−1.544) ≈ −95 mV. At −70 mV the inward electrical pull would be too weak to balance the concentration gradient. Net flow of K⁺ through open channels would be outwards. At −100 mV the electrical pull would dominate and net flow would reverse."
+    ],
+    "check": [
+      "In the model the K⁺ concentration outside rises tenfold and the concentration inside stays the same. How does E shift?",
+      "The logarithm increases by one. E becomes 61.5 mV more positive, reaching about −33.5 mV. The weaker concentration gradient needs less electrical opposition."
+    ],
+    "related": [
+      [
+        "Physics · Electrical work",
+        "The joule measures energy and the coulomb measures charge. With R ≈ 8.314 joules per mole per kelvin and F ≈ 96 485 coulombs per mole, R × T ÷ F at 310 kelvin is about 0.0267 joules per coulomb, or 0.0267 volts."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts and colleagues · Deriving the Nernst equation and explaining resting potential",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26910/"
+      ],
+      [
+        "Purves and colleagues · Concentration ratio, temperature and charge",
+        "https://www.ncbi.nlm.nih.gov/books/NBK11102/"
+      ],
+      [
+        "MIT · Chemical and electrical contributions to the electrochemical potential (PDF)",
+        "https://ocw.mit.edu/courses/10-626-electrochemical-energy-systems-spring-2014/548952ce8b570fbbde640f2e561c4f96_MIT10_626S14_S11lec08.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "intestine",
+    "short": "Gut absorption",
+    "title": "How does water from the glass cross the gut wall?",
+    "lead": "After the walk in the heat, the water you swallow travels down the oesophagus into the stomach. From there it passes into the small intestine, where most water absorption takes place.",
+    "body": "The hollow space inside the gut is called the lumen. Here the drink mixes with digestive juices that contain water and salts of their own. A layer of closely packed cells called the epithelium separates the lumen from the tissue beneath.",
+    "steps": [
+      [
+        "Two sides of an intestinal cell",
+        "The surface facing the lumen is called the apical surface. The sides and base facing the tissue form the basolateral surface. Here the Na⁺/K⁺-ATPase pumps sodium out, keeping the Na⁺ concentration low inside the cell. The negative voltage inside also favours entry of Na⁺ from the lumen."
+      ],
+      [
+        "How sodium helps a sugar enter",
+        "A transport protein on the apical surface called SGLT1 can take up sodium and the simple sugar glucose together. Human SGLT1 binds two Na⁺ and one glucose molecule in the lumen, changes shape and releases all three inside. The electrochemical gradient for Na⁺ can drive glucose into the cell even against its concentration gradient. The pump uses ATP to maintain the sodium gradient. SGLT1 uses that energy indirectly. This is called secondary active transport. On the tissue side, glucose can leave down its concentration gradient through the transport protein GLUT2."
+      ],
+      [
+        "Two routes for water",
+        "Moving dissolved substances from the lumen into the tissue creates small local differences in concentration. Water can follow by osmosis. The route through cells is called transcellular and the route between neighbouring cells is called paracellular. The gut can take up salts independently of glucose. This is one reason why the gut can absorb plain water too."
+      ],
+      [
+        "How the water enters the blood",
+        "The capillaries in the gut lining are a special case. As long as the epithelium supplies fluid low in protein, it keeps diluting proteins in the tissue. Under these conditions the capillaries can sustain a flow of fluid into the blood."
+      ]
+    ],
+    "example": [
+      "Six glucose molecules and ten sodium ions",
+      "Suppose these are all the particles available to SGLT1 in the model. There is enough sodium for 10 ÷ 2 = 5 complete cycles. One glucose molecule remains. The total amount of water crossing the gut wall also depends on local osmotic differences and the permeability of the routes."
+    ],
+    "check": [
+      "In an example, 120 mL of water moves from the lumen into the tissue while the gut releases 50 mL into the lumen. What is the net uptake?",
+      "120 − 50 = 70 mL. Part of the absorption offsets the release of fluid into the gut. This calculation cannot identify which water molecules came from the glass."
+    ],
+    "related": [
+      [
+        "Chemistry · Limiting reactants",
+        "In a reaction with a fixed ratio of reactants, the first one to run out limits how much can react. The same counting principle puts an upper bound on the number of complete transport cycles here."
+      ]
+    ],
+    "sources": [
+      [
+        "Levick and Michel · How capillaries take up fluid in the gut, section 5.1",
+        "https://academic.oup.com/cardiovascres/article/87/2/198/442215"
+      ],
+      [
+        "Review · SGLT1, the sodium–potassium pump and GLUT2 in the gut",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10494301/"
+      ],
+      [
+        "Review · How ions and water cross the gut wall",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6007821/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,370 @@
+[
+  {
+    "id": "nephron",
+    "short": "The nephron",
+    "title": "How does water from the glass find its way into urine?",
+    "lead": "A water molecule from your glass has crossed the gut wall. The blood carries it to one of the two kidneys. The kidneys regulate how much water and salt leave the body in urine.",
+    "body": "In the kidney, the molecule can leave the bloodstream and rejoin it almost immediately. To see how, follow two routes that run close together.",
+    "steps": [
+      [
+        "Where the routes diverge",
+        "In the outer layer of the kidney, the cortex, tiny blood vessels form a tuft. This tuft of capillaries is called a glomerulus. A cup-shaped structure called Bowman’s capsule surrounds it. Water and small dissolved particles pass through a filter from the capillaries into the space inside the capsule. The fluid that collects here is called the filtrate."
+      ],
+      [
+        "Where the blood goes",
+        "A small artery brings blood to the glomerulus. A second carries the remaining blood into another network of capillaries. These surround a fine tube called the renal tubule. When water and solutes leave the tubule and enter the surrounding tissue, these capillaries can take them up again. This is called reabsorption. The blood leaves the kidney through the renal vein."
+      ],
+      [
+        "Where the filtrate goes",
+        "The space inside the capsule opens into the tubule. The glomerulus, capsule and tubule together form a working unit called a nephron. Each kidney contains about a million of them. The first section, the proximal tubule, leads into the loop of Henle. This loop dips into the inner region of the kidney, the medulla, and returns to the cortex. Next comes the final section, the distal tubule. Fluid from several nephrons then joins in a collecting duct. The final urine drains into a funnel called the renal pelvis and passes down the ureter to the bladder."
+      ]
+    ],
+    "example": [
+      "Two molecules from one glass",
+      "Both enter the space inside Bowman’s capsule. The first crosses the wall of the proximal tubule and passes through the tissue into a capillary. The second stays in the flowing fluid all the way to the bladder. Only the second leaves the body in urine on this trip through the kidney."
+    ],
+    "check": [
+      "A red blood cell stays in the bloodstream as it passes through the glomerulus. Could it then travel alongside the tubule?",
+      "Yes. The vessel leaving the glomerulus carries it to the second capillary network. It can reach this network without ever crossing the filter."
+    ],
+    "related": [
+      [
+        "Graph theory · Directed networks",
+        "Arrows show which way you can travel along a connection. Using a different colour for each route helps distinguish where two flows merge from where individual particles have to cross a wall."
+      ]
+    ],
+    "sources": [
+      [
+        "NIDDK · How the kidneys filter blood and make urine",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
+      ],
+      [
+        "OpenStax · Routes through the nephron and capillary network",
+        "https://openstax.org/books/biology-ap-courses/pages/32-2-the-kidneys-and-osmoregulatory-organs"
+      ]
+    ]
+  },
+  {
+    "id": "filtration",
+    "short": "Filtration rate",
+    "title": "How can the kidneys produce 180 litres of filtrate in one day?",
+    "lead": "Of the 42 litres of body water in our model, only about 3 litres are in the blood plasma. Yet the kidneys can produce around 180 litres of filtrate in 24 hours.",
+    "body": "The 3 litres tell you how much water the plasma contains at one moment. The 180 litres count every passage through the filter. Water that returns to the blood can reach the kidneys again and again.",
+    "steps": [
+      [
+        "What passes through the filter",
+        "The inner lining of each glomerular capillary has tiny openings. Beyond it lie a thin supporting layer and the interlocking projections of specialised cells called podocytes. Thin membranes span the narrow slits between these projections. Together the layers let water, sodium ions and glucose pass easily. Blood cells and almost all large plasma proteins stay behind."
+      ],
+      [
+        "What drives the water",
+        "Fluid pressure inside the capillary pushes water outwards. Pressure in the capsule opposes this movement. The proteins that stay behind also oppose filtration because they create a higher colloid osmotic pressure on the blood side. The combined effect of these pressures is the net filtration pressure. For a given filter area and permeability, the higher this pressure, the more water crosses each minute."
+      ],
+      [
+        "What fraction of plasma is filtered",
+        "The volume of filtrate both kidneys produce per minute is the glomerular filtration rate, or GFR. In our example, 625 mL of plasma flows through the kidneys each minute and 125 mL of filtrate forms. The filtration fraction is 125 ÷ 625 = 0.20 or 20%. The denominator is the plasma flow alone. It excludes the volume taken up by blood cells."
+      ]
+    ],
+    "example": [
+      "From one minute to one day",
+      "A day contains 24 × 60 = 1,440 minutes. At a constant GFR in our model, 125 mL/min × 1,440 min = 180,000 mL or 180 L of filtrate. Almost all the water returns to the bloodstream as the fluid passes through the tubules and collecting ducts."
+    ],
+    "check": [
+      "Pressure rises inside Bowman’s capsule in our model. Everything else stays the same. What happens to GFR?",
+      "It falls. The higher opposing pressure reduces the net pressure driving filtration."
+    ],
+    "related": [
+      [
+        "Hydraulics · Volume flow rate",
+        "A volume flow rate tells you how much fluid passes through a surface per unit time. When the rate varies, the area under a graph of flow rate against time gives the total volume."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Filtration pressure, plasma flow and daily filtrate volume",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+      ],
+      [
+        "OpenStax · Structure of the filtration barrier",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
+      ]
+    ]
+  },
+  {
+    "id": "load",
+    "short": "Filtered load",
+    "title": "How much sodium enters the filtrate each minute?",
+    "lead": "The filtration rate tells you how many litres of fluid enter the tubules each minute. To find out how many sodium ions arrive with that fluid, you also need the concentration.",
+    "body": "The amount of a substance that passes through the filter per unit time is its filtered load. For sodium we will express it in millimoles per minute.",
+    "steps": [
+      [
+        "When the plasma concentration is enough",
+        "Small particles that pass through the filter as readily as water are said to be freely filtered. Sodium ions are one example. We take their concentration in fresh filtrate to be approximately the same as in plasma. With a filtration fraction of 20%, about 20% of the incoming sodium ions enter the filtrate. The rest travel on with the blood."
+      ],
+      [
+        "From litres to millimoles",
+        "Each litre of filtrate in our model contains 140 mmol of sodium. If only a fraction of a litre forms in one minute, you get the same fraction of 140 mmol. This gives an approximate rule for freely filtered substances. Filtered load = GFR × plasma concentration. In L/min × mmol/L the litres cancel, leaving mmol/min."
+      ],
+      [
+        "When to adjust the calculation",
+        "Some small particles bind to large plasma proteins. As long as they remain bound, they stay in the blood with the protein. If the unbound particles pass freely through the filter, use only their concentration. Using the total plasma concentration would overestimate the filtered load."
+      ]
+    ],
+    "example": [
+      "A day with constant values",
+      "125 mL/min is 0.125 L/min. The kidneys therefore filter 0.125 L/min × 140 mmol/L = 17.5 mmol/min. Over 1,440 minutes that gives 25,200 mmol. As a check, 180 L × 140 mmol/L gives the same amount. An ion that returns to the blood can be counted several times. This makes the total unsuitable for estimating daily requirements."
+    ],
+    "check": [
+      "Another substance has a plasma concentration of 10 mmol/L. Half is bound to large proteins. What is its filtered load at a GFR of 0.1 L/min if the rest passes freely?",
+      "The unbound concentration is 10 ÷ 2 = 5 mmol/L. The amount passing through the filter each minute is 0.1 L/min × 5 mmol/L = 0.5 mmol/min."
+    ],
+    "related": [
+      [
+        "Chemical engineering · Molar flow rate",
+        "A pipe can carry the same amount of salt per minute even as its concentration falls. The volume flow rate has to rise in inverse proportion."
+      ]
+    ],
+    "sources": [
+      [
+        "Free filtration and reabsorption of sodium along the nephron",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3516049/"
+      ],
+      [
+        "How binding to plasma proteins limits filtration",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7041931/"
+      ]
+    ]
+  },
+  {
+    "id": "balance",
+    "short": "Excretion",
+    "title": "How much of a substance appears in the final urine?",
+    "lead": "The filtrate carries a substance into the tubule. On the way to the final urine, the kidney can recover some of it or add more to the fluid.",
+    "body": "Consider an imaginary substance X that the kidney neither makes nor breaks down. All flow rates are steady and nothing accumulates in the tubules.",
+    "steps": [
+      [
+        "Two directions across the wall",
+        "The hollow space inside the tubule is its lumen. When X moves from the lumen through the tissue back into the blood, the process is called reabsorption. When more X moves from the blood across the tubule wall into the lumen, the process is called secretion. For the fluid in the lumen, the first is a loss and the second a gain."
+      ],
+      [
+        "Accounting for one minute",
+        "For amounts measured over the same period, excretion = filtration − reabsorption + secretion. In our model, the kidneys filter 100 mg of X, recover 94 mg and add another 2 mg to the lumen each minute. This leaves 100 − 94 + 2 = 8 mg per minute in the urine. The net return to the blood is 92 mg per minute."
+      ],
+      [
+        "From urine back to plasma",
+        "The urine concentration U tells you how much X each millilitre of urine contains. Here V stands for urine flow in mL/min. Their product U × V gives the excretion rate. What volume of plasma contains as much X as leaves in one minute? Divide the rate by the plasma concentration P. This equivalent volume of plasma per unit time is the renal clearance of X, written C. So C = U × V ÷ P."
+      ]
+    ],
+    "example": [
+      "8 milligrams and 8 millilitres",
+      "With U = 4 mg/mL and V = 2 mL/min you again get 8 mg/min. At P = 1 mg/mL, the clearance is 8 mg/min ÷ (1 mg/mL) = 8 mL/min. Each minute the kidneys remove as much X from the passing plasma as 8 mL of it contains. They produce only 2 mL of urine in that minute."
+    ],
+    "check": [
+      "Now U doubles to 8 mg/mL and V halves to 1 mL/min. If P stays the same, what happens to excretion rate and clearance?",
+      "Both stay the same. Twice as much X in each millilitre exactly offsets half as many millilitres per minute."
+    ],
+    "related": [
+      [
+        "Mathematics · Equations with two unknowns",
+        "If you know only the difference between reabsorption and secretion, many pairs of values fit. Both 94 − 2 and 97 − 5 give 92. To find both individual values you need another independent piece of information."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Sites of reabsorption and secretion",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+      ],
+      [
+        "Brady and colleagues · Calculating clearance from urine and plasma",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844100/"
+      ]
+    ]
+  },
+  {
+    "id": "proximal",
+    "short": "Proximal tubule",
+    "title": "Why does the concentration barely change when so much water leaves?",
+    "lead": "About two thirds of the filtered water returns to the blood in the very first section of the tubule. Yet the fluid flowing onwards still has a particle concentration close to that of plasma.",
+    "body": "If water alone left the lumen, the dissolved particles would be distributed in less and less water. In fact, the tubule wall also takes up large amounts of dissolved substances.",
+    "steps": [
+      [
+        "The same pump as in the gut",
+        "Just as in the gut, the surface of a tubule cell facing the lumen is called apical. The surfaces facing the tissue and neighbouring cells are called basolateral. Here the sodium–potassium pump uses energy from ATP to move sodium out of the cell. The low sodium concentration inside favours entry from the lumen."
+      ],
+      [
+        "How water follows",
+        "On the apical side, some transporters carry glucose into the cell along with sodium. Other pathways recover chloride as well. As solutes enter the surrounding tissue, even a small local concentration difference can draw a large amount of water by osmosis. The wall is highly permeable. Water crosses the cells through aquaporin 1 water channels and can also pass between cells. Nearby capillaries take up the fluid."
+      ],
+      [
+        "What stays in proportion",
+        "If water and dissolved particles leave the lumen in similar proportions, the fluid stays nearly iso-osmotic with plasma. This means their total osmotic particle concentrations are much the same. The mixture of substances can still change considerably. For example, almost all filtered glucose is normally recovered here."
+      ]
+    ],
+    "example": [
+      "From 180 litres down to 63",
+      "In our simplified daily model, 65% of the volume and 65% of the dissolved particles leave through the wall of the proximal tubule. Of the original 180 L, the kidneys recover 0.65 × 180 L = 117 L. That leaves 63 L. Initially there were 180 L × 300 mOsm/L = 54,000 mOsm. Of these, 35% remain, or 18,900 mOsm. Divide by 63 L and you get 300 mOsm/L again."
+    ],
+    "check": [
+      "What if the same 18,900 mOsm continued down the tubule in 90 L?",
+      "18,900 mOsm ÷ 90 L = 210 mOsm/L. The tubule would have recovered a smaller fraction of the water than of the dissolved particles. The remaining fluid would be more dilute."
+    ],
+    "related": [
+      [
+        "Mathematics · Equivalent fractions",
+        "Multiplying the numerator and denominator by the same positive number leaves a fraction unchanged. Here that factor is 0.35 for both the amount of particles and the volume."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Fractions reabsorbed in each section of the tubule",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+      ],
+      [
+        "Transport routes for salts, water and glucose in the proximal tubule",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3018279/"
+      ]
+    ]
+  },
+  {
+    "id": "loop",
+    "short": "Loop of Henle",
+    "title": "How does the fluid in the tubule become more dilute as salt builds up in the medulla?",
+    "lead": "In the proximal tubule, water followed salt. In the loop of Henle, two sections run alongside each other with very different permeabilities to water.",
+    "body": "Fluid flows down into the medulla in one limb and back up towards the cortex in the other. This arrangement is called countercurrent flow. Consider the outer medulla first.",
+    "steps": [
+      [
+        "Salt leaves the ascending limb",
+        "Very little water crosses the wall of the thick ascending limb. A transport protein called NKCC2 takes up one Na⁺, one K⁺ and two Cl⁻ together from the lumen. The sodium gradient maintained by the sodium–potassium pump drives this process. Potassium can return to the lumen. Sodium and chloride enter the tissue. The particle concentration rises there while the fluid in the lumen becomes more dilute."
+      ],
+      [
+        "How the difference grows with depth",
+        "Water can leave freely along much of the neighbouring descending limb. It follows the salt in the tissue by osmosis. This concentrates the fluid in the descending limb. Incoming fluid pushes the more concentrated contents deeper into the medulla and around the bend. This brings another supply of salt-rich fluid to the ascending limb. At each depth, salt transport restores a small difference between the two sides. Continued flow and repeated separation build up a large concentration gradient along the loop. This is called countercurrent multiplication."
+      ],
+      [
+        "What the blood vessels do",
+        "The straight blood vessels in the medulla are called the vasa recta. On its way down the blood gains solutes and loses water. On the way up it gives back solutes and takes up water. This countercurrent exchange carries away reabsorbed water while limiting the loss of solutes from the medulla."
+      ],
+      [
+        "A cycle in the inner medulla",
+        "Urea, a product of protein breakdown, also contributes to the high particle concentration. Some urea passes from the end of the collecting duct into the tissue, enters thin sections of the loop and flows back to the collecting duct. How the gradient arises in the deepest part of the medulla is still incompletely understood."
+      ]
+    ],
+    "example": [
+      "Losing salt at constant volume",
+      "In our model, a total of 1 L at 300 mOsm/L flows through the thick ascending limb. If a net 100 mOsm of salt particles and no water leave the lumen, 300 − 100 = 200 mOsm remain in 1 L. That gives 200 mOsm/L."
+    ],
+    "check": [
+      "What would the concentration be if a third of the litre left along with the 100 mOsm?",
+      "Two thirds of a litre remain. 200 mOsm ÷ (2/3 L) = 300 mOsm/L. Losing the same fraction of water as of particles would prevent dilution."
+    ],
+    "related": [
+      [
+        "Thermodynamics · Countercurrent heat exchangers",
+        "Heat can pass between two fluids flowing in opposite directions along the entire length of an exchanger. This illustrates exchange in the vasa recta. The build-up of salt in the outer medulla also requires energy for transport."
+      ]
+    ],
+    "sources": [
+      [
+        "Sodium, potassium and chloride transport in the thick ascending limb",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3018279/"
+      ],
+      [
+        "Countercurrent multiplication, exchange in blood vessels and urea recycling",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2709207/"
+      ]
+    ]
+  },
+  {
+    "id": "collecting",
+    "short": "The collecting duct",
+    "title": "When can water leave the collecting duct?",
+    "lead": "After the loop of Henle and the early distal tubule, the fluid can be much more dilute than plasma. The collecting duct now takes it through the medulla, where the surrounding tissue fluid becomes more concentrated with depth.",
+    "body": "This time the wall can become much more or much less permeable to water. A hormone helps control the change. Hormones are chemical messengers carried by the blood to their target cells. This one is called vasopressin or antidiuretic hormone, abbreviated to ADH. Antidiuretic means that it reduces urine output.",
+    "steps": [
+      [
+        "How the cell receives the signal",
+        "One common cell type in the collecting duct wall is the principal cell. On its basolateral side, ADH binds to a protein called the V2 receptor. A receptor converts binding into a signal inside the cell. In response, small membrane sacs fuse with the apical membrane. They deliver extra water channels called aquaporin 2, or AQP2, to the surface facing the lumen."
+      ],
+      [
+        "The route across both membranes",
+        "When the concentration of osmotically effective particles is higher in the tissue than in the lumen, water flows into the principal cell through AQP2. Other water channels, AQP3 and AQP4, let it pass out on the basolateral side into the tissue, from where it returns to the blood. The osmotic gradient drives water flow. The channels help determine how readily water can follow that gradient."
+      ],
+      [
+        "When the signal weakens",
+        "With little ADH action, fewer AQP2 channels are present at the surface facing the lumen. More water stays in the duct and the urine can remain dilute. With strong ADH action and a sufficient gradient, enough water can leave to make urine more concentrated than plasma."
+      ]
+    ],
+    "example": [
+      "Twice the concentration with no extra salt",
+      "In our model 1 L of fluid contains 200 mOsm. The surroundings are concentrated enough for 0.5 L of water to leave. If all the dissolved particles remain in the lumen, the concentration becomes 200 mOsm ÷ 0.5 L = 400 mOsm/L. In a real collecting duct, some solutes such as urea can cross the wall too."
+    ],
+    "check": [
+      "What effect would extra AQP2 channels have if both pressure and effective osmotic concentration were equal on the two sides of the wall?",
+      "Water could pass more easily in both directions. Without a driving difference, adding channels would produce no net flow."
+    ],
+    "related": [
+      [
+        "Cell biology · Exocytosis",
+        "When the membrane enclosing a small sac fuses with the cell membrane, its proteins become part of the cell surface. This lets a cell rapidly change the number of available channels."
+      ]
+    ],
+    "sources": [
+      [
+        "The V2 receptor and water channels of the principal cell",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/"
+      ],
+      [
+        "How the medulla and collecting duct together determine urine concentration",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2709207/"
+      ]
+    ]
+  },
+  {
+    "id": "clearance",
+    "short": "Free water",
+    "title": "How can the kidneys excrete the same amount of solute in four times as much water?",
+    "lead": "Compare two urine flows that carry away the same number of osmotically active particles per minute. One is more concentrated than plasma, the other more dilute.",
+    "body": "Imagine a reference urine with the same osmolality as plasma. How much of it would you need per minute to excrete exactly that amount of solute?",
+    "steps": [
+      [
+        "Osmolar clearance",
+        "V is urine flow in mL/min. Uosm and Posm denote urine and plasma osmolality in mOsm per kilogram of water. For this calculation we assume approximately 1 kg of water per litre of fluid. The reference flow we want is called osmolar clearance, or Cosm. Both flows must carry away the same number of particles per minute. So Uosm × V = Posm × Cosm. Divide both sides by Posm to get Cosm = Uosm × V ÷ Posm."
+      ],
+      [
+        "What the sign means",
+        "Subtract the reference flow from the actual urine flow. The difference is called free water clearance, or CH₂O. So CH₂O = V − Cosm = V − Uosm × V ÷ Posm. A positive value means that the kidneys excrete more water than in the reference flow. A negative value means they excrete the same particles in less water. Urine flows towards the bladder in both cases."
+      ],
+      [
+        "Which particles count",
+        "This calculation includes all contributions to osmolality, including urea. Electrolyte-free water clearance is a different quantity, based on the excretion of sodium and potassium. Total osmolality alone cannot tell you how much they contribute."
+      ]
+    ],
+    "example": [
+      "Two ways to excrete 0.6 mOsm per minute",
+      "In our model Posm is 300 mOsm/kg. At Uosm = 600 mOsm/kg and V = 1 mL/min, the kidneys excrete 600 mOsm/kg × 0.001 kg/min = 0.6 mOsm/min. Cosm is 1 × 600 ÷ 300 = 2 mL/min, giving CH₂O of 1 − 2 = −1 mL/min. At 150 mOsm/kg and 4 mL/min, 150 × 0.004 again gives 0.6 mOsm/min. Cosm stays at 2 mL/min, but CH₂O is now 4 − 2 = +2 mL/min."
+    ],
+    "check": [
+      "Urine and plasma are both at 300 mOsm/kg. What is free water clearance at a urine flow of 3 mL/min?",
+      "The ratio is 1. This makes Cosm equal to V, so CH₂O = 3 − 3 = 0 mL/min. The kidneys still excrete 3 mL of urine every minute."
+    ],
+    "related": [
+      [
+        "Mathematics · Inverse proportion",
+        "When a product is fixed, one factor quadruples if the other falls to a quarter. That is how different combinations of urine flow and osmolality can give the same excretion rate."
+      ],
+      [
+        "Statistics · Time-weighted mean",
+        "When rates change, multiply each rate by its duration. Add the resulting volumes and divide by the total time. Longer periods then contribute proportionately more to the mean."
+      ]
+    ],
+    "sources": [
+      [
+        "Calculating osmolar and free water clearance in a human study",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11933718/"
+      ],
+      [
+        "Why urea makes a difference to the two measures of free water",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7213928/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,394 @@
+[
+  {
+    "id": "tonicity",
+    "short": "Tonizität",
+    "title": "Wie kann eine Zelle anschwellen, obwohl innen und außen gleich viele Teilchen pro Liter gelöst sind?",
+    "lead": "Stell dir eine Zelle in einem großen Bad vor. Beide Flüssigkeiten haben anfangs dieselbe Osmolarität. Solche Lösungen nennt man isoosmotisch.",
+    "body": "Die Zellmembran lässt Wasser rasch hindurch. Diesmal kann auch ein gelöster Stoff die Seite wechseln, der Harnstoff. Dieses kleine, ungeladene Molekül entsteht im Körper beim Abbau von Eiweißbausteinen. Im Modell passiert es die Membran langsamer als Wasser.",
+    "steps": [
+      [
+        "Im ersten Augenblick",
+        "In der Zelle sind 300 mOsm/L gelöst. Alle diese Teilchen bleiben darin eingeschlossen. Im Bad entfallen 240 mOsm/L auf Teilchen, die draußen bleiben, und 60 mOsm/L auf Harnstoff. Das ergibt ebenfalls 300 mOsm/L. Bei gleichem Druck gibt es in diesem Augenblick kein osmotisches Gefälle für Wasser."
+      ],
+      [
+        "Sobald Harnstoff eintritt",
+        "Innen fehlt zunächst Harnstoff. Er diffundiert daher netto hinein. Jedes hinzukommende Molekül erhöht bei zunächst gleichem Volumen die Teilchenkonzentration in der Zelle. Wasser strömt nach und verdünnt dabei auch die eingeschlossenen Teilchen. Das Bad ist so groß, dass seine Konzentrationen praktisch gleich bleiben."
+      ],
+      [
+        "Welche Teilchen auf Dauer wirken",
+        "Schließlich trägt Harnstoff auf beiden Seiten 60 mOsm/L bei. Seine Beiträge heben sich beim Vergleich auf. Für das Endvolumen zählen daher nur die Teilchen, die auf ihrer Seite bleiben. Welche Teilchen osmotisch wirksam sind, hängt also von der Membran und der betrachteten Zeitspanne ab. Die Wirkung einer Lösung auf das Zellvolumen nach dem Ausgleich heißt Tonizität. In einer hypotonen Lösung schwillt die Zelle an, in einer hypertonen schrumpft sie. In einer isotonen behält sie ihr Ausgangsvolumen."
+      ]
+    ],
+    "example": [
+      "Ein Viertel mehr Volumen",
+      "Die Modellzelle kann sich ohne Gegendruck ausdehnen und regelt ihr Volumen nicht selbst. Im Gleichgewicht müssen ihre eingeschlossenen Teilchen noch 300 − 60 = 240 mOsm/L beitragen. Ihre Menge bleibt gleich. Die Konzentration sinkt also im selben Verhältnis, in dem das Volumen steigt. Der Volumenfaktor beträgt 300 ÷ 240 = 1,25. Zur Probe ergibt 240 × 1,25 wieder 300. Das isoosmotische Bad wirkt hypoton."
+    ],
+    "check": [
+      "Wie ändert sich das Endvolumen, wenn dieselbe Membran auch für Harnstoff undurchlässig ist?",
+      "Das Volumen bleibt unverändert. Jetzt kann kein gelöster Stoff die Seite wechseln. Das Bad mit 300 mOsm/L wirkt auf diese Zelle isoton."
+    ],
+    "related": [
+      [
+        "Mathematik · Umgekehrte Proportionalität",
+        "Sinkt die Konzentration auf vier Fünftel, muss das Volumen bei gleicher Menge auf fünf Viertel steigen. Die Faktoren ergeben miteinander multipliziert eins."
+      ]
+    ],
+    "sources": [
+      [
+        "Silverthorn · Osmolarität, Tonizität und durchlässige Membranen (PDF)",
+        "https://www.ableweb.org/biologylabs/wp-content/uploads/volumes/vol-32/Silverthorn.pdf#page=5"
+      ],
+      [
+        "Zellstudie · Volumenänderung durch Harnstoff bei gleicher Osmolarität",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4118695/"
+      ],
+      [
+        "National Library of Medicine · Woher der Harnstoff stammt",
+        "https://www.ncbi.nlm.nih.gov/mesh/D014508"
+      ]
+    ]
+  },
+  {
+    "id": "compartments",
+    "short": "Körperwasser",
+    "title": "Gehört das Wasser im Blut zum Wasser innerhalb oder außerhalb der Zellen?",
+    "lead": "Beides kommt vor. Ein Wassermolekül kann im Blut an einer Muskelzelle vorbeifließen und dabei selbst im Inneren einer Zelle stecken.",
+    "body": "Folge einem Wassermolekül aus dem Glas nach dem Spaziergang. Wir beginnen an dem Punkt, an dem es aus dem Darm ins Blut gelangt ist. Um seinen Weg zu beschreiben, teilen wir das Körperwasser in Räume ein. Solche durch Grenzen wie Zellmembranen getrennten Bereiche heißen Kompartimente.",
+    "steps": [
+      [
+        "Die Grenze einer Zelle",
+        "Alles Wasser innerhalb der Körperzellen heißt intrazelluläres Wasser. Dazu zählt das Wasser in einer Muskelzelle ebenso wie das in einem roten Blutkörperchen, einer Zelle, die Sauerstoff transportiert. Für unsere Bilanz fassen wir alle getrennten Zellinnenräume zu einem einzigen Raum zusammen."
+      ],
+      [
+        "Die Grenze eines Blutgefäßes",
+        "Zwischen den Blutzellen fließt eine Flüssigkeit, das Blutplasma. Das gesamte Wasser außerhalb der Körperzellen heißt extrazelluläres Wasser. Dazu gehört auch das Wasser im Plasma. Vollblut umfasst Plasma und Blutzellen. Durch die Wand eines sehr feinen Blutgefäßes, einer Kapillare, kann Wasser aus dem Plasma in die Flüssigkeit zwischen den Gewebezellen gelangen."
+      ],
+      [
+        "Bis an den Muskel",
+        "Diese Gewebeflüssigkeit heißt auch interstitielle Flüssigkeit. Sie umgibt die Muskelzelle. Das Wassermolekül ist beim Verlassen der Kapillare im Extrazellulärraum geblieben. Erst wenn es die Membran der Muskelzelle passiert, wechselt es in den Intrazellulärraum."
+      ]
+    ],
+    "example": [
+      "Wo die drei Liter schon enthalten sind",
+      "In einem vereinfachten Beispiel entfallen von 42 L Körperwasser 28 L auf die Zellen. Außen bleiben 42 − 28 = 14 L. Davon rechnen wir 3 L zum Plasma und die übrigen 11 L zur Gewebeflüssigkeit. Kleinere Flüssigkeitsräume zählen wir dabei zur Gewebeflüssigkeit. Das ergibt 28 + 3 + 11 = 42 L. Der tatsächliche Wasseranteil des Körpers variiert unter anderem mit Alter und Gewebezusammensetzung."
+    ],
+    "check": [
+      "Das Wassermolekül wechselt aus einem roten Blutkörperchen ins Plasma. Welche Grenze hat es passiert? Hat es das Blut verlassen?",
+      "Es hat die Zellmembran passiert und gehört jetzt zum extrazellulären Wasser. Beide Orte liegen noch im Blutgefäß."
+    ],
+    "related": [
+      [
+        "Mengenlehre · Teilmengen",
+        "Das Plasmawasser ist eine Teilmenge des extrazellulären Wassers. Wer es zu den 14 L addiert, zählt dieselben Moleküle doppelt."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Körperwasser, Gewebe und Flüssigkeitsräume",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments"
+      ],
+      [
+        "StatPearls · Zusammensetzung von Vollblut und Plasma",
+        "https://www.ncbi.nlm.nih.gov/books/NBK531504/"
+      ],
+      [
+        "StatPearls · Das vereinfachte Modell mit 42 L Körperwasser",
+        "https://www.ncbi.nlm.nih.gov/books/NBK541059/"
+      ]
+    ]
+  },
+  {
+    "id": "tracer",
+    "short": "Verdünnung",
+    "title": "Wie lässt sich das Wasser in allen Zellen zusammen messen?",
+    "lead": "Du kannst den Wasserinhalt eines geschlossenen Behälters bestimmen, ohne ihn zu leeren. Dazu musst du wissen, wie viel von einem gut messbaren Stoff darin gelöst ist und wie viel davon auf jeden Liter entfällt.",
+    "body": "Ein solcher Stoff heißt Markierstoff oder Tracer. Seine Verdünnung verrät, wie viel Wasser er erreicht hat. Mit zwei verschiedenen Tracern können wir so das Wasser innerhalb der Zellen bestimmen.",
+    "steps": [
+      [
+        "Vom Messwert zurück zum Volumen",
+        "Die Masse pro Liter heißt Massenkonzentration. Multiplizierst du sie bei gleichmäßiger Verteilung mit dem Volumen, erhältst du die Masse des Tracers. Umgekehrt ergibt die noch vorhandene Masse geteilt durch die Konzentration das Volumen. Milligramm geteilt durch Milligramm pro Liter ergibt Liter. War der Stoff bereits vor der Markierung vorhanden, zählt nur der Anstieg gegenüber dem Ausgangswert."
+      ],
+      [
+        "Zwei unterschiedlich große Räume",
+        "Der erste ideale Tracer verteilt sich wie Wasser innerhalb und außerhalb der Zellen. Der zweite gelangt aus dem Plasma durch die Kapillarwand ins Gewebe, bleibt aber außerhalb der Zellen. Sein Verteilungsraum ist daher kleiner. Ziehst du ihn vom gesamten Wasserraum ab, bleiben alle Zellinnenräume zusammen übrig."
+      ],
+      [
+        "Warum echte Messungen eine Korrektur brauchen",
+        "Eine Variante eines Elements mit anderer Atommasse heißt Isotop. Deuterium ist ein schwereres Isotop des Wasserstoffs. Es ist stabil, zerfällt also nicht radioaktiv. Deuterium lässt sich im Wasser nachweisen, kann aber auch mit Wasserstoff in Eiweißen die Plätze tauschen. Dann steckt weniger Markierung im Wasser als angenommen. Ohne Korrektur erscheint der Wasserraum zu groß."
+      ]
+    ],
+    "example": [
+      "Zweimal derselbe Messwert",
+      "In einem Rechenbeispiel sind vom ersten Tracer noch 84 mg vorhanden, vom zweiten 28 mg. Für beide beträgt der Konzentrationsanstieg 2 mg/L. Der erste erreicht 84 mg ÷ (2 mg/L) = 42 L, der zweite 28 mg ÷ (2 mg/L) = 14 L. Damit liegen 42 − 14 = 28 L innerhalb der Zellen."
+    ],
+    "check": [
+      "Vom ersten Tracer sind nach einem Verlust von 6 mg noch 84 mg vorhanden. Wie verfälscht es das Ergebnis, wenn du mit der ursprünglichen Masse und dem Anstieg von 2 mg/L rechnest?",
+      "Du rechnest mit 84 + 6 = 90 mg und erhältst 45 statt 42 L. Bleibt der Messwert für den Außenraum bei 14 L, überschätzt du auch das Zellwasser um 3 L."
+    ],
+    "related": [
+      [
+        "Messtechnik · Systematischer Fehler",
+        "Wird bei jeder Messung ein Verlust übersehen, verschieben sich die Ergebnisse in dieselbe Richtung. Auch der Mittelwert vieler Messungen behält diesen Fehler."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Verdünnungsprinzip und Berechnung des Zellwassers",
+        "https://www.ncbi.nlm.nih.gov/books/NBK541059/"
+      ],
+      [
+        "IAEA · Deuterium und Isotopenaustausch mit anderen Stoffen im Körper (PDF)",
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1450_web.pdf#page=83"
+      ],
+      [
+        "Übersicht · Grenzen der Messung des extrazellulären Volumens",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5760509/"
+      ]
+    ]
+  },
+  {
+    "id": "distribution",
+    "short": "Wasserverteilung",
+    "title": "Wie viel von einem Wasserzuwachs bleibt außerhalb der Zellen?",
+    "lead": "Das Wasser aus dem Glas erreicht über den Darm zunächst den Extrazellulärraum. Dort verdünnt es die gelösten Stoffe. Das entstehende osmotische Gefälle treibt Wasser in die Zellen.",
+    "body": "Wir betrachten nur diese Umverteilung. Dazu vergrößern wir den Zuwachs im Rechenmodell auf 2 L reines Wasser. Nach diesem einmaligen Zugang bleibt das System geschlossen. Die Aufnahme im Darm, das Schwitzen und die Ausscheidung über die Nieren lassen wir für die Rechnung beiseite.",
+    "steps": [
+      [
+        "Was auf jeder Seite bleibt",
+        "Am Anfang enthalten die 28 L innen und die 14 L außen jeweils 300 mOsm/L wirksame Teilchen. Wir nehmen an, dass nur Wasser die Seite wechselt. Innen bleiben 28 L × 300 mOsm/L = 8 400 mOsm, außen 14 L × 300 mOsm/L = 4 200 mOsm."
+      ],
+      [
+        "Wie weit das Wasser fließt",
+        "Wäre das zusätzliche Wasser noch ganz außen, ergäben sich dort 4 200 mOsm ÷ 16 L = 262,5 mOsm/L. Innen wären es noch 300 mOsm/L. Durch Osmose nimmt innen das Volumen zu und die Konzentration ab. Außen geschieht das Umgekehrte. Ohne Druckunterschied endet der Nettostrom bei gleicher Konzentration."
+      ],
+      [
+        "Die gemeinsame Konzentration",
+        "Beide Räume zusammen enthalten nun 8 400 + 4 200 = 12 600 mOsm in 44 L. Weil am Ende jeder Liter gleich viele wirksame Teilchen enthält, gilt für beide Räume 12 600 mOsm ÷ 44 L ≈ 286,36 mOsm/L."
+      ]
+    ],
+    "example": [
+      "Vom Endwert zurück zu den beiden Volumina",
+      "Innen ergeben 8 400 mOsm geteilt durch rund 286,36 mOsm/L etwa 29,33 L. Außen bleiben 44 − 29,33 = 14,67 L. Von den zusätzlichen 2 L entfallen also rund 1,33 L auf die Zellen und 0,67 L auf den Außenraum. Die Zellen erhalten hier zwei Drittel des Zuwachses, weil sie zwei Drittel aller wirksamen Teilchen enthalten."
+    ],
+    "check": [
+      "Was ändert sich, wenn die 2 L stattdessen eine Salzlösung mit 300 mOsm/L sind und alle zusätzlichen Ionen außen bleiben?",
+      "Außen kommen 2 L × 300 mOsm/L = 600 mOsm hinzu. Dort ergeben 4 800 mOsm ÷ 16 L wieder 300 mOsm/L. Es entsteht kein osmotisches Gefälle. Der gesamte Volumenzuwachs bleibt außen."
+    ],
+    "related": [
+      [
+        "Mathematik · Gewichteter Mittelwert",
+        "Die Konzentration nach dem Ausgleich liegt näher bei 300 als bei 262,5 mOsm/L, weil 28 L stärker ins Gewicht fallen als 16 L."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Wie sich Wasser bei einer Änderung der äußeren Osmolarität verteilt",
+        "https://www.ncbi.nlm.nih.gov/books/NBK541059/"
+      ],
+      [
+        "Übersicht · Körperwasser, gelöste Teilchen und das Volumen der Zellen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5760509/"
+      ]
+    ]
+  },
+  {
+    "id": "capillary",
+    "short": "Kapillaren und Lymphe",
+    "title": "Wie kehrt Flüssigkeit aus dem Gewebe ins Blut zurück?",
+    "lead": "Wasser passiert auf dem Weg vom Blut in eine Muskelzelle zwei Grenzen. Die erste, die Kapillarwand, ist für viele gelöste Stoffe durchlässiger als die Zellmembran.",
+    "body": "Durch die Wand vieler Kapillaren gelangen Wasser und kleine Ionen wie Na⁺ und Cl⁻ recht leicht. Große Eiweißmoleküle des Plasmas wie Albumin bleiben überwiegend im Gefäß. Damit wirken hier vor allem die Eiweiße einem Flüssigkeitsaustritt osmotisch entgegen.",
+    "steps": [
+      [
+        "Druck von beiden Seiten",
+        "Flüssigkeit drückt gegen die Gefäßwand. Die Kraft senkrecht zur Wand pro Flächeneinheit heißt hydrostatischer Druck. Übersteigt der Druck in der Kapillare den im Gewebe, begünstigt der Unterschied eine Strömung nach außen. Der Übertritt von Flüssigkeit samt kleinen gelösten Teilchen durch die Gefäßwand ins Gewebe heißt Filtration."
+      ],
+      [
+        "Wo der Eiweißunterschied zählt",
+        "Die Zellen an der Innenseite der Gefäßwand tragen eine feine Schicht aus zuckerhaltigen Molekülen, die Glykokalyx. Sie hält viele Eiweiße zurück. Bei laufender Filtration ist die Flüssigkeit unmittelbar unter ihr besonders eiweißarm. Der osmotische Druck durch große gelöste Moleküle heißt kolloidosmotischer Druck. Er ist im Plasma höher als in dieser dünnen Flüssigkeitsschicht. Dieser Unterschied bremst die Filtration."
+      ],
+      [
+        "Ein eigener Rückweg",
+        "Entlang der Kapillare sinkt der Blutdruck. Nach dem revidierten Starling-Prinzip überwiegt in vielen Geweben unter stabilen Bedingungen selbst am Ende der Kapillare noch eine geringe Filtration. Sinkt der Blutdruck im Gefäß plötzlich, kann vorübergehend Flüssigkeit zurückströmen. Den dauerhaften Rückweg bieten feine Lymphgefäße. Sie nehmen die überschüssige Flüssigkeit samt ausgetretenen Eiweißen auf. Diese Flüssigkeit heißt nun Lymphe und gelangt über größere Gefäße wieder in die Blutbahn."
+      ]
+    ],
+    "example": [
+      "Ein Tag mit ungleichem Zu- und Abfluss",
+      "Im Rechenbeispiel gelangen durch Filtration netto 3,0 L pro Tag ins Gewebe. Die Lymphgefäße führen 2,8 L pro Tag ab. Ohne weitere Flüsse nimmt die Gewebeflüssigkeit an diesem Tag um 3,0 − 2,8 = 0,2 L zu. Das gesamte Körperwasser bleibt bei dieser Verschiebung gleich."
+    ],
+    "check": [
+      "Am nächsten Tag fließen 3,0 L hinein und 3,0 L ab. Ist die zusätzliche Flüssigkeit nun wieder verschwunden?",
+      "Nein. Das Volumen bleibt auf dem erhöhten Stand. Für einen Rückgang müsste der Abfluss den Zufluss zeitweise übersteigen."
+    ],
+    "related": [
+      [
+        "Strömungslehre · Druck und Strömungswiderstand",
+        "Bei gleichem antreibendem Druck lässt eine weniger durchlässige Wand weniger Flüssigkeit pro Zeit durch. Der Druck allein liefert daher noch keine Literzahl pro Tag."
+      ]
+    ],
+    "sources": [
+      [
+        "Levick und Michel · Revidiertes Starling-Prinzip und Sonderfälle in Darm und Niere",
+        "https://academic.oup.com/cardiovascres/article/87/2/198/442215"
+      ],
+      [
+        "Übersicht · Eiweißkonzentration direkt unter der Glykokalyx",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7783323/"
+      ],
+      [
+        "Übersicht · Rücktransport durch das Lymphsystem",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5551392/"
+      ]
+    ]
+  },
+  {
+    "id": "membrane",
+    "short": "Ionen und Spannung",
+    "title": "Warum bleibt so viel Kalium in der Zelle, obwohl es hinausgelangen kann?",
+    "lead": "Innen und außen können gleich viele gelöste Teilchen pro Liter vorliegen und doch ganz verschiedene Ionen überwiegen. In einer Muskelzelle ist das häufigste positive Ion Kalium (K⁺), in der Gewebeflüssigkeit Natrium (Na⁺).",
+    "body": "Die Zellmembran lässt Ionen nur auf bestimmten Wegen durch. Ein Ionenkanal ist ein Eiweiß mit einer Pore, die für bestimmte Ionen durchlässig ist. In vielen ruhenden Zellen sind einige Kaliumkanäle offen. Die Membran ist dann für K⁺ besonders durchlässig.",
+    "steps": [
+      [
+        "Ein kleiner Ladungsunterschied genügt",
+        "Denk dir die Membran zuerst ohne elektrische Spannung. Wegen der höheren Konzentration innen diffundiert netto K⁺ hinaus. Negative Ladungen etwa an großen Eiweißen bleiben zurück. Direkt an der Membran entsteht innen ein winziger Überschuss negativer Ladung und außen ein entsprechender positiver. Abseits dieser dünnen Schichten gleichen sich positive und negative Ladungen praktisch aus. Außen trägt dazu besonders Chlorid (Cl⁻) bei."
+      ],
+      [
+        "Zwei Einflüsse auf ein Ion",
+        "Die getrennten Ladungen erzeugen eine elektrische Spannung. Die Spannung innen gegenüber außen heißt Membranpotenzial. Das jetzt negative Zellinnere zieht K⁺ an. Die elektrische Wirkung bremst also den Ausstrom entlang des Konzentrationsgefälles. Beide Einflüsse zusammen bilden das elektrochemische Gefälle. Bei Na⁺ begünstigen hier beide den Einstrom, sobald ein passender Weg offen ist."
+      ],
+      [
+        "Wie die Zelle die Unterschiede erhält",
+        "Eine Natrium-Kalium-Pumpe in der Membran transportiert eingedrungenes Na⁺ wieder hinaus und holt K⁺ zurück. Die Energie dafür liefert die Spaltung eines Moleküls namens Adenosintriphosphat, kurz ATP. Diese Kopplung an die ATP-Spaltung gibt der Pumpe den Namen Na⁺/K⁺-ATPase. Pro ATP befördert sie drei Na⁺ hinaus und zwei K⁺ hinein."
+      ]
+    ],
+    "example": [
+      "Vier Pumpzyklen",
+      "Bei vier Durchläufen werden vier ATP-Moleküle gespalten. 4 × 3 = 12 Na⁺ verlassen die Zelle und 4 × 2 = 8 K⁺ gelangen hinein. Die Pumpe bewegt dabei netto zwölf minus acht, also vier positive Elementarladungen nach außen. Eine Elementarladung ist hier die Ladung eines einzelnen K⁺."
+    ],
+    "check": [
+      "Warum verschwindet die Spannung nicht sofort, wenn die Pumpe kurz stillsteht?",
+      "Der direkte Ladungstransport der Pumpe entfällt sofort. Die Konzentrationsunterschiede bestehen zunächst weiter. K⁺ kann noch durch offene Kanäle wandern und so einen Großteil der Spannung aufrechterhalten."
+    ],
+    "related": [
+      [
+        "Elektrotechnik · Kondensator",
+        "Zwei leitende Bereiche mit einer dünnen isolierenden Schicht dazwischen können entgegengesetzte Ladungen speichern. So lässt sich erklären, wie wenige verschobene Ionen eine messbare Spannung erzeugen."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts und Kollegen · Ionenkanäle, Ladungstrennung und Ruhepotenzial",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26910/"
+      ],
+      [
+        "Alberts und Kollegen · Energieverbrauch und Arbeitszyklus der Natrium-Kalium-Pumpe",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26896/"
+      ]
+    ]
+  },
+  {
+    "id": "potential",
+    "short": "Nernst-Gleichung",
+    "title": "Bei welcher Spannung fließt durch offene Kaliumkanäle netto kein Kalium mehr?",
+    "lead": "Das Konzentrationsgefälle begünstigt den Weg nach außen, das negative Zellinnere den Weg nach innen. Die Spannung, bei der beide Einflüsse auf K⁺ einander genau ausgleichen, heißt Gleichgewichtspotenzial für Kalium.",
+    "body": "Wir nennen diese Spannung E und messen sie innen gegenüber außen. Ein Millivolt (mV) ist ein Tausendstel Volt. Betrachte ein K⁺, das von außen nach innen wechselt. Wie bei der Osmose verfolgen wir die Änderung der Gibbs-Energie pro Mol. Hier kommt zur chemischen noch eine elektrische Wirkung hinzu.",
+    "steps": [
+      [
+        "Warum ein Verhältnis zählt",
+        "Bei fester Temperatur kostet in einer idealen Lösung jeder Schritt zur zehnfachen Konzentration gleich viel Energie. Von 1 auf 100 mmol/L sind es zwei solche Schritte. Der Zehnerlogarithmus log₁₀ gibt an, mit welcher Zahl du 10 potenzieren musst, um ein Verhältnis zu erhalten. So ist log₁₀(100) = 2 und log₁₀(0,1) = −1. Auch Bruchteile eines Schrittes sind möglich."
+      ],
+      [
+        "Den chemischen Beitrag berechnen",
+        "Die K⁺-Konzentration nennen wir innen cᵢ und außen cₐ. Der natürliche Logarithmus ln zählt Schritte mit dem Faktor 2,718… und entspricht etwa 2,303 × log₁₀. Die Gaskonstante R verknüpft die absolute Temperatur T in Kelvin mit einer Energie pro Mol. Pro solchem Schritt steigt das chemische Potenzial um R × T. Für den Weg nach innen ergibt sich R × T × ln(cᵢ/cₐ)."
+      ],
+      [
+        "Die elektrische Wirkung hinzunehmen",
+        "Spannung ist Energieänderung pro Ladung. Ein Mol K⁺ trägt die Ladung F, die Faraday-Konstante. Der elektrische Beitrag ist deshalb F × E. Im Gleichgewicht gilt R × T × ln(cᵢ/cₐ) + F × E = 0. Bringe den chemischen Beitrag auf die andere Seite und teile durch F. Das Minuszeichen kehrt den Bruch im Logarithmus um. Die Nernst-Gleichung für K⁺ lautet damit E = (R × T ÷ F) × ln(cₐ/cᵢ)."
+      ],
+      [
+        "Von der Formel zur Richtung",
+        "Bei 37 °C, rund 310 Kelvin, beträgt R × T ÷ F etwa 26,7 mV. Mit dem Faktor 2,303 erhältst du E ≈ 61,5 mV × log₁₀(cₐ/cᵢ). Die tatsächliche Spannung einer ruhenden Zelle heißt Ruhepotenzial. Sie hängt auch davon ab, wie leicht andere Ionen die Membran passieren und welche Ströme dabei fließen."
+      ]
+    ],
+    "example": [
+      "Außen 4, innen 140 mmol/L",
+      "Im Beispiel ist cₐ/cᵢ = 4 ÷ 140 ≈ 0,0286. Der Zehnerlogarithmus ist rund −1,544. Damit ergibt sich E ≈ 61,5 mV × (−1,544) ≈ −95 mV. Bei −70 mV wäre der Zug nach innen schwächer als nötig. Durch offene Kanäle flösse netto K⁺ hinaus. Bei −100 mV würde die elektrische Anziehung überwiegen und die Nettorichtung umkehren."
+    ],
+    "check": [
+      "Die äußere K⁺-Konzentration steigt im Modell auf das Zehnfache. Innen bleibt sie gleich. Wohin verschiebt sich E?",
+      "Der Logarithmus steigt um eins. E wird um 61,5 mV positiver, liegt also bei etwa −33,5 mV. Das schwächere Konzentrationsgefälle erfordert weniger elektrische Gegenwirkung."
+    ],
+    "related": [
+      [
+        "Physik · Elektrische Arbeit",
+        "Die Energieeinheit heißt Joule, die Ladungseinheit Coulomb. Mit R ≈ 8,314 Joule pro Mol und Kelvin sowie F ≈ 96 485 Coulomb pro Mol ergibt sich bei 310 Kelvin für R × T ÷ F rund 0,0267 Joule pro Coulomb, also 0,0267 Volt."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts und Kollegen · Herleitung der Nernst-Gleichung und Ruhepotenzial",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26910/"
+      ],
+      [
+        "Purves und Kollegen · Konzentrationsverhältnis, Temperatur und Ladung",
+        "https://www.ncbi.nlm.nih.gov/books/NBK11102/"
+      ],
+      [
+        "MIT · Chemischer und elektrischer Anteil des elektrochemischen Potenzials (PDF)",
+        "https://ocw.mit.edu/courses/10-626-electrochemical-energy-systems-spring-2014/548952ce8b570fbbde640f2e561c4f96_MIT10_626S14_S11lec08.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "intestine",
+    "short": "Aufnahme im Darm",
+    "title": "Wie gelangt das Wasser aus dem Glas durch die Darmwand?",
+    "lead": "Nach dem Spaziergang in der Hitze fließt das geschluckte Wasser durch die Speiseröhre in den Magen. Von dort gelangt es in den Dünndarm, wo der größte Teil des Wassers aufgenommen wird.",
+    "body": "Der Hohlraum im Darm heißt Darmlumen. Hier vermischt sich das Getränk mit Verdauungssäften, die selbst Wasser und Salze enthalten. Eine Schicht dicht benachbarter Zellen trennt das Lumen vom Gewebe. Sie heißt Epithel.",
+    "steps": [
+      [
+        "Zwei Seiten einer Darmzelle",
+        "Die Seite zum Lumen heißt apikal. Die seitlichen und unteren Flächen zum Gewebe heißen basolateral. Dort pumpt die Na⁺/K⁺-ATPase Natrium aus der Zelle. So bleibt die Na⁺-Konzentration innen niedrig. Auch die negative Spannung im Inneren begünstigt den Eintritt von Na⁺ aus dem Lumen."
+      ],
+      [
+        "Wie Natrium einen Zucker mitnimmt",
+        "Das apikale Transporteiweiß SGLT1 kann Natrium und den Einfachzucker Glukose gemeinsam aufnehmen. Beim Menschen bindet es im Lumen zwei Na⁺ und ein Glukosemolekül, ändert seine Form und gibt alle drei Teilchen innen frei. Der Einstrom von Na⁺ entlang seines elektrochemischen Gefälles kann Glukose sogar gegen ihr Konzentrationsgefälle in die Zelle bringen. Die Pumpe hält das Natriumgefälle mit ATP aufrecht. SGLT1 nutzt diese Energie indirekt. Das heißt sekundär aktiver Transport. Auf der Gewebeseite kann Glukose über das Transporteiweiß GLUT2 ihrem Gefälle nach außen folgen."
+      ],
+      [
+        "Zwei Wege für Wasser",
+        "Werden gelöste Stoffe aus dem Lumen ins Gewebe verlagert, entstehen örtlich kleine Konzentrationsunterschiede. Wasser kann durch Osmose folgen. Der Weg durch die Zellen heißt transzellulär, der zwischen benachbarten Zellen parazellulär. Der Darm nimmt Salze auch unabhängig von Glukose auf. Deshalb funktioniert die Wasseraufnahme auch dann, wenn das Glas nur Wasser enthält."
+      ],
+      [
+        "Wie das Wasser ins Blut kommt",
+        "Die Kapillaren der Darmschleimhaut sind ein Sonderfall. Solange vom Epithel eiweißarme Flüssigkeit nachströmt, verdünnt sie die Eiweiße im Gewebe. Unter diesen Bedingungen können die Kapillaren anhaltend Flüssigkeit ins Blut aufnehmen."
+      ]
+    ],
+    "example": [
+      "Sechs Glukosemoleküle und zehn Natriumionen",
+      "Für SGLT1 stehen im Modell nur diese Teilchen zur Verfügung. 10 ÷ 2 = 5 vollständige Durchläufe sind möglich. Ein Glukosemolekül bleibt übrig. Wie viel Wasser die Darmwand insgesamt passiert, hängt auch von den örtlichen osmotischen Unterschieden und der Durchlässigkeit der Wege ab."
+    ],
+    "check": [
+      "Aus dem Lumen gelangen im Beispiel 120 mL Wasser ins Gewebe. Gleichzeitig gibt der Darm 50 mL ins Lumen ab. Wie viel Wasser nimmt der Körper netto auf?",
+      "120 − 50 = 70 mL. Ein Teil der Aufnahme gleicht die Abgabe von Flüssigkeit in den Darm aus. Die Rechnung verrät nicht, welche Wassermoleküle aus dem Glas stammen."
+    ],
+    "related": [
+      [
+        "Chemie · Begrenzender Reaktionspartner",
+        "Bei einer Reaktion mit festem Mengenverhältnis begrenzt der zuerst aufgebrauchte Stoff den Umsatz. Dieselbe Zählweise liefert hier die Obergrenze für vollständige Transportzyklen."
+      ]
+    ],
+    "sources": [
+      [
+        "Levick und Michel · Wie Kapillaren im Darm Flüssigkeit aufnehmen, Abschnitt 5.1",
+        "https://academic.oup.com/cardiovascres/article/87/2/198/442215"
+      ],
+      [
+        "Übersicht · SGLT1, Natrium-Kalium-Pumpe und GLUT2 im Darm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10494301/"
+      ],
+      [
+        "Übersicht · Ionen und Wasser auf dem Weg durch die Darmwand",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6007821/"
+      ]
+    ]
+  }
+]

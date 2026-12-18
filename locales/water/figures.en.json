@@ -1,0 +1,338 @@
+{
+  "water": [
+    "Sweat droplet",
+    "Water vapour",
+    "Salt on skin",
+    "Teal dots trace the water as it evaporates. Gold dots represent salt remaining on the skin. Sizes are schematic."
+  ],
+  "polarity": [
+    "Compare the bonds within one water molecule with the attraction between two molecules.",
+    [
+      "Oxygen",
+      "Hydrogen",
+      "Hydrogen bond"
+    ],
+    [
+      "One molecule",
+      "The two H atoms lie on the same side. The symbol δ denotes a partial charge. The partial charges sum to zero."
+    ],
+    [
+      "Two molecules",
+      "The dashed line connects the slightly positive H of one molecule to the slightly negative O of its neighbour."
+    ]
+  ],
+  "ions": [
+    "Notice which side of each water molecule faces the ion.",
+    [
+      "Salt crystal",
+      "Sodium ion",
+      "Chloride ion"
+    ],
+    [
+      "Crystal",
+      "Positive sodium and negative chloride ions alternate in this section. The charges balance."
+    ],
+    [
+      "Dissolved",
+      "The larger oxygen end points towards Na⁺. The two small hydrogens point towards Cl⁻. The number of water molecules is illustrative."
+    ]
+  ],
+  "amount": [
+    "Sodium chloride",
+    "Sodium and chloride",
+    "Both scales run from 0 to 1,170 mg",
+    "Gold represents sodium and teal chloride in the lower bar. Lengths show mass even though both types of ion occur in equal numbers."
+  ],
+  "concentration": [
+    "10 mmol sodium",
+    "Volume in litres",
+    "Each dot represents 1 mmol of sodium ions. Balancing counterions are omitted. Adding water changes the liquid level."
+  ],
+  "particles": [
+    "Glucose · 1 particle",
+    "NaCl · 2 ions",
+    "CaCl₂ · 3 ions",
+    "Each in 1 L of final solution",
+    "Each bright dot counts 1 mOsm. Groups show what 1 mmol of the original substance yields. We assume complete dissociation and ideal behaviour."
+  ],
+  "diffusion": [
+    "Equal volumes before the step",
+    "Expected distribution afterwards",
+    "16 particles in total",
+    "Each particle has a one-in-four chance of crossing in this step. The lower row shows the average over many repetitions. A single run may differ."
+  ],
+  "osmosis": [
+    "2 L across both sides",
+    "Equilibrium at equal pressures",
+    "The partition lets water through. Dashes mark its starting position and teal its final position. Each dot stands for 1 mOsm of trapped solute. Width represents volume."
+  ],
+  "tonicity": [
+    "Bath total 300 mOsm/L",
+    "Start",
+    "End",
+    "Gold stays outside while purple urea can cross. The circles show sections through the same spherical cell before and after equilibration."
+  ],
+  "compartments": [
+    "Total · 0 to 54 L",
+    "Outside enlarged · 0 to 18 L",
+    "Plasma · tissue",
+    "The upper row shows intracellular water in teal and extracellular water in blue. The lower row splits only extracellular water into plasma water in gold and tissue water in blue."
+  ],
+  "tracer": [
+    "Total space",
+    "Extracellular space",
+    "Intracellular space by subtraction",
+    "Each scale spans 0 to 50 L",
+    "The concentration of each tracer rose by 2 mg/L. Controls represent mass still present. Only the first two spaces are estimated directly by dilution."
+  ],
+  "distribution": [
+    "Before · 28 L inside and 14 L outside",
+    "After equilibration",
+    "Body water · 0 to 45 L",
+    "Teal shows the intracellular space and blue the extracellular space. Gold marks retain the original boundaries. The kidneys lose no water in this model."
+  ],
+  "capillary": [
+    "Into tissue · 0 to 4 L/d",
+    "Via lymph · 0 to 4 L/d",
+    "Change · −1 to +1 L/d",
+    "Decrease left · increase right",
+    "The bottom bar starts at zero in the middle. It shows the difference between the two flows on its own scale."
+  ],
+  "membrane": [
+    "Outside · Na⁺",
+    "Inside · K⁺",
+    "Each bright column shows one pump cycle. Arrows point from the membrane in the middle to the ions’ destinations. Both directions belong to the same cycle."
+  ],
+  "potential": [
+    "Equilibrium potential in mV",
+    "External K⁺ in mmol/L",
+    "The curve assumes 140 mmol/L K⁺ inside and 37 °C. It starts at 1 mmol/L outside because zero has no logarithm. The point indicates K⁺ equilibrium rather than a measured cell voltage."
+  ],
+  "intestine": [
+    "Available in the gut lumen",
+    "Inside the intestinal cell",
+    "A gold dot stands for glucose and two smaller teal dots for two Na⁺. Only complete groups move across in this diagram. Other routes are omitted."
+  ],
+  "nephron": [
+    "Follow blood, then tubular fluid. The paths are simplified.",
+    [
+      "Blood",
+      "Filter",
+      "Vessels",
+      "Blood out",
+      "Capsule",
+      "Proximal",
+      "Loop",
+      "Distal",
+      "Collecting duct",
+      "Water back into blood"
+    ],
+    [
+      "Blood path",
+      "Some plasma stays in the vessel with the blood cells at the filter. The outgoing vessel branches again around the tubules."
+    ],
+    [
+      "Filtrate path",
+      "Filtrate leaves the capsule through the proximal tubule, then flows through the loop and the distal segment to the collecting duct."
+    ],
+    [
+      "Reabsorption",
+      "Gold arrows show how water moves from the proximal tubule and collecting duct through the tissue back into the blood."
+    ]
+  ],
+  "filtration": [
+    "Into the capsule",
+    "Staying in the vessel",
+    "Each scale spans 0 to 625 mL/min",
+    "The two bars divide the same incoming plasma flow. They do not yet account for later reabsorption."
+  ],
+  "load": [
+    "Filtration · 0 to 150 mL/min",
+    "Sodium · 0 to 150 mmol/L",
+    "Load · 0 to 22.5 mmol/min",
+    "Freely filtered sodium",
+    "After converting millilitres to litres, multiply the two upper values to get the lower one. Daily load assumes a steady flow."
+  ],
+  "balance": [
+    "Filtered remainder plus secretion",
+    "Excretion of X",
+    "Both scales span 0 to 25 mg/min",
+    "Blue remains from the filtered 100 mg/min after reabsorption. Gold is added by secretion. Clearance assumes 1 mg/mL in plasma."
+  ],
+  "proximal": [
+    "Water · 180 L per day",
+    "Solute · 54,000 mOsm per day",
+    "Back in blood · in tubule",
+    "Teal is the amount reclaimed and blue the amount left. The same fraction stays in the tubule in each row."
+  ],
+  "loop": [
+    "Tubule · 1 L",
+    "To tissue",
+    "10 mOsm per dot",
+    "The volume of water on the left stays fixed. The right counts only solutes removed from that litre. Its area does not represent a tissue volume."
+  ],
+  "collecting": [
+    "Compare the number of water channels facing the urine at the same gradient. Gold dots represent dissolved particles in the tissue. Water leaves the cell through the purple channels.",
+    [
+      "Urine side",
+      "Principal cell",
+      "Tissue",
+      "Water",
+      "AQP2",
+      "Exit"
+    ],
+    [
+      "Less ADH",
+      "With few water channels in the membrane, less water can return to tissue over the same period."
+    ],
+    [
+      "More ADH",
+      "More AQP2 increases permeability. The arrows point to more concentrated tissue. Without a driving gradient extra channels alone produce no net flow."
+    ]
+  ],
+  "clearance": [
+    "Urine flow · 0 to 12 mL/min",
+    "Osmolar clearance · 0 to 12 mL/min",
+    "Difference · −8 to +8 mL/min",
+    "Negative left · positive right",
+    "At 300 mOsm/kg in plasma we compare actual urine flow with the flow that would carry the solute at plasma concentration. The difference is a calculated quantity."
+  ],
+  "thirst": [
+    "Follow the difference between the first sip and absorption.",
+    [
+      "Mouth and throat",
+      "Gut",
+      "Blood",
+      "Thirst signal",
+      "Swallowing",
+      "Absorption"
+    ],
+    [
+      "While drinking",
+      "Signals from mouth and throat reach the brain before the swallowed water has reached the blood."
+    ],
+    [
+      "After absorption",
+      "Water has crossed the intestinal wall. Changes in concentration in the body can now feed back on thirst signals."
+    ]
+  ],
+  "volume": [
+    "Volume · 0 to 16 L",
+    "Concentration · 0 to 170 mmol/L",
+    "Sodium fixed at 1,960 mmol",
+    "The top bar shows the volume of one compartment and the lower bar its concentration. The model omits shifts between cells and their surroundings and kidney function."
+  ],
+  "renin": [
+    "Follow two successive cleavages and the effects of the product.",
+    [
+      "Angiotensinogen",
+      "Renin",
+      "Angiotensin I",
+      "ACE",
+      "Angiotensin II",
+      "Vessels narrow",
+      "Thirst",
+      "Aldosterone"
+    ],
+    [
+      "Cleavage",
+      "Kidneys release renin. It cleaves angiotensin I from the original protein. ACE shortens that fragment into angiotensin II."
+    ],
+    [
+      "Effects",
+      "Angiotensin II acts on blood vessels, brain and adrenal glands. These effects develop over different timescales."
+    ]
+  ],
+  "aldosterone": [
+    "Model excretion",
+    "Reference at 95% reabsorption",
+    "Each bright block counts 1 mmol",
+    "Both rows show the remainder from 100 mmol of sodium in the same interval. The control sets the fraction reclaimed by cells. It does not measure a hormone level."
+  ],
+  "feedback": [
+    "Intake · 0 to 150 mmol/d",
+    "Output · 0 to 150 mmol/d",
+    "Change · −30 to +30 mmol/d",
+    "Loss left · gain right",
+    "Teal in the middle row represents urinary excretion. Gold shows another 10 mmol/d leaving by other routes."
+  ],
+  "sweat": [
+    "Sweat · 0 to 2 L",
+    "Sodium · 0 to 90 mmol/L",
+    "Loss · 0 to 180 mmol",
+    "Volume × concentration",
+    "The bottom bar shows the sodium in all the sweat in this example. Concentration per litre is an assumed average."
+  ],
+  "cooling": [
+    "Sweat · 0 to 1,000 g",
+    "Power · 0 to about 667 W",
+    "One model hour",
+    "Teal represents the evaporated portion and blue the remaining sweat. The heat calculation uses 2,400 kJ per kilogram evaporated."
+  ],
+  "losses": [
+    "Loss · 0 to 300 mOsm",
+    "Change · −8 to +8 mOsm/L",
+    "Initially 42 L at 300 mOsm/L",
+    "The top bar shows the amount lost. A shift to the right below shows the rise in concentration in the remaining 41 L. Both refer to osmotically effective particles."
+  ],
+  "day": [
+    "Input · 0 to 3.5 L",
+    "Output · 0 to 3.5 L",
+    "Balance · −2 to +2 L",
+    "Over one day",
+    "From left to right the top row adds drinks, food and metabolism. The middle row shows urine, skin, breath and stool. The bottom bar starts at zero in the middle. These are fictional amounts."
+  ],
+  "turnover": [
+    "Label remaining in %",
+    "Time in days",
+    "The well-mixed pool loses 3.5 L per day and gains the same amount of unlabelled water. The curve models a constant turnover rate."
+  ],
+  "samples": [
+    "600 mOsm in a daily sample",
+    "Water mass · 0 to 3 kg",
+    "One dot represents 50 mOsm. The same daily amount can be spread across different masses of water."
+  ],
+  "scale": [
+    "Drop on the scales",
+    "Estimated sweat mass",
+    "Both scales run from 0 to 1.3 kg",
+    "The fictional example starts at 70 kg. In one hour 0.4 kg enters and 0.1 kg leaves in urine. You divide the remaining loss between sweat and other routes."
+  ],
+  "label": [
+    "Sodium from the analysis",
+    "Salt equivalent · factor of 2.5",
+    "Both scales run from 0 to 300 mg",
+    "The example water contains 120 mg of sodium per litre. Both bars refer to the same portion. Do not add them."
+  ],
+  "reference": [
+    "Drinks",
+    "Water in food",
+    "Metabolic water",
+    "Intake",
+    "Balance",
+    "Fictional day in litres",
+    "Water intake includes drinks and water in food. A full input balance also includes water formed in the body. The figures are illustrative."
+  ],
+  "trial": [
+    "Compare the counts with the proportions they imply.",
+    [
+      "More water",
+      "Comparison",
+      "Recurrence within five years",
+      "Risk in % · scale 0 to 30"
+    ],
+    [
+      "People",
+      "Each dot represents one participant with complete follow-up. Gold marks those with at least one recurrence. Positions are arbitrary."
+    ],
+    [
+      "Proportions",
+      "Each bar uses its own group as the denominator. The difference is about 14.9 percentage points. Values are from the study by Borghi and colleagues."
+    ]
+  ],
+  "walk": [
+    "Effective osmolarity in mOsm/L",
+    "Absorbed water in litres",
+    "After losing 1 L of sweat we follow the absorption of pure water. The horizontal line marks the starting 300 mOsm/L. The curve shows hypothetical equilibria with no further excretion. It is not a drinking schedule."
+  ]
+}

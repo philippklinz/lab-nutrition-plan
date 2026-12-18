@@ -1,0 +1,244 @@
+{
+  "amount": {
+    "mass": "Sodium chloride",
+    "salt": "Amount of NaCl",
+    "sodium": "Sodium mass",
+    "chloride": "Chloride mass",
+    "task": "Set the mass to 1,170 mg. How many millimoles of each ion do you get? Why do the masses differ?",
+    "solution": "1,170 ÷ 58.5 = 20 mmol NaCl. This gives 20 mmol each of Na⁺ and Cl⁻. Different molar masses give 460 mg of sodium and 710 mg of chloride."
+  },
+  "concentration": {
+    "added": "Water added",
+    "volume": "Total volume",
+    "concentration": "Sodium concentration",
+    "task": "Start with no addition. How much water would reduce the model concentration to a quarter?",
+    "solution": "The volume must rise from 0.5 to 2 L. Adding 1.5 L distributes the same 10 mmol over four times the volume. The concentration falls from 20 to 5 mmol/L."
+  },
+  "particles": {
+    "amount": "Amount per vessel",
+    "glucose": "From glucose",
+    "sodium": "From NaCl",
+    "calcium": "From CaCl₂",
+    "task": "Find an amount of calcium chloride giving as many particles as 12 mmol of glucose in the ideal model. Compare sodium chloride.",
+    "solution": "4 mmol CaCl₂ yields 4 mmol Ca²⁺ and 8 mmol Cl⁻. To obtain the same 12 mOsm from NaCl takes 6 mmol. A double charge still belongs to just one calcium ion."
+  },
+  "diffusion": {
+    "start": "Initially on left",
+    "forward": "To the right",
+    "back": "To the left",
+    "net": "Net to the right",
+    "left": "Left afterwards",
+    "right": "Right afterwards",
+    "task": "Split the particles evenly. How can you tell that particles are still moving at zero net flow?",
+    "solution": "On average two of the eight particles on each side cross over. Two minus two is zero. The balance stays the same even though individual particles cross."
+  },
+  "osmosis": {
+    "left": "Particles on left",
+    "right": "Particles on right",
+    "first": "Final left volume",
+    "second": "Final right volume",
+    "task": "Split 10 mOsm to end up with three times as much water on the left. Can whole mOsm do it? Compare 7 and 8.",
+    "solution": "A ratio of 3 to 1 requires 7.5 and 2.5 mOsm. With 7 on the left the volumes are 1.4 and 0.6 L. With 8 they are 1.6 and 0.4 L. The exact solution lies between settings."
+  },
+  "tonicity": {
+    "permeant": "External urea",
+    "trapped": "Effective concentration",
+    "relative": "Final cell volume",
+    "task": "Compare 0 and 60 mOsm/L of permeant solute. Why does cell volume rise despite the same initial total osmolarity?",
+    "solution": "Once the permeant solute equilibrates, 240 instead of 300 mOsm/L remain effective outside. The cell needs 300/240 = 1.25 times its starting volume. The model allows unlimited stretching."
+  },
+  "compartments": {
+    "total": "Body water",
+    "inside": "Inside cells",
+    "outside": "Outside cells",
+    "plasma": "Of that, in plasma",
+    "tissue": "Of that, in tissues",
+    "task": "Choose 48 L. Which two sums give 48 L without counting any water twice?",
+    "solution": "32 L inside plus 16 L outside gives 48 L. Replace the 16 L with about 3.43 L in plasma and 12.57 L in tissues. This model keeps the example proportions fixed."
+  },
+  "tracer": {
+    "total": "Whole-water tracer",
+    "extra": "Extracellular tracer",
+    "water": "Total water",
+    "outside": "Outside cells",
+    "inside": "Inside cells",
+    "task": "Raise the second tracer amount by 4 mg at unchanged measured concentration. What happens to the calculated intracellular space?",
+    "solution": "4 mg ÷ 2 mg/L adds 2 L to the estimated extracellular space. The intracellular estimate falls from 28 to 26 L. Subtraction carries the second estimate’s error over with the opposite sign."
+  },
+  "distribution": {
+    "gain": "Water absorbed",
+    "osm": "Effective osmolarity",
+    "cells": "Inside cells",
+    "outside": "Outside cells",
+    "task": "How does an extra 1.5 L distribute at equilibrium? Use the trapped solute amounts to explain the split.",
+    "solution": "8,400 of 12,600 mOsm are inside. At equal final concentrations the cells hold two thirds of the water, or 29 L. Cells gain 1 L and the extracellular space gains 0.5 L."
+  },
+  "capillary": {
+    "lymph": "Lymph drainage",
+    "net": "Change in tissue water",
+    "task": "Find the drainage rate that keeps the tissue pool constant. What would a negative value mean?",
+    "solution": "At 3 L/d filtration and drainage match. At 3.2 L/d tissue water falls by 0.2 L per day for as long as these flows persist."
+  },
+  "membrane": {
+    "cycles": "Pump cycles",
+    "na": "Na⁺ out",
+    "k": "K⁺ in",
+    "atp": "ATP used",
+    "net": "Net positive charges out",
+    "task": "How many ions move in six cycles? Compare that count with net charge transfer.",
+    "solution": "18 Na⁺ out and 12 K⁺ in make 30 crossings. Direction matters for charge transfer. The net movement is six positive elementary charges outwards."
+  },
+  "potential": {
+    "outside": "External K⁺",
+    "ratio": "Outside / inside",
+    "voltage": "Equilibrium potential",
+    "task": "Compare 2, 4 and 8 mmol/L outside. What stays the same at each doubling?",
+    "solution": "Each doubling shifts the potential in the positive direction by 61.5 mV × log₁₀(2) ≈ 18.5 mV. Equal factors give equal steps on a logarithmic scale."
+  },
+  "intestine": {
+    "sugar": "Glucose molecules",
+    "sodium": "Sodium ions",
+    "pairs": "Coupled transport cycles",
+    "left": "Glucose left",
+    "free": "Na⁺ left",
+    "task": "With six glucose molecules, raise sodium from ten to eleven and then twelve ions. When can another cycle occur?",
+    "solution": "Eleven ions allow five complete cycles. The sixth glucose molecule can follow only with the twelfth ion. The amount of water cannot be inferred from that count alone."
+  },
+  "filtration": {
+    "gfr": "Filtration rate",
+    "fraction": "Filtration fraction",
+    "daily": "Daily filtrate",
+    "task": "Choose 100 mL/min. What share of the plasma flow enters the capsule? How much filtrate forms per day?",
+    "solution": "100 of 625 mL is 16%. Over 1,440 minutes that makes 144,000 mL or 144 L of filtrate. Reabsorbed water can return to the kidney."
+  },
+  "load": {
+    "gfr": "Filtration rate",
+    "sodium": "Plasma sodium",
+    "minute": "Filtered per minute",
+    "daily": "Filtered per day",
+    "task": "Find two different settings giving 18 mmol/min. What makes the loads equal?",
+    "solution": "120 mL/min at 150 mmol/L and 125 mL/min at 144 mmol/L both give 18 mmol/min. One factor offsets the change in the other."
+  },
+  "balance": {
+    "back": "Reabsorption of X",
+    "secreted": "Secretion of X",
+    "excreted": "Excretion of X",
+    "clearance": "Clearance of X",
+    "task": "Keep excretion at 8 mg/min while raising secretion to 6 mg/min. What else has to change?",
+    "solution": "With 100 mg/min filtered, 98 mg/min must now return to blood. 100 − 98 + 6 = 8. At 1 mg/mL in plasma the clearance remains 8 mL/min. This value alone cannot identify both flows."
+  },
+  "proximal": {
+    "recovered": "Fraction reclaimed",
+    "returned": "Water reclaimed",
+    "left": "Water in tubule",
+    "osmoles": "Solute in tubule",
+    "task": "Change from 65 to 75%. Divide the remaining quantities to check whether the tubular concentration changes.",
+    "solution": "45 L and 13,500 mOsm remain per day. 13,500 ÷ 45 still gives 300 mOsm/L because water and solutes decrease in the same proportion here."
+  },
+  "loop": {
+    "salt": "Solute to tissue",
+    "left": "Left in tubule",
+    "concentration": "Per litre in tubule",
+    "task": "How much must leave this litre to halve its concentration? Why does water stay behind?",
+    "solution": "150 of 300 mOsm must leave. The thick ascending limb has very low permeability to water. The model therefore keeps exactly 1 L in the segment."
+  },
+  "clearance": {
+    "urine": "Urine osmolality",
+    "flow": "Urine flow",
+    "osm": "Osmolar clearance",
+    "free": "Free water clearance",
+    "task": "Compare 600 mOsm/kg at 1 mL/min with 150 mOsm/kg at 4 mL/min. Which quantity changes sign?",
+    "solution": "Both products give an osmolar clearance of 2 mL/min under the same approximation. Subtracting it from urine flow gives first −1, then +2 mL/min. Urine flows out in both cases."
+  },
+  "volume": {
+    "space": "Extracellular volume",
+    "concentration": "Sodium concentration",
+    "task": "Go from 14 to 15 L. How much sodium has disappeared when the concentration falls?",
+    "solution": "None. Dividing 1,960 mmol by 14 L gives 140 mmol/L and by 15 L about 130.67 mmol/L. This is a single compartment with no exchange with cells."
+  },
+  "aldosterone": {
+    "percent": "Fraction reabsorbed",
+    "back": "Back to blood",
+    "lost": "Excreted",
+    "task": "Raise reabsorption from 95 to 98%. By what percentage does excretion fall?",
+    "solution": "2 mmol remain instead of 5. The drop of 3 mmol is 3/5 = 60% of the original excretion. Reabsorption rose by three percentage points. The two comparisons use different denominators."
+  },
+  "feedback": {
+    "urine": "Sodium in urine",
+    "output": "Total output",
+    "change": "Change in stores",
+    "task": "Set the balance to zero after a day with a gain of 10 mmol. Have those 10 mmol now left the body?",
+    "solution": "110 mmol in urine plus 10 mmol in other losses match only the new intake. Returning to the original amount also requires a negative balance, such as a day at −10 mmol."
+  },
+  "sweat": {
+    "litres": "Sweat volume",
+    "concentration": "Sodium in sweat",
+    "amount": "Amount of sodium",
+    "sodium": "Sodium mass",
+    "task": "Halve the volume and double the concentration. What happens to water and sodium losses?",
+    "solution": "0.5 L × 80 mmol/L again gives 40 mmol or 920 mg of sodium. Water loss is about half as large. Concentration alone tells us little about the mass lost."
+  },
+  "cooling": {
+    "sweat": "Sweat in one hour",
+    "percent": "Fraction evaporated",
+    "mass": "Water evaporated",
+    "heat": "Heat of evaporation",
+    "power": "Mean power",
+    "task": "Compare 0.5 kg at 60% with 1 kg at 30%. How can twice the water loss give the same cooling?",
+    "solution": "In both cases 300 g evaporates, taking about 720 kJ in an hour or 200 W on average. Extra liquid dripping away contributes nothing to this evaporative power."
+  },
+  "losses": {
+    "osm": "Solute in the lost litre",
+    "left": "Left in body",
+    "concentration": "New osmolarity",
+    "task": "Compare losing one litre at 0, 80 and 300 mOsm/L. When does concentration stay the same despite volume loss?",
+    "solution": "Only at 300 mOsm/L do solute amount and volume fall in the same proportion. At 0 and 80 the body loses proportionally more water. The remaining fluid is more concentrated."
+  },
+  "day": {
+    "drink": "Drinks",
+    "skin": "Loss through skin",
+    "input": "Water entering",
+    "output": "Water leaving",
+    "change": "Daily balance",
+    "task": "Raise skin losses by 0.4 L. If the other terms stay fixed, how would urine loss have to change to balance the day without extra drinks?",
+    "solution": "The balance becomes −0.4 L. A decrease in urine from 1.5 to 1.1 L would balance it. This is an arithmetic possibility. The model holds urine output fixed."
+  },
+  "turnover": {
+    "days": "Elapsed time",
+    "times": "Pool volumes exchanged",
+    "fraction": "Initial label remaining",
+    "task": "Compare days 12 and 24. Why is there still label after one pool volume has passed through?",
+    "solution": "Newly arrived water can leave the well-mixed pool too. After 12 days the fraction is e⁻¹ ≈ 37%, after 24 days e⁻² ≈ 14%. The pool itself stays at 42 L."
+  },
+  "samples": {
+    "water": "Water in daily urine",
+    "concentration": "Urine osmolality",
+    "task": "What happens to the same solute amount in 0.5 instead of 2 kg of water? Which quantity quadruples?",
+    "solution": "600 mOsm in 0.5 kg gives 1,200 mOsm/kg, versus 300 mOsm/kg in 2 kg. The concentration per mass of water quadruples. Daily solute output stays the same."
+  },
+  "scale": {
+    "after": "Final mass",
+    "other": "Other net losses",
+    "difference": "Drop on scales",
+    "sweat": "Estimated sweat",
+    "task": "Set final mass to 70 kg. How can sweat be lost even when the reading stays the same?",
+    "solution": "With 0.4 kg entering and 0.1 kg lost in urine, 0.3 kg remains for sweat if other losses are zero. Accounting for 0.1 kg of other net losses lowers the estimate to 0.2 kg."
+  },
+  "label": {
+    "volume": "Volume",
+    "sodium": "Sodium",
+    "equivalent": "Salt equivalent",
+    "task": "What volume at 120 mg sodium per litre gives a salt equivalent of 150 mg?",
+    "solution": "150 ÷ 2.5 = 60 mg of sodium. At 120 mg/L this corresponds to 0.5 L. The conversion convention cannot tell you which counterions are present."
+  },
+  "walk": {
+    "absorbed": "Water absorbed into the body",
+    "pool": "Body water",
+    "osm": "Effective osmolarity",
+    "missing": "Sodium lost",
+    "inside": "Inside cells",
+    "outside": "Outside cells",
+    "task": "Go from 0 to 1 L. When do you reach the initial 300 mOsm/L again? Compare this with the point when body water is back to 42 L.",
+    "solution": "At about 0.73 L absorbed, 12,520 ÷ 41.73 ≈ 300. The neighbouring settings are 0.70 and 0.75 L. At 1 L there are 42 L again but only 298.1 mOsm/L. About 28.18 L are inside cells and 13.82 L outside. The same 40 mmol of sodium are missing at both points."
+  }
+}

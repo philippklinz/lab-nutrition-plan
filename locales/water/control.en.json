@@ -1,0 +1,378 @@
+[
+  {
+    "id": "thirst",
+    "short": "Thirst and vasopressin",
+    "title": "Why does thirst ease as soon as you start drinking?",
+    "lead": "You take your first sips of water after a walk in the heat. You may already feel less thirsty before the water from the glass has spread through your body.",
+    "body": "As you swallow, signals from your mouth and throat tell your brain that water is on its way. Your brain combines this early information with signals about the composition of your blood.",
+    "steps": [
+      [
+        "When nerve cells shrink",
+        "Losing a lot of water in relation to salt raises the effective osmolality of the fluid outside cells. Each kilogram of water now contains more particles that cannot readily cross the cell membrane on this timescale. Certain nerve cells in the forebrain lose water by osmosis too. These cells, called osmoreceptors, change their electrical activity as they shrink and pass the signal on."
+      ],
+      [
+        "Two ways to conserve water",
+        "The signal stimulates thirst and reaches the hypothalamus, a region at the base of the brain. Nerve cells there make the hormone arginine vasopressin (AVP), also known as antidiuretic hormone (ADH). Their nerve endings in the back of the pituitary gland release more AVP into the blood. This allows the collecting ducts to return more water to the body."
+      ],
+      [
+        "What changes after you swallow",
+        "Early signals can dampen both thirst and AVP release. Later, water enters the blood from the gut. As effective osmolality falls, the osmoreceptors take up water again. This weakens the original stimulus. A response that reduces the stimulus that triggered it is called negative feedback."
+      ]
+    ],
+    "example": [
+      "Thirst and blood measurements over time",
+      "Thompson and colleagues studied seven people whose blood sodium concentration was temporarily raised. Thirst and AVP levels fell within five minutes of starting to drink. Even after 20 minutes, the change in mean plasma osmolality from 306 to 304 mOsm/kg was too small to distinguish reliably from chance variation. This supports the idea of an early signal. How much water had already been absorbed remains an open question."
+    ],
+    "check": [
+      "A substance raises measured osmolality but rapidly reaches the same concentration on both sides of the osmoreceptor membrane. What would you expect once this happens?",
+      "The substance alone cannot keep the cells shrunken. Its contribution to measured osmolality therefore provides no lasting osmotic stimulus for thirst."
+    ],
+    "related": [
+      [
+        "Control engineering · Feedforward control",
+        "Acting on an expected change before it occurs can compensate for a delay. Swallowing gives an early indication of what to expect. Osmolality later reveals the outcome."
+      ]
+    ],
+    "sources": [
+      [
+        "Endotext · How the brain makes and releases vasopressin",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/"
+      ],
+      [
+        "Leib and colleagues · How the brain combines signals from the blood and throat",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5957508/"
+      ],
+      [
+        "Thompson and colleagues · Thirst and vasopressin after drinking begins",
+        "https://pubmed.ncbi.nlm.nih.gov/3591984/"
+      ]
+    ]
+  },
+  {
+    "id": "volume",
+    "short": "Arterial filling",
+    "title": "Why might the body conserve water even when salt concentration stays the same?",
+    "lead": "Imagine losing fluid with the same composition as the fluid outside your cells. Concentrations initially stay the same. Yet there may now be too little fluid in the circulation.",
+    "body": "Blood vessels that carry blood away from the heart are called arteries. The heart pumps blood through them to the organs. The term effective arterial blood volume describes how well the arteries are filled for this purpose. It also depends on how well the heart pumps and how wide the blood vessels are.",
+    "steps": [
+      [
+        "What the artery wall senses",
+        "When blood pressure rises, it stretches the elastic wall of an artery. Nerve endings called baroreceptors sense this stretch in the carotid arteries in the neck and in the arch of the aorta, the main artery leaving the heart. As pressure falls, the walls stretch less. The receptors send fewer electrical impulses per second to the brain."
+      ],
+      [
+        "How the circulation responds",
+        "The brain increases activity in the sympathetic nervous system, part of the nervous system that works without conscious control. The heart beats faster and many blood vessels narrow. Both responses help maintain pressure. A substantial fall in pressure can also increase vasopressin release even if effective osmolality has stayed the same. This helps the kidneys conserve water."
+      ],
+      [
+        "How sodium affects volume",
+        "Sodium and the ions that balance its charge stay mainly outside cells. Suppose the kidneys retain more of these ions and the body takes in and retains enough water to keep the concentration roughly constant. The volume of fluid outside cells must increase. This can expand plasma volume too. Sodium concentration alone tells you little about how well the arteries are filled."
+      ]
+    ],
+    "example": [
+      "The same amount of sodium in two model compartments",
+      "Imagine distributing 1,960 mmol of sodium in 14 L in one case and in 15 L in another. You get 1,960 mmol ÷ 14 L = 140 mmol/L and 1,960 mmol ÷ 15 L ≈ 130.67 mmol/L. The second compartment contains just as much sodium. This comparison is between two solutions. In the body, some of the water you drink would also enter cells."
+    ],
+    "check": [
+      "A model compartment holds 14 L with a sodium concentration of 140 mmol/L. One litre of this solution is lost. What change would a concentration measurement alone miss?",
+      "The compartment has lost 1 L of fluid and 140 mmol of sodium. The remaining 1,820 mmol in 13 L still give 140 mmol/L. In the circulation, a decrease in stretch could still signal the loss."
+    ],
+    "related": [
+      [
+        "Mechanics · Vascular compliance",
+        "How much a vessel changes volume for a given change in pressure depends on the properties of its wall. This is why pressure and volume measurements are not interchangeable."
+      ]
+    ],
+    "sources": [
+      [
+        "Body fluids and salt metabolism · Effective circulating volume",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2784783/"
+      ],
+      [
+        "StatPearls · Stretch in the carotid artery and the baroreceptor reflex",
+        "https://www.ncbi.nlm.nih.gov/books/NBK537223/"
+      ],
+      [
+        "Endotext · Blood pressure as a stimulus for vasopressin release",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/"
+      ]
+    ]
+  },
+  {
+    "id": "renin",
+    "short": "Renin and angiotensin",
+    "title": "How can the kidneys influence blood pressure throughout the body?",
+    "lead": "At the end of the ascending limb of the loop of Henle, the tubule passes close to its own glomerulus again. Cells in the tubule can signal to neighbouring cells in the blood vessel how concentrated the salt solution is at this point.",
+    "body": "Cells in the wall of the vessel supplying the glomerulus release renin. Renin is an enzyme, a protein that speeds up a particular chemical reaction. It starts a chain of reactions in the blood.",
+    "steps": [
+      [
+        "Three signals for more renin",
+        "The cells can release more renin if pressure falls in the incoming vessel or if the sympathetic nervous system sends stronger signals to the kidney. A third signal comes from a group of specialised cells in the tubule called the macula densa. These cells take up sodium and chloride along with potassium through the transporter NKCC2. When salt transport falls, they release local chemical messengers that stimulate renin release."
+      ],
+      [
+        "Two cuts in the bloodstream",
+        "The liver releases a protein called angiotensinogen into the blood. Renin cuts off a short piece called angiotensin I. A second enzyme, angiotensin-converting enzyme (ACE), trims this piece further to produce the active messenger angiotensin II."
+      ],
+      [
+        "Blood vessels, brain and adrenal glands",
+        "Angiotensin II narrows small arteries. This increases resistance to blood flow and helps maintain pressure. In the brain, angiotensin II can contribute to thirst. The size of this effect in humans remains uncertain. Just above the kidneys sit two small glands, the adrenal glands. Angiotensin II stimulates their outer layer to release the hormone aldosterone. This whole pathway is called the renin–angiotensin–aldosterone system (RAAS)."
+      ]
+    ],
+    "example": [
+      "Less salt reaches the macula densa",
+      "In two model cases, 100 units of salt enter the tubule over the same period. Before the fluid reaches the macula densa, the kidney reabsorbs 80 units in one case and 90 in the other. That leaves 20 or 10 units. At the same fluid flow rate, the local salt concentration is half as high in the second case. The stimulus for renin release can therefore increase even with the same filtered load."
+    ],
+    "check": [
+      "In a model, renin still works but the second cut never happens. Which product still forms and which effect on blood vessels is missing?",
+      "Renin continues to produce angiotensin I. Without the cut by ACE, this pathway produces no new angiotensin II, so the contribution it would make to narrowing blood vessels is lost."
+    ],
+    "related": [
+      [
+        "Biochemistry · Proteolysis",
+        "Cutting a protein chain can release shorter pieces with effects of their own. The position of the cut determines which fragment an enzyme releases."
+      ]
+    ],
+    "sources": [
+      [
+        "Macula densa · Salt transport and local signals for renin release",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577295/"
+      ],
+      [
+        "StatPearls · Reactions and effects of the renin–angiotensin system",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK470410/"
+      ],
+      [
+        "Leib and colleagues · Angiotensin II and thirst in humans and other animals",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5957508/"
+      ]
+    ]
+  },
+  {
+    "id": "aldosterone",
+    "short": "Aldosterone and K⁺",
+    "title": "How does sodium reabsorption help the kidney secrete potassium?",
+    "lead": "By the time fluid reaches the last part of the distal tubule, the kidney has already taken back most of the filtered sodium. A small change on the final stretch can therefore make a large difference to excretion.",
+    "body": "Aldosterone acts in the late distal tubule and the collecting duct. Think back to a principal cell in the collecting duct. Sodium can pass through this cell from the fluid in the duct to the surrounding tissue while potassium travels in the opposite direction.",
+    "steps": [
+      [
+        "Two sides of the principal cell",
+        "The basolateral membrane faces the tissue. Here, the sodium–potassium pump moves sodium out of the cell and potassium in. This keeps sodium concentration low inside the cell. On the apical side, sodium flows into the cell from the lumen through the epithelial sodium channel (ENaC). The pump can then keep passing sodium to the tissue."
+      ],
+      [
+        "What aldosterone changes",
+        "Inside the cell, aldosterone binds to a specific protein, its receptor. This influences which proteins the cell makes. Some of them keep more ENaC channels in the membrane, allowing more sodium to return to the body. ADH mainly controls water permeability here by promoting the insertion of aquaporin 2. There is therefore no fixed amount of water that follows each sodium ion."
+      ],
+      [
+        "How a voltage favours potassium secretion",
+        "As sodium leaves the lumen it takes positive charge with it. The lumen becomes electrically more negative relative to the tissue. This favours the movement of positively charged potassium ions from the potassium-rich cell into the lumen through separate channels such as ROMK. How much potassium enters the lumen also depends on how much sodium arrives here and how fast the fluid carries secreted potassium away."
+      ]
+    ],
+    "example": [
+      "Reabsorbing three more millimoles",
+      "In a fixed period, 100 mmol of sodium reach the final segment in our model. Reabsorbing 95 mmol leaves 100 − 95 = 5 mmol for the urine. Reabsorbing 98 mmol leaves 2 mmol. Excretion falls by 3 out of 5 mmol. The drop is 3 ÷ 5 = 0.60, or 60%. We assume no sodium is added along the way."
+    ],
+    "check": [
+      "Does reabsorbing an extra 3 mmol of sodium mean that exactly 3 mmol more potassium will appear in the urine?",
+      "No. Sodium and potassium pass through separate channels. Voltage links the two currents, but potassium concentrations and fluid flow also influence secretion."
+    ],
+    "related": [
+      [
+        "Electricity · Current and voltage",
+        "Several types of ion can carry electric charge. A common voltage links their currents without fixing the ratio of the amounts of any two ions that move."
+      ]
+    ],
+    "sources": [
+      [
+        "Principal cells in the collecting duct · Aldosterone, ENaC and water channels",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/"
+      ],
+      [
+        "Potassium transport · Voltage, sodium delivery and fluid flow in the nephron",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7769543/"
+      ]
+    ]
+  },
+  {
+    "id": "feedback",
+    "short": "Sodium balance",
+    "title": "What prompts the kidneys to excrete more sodium again?",
+    "lead": "When the body retains extra sodium today, the kidneys may excrete more of it tomorrow. Signals from the heart play a part in this response.",
+    "body": "The excretion of sodium in urine is called natriuresis. To work out sodium balance for the whole body, subtract all losses from the amount taken in over the same period. Losses include sodium in sweat and stools.",
+    "steps": [
+      [
+        "A message from the atria",
+        "As the body retains more salt and water, more blood may return to the heart. This stretches the walls of the atria, the two chambers that receive incoming blood. Their muscle cells release more of a hormone called atrial natriuretic peptide (ANP). It reduces sodium reabsorption in the kidney tubules and can reduce renin release."
+      ],
+      [
+        "When pressure in the kidney rises",
+        "A rise in the pressure driving blood through the kidney can cause it to excrete more sodium. This is called pressure natriuresis. Filtration can stay the same. If the tubules take back a smaller fraction of the same filtered load, more sodium remains in the urine. Local chemical messengers in kidney tissue can slow reabsorption."
+      ],
+      [
+        "How retention eases",
+        "As the kidneys excrete more sodium and water, the atria may fill less. This weakens the stimulus for ANP release. Such negative feedback takes time. Following a change in intake, average excretion can take several days to adjust."
+      ]
+    ],
+    "example": [
+      "Two days with the same intake",
+      "Suppose 120 mmol of sodium enter the body on the first day. The body loses 100 mmol in urine and 10 mmol by other routes. The balance is 120 − 100 − 10 = +10 mmol. On day two, only the urinary loss changes, rising to 110 mmol. Now 120 − 110 − 10 = 0 mmol. Total sodium in the body stays constant that day, still 10 mmol above the starting amount."
+    ],
+    "check": [
+      "On day three, intake is still 120 mmol and other losses are still 10 mmol. How much sodium would have to appear in the urine for the balance over all three days to be zero?",
+      "120 mmol. The balance that day would be 120 − 120 − 10 = −10 mmol. Together the three days give +10 + 0 − 10 = 0 mmol."
+    ],
+    "related": [
+      [
+        "Mathematics · Amount and rate of change",
+        "The slope of a graph of sodium content against time shows the balance per unit time. A horizontal section can be at any height, including above the starting level."
+      ]
+    ],
+    "sources": [
+      [
+        "ANP · Release from the heart and action in the kidney",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8950497/"
+      ],
+      [
+        "Pressure natriuresis · How the kidney adjusts sodium reabsorption",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4198007/"
+      ],
+      [
+        "Systematic review · Timing of sodium intake and urinary sodium excretion",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8030843/"
+      ]
+    ]
+  },
+  {
+    "id": "sweat",
+    "short": "Salt in sweat",
+    "title": "Why does sweat usually contain less salt than blood plasma?",
+    "lead": "On your walk, small drops form on your forehead. On the short journey through your skin, the sweat glands have already taken some salt back from the fluid.",
+    "body": "The glands that do most of the cooling are called eccrine sweat glands. Each is a thin tube. A coiled end deep in the skin produces the fluid. A duct carries it to the surface.",
+    "steps": [
+      [
+        "How sweat first forms",
+        "In response to a nerve signal, cells in the coil release chloride into the hollow centre. Sodium follows, mainly through the gaps between cells. The dissolved ions draw in water from the surrounding tissue by osmosis. This initial fluid, called primary sweat, is roughly isotonic with blood plasma."
+      ],
+      [
+        "What the duct takes back",
+        "In the duct, sodium enters cells in the wall through ENaC channels. Sodium–potassium pumps move it on into the tissue. Chloride returns through chloride channels called CFTR. The duct wall lets very little water follow. The sweat has lost salt while its volume has barely changed. By the time it reaches the surface it is usually hypotonic relative to plasma."
+      ],
+      [
+        "Why the concentration varies",
+        "When more sweat flows through the duct per minute in the same person, sodium delivery often rises faster than reabsorption. The duct takes back a smaller fraction. As the body adapts to heat over time, the glands may recover more salt at a given flow rate. Sweat composition also varies between people."
+      ]
+    ],
+    "example": [
+      "Sodium in a litre of sweat",
+      "In this example, sweat from the whole body contains an average of 40 mmol of sodium per litre. Losing 1 L of sweat means losing 1 L × 40 mmol/L = 40 mmol of sodium. One millimole of sodium weighs about 23 mg. That gives 40 mmol × 23 mg/mmol = 920 mg of sodium. The amount of chloride may differ from 40 mmol because other ions also contribute to charge balance."
+    ],
+    "check": [
+      "In a second example the body loses 1.5 L of sweat containing 30 mmol/L of sodium. Is the sodium loss smaller than with 1 L at 40 mmol/L?",
+      "It is larger. Multiplying 1.5 L × 30 mmol/L gives 45 mmol. The larger volume more than offsets the lower concentration."
+    ],
+    "related": [
+      [
+        "Analytical chemistry · Pooled samples",
+        "Each sample in a mixture contributes to the mean in proportion to its volume. A single sample from the forehead tells you little about the average composition of sweat from the whole body."
+      ]
+    ],
+    "sources": [
+      [
+        "Baker and Wolfe · Ion channels, sweat flow and heat acclimation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7125257/"
+      ],
+      [
+        "Baker · Measuring sweat sodium concentration and understanding variation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5371639/"
+      ]
+    ]
+  },
+  {
+    "id": "cooling",
+    "short": "Evaporative cooling",
+    "title": "Why does a drop on your skin cool you differently from one that drips off?",
+    "lead": "Both drops cost your body water. How much heat they take from you depends on the fraction of water that evaporates directly from your skin.",
+    "body": "As you walk, your muscles turn some of the energy from nutrients into movement. Much of the energy is released as heat. Blood carries heat from deep inside the body to the skin, where it can pass into sweat.",
+    "steps": [
+      [
+        "Water turns to vapour",
+        "To escape from the liquid, water molecules must overcome the attraction of their neighbours. They take up energy from their surroundings, for instance from the skin. The energy required for this change to a gas is called the latent heat of vaporisation. At skin temperature we use a rounded value of 2,400 kilojoules (kJ) per kilogram of water. If the drop only evaporates once it reaches the ground, its surroundings there supply most of this energy."
+      ],
+      [
+        "What humid air changes",
+        "Molecules leave wet skin while others return from the air. The share of air pressure due to water vapour is called water vapour pressure. At a given skin temperature, the closer this pressure in the air gets to the value at the wet skin, the less water evaporates overall. In humid, still air, much of the sweat can therefore run off even when the glands are working hard."
+      ],
+      [
+        "Accounting for heat",
+        "Add heat gained from sources such as sunlight to the heat produced by metabolism. Subtract all heat losses, including evaporation from the skin. A positive remainder means the body stores heat. Even if you know how much sweat evaporates, you need the full heat balance to tell whether the body warms up."
+      ]
+    ],
+    "example": [
+      "Cooling power over one hour",
+      "In one hour the body produces 0.5 kg of sweat. In our model 60% evaporates from the skin. We treat sweat as water and assume the skin supplies all the energy for evaporation. The mass that evaporates is 0.5 kg × 0.60 = 0.30 kg. This removes 0.30 kg × 2,400 kJ/kg = 720 kJ from the skin. Power is energy per unit time. One watt (W) is one joule per second. We use 1 kJ = 1,000 J and 3,600 seconds per hour. Average cooling power is 720,000 J ÷ 3,600 s = 200 W."
+    ],
+    "check": [
+      "Again the body produces 0.5 kg of sweat in one hour. Only 30% evaporates from the skin. How do water loss and average evaporative cooling power change?",
+      "Water loss in the model stays at 0.5 kg. The mass that evaporates halves to 0.15 kg, so the cooling power halves to 100 W."
+    ],
+    "related": [
+      [
+        "Meteorology · Wet-bulb temperature",
+        "A thermometer with a wet bulb exposed to moving air cools by evaporation. The difference from the reading of a dry thermometer depends on how much water vapour the air already contains."
+      ]
+    ],
+    "sources": [
+      [
+        "Human heat balance · Latent heat of vaporisation and sweat that drips off",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397408/"
+      ],
+      [
+        "Temperature regulation · Heat production, humidity and limits to evaporation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/"
+      ]
+    ]
+  },
+  {
+    "id": "losses",
+    "short": "Comparing fluid losses",
+    "title": "How can the body lose salt yet its fluids become more concentrated?",
+    "lead": "Each drop of sweat during your walk in the heat carries away some salt. The concentration left behind depends on how many dissolved particles leave with each litre of water.",
+    "body": "Return to the model with 42 L of body water. Both the 28 L inside cells and the 14 L outside contain 300 mOsm/L of effective solutes. Together that gives 42 L × 300 mOsm/L = 12,600 mOsm. We consider one loss at a time, with no drinking or other losses.",
+    "steps": [
+      [
+        "Two limiting cases for one litre",
+        "If only water is lost, all 12,600 mOsm remain in 41 L. That gives about 307.3 mOsm/L. Losing 1 L of isotonic fluid also removes 300 mOsm. That leaves 12,300 mOsm ÷ 41 L = 300 mOsm/L again. Here volume falls while concentration stays the same."
+      ],
+      [
+        "Sweat falls between the two cases",
+        "For simplicity, let the litre of sweat contain only 40 mmol of sodium chloride behaving as an ideal solute. Its 40 mmol of sodium ions and 40 mmol of chloride ions together give 80 mOsm. The sodium ions already count towards that total. The loss is therefore 220 mOsm smaller than in the isotonic case. Those extra 220 mOsm stay in the remaining 41 L."
+      ],
+      [
+        "Why cells give up water",
+        "The sweat glands remove hypotonic fluid from the compartment outside the cells. This raises the concentration of effective solutes there. With no pressure difference in the model, water leaves cells until the concentrations match. Now you can divide the total amount of solute left by the total water left. You cannot infer blood sodium concentration from this total for all effective solutes alone."
+      ]
+    ],
+    "example": [
+      "How the two compartments share the loss",
+      "We have 12,600 − 80 = 12,520 mOsm in 41 L, or about 305.4 mOsm/L. The cells still contain 28 L × 300 mOsm/L = 8,400 mOsm. To find their new volume, divide amount by concentration. This gives 8,400 mOsm ÷ (305.4 mOsm/L) ≈ 27.5 L. Outside the cells that leaves 41 − 27.5 = 13.5 L. Each compartment has lost about half a litre in this case."
+    ],
+    "check": [
+      "Another model fluid contains 150 mOsm/L. After a loss of 1 L, how would the final concentration compare with the results for sweat at 80 mOsm/L and for isotonic fluid?",
+      "It falls between them. There are 12,450 mOsm left in 41 L, or about 303.7 mOsm/L. For the same water loss, fewer particles remain than in the sweat example but more than after the isotonic loss."
+    ],
+    "related": [
+      [
+        "Mathematics · Weighted mean",
+        "The starting concentration is the mean of the concentrations in the lost and remaining fluids, weighted by volume. If the lost portion is below the mean, the rest must be above it."
+      ]
+    ],
+    "sources": [
+      [
+        "Nose and colleagues · Water shifts between body compartments during sweating",
+        "https://pubmed.ncbi.nlm.nih.gov/3403475/"
+      ],
+      [
+        "Body fluids and salt metabolism · Tonicity and different kinds of fluid loss",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2784783/"
+      ]
+    ]
+  }
+]

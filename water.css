@@ -1,0 +1,7 @@
+.water-cover text { fill: #e4f6fb; font-size: 24px; text-anchor: middle; }
+.water-cover .mint { fill: var(--mint); }
+.water-cover .dark, .water-plate .dark { fill: #0e2028; }
+.water-plate .purple { fill: var(--violet); }
+@media (max-width: 34rem) {
+  .water-cover text { font-size: 28px; }
+}

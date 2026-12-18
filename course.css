@@ -37,7 +37,7 @@
 }
 .course .course-length { margin-top:1.55rem; }
 .chapter-menu .menu-group { background:var(--mo-surface-2); padding:.78rem .875rem; }
-:is(.protein-cover,.fat-cover,.carb-cover,.energy-cover,.metabolic-cover,.digestive-cover,.vitamin-cover,.mineral-cover,.fibre-cover), :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) { border:0; margin:0; max-width:none; width:100%; min-width:0; }
+:is(.protein-cover,.fat-cover,.carb-cover,.energy-cover,.metabolic-cover,.digestive-cover,.vitamin-cover,.mineral-cover,.fibre-cover,.water-cover), :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) { border:0; margin:0; max-width:none; width:100%; min-width:0; }
 .course svg { display:block; width:100%; height:auto; }
 .course text { font-weight:700; font-family:"Liberation Sans Web", var(--math), var(--mo-font); }
 .course :is(h3,h4) { text-wrap:balance; margin-bottom:.65rem; }
@@ -53,9 +53,9 @@
   --mo-on-accent:var(--mo-bg);
   --mo-on-accent-hover:var(--mo-bg);
 }
-:is(.protein-stage,.fat-stage,.carb-stage,.energy-stage,.metabolic-stage,.digestive-stage,.vitamin-stage,.mineral-stage,.fibre-stage), :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth) { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
-:is(.protein-stage,.fat-stage,.carb-stage,.energy-stage,.metabolic-stage,.digestive-stage,.vitamin-stage,.mineral-stage,.fibre-stage) { border:1px solid var(--mo-border-strong); background:var(--mo-surface); }
-:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) {
+:is(.protein-stage,.fat-stage,.carb-stage,.energy-stage,.metabolic-stage,.digestive-stage,.vitamin-stage,.mineral-stage,.fibre-stage,.water-stage), :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth,.water-depth) { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+:is(.protein-stage,.fat-stage,.carb-stage,.energy-stage,.metabolic-stage,.digestive-stage,.vitamin-stage,.mineral-stage,.fibre-stage,.water-stage) { border:1px solid var(--mo-border-strong); background:var(--mo-surface); }
+:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) {
   background-color:#0e2028;
   background-image:linear-gradient(#84bdb911 1px, transparent 1px),linear-gradient(90deg,#84bdb911 1px,transparent 1px);
   background-size:24px 24px;
@@ -68,15 +68,15 @@
   grid-template-columns:minmax(0,1fr);
   gap:1.25rem;
 }
-:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) > * { width:100%; max-width:30rem; }
-:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) figcaption { color:#c2d7dd; line-height:1.52; font-size:1rem; text-wrap:pretty; }
-:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading,.metabolic-reading,.digestive-reading,.vitamin-reading,.mineral-reading,.fibre-reading), :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth) { font-size:1.0625rem; line-height:1.62; }
-:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading,.metabolic-reading,.digestive-reading,.vitamin-reading,.mineral-reading,.fibre-reading) { align-self:center; padding:var(--pad); }
-:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading,.metabolic-reading,.digestive-reading,.vitamin-reading,.mineral-reading,.fibre-reading) > div + div, :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth) > div > div + div { margin-top:1.45rem; }
-:is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth) { margin-top:2rem; gap:1.5rem clamp(2rem,4vw,4.125rem); }
-:is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check,.digestive-check,.vitamin-check,.mineral-check,.fibre-check) h4, :is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check,.digestive-check,.vitamin-check,.mineral-check,.fibre-check) summary { color:var(--mo-accent-active); }
-:is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check,.digestive-check,.vitamin-check,.mineral-check,.fibre-check) p { margin:0; }
-:is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check,.digestive-check,.vitamin-check,.mineral-check,.fibre-check) summary { padding:.65rem 0; font-size:1rem; }
+:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) > * { width:100%; max-width:30rem; }
+:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) figcaption { color:#c2d7dd; line-height:1.52; font-size:1rem; text-wrap:pretty; }
+:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading,.metabolic-reading,.digestive-reading,.vitamin-reading,.mineral-reading,.fibre-reading,.water-reading), :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth,.water-depth) { font-size:1.0625rem; line-height:1.62; }
+:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading,.metabolic-reading,.digestive-reading,.vitamin-reading,.mineral-reading,.fibre-reading,.water-reading) { align-self:center; padding:var(--pad); }
+:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading,.metabolic-reading,.digestive-reading,.vitamin-reading,.mineral-reading,.fibre-reading,.water-reading) > div + div, :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth,.water-depth) > div > div + div { margin-top:1.45rem; }
+:is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth,.water-depth) { margin-top:2rem; gap:1.5rem clamp(2rem,4vw,4.125rem); }
+:is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check,.digestive-check,.vitamin-check,.mineral-check,.fibre-check,.water-check) h4, :is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check,.digestive-check,.vitamin-check,.mineral-check,.fibre-check,.water-check) summary { color:var(--mo-accent-active); }
+:is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check,.digestive-check,.vitamin-check,.mineral-check,.fibre-check,.water-check) p { margin:0; }
+:is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check,.digestive-check,.vitamin-check,.mineral-check,.fibre-check,.water-check) summary { padding:.65rem 0; font-size:1rem; }
 .course .notes { margin-bottom:0; }
 .course .notes ul { margin-top:0; padding-inline-start:1.3rem; }
 
@@ -124,14 +124,14 @@
 .exam-data th { background:var(--mo-surface-2); }
 .exam-data :is(th,td) { padding:.55rem; border:1px solid var(--mo-border); }
 @media (max-width:60rem) {
-  :is(.protein-stage,.fat-stage,.carb-stage,.energy-stage,.metabolic-stage,.digestive-stage,.vitamin-stage,.mineral-stage,.fibre-stage),:is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth) { grid-template-columns:minmax(0,1fr); }
-  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) > * { max-width:27rem; }
-  :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth) { gap:1.45rem; }
+  :is(.protein-stage,.fat-stage,.carb-stage,.energy-stage,.metabolic-stage,.digestive-stage,.vitamin-stage,.mineral-stage,.fibre-stage,.water-stage),:is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth,.water-depth) { grid-template-columns:minmax(0,1fr); }
+  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) > * { max-width:27rem; }
+  :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth,.digestive-depth,.vitamin-depth,.mineral-depth,.fibre-depth,.water-depth) { gap:1.45rem; }
 }
 @media (max-width:38rem) {
-  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) { padding:.95rem .62rem; gap:.95rem; }
-  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) > :not(svg) { padding-inline:.35rem; }
-  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) figcaption { font-size:.94rem; }
+  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) { padding:.95rem .62rem; gap:.95rem; }
+  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) > :not(svg) { padding-inline:.35rem; }
+  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) figcaption { font-size:.94rem; }
   .exam-level > summary small { display:block; margin:.2rem 0 0 1.45rem; }
   .exam-data { font-size:.88rem; }
   .exam-data :is(th,td) { padding:.35rem; }
@@ -139,7 +139,7 @@
 }
 
 /* Align the full-width instruments with the text above and below them. */
-:is(.metabolic-prelude,.digestive-prelude,.vitamin-prelude,.mineral-prelude,.fibre-prelude) {
+:is(.metabolic-prelude,.digestive-prelude,.vitamin-prelude,.mineral-prelude,.fibre-prelude,.water-prelude) {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem clamp(2rem,4vw,4.125rem);
@@ -147,32 +147,32 @@
   line-height: 1.62;
   margin-bottom: 1.8rem;
 }
-:is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) text { fill: #e2f5fa; text-anchor: middle; font-size: 18px; }
-:is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) .tick { font: 700 15px var(--mo-mono); }
-:is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) .mint, :is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) strong { color: var(--mint); fill: var(--mint); }
-:is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) .gold { fill: var(--gold); }
-:is(.metabolic-results,.digestive-results,.vitamin-results,.mineral-results,.fibre-results) { margin: 0; }
-:is(.metabolic-results,.digestive-results,.vitamin-results,.mineral-results,.fibre-results) > div {
+:is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) text { fill: #e2f5fa; text-anchor: middle; font-size: 18px; }
+:is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) .tick { font: 700 15px var(--mo-mono); }
+:is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) .mint, :is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) strong { color: var(--mint); fill: var(--mint); }
+:is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) .gold { fill: var(--gold); }
+:is(.metabolic-results,.digestive-results,.vitamin-results,.mineral-results,.fibre-results,.water-results) { margin: 0; }
+:is(.metabolic-results,.digestive-results,.vitamin-results,.mineral-results,.fibre-results,.water-results) > div {
   display: flex;
   flex-wrap: wrap;
   gap: .3rem .6rem;
   padding: .62rem 0;
   align-items: baseline;
 }
-:is(.metabolic-results,.digestive-results,.vitamin-results,.mineral-results,.fibre-results) > div + div { border-top: 1px solid #37555c; }
-:is(.metabolic-results,.digestive-results,.vitamin-results,.mineral-results,.fibre-results) dd, :is(.metabolic-dial,.digestive-dial,.vitamin-dial,.mineral-dial,.fibre-dial) output {
+:is(.metabolic-results,.digestive-results,.vitamin-results,.mineral-results,.fibre-results,.water-results) > div + div { border-top: 1px solid #37555c; }
+:is(.metabolic-results,.digestive-results,.vitamin-results,.mineral-results,.fibre-results,.water-results) dd, :is(.metabolic-dial,.digestive-dial,.vitamin-dial,.mineral-dial,.fibre-dial,.water-dial) output {
   color: var(--mint);
   font: 700 1rem/1.5 var(--mo-mono), var(--math), sans-serif;
   margin-left: auto;
 }
-:is(.metabolic-dial,.digestive-dial,.vitamin-dial,.mineral-dial,.fibre-dial) {
+:is(.metabolic-dial,.digestive-dial,.vitamin-dial,.mineral-dial,.fibre-dial,.water-dial) {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   column-gap: .5rem;
   margin-bottom: .85rem;
 }
-:is(.metabolic-dial,.digestive-dial,.vitamin-dial,.mineral-dial,.fibre-dial) input {
+:is(.metabolic-dial,.digestive-dial,.vitamin-dial,.mineral-dial,.fibre-dial,.water-dial) input {
   margin: 0;
   grid-column: 1 / -1;
   width: 100%;
@@ -181,16 +181,16 @@
   cursor: pointer;
   accent-color: var(--mint);
 }
-:is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate) [data-adjust] strong { margin-right: .35rem; }
+:is(.metabolic-plate,.digestive-plate,.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) [data-adjust] strong { margin-right: .35rem; }
 @media (max-width: 60rem) {
-  :is(.metabolic-prelude,.digestive-prelude,.vitamin-prelude,.mineral-prelude,.fibre-prelude) { grid-template-columns: minmax(0,1fr); }
+  :is(.metabolic-prelude,.digestive-prelude,.vitamin-prelude,.mineral-prelude,.fibre-prelude,.water-prelude) { grid-template-columns: minmax(0,1fr); }
 }
 
-:is(.metabolic-solution,.digestive-solution,.vitamin-solution,.mineral-solution,.fibre-solution) summary { color: var(--mint); min-height: 44px; padding-block: .6rem; }
-:is(.metabolic-solution,.digestive-solution,.vitamin-solution,.mineral-solution,.fibre-solution) p { color: #e4f6fb; }
+:is(.metabolic-solution,.digestive-solution,.vitamin-solution,.mineral-solution,.fibre-solution,.water-solution) summary { color: var(--mint); min-height: 44px; padding-block: .6rem; }
+:is(.metabolic-solution,.digestive-solution,.vitamin-solution,.mineral-solution,.fibre-solution,.water-solution) p { color: #e4f6fb; }
 
 /* Topic indexes and alternate views. */
-:is(.vitamin-index-link,.mineral-index-link,.fibre-index-link) {
+:is(.vitamin-index-link,.mineral-index-link,.fibre-index-link,.water-index-link) {
   display: inline-flex;
   align-items: center;
   font-weight: 700;
@@ -215,14 +215,14 @@
 :is(.vitamin-index,.mineral-index,.fibre-index) b { color: var(--mint); font-size: 1.08rem; }
 :is(.vitamin-index,.mineral-index,.fibre-index) > div:last-child b { color: var(--gold); }
 :is(.vitamin-index,.mineral-index,.fibre-index) small { font: 700 .85rem var(--mo-mono); color: #b6d2d7; text-align: right; }
-:is(.vitamin-views,.mineral-views,.fibre-views) { display: flex; gap: .5rem; flex-wrap: wrap; }
-:is(.vitamin-views,.mineral-views,.fibre-views) button { flex: 1 1 auto; }
-:is(.vitamin-views,.mineral-views,.fibre-views) [aria-pressed="true"] { color: #0c3031; background: var(--mint); border-color: var(--mint); }
-:is(.vitamin-plate,.mineral-plate,.fibre-plate) [data-scene] p { color: #d3e6ee; line-height: 1.55; }
-:is(.vitamin-plate,.mineral-plate,.fibre-plate) [data-scene] svg { margin-bottom: .85rem; }
+:is(.vitamin-views,.mineral-views,.fibre-views,.water-views) { display: flex; gap: .5rem; flex-wrap: wrap; }
+:is(.vitamin-views,.mineral-views,.fibre-views,.water-views) button { flex: 1 1 auto; }
+:is(.vitamin-views,.mineral-views,.fibre-views,.water-views) [aria-pressed="true"] { color: #0c3031; background: var(--mint); border-color: var(--mint); }
+:is(.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) [data-scene] p { color: #d3e6ee; line-height: 1.55; }
+:is(.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) [data-scene] svg { margin-bottom: .85rem; }
 @media (max-width: 60rem) {
-  :is(.vitamin-cover,.mineral-cover,.fibre-cover) { max-width: 34rem; margin-inline: auto; }
+  :is(.vitamin-cover,.mineral-cover,.fibre-cover,.water-cover) { max-width: 34rem; margin-inline: auto; }
 }
 @media (max-width: 38rem) {
-  :is(.vitamin-plate,.mineral-plate,.fibre-plate) .mo-btn { padding-inline: .5rem; }
+  :is(.vitamin-plate,.mineral-plate,.fibre-plate,.water-plate) .mo-btn { padding-inline: .5rem; }
 }
