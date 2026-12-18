@@ -18,12 +18,13 @@ work without JavaScript.
 | 05 | [Fette](05_fette.html) | [Fats](05_fats.html) |
 | 06 | [Proteine](06_proteine.html) | [Proteins](06_proteins.html) |
 | 07 | [Vitamine](07_vitamine.html) | [Vitamins](07_vitamins.html) |
+| 08 | [Mineralstoffe und Spurenelemente](08_mineralstoffe.html) | [Minerals and trace elements](08_minerals.html) |
 
-The four remaining science topics, food explorer and meal planner are planned.
+The three remaining science topics, food explorer and meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 The nutrition mark returns to the current lab’s entry in the overview.
-Labs 01 through 07 share a chapter menu in the masthead. The menu follows the
+Labs 01 through 08 share a chapter menu in the masthead. The menu follows the
 current chapter while scrolling and shows the full list on demand. The
 content keeps the full page width. On smaller screens the button keeps
 the chapter number and the menu still lists every title.
@@ -268,6 +269,37 @@ Readers can check calculations and choices locally, assess their own written
 reasoning against individual criteria and return to the relevant chapters.
 The independent trial exercise uses fictional data. No answers or marks are stored.
 
+## Lab 08 · Minerals and trace elements
+
+A glass of mineral water and a bowl of lentils introduce the distinction
+between a food, a chemical element and the form in which that element occurs.
+The [directory](08_minerals.html#elements) links 17 symbols to the relevant
+lessons. It separates the special cases of fluoride, chromium and cobalt
+from the two groups of minerals in the course.
+
+| Chapters | Question to investigate |
+| --- | --- |
+| [01–08](08_minerals.html#mineral) | What changes when an atom becomes an ion? How do we count particles, charges and occupied sites? |
+| [09–16](08_minerals.html#release) | How does iron move from a lentil into haemoglobin? What determines how much oxygen a muscle receives? |
+| [17–24](08_minerals.html#calcium) | How can calcium contribute to a stable bone crystal and a brief signal in a muscle cell? |
+| [25–32](08_minerals.html#zinc) | What happens when an enzyme binds a metal or removes iodine from a particular site? What would establish an essential role? |
+| [33–40](08_minerals.html#electrolytes) | How do food labels, tracers, population measurements and trials answer different questions? |
+
+The 30 adjustable models include a [binding curve](08_minerals.html#binding),
+[oxygen release](08_minerals.html#affinity), [crystal composition](08_minerals.html#apatite)
+and [dual-tracer recovery](08_minerals.html#isotope). Six sets of alternate
+views and three fixed diagrams complement the experiments. The examples
+distinguish an internal transfer from a net gain, a measured concentration
+from a total amount and a model parameter from an observed value.
+
+Compare [equal calcium loads](08_minerals.html#availability) in a crossover
+study, then interpret event rates and the uncertainty of a rate ratio from
+a [cluster-randomised trial](08_minerals.html#evidence). The three
+[final tests](08_minerals.html#assessment) use fresh problems, ten per
+level. The page marks numerical and choice answers. Readers score their
+own explanations against explicit criteria and can revisit each topic.
+The exercises provide no personal intake targets or diagnoses.
+
 ## How we build a learning lab
 
 Two foods each provide 8 g of protein. Do they contain the same proteins?
@@ -450,8 +482,8 @@ breaks down, find the earliest missing step and improve the teaching there.
 - The [overview](templates/overview.html), [digestion](templates/digestion.html),
   [metabolism](templates/metabolism.html), [energy](templates/energy.html),
   [carbohydrates](templates/carbohydrates.html), [fats](templates/fats.html),
-  [proteins](templates/protein.html) and [vitamins](templates/vitamins.html)
-  templates share a [page shell](templates/page.html).
+  [proteins](templates/protein.html), [vitamins](templates/vitamins.html)
+  and [minerals](templates/minerals.html) templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
   chapter openings from the same IDs and short titles. Shared presentation
@@ -497,9 +529,9 @@ breaks down, find the earliest missing step and improve the teaching there.
   [tools/fat-figures.mjs](tools/fat-figures.mjs) draws the illustrations.
   Both language editions use [fats-model.js](fats-model.js).
   Run `node --test tests/fats.test.cjs` to check the models and assessment keys.
-- Labs 01, 02 and 07 share the [numeric exercise renderer](tools/experiment.mjs)
+- Labs 01, 02, 07 and 08 share the [numeric exercise renderer](tools/experiment.mjs)
   and [interactive controls](experiments.js).
-- Labs 01–07 share the [course layout](tools/course.mjs),
+- Labs 01–08 share the [course layout](tools/course.mjs),
   [styles](course.css), [test renderer](tools/assessment.mjs) and
   [browser scoring](assessment.js). Each lab has its own chapters and tasks.
 - Protein chapter texts, figure labels and tests are in [locales/proteins](locales/proteins/).
@@ -511,7 +543,14 @@ breaks down, find the earliest missing step and improve the teaching there.
   and trial results. The renderer and browser share the [calculations](vitamins-model.js)
   and [chart geometry](vitamins-charts.js). Run `node --test tests/vitamins.test.mjs`
   to check the directory, models, figures, study results and assessment keys.
-- Run `node tools/render-overview.mjs` to refresh all sixteen HTML files and
+- Edit the mineral chapters, labels and tests in [locales/minerals](locales/minerals/).
+  [tools/minerals.mjs](tools/minerals.mjs) renders the directory, lessons and figures.
+  The static and live examples share [calculations](minerals-model.js)
+  and [chart geometry](minerals-charts.js). The alternate views in Labs 07
+  and 08 use the same [renderer](tools/experiment.mjs).
+  Run `node --test tests/minerals.test.mjs` to check the element index, models,
+  conservation rules, study results and assessment keys.
+- Run `node tools/render-overview.mjs` to refresh all eighteen HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 
@@ -525,7 +564,7 @@ are listed below.
 ## Design and assets
 
 The header, title area and catalogue follow the [Early Earth overview](https://github.com/philippklinz/lab-early-earth/tree/b1b4b4453e737dbf6c6df02ff9d4c127978aae46).
-The nutrition mark, apple and potato sections and topic emblems are original SVGs.
+The nutrition mark, apple and potato sections, pepper, glass of water, lentils and topic emblems are original SVGs.
 The emblems are visual identifiers, not chemical structure diagrams.
 
 The [Modern Objectivity stylesheet](vendor/modern-objectivity-overview/modern-objectivity.css)

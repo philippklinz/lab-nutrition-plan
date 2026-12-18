@@ -1,7 +1,7 @@
 // Enhance static, fully rendered figures only after both calculation and chart code load.
 function mountExperiments(model, charts) {
   'use strict';
-  for (const views of document.querySelectorAll('.digestive-views, .vitamin-views')) {
+  for (const views of document.querySelectorAll('.digestive-views, .vitamin-views, .mineral-views')) {
     const scenes = views.closest('figure').querySelectorAll('[data-scene]');
     function selectView(index) {
       for (const button of views.children) {

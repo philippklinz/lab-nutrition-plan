@@ -1,0 +1,1 @@
+mountExperiments(MineralModel, MineralCharts.charts);

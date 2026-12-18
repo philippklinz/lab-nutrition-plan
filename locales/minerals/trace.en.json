@@ -1,0 +1,406 @@
+[
+  {
+    "id": "zinc",
+    "short": "Zinc · Zn",
+    "title": "How does zinc help carry carbon dioxide away from tissues?",
+    "lead": "Lentils and pumpkin seeds contain zinc. Some of the zinc you absorb works inside red blood cells, where it helps convert carbon dioxide from your tissues into a form that travels readily in blood.",
+    "body": "Cells produce carbon dioxide (CO₂) as they break down nutrients. The gas enters the blood. Most of it travels to the lungs as bicarbonate (HCO₃⁻). To make this conversion happen quickly, blood cells use an enzyme containing a zinc ion.",
+    "steps": [
+      [
+        "Which zinc can the body absorb?",
+        "Seeds store some of their phosphorus as phytate. This molecule carries many negative charges. In the intestine it can bind positively charged zinc ions (Zn²⁺). If these compounds dissolve poorly, less zinc is available to enter the intestinal cells. Two meals with the same zinc content can therefore supply different amounts to the body."
+      ],
+      [
+        "How zinc changes water",
+        "In the enzyme carbonic anhydrase II, three building blocks of the protein hold one Zn²⁺ where the reaction occurs. A water molecule also binds there. The positive charge on zinc attracts electrons from the oxygen atom and weakens its bond to one of the hydrogens. This makes it easier for the water molecule to release a hydrogen nucleus (H⁺). A hydroxide ion (OH⁻) remains attached to the zinc."
+      ],
+      [
+        "From tissues to lungs",
+        "The bound OH⁻ reacts with CO₂ to form HCO₃⁻. A fresh water molecule takes its place. The overall reaction is CO₂ + H₂O ⇌ HCO₃⁻ + H⁺. The double arrow means the reaction can run in either direction. Tissues constantly supply new CO₂. In the lungs, CO₂ escapes into the air you breathe out, favouring the reverse reaction there. Zinc remains bound to the enzyme in both directions."
+      ]
+    ],
+    "example": [
+      "Six ions for eight enzymes",
+      "Our model starts with eight empty enzyme molecules and six Zn²⁺. Each enzyme needs one zinc ion. Once all the ions have bound, six enzymes can work. After ten cycles each, they have converted 6 × 10 = 60 molecules of CO₂. The six zinc ions can keep working."
+    ],
+    "check": [
+      "How many conversions could eight fully occupied enzymes complete in ten cycles each? Can you calculate the time required?",
+      "They could complete 8 × 10 = 80 conversions. To find the time you would need the number of conversions per enzyme per unit of time. This depends in part on the supply of CO₂."
+    ],
+    "related": [
+      [
+        "Chemistry · Acid strength and metal ions",
+        "Compare the pKₐ values of free water and water bound to Zn²⁺ to see how readily each releases H⁺."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Zinc in food and binding to phytate",
+        "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+      ],
+      [
+        "Carbonic anhydrase II · Water molecules and proton transfer",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2774804/"
+      ],
+      [
+        "Physiology · Transport of CO₂ in blood",
+        "https://www.ncbi.nlm.nih.gov/books/NBK532988/"
+      ]
+    ]
+  },
+  {
+    "id": "copper",
+    "short": "Copper · Cu",
+    "title": "Why does the body need copper to use iron?",
+    "lead": "Cashews provide copper. Zinc in carbonic anhydrase stays in the Zn²⁺ form. A copper ion in an enzyme can accept an electron and give it up again. This helps convert iron from one form to another.",
+    "body": "Recall the cells that break down old red blood cells. They release the recovered iron through the transporter ferroportin as Fe²⁺. Transport in blood requires Fe³⁺, the form that binds to transferrin.",
+    "steps": [
+      [
+        "Where does the electron go?",
+        "A protein called caeruloplasmin contains several copper ions. It can speed up the loss of an electron from iron. Writing the electron as e⁻ gives Fe²⁺ → Fe³⁺ + e⁻. Losing electrons is called oxidation. A copper ion accepts the electron. This gain is called reduction and is written Cu²⁺ + e⁻ → Cu⁺."
+      ],
+      [
+        "What keeps the transfer going?",
+        "The enzyme passes electrons along its copper centres. Eventually an oxygen molecule takes up four electrons and combines with four H⁺ to form water. The equation is O₂ + 4 e⁻ + 4 H⁺ → 2 H₂O. Passing the electrons on makes Cu²⁺ available again. Without enough copper in the enzyme, this route for supplying iron can slow down even when the body still holds iron."
+      ],
+      [
+        "How zinc affects copper absorption",
+        "A very high zinc intake, for example from high-dose supplements, can cause intestinal cells to make more metallothionein. This protein binds copper particularly tightly. When these cells reach the end of their lives and are shed into the gut, they take the trapped copper with them. Less copper may then reach the blood."
+      ]
+    ],
+    "example": [
+      "Accounting for every electron",
+      "If all electrons come from Fe²⁺ in our model, four iron ions supply the four electrons needed for one O₂. This leaves four Fe³⁺. The copper ions mediate the transfer, so they cancel out of the overall equation."
+    ],
+    "check": [
+      "If iron is the only source of electrons, how many Fe²⁺ are oxidised when three O₂ react completely? How much water forms?",
+      "Three O₂ require 3 × 4 = 12 electrons. Twelve Fe²⁺ provide one each. With twelve H⁺, the reaction produces 3 × 2 = 6 water molecules."
+    ],
+    "related": [
+      [
+        "Chemistry · Redox equations",
+        "Use half-equations to check the charges on each side. When you combine them, every electron released must have an acceptor."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Sources of copper and interactions with zinc",
+        "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/"
+      ],
+      [
+        "Caeruloplasmin · Iron uptake and transfer to transferrin",
+        "https://pubmed.ncbi.nlm.nih.gov/24418516/"
+      ],
+      [
+        "Metal ions in proteins · Electron transfer in caeruloplasmin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8862405/"
+      ]
+    ]
+  },
+  {
+    "id": "iodine",
+    "short": "Iodine · I",
+    "title": "How does iodine in food become part of a hormone?",
+    "lead": "Iodine from iodised salt or milk can end up as part of a hormone. A hormone is a chemical messenger that travels in the blood and influences the activity of other cells.",
+    "body": "The thyroid gland sits at the front of the neck. It mainly produces thyroxine (T₄) and some triiodothyronine (T₃). The subscript tells you the number of iodine atoms in each molecule. T₃ in particular influences which proteins a cell makes and how it uses energy.",
+    "steps": [
+      [
+        "From blood into the thyroid",
+        "In the blood, iodine available to the thyroid circulates mainly as iodide (I⁻). A pump keeps sodium concentrations low inside thyroid cells. Sodium ions (Na⁺) can therefore flow back into the cells readily. A transport protein couples the entry of two Na⁺ to the uptake of one I⁻. This allows the gland to concentrate iodide."
+      ],
+      [
+        "Where the iodine atoms attach",
+        "The cells surround small cavities into which they release iodide and a protein called thyroglobulin. An enzyme called thyroid peroxidase uses hydrogen peroxide (H₂O₂) to convert iodide into a reactive form. Iodine attaches to specific building blocks of the protein, the tyrosine residues. Each can carry one or two iodine atoms."
+      ],
+      [
+        "How hormones form",
+        "The enzyme couples parts of two such building blocks. Two residues with two iodine atoms each supply the four iodine atoms of T₄. A residue with one iodine atom and one with two can yield T₃. The hormones initially remain attached to the protein. Cells take the protein back in, break it down and release the hormones into the blood."
+      ],
+      [
+        "How the gland receives feedback",
+        "The pituitary gland releases a signal called thyroid-stimulating hormone (TSH). As thyroid hormones exert a stronger effect on the pituitary, it releases less TSH. This negative feedback slows hormone production. When iodine is scarce, even a strong TSH signal cannot replace the missing atoms."
+      ]
+    ],
+    "example": [
+      "Seven molecules",
+      "Four T₄ and three T₃ contain 4 × 4 + 3 × 3 = 25 iodine atoms. Some of this iodine may have come from storage or recycling. The number of atoms lost and needing replacement each day remains unknown."
+    ],
+    "check": [
+      "Ten hormone molecules contain 36 iodine atoms in total. How many are T₄ if the others are T₃?",
+      "Ten T₃ would contain 30 iodine atoms. Each T₄ adds one more. Six extra atoms give six T₄ and four T₃."
+    ],
+    "related": [
+      [
+        "Control theory · Negative feedback",
+        "An increase in output weakens the driving signal. This helps explain how a strong signal can coexist with low production."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Dietary iodine and thyroid function",
+        "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/"
+      ],
+      [
+        "Endotext · Iodide transport, hormone synthesis and release",
+        "https://www.ncbi.nlm.nih.gov/books/NBK285550/"
+      ],
+      [
+        "Endotext · Feedback between the pituitary and thyroid glands",
+        "https://www.ncbi.nlm.nih.gov/books/NBK278958/"
+      ]
+    ]
+  },
+  {
+    "id": "selenium",
+    "short": "Selenium · Se",
+    "title": "How can losing one iodine atom activate a hormone?",
+    "lead": "Many cells can make T₃ from T₄ themselves. To do so they remove one iodine atom from a specific position. The enzyme that makes this possible contains selenium.",
+    "body": "Cereals can supply selenium. The amount present in a grain depends in part on which selenium compounds the plant could take up from the soil. Much of the selenium in food is part of an amino acid called selenomethionine.",
+    "steps": [
+      [
+        "Selenium as part of an enzyme",
+        "Amino acids are the building blocks of proteins. For certain enzymes, cells use available selenium to make a special amino acid called selenocysteine. It contains selenium in the position where ordinary cysteine contains sulphur. The cell inserts selenocysteine into the protein chain at the very site where it will help carry out the reaction."
+      ],
+      [
+        "Two routes for the same T₄",
+        "A T₄ molecule has two linked rings of carbon atoms. Each ring carries two iodine atoms. An enzyme that removes iodine is called a deiodinase. Type 2 deiodinase removes an iodine atom from the outer ring. The resulting T₃ binds readily to its receptor, a protein in the cell nucleus. This allows it to influence which genes the cell reads."
+      ],
+      [
+        "Why position matters",
+        "Type 3 deiodinase removes an iodine atom from the inner ring of T₄. The product is reverse T₃ (rT₃). The iodine atoms are arranged differently. Reverse T₃ barely activates the receptor. Each route releases one iodide ion. Selenium stays in the enzyme in both cases."
+      ],
+      [
+        "A second role for selenium",
+        "The thyroid uses H₂O₂ to make hormones. Excess H₂O₂ can damage parts of the cell. Selenium-containing enzymes such as glutathione peroxidase help convert H₂O₂ to water. A small molecule called glutathione supplies the electrons. If the cell lacks selenium to make these enzymes, this protective reaction can slow down."
+      ]
+    ],
+    "example": [
+      "Same iodine balance, different effects",
+      "Of six T₄ molecules, four become T₃ and two become rT₃. Initially the hormones held 6 × 4 = 24 iodine atoms. Afterwards 6 × 3 = 18 remain in the hormones. The other six are free as iodide."
+    ],
+    "check": [
+      "In an experiment, ten T₄ molecules each lose one iodine atom. How many T₃ molecules have formed?",
+      "Anywhere from zero to ten. You would also need to identify the ring from which iodine was removed or determine how much rT₃ is present."
+    ],
+    "related": [
+      [
+        "Chemistry · Positional isomers",
+        "Molecules can have the same number of atoms of each kind yet differ in where a group attaches. This can change how well they bind to a protein."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Forms of selenium, foods and soil",
+        "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/"
+      ],
+      [
+        "American Thyroid Association · Activation and inactivation of thyroid hormones",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3887458/"
+      ],
+      [
+        "Selenium-containing enzymes · Deiodinases and glutathione peroxidases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499380/"
+      ]
+    ]
+  },
+  {
+    "id": "manganese",
+    "short": "Manganese · Mn",
+    "title": "How does one manganese ion remove two oxygen radicals?",
+    "lead": "Oats supply both magnesium and manganese. These are two different elements. In one enzyme, manganese (Mn) alternately accepts and releases an electron. This helps cells convert a reactive by-product of respiration.",
+    "body": "In mitochondria, where cellular respiration takes place, proteins pass electrons along a chain. At the end, one O₂ molecule accepts four electrons and four H⁺ to produce water. Occasionally a single electron reaches an O₂ molecule earlier in the chain.",
+    "steps": [
+      [
+        "What the dot means",
+        "The extra electron produces the superoxide ion O₂•⁻. The minus sign stands for the negative charge. The dot shows that one electron lacks a partner. A particle with at least one such unpaired electron is called a radical. Superoxide can damage the iron-containing centres of certain enzymes."
+      ],
+      [
+        "Two particles with opposite roles",
+        "Manganese superoxide dismutase (MnSOD) works inside mitochondria. In the first step, one superoxide transfers an electron to the bound Mn³⁺. This converts O₂•⁻ to O₂ and Mn³⁺ to Mn²⁺. In the second step, Mn²⁺ passes an electron to another superoxide. With two H⁺, this produces hydrogen peroxide (H₂O₂). Mn³⁺ is ready to act again."
+      ],
+      [
+        "Checking the equation",
+        "The two steps together give 2 O₂•⁻ + 2 H⁺ → H₂O₂ + O₂. Both sides contain four oxygen atoms and two hydrogen nuclei and have a net charge of zero. One particle gives up an electron and another of the same kind accepts it. This reaction is called dismutation. Without bound manganese, this enzyme lacks the carrier that transfers the electron."
+      ]
+    ],
+    "example": [
+      "Eight superoxide ions",
+      "Eight O₂•⁻ require four complete cycles. The products are four O₂ and four H₂O₂. Hydrogen peroxide has no unpaired electrons but can still react further. Glutathione peroxidase, the enzyme from the selenium chapter, can take over at this point and convert H₂O₂ to water."
+    ],
+    "check": [
+      "After all twelve superoxide ions in a sample have reacted, only two H₂O₂ remain. How many H₂O₂ molecules reacted further if there were none to start with and no other source?",
+      "Twelve superoxide ions yield six H₂O₂. Six minus two gives four molecules that reacted further. The amount measured at the end is smaller than the amount produced."
+    ],
+    "related": [
+      [
+        "Chemistry · Electron spin and orbitals",
+        "The structure of electron shells explains what makes a pair of electrons and why charge and unpaired electrons are counted separately."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Manganese in oats and other foods",
+        "https://ods.od.nih.gov/factsheets/Manganese-HealthProfessional/"
+      ],
+      [
+        "Neutron diffraction · Manganese and hydrogen nuclei in the human enzyme",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8024262/"
+      ],
+      [
+        "Mitochondria · Formation and removal of reactive oxygen species",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923355/"
+      ]
+    ]
+  },
+  {
+    "id": "molybdenum",
+    "short": "Molybdenum · Mo",
+    "title": "How does molybdenum help break down sulphur-containing amino acids?",
+    "lead": "Beans supply both molybdenum (Mo) and protein. Some of the building blocks of protein contain sulphur (S). The paths of these two elements cross when the body breaks down those building blocks.",
+    "body": "The amino acids methionine and cysteine are important sources of sulphur. Breaking down cysteine can produce sulphite (SO₃²⁻). Too much sulphite can damage cells. Sulphite oxidase converts it to sulphate (SO₄²⁻), which the body can excrete in urine.",
+    "steps": [
+      [
+        "Where the conversion takes place",
+        "Sulphite oxidase works in the narrow space between the outer and inner membranes of mitochondria. The cell makes a helper group that holds a molybdenum atom in place for the enzyme. Together they form the molybdenum cofactor. Without this cofactor, sulphite oxidase cannot perform its task."
+      ],
+      [
+        "Where the extra O comes from",
+        "Compare SO₃²⁻ with SO₄²⁻. Each sulphur atom gains one oxygen atom. Over a complete cycle, water provides this oxygen. We can write the half-equation as SO₃²⁻ + H₂O → SO₄²⁻ + 2 H⁺ + 2 e⁻. The sulphur atom is conserved. The two hydrogen nuclei from water appear on the right as H⁺."
+      ],
+      [
+        "Why two electrons move on",
+        "The net charge on the left is −2. On the right, two H⁺ balance the charge on sulphate. Releasing two electrons brings the total charge back to −2. The molybdenum centre initially accepts the electrons. They pass one at a time through an iron-containing haem group in the enzyme to a transport protein called cytochrome c. It delivers them to the respiratory chain."
+      ]
+    ],
+    "example": [
+      "Three cycles",
+      "Three sulphite ions yield three sulphate ions. Nine oxygen atoms from sulphite and three more from water account for the twelve oxygen atoms in sulphate. Cytochrome c must accept a single electron six times in all. The same carrier can be used again once it has passed an electron on."
+    ],
+    "check": [
+      "In a model, five cytochrome c molecules can each accept one more electron. They cannot pass them on. How many complete pairs of electrons can they accept?",
+      "Two pairs from two sulphite conversions require four places. One place remains available. A third complete pair would require one more place."
+    ],
+    "related": [
+      [
+        "Chemistry · Oxidation numbers",
+        "Assign each oxygen the formal value −2. The sum must equal the charge of the ion. Sulphur therefore has an oxidation number of +4 in sulphite and +6 in sulphate. The difference matches the two electrons released."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Dietary molybdenum and the function of its cofactor",
+        "https://ods.od.nih.gov/factsheets/Molybdenum-HealthProfessional/"
+      ],
+      [
+        "Sulphur in the diet and breakdown of amino acids",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7699002/"
+      ],
+      [
+        "Section 5.5 · Sulphite oxidase, water and electron transfer",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6029264/"
+      ]
+    ]
+  },
+  {
+    "id": "fluoride",
+    "short": "Fluoride · F⁻",
+    "title": "How can fluoride protect the surface of a tooth?",
+    "lead": "Drinking water and tea can contain fluoride. Fluoride (F⁻) is the ion of the element fluorine with one negative charge. Much of its effect takes place right where the liquid meets the tooth.",
+    "body": "Enamel is the hard outer layer covering the crown of a tooth. It consists mainly of tiny crystals similar to the hydroxyapatite in bone. Ions can continually leave the crystal surfaces and reattach to them.",
+    "steps": [
+      [
+        "How acid shifts the balance",
+        "Bacteria in dental plaque can break down sugars in food to form acids. The concentration of H⁺ rises and the pH falls. Some H⁺ binds to phosphate ions in the fluid. This leaves less free PO₄³⁻ available for crystal growth. Under these conditions, more calcium and phosphate may leave the enamel than return to it. This net loss is called demineralisation."
+      ],
+      [
+        "What saliva brings back",
+        "Saliva dilutes acids and contains substances that bind H⁺. As the pH rises again, calcium and phosphate from saliva can attach to the remaining crystals. This rebuilding process is called remineralisation. It can partly reverse early mineral loss. It cannot fill an established cavity."
+      ],
+      [
+        "How fluoride acts",
+        "During an acidic phase, fluoride can attach to the surfaces of crystals and slow their dissolution. Afterwards it promotes the return of mineral. In newly formed regions of the crystal, F⁻ can occupy some of the positions normally held by OH⁻. This makes the new mineral more resistant to acid. This local protection against tooth decay explains the benefit of fluoride. The European Food Safety Authority (EFSA) classifies it as a non-essential nutrient."
+      ]
+    ],
+    "example": [
+      "Two phases at one site",
+      "In a numerical example, eight units of mineral leave the enamel and five return. Three units are missing. If six leave in the next cycle and seven return, the net gain is one unit. After both cycles, two units are still missing. These numbers are illustrative."
+    ],
+    "check": [
+      "Two samples each lose two units more than they regain. Does this show that the same amount of mineral dissolved in both?",
+      "No. Losing eight units and regaining six gives the same balance as losing three and regaining one. To tell these processes apart, you would have to measure the phases separately."
+    ],
+    "related": [
+      [
+        "Chemistry · Solubility product",
+        "The concentrations of the ions involved help you predict whether a crystal can grow or dissolve in a solution."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Fluoride in water and tea",
+        "https://ods.od.nih.gov/factsheets/Fluoride-HealthProfessional/"
+      ],
+      [
+        "How fluoride acts at the crystal surface",
+        "https://pubmed.ncbi.nlm.nih.gov/21701194/"
+      ],
+      [
+        "EFSA · Fluoride and the criteria for an essential nutrient",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/3332"
+      ]
+    ]
+  },
+  {
+    "id": "boundaries",
+    "short": "Chromium and cobalt",
+    "title": "How can we show that the body needs an element?",
+    "lead": "Wholemeal bread contains traces of chromium. Vitamin B₁₂ in an egg contains cobalt. A chemical analysis can count the atoms in both cases. Whether humans must obtain these particular substances from food is a separate question.",
+    "body": "A nutrient is essential if the body needs it for a necessary function and cannot supply enough of it on its own. For an element, you must also establish which chemical form fulfils that function.",
+    "steps": [
+      [
+        "What would count as evidence of a requirement?",
+        "Imagine two groups in a model study whose diets are otherwise identical. At very low intakes of one substance, a specific function repeatedly deteriorates. Restoring just that substance in amounts normally found in food restores the function. Such evidence would be particularly convincing if we also knew the metabolic pathway involved. A change following a very high dose alone leaves open whether the original supply was inadequate."
+      ],
+      [
+        "Why assessments of chromium differ",
+        "Trivalent chromium, written Cr(III), occurs in food. For a long time it was thought to support the action of insulin, a hormone that regulates blood glucose. In 2001, a US expert panel set values called Adequate Intakes (AIs). These estimates reflected the usual intakes of healthy people. They could not by themselves establish a minimum requirement."
+      ],
+      [
+        "What remained uncertain for EFSA",
+        "In 2014, EFSA reviewed reports including cases of people receiving nutrients through a vein. Some problems improved when chromium was given. The data were insufficient to establish a specific deficiency reversible by chromium or a reliable relationship between dose and response. EFSA found insufficient evidence to set an AI."
+      ],
+      [
+        "Which form matters for cobalt?",
+        "A cobalt atom (Co) sits at the centre of a vitamin B₁₂ molecule. Humans need B₁₂ to convert homocysteine into methionine, among other functions. Human cells cannot construct the complex molecular framework themselves, even if they have access to free cobalt ions. They need a usable form of the vitamin."
+      ]
+    ],
+    "example": [
+      "The same atom count can mean different things",
+      "One sample contains ten molecules of B₁₂ and another contains ten free cobalt ions. Both have ten cobalt atoms. Only the first sample provides vitamin B₁₂. Measuring total cobalt alone could leave the two samples indistinguishable."
+    ],
+    "check": [
+      "A table shows the average intake of a substance in healthy people. What evidence is missing if you want to conclude that the substance is essential?",
+      "You still need to know whether a necessary function fails at lower intakes and whether supplying the appropriate form of the substance specifically restores it. The average tells you what people usually consume."
+    ],
+    "related": [
+      [
+        "Philosophy of science · Causality",
+        "Look for alternative explanations for an observed change. If several components of the diet changed together, the contribution of any one component remains uncertain."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Chromium in foods and the basis of US intake estimates",
+        "https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/"
+      ],
+      [
+        "EFSA · 2014 review of the evidence for trivalent chromium",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/3845"
+      ],
+      [
+        "NIH · Cobalt in vitamin B₁₂ and its metabolic roles",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ]
+    ]
+  }
+]

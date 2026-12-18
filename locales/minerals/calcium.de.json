@@ -1,0 +1,382 @@
+[
+  {
+    "id": "calcium",
+    "short": "Calcium im Blut",
+    "title": "Wo bleibt das Calcium aus einem Glas Mineralwasser?",
+    "lead": "In Mineralwasser findest du Calcium als gelöste Ca²⁺-Ionen. Auch manche Sojadrinks enthalten zugesetztes Calcium, zum Beispiel als Calciumcarbonat. Im Darm muss sich das Calcium aus solchen Salzen lösen, bevor es die Darmwand passieren kann.",
+    "body": "Verfolge ein Ca²⁺-Ion, das aus dem Darm ins Blut gelangt ist. Es kann sich an ein Eiweiß heften, wieder freikommen und später in einen Knochen eingebaut werden. Bei jeder Station bleibt es dasselbe Element.",
+    "steps": [
+      [
+        "Wo der größte Vorrat liegt",
+        "Etwa 99 % des Körpercalciums stecken in Knochen und Zähnen. Dort bildet es mit Phosphat winzige feste Kristalle. Ein Teil des Calciums im Knochen gelangt beim Abbau von Knochengewebe wieder ins Blut. Der kleine Anteil außerhalb des Skeletts ermöglicht unter anderem, dass Nerven Signale weitergeben und Muskeln Kraft entwickeln."
+      ],
+      [
+        "Welche Formen im Blut vorkommen",
+        "Die Flüssigkeit, in der die Blutzellen schwimmen, heißt Plasma. Darin liegt etwa die Hälfte des Calciums als freies Ca²⁺ vor. „Frei“ bedeutet hier, dass das Ion von Wasser umgeben und an keinen weiteren Partner gebunden ist. Ein großer Teil des übrigen Calciums bindet an das Eiweiß Albumin. Kleinere Teilchen wie Phosphat können ebenfalls Calcium binden."
+      ],
+      [
+        "Was eine Messung erfasst",
+        "Das Gesamtcalcium umfasst alle diese Formen. Die Konzentration des freien Calciums hängt zusätzlich davon ab, wie viele Ionen gerade gebunden sind. Reagiert ein Protein auf freies Ca²⁺, kann sich seine Aktivität also ändern, obwohl die Gesamtmenge gleich bleibt."
+      ]
+    ],
+    "example": [
+      "Zwei Anteile einer Probe",
+      "Ein Modellplasma enthält insgesamt 2,4 mmol Calcium pro Liter. Bei einem freien Anteil von 50 % liegen 2,4 × 0,50 = 1,2 mmol/L frei vor. Die übrigen 1,2 mmol/L verteilen sich auf die Bindungspartner."
+    ],
+    "check": [
+      "Bei gleichem Gesamtwert sind nun 1,4 mmol/L gebunden. Wie viel Calcium liegt frei vor? Was weißt du damit über den Knochenvorrat?",
+      "Frei bleiben 2,4 − 1,4 = 1,0 mmol/L. Die Probe erfasst nur die Verteilung im Plasma. Über die Menge im Knochen gibt sie keine direkte Auskunft."
+    ],
+    "related": [
+      [
+        "Chemie · Bindungsgleichgewicht",
+        "Untersuche, wie sich das Verhältnis von freien zu gebundenen Ionen ändert, wenn ein weiterer Bindungspartner hinzukommt."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Calcium in Lebensmitteln und im Körper",
+        "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/"
+      ],
+      [
+        "DGE · Calcium aus Mineralwasser und anderen Quellen",
+        "https://www.dge.de/fileadmin/dok/gesunde-ernaehrung/faq/DGE-FAQ-Calcium-2013.pdf"
+      ],
+      [
+        "Endotext · Calciumformen im Blut und hormonelle Regelung",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279023/"
+      ]
+    ]
+  },
+  {
+    "id": "phosphate",
+    "short": "Phosphor und Phosphat",
+    "title": "Wie viel Phosphor steckt in einem Phosphat-Ion?",
+    "lead": "Linsen und Milch liefern Phosphor. Das ist der Name des Elements mit dem Zeichen P. In Lebensmitteln ist es meist mit Sauerstoff verbunden, etwa in Phosphatgruppen.",
+    "body": "Im Phosphat-Ion PO₄³⁻ umgeben vier Sauerstoffatome ein Phosphoratom. Die tiefgestellte 4 zählt Sauerstoffatome. Die hochgestellte 3 mit dem Minuszeichen gibt die Ladung des gesamten Ions an.",
+    "steps": [
+      [
+        "Was sich im Wasser ändert",
+        "Phosphat kann ein positiv geladenes Wasserstoffion H⁺ aufnehmen. Aus PO₄³⁻ entsteht HPO₄²⁻, mit einem weiteren H⁺ entsteht H₂PO₄⁻. Jede Bindung eines H⁺ verringert die negative Ladung um eine Einheit. Beide Schritte sind umkehrbar."
+      ],
+      [
+        "Warum der Säuregrad zählt",
+        "Der pH-Wert beschreibt, wie sauer eine Lösung ist. Bei niedrigerem pH stehen mehr H⁺ für die Bindung zur Verfügung. Im Blutplasma überwiegt bei einem pH um 7,4 unter den freien Phosphatformen HPO₄²⁻. Wird die Lösung saurer, steigt der Anteil an H₂PO₄⁻. Die Zahl der Phosphoratome bleibt gleich."
+      ],
+      [
+        "Was Phosphat in der Zelle verbindet",
+        "Phosphatgruppen können fest in größere Moleküle eingebaut sein. Im Träger der Erbinformation, der DNA, verbinden sie benachbarte Zuckerbausteine. In vielen Fetten der Zellmembran, den Phospholipiden, gehören sie zum wasserliebenden Kopf. Adenosintriphosphat, kurz ATP, trägt drei Phosphatgruppen. Zellen können die Abspaltung der letzten Gruppe mit Arbeit koppeln, etwa dem Transport von Ionen."
+      ]
+    ],
+    "example": [
+      "Die Masse des Sauerstoffs mitrechnen",
+      "Gerundet wiegt 1 mmol Phosphoratome 31 mg und 1 mmol Sauerstoffatome 16 mg. Für 1 mmol PO₄³⁻ ergeben sich 31 + 4 × 16 = 95 mg. Davon entfallen 31 ÷ 95 ≈ 33 % auf Phosphor. Bei HPO₄²⁻ kommt noch die Masse des Wasserstoffs dazu."
+    ],
+    "check": [
+      "Eine Probe enthält 2 mmol HPO₄²⁻ und 1 mmol H₂PO₄⁻. Wie viel Phosphor enthält sie in Milligramm?",
+      "Jedes Ion enthält ein P-Atom. Zusammen sind das 3 mmol Phosphoratome, also 3 × 31 mg = 93 mg Phosphor."
+    ],
+    "related": [
+      [
+        "Chemie · Säure-Base-Puffer",
+        "Ein Gemisch aus HPO₄²⁻ und H₂PO₄⁻ kann H⁺ aufnehmen und abgeben. Damit lässt sich erklären, wie das Gemisch Änderungen des pH-Werts abschwächt."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Phosphor in Lebensmitteln, Zellen und Knochen",
+        "https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/"
+      ],
+      [
+        "Renal Contributions to Age-Related Changes in Mineral Metabolism · Phosphatformen im Plasma",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8520061/"
+      ]
+    ]
+  },
+  {
+    "id": "apatite",
+    "short": "Knochenmineral",
+    "title": "Wie bilden Calcium und Phosphat ein festes Gerüst?",
+    "lead": "Ein Knochen muss unter Last seine Form behalten und zugleich kleine Verformungen aushalten. Sein Material verbindet dafür Eiweißfasern mit winzigen Kristallen.",
+    "body": "Das Eiweiß Kollagen bildet dünne, zugfeste Fasern. In und zwischen ihnen liegen Kristalle aus der Gruppe der Apatite. Der mineralische Anteil macht den Knochen steif. Die Fasern und ihre Verbindung mit dem Mineral erschweren es Rissen, sich auszubreiten.",
+    "steps": [
+      [
+        "Welche Teilchen sich wiederholen",
+        "In einem Kristall wiederholt sich eine räumliche Anordnung von Teilchen. Ein einfaches Modell für das Knochenmineral ist reiner Hydroxylapatit. Seine Formel Ca₁₀(PO₄)₆(OH)₂ gibt das Zahlenverhältnis der Ionen im Kristall an. Auf zehn Ca²⁺ kommen sechs PO₄³⁻ und zwei Hydroxid-Ionen OH⁻. Eine solche Zählgruppe heißt Formeleinheit. Die Zahl hinter jeder Klammer gilt für die ganze Gruppe."
+      ],
+      [
+        "Warum die Ladungen aufgehen",
+        "Zehn Calciumionen bringen 10 × 2 = 20 positive Elementarladungen ein. Sechs Phosphationen liefern 6 × 3 = 18 negative. Die zwei Hydroxid-Ionen steuern die fehlenden zwei negativen Ladungen bei. Die Summe ist null. Diese Rechnung beschreibt den fertigen Kristall. Wie die Phosphate beim Einbau H⁺ abgeben, bleibt dabei offen."
+      ],
+      [
+        "Wie sich Teilchenzahl und Masse unterscheiden",
+        "Die Formel enthält zehn Ca- und sechs P-Atome. Auf ein P-Atom kommen im Mittel 10 ÷ 6 ≈ 1,67 Ca-Atome. Für das Massenverhältnis rechnest du mit den jeweiligen Atommassen. Es beträgt gerundet (10 × 40) ÷ (6 × 31) ≈ 2,15. In echtem Knochen ersetzen zum Beispiel Carbonat-Ionen einen Teil der Phosphatgruppen. Das genaue Verhältnis kann deshalb abweichen."
+      ]
+    ],
+    "example": [
+      "Welcher Baustein zuerst ausgeht",
+      "Bei 30 Ca²⁺, 24 PO₄³⁻ und reichlich OH⁻ reicht das Calcium für drei Formeleinheiten, das Phosphat für vier. Drei Einheiten binden also 30 Ca²⁺, 18 PO₄³⁻ und 6 OH⁻. Sechs Phosphationen bleiben übrig."
+    ],
+    "check": [
+      "Wie viele Ca²⁺ fehlen, um auch die letzten sechs Phosphationen unter denselben Bedingungen einzubauen?",
+      "Für sechs Phosphationen brauchst du eine weitere Formeleinheit. Dafür fehlen zehn Calciumionen. Ihr Überschuss an positiver Ladung gegenüber dem Phosphat wird wieder von zwei OH⁻ ausgeglichen."
+    ],
+    "related": [
+      [
+        "Werkstoffkunde · Verbundwerkstoffe",
+        "Steifigkeit beschreibt den Widerstand gegen Verformung. Zähigkeit beschreibt, wie viel Energie ein Material bis zum Bruch aufnehmen kann."
+      ]
+    ],
+    "sources": [
+      [
+        "Hydroxylapatite and Related Minerals · Kristallstruktur und mechanische Eigenschaften",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152500/"
+      ],
+      [
+        "In Vitro Mineralization of Collagen · Zusammensetzung von Knochenapatit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11469168/"
+      ]
+    ]
+  },
+  {
+    "id": "remodelling",
+    "short": "Knochenumbau",
+    "title": "Wie kann ein Knochen gleich schwer bleiben, obwohl Teile davon verschwinden?",
+    "lead": "Beim Gehen wird Knochengewebe immer wieder belastet. Dabei können winzige Schäden entstehen. Spezialisierte Zellen entfernen alte Abschnitte und ersetzen sie durch neues Gewebe. Dieser Vorgang heißt Knochenumbau.",
+    "body": "Einige Zellen sind im festen Gewebe eingeschlossen. Diese Osteozyten stehen über feine Fortsätze miteinander in Kontakt. Sie reagieren darauf, wie sich der Knochen unter Last verformt, und beeinflussen durch Botenstoffe, wo andere Zellen aktiv werden.",
+    "steps": [
+      [
+        "Wie Zellen den Kristall lösen",
+        "Eine große, mehrkernige Zelle namens Osteoklast dichtet einen kleinen Raum an der Knochenoberfläche ab. Sie pumpt H⁺ hinein. Dort binden Phosphationen H⁺ und aus OH⁻ und H⁺ entsteht Wasser. Damit ändern sich die Bedingungen für das Gleichgewicht zwischen Kristall und Lösung. Mehr Mineral löst sich, Calcium und Phosphat werden frei. Enzyme zerlegen das freigelegte Kollagen. Diesen Abbau nennt man Resorption."
+      ],
+      [
+        "Was die Lücke wieder füllt",
+        "Auf die Abbauphase folgt an derselben Stelle eine Aufbauphase. Knochenbildende Zellen, die Osteoblasten, legen zunächst ein Gerüst aus Kollagen und weiteren Eiweißen an. Darin lagert sich allmählich neues Mineral ab. Ein Teil der Osteoblasten wird dabei eingeschlossen und entwickelt sich zu Osteozyten."
+      ],
+      [
+        "Wie man den Umbau bilanziert",
+        "Fasse viele solcher Stellen während eines Zeitabschnitts zusammen. Zum Anfangsbestand addierst du das neu eingelagerte Mineral und ziehst das herausgelöste ab. Die Differenz zwischen Aufbau und Abbau heißt Nettoänderung. Sie kann klein sein, obwohl beide Zellgruppen viel Material umgesetzt haben."
+      ]
+    ],
+    "example": [
+      "Eine kleine Differenz über mehrere Abschnitte",
+      "Ein Modellknochen enthält anfangs 1 000 Einheiten Mineral. Im ersten Abschnitt gehen 12 verloren und 10 kommen hinzu. Es bleiben 1 000 − 12 + 10 = 998. Über beide Richtungen gezählt, wurden 12 + 10 = 22 Einheiten bewegt. Bei gleichbleibenden Mengen sind es nach fünf Abschnitten 1 000 − 5 × 2 = 990 Einheiten."
+    ],
+    "check": [
+      "Bei zwei Knochen bleibt die Mineralmenge konstant. In A werden 4 Einheiten abgebaut, in B 16. Wo ist der Umbau größer?",
+      "A muss 4 und B muss 16 Einheiten ersetzt haben. In B wurde viermal so viel Material erneuert. Die unveränderte Endmenge allein hätte das verdeckt."
+    ],
+    "related": [
+      [
+        "Mathematik · Bestands- und Flussgrößen",
+        "Ein Bestand gilt für einen Zeitpunkt. Einen Zufluss oder Abfluss gibst du für einen Zeitraum an. Beide Angaben braucht man für eine Bilanz."
+      ]
+    ],
+    "sources": [
+      [
+        "Endotext · Knochenzellen, Säure und Abbau des Kollagens",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279149/"
+      ],
+      [
+        "The osteocyte · Wie Knochenzellen Belastungen wahrnehmen und den Umbau lenken",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4632148/"
+      ]
+    ]
+  },
+  {
+    "id": "regulation",
+    "short": "Calciumregelung",
+    "title": "Wie kann das Calcium im Blut stabil bleiben, während der Knochen Mineral verliert?",
+    "lead": "Über den Darm gelangt heute weniger Calcium ins Blut als gestern. Zunächst fließt aber weiter Calcium aus dem Blut in Gewebe und Urin ab. Wie reagiert der Körper, wenn die Konzentration des freien Ca²⁺ zu sinken beginnt?",
+    "body": "An der Rückseite der Schilddrüse im Hals liegen kleine Drüsen, die Nebenschilddrüsen. Auf der Oberfläche ihrer Zellen sitzen Proteine, an die Ca²⁺ binden kann. Diese Rezeptoren erfassen die Konzentration freier Calciumionen außerhalb der Zellen.",
+    "steps": [
+      [
+        "Ein Signal an mehrere Organe",
+        "Bei weniger freiem Ca²⁺ nimmt die Aktivität der Rezeptoren ab. Dadurch geben die Drüsen mehr Parathormon, kurz PTH, ins Blut ab. Ein Hormon ist ein Botenstoff, der über das Blut Zellen mit passenden Rezeptoren erreicht."
+      ],
+      [
+        "Welche Wege die Niere steuert",
+        "Die Niere filtert aus dem Blut Wasser und kleine gelöste Teilchen, darunter freies Ca²⁺. Auf dem Weg zum fertigen Urin holt sie den größten Teil des Calciums ins Blut zurück. PTH verstärkt diese Rückgewinnung und lässt mehr Phosphat in den Urin gelangen. Außerdem regt es die Niere an, aus einer Vorstufe mehr Calcitriol zu bilden. Diese aktive Form von Vitamin D fördert im Darm die Calciumaufnahme."
+      ],
+      [
+        "Wie sich der Regelkreis schließt",
+        "Bei anhaltend erhöhtem PTH geben Zellen des Knochens vermehrt Signale ab, die Bildung und Aktivität von Osteoklasten fördern. Beim Abbau wird Calcium frei. Steigt die freie Ca²⁺-Konzentration wieder, bremsen die Rezeptoren der Nebenschilddrüsen die PTH-Ausschüttung. Diese Gegenwirkung nennt man negative Rückkopplung. Überwiegt der Abbau längere Zeit, kann der Knochen trotz stabiler Blutwerte Mineral verlieren."
+      ]
+    ],
+    "example": [
+      "Eine kleine Änderung mit großer Wirkung",
+      "Von 100 gefilterten Calciumeinheiten gewinnt eine Modellniere 98 zurück, also 98 %. Zwei verlassen den Körper. Holt sie bei gleicher Filtermenge 99 zurück, sinkt der Verlust von zwei auf eine Einheit, also um die Hälfte."
+    ],
+    "check": [
+      "Im gleichen Zeitraum gelangen 6 Einheiten aus dem Darm ins Blut. Über die Niere gehen 2 verloren, über andere Wege 5. Alle Vorräte außer dem Knochen bleiben konstant. Wie ändert sich der Knochenvorrat?",
+      "Die Bilanz des Körpers ist 6 − 2 − 5 = −1. Weil nur der Knochenvorrat variieren darf, muss er um eine Einheit abnehmen."
+    ],
+    "related": [
+      [
+        "Regelungstechnik · Negative Rückkopplung",
+        "Verfolge die Wirkung einer Störung zurück zur gemessenen Größe. Hier kann der Regelkreis eine Größe stabilisieren, während ein anderer Vorrat abnimmt."
+      ]
+    ],
+    "sources": [
+      [
+        "Endotext · Calciumformen im Blut und hormonelle Regelung",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279023/"
+      ],
+      [
+        "StatPearls · Wie Parathormon auf Nieren und Knochen wirkt",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482128/"
+      ],
+      [
+        "Endotext · Vitamin D und Rückgewinnung von Calcium in der Niere",
+        "https://www.ncbi.nlm.nih.gov/books/NBK278935/"
+      ]
+    ]
+  },
+  {
+    "id": "signal",
+    "short": "Calciumsignal",
+    "title": "Wie erzeugt eine Muskelzelle in Sekundenbruchteilen ein Calciumsignal?",
+    "lead": "Du hebst ein Glas an. Die beteiligten Muskelzellen brauchen sofort freie Calciumionen. Sie können dafür auf Calcium zugreifen, das bereits in ihrem Inneren gespeichert ist.",
+    "body": "Eine Skelettmuskelzelle heißt wegen ihrer Länge auch Muskelfaser. Durch sie zieht sich ein Netz aus feinen, von Membranen umschlossenen Röhren. Dieses Netz heißt sarkoplasmatisches Retikulum. Es speichert Calcium getrennt von der umgebenden Zellflüssigkeit, dem Cytosol.",
+    "steps": [
+      [
+        "Warum die Ionen aus dem Speicher strömen",
+        "Im Speicher ist die Konzentration freier Ca²⁺-Ionen viel höher als im ruhenden Cytosol. Diesen räumlichen Unterschied nennt man Konzentrationsgefälle. Die Membran trennt beide Flüssigkeiten. Öffnet sich darin ein passender Kanal, können viele Ionen in kurzer Zeit ins Cytosol strömen."
+      ],
+      [
+        "Was den Kanal öffnet",
+        "Ein Nervensignal löst eine kurze Änderung der elektrischen Spannung über der Zellmembran aus. Diese Erregung breitet sich auch entlang schlauchförmiger Einstülpungen tief in die Faser aus. Dort ändert ein spannungsempfindliches Protein seine Form. Es ist an einen Calciumkanal der benachbarten Speichermembran gekoppelt, den Ryanodinrezeptor. Die Formänderung öffnet den Kanal."
+      ],
+      [
+        "Wie der Speicher wieder voll wird",
+        "Nach Ende der Erregung schließen die Freisetzungskanäle. Pumpen in der Speichermembran transportieren Ca²⁺ gegen das Gefälle zurück. Die Pumpe namens SERCA kann dafür unter günstigen Bedingungen pro gespaltenem ATP zwei Ca²⁺ bewegen. Ein Teil der freigesetzten Ionen bindet vorübergehend an Eiweiße. In der Messung des freien Ca²⁺ fehlen diese gebundenen Ionen."
+      ]
+    ],
+    "example": [
+      "Ein kurzer Anstieg im Cytosol",
+      "In einem Rechenbeispiel steigt die freie Konzentration von 0,1 auf 1 µmol/L. Das ist das Zehnfache des Ruhewerts. Die Zunahme beträgt 0,9 µmol/L. Reale Spitzen können höher liegen. Während des Pulses kann die Gesamtmenge an Calcium in der Zelle gleich bleiben."
+    ],
+    "check": [
+      "Eine Pumpe soll im ideal gekoppelten Modell 60 Calciumionen in den Speicher zurückbringen. Wie viele ATP braucht sie mindestens? Kannst du die Zahl allein aus der Konzentrationsänderung bestimmen?",
+      "Bei zwei Ionen pro ATP braucht sie 60 ÷ 2 = 30 ATP. Die Konzentrationsänderung allein reicht nicht. Dafür fehlten unter anderem das Volumen und die Zahl der vorübergehend gebundenen Ionen."
+    ],
+    "related": [
+      [
+        "Physik · Elektrochemisches Potenzial",
+        "Bei geladenen Teilchen wirken das Konzentrationsgefälle und die elektrische Spannung zusammen. Damit kannst du vorhersagen, in welche Richtung ein Ion durch einen offenen Kanal strömt."
+      ]
+    ],
+    "sources": [
+      [
+        "Regulation of the RyR channel · Spannungssensor und Calciumfreisetzung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6082316/"
+      ],
+      [
+        "The Sarcoplasmic Reticulum of Skeletal Muscle Cells · Kanäle und Pumpen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9026860/"
+      ],
+      [
+        "Messungen an menschlichen Muskelfasern · Calciumtransport pro ATP",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3961094/"
+      ]
+    ]
+  },
+  {
+    "id": "muscle",
+    "short": "Muskelkraft",
+    "title": "Wie wird aus dem Calciumsignal ein Zug am Glas?",
+    "lead": "In der Muskelfaser liegen viele dünne und dicke Eiweißfäden parallel. Die dünnen bestehen vor allem aus Aktin, die dicken aus Myosin. Aus den dicken Fäden ragen bewegliche Teile des Myosins heraus, die Myosinköpfe.",
+    "body": "Ein Kopf kann an Aktin binden, daran ziehen und wieder loslassen. Wenn die Fäden dabei aneinander vorbeigleiten, verkürzt sich die Faser. Hältst du das Glas still, können viele Köpfe gemeinsam Zugkraft aufrechterhalten, während die Länge des Muskels nahezu gleich bleibt.",
+    "steps": [
+      [
+        "Wie Calcium die Bindung ermöglicht",
+        "In Ruhe verdeckt ein langes Protein namens Tropomyosin wichtige Bereiche auf dem Aktin. Ein Verbund aus mehreren Eiweißen, das Troponin, hält es in dieser Lage. Steigt das freie Ca²⁺ im Cytosol, bindet es an den Teil Troponin C. Der Verbund ändert seine Form und verschiebt Tropomyosin. Jetzt können Myosinköpfe fest an Aktin binden. Die Verbindung heißt Querbrücke."
+      ],
+      [
+        "Wie ein Kopf wiederholt ziehen kann",
+        "Beginne mit einem Kopf, der nach dem Ziehen noch am Aktin sitzt. Ein neues ATP bindet und der Kopf löst sich. Er spaltet ATP mit Wasser in Adenosindiphosphat, kurz ADP, und Phosphat. Beide bleiben zunächst am Kopf, während er sich neu ausrichtet. Am nächsten zugänglichen Abschnitt bindet er wieder. Mit der Freisetzung von Phosphat ist die Schwenkbewegung gekoppelt, durch die der Kopf Zug ausübt. Schließlich löst sich auch ADP."
+      ],
+      [
+        "Warum Entspannung ATP braucht",
+        "Wenn die Pumpen Ca²⁺ zurückholen, löst sich Calcium vom Troponin. Tropomyosin erschwert erneut die feste Bindung der Köpfe. Bereits fest gebundene Köpfe brauchen ATP zum Loslassen. Calcium steuert also den Zugang zum Aktin, während der Zyklus des Myosins und der Rücktransport des Calciums ATP verbrauchen."
+      ]
+    ],
+    "example": [
+      "Zwei getrennte Ausgaben",
+      "Drei Köpfe durchlaufen je vier vollständige Arbeitszyklen. Bei einem ATP pro Zyklus sind das 12 ATP. Transportieren die Pumpen zusätzlich 20 Ca²⁺ zurück, kommen bei zwei Ionen pro ATP noch 10 ATP hinzu. Für diese beiden Vorgänge zusammen ergeben sich 22 ATP."
+    ],
+    "check": [
+      "Was passiert im Modell, wenn ATP vorhanden ist, Troponin C aber kein Calcium mehr binden kann?",
+      "Das Calciumsignal kann Tropomyosin über diesen Weg nicht mehr verschieben. Trotz ATP bleiben die Bindungsstellen weitgehend blockiert. Die Faser kann auf den Reiz kaum Kraft entwickeln."
+    ],
+    "related": [
+      [
+        "Mechanik · Kraft und Arbeit",
+        "Beim ruhigen Halten wird das Glas kaum bewegt. Vergleiche die äußere mechanische Arbeit am Glas mit dem Energieumsatz im Muskel."
+      ]
+    ],
+    "sources": [
+      [
+        "Molecular Biology of the Cell · Myosin als molekularer Motor",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26888/"
+      ],
+      [
+        "StatPearls · Erregung und Kraftentwicklung im Muskel",
+        "https://www.ncbi.nlm.nih.gov/books/NBK537140/"
+      ],
+      [
+        "The Sarcoplasmic Reticulum of Skeletal Muscle Cells · Kanäle und Pumpen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9026860/"
+      ]
+    ]
+  },
+  {
+    "id": "magnesium",
+    "short": "Magnesium und ATP",
+    "title": "Wozu braucht der Muskel Magnesium, wenn er schon ATP hat?",
+    "lead": "Mandelkerne, Haferflocken und Bohnen liefern Magnesium. Ein Teil davon gelangt über den Darm in den Körper. In der Muskelzelle trifft das zweifach positiv geladene Magnesiumion Mg²⁺ auf ATP.",
+    "body": "Wenn man sagt, ein Myosinkopf binde ATP, lässt man häufig einen Reaktionspartner weg. Unter den Bedingungen in der Zelle bindet Myosin überwiegend ATP, an das bereits ein Magnesiumion gebunden ist.",
+    "steps": [
+      [
+        "Wo Magnesium am ATP sitzt",
+        "An den Phosphatgruppen des ATP tragen Sauerstoffatome negative Ladungen. Mehrere dieser Sauerstoffatome können dasselbe Mg²⁺ binden. Ein solcher Verbund heißt Komplex. Rechne für eine mögliche Form von ATP mit vier negativen Ladungen. Bindet ein Mg²⁺, bleiben im Komplex MgATP²⁻ zwei negative Ladungen übrig."
+      ],
+      [
+        "Was das Enzym davon hat",
+        "Das Magnesiumion schirmt einen Teil der negativen Ladung ab und hilft, die Phosphatgruppen im Reaktionszentrum des Enzyms auszurichten. Dort kann Myosin ATP spalten. Auch viele Pumpen für den Ionentransport arbeiten mit MgATP. Sinkt die Menge an verfügbarem MgATP, kann das die Arbeit solcher Enzyme begrenzen, selbst wenn die Gesamtmenge an ATP gleich bleibt."
+      ],
+      [
+        "Wie oft ein Ion helfen kann",
+        "Beim Spalten verliert ATP eine Phosphatgruppe. Das Magnesiumion kann zunächst an ADP gebunden bleiben und sich wieder lösen. Es steht dann für eine weitere Bindung zur Verfügung. In einer Zelle konkurrieren ATP, ADP und viele andere Moleküle um Magnesium. Ein Teil des Magnesiums bleibt auch frei."
+      ]
+    ],
+    "example": [
+      "Wie viele Paare gleichzeitig möglich sind",
+      "Im Modell stehen acht ATP und fünf Mg²⁺ zur Verfügung. Jedes ATP hat Platz für ein Ion. Die Bindung sei so fest, dass alle möglichen Paare entstehen. Dann gibt es fünf MgATP und drei ATP ohne Magnesium. Fünf ist die Obergrenze für die Zahl der gleichzeitig gebildeten Paare in dieser Mischung."
+    ],
+    "check": [
+      "Zwei der fünf Magnesiumionen sind jetzt fest an andere Moleküle gebunden. Wie viele MgATP können gleichzeitig entstehen? Wie viele ATP bleiben ohne Magnesium?",
+      "Es sind 5 − 2 = 3 Ionen verfügbar. Sie bilden höchstens drei MgATP. Von acht ATP bleiben dann fünf ohne Magnesium. Über die Zahl der Reaktionen in einer Minute entscheidet zusätzlich, wie schnell die Partner wieder frei werden."
+    ],
+    "related": [
+      [
+        "Chemie · Koordinationsbindung",
+        "Anhand der freien Elektronenpaare der Sauerstoffatome kannst du untersuchen, wie ein Metallion mehrere Bindungspartner räumlich anordnet."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Magnesium in Lebensmitteln, Enzymen und Membrantransport",
+        "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+      ],
+      [
+        "How Does Mg²⁺ Interact with ATP? · Bindung an Phosphatgruppen in Lösung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11177255/"
+      ],
+      [
+        "Ge et al. · Vergleich von MgATP und CaATP am Myosin",
+        "https://pubmed.ncbi.nlm.nih.gov/31556008/"
+      ]
+    ]
+  }
+]

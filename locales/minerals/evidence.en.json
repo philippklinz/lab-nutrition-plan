@@ -1,0 +1,386 @@
+[
+  {
+    "id": "electrolytes",
+    "short": "Na⁺, K⁺ and Cl⁻",
+    "title": "How does a cell keep sodium and potassium apart?",
+    "lead": "Table salt in soup supplies sodium ions (Na⁺) and chloride ions (Cl⁻). Potatoes provide potassium ions (K⁺). All three carry electrical charge through water. In nutrition, minerals that do this are called electrolytes.",
+    "body": "The fluid around a muscle cell contains plenty of Na⁺ and Cl⁻. K⁺ is much more concentrated inside the cell than outside. How does this difference persist when ions are constantly crossing the cell membrane?",
+    "steps": [
+      [
+        "Two forces at the membrane",
+        "Very few ions pass through the fatty core of the membrane on their own. Some proteins form channels that let specific ions through. A difference in concentration favours movement from higher to lower concentration. At the same time, a negative charge attracts positive ions. For K⁺, the concentration difference can therefore favour movement out of the cell while the electrical force opposes it."
+      ],
+      [
+        "A pump works against the gradient",
+        "The sodium–potassium pump binds three Na⁺ ions on the inside. When one ATP molecule splits, a phosphate group attaches to the pump. The pump changes shape and releases the Na⁺ ions outside. Two K⁺ ions bind there. The phosphate group comes off, the pump returns to its original shape and the K⁺ ions enter the cell."
+      ],
+      [
+        "Where the charge goes",
+        "Each cycle moves one net positive elementary charge outwards. Separating a few charges close to the membrane creates a voltage across it. In the rest of the fluid, positive and negative charges almost exactly balance. Cl⁻ outside and negatively charged proteins inside help to maintain that balance. The pump maintains the concentration differences. The voltage depends strongly on which channels are open."
+      ]
+    ],
+    "example": [
+      "Four cycles",
+      "The pump moves 12 Na⁺ ions out and 8 K⁺ ions in. That makes 20 ions transported but only 12 − 8 = 4 net positive charges moved outwards. The pump split four ATP molecules in the process."
+    ],
+    "check": [
+      "At the same time, four Na⁺ ions enter through a channel. Is everything back to the starting point after the four cycles?",
+      "Net charge movement is now zero. Yet the cell contains eight fewer Na⁺ ions and eight more K⁺ ions. Different mixtures can have the same net charge."
+    ],
+    "related": [
+      [
+        "Electrostatics · Capacitors",
+        "Two conducting fluids separated by an insulating membrane can store separated charges. Capacitance relates the amount of charge stored to the voltage."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · Transport proteins and the sodium–potassium pump",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26896/"
+      ],
+      [
+        "Dijkstra et al. · Local charge separation and electrical neutrality",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6604918/"
+      ],
+      [
+        "EFSA · Chloride in body fluids",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009052/"
+      ]
+    ]
+  },
+  {
+    "id": "label",
+    "short": "Salt on a label",
+    "title": "How much sodium does the salt entry on a label represent?",
+    "lead": "A soup label lists 0.8 g of salt per 100 g. You can use this to work out how much sodium a bowl supplies. How much table salt the cook added remains an open question.",
+    "body": "The EU nutrition declaration counts all the sodium in a food, including sodium naturally present in the ingredients and sodium in added compounds. Even sodium from baking soda enters the calculation, although baking soda contains no chloride.",
+    "steps": [
+      [
+        "From sodium to salt equivalent",
+        "The salt equivalent expresses sodium content as a comparable mass of salt. The EU sets a factor of 2.5. Multiply the mass of sodium by 2.5 to get the salt entry on the label. To work backwards from the label, divide by 2.5. Use the same unit of mass for both quantities."
+      ],
+      [
+        "Why a factor close to 2.5 makes sense",
+        "One millimole of pure sodium chloride weighs about 58.44 mg. Sodium accounts for 22.99 mg of that mass. The mass ratio 58.44 ÷ 22.99 is about 2.54. The nutrition declaration uses the fixed factor of 2.5 even when the sodium comes from several sources."
+      ],
+      [
+        "Check what the figure refers to",
+        "Mineral water labels often list individual ions in milligrams per litre. If a water contains 160 mg of calcium and 40 mg of magnesium per litre, a quarter of a litre supplies 40 mg of calcium and 10 mg of magnesium. Neither ion contributes to the salt equivalent of the soup."
+      ]
+    ],
+    "example": [
+      "A 250 g bowl",
+      "The portion weighs 250 g, or 2.5 times the reference quantity of 100 g. This gives 2.5 × 0.8 g = 2.0 g of salt equivalent. The corresponding mass of sodium is 2.0 g ÷ 2.5 = 0.8 g or 800 mg. The two factors of 2.5 are equal by coincidence."
+    ],
+    "check": [
+      "You dilute the whole bowl with 150 g of sodium-free water. What changes per 100 g and how much sodium is in the entire portion?",
+      "The 2.0 g of salt equivalent is now spread over 400 g, giving 0.5 g per 100 g. The whole bowl still contains 800 mg of sodium."
+    ],
+    "related": [
+      [
+        "Mathematics · Dimensional analysis",
+        "Keep the units in every step. This lets you check that multiplying milligrams per litre by a volume in litres gives a mass."
+      ]
+    ],
+    "sources": [
+      [
+        "EU Regulation 1169/2011 · Article 32 and Annex I, point 11",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169"
+      ],
+      [
+        "European Commission · Total sodium in the calculation of salt content",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52018XC0608(01)"
+      ]
+    ]
+  },
+  {
+    "id": "availability",
+    "short": "Spinach and milk",
+    "title": "How much calcium reaches the body from equal calcium doses in spinach and milk?",
+    "lead": "Chemical analysis can count all the calcium in a serving. Only some of it crosses the gut wall. Two carefully matched meals can help us investigate the influence of the atoms’ surroundings.",
+    "body": "The substances and structures surrounding a nutrient in a food form its food matrix. They affect how much calcium dissolves during digestion and can then cross the intestinal wall.",
+    "steps": [
+      [
+        "What binds the calcium",
+        "Spinach contains plenty of oxalate, a negatively charged ion. It binds Ca²⁺ to form calcium oxalate, a compound with very low solubility. Calcium that remains locked in a crystal is unavailable to intestinal transport proteins as a free ion. Phytate, which stores phosphate in many seeds, can also bind calcium. How much remains bound depends on the meal."
+      ],
+      [
+        "Comparing the same people",
+        "In a study by Heaney and colleagues, 13 healthy adults received 200 mg of calcium on each of two separate occasions, once from spinach and once from milk. The order was random. In this crossover design each person serves as their own comparison. A person who generally absorbs calcium well contributes to the results for both foods."
+      ],
+      [
+        "What the researchers measured",
+        "A distinguishable form of calcium labelled the calcium in the meal. This allowed the researchers to estimate the proportion that entered the body, termed fractional absorption. All 13 participants absorbed a higher fraction from milk. The means were 27.6% for milk and 5.1% for spinach. The measurement leaves open how much calcium remained in bone."
+      ]
+    ],
+    "example": [
+      "Same content, different amounts absorbed",
+      "The means give 200 mg × 0.276 = 55.2 mg for milk and 200 mg × 0.051 = 10.2 mg for spinach. This gives a difference of 45 mg. The fractions differ by 27.6 − 5.1 = 22.5 percentage points."
+    ],
+    "check": [
+      "Can you also expect 10.2 mg from a portion of broccoli containing 200 mg of calcium because broccoli is another green vegetable?",
+      "You would need the fraction absorbed from broccoli under comparable conditions. Broccoli is lower in oxalate. Its colour gives you no conversion factor."
+    ],
+    "related": [
+      [
+        "Experimental design · Crossover trials",
+        "Random order and sufficient time between meals help to limit the influence of the first visit on the second."
+      ]
+    ],
+    "sources": [
+      [
+        "Heaney, Weaver and Recker · Spinach and milk compared, 1988",
+        "https://pubmed.ncbi.nlm.nih.gov/3354496/"
+      ],
+      [
+        "NIH · Calcium absorption from different foods",
+        "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "balance",
+    "short": "Calcium balance",
+    "title": "How can the body absorb 30% of its calcium intake and still be in zero balance?",
+    "lead": "Imagine that food and drink deliver 1,000 mg of calcium to the gut in a day. The body passes 800 mg in the stool. The difference of 200 mg seems to tell us how much calcium crossed the gut wall.",
+    "body": "Yet calcium also moves in the opposite direction. Digestive secretions carry some of the body’s own calcium into the gut. Some returns to the blood and some leaves the body. The following figures are fictional daily averages over a longer period.",
+    "steps": [
+      [
+        "What the difference measures",
+        "Subtracting all the calcium in the stool from intake gives net absorption across the gut. In this example that is 1,000 − 800 = 200 mg per day. Expressed as a fraction of intake, this gives an apparent absorption of 200 ÷ 1,000 = 20%."
+      ],
+      [
+        "How much came from food",
+        "Of the 800 mg in the stool, 100 mg came from the body itself in this model. Losses of this kind are called endogenous. Only 700 mg therefore came from food. Of the 1,000 mg consumed, 300 mg entered the body. True absorption from the diet was 30%. This calculation required knowing where the 100 mg came from."
+      ],
+      [
+        "How much the body retains",
+        "Now count every route out. In addition to the 800 mg in the stool, 150 mg leaves in urine and 50 mg through the skin. Whole-body balance is 1,000 − 800 − 150 − 50 = 0 mg per day. This leaves open how much calcium enters bone and how much bone releases at the same time."
+      ]
+    ],
+    "example": [
+      "Two ways to reach the same balance",
+      "Start with the 300 mg absorbed from the diet. Subtract 100 mg of endogenous loss in the stool, 150 mg in urine and 50 mg through the skin. Again, 0 mg remains. Starting with the 200 mg of net absorption already accounts for the endogenous loss."
+    ],
+    "check": [
+      "An incomplete stool collection misses 40 mg of calcium. How does that change calculated net absorption and whole-body balance?",
+      "Only 760 mg is recorded. Net absorption appears too high at 240 mg. The calculated balance also increases by 40 mg. A measurement error can mimic a gain."
+    ],
+    "related": [
+      [
+        "Measurement · Systematic error",
+        "If a similar fraction of the sample is lost every day, averaging over many days will still leave a bias."
+      ]
+    ],
+    "sources": [
+      [
+        "Calcium homeostasis · Net absorption and endogenous losses",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5529228/"
+      ],
+      [
+        "Calcium regulation · Exchange between intestine, bone and kidney",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4491294/"
+      ],
+      [
+        "EFSA · Balance studies and losses through the skin",
+        "https://doi.org/10.2903/j.efsa.2015.4101"
+      ]
+    ]
+  },
+  {
+    "id": "isotope",
+    "short": "Tracing calcium",
+    "title": "How can we recognise calcium from a particular meal once it enters the body?",
+    "lead": "After a meal, incoming calcium mixes with calcium already in the body. How can we still tell what fraction of the meal’s calcium crossed the intestinal wall?",
+    "body": "All calcium nuclei contain 20 protons. The number of electrically neutral neutrons can vary. Such variants of the same element are called isotopes. The superscript counts protons and neutrons together. So ⁴⁴Ca has 24 neutrons while ⁴²Ca has only 22.",
+    "steps": [
+      [
+        "Following a trail by mass",
+        "Radioactive ⁴⁵Ca labelled the meal in the spinach study. Another method uses the stable isotopes ⁴⁴Ca and ⁴²Ca. Both occur naturally and do not undergo radioactive decay. Increasing the proportion of one of them allows researchers to track the extra amount relative to a baseline sample. This label is called a tracer. A mass spectrometer separates ions by their mass-to-charge ratio, distinguishing the two variants."
+      ],
+      [
+        "Why a second tracer helps",
+        "One tracer travels with the meal through the mouth to the gut. The other reaches the bloodstream directly through a vein. Researchers can measure the proportion of each tracer that appears in urine over 24 hours. The second tracer tells us what fraction of the calcium that reached the blood the measurement recovers."
+      ],
+      [
+        "What cancels out",
+        "The tracer in the meal must faithfully represent the calcium in the food. Assume that after entering the blood both tracers mix fully and the body handles them in the same way. The fraction recovered from the oral dose then equals the fraction absorbed times the fraction excreted. Dividing by the fraction recovered from the intravenous dose cancels the shared factor. A difference in the timing of excretion could upset this assumption."
+      ]
+    ],
+    "example": [
+      "Two different starting amounts",
+      "In this example 0.3 mg of the 10 mg tracer in the meal is recovered, or 3%. Of the 2 mg given through a vein, 0.2 mg is recovered, or 10%. Estimated absorption is 0.03 ÷ 0.10 = 0.30 or 30%. Comparing 0.3 ÷ 0.2 directly would ignore the different starting amounts."
+    ],
+    "check": [
+      "A second measurement recovers only half as much of each tracer. Does the estimate change?",
+      "The fractions are now 1.5% and 5%. Their ratio is still 0.30 because both fractions decreased by the same factor."
+    ],
+    "related": [
+      [
+        "Analytical chemistry · Isotope ratios",
+        "Natural isotope abundances and the measured shift in their proportions help quantify an added tracer."
+      ]
+    ],
+    "sources": [
+      [
+        "Dual isotope method · Comparing fractions recovered",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640182/"
+      ],
+      [
+        "Measurement example · ⁴⁴Ca, ⁴²Ca and mass spectrometry",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3257682/"
+      ],
+      [
+        "Heaney et al. · Labelling the meal with ⁴⁵Ca",
+        "https://pubmed.ncbi.nlm.nih.gov/3354496/"
+      ]
+    ]
+  },
+  {
+    "id": "reference",
+    "short": "Reference values",
+    "title": "Why does a table give several zinc intakes for the same group of people?",
+    "lead": "Phytate in cereals and pulses can bind zinc in the gut. If a larger share of the zinc remains bound, the diet may need to supply more zinc for the same amount to reach the blood.",
+    "body": "A reference value for intake therefore reflects more than the processes in a single cell. To interpret it, identify the population it covers, the diet the calculation assumes and the question the value addresses.",
+    "steps": [
+      [
+        "From half to almost everyone",
+        "The European Food Safety Authority (EFSA) calls the intake that meets the needs of half a healthy reference population the average requirement (AR). The population reference intake (PRI) aims to cover almost everyone in that group, typically around 97.5%. A person with an intake below the PRI may therefore still be getting enough."
+      ],
+      [
+        "What can be done with limited data",
+        "Sometimes there is too little evidence to estimate the average requirement reliably. EFSA may then set an adequate intake (AI), for example using observed intakes in groups with adequate nutrient status. This gives no way to calculate what fraction of people would meet their needs at a particular intake below the AI."
+      ],
+      [
+        "Where the safety question begins",
+        "The tolerable upper intake level (UL) is the highest long-term daily intake expected to pose no health risk in the group considered. In 2024 EFSA lacked sufficient data to set a UL for iron. It could, however, identify a safe level of total intake of 40 mg per day for adults. This figure tells us neither how much people need nor where harm begins."
+      ]
+    ],
+    "example": [
+      "Changing one assumption",
+      "For adult women outside pregnancy and lactation, EFSA gives a zinc PRI of 7.5 mg per day at a daily phytate intake of 300 mg. At 1,200 mg of phytate the PRI is 12.7 mg. The 5.2 mg difference reflects two different assumptions about intestinal absorption."
+    ],
+    "check": [
+      "Two groups each consume an average of 10 mg of zinc per day. Can comparison with the two PRIs establish how many people in each group get too little zinc?",
+      "No. The means hide the distribution of intakes. A PRI alone also gives insufficient information to reconstruct the distribution of actual requirements."
+    ],
+    "related": [
+      [
+        "Statistics · Distributions",
+        "Two groups with the same mean can have very different proportions above and below a threshold."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Derivation and meaning of dietary reference values",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "EFSA · Zinc requirements at different phytate intakes",
+        "https://doi.org/10.2903/j.efsa.2014.3844"
+      ],
+      [
+        "EFSA · Safe intake of iron and limits of the evidence, 2024",
+        "https://www.efsa.europa.eu/en/plain-language-summary/scientific-opinion-tolerable-upper-intake-level-iron"
+      ]
+    ]
+  },
+  {
+    "id": "population",
+    "short": "Iodine in a population",
+    "title": "What can a urine sample tell us about a population’s iodine intake?",
+    "lead": "Much of the iodine in food leaves the body through the kidneys. A single urine sample mainly reflects recent intake and the amount of water in which the iodine is dissolved.",
+    "body": "Suppose a sample contains 20 µg of excreted iodine. In a volume of 0.1 L, the concentration is 200 µg/L. In 0.2 L it is only 100 µg/L. The amount excreted has stayed the same.",
+    "steps": [
+      [
+        "Why many samples help",
+        "A person’s values vary between meals and from day to day. Some of these fluctuations can cancel out when many people are selected at random. If a survey only includes one school from a region where marine fish is particularly popular, even a large sample may poorly represent the country as a whole."
+      ],
+      [
+        "The value in the middle",
+        "Sort the concentrations by size. With an odd number of observations, the middle one is the median. With an even number, take the mean of the two middle values. How far the largest value lies above the others makes no difference to its position at the end of the sequence."
+      ],
+      [
+        "Who the classification applies to",
+        "For schoolchildren aged six and over, the World Health Organization (WHO) classifies a median of 100 to 199 µg/L as adequate iodine intake for the population studied. This range applies to the median of an appropriate sample. It cannot diagnose an individual child. Even the proportion of readings below 100 µg/L cannot tell you how many children habitually get too little iodine."
+      ]
+    ],
+    "example": [
+      "Five fictional readings",
+      "For 60, 80, 110, 130 and 170 µg/L, the third value is 110 µg/L, making it the median. Replacing 170 with 470 leaves the middle at 110. The mean, however, rises from 550 ÷ 5 = 110 to 850 ÷ 5 = 170 µg/L. Five readings illustrate the calculation but are far too few to characterise a population."
+    ],
+    "check": [
+      "Replace 170 in the original sequence with 70 µg/L instead. Does the median stay the same again?",
+      "No. Sorting again gives 60, 70, 80, 110, 130. The changed reading has moved below the previous middle. The new median is 80 µg/L."
+    ],
+    "related": [
+      [
+        "Statistics · Sampling",
+        "If a study selects schools rather than individual children, its analysis needs to account for shared experiences such as children eating the same school lunch."
+      ]
+    ],
+    "sources": [
+      [
+        "WHO · Urinary iodine concentrations in schoolchildren",
+        "https://www.who.int/data/nutrition/nlis/info/iodine-deficiency"
+      ],
+      [
+        "NIH · Interpreting spot samples and large surveys",
+        "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "Salt and stroke",
+    "title": "What can a trial of a different type of salt tell us?",
+    "lead": "What happens if households replace a quarter of the sodium chloride in table salt with potassium chloride? The Salt Substitute and Stroke Study (SSaSS) investigated whether fewer strokes would occur.",
+    "body": "The trial involved 20,996 people from 600 villages in rural China. They had either had a stroke before or were aged at least 60 and had high blood pressure. The study therefore examined a population at increased risk.",
+    "steps": [
+      [
+        "Random allocation of entire villages",
+        "The researchers randomly assigned 300 villages to each group. One group used a mixture of 75% sodium chloride and 25% potassium chloride by mass. The other used regular salt. Assigning whole groups this way is called cluster randomisation. Chance helps distribute other influences across both groups. The analysis followed the original allocation."
+      ],
+      [
+        "How time enters the calculation",
+        "One person observed for a year contributes one person-year. Two people followed for half a year each contribute the same total. To calculate a rate, divide the number of events by the total time observed in years and multiply by 1,000 to express it per 1,000 person-years. There were 29.14 strokes per 1,000 person-years with the mixture and 33.65 with regular salt."
+      ],
+      [
+        "How uncertain is the ratio?",
+        "People in the same village share living conditions. Treating everyone as independently randomised can underestimate uncertainty. A model that accounted for the villages estimated a rate ratio of 0.86. The 95% confidence interval runs from 0.77 to 0.96. In repeated trials under the model assumptions, about 95% of intervals calculated this way would contain the true ratio. Here the entire interval lies below 1, the value for equal rates. This supports a lower rate with the mixture."
+      ],
+      [
+        "Two things changed together",
+        "Each gram of the mixture provided less sodium and more potassium. The separate contribution of each change remains unknown. Households where anyone had known serious kidney disease were also excluded. Potassium can accumulate in the blood when the kidneys struggle to excrete it. The trial cannot establish safety for these households."
+      ]
+    ],
+    "example": [
+      "Difference and ratio",
+      "Subtracting the rate with regular salt from the rate with the mixture gives 29.14 − 33.65 = −4.51 strokes per 1,000 person-years. The simple ratio 29.14 ÷ 33.65 ≈ 0.866 is close to the model estimate of 0.86. The latter implies a relative reduction of about 14%, since 1 − 0.86 = 0.14."
+    ],
+    "check": [
+      "In a fictional second trial, the rate falls from 10 to 8.6 per 1,000 person-years. Is the difference just as large?",
+      "In relative terms yes, because 8.6 ÷ 10 = 0.86. In absolute terms there are only 1.4 fewer events per 1,000 person-years. The starting rate matters."
+    ],
+    "related": [
+      [
+        "Statistics · Poisson regression",
+        "This model compares event counts across different observation times. An additional level for villages accounts for similarities within a village."
+      ]
+    ],
+    "sources": [
+      [
+        "Neal et al. · Salt Substitute and Stroke Study, 2021",
+        "https://pubmed.ncbi.nlm.nih.gov/34459569/"
+      ],
+      [
+        "Trial report · Exclusion criteria, statistical model and Table 1",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2105675"
+      ],
+      [
+        "American College of Cardiology · Interpreting the study population",
+        "https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2021/08/26/01/19/SSaSS"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,418 @@
+[
+  {
+    "id": "mineral",
+    "short": "Dietary minerals",
+    "title": "What does ‘iron’ mean in a serving of lentils?",
+    "lead": "In nutrition, a mineral is a chemical element that we obtain from food or drink and that plays a role in the body. Lentils supply iron, for instance, and mineral water can supply calcium.",
+    "body": "An iron nail and a lentil have something in common. Both contain the same kind of tiny building block, the iron atom. Each kind of atom is called an element. How a substance behaves also depends on which atoms are next to one another and how they are connected.",
+    "steps": [
+      [
+        "From metal to nutrient",
+        "In the metal, many iron atoms sit close together. In a lentil, the iron is bound to other substances. Digestion can release some of it. If this iron enters the body, it can form new bonds there. Through each change the element remains iron."
+      ],
+      [
+        "What the body uses iron for",
+        "Red blood cells contain a protein called haemoglobin. Oxygen from the lungs can bind temporarily to the iron in haemoglobin. This allows the blood to deliver oxygen to a muscle, for example. When too little iron is available to make haemoglobin, fewer working sites for binding oxygen can form."
+      ],
+      [
+        "Why iron supplies no calories",
+        "The tiny living units in the muscle, the muscle cells, can use oxygen to break down sugars and obtain energy for movement. The iron in haemoglobin can then carry oxygen again. Its role here is to help deliver the oxygen. Minerals supply no food energy of their own."
+      ],
+      [
+        "How a vitamin differs",
+        "Atoms of different elements joined together form a chemical compound. Vitamin C depends on a particular arrangement of carbon, hydrogen and oxygen. Like all vitamins it is an organic compound, a substance built around a carbon framework. Breaking that framework can destroy vitamin activity even if all the atoms are still there. For a mineral we count the same element across different compounds."
+      ]
+    ],
+    "example": [
+      "A glass of water and a bone",
+      "In the glass, calcium is dispersed throughout the water. The intestine can absorb some of it. In bone it can combine with other building blocks to form solid crystals that help bone bear a load. The same kind of atom can occur in solution and as part of a solid."
+    ],
+    "check": [
+      "Some iron passes into the water when you cook lentils. What happens to the amount of iron if you keep the water for soup or pour it away? Assume no iron enters or leaves by any other route.",
+      "The soup retains all the iron. Pouring the water away removes the iron it contains. This calculation alone cannot tell you how much iron the intestine could absorb from either meal."
+    ],
+    "related": [
+      [
+        "Chemistry · Conservation of elements",
+        "Chemical reactions change bonds. Counting atoms of each kind before and after the reaction helps you check whether you have accounted for all the substances involved."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Vitamins and minerals as nutrients",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-7-nutrition-and-diet"
+      ],
+      [
+        "NIH · Iron in lentils and haemoglobin",
+        "https://ods.od.nih.gov/factsheets/iron-HealthProfessional/"
+      ],
+      [
+        "German Nutrition Society · Calcium in mineral water and bones (in German)",
+        "https://www.dge.de/gesunde-ernaehrung/faq/calcium/"
+      ]
+    ]
+  },
+  {
+    "id": "elements",
+    "short": "Amount and function",
+    "title": "How can a trace element be essential?",
+    "lead": "Calcium is a major mineral and iron is a trace element. Both are dietary minerals. We need considerably more calcium than iron. The word ‘trace’ refers to a very small amount.",
+    "body": "Compare their jobs. Building much of the solid material of a bone takes many calcium particles close together. In haemoglobin, a single iron particle at each oxygen binding site is enough. Without that iron the site cannot do its job.",
+    "steps": [
+      [
+        "What counts as a trace",
+        "We could compare how much of each element is in the body or how much we need each day. One is a store, the other an amount per unit of time. Where we draw the line between groups depends on which measure we use. An iron-rich food contains a lot of iron compared with other foods. Iron still counts as a trace element."
+      ],
+      [
+        "How we recognise an essential function",
+        "A nutrient is essential if the body needs it for normal function and depends on an outside supply. Finding traces of a substance in tissue establishes only that it is present. Stronger evidence comes from demonstrating that this particular substance plays an indispensable part in a necessary process. Seeing that function decline during deficiency and recover when the substance is replaced adds support."
+      ],
+      [
+        "Why lists differ",
+        "Fluoride can help prevent tooth decay. Teeth can also develop without fluoride. This shows how a benefit can be established even when an indispensable role in that development has not been demonstrated. Whether humans require chromium is disputed. When you compare lists, ask what qualified an element for inclusion."
+      ]
+    ],
+    "example": [
+      "A small daily replacement",
+      "An imaginary store contains 1,000 units. Each day 20 units move between two tissues and two leave the body. Keeping the store the same size requires two units from outside each day. The 20 are still inside the body."
+    ],
+    "check": [
+      "In a second model, only the exchange between tissues doubles. Does daily replacement have to double too?",
+      "No. As long as two units leave the body, replacing two is enough. Frequent use within the body can go together with a small external requirement."
+    ],
+    "related": [
+      [
+        "Physics · System boundaries",
+        "A budget for a tissue counts different inflows and outflows from a budget for the entire body. Draw the boundary before you add up the amounts."
+      ]
+    ],
+    "sources": [
+      [
+        "MedlinePlus · Major and trace minerals",
+        "https://medlineplus.gov/minerals.html"
+      ],
+      [
+        "EFSA · Fluoride, tooth development and prevention of decay",
+        "https://www.efsa.europa.eu/en/press/news/130808"
+      ],
+      [
+        "NIH · Evidence for the role of chromium",
+        "https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "charge",
+    "short": "Atoms and ions",
+    "title": "Why does the water bottle say Ca²⁺ instead of Ca?",
+    "lead": "Ca is the chemical symbol for calcium. The small 2+ at the top right shows the electrical charge of one particle. Where does that charge come from?",
+    "body": "An atom has a tiny nucleus surrounded by a cloud of electrons. The nucleus contains positively charged protons and usually uncharged neutrons as well. Electrons are negatively charged. A proton and an electron carry charges of the same size and opposite sign.",
+    "steps": [
+      [
+        "What identifies the element",
+        "The number of protons is called the atomic number. The periodic table arranges elements in this order. A calcium nucleus always has 20 protons. A neutral calcium atom also has 20 electrons. In units of the charge on one proton, this gives 20 − 20 = 0."
+      ],
+      [
+        "How an ion forms",
+        "An atom that loses or gains electrons acquires an electrical charge. Such a particle is called an ion. For Ca²⁺ we count 20 protons and 18 electrons. The difference is +2. A positively charged ion is a cation. A negatively charged ion is an anion."
+      ],
+      [
+        "Two ions from table salt",
+        "A sodium ion Na⁺ contains 11 protons and 10 electrons. We omit the raised number one. A chloride ion Cl⁻, the negatively charged form of the element chlorine, has 17 protons and 18 electrons. The charges +1 and −1 balance each other. The nuclei remain different."
+      ],
+      [
+        "When the charge changes again",
+        "Iron has the symbol Fe and atomic number 26. An iron ion with two positive charges, Fe²⁺, has 24 electrons. If it transfers one electron to another substance, 23 remain. The ion is now Fe³⁺. Losing electrons is called oxidation. Gaining electrons is called reduction."
+      ]
+    ],
+    "example": [
+      "Two particles with 18 electrons each",
+      "Ca²⁺ and Cl⁻ have the same number of electrons. In calcium the positive charges in the nucleus outnumber the negative charges by two. In chloride there is one extra negative charge. The electron count alone cannot identify the element or its charge."
+    ],
+    "check": [
+      "An ion has 24 electrons and a charge of +2. How many protons does it have? Could it be calcium?",
+      "To give this positive charge there must be two more protons than electrons. That makes 24 + 2 = 26 protons. The ion is Fe²⁺. Calcium would have just 20 protons."
+    ],
+    "related": [
+      [
+        "Physics · Electric charge",
+        "The elementary charge is the positive charge of a proton. Keeping track of signs lets you add up charges and trace the path of a transferred electron."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Atomic structure and symbols for atoms and ions",
+        "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism"
+      ],
+      [
+        "CIAAW · Atomic numbers and abridged standard atomic weights",
+        "https://ciaaw.org/abridged-atomic-weights.htm"
+      ],
+      [
+        "OpenStax · Charge balance and formulas of ionic compounds",
+        "https://openstax.org/books/chemistry-2e/pages/2-6-molecular-and-ionic-compounds"
+      ]
+    ]
+  },
+  {
+    "id": "salts",
+    "short": "Salts in water",
+    "title": "Why does calcium need twice as many chloride ions as sodium?",
+    "lead": "The chemical name of table salt is sodium chloride, with the formula NaCl. Calcium chloride has a small two at the bottom right, CaCl₂. It counts the chloride ions that go with each calcium ion.",
+    "body": "A salt consists of positive and negative ions. Opposite charges attract. The ions in a solid salt form a regular, repeating arrangement in space called a crystal lattice. The salt crystal as a whole is electrically neutral.",
+    "steps": [
+      [
+        "From lattice to formula",
+        "In table salt the charges of Na⁺ and Cl⁻ balance in a ratio of one to one. Each ion in the crystal has several neighbours. The formula NaCl gives the simplest whole-number ratio of the two kinds of ions in the lattice. This counting unit is called a formula unit."
+      ],
+      [
+        "What the lower number counts",
+        "In calcium chloride one Ca²⁺ together with one Cl⁻ would still leave a charge of +1. It takes a second Cl⁻ to balance the charge. The calculation is +2 − 1 − 1 = 0. The raised 2 in Ca²⁺ counts charges on one ion. The lower 2 in CaCl₂ counts two chloride ions."
+      ],
+      [
+        "How water surrounds the ions",
+        "One oxygen atom and two hydrogen atoms form a single particle of water, a molecule. Its electrons are distributed unevenly. The oxygen side is slightly negative and the hydrogen side slightly positive. Ions at the surface of a soluble salt crystal attract the side of water with the opposite charge. Water molecules can surround ions that come loose and stabilise them in the liquid. This is called hydration."
+      ],
+      [
+        "How the solution conducts electricity",
+        "Dissolved ions can move through the water. When a voltage is applied, cations and anions move in opposite directions. Both carry charge. Substances that provide these mobile ions in solution are called electrolytes."
+      ]
+    ],
+    "example": [
+      "Four formula units of calcium chloride",
+      "If four formula units separate completely into individual ions, you count 4 Ca²⁺ and 8 Cl⁻. That makes 12 ions. The four calcium ions carry eight positive charges in total. The chloride ions carry eight negative charges."
+    ],
+    "check": [
+      "You dissolve another four formula units of NaCl. How many ions of each kind are now in the model solution? Check the total charge.",
+      "Four Na⁺ join the four Ca²⁺. The number of Cl⁻ rises from eight to twelve. In total there are 20 ions. Their charges add up to 4 × 2 + 4 × 1 − 12 × 1 = 0."
+    ],
+    "related": [
+      [
+        "Crystallography · Ionic lattices",
+        "You can count the nearest neighbours of an ion in a three-dimensional lattice. Their number can differ substantially from the ratio of ions in the formula."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Charge balance and formulas of ionic compounds",
+        "https://openstax.org/books/chemistry-2e/pages/2-6-molecular-and-ionic-compounds"
+      ],
+      [
+        "OpenStax · What happens when a salt dissolves in water",
+        "https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes"
+      ]
+    ]
+  },
+  {
+    "id": "mole",
+    "short": "From grams to moles",
+    "title": "Do 200 mg of calcium and 200 mg of magnesium contain the same number of particles?",
+    "lead": "The two portions weigh the same. A magnesium particle is lighter than a calcium particle, so there must be more particles in the magnesium portion. How can we work out their number from the mass?",
+    "body": "We can express mass m in grams (g). One milligram (mg) is a thousandth of a gram. One microgram (µg) is a thousandth of a milligram. To count the particles we need a second quantity, the amount of substance n.",
+    "steps": [
+      [
+        "What a mole counts",
+        "A dozen means twelve items. A mole (mol) means about 6.022 × 10²³ items. Here 10²³ is a one followed by 23 zeros. We need such a large number because individual atoms weigh so little. Always specify what you are counting. One mole of calcium chloride contains one mole of calcium ions and two moles of chloride ions."
+      ],
+      [
+        "How the units fit together",
+        "One millimole (mmol) is a thousandth of a mole. One micromole (µmol) is a thousandth of a millimole. A millimole of calcium and a millimole of magnesium therefore contain the same number of particles, about 6.022 × 10²⁰ each."
+      ],
+      [
+        "What a mole weighs",
+        "The mass per mole is the molar mass M. Rounded values are 40 g/mol for calcium and 24.3 g/mol for magnesium (Mg). Dividing both mass and amount of substance by 1,000 leaves the numerical value of the ratio unchanged. So 1 mmol of calcium weighs about 40 mg. Notice the capital letter. Mg stands for magnesium and mg for milligram."
+      ],
+      [
+        "Reversing the calculation",
+        "If each millimole of calcium weighs 40 mg, n millimoles weigh n times as much. In general, m = n × M. Dividing both sides by M gives n = m ÷ M. The unit mg divided by mg/mmol gives mmol."
+      ]
+    ],
+    "example": [
+      "Two portions of equal mass",
+      "For calcium you get 200 mg ÷ (40 mg/mmol) = 5 mmol. For magnesium the same calculation gives 200 mg ÷ (24.3 mg/mmol) ≈ 8.23 mmol. The symbol ≈ means ‘approximately equal to’. The ratio of particle counts is 8.23 ÷ 5 ≈ 1.65. The magnesium portion contains about 65% more particles."
+    ],
+    "check": [
+      "What mass of magnesium contains as many particles as 200 mg of calcium?",
+      "You need 5 mmol again. Multiply 5 mmol × 24.3 mg/mmol = 121.5 mg of magnesium. The smaller mass makes sense because each magnesium particle weighs less."
+    ],
+    "related": [
+      [
+        "Mathematics · Powers of ten",
+        "Going from one mole to one millimole divides the particle count by 10³. That is why the exponent in scientific notation falls from 23 to 20."
+      ]
+    ],
+    "sources": [
+      [
+        "BIPM · Definition of the mole",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ],
+      [
+        "OpenStax · Molar mass and amount of substance",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ],
+      [
+        "CIAAW · Atomic numbers and abridged standard atomic weights",
+        "https://ciaaw.org/abridged-atomic-weights.htm"
+      ]
+    ]
+  },
+  {
+    "id": "fraction",
+    "short": "Mass fractions",
+    "title": "How much calcium is in 500 mg of calcium carbonate?",
+    "lead": "A plant drink can be fortified with calcium carbonate. If a recipe calls for 500 mg of calcium carbonate per serving, that mass includes the other atoms in the salt too.",
+    "body": "For this calculation we use pure calcium carbonate without any water. Its formula is CaCO₃. Here Ca stands for calcium, C for carbon and O for oxygen. The three applies only to O.",
+    "steps": [
+      [
+        "Counting the components",
+        "A formula unit contains one calcium ion Ca²⁺ and one carbonate ion CO₃²⁻. The carbonate ion consists of one carbon atom and three oxygen atoms bonded together. The two negative charges belong to the whole group. A group of atoms can therefore be an ion just as a single charged atom can."
+      ],
+      [
+        "From counts to mass",
+        "Each millimole of CaCO₃ contains 1 mmol of calcium, 1 mmol of carbon and 3 mmol of oxygen atoms. A millimole of the respective atoms weighs about 40 mg, 12 mg and 16 mg. Together these give 40 mg + 12 mg + 3 × 16 mg = 100 mg. Calcium contributes 40 mg."
+      ],
+      [
+        "Applying the fraction to a serving",
+        "Divide the mass of calcium by the total mass of the salt. The resulting mass fraction is 40 mg ÷ 100 mg = 0.40 or 40%. Our example serving therefore contains 500 mg × 0.40 = 200 mg of calcium. As a check, the components of carbonate account for the remaining 300 mg."
+      ],
+      [
+        "What the ingredients list leaves open",
+        "The ingredients list names the compound. A line for ‘calcium’ in the nutrition table already gives the mass of the element from all sources. The mass fraction in the salt has been taken into account. How much calcium reaches the body also depends on digestion and absorption in the intestine."
+      ]
+    ],
+    "example": [
+      "Sodium in table salt",
+      "A millimole of NaCl contains about 23 mg of sodium and 35.5 mg of chlorine. The sodium fraction is 23 ÷ 58.5 ≈ 0.393. So 1 g of pure table salt contains about 393 mg of sodium. Here the figure comes from the atomic masses."
+    ],
+    "check": [
+      "The nutrition table gives 120 mg of calcium per serving. All of it comes from calcium carbonate. How much of the salt was needed?",
+      "The 120 mg already represents the calcium portion. For the mass of salt calculate 120 mg ÷ 0.40 = 300 mg. Check by calculating 300 mg × 0.40 = 120 mg."
+    ],
+    "related": [
+      [
+        "Mathematics · Parts and percentages",
+        "For a fraction of 40%, multiplying the whole by 0.40 gives the part. Dividing the part by 0.40 recovers the whole."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Percentage composition by mass",
+        "https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas"
+      ],
+      [
+        "CIAAW · Atomic numbers and abridged standard atomic weights",
+        "https://ciaaw.org/abridged-atomic-weights.htm"
+      ],
+      [
+        "NIH · Calcium content of calcium carbonate",
+        "https://ods.od.nih.gov/factsheets/calcium-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "concentration",
+    "short": "Amount and volume",
+    "title": "What changes when you dilute mineral water?",
+    "lead": "A bottle contains 2 mmol of dissolved calcium. You top it up with pure water. The number of calcium particles stays the same. Once the water is mixed, a sip of the same size contains fewer of them.",
+    "body": "Concentration relates the amount of a substance to the volume of the solution. Bottles often give the mass per litre, for instance in mg/L. To compare particle counts we use the amount of substance per litre, for instance in mmol/L.",
+    "steps": [
+      [
+        "From the bottle to one litre",
+        "The volume V tells us how many litres (L) of liquid we have. To find the molar concentration c, divide the amount of substance n by V. For 2 mmol in 0.5 L this gives c = n ÷ V = 4 mmol/L. At 40 mg per millimole of calcium this is about 160 mg/L."
+      ],
+      [
+        "Adding water",
+        "Assume everything stays dissolved. After topping up to a total of 1 L, you have 2 mmol ÷ 1 L = 2 mmol/L. The concentration has halved. To recover the total amount, use n = c × V. Both cases give 2 mmol."
+      ],
+      [
+        "How much charge the ions carry",
+        "Now count charges. One millimole of singly charged ions carries one milliequivalent (mEq) of charge. An ion with two charges gives twice this amount per millimole. If all 2 mmol of calcium are present as free Ca²⁺, they carry 4 mEq of positive charge. In 0.5 L that is 4 mEq ÷ 0.5 L = 8 mEq/L. In a solution of calcium chloride alone, 4 mmol of Cl⁻ balance that charge."
+      ],
+      [
+        "Total and free calcium",
+        "In another liquid, some calcium might be bound to proteins. The total concentration includes this fraction too. For a reaction that requires a free calcium ion, what matters is how many free ions are present per litre at the time."
+      ]
+    ],
+    "example": [
+      "Two sips of equal volume",
+      "50 millilitres (mL) is 0.05 L. Before dilution this sip contains 4 mmol/L × 0.05 L = 0.20 mmol of calcium. Afterwards it contains 2 mmol/L × 0.05 L = 0.10 mmol."
+    ],
+    "check": [
+      "You pour 0.25 L out of the topped-up bottle. How much calcium remains and what is its concentration?",
+      "The remaining 0.75 L contains 2 mmol/L × 0.75 L = 1.5 mmol. The concentration stays at 2 mmol/L. You removed water and calcium in the same proportion."
+    ],
+    "related": [
+      [
+        "Analytical chemistry · Sampling",
+        "For a sip to represent the composition of the whole bottle, the dissolved substances must be evenly distributed. Sediment would give you reason to question this assumption."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Molarity and dilution",
+        "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+      ],
+      [
+        "Soult · Charge equivalents in solution",
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Allied_Health_%28Soult%29/08%3A_Properties_of_Solutions/8.01%3A_Concentrations_of_Solutions"
+      ],
+      [
+        "MedlinePlus · Free and bound calcium",
+        "https://medlineplus.gov/lab-tests/calcium-blood-test/"
+      ]
+    ]
+  },
+  {
+    "id": "binding",
+    "short": "Binding to proteins",
+    "title": "How many binding sites will the free ions occupy?",
+    "lead": "A metal ion in water can be surrounded by water molecules or bind to a protein. How many ions are bound at any moment depends on the properties of the protein and the concentration of free ions.",
+    "body": "As a protein folds, it can bring several oxygen or nitrogen atoms close together. These atoms can hold a metal ion in place and displace water molecules from around it. Such a region is a binding site.",
+    "steps": [
+      [
+        "What fits the site",
+        "A particle that binds to a protein is called a ligand in this context. Here it is the metal ion. Its size and charge influence how well it fits the site. Some proteins are enzymes, which speed up chemical reactions. Some enzymes need a bound metal ion to do this, for instance zinc from whole grains."
+      ],
+      [
+        "When occupancy settles",
+        "Consider twelve identical, independent sites, each able to hold one ion. The volume of solution is so large that binding a few ions leaves the free ion concentration c virtually unchanged. The more free ions and vacant sites there are, the more often binding occurs. The more sites are occupied, the more often ions come off. At equilibrium the average numbers of binding and release events per second are equal."
+      ],
+      [
+        "Where the curve comes from",
+        "A rate counts events per second. In this model the binding rate is proportional to c times the number of vacant sites. The release rate is proportional to the number of occupied sites. Doubling c alone therefore doubles the initial binding rate. At equilibrium with c above zero, c × vacant sites ÷ occupied sites is therefore a constant. We call it the dissociation constant Kd. The ratio of occupied to vacant sites is then c to Kd. The fraction of all sites that are occupied is therefore f = c ÷ (Kd + c)."
+      ],
+      [
+        "What half occupancy tells us",
+        "With no free ions (c = 0), no sites remain occupied at equilibrium. When c = Kd, the two parts of the ratio are equal. So f = 1/2. The smaller Kd is, the fewer free ions per litre it takes to achieve the same occupancy. Higher occupancy alone cannot tell you how many reactions an enzyme performs per second."
+      ]
+    ],
+    "example": [
+      "Twelve sites in a model",
+      "We choose Kd = 2 µmol/L, or two micromoles per litre. At c = 2 µmol/L, six sites are occupied on average. At 6 µmol/L, f = 6 ÷ (2 + 6) = 0.75. That is an average of nine out of twelve. Occupancy can fluctuate from moment to moment."
+    ],
+    "check": [
+      "A sample contains a total of 6 µmol/L of the metal, of which 4 µmol/L is bound. At this free concentration, how many of the twelve model sites would be occupied on average?",
+      "That leaves c = 6 − 4 = 2 µmol/L. This equals Kd, so six sites are occupied on average. Using the total concentration would count ions that are already bound as if they were free."
+    ],
+    "related": [
+      [
+        "Mathematics · Ratios and fractions",
+        "A ratio of three occupied sites to one vacant site gives a fraction of 3 ÷ (3 + 1). The same change of denominator explains the sum Kd + c in the formula."
+      ]
+    ],
+    "sources": [
+      [
+        "Biology LibreTexts · Binding equilibrium and derivation of the binding curve",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Supplemental_Modules_%28Biochemistry%29/6._Lab_Notes_Part_2/6.3%253A_Ligand_binding"
+      ],
+      [
+        "Selection and binding of metal ions in biology",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788643/"
+      ],
+      [
+        "Austrian Health Portal · Zinc in whole grains and enzymes (in German)",
+        "https://www.gesundheit.gv.at/leben/ernaehrung/vitamine-mineralstoffe/spurenelemente/zink.html"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,321 @@
+{
+  "mineral": [
+    "In a piece of iron",
+    "In a lentil",
+    "Iron atoms",
+    "Bound iron",
+    "Fe stands for iron. On the left is a small part of the metal. On the right an iron atom sits among other building blocks. The lines show bonds in a simplified example. The number of circles says nothing about the iron content of a lentil."
+  ],
+  "elements": [
+    "Select a chemical symbol or a name. The number on the right identifies the chapter. Some elements appear together. Chlorine and fluorine are listed as chloride and fluoride.",
+    "Major minerals",
+    "Trace elements",
+    "Special cases"
+  ],
+  "charge": [
+    "26 protons in an iron nucleus",
+    "Electrons around the nucleus",
+    "One dot per particle",
+    "Count the two pairs of rows separately. Dark spaces stand for electrons lost. The arrangement helps count particles and does not show their paths."
+  ],
+  "salts": [
+    "Calcium ions Ca²⁺",
+    "Chloride ions Cl⁻",
+    "One formula unit per column",
+    "The ions can move independently in water. They are aligned here to help you count. The signs show charge in units of the proton charge."
+  ],
+  "mole": [
+    "Calcium · 40 mg per mmol",
+    "Magnesium · 24.3 mg per mmol",
+    "Full width represents 20 mmol",
+    "The bars compare amounts of substance in two samples of equal mass. Equal lengths would mean equal numbers of atoms."
+  ],
+  "fraction": [
+    "Calcium carbonate",
+    "Calcium and other constituents",
+    "Full width represents 1,000 mg",
+    "The top bar shows the sample. The lower bar splits its mass into calcium in turquoise and carbon plus oxygen in yellow."
+  ],
+  "concentration": [
+    "Calcium in water",
+    "Each dot represents 0.25 mmol Ca²⁺",
+    "The scale shows litres. Eight dots represent 2 mmol of dissolved calcium. Negative counterions are omitted. Volumes add in this model."
+  ],
+  "binding": [
+    "Sites occupied in %",
+    "Free concentration in µmol/L",
+    "The yellow marker shows mean occupancy at the selected free concentration. All twelve sites are identical and independent. A fraction of a site is an average over many observations."
+  ],
+  "release": [
+    "In the food",
+    "Released from food",
+    "Entered gut cells",
+    "Full width represents 10 mg",
+    "The second control applies to the released amount. The last bar shows how much of the original 10 mg enters the cells. The fractions are illustrative."
+  ],
+  "enterocyte": [
+    "All 100 units",
+    "The 20 units that entered cells",
+    "Yellow inside · turquoise exported",
+    "The top bar shows all 100 units. Dark blue stays in the gut. The lower bar magnifies the 20 units that entered the cells. Each amount counts only once."
+  ],
+  "hepcidin": [
+    "Inside a gut cell",
+    "Blood side",
+    "Blue bars represent ferroportin in the cell membrane. Each active transporter can export two units of iron per interval in this model. Dark bars mark removed transporters."
+  ],
+  "transferrin": [
+    "Twelve transferrin molecules",
+    "Yellow represents bound Fe³⁺",
+    "Each blue bracket has two binding sites. The drawing fills one molecule at a time. Other arrangements can give the same saturation."
+  ],
+  "haem": [
+    "Four haems per haemoglobin",
+    "Gold for Fe · turquoise for O₂",
+    "Four light blue subunits form one haemoglobin molecule. Each gold centre can bind one O₂. The two turquoise dots represent its two atoms. This counts how much would fit at maximum occupancy."
+  ],
+  "affinity": [
+    "Saturation in %",
+    "O₂ partial pressure in mmHg",
+    "Yellow marks saturation at the selected tissue pressure and light blue at 100 mmHg. The violet line meets the curve at half saturation. The Hill exponent stays at 2.8."
+  ],
+  "recycling": [
+    "Inflows · up to 28 mg per day",
+    "Balance · −2 to +2 mg per day",
+    "External loss fixed at 1 mg per day",
+    "Above, yellow counts reused iron and turquoise the external input. The centre of the lower bar marks zero. The stock falls on the left and rises on the right. The scales differ."
+  ],
+  "ferritin": [
+    "Compare the two patterns. What can one measurement establish?",
+    [
+      "Transferrin saturation",
+      "Ferritin",
+      "CRP",
+      "falls",
+      "rises",
+      "unremarkable"
+    ],
+    [
+      "Pattern A",
+      "Falling ferritin fits declining stores here. In this example C-reactive protein (CRP) gives no indication of marked inflammation."
+    ],
+    [
+      "Pattern B",
+      "During inflammation cells may retain more iron. Ferritin can rise as part of the inflammatory response. This alone cannot rule out depleted stores."
+    ]
+  ],
+  "calcium": [
+    "Total plasma calcium",
+    "Free and other forms",
+    "Full width represents 2.4 mmol/L",
+    "Turquoise represents free Ca²⁺. Yellow combines protein-bound calcium and complexes with small particles. Total calcium per litre stays fixed."
+  ],
+  "phosphate": [
+    "One block per mmol PO₄³⁻",
+    "Phosphorus and oxygen",
+    "Full width below represents 760 mg",
+    "Count millimoles above. Below, yellow shows the mass of phosphorus and turquoise that of all four oxygen atoms per ion. We use the simplified formula PO₄³⁻."
+  ],
+  "apatite": [
+    "Ca²⁺ · groups of ten",
+    "PO₄³⁻ · groups of six",
+    "Complete formula units",
+    "OH⁻ is plentiful",
+    "One full group from each of the top two rows plus two OH⁻ gives one formula unit. The diagram shows proportions in an ideal crystal. Real bone growth involves additional processes."
+  ],
+  "remodelling": [
+    "Removed per interval",
+    "Deposited per interval",
+    "Full width represents 20 units",
+    "Both bars count flows in the same interval. The starting stock of 1,000 units is separate. Subtract removal from deposition to find the change."
+  ],
+  "regulation": [
+    "Filtered · 100 units",
+    "Lost · up to 10 units",
+    "Tenfold magnification below",
+    "Turquoise shows calcium recovered and yellow the loss. The lower bar magnifies that same loss. The filtered amount is fixed in the model."
+  ],
+  "signal": [
+    "Free Ca²⁺ at rest",
+    "Free Ca²⁺ at the signal peak",
+    "Full width represents 2 µmol/L",
+    "Both measurements refer to the fluid inside a muscle cell. The bars compare two moments. They show neither the time course nor blood calcium concentration."
+  ],
+  "muscle": [
+    "Follow a myosin head and access to its binding site.",
+    [
+      "Actin",
+      "Tropomyosin",
+      "Myosin head",
+      "Troponin",
+      "Binding",
+      "Pull"
+    ],
+    [
+      "Rest",
+      "The yellow band of tropomyosin hinders strong binding of the myosin head to actin. Violet marks the troponin complex."
+    ],
+    [
+      "Calcium binds",
+      "Ca²⁺ binds to troponin C. The band shifts, exposing sites on actin. A primed head can bind tightly."
+    ],
+    [
+      "Force and release",
+      "The bound head pivots and pulls on actin. New ATP releases the head. Pumps also need ATP to return calcium to storage."
+    ]
+  ],
+  "magnesium": [
+    "ATP",
+    "Mg²⁺",
+    "Bound pairs",
+    "One ion per binding site",
+    "Each column can form at most one pair. This counting model assumes complete binding while both partners are available. In a cell there is an equilibrium."
+  ],
+  "zinc": [
+    "Eight enzymes with one site each",
+    "Spare zinc",
+    "The brackets represent enzymes and the yellow dots Zn²⁺. Each available site binds one ion while supplies last. The ion stays with the enzyme through many reactions."
+  ],
+  "copper": [
+    "Follow an electron as copper switches between two forms.",
+    [
+      "Acceptance",
+      "Donation",
+      "Iron",
+      "Copper",
+      "on to O₂"
+    ],
+    [
+      "Accept an electron",
+      "One Fe²⁺ donates an electron. A copper centre in the enzyme can change from Cu²⁺ to Cu⁺ in the process."
+    ],
+    [
+      "Pass it on",
+      "Electrons reach oxygen through other centres. Copper is oxidised again. Complete reduction of one O₂ to water takes four electrons in total."
+    ]
+  ],
+  "iodine": [
+    "T₄ · four iodine atoms per molecule",
+    "T₃ · three iodine atoms per molecule",
+    "Gold stands for iodine",
+    "Each light box represents a hormone molecule. The dots count iodine atoms only. All other atoms are omitted."
+  ],
+  "selenium": [
+    "Six T₄ molecules",
+    "Released iodide",
+    "Turquoise to T₃ · violet to reverse T₃",
+    "Follow a column downwards. Each left pair represents iodine on the inner ring and each right pair iodine on the outer ring. T₃ lacks a dot on the right, reverse T₃ on the left. Light blue marks released iodide."
+  ],
+  "manganese": [
+    "Superoxide O₂•⁻",
+    "Hydrogen peroxide H₂O₂",
+    "Oxygen O₂",
+    "Two H⁺ available per reaction",
+    "Two yellow dots in a column and two H⁺ yield the two products below. Each dot stands for a whole particle. A single superoxide cannot complete this cycle alone."
+  ],
+  "molybdenum": [
+    "Remaining sulphite SO₃²⁻",
+    "Sulphate produced SO₄²⁻",
+    "Electrons transferred",
+    "One sulphur atom per column",
+    "Every sulphite ion removed from the top row becomes a sulphate ion below. Pale blue pairs count electrons accepted by other particles. Water and H⁺ are omitted."
+  ],
+  "fluoride": [
+    "Compare the direction of change in tooth mineral.",
+    [
+      "Enamel",
+      "Fluid at the tooth",
+      "Loss",
+      "Deposition"
+    ],
+    [
+      "Acid phase",
+      "Acid shifts the equilibrium. Calcium and phosphate can leave the crystal. Fluoride at the surface can slow dissolution."
+    ],
+    [
+      "Recovery",
+      "When pH rises again, calcium and phosphate from the fluid can be incorporated. Fluoride can favour this step. Dots represent mineral components."
+    ]
+  ],
+  "boundaries": [
+    "Cobalt in two environments",
+    "Free ion",
+    "In vitamin B₁₂",
+    "Same count of cobalt atoms",
+    "Each side contains one cobalt atom. On the right it belongs to a much larger molecule. This sketch shows only whether it is incorporated. The cobalt content alone cannot tell you the amount of B₁₂."
+  ],
+  "electrolytes": [
+    "Na⁺ outwards",
+    "K⁺ inwards",
+    "One column per ATP",
+    "Each bright column counts ions moved in opposite directions during one complete pump cycle. Each plus sign stands for one positive elementary charge."
+  ],
+  "label": [
+    "Portion · up to 500 g",
+    "Salt equivalent · up to 4 g",
+    "Sodium · up to 1,600 mg",
+    "0.8 g salt per 100 g of soup",
+    "The scales give the same length for all three readings of one portion. Salt equivalent and sodium express the same contribution in two ways. Adding them would count it twice."
+  ],
+  "availability": [
+    "Compare the test meals and then the mean absorption in the study by Heaney and colleagues.",
+    [
+      "Spinach",
+      "Milk",
+      "Intake",
+      "Absorbed",
+      "Full width represents 200 mg calcium"
+    ],
+    [
+      "In the food",
+      "Both test meals supplied 200 mg of calcium. The portions of food did not need to weigh the same."
+    ],
+    [
+      "In the body",
+      "The mean fractions absorbed correspond to 10.2 mg and 55.2 mg. The bars show the findings of this study in 13 adults."
+    ]
+  ],
+  "balance": [
+    "Faeces · total 800 mg per day",
+    "Absorbed from food",
+    "Balance · −180 to +180 mg per day",
+    "Intake 1,000 mg · skin loss 50 mg",
+    "The first two scales extend to 1,000 mg per day. Yellow marks the endogenous share of faecal output. The turquoise section adds this amount to apparent absorption. Zero is in the middle below."
+  ],
+  "isotope": [
+    "Fraction of the 10 mg oral dose",
+    "Fraction of the 2 mg intravenous dose",
+    "Full width represents 25%",
+    "Both bars show the fraction of each dose recovered in urine. Only the oral tracer must cross the gut wall. The ratio of bar lengths estimates the fraction that made it across."
+  ],
+  "reference": [
+    "Phytate and zinc · EFSA",
+    "Phytate in mg per day",
+    "Zinc in mg per day",
+    "PRI for adult women",
+    "The assumed phytate intake is on the left. The corresponding population reference intake for zinc is on the right for adult women outside pregnancy and lactation. All bars use a scale up to 15 mg of zinc per day."
+  ],
+  "population": [
+    "Urinary iodine · five samples",
+    "Ordered by µg/L",
+    "Turquoise marks the middle sample in the ordered set. The yellow line shows the mean. These five illustrative values cannot establish the iodine status of a population."
+  ],
+  "evidence": [
+    "Compare stroke rates with the estimated rate ratio from the study.",
+    [
+      "Salt substitute",
+      "Regular salt",
+      "Per 1,000 person-years · up to 40",
+      "Rate ratio · 95% confidence interval",
+      "0.86 · interval from 0.77 to 0.96"
+    ],
+    [
+      "Rates",
+      "The bars represent observed events per time under observation. The published rates give a difference of 4.51 per 1,000 person-years."
+    ],
+    [
+      "Ratio",
+      "The point shows the study estimate. The horizontal line marks its 95% confidence interval. The vertical line at 1 indicates equal rates. The study compared two salt mixtures."
+    ]
+  ]
+}

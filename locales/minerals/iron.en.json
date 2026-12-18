@@ -1,0 +1,382 @@
+[
+  {
+    "id": "release",
+    "short": "Iron in lentils",
+    "title": "How does the iron in a lentil become accessible to the gut?",
+    "lead": "Inside a lentil, iron is bound to other substances. Before an iron atom can help carry oxygen, it has to get from inside the lentil to the surface of an intestinal cell.",
+    "body": "In meat, some of the iron sits inside a ring of connected atoms. The ring with its central iron atom is called haem. Nutrition scientists classify the remaining iron in meat and the iron in lentils as non-haem iron. We will follow this second route.",
+    "steps": [
+      [
+        "From plant tissue into solution",
+        "Cell walls, proteins and other components together form the structure of the food, known as the food matrix. Chewing breaks open some of the cell walls. Stomach acid and enzymes help release iron from its binding partners. How much remains accessible in the small intestine depends in part on which substances bind the iron there."
+      ],
+      [
+        "Why the binding matters",
+        "Seeds store phosphorus in a compound called phytate. Its negatively charged groups can bind iron ions so tightly that less iron is available to the gut. Vitamin C, found in peppers for example, can keep iron in solution and transfer electrons to it."
+      ],
+      [
+        "One electron changes the route into the cell",
+        "When an iron ion with three positive charges accepts an electron, the reaction is Fe³⁺ + e⁻ → Fe²⁺. Gaining electrons is called reduction. An enzyme at the intestinal surface can also catalyse this reaction. The main pathway for bringing dissolved non-haem iron into the intestinal cell accepts the doubly charged form, Fe²⁺."
+      ]
+    ],
+    "example": [
+      "Two fractions with different denominators",
+      "A fictional meal contains 10 mg of iron. Of this, 60% becomes accessible, giving 6 mg. If a quarter of that enters intestinal cells, they take up 6 mg × 0.25 = 1.5 mg. That amounts to 15% of the original iron. We still have to establish how much reaches the blood."
+    ],
+    "check": [
+      "In a second model meal, only 40% of the 10 mg becomes accessible. Half of this enters the cells. Which meal delivers more iron to the cells?",
+      "The second meal delivers 10 mg × 0.40 × 0.50 = 2 mg. The more efficient uptake of the accessible fraction more than compensates for the lower release."
+    ],
+    "related": [
+      [
+        "Chemistry · Complex formation",
+        "The spatial arrangement of several binding sites helps explain why some molecules bind metal ions particularly tightly."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Forms of iron and food sources",
+        "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+      ],
+      [
+        "Nordic Nutrition Recommendations · How meal composition affects iron absorption",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870973/"
+      ],
+      [
+        "Small intestine · Iron reduction and uptake",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137115/"
+      ]
+    ]
+  },
+  {
+    "id": "enterocyte",
+    "short": "Crossing the gut wall",
+    "title": "Why is iron inside an intestinal cell still outside the blood?",
+    "lead": "A cell lining the small intestine has two distinct sides. One touches the gut contents. The other faces tissue containing tiny blood vessels. An iron ion has to cross both sides.",
+    "body": "The cells that take up nutrients here are called enterocytes. Each is enclosed by a thin layer of lipids and proteins, the cell membrane. Charged particles such as Fe²⁺ have difficulty crossing the oily core of this layer.",
+    "steps": [
+      [
+        "Entry from the gut",
+        "In the first section of the small intestine, the duodenum, the membrane contains a transport protein called DMT1. The letters stand for divalent metal transporter 1. Divalent here means carrying two positive charges. DMT1 brings Fe²⁺ into the cell along with hydrogen ions (H⁺). The H⁺ concentration immediately outside the cell is higher than inside. The inward flow of H⁺ helps drive iron uptake."
+      ],
+      [
+        "A store inside the cell",
+        "Iron moving freely can promote reactions that damage cell components. A hollow protein called ferritin takes up iron and stores it in a mineral core. The lining of the gut is continually renewed. If a cell still contains iron when it is shed, the iron returns to the gut contents with the cell."
+      ],
+      [
+        "Exit towards the blood",
+        "The protein ferroportin carries Fe²⁺ out on the tissue side. There, a copper-containing enzyme called hephaestin can remove an electron from the iron. Losing electrons is called oxidation. The resulting Fe³⁺ fits the binding sites on the protein that carries iron in the blood."
+      ]
+    ],
+    "example": [
+      "Accounting for 100 units",
+      "Of 100 labelled units of iron in the model, 20 enter the cells. By the end of the observation, 12 of these have left on the tissue side. That leaves 80 in the gut and 8 still in the cells. We have accounted for all 100. Export represents 12 ÷ 20 = 60% of the amount entering the cells."
+    ],
+    "check": [
+      "Uptake stays at 20 units. Export drops to 5. How much remains in the cells if none have been shed?",
+      "20 − 5 = 15 units. The iron content of intestinal cells can rise precisely when less iron is moving towards the blood."
+    ],
+    "related": [
+      [
+        "Biophysics · Coupled transport",
+        "A difference in concentration and an electrical potential difference together determine which way an ion tends to move."
+      ]
+    ],
+    "sources": [
+      [
+        "Intestinal lining · DMT1, ferritin and ferroportin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137115/"
+      ],
+      [
+        "Iron metabolism · Oxidation by hephaestin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7611894/"
+      ]
+    ]
+  },
+  {
+    "id": "hepcidin",
+    "short": "Hepcidin",
+    "title": "How does the liver regulate the supply of iron to the blood?",
+    "lead": "The liver can influence how much ferroportin is working in the membrane of an intestinal cell. It does this by releasing a chemical messenger into the blood. A messenger that travels this way to act on distant cells is called a hormone. The hormone here is hepcidin.",
+    "body": "Blood consists of cells and a fluid called plasma. Iron enters the plasma from several sources. As well as intestinal cells, certain immune cells release iron. These cells, called macrophages, take up old red blood cells and recover their iron.",
+    "steps": [
+      [
+        "The same export route in two places",
+        "Intestinal cells and macrophages both have ferroportin. When hepcidin binds to it, it can block transport directly. The cell can also take the bound ferroportin in from the surface and break it down. More iron then stays inside the cell."
+      ],
+      [
+        "How feedback arises",
+        "An increase in the supply of plasma iron or in liver iron stores usually raises hepcidin production. This in turn slows the flow of iron into the plasma. A response that counteracts the original change is called negative feedback. When red blood cell production increases, developing red cells can release a messenger called erythroferrone that lowers hepcidin production."
+      ],
+      [
+        "How inflammation changes the signal",
+        "During inflammation, immune cells release signals including a molecule called interleukin-6. This can stimulate the liver to make more hepcidin. As a result, less iron may be available in the plasma even when macrophages contain plenty of it."
+      ]
+    ],
+    "example": [
+      "Fewer working transporters",
+      "In the model, ten transporters can each move two units of iron per time interval. With ample iron available, this gives a maximum of 20 units. If four transporters stop working, six remain. The upper limit falls to 6 × 2 = 12 units. This model simplifies the effect of the hormone."
+    ],
+    "check": [
+      "What changes in actual export if only eight units are available and the cell exports every available unit up to its limit?",
+      "Both arrangements can handle all eight units. The amounts exported only begin to differ once supply exceeds the lower capacity."
+    ],
+    "related": [
+      [
+        "Control theory · Negative feedback",
+        "A feedback loop shows how a measured quantity can influence the process that changes it."
+      ]
+    ],
+    "sources": [
+      [
+        "Hepcidin · Binding and degradation of ferroportin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7012465/"
+      ],
+      [
+        "Iron distribution · Inflammation and red cell production",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4801113/"
+      ]
+    ]
+  },
+  {
+    "id": "transferrin",
+    "short": "Transferrin",
+    "title": "How does iron get from plasma into the next cell?",
+    "lead": "In plasma, a protein called transferrin takes up iron in its Fe³⁺ form. Each transferrin molecule has two binding sites. It can be empty, carry one Fe³⁺ ion or carry two.",
+    "body": "Inside many bones is a soft tissue called bone marrow. This is where red blood cells develop. The young cells they develop from, called precursors, need a great deal of iron. How do they get hold of the tightly bound metal?",
+    "steps": [
+      [
+        "The cell takes in the carrier",
+        "A receptor is a protein that recognises and binds particular molecules. Red cell precursors have many transferrin receptors. Loaded transferrin binds to them on the outside. The membrane folds inwards and pinches off a small bubble containing receptor and carrier. Transferrin thus reaches a separate compartment called an endosome."
+      ],
+      [
+        "Acidity changes binding",
+        "Pumps move H⁺ into the endosome. In this acidic environment, transferrin changes shape and releases its iron. An enzyme reduces Fe³⁺ to Fe²⁺. DMT1 then moves the iron out of the endosome into the fluid inside the cell. In the gut we saw the same transporter carry Fe²⁺ from the acidic side of a membrane into a cell."
+      ],
+      [
+        "The carrier returns",
+        "Empty transferrin stays bound to its receptor in the acidic endosome. Both return to the cell surface. In the less acidic plasma the carrier detaches from the receptor and can pick up iron again. A snapshot of how much iron the carriers hold tells us little about how much they deliver in an hour."
+      ]
+    ],
+    "example": [
+      "What does 25% transferrin saturation mean?",
+      "Twelve model molecules provide 12 × 2 = 24 sites. If six sites are occupied, transferrin saturation is 6 ÷ 24 = 0.25 or 25%. Three molecules carrying two ions each or six carrying one each give the same result. In each case the other carriers are empty."
+    ],
+    "check": [
+      "The same volume of sample now contains only eight carriers, still with six bound iron ions. Is more iron bound to transferrin?",
+      "There are still six ions. Saturation rises to 6 ÷ 16 = 37.5% because the number of sites has fallen."
+    ],
+    "related": [
+      [
+        "Cell biology · Receptor-mediated endocytosis",
+        "Following the membrane explains how a cell takes up bound substances and reuses the receptors."
+      ]
+    ],
+    "sources": [
+      [
+        "Transferrin · Two binding sites and the route into the endosome",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC300689/"
+      ],
+      [
+        "Red blood cell development · Iron uptake in precursor cells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5607108/"
+      ]
+    ]
+  },
+  {
+    "id": "haem",
+    "short": "Haem and haemoglobin",
+    "title": "How does the iron in a lentil become a binding site for oxygen?",
+    "lead": "In bone marrow, a developing cell incorporates iron into haemoglobin, the red pigment in blood. The cell will later use this iron to bind oxygen temporarily. To do so it must give the iron a very particular chemical environment.",
+    "body": "An oxygen molecule consists of two oxygen atoms and has the formula O₂. Only a small amount of O₂ dissolves directly in the fluid part of blood. The vast majority travels bound to haemoglobin inside red blood cells, also called erythrocytes.",
+    "steps": [
+      [
+        "A ring around the iron",
+        "Inside the developing cell, Fe²⁺ enters a mitochondrion. This is a compartment enclosed by membranes where, among other processes, the final step of haem production takes place. The enzyme ferrochelatase inserts Fe²⁺ into the centre of a ring called protoporphyrin IX. Four nitrogen atoms in the ring bind the iron. The resulting structure is haem."
+      ],
+      [
+        "Four sites for oxygen",
+        "A haemoglobin molecule contains four folded protein chains called globins, each with a haem group. Each chain also holds the iron in place through a nitrogen atom. On the opposite side, one O₂ molecule can bind and detach again. The iron stays in the haem throughout."
+      ],
+      [
+        "Why the form of iron matters",
+        "If the iron is oxidised to Fe³⁺, that site can no longer bind O₂ for transport. This altered form of haemoglobin is called methaemoglobin. Ordinary release of O₂ leaves a working site with Fe²⁺ ready to bind again. A shortage of iron limits the formation of new haem groups in the first place."
+      ]
+    ],
+    "example": [
+      "Six haemoglobin molecules",
+      "To make six complete molecules, the cell needs 6 × 4 = 24 haem groups and therefore 24 iron atoms. Together they can carry up to 24 O₂ molecules. That is 48 oxygen atoms. The next load uses the same iron atoms again."
+    ],
+    "check": [
+      "Three of the 24 sites contain iron in the oxidised state found in methaemoglobin. What is the maximum number of O₂ molecules the remaining sites can bind?",
+      "24 − 3 = 21 O₂ molecules. There are still 24 iron atoms. The number of sites actually occupied also depends on the oxygen supply."
+    ],
+    "related": [
+      [
+        "Chemistry · Coordination geometry",
+        "The iron in haem has four binding partners in the plane of the ring and two further positions perpendicular to it."
+      ]
+    ],
+    "sources": [
+      [
+        "Mitochondria · Inserting iron into protoporphyrin IX",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5607108/"
+      ],
+      [
+        "Physiology · Oxygen transport in blood",
+        "https://www.ncbi.nlm.nih.gov/books/NBK538336/"
+      ],
+      [
+        "Methaemoglobin · Oxidation of haem iron",
+        "https://www.ncbi.nlm.nih.gov/books/NBK537317/"
+      ]
+    ]
+  },
+  {
+    "id": "affinity",
+    "short": "Oxygen binding",
+    "title": "Why does haemoglobin pick up oxygen in the lungs and release it in tissues?",
+    "lead": "A thin wall separates the small air spaces in the lungs from the blood. Oxygen crosses it and dissolves in the blood. When O₂ molecules meet vacant haem groups, they can bind. At the same time, bound molecules are coming off.",
+    "body": "At a fixed temperature, the partial pressure of oxygen, p, tells us how much O₂ is freely dissolved. It is the pressure that oxygen contributes to a gas in equilibrium with the liquid. We measure it in millimetres of mercury (mmHg). Bound O₂ makes no direct contribution to this pressure.",
+    "steps": [
+      [
+        "Four sites influence each other",
+        "The tendency to bind oxygen is called affinity. When O₂ binds at one site, the arrangement of the protein chains shifts towards a form with higher affinity. Other sites now bind O₂ more readily. This reinforcing effect is called positive cooperativity."
+      ],
+      [
+        "An equation for many molecules",
+        "Saturation Y is the fraction of occupied O₂ sites. At the pressure P₅₀, half the sites are occupied. To approximate the relationship, divide one pressure by the other and set x = p/P₅₀. The Hill equation is Y = xⁿ/(1 + xⁿ). The expression xⁿ means “x raised to the power n”. Independent identical sites give n = 1. Choosing n = 2.8 gives a steeper transition near P₅₀. This model parameter describes the shape of the curve. The number of sites remains four."
+      ],
+      [
+        "What does a lower P₅₀ mean?",
+        "Multiplying the numerator and denominator by P₅₀ⁿ gives the same equation as Y = pⁿ/(P₅₀ⁿ + pⁿ). At fixed p and n, lowering P₅₀ reduces the denominator. Saturation rises. Haemoglobin can now bind oxygen readily even at lower pressure. This helps loading but can hinder release."
+      ],
+      [
+        "Release in tissues",
+        "Cells consume O₂. The partial pressure there falls and dissolved oxygen moves from blood to tissue. In the blood, O₂ now leaves haemoglobin faster than it binds. We hold temperature, acidity and other influences constant in the model."
+      ]
+    ],
+    "example": [
+      "From 100 to 40 mmHg",
+      "With P₅₀ = 26 mmHg, a pressure of 100 mmHg gives x ≈ 3.85 and hence Y ≈ 0.978. At 40 mmHg, x ≈ 1.54 and Y ≈ 0.770. Saturation falls by 20.8 percentage points. On average, about 208 O₂ molecules are released per 1,000 functional sites. To work out release per minute you would also need to know how many such sites flow past in the blood each minute."
+    ],
+    "check": [
+      "Two equal volumes of blood at p = P₅₀ contain 1,000 and 500 functional sites respectively. How much O₂ is bound?",
+      "Both have x = 1 and therefore Y = 1/2. The first binds on average 500 O₂ molecules and the second 250. Equal saturation can go with different oxygen contents."
+    ],
+    "related": [
+      [
+        "Mathematics · Power functions",
+        "For x between 0 and 1, a higher exponent reduces xⁿ. Above 1 the effect reverses. This explains the steeper transition."
+      ]
+    ],
+    "sources": [
+      [
+        "Physiology · Partial pressure and oxygen content",
+        "https://www.ncbi.nlm.nih.gov/books/NBK538336/"
+      ],
+      [
+        "Biophysics · Cooperativity and the Hill equation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2737376/"
+      ],
+      [
+        "Gas exchange · Approximate values and limits of the Hill equation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8567009/"
+      ]
+    ]
+  },
+  {
+    "id": "recycling",
+    "short": "Iron recycling",
+    "title": "How can the marrow process more iron each day than the gut supplies?",
+    "lead": "A red blood cell circulates for about 120 days on average. Its iron can stay in the body much longer. When the cell is broken down, much of its iron becomes available for another round.",
+    "body": "Every day, older blood cells are broken down and new ones form. If the total number is roughly constant and the ages are evenly distributed, about one cell in 120 is replaced each day.",
+    "steps": [
+      [
+        "Recovering iron from old haem",
+        "Macrophages, particularly in the spleen and liver, take up old red blood cells. They break down the haemoglobin. An enzyme called haem oxygenase opens the haem ring and releases the iron. The macrophage can store it in ferritin or release it through ferroportin. Transferrin then carries it back to the bone marrow."
+      ],
+      [
+        "Which boundary does the iron cross?",
+        "A delivery from the spleen is an input to the marrow. For the body as a whole it is an internal transfer. The amount of iron that leaves one place enters another. When we add up the changes in all the amounts involved, these two contributions cancel out."
+      ],
+      [
+        "What must be replaced from outside",
+        "Iron leaves the body when cells are shed from the skin and mucous membranes and when blood is lost. For the total stock, what counts is how much iron enters the body from the gut and how much leaves the body. The fraction of a meal’s iron that stays in the gut contents was never part of that stock."
+      ]
+    ],
+    "example": [
+      "Two calculations for the same day",
+      "If all the red blood cells in our model contain a total of 2,400 mg of iron, their daily turnover is about 2,400 mg ÷ 120 days = 20 mg per day. We assume all 20 mg are reused. If the gut supplies an additional 1 mg and 1 mg leaves the body, the total changes by 1 mg − 1 mg = 0 mg."
+    ],
+    "check": [
+      "The gut continues to supply 1 mg daily, but loss rises to 2 mg daily for five days in the model. Does the internal return of 20 mg a day change the balance?",
+      "The change is 5 × (1 − 2) mg = −5 mg. Internal recycling can affect distribution but cannot replace what has left the body."
+    ],
+    "related": [
+      [
+        "Physics · Balance equations",
+        "Drawing a boundary around a system determines which flows cancel when you sum the changes."
+      ]
+    ],
+    "sources": [
+      [
+        "Macrophages · Red cell lifespan and iron turnover",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741611/"
+      ],
+      [
+        "Iron recovery · Haem breakdown and regulated export",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4801113/"
+      ]
+    ]
+  },
+  {
+    "id": "ferritin",
+    "short": "Ferritin and blood",
+    "title": "How can the body have iron in store yet lack iron for making red blood cells?",
+    "lead": "A cell in the bone marrow can only use the iron that reaches it. An empty store and a full store with restricted export can therefore have the same consequence. Too little iron is available to make haemoglobin.",
+    "body": "To tell the two routes apart we need information about stores, transport and the outcome. A measurement that tells us something about a process in the body is called a biomarker. Each of the following markers captures a different part of the journey.",
+    "steps": [
+      [
+        "What ferritin in blood tells us",
+        "A small fraction of ferritin circulates in the blood. Its concentration can be measured in serum, the fluid left after blood clots. In the absence of other influences it reflects the size of iron stores. During inflammation, however, it can rise. Ferritin belongs to a group called acute-phase proteins whose concentrations change in response to inflammation."
+      ],
+      [
+        "From depleted stores to anaemia",
+        "If the body continues to lose more iron than it absorbs, its stores can initially make up the difference. Serum ferritin falls. Later, transferrin saturation can fall and an iron shortage can restrict red blood cell production. Anaemia is defined by a blood haemoglobin concentration below the threshold for the relevant group. Anaemia can also have other causes."
+      ],
+      [
+        "When export is restricted",
+        "During inflammation, a rise in hepcidin can slow iron release from macrophages. Few transferrin sites may then be occupied despite the presence of stored iron. Another acute-phase protein is C-reactive protein (CRP). Raised CRP points to possible inflammation. It does not tell us how much iron is in store."
+      ]
+    ],
+    "example": [
+      "Two fictional sets of observations",
+      "Transferrin saturation falls in both cases. In A, ferritin also falls while CRP remains unremarkable. This fits declining stores. In B, CRP and ferritin rise together. This fits an inflammatory response. Whether B has also lost iron remains open. To examine export directly in a cell model, we could follow how much previously labelled iron enters the surrounding fluid per macrophage per hour."
+    ],
+    "check": [
+      "What does the claim “Haemoglobin concentration has stayed the same, so iron stores cannot have shrunk” overlook?",
+      "Red blood cell production can continue for a while because stored iron is being released. That very supply can reduce the stores before a measurable change appears in the outcome of red cell production."
+    ],
+    "related": [
+      [
+        "Statistics · Sources of bias",
+        "An additional influence on a measurement can distort the link between the value we observe and the quantity we want to know."
+      ]
+    ],
+    "sources": [
+      [
+        "WHO · Ferritin and markers of inflammation in assessing iron status",
+        "https://www.who.int/publications/i/item/9789240000124"
+      ],
+      [
+        "NIH · Stages of iron deficiency",
+        "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+      ],
+      [
+        "Inflammation · Hepcidin and reduced iron release",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4801113/"
+      ]
+    ]
+  }
+]

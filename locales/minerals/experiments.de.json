@@ -1,0 +1,247 @@
+{
+  "charge": {
+    "lost": "Abgegebene Elektronen",
+    "electrons": "Verbleibende Elektronen",
+    "charge": "Positive Elementarladungen",
+    "task": "Beginne beim neutralen Eisenatom. Geh von Fe²⁺ zu Fe³⁺ und dann zurück. Welches Teilchen muss das Ion dafür wieder aufnehmen?",
+    "solution": "Der Kern hat durchgehend 26 Protonen. Von 24 Elektronen bleiben zunächst 23. Ein aufgenommenes Elektron bringt die Zahl auf 24 zurück und senkt die Ladung auf +2."
+  },
+  "salts": {
+    "formula": "Formeleinheiten CaCl₂",
+    "calcium": "Calciumionen",
+    "chloride": "Chloridionen",
+    "positive": "Ladung aller Ca²⁺",
+    "negative": "Ladung aller Cl⁻",
+    "task": "Erzeuge insgesamt 15 Ionen. Wie groß ist ihre gemeinsame Ladung?",
+    "solution": "Jede Formeleinheit liefert drei Ionen. Fünf Einheiten liefern fünf Ca²⁺ und zehn Cl⁻. Die Ladungen +10 und −10 ergeben null."
+  },
+  "mole": {
+    "mass": "Masse je Probe",
+    "calcium": "Calcium",
+    "magnesium": "Magnesium",
+    "task": "Stelle 200 mg und dann 400 mg ein. Ändert sich das Verhältnis der Teilchenzahlen?",
+    "solution": "Du verdoppelst beide Stoffmengen. Der Quotient Magnesium zu Calcium bleibt bei 40 ÷ 24,3 ≈ 1,65. Die leichtere Atomsorte liefert bei gleicher Masse mehr Teilchen."
+  },
+  "fraction": {
+    "mass": "Masse an CaCO₃",
+    "calcium": "Davon Calcium",
+    "remainder": "Kohlenstoff und Sauerstoff",
+    "task": "Welche Masse an reinem Calciumcarbonat enthält 300 mg Calcium?",
+    "solution": "Von 100 mg entfallen rund 40 mg auf Calcium. Teile 300 mg durch 0,40. Die erforderliche Probe wiegt 750 mg. Die übrigen 450 mg entfallen auf C und O."
+  },
+  "concentration": {
+    "added": "Zugesetztes Wasser",
+    "volume": "Gesamtvolumen",
+    "concentration": "Ca²⁺ je Liter",
+    "equivalents": "Positive Ladung durch Ca²⁺",
+    "task": "Verdünne auf 1 mmol/L. Was geschieht mit der Calciummenge im ganzen Gefäß?",
+    "solution": "Gib 1,5 L zu den ersten 0,5 L. Die 2 mmol verteilen sich nun auf 2 L. Die Konzentration sinkt auf ein Viertel. Im Gefäß bleiben alle 2 mmol Calcium."
+  },
+  "binding": {
+    "free": "Freie Konzentration",
+    "percent": "Anteil besetzt",
+    "occupied": "Im Mittel besetzt",
+    "vacant": "Im Mittel frei",
+    "task": "Erhöhe die Konzentration von 2 auf 4 und dann auf 6 µmol/L. Bringt jeder Schritt gleich viele neue Bindungen?",
+    "solution": "Die mittlere Belegung steigt von sechs auf acht und dann auf neun. Der zweite Schritt bringt nur eine weitere Bindung. Es gibt immer weniger freie Stellen."
+  },
+  "release": {
+    "freed": "Anteil freigesetzt",
+    "fraction": "Davon in Darmzellen",
+    "available": "Zugänglich",
+    "entered": "In den Darmzellen",
+    "left": "Außerhalb der Zellen",
+    "task": "Vergleiche 60 % und 25 % mit 30 % und 50 %. Was unterscheidet die beiden Wege?",
+    "solution": "Von 10 mg sind zuerst 6 mg, dann nur 3 mg zugänglich. Ein Viertel von 6 mg und die Hälfte von 3 mg ergeben jeweils 1,5 mg. Damit kennst du den Übertritt ins Blut noch nicht."
+  },
+  "enterocyte": {
+    "passed": "Anteil der 20 Einheiten exportiert",
+    "exported": "Ins Gewebe abgegeben",
+    "retained": "Noch in der Darmzelle",
+    "outside": "Im Darminhalt",
+    "task": "Stelle 75 % ein. Wie viel Prozent der anfänglichen 100 Einheiten gelangen auf die Gewebeseite?",
+    "solution": "Nur 20 Einheiten traten in die Zelle ein. 75 % davon sind 15 Einheiten, also 15 % der Ausgangsmenge. Fünf bleiben zunächst in der Zelle."
+  },
+  "hepcidin": {
+    "removed": "Entfernte Transporter",
+    "active": "Verfügbare Transporter",
+    "capacity": "Maximaler Export je Abschnitt",
+    "task": "Die Zelle soll höchstens noch acht Einheiten pro Abschnitt abgeben können. Wie viele Transporter müssen ausfallen?",
+    "solution": "Vier aktive Transporter schaffen bei genügend Eisen insgesamt acht Einheiten. Sechs der zehn müssen ausfallen. Die errechnete Kapazität ist eine Obergrenze."
+  },
+  "transferrin": {
+    "bound": "Gebundene Eisenionen",
+    "vacant": "Offene Bindungsstellen",
+    "saturation": "Transferrinsättigung",
+    "task": "Stelle 50 % Sättigung ein. Wie viele der zwölf Proteine tragen dann mindestens ein Eisenion?",
+    "solution": "Zwölf Ionen besetzen zwölf von 24 Stellen. Sie könnten auf sechs voll besetzten Proteinen sitzen oder einzeln auf allen zwölf. Die Zeichnung zeigt eine mögliche Verteilung."
+  },
+  "haem": {
+    "molecules": "Hämoglobinmoleküle",
+    "oxygen": "Angebotene O₂-Moleküle",
+    "sites": "Bindungsstellen",
+    "bound": "Gebundenes O₂",
+    "free": "Freie Stellen",
+    "spare": "Übriges O₂",
+    "task": "Biete 18 Sauerstoffmoleküle an. Wie viele vollständige Hämoglobinmoleküle brauchst du mindestens, damit alle Platz haben?",
+    "solution": "Vier Moleküle bieten 16 Plätze. Fünf bieten 20, davon bleiben zwei frei. Das ist eine Rechnung über die Kapazität. Im Gleichgewicht können weitere Plätze frei bleiben."
+  },
+  "affinity": {
+    "pressure": "Druck im Gewebe",
+    "half": "Halbsättigungsdruck P₅₀",
+    "loaded": "Sättigung bei 100 mmHg",
+    "remaining": "Sättigung im Gewebe",
+    "delivered": "Abgabe in Prozentpunkten",
+    "task": "Halte P₅₀ bei 26 mmHg und senke den Gewebedruck von 40 auf 20 mmHg. Wie verändert sich die Abgabe?",
+    "solution": "Die Sättigung im Gewebe sinkt von rund 77,0 auf 32,4 %. Ausgehend von 97,8 % steigt die Differenz von 20,8 auf 65,3 Prozentpunkte. Wir rechnen vor dem Runden."
+  },
+  "recycling": {
+    "reused": "Intern zurückgewonnen",
+    "absorbed": "Aus dem Darm aufgenommen",
+    "supply": "Beide Zuflüsse zusammen",
+    "change": "Änderung im ganzen Körper",
+    "task": "Halbiere die Rückgewinnung von 20 auf 10 mg pro Tag. Bleibt die Körperbilanz bei 1 mg Aufnahme ausgeglichen?",
+    "solution": "Der Zufluss sinkt von 21 auf 11 mg pro Tag. Von außen kommt weiterhin 1 mg, genauso viel geht verloren. Die Gesamtbilanz bleibt null. Die Verteilung im Körper kann sich trotzdem ändern."
+  },
+  "calcium": {
+    "percent": "Anteil freier Ionen",
+    "free": "Freies Calcium",
+    "other": "Übriges Calcium",
+    "task": "Senke den freien Anteil von 50 auf 40 %. Was erkennt eine Messung des Gesamtcalciums?",
+    "solution": "Die freie Konzentration fällt von 1,2 auf 0,96 mmol/L. Die übrigen Formen nehmen um 0,24 mmol/L zu. Die Gesamtmessung ergibt in beiden Proben 2,4 mmol/L."
+  },
+  "phosphate": {
+    "groups": "Stoffmenge PO₄³⁻",
+    "mass": "Phosphat insgesamt",
+    "phosphorus": "Davon Phosphor",
+    "oxygen": "Davon Sauerstoff",
+    "task": "Welche Phosphatmenge enthält 155 mg Phosphor? Wie viel wiegt das gesamte Phosphat?",
+    "solution": "Ein Millimol enthält 31 mg Phosphor. 155 ÷ 31 ergibt 5 mmol. Die vier Sauerstoffatome je Ion erhöhen die Masse auf 5 × 95 = 475 mg."
+  },
+  "apatite": {
+    "calcium": "Calciumionen",
+    "phosphate": "Phosphationen",
+    "units": "Ganze Formeleinheiten",
+    "caLeft": "Ca²⁺ übrig",
+    "pLeft": "PO₄³⁻ übrig",
+    "hydroxide": "OH⁻ eingebaut",
+    "task": "Beginne mit 30 Ca²⁺ und 24 Phosphationen. Gib zuerst neun und dann ein weiteres Ca²⁺ dazu. Wann reicht es für eine weitere Einheit?",
+    "solution": "Die sechs übrigen Phosphationen reichen bereits. Erst bei 40 Calciumionen sind vier vollständige Gruppen aus je zehn vorhanden. Dazu kommen insgesamt acht Hydroxidionen."
+  },
+  "remodelling": {
+    "removed": "Abgebaut",
+    "formed": "Eingebaut",
+    "change": "Nettoänderung",
+    "total": "Vorrat danach",
+    "moved": "Summe beider Bewegungen",
+    "task": "Vergleiche je fünf Einheiten Auf- und Abbau mit je 15. Kannst du die beiden Fälle am Endbestand unterscheiden?",
+    "solution": "Beide Male bleiben 1 000 Einheiten. Die Summe aus Einbau und Abbau steigt von 10 auf 30. Ein konstanter Bestand kann also mit sehr unterschiedlicher Aktivität einhergehen."
+  },
+  "regulation": {
+    "recovered": "Anteil rückgewonnen",
+    "returned": "Zurück im Blut",
+    "lost": "Mit dem Urin verloren",
+    "task": "Erhöhe die Rückgewinnung von 98 auf 99,5 %. Um wie viel Prozent sinkt der Verlust?",
+    "solution": "Von 100 Einheiten gehen erst zwei, dann nur noch 0,5 verloren. Die Abnahme um 1,5 bezogen auf die anfänglichen zwei ergibt 75 %."
+  },
+  "signal": {
+    "peak": "Spitzenkonzentration",
+    "factor": "Vielfaches des Ruhewerts",
+    "rise": "Absolute Zunahme",
+    "task": "Finde den Spitzenwert für einen Anstieg auf das Fünfzehnfache. Wie groß ist die Differenz zum Ruhewert?",
+    "solution": "15 × 0,1 µmol/L ergibt 1,5 µmol/L. Nach Abzug des Ruhewerts bleiben 1,4 µmol/L. Der Faktor hat keine Einheit, die Differenz schon."
+  },
+  "magnesium": {
+    "atp": "ATP-Moleküle",
+    "ions": "Magnesiumionen",
+    "pairs": "Mg-ATP-Paare",
+    "spareAtp": "ATP ohne Magnesium",
+    "spareMg": "Freies Mg²⁺",
+    "task": "Beginne bei acht ATP und fünf Mg²⁺. Welche einzelne Änderung lässt genau drei weitere Paare entstehen?",
+    "solution": "Erhöhe die Zahl der Magnesiumionen auf acht. Mehr ATP allein würde nichts ändern, weil alle fünf Magnesiumionen schon gebunden sind."
+  },
+  "zinc": {
+    "available": "Angebotene Zinkionen",
+    "occupied": "Stellen mit Zink",
+    "vacant": "Stellen ohne Zink",
+    "extra": "Übrige Zinkionen",
+    "task": "Erhöhe das Angebot von sechs auf zwölf Ionen. Verdoppelt sich die Zahl der besetzten Enzyme?",
+    "solution": "Zwei weitere Enzyme können ein Ion aufnehmen. Von den zwölf Ionen bleiben vier übrig. Für die tatsächliche Geschwindigkeit musst du auch das Substratangebot kennen."
+  },
+  "iodine": {
+    "four": "T₄-Moleküle",
+    "three": "T₃-Moleküle",
+    "inFour": "Jodatome in T₄",
+    "inThree": "Jodatome in T₃",
+    "total": "Jodatome insgesamt",
+    "task": "Verteile zwölf Jodatome einmal nur auf T₄ und einmal nur auf T₃. Wie viele Moleküle erhältst du jeweils?",
+    "solution": "Zwölf geteilt durch vier ergibt drei T₄. Zwölf geteilt durch drei ergibt vier T₃. Die gleiche Zahl von Jodatomen bedeutet also keine gleiche Zahl an Hormonmolekülen."
+  },
+  "selenium": {
+    "converted": "T₄ über den Weg zu T₃",
+    "active": "Gebildetes T₃",
+    "reverse": "Gebildetes rT₃",
+    "released": "Frei gewordene Jodidionen",
+    "total": "Jodatome in allen Formen",
+    "task": "Lenke alle sechs Moleküle erst zu T₃ und dann zu rT₃. Welche Zählung unterscheidet die Wege nicht?",
+    "solution": "In beiden Fällen bleiben 18 Jodatome gebunden und sechs werden frei. Entscheidend für die Wirkung ist, an welcher Position jeweils ein Jodatom fehlt."
+  },
+  "manganese": {
+    "radicals": "Superoxidteilchen",
+    "peroxide": "H₂O₂-Moleküle",
+    "oxygen": "O₂-Moleküle",
+    "left": "Ungepaartes Superoxid im Modell",
+    "task": "Vergleiche elf mit zwölf Superoxidteilchen. Wie viele vollständige Reaktionen sind möglich?",
+    "solution": "Elf ergeben fünf Paare und ein übriges Teilchen. Das zwölfte schließt das sechste Paar. Dann entstehen sechs H₂O₂ und sechs O₂, wenn genügend H⁺ verfügbar sind."
+  },
+  "molybdenum": {
+    "oxidised": "Umgesetzte Sulfitionen",
+    "sulfite": "Sulfitionen übrig",
+    "sulfate": "Sulfationen gebildet",
+    "electrons": "Abgegebene Elektronen",
+    "task": "Wie viele der acht Sulfitionen können reagieren, wenn die Partner insgesamt zehn Elektronen aufnehmen?",
+    "solution": "Jedes umgesetzte Sulfition liefert zwei Elektronen. Zehn Plätze reichen für fünf Umsetzungen. Drei Sulfitionen bleiben übrig."
+  },
+  "electrolytes": {
+    "cycles": "Pumpenzyklen",
+    "sodium": "Na⁺ nach außen",
+    "potassium": "K⁺ nach innen",
+    "net": "Positive Ladungen netto hinaus",
+    "cost": "Verbrauchte ATP-Moleküle",
+    "task": "Lass die Pumpe insgesamt 25 Ionen bewegen. Welche Nettoladung wandert nach außen?",
+    "solution": "Ein Zyklus bewegt fünf Ionen in zwei Richtungen. Fünf Zyklen bewegen 15 Na⁺ hinaus und 10 K⁺ hinein. Netto gehen fünf positive Elementarladungen nach außen."
+  },
+  "label": {
+    "mass": "Suppenportion",
+    "salt": "Salz laut Etikett",
+    "sodium": "Natrium",
+    "task": "Finde die Portion mit 1,2 g Salzäquivalent. Wie viel Natrium ist darin enthalten?",
+    "solution": "0,8 g pro 100 g ergeben 1,2 g pro 150 g. Die EU-Umrechnung liefert 1,2 ÷ 2,5 = 0,48 g Natrium, also 480 mg."
+  },
+  "balance": {
+    "endogenous": "Körpereigenes Calcium im Stuhl",
+    "urine": "Verlust über den Urin",
+    "apparent": "Scheinbare Absorption",
+    "real": "Tatsächlich aus der Nahrung",
+    "fraction": "Anteil der Zufuhr",
+    "net": "Tagesbilanz",
+    "task": "Erhöhe den körpereigenen Anteil von 100 auf 200 mg pro Tag. Warum ändert sich die berechnete Absorption, während die Bilanz gleich bleibt?",
+    "solution": "Die 800 mg im Stuhl enthalten jetzt 600 statt 700 mg aus dem Essen. Die Absorption steigt von 300 auf 400 mg. Der zusätzliche körpereigene Verlust gleicht das aus."
+  },
+  "isotope": {
+    "uptake": "Aufnahme über den Darm",
+    "recovery": "Im Urin erfasster Anteil aus dem Blut",
+    "oral": "Orale Markierung im Urin",
+    "vein": "Venöse Markierung im Urin",
+    "ratio": "Rekonstruierte Absorption",
+    "task": "Halte die Absorption bei 30 %. Verdopple den erfassten Anteil von 10 auf 20 %. Bleibt der Schätzwert stabil?",
+    "solution": "Im Urin erscheinen nun 0,6 mg und 0,4 mg. Bezogen auf die Gaben sind das 6 % und 20 %. Ihr Quotient bleibt 0,30, solange beide Markierungen gleich behandelt werden."
+  },
+  "population": {
+    "fifth": "Fünfte Urinprobe",
+    "mean": "Mittelwert",
+    "median": "Median",
+    "task": "Ersetze 170 durch 470 µg/L und danach durch 50 µg/L. Wann ändert sich die Mitte der sortierten Reihe?",
+    "solution": "470 bleibt der größte Wert. Der Median bleibt 110. Bei 50 rückt die Probe ganz nach vorn. Jetzt liegen 50, 60, 80, 110 und 130 vor, der Median ist 80 µg/L."
+  }
+}

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "release",
+    "short": "Eisen in Linsen",
+    "title": "Wie wird das Eisen einer Linse für den Darm zugänglich?",
+    "lead": "In einer Linse ist Eisen an andere Stoffe gebunden. Damit ein Eisenatom später beim Sauerstofftransport helfen kann, muss es zuerst aus dem Inneren der Linse an die Oberfläche einer Darmzelle gelangen.",
+    "body": "In Fleisch steckt ein Teil des Eisens in einem Ring aus miteinander verbundenen Atomen. Der Ring mit dem Eisen in seiner Mitte heißt Häm. Das übrige Eisen in Fleisch und das Eisen in Linsen zählen in der Ernährung zum Nicht-Häm-Eisen. Wir verfolgen diesen zweiten Weg.",
+    "steps": [
+      [
+        "Aus dem Pflanzengewebe in die Flüssigkeit",
+        "Zellwände, Eiweiße und andere Bestandteile bilden zusammen die Struktur des Lebensmittels, die Lebensmittelmatrix. Kauen bricht einen Teil der Zellwände auf. Magensäure und Enzyme helfen, Eisen aus der Lebensmittelmatrix freizusetzen. Wie viel davon im Dünndarm zugänglich bleibt, hängt auch von den Stoffen ab, die das Eisen dort erneut binden."
+      ],
+      [
+        "Warum die Bindung zählt",
+        "Phytat ist eine Verbindung, mit der Samen Phosphor speichern. Seine negativ geladenen Gruppen können Eisenionen so fest binden, dass dem Darm weniger davon zur Verfügung steht. Vitamin C, etwa aus Paprika, kann Eisen in Lösung halten und ihm Elektronen übertragen."
+      ],
+      [
+        "Ein Elektron ändert den Zugang",
+        "Nimmt ein dreifach positiv geladenes Eisenion ein Elektron auf, gilt Fe³⁺ + e⁻ → Fe²⁺. Diese Elektronenaufnahme heißt Reduktion. Auch ein Enzym an der Darmoberfläche kann sie vermitteln. Der wichtigste Transportweg für gelöstes Nicht-Häm-Eisen in die Darmzelle nimmt die zweiwertige Form Fe²⁺ auf."
+      ]
+    ],
+    "example": [
+      "Zwei Anteile mit verschiedenen Bezugsgrößen",
+      "Eine erfundene Mahlzeit enthält 10 mg Eisen. Davon werden 60 % zugänglich, also 6 mg. Gelangt davon ein Viertel in die Darmzellen, sind das 6 mg × 0,25 = 1,5 mg. Das entspricht 15 % der ursprünglichen Menge. Wie viel das Blut erreicht, ist noch offen."
+    ],
+    "check": [
+      "In einer zweiten Modellmahlzeit werden von 10 mg nur 40 % zugänglich. Die Hälfte davon gelangt in die Zellen. Welche Mahlzeit liefert den Zellen mehr Eisen?",
+      "Die zweite liefert 10 mg × 0,40 × 0,50 = 2 mg. Die bessere Aufnahme des zugänglichen Anteils gleicht die geringere Freisetzung mehr als aus."
+    ],
+    "related": [
+      [
+        "Chemie · Komplexbildung",
+        "Die räumliche Anordnung mehrerer Bindungsstellen erklärt, warum bestimmte Moleküle Metallionen besonders fest binden."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Eisenformen und Lebensmittelquellen",
+        "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+      ],
+      [
+        "Nordic Nutrition Recommendations · Einfluss der Mahlzeit auf die Eisenaufnahme",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870973/"
+      ],
+      [
+        "Dünndarm · Reduktion und Aufnahme von Eisen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137115/"
+      ]
+    ]
+  },
+  {
+    "id": "enterocyte",
+    "short": "Durch die Darmzelle",
+    "title": "Warum ist Eisen in der Darmzelle noch nicht im Blut?",
+    "lead": "Eine Zelle der Dünndarmwand hat zwei verschiedene Seiten. Eine berührt den Darminhalt, die andere grenzt an das Gewebe mit den feinen Blutgefäßen. Ein Eisenion muss beide Seiten passieren.",
+    "body": "Die Zellen, die hier Nährstoffe aufnehmen, heißen Enterozyten. Ihre äußere Begrenzung ist eine dünne Schicht aus Fetten und Proteinen, die Zellmembran. Geladene Teilchen wie Fe²⁺ kommen durch den fettartigen Kern dieser Schicht nur schwer hindurch.",
+    "steps": [
+      [
+        "Eintritt aus dem Darm",
+        "Im ersten Abschnitt des Dünndarms, dem Zwölffingerdarm, sitzt ein Transportprotein namens DMT1 in der Membran. Der Name steht für „Transporter für zweiwertige Metalle 1“. Er nimmt Fe²⁺ zusammen mit Wasserstoffionen (H⁺) auf. Direkt vor der Zelle ist die H⁺-Konzentration höher als innen. Der Einstrom von H⁺ hilft, den Eisentransport anzutreiben."
+      ],
+      [
+        "Ein Speicher in der Zelle",
+        "Frei bewegliches Eisen kann Reaktionen fördern, die Zellbestandteile schädigen. Ein hohles Protein namens Ferritin nimmt Eisen auf und lagert es in seinem Inneren als mineralischen Kern ein. Die Darmwand erneuert sich laufend. Steckt das Eisen beim Abstoßen einer Zelle noch darin, gelangt es mit ihr zurück in den Darminhalt."
+      ],
+      [
+        "Austritt in Richtung Blut",
+        "Das Protein Ferroportin befördert Fe²⁺ auf der Gewebeseite nach außen. Dort kann ein kupferhaltiges Enzym namens Hephaestin dem Eisen ein Elektron entziehen. Diese Elektronenabgabe heißt Oxidation. Das entstehende Fe³⁺ passt zu den Bindungsstellen des Eisenträgers im Blut."
+      ]
+    ],
+    "example": [
+      "Wo bleiben 100 Einheiten?",
+      "Von 100 markierten Eiseneinheiten gelangen im Modell 20 in die Zellen. Bis zum Ende der Beobachtung treten 12 davon auf der Gewebeseite aus. Im Darm blieben 80, in den Zellen vorerst 8. Alle 100 sind erfasst. Der Export entspricht 12 ÷ 20 = 60 % des Eintritts."
+    ],
+    "check": [
+      "Der Eintritt bleibt bei 20 Einheiten. Der Export sinkt auf 5. Wie viel liegt jetzt noch in den Zellen, wenn keine abgestoßen wurde?",
+      "20 − 5 = 15 Einheiten. Ein höherer Eisengehalt der Darmzellen kann also gerade dann auftreten, wenn weniger Eisen in Richtung Blut gelangt."
+    ],
+    "related": [
+      [
+        "Biophysik · Gekoppelter Transport",
+        "Ein Konzentrationsunterschied und eine elektrische Spannung bestimmen gemeinsam, in welche Richtung ein Ion bevorzugt wandert."
+      ]
+    ],
+    "sources": [
+      [
+        "Darmwand · DMT1, Ferritin und Ferroportin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137115/"
+      ],
+      [
+        "Eisenstoffwechsel · Oxidation durch Hephaestin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7611894/"
+      ]
+    ]
+  },
+  {
+    "id": "hepcidin",
+    "short": "Hepcidin",
+    "title": "Wie reguliert die Leber den Eisennachschub im Blut?",
+    "lead": "Die Leber kann beeinflussen, wie viel Ferroportin in der Membran einer Darmzelle arbeitet. Dazu gibt sie einen Botenstoff ins Blut ab. Ein solcher Botenstoff, der an entfernten Zellen wirkt, heißt Hormon. Hier ist es Hepcidin.",
+    "body": "Das Blut besteht aus Zellen und einer Flüssigkeit, dem Plasma. Eisen gelangt aus mehreren Quellen ins Plasma. Außer den Darmzellen geben auch bestimmte Zellen des Immunsystems Eisen ab. Diese Makrophagen nehmen alte rote Blutkörperchen auf und gewinnen deren Eisen zurück.",
+    "steps": [
+      [
+        "Derselbe Exportweg an zwei Orten",
+        "Darmzellen und Makrophagen besitzen Ferroportin. Bindet Hepcidin daran, kann es den Transport direkt blockieren. Außerdem kann die Zelle das gebundene Ferroportin von der Oberfläche ins Innere holen und abbauen. Mehr Eisen bleibt dann in der jeweiligen Zelle."
+      ],
+      [
+        "Wie eine Rückkopplung entsteht",
+        "Steigt das Eisenangebot im Plasma oder füllen sich die Speicher in der Leber, steigt gewöhnlich die Hepcidinbildung. Daraufhin fließt weniger Eisen ins Plasma nach. Die Reaktion wirkt der ursprünglichen Änderung entgegen. Das nennt man negative Rückkopplung. Bei verstärkter Blutbildung können Vorläuferzellen der roten Blutkörperchen über den Botenstoff Erythroferron die Hepcidinbildung drosseln."
+      ],
+      [
+        "Wenn Entzündung das Signal verändert",
+        "Bei einer Entzündung setzen Immunzellen unter anderem den Botenstoff Interleukin-6 frei. Er kann die Leber zu mehr Hepcidinbildung anregen. Dadurch kann das Eisenangebot im Plasma sinken, selbst wenn in Makrophagen noch viel Eisen vorhanden ist."
+      ]
+    ],
+    "example": [
+      "Weniger verfügbare Transporter",
+      "Im Modell schaffen zehn Transporter jeweils zwei Eiseneinheiten pro Zeitabschnitt. Bei reichlichem Eisen sind das höchstens 20 Einheiten. Fallen vier Transporter aus, bleiben sechs übrig. Die Obergrenze sinkt auf 6 × 2 = 12 Einheiten. Das Modell vereinfacht die Wirkung des Hormons."
+    ],
+    "check": [
+      "Was ändert sich am tatsächlichen Export, wenn nur acht Einheiten bereitstehen und die Zelle jede verfügbare Einheit bis zur Obergrenze exportiert?",
+      "Beide Anordnungen schaffen alle acht Einheiten. Erst wenn das Angebot die niedrigere Kapazität übersteigt, unterscheiden sich die exportierten Mengen."
+    ],
+    "related": [
+      [
+        "Regelungstechnik · Negative Rückkopplung",
+        "Ein Regelkreis zeigt, wie die Messgröße auf den Prozess zurückwirkt, der sie verändert."
+      ]
+    ],
+    "sources": [
+      [
+        "Hepcidin · Bindung und Abbau von Ferroportin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7012465/"
+      ],
+      [
+        "Eisenverteilung · Entzündung und Blutbildung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4801113/"
+      ]
+    ]
+  },
+  {
+    "id": "transferrin",
+    "short": "Transferrin",
+    "title": "Wie gelangt das Eisen aus dem Plasma in die nächste Zelle?",
+    "lead": "Im Plasma übernimmt ein Protein namens Transferrin das dreiwertige Eisen. Jedes Transferrinmolekül hat zwei Bindungsstellen. Es kann leer sein, ein Fe³⁺ oder zwei Fe³⁺ tragen.",
+    "body": "Im Inneren vieler Knochen liegt weiches Gewebe, das Knochenmark. Hier entstehen unter anderem die roten Blutkörperchen. Die jungen Zellen, aus denen sie sich entwickeln, heißen Vorläuferzellen und brauchen viel Eisen. Wie kommen sie an das fest gebundene Metall heran?",
+    "steps": [
+      [
+        "Die Zelle nimmt den Träger mit auf",
+        "Ein Rezeptor ist ein Protein, das bestimmte Moleküle erkennt und bindet. Vorläuferzellen haben viele Transferrinrezeptoren. Beladenes Transferrin bindet außen daran. Die Membran stülpt sich nach innen und schnürt ein Bläschen mit Rezeptor und Träger ab. So gelangt das Transferrin in einen abgetrennten Raum, ein Endosom."
+      ],
+      [
+        "Säure verändert die Bindung",
+        "Pumpen befördern H⁺ ins Endosom. Im sauren Inneren ändert Transferrin seine Form und gibt Eisen ab. Ein Enzym reduziert Fe³⁺ zu Fe²⁺. Nun bringt DMT1 das Eisen aus dem Endosom in die Zellflüssigkeit. Derselbe Transporter hat schon im Darm Fe²⁺ von der sauren Seite einer Membran in die Zelle befördert."
+      ],
+      [
+        "Der Träger kehrt zurück",
+        "Leeres Transferrin bleibt im sauren Endosom am Rezeptor gebunden. Beide gelangen wieder zur Zelloberfläche. Im weniger sauren Plasma löst sich der Träger vom Rezeptor und kann erneut Eisen aufnehmen. Die momentane Beladung verrät daher noch nicht, wie viel Eisen im Lauf einer Stunde ankommt."
+      ]
+    ],
+    "example": [
+      "Was bedeutet 25 % Transferrinsättigung?",
+      "Zwölf Modellmoleküle bieten 12 × 2 = 24 Plätze. Sind sechs Plätze besetzt, beträgt die Transferrinsättigung 6 ÷ 24 = 0,25 oder 25 %. Drei voll beladene oder sechs einfach beladene Moleküle ergeben denselben Wert. Die übrigen Träger sind jeweils leer."
+    ],
+    "check": [
+      "Bei gleicher Probenmenge gibt es nur noch acht Träger, aber weiterhin sechs gebundene Eisenionen. Hat die Probe jetzt mehr Eisen am Transferrin?",
+      "Es sind weiterhin sechs Ionen. Die Sättigung steigt auf 6 ÷ 16 = 37,5 %, weil die Zahl der Plätze gesunken ist."
+    ],
+    "related": [
+      [
+        "Zellbiologie · Rezeptorvermittelte Endozytose",
+        "Der Weg der Membran erklärt, wie eine Zelle gebundene Stoffe aufnimmt und die Rezeptoren mehrfach nutzt."
+      ]
+    ],
+    "sources": [
+      [
+        "Transferrin · Zwei Bindungsstellen und der Weg ins Endosom",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC300689/"
+      ],
+      [
+        "Blutbildung · Eisenaufnahme in Vorläuferzellen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5607108/"
+      ]
+    ]
+  },
+  {
+    "id": "haem",
+    "short": "Häm und Hämoglobin",
+    "title": "Wie wird aus dem Eisen einer Linse eine Bindungsstelle für Sauerstoff?",
+    "lead": "Im Knochenmark baut eine Vorläuferzelle das Eisen in den roten Blutfarbstoff Hämoglobin ein. An dessen Eisen kann sie später Sauerstoff vorübergehend binden. Dafür muss die Zelle dem Eisen eine ganz bestimmte chemische Umgebung geben.",
+    "body": "Ein Sauerstoffmolekül besteht aus zwei Sauerstoffatomen und hat die Formel O₂. Im Blut löst sich nur wenig O₂ direkt in der Flüssigkeit. Der weitaus größte Teil reist gebunden an Hämoglobin in den roten Blutkörperchen, den Erythrozyten.",
+    "steps": [
+      [
+        "Ein Ring um das Eisen",
+        "In der Vorläuferzelle gelangt Fe²⁺ in ein Mitochondrium. Das ist ein von Membranen umschlossener Teil der Zelle, in dem unter anderem der letzte Schritt der Hämbildung stattfindet. Das Enzym Ferrochelatase setzt Fe²⁺ in die Mitte eines Rings namens Protoporphyrin IX ein. Vier Stickstoffatome des Rings binden das Eisen. So entsteht Häm."
+      ],
+      [
+        "Vier Plätze für Sauerstoff",
+        "Ein Hämoglobinmolekül besteht aus vier gefalteten Eiweißketten, den Globinen, mit je einem Häm. Jede Kette hält das Eisen zusätzlich über ein Stickstoffatom fest. Auf der gegenüberliegenden Seite kann ein O₂-Molekül binden und sich wieder lösen. Dabei bleibt das Eisen im Häm."
+      ],
+      [
+        "Warum die Eisenform zählt",
+        "Wird das Eisen zu Fe³⁺ oxidiert, kann die betroffene Stelle kein O₂ mehr für den Transport binden. Diese veränderte Form des Blutfarbstoffs heißt Methämoglobin. Die normale Abgabe von O₂ lässt dagegen wieder eine funktionsfähige Stelle mit Fe²⁺ zurück. Eisenmangel begrenzt schon den Aufbau neuer Hämgruppen."
+      ]
+    ],
+    "example": [
+      "Sechs Moleküle Hämoglobin",
+      "Für sechs vollständige Moleküle braucht die Zelle 6 × 4 = 24 Hämgruppen und damit 24 Eisenatome. Zusammen können sie höchstens 24 O₂-Moleküle tragen. Das sind 48 Sauerstoffatome. Bei der nächsten Beladung werden dieselben Eisenatome wieder genutzt."
+    ],
+    "check": [
+      "Drei der 24 Eisenstellen liegen als Methämoglobin vor. Wie viele O₂-Moleküle passen jetzt höchstens an die übrigen Stellen?",
+      "24 − 3 = 21 O₂-Moleküle. Es sind weiterhin 24 Eisenatome vorhanden. Wie viele Plätze tatsächlich besetzt sind, hängt auch vom Sauerstoffangebot ab."
+    ],
+    "related": [
+      [
+        "Chemie · Koordinationsgeometrie",
+        "Am Eisen im Häm lassen sich vier Bindungspartner in der Ringebene und zwei weitere Positionen senkrecht dazu unterscheiden."
+      ]
+    ],
+    "sources": [
+      [
+        "Mitochondrien · Einbau von Eisen in Protoporphyrin IX",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5607108/"
+      ],
+      [
+        "Physiologie · Sauerstofftransport im Blut",
+        "https://www.ncbi.nlm.nih.gov/books/NBK538336/"
+      ],
+      [
+        "Methämoglobin · Oxidation des Hämeisens",
+        "https://www.ncbi.nlm.nih.gov/books/NBK537317/"
+      ]
+    ]
+  },
+  {
+    "id": "affinity",
+    "short": "Sauerstoffbindung",
+    "title": "Warum bindet Hämoglobin in der Lunge Sauerstoff und gibt ihn im Gewebe ab?",
+    "lead": "Zwischen den kleinen Lufträumen der Lunge und dem Blut liegt eine dünne Wand. Sauerstoff tritt hindurch und löst sich im Blut. Treffen O₂-Moleküle auf freie Hämgruppen, können sie dort binden. Gleichzeitig lösen sich gebundene Moleküle wieder.",
+    "body": "Wie viel O₂ frei gelöst ist, lässt sich bei gleicher Temperatur durch seinen Partialdruck p beschreiben. Das ist der Druckanteil des Sauerstoffs in einem Gas, das mit der Flüssigkeit im Gleichgewicht steht. Wir messen ihn in Millimeter Quecksilbersäule (mmHg). Gebundenes O₂ trägt dazu nicht direkt bei.",
+    "steps": [
+      [
+        "Vier Stellen beeinflussen einander",
+        "Die Neigung, Sauerstoff zu binden, heißt Affinität. Bindet O₂ an eine Stelle, verschiebt sich die räumliche Anordnung der Eiweißketten zugunsten einer Form mit höherer Affinität. Weitere Stellen binden nun leichter O₂. Diese gegenseitige Verstärkung heißt positive Kooperativität."
+      ],
+      [
+        "Eine Gleichung für viele Moleküle",
+        "Die Sättigung Y ist der Anteil besetzter O₂-Plätze. Beim Druck P₅₀ ist die Hälfte besetzt. Für eine Näherung bilden wir das Verhältnis x = p/P₅₀. Die Hill-Gleichung lautet Y = xⁿ/(1 + xⁿ). Dabei bedeutet xⁿ „x hoch n“. Für unabhängige gleichartige Plätze gilt n = 1. Mit n = 2,8 wird der Verlauf um P₅₀ steiler. Dieser Modellwert beschreibt die Form der Kurve. Die Zahl der Stellen bleibt vier."
+      ],
+      [
+        "Was bedeutet ein kleineres P₅₀?",
+        "Multiplizierst du Zähler und Nenner mit P₅₀ⁿ, erhältst du dieselbe Gleichung als Y = pⁿ/(P₅₀ⁿ + pⁿ). Bei gleichem p und n macht ein kleineres P₅₀ den Nenner kleiner. Die Sättigung steigt. Das Hämoglobin bindet den Sauerstoff also schon bei geringerem Druck gut. Das erleichtert die Beladung, kann aber die Abgabe erschweren."
+      ],
+      [
+        "Abgabe im Gewebe",
+        "Zellen verbrauchen O₂. Dadurch sinkt dort der Partialdruck, und gelöster Sauerstoff wandert aus dem Blut ins Gewebe. Im Blut löst sich jetzt mehr O₂ vom Hämoglobin, als neu bindet. Temperatur, Säuregrad und weitere Einflüsse halten wir im Modell konstant."
+      ]
+    ],
+    "example": [
+      "Von 100 auf 40 mmHg",
+      "Mit P₅₀ = 26 mmHg liefert p = 100 mmHg den Wert x ≈ 3,85 und damit Y ≈ 0,978. Bei 40 mmHg ist x ≈ 1,54 und Y ≈ 0,770. Die Sättigung sinkt um 20,8 Prozentpunkte. Pro 1 000 funktionsfähigen Plätzen werden im Mittel rund 208 O₂-Moleküle abgegeben. Für die Abgabe pro Minute müsstest du zusätzlich wissen, wie viele solche Plätze pro Minute mit dem Blut vorbeiströmen."
+    ],
+    "check": [
+      "Zwei gleich große Blutproben haben bei p = P₅₀ einmal 1 000 und einmal 500 funktionsfähige Plätze. Wie viel O₂ ist gebunden?",
+      "Für beide gilt x = 1 und damit Y = 1/2. Die erste bindet im Mittel 500, die zweite 250 O₂-Moleküle. Gleiche Sättigung kann also mit unterschiedlichem Sauerstoffgehalt einhergehen."
+    ],
+    "related": [
+      [
+        "Mathematik · Potenzfunktionen",
+        "Für x zwischen 0 und 1 verkleinert ein höherer Exponent den Wert von xⁿ. Oberhalb von 1 kehrt sich der Effekt um. Das erklärt den steileren Übergang."
+      ]
+    ],
+    "sources": [
+      [
+        "Physiologie · Partialdruck und Sauerstoffgehalt",
+        "https://www.ncbi.nlm.nih.gov/books/NBK538336/"
+      ],
+      [
+        "Biophysik · Kooperativität und Hill-Gleichung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2737376/"
+      ],
+      [
+        "Gasaustausch · Näherungswerte und Grenzen der Hill-Gleichung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8567009/"
+      ]
+    ]
+  },
+  {
+    "id": "recycling",
+    "short": "Eisenkreislauf",
+    "title": "Wie kann das Knochenmark täglich mehr Eisen verarbeiten, als der Darm liefert?",
+    "lead": "Ein rotes Blutkörperchen zirkuliert im Mittel etwa 120 Tage lang. Sein Eisen kann viel länger im Körper bleiben. Sobald die Zelle abgebaut wird, steht ein großer Teil des Eisens für eine weitere Runde bereit.",
+    "body": "Jeden Tag werden ältere Blutkörperchen abgebaut und neue gebildet. Bei einem annähernd konstanten Bestand und gleichmäßig verteilten Altersgruppen wird täglich ungefähr eine von 120 Zellen ersetzt.",
+    "steps": [
+      [
+        "Der Weg aus dem alten Häm",
+        "Vor allem in Milz und Leber nehmen Makrophagen alte rote Blutkörperchen auf. Sie zerlegen das Hämoglobin. Ein Enzym, die Hämoxygenase, öffnet den Hämring und setzt das Eisen frei. Der Makrophage kann es in Ferritin speichern oder über Ferroportin abgeben. Dann bringt Transferrin es wieder zum Knochenmark."
+      ],
+      [
+        "Welche Grenze überschreitet das Eisen?",
+        "Für das Knochenmark ist die Lieferung aus der Milz ein Zufluss. Für den ganzen Körper ist sie eine Verschiebung im Inneren. Dieselbe Eisenmenge, die an einem Ort abgegeben wird, kommt an einem anderen an. Addiert man die Änderungen aller beteiligten Bestände, heben sich diese beiden Beiträge auf."
+      ],
+      [
+        "Was von außen ersetzt werden muss",
+        "Beim Verlust von Haut- und Schleimhautzellen sowie bei Blutverlust verlässt Eisen den Körper. Für den Gesamtbestand zählt, wie viel Eisen aus dem Darm ins Körperinnere gelangt und wie viel nach außen verloren geht. Der Eisenanteil einer Mahlzeit, der im Darm bleibt, war nie Teil dieses Bestands."
+      ]
+    ],
+    "example": [
+      "Zwei Rechnungen für denselben Tag",
+      "Enthalten alle roten Blutkörperchen im Modell zusammen 2 400 mg Eisen, werden täglich etwa 2 400 mg ÷ 120 Tage = 20 mg pro Tag umgesetzt. Wir nehmen vollständige Wiederverwendung dieser 20 mg an. Gelangen zusätzlich 1 mg aus dem Darm hinein und 1 mg nach außen, ändert sich der Gesamtbestand um 1 mg − 1 mg = 0 mg."
+    ],
+    "check": [
+      "Der Darm liefert weiterhin 1 mg täglich, der Verlust steigt im Modell für fünf Tage auf 2 mg täglich. Ändert die interne Rückgabe von 20 mg pro Tag die Bilanz?",
+      "Die Änderung beträgt 5 × (1 − 2) mg = −5 mg. Die interne Rückgabe kann die Verteilung beeinflussen, aber den Verlust nach außen nicht ausgleichen."
+    ],
+    "related": [
+      [
+        "Physik · Bilanzgleichungen",
+        "Mit einer festgelegten Systemgrenze lässt sich entscheiden, welche Flüsse beim Addieren wegfallen."
+      ]
+    ],
+    "sources": [
+      [
+        "Makrophagen · Lebensdauer roter Blutkörperchen und Eisenumsatz",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741611/"
+      ],
+      [
+        "Eisenrückgewinnung · Abbau von Häm und regulierter Export",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4801113/"
+      ]
+    ]
+  },
+  {
+    "id": "ferritin",
+    "short": "Ferritin und Blutbild",
+    "title": "Wie kann Eisen gespeichert sein und trotzdem bei der Blutbildung fehlen?",
+    "lead": "Eine Zelle im Knochenmark kann nur Eisen verbauen, das sie erreicht. Ein leerer Speicher und ein gut gefüllter Speicher mit gedrosseltem Export können daher dieselbe Folge haben. Für die Herstellung von Hämoglobin steht zu wenig Eisen bereit.",
+    "body": "Um die beiden Wege zu unterscheiden, brauchen wir Informationen über Vorrat, Transport und Ergebnis. Ein Messwert, der auf einen Vorgang im Körper schließen lässt, heißt Biomarker. Jeder der folgenden Marker erfasst einen anderen Teil des Weges.",
+    "steps": [
+      [
+        "Was Ferritin im Blut verrät",
+        "Ein kleiner Teil des Ferritins zirkuliert im Blut. In der Flüssigkeit, die nach der Blutgerinnung übrig bleibt, dem Serum, lässt sich seine Konzentration messen. Ohne störende Einflüsse spiegelt sie die Größe der Eisenspeicher wider. Bei einer Entzündung kann sie jedoch steigen. Ferritin gehört zu den sogenannten Akutphaseproteinen, deren Konzentration sich bei Entzündung verändert."
+      ],
+      [
+        "Vom leeren Speicher zur Anämie",
+        "Verliert der Körper länger mehr Eisen, als er aufnimmt, können die Speicher zunächst den Unterschied ausgleichen. Das Serumferritin sinkt. Später kann die Transferrinsättigung fallen und die Bildung roter Blutkörperchen durch Eisenmangel eingeschränkt werden. Erst wenn die Hämoglobinkonzentration im Blut unter die für die jeweilige Gruppe geltende Grenze sinkt, spricht man von Anämie. Eine Anämie kann auch andere Ursachen haben."
+      ],
+      [
+        "Wenn der Export gedrosselt wird",
+        "Bei einer Entzündung kann mehr Hepcidin die Freisetzung aus Makrophagen bremsen. Dann sind trotz vorhandener Vorräte wenige Transferrinplätze besetzt. Ein weiteres Akutphaseprotein ist das C-reaktive Protein (CRP). Ein erhöhter CRP-Wert weist auf eine mögliche Entzündung hin. Er liefert keine Mengenangabe für gespeichertes Eisen."
+      ]
+    ],
+    "example": [
+      "Zwei erfundene Verläufe",
+      "In beiden Fällen sinkt die Transferrinsättigung. Bei A fällt auch das Ferritin, das CRP bleibt unauffällig. Das passt zu abnehmenden Vorräten. Bei B steigen CRP und Ferritin gleichzeitig. Das passt zu einer Entzündungsreaktion. Ob B zusätzlich Eisen verloren hat, bleibt offen. Um den Export direkt zu prüfen, könnte man in einem Zellmodell verfolgen, wie viel zuvor markiertes Eisen pro Makrophage und Stunde ins umgebende Medium gelangt."
+    ],
+    "check": [
+      "Was übersieht die Aussage „Die Hämoglobinkonzentration ist noch unverändert, also kann der Eisenspeicher nicht kleiner geworden sein“?",
+      "Die Blutbildung kann vorerst weiterlaufen, weil gespeichertes Eisen nachgeliefert wird. Gerade diese Nachlieferung kann den Vorrat verkleinern, bevor sich das Ergebnis der Blutbildung messbar ändert."
+    ],
+    "related": [
+      [
+        "Statistik · Störgrößen",
+        "Ein zusätzlicher Einfluss auf den Messwert kann den Zusammenhang zwischen beobachtetem Wert und gesuchter Größe verzerren."
+      ]
+    ],
+    "sources": [
+      [
+        "WHO · Ferritin und Entzündungsmarker bei der Beurteilung des Eisenstatus",
+        "https://www.who.int/publications/i/item/9789240000124"
+      ],
+      [
+        "NIH · Stufen des Eisenmangels",
+        "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+      ],
+      [
+        "Entzündung · Hepcidin und verminderte Eisenfreisetzung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4801113/"
+      ]
+    ]
+  }
+]

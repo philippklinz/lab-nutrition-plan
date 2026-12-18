@@ -1,0 +1,321 @@
+{
+  "mineral": [
+    "Im Eisenstück",
+    "In der Linse",
+    "Eisenatome",
+    "Eisen gebunden",
+    "Fe steht für Eisen. Links ist ein Ausschnitt aus dem Metall angedeutet. Rechts sitzt ein Eisenatom zwischen anderen Bausteinen. Die Linien zeigen Bindungen in einem vereinfachten Beispiel. Die Zahl der Kreise sagt nichts über den Eisengehalt der Linse."
+  ],
+  "elements": [
+    "Wähle ein chemisches Zeichen oder einen Namen. Die Zahl rechts führt zum passenden Kapitel. Einige Elemente lernst du gemeinsam kennen. Bei Chlor und Fluor ist die Form als Chlorid und Fluorid angegeben.",
+    "Mengenelemente",
+    "Spurenelemente",
+    "Sonderfälle"
+  ],
+  "charge": [
+    "26 Protonen im Eisenkern",
+    "Elektronen in der Hülle",
+    "Ein Punkt je Teilchen",
+    "Zähle die beiden Reihenpaare getrennt. Dunkle Plätze stehen für abgegebene Elektronen. Die Anordnung dient nur zum Zählen. Sie zeigt keine Flugbahnen."
+  ],
+  "salts": [
+    "Calciumionen Ca²⁺",
+    "Chloridionen Cl⁻",
+    "Pro Spalte eine Formeleinheit",
+    "Im Wasser können sich die Ionen unabhängig voneinander bewegen. Hier stehen sie zum Zählen untereinander. Die Vorzeichen geben die Ladungen in Einheiten der Protonenladung an."
+  ],
+  "mole": [
+    "Calcium · 40 mg pro mmol",
+    "Magnesium · 24,3 mg pro mmol",
+    "Volle Breite jeweils 20 mmol",
+    "Die Balken vergleichen die Stoffmengen zweier gleich schwerer Proben. Gleiche Balkenlängen würden gleich viele Atome bedeuten."
+  ],
+  "fraction": [
+    "Calciumcarbonat",
+    "Calcium und übrige Bestandteile",
+    "Volle Breite jeweils 1 000 mg",
+    "Oben siehst du die ganze Probe, unten die Beiträge zur Masse. Türkis steht für Calcium, Gelb für Kohlenstoff und Sauerstoff zusammen."
+  ],
+  "concentration": [
+    "Calcium in Wasser",
+    "Ein Punkt entspricht 0,25 mmol Ca²⁺",
+    "Die Skala zeigt Liter. Acht Punkte stehen zusammen für 2 mmol gelöstes Calcium. Die negativen Gegenionen sind ausgeblendet. Im Modell addieren sich die Volumina."
+  ],
+  "binding": [
+    "Anteil besetzter Stellen in %",
+    "Freie Konzentration in µmol/L",
+    "Die gelbe Markierung zeigt die mittlere Belegung bei der gewählten freien Konzentration. Alle zwölf Stellen sind gleich und unabhängig. Ein Bruchteil einer Stelle ist ein Durchschnitt über viele Beobachtungen."
+  ],
+  "release": [
+    "Im Essen",
+    "Aus dem Essen gelöst",
+    "In die Darmzellen gelangt",
+    "Volle Breite jeweils 10 mg",
+    "Der zweite Regler bezieht sich auf den freigesetzten Teil. Der letzte Balken zeigt, wie viel von den anfänglichen 10 mg in die Zellen gelangt. Die Anteile sind frei gewählt."
+  ],
+  "enterocyte": [
+    "Alle 100 Einheiten",
+    "Davon 20 in die Zellen gelangt",
+    "Gelb in der Zelle · Türkis exportiert",
+    "Oben sind alle 100 Einheiten abgebildet. Der dunkelblaue Teil bleibt im Darm. Unten siehst du die 20 eingetretenen Einheiten vergrößert. Die Teilmengen werden nur einmal gezählt."
+  ],
+  "hepcidin": [
+    "In der Darmzelle",
+    "Auf der Blutseite",
+    "Die blauen Balken stehen für Ferroportin in der Zellmembran. Jeder aktive Transporter kann im Modell zwei Eiseneinheiten pro Zeitabschnitt nach außen bringen. Dunkle Balken kennzeichnen entfernte Transporter."
+  ],
+  "transferrin": [
+    "Zwölf Transferrinmoleküle",
+    "Gelb steht für gebundenes Fe³⁺",
+    "Jeder hellblaue Bügel hat zwei Bindungsstellen. Die Zeichnung füllt jeweils ein Molekül zuerst ganz auf. Dieselbe Sättigung ist auch mit anderen Verteilungen möglich."
+  ],
+  "haem": [
+    "Vier Hämgruppen je Hämoglobin",
+    "Gold steht für Fe · Türkis für O₂",
+    "Vier hellblaue Untereinheiten bilden ein Hämoglobinmolekül. Jedes goldene Zentrum kann ein O₂ binden. Die zwei türkisen Punkte stehen für dessen zwei Atome. Hier zählen wir nur, was bei maximaler Belegung Platz hätte."
+  ],
+  "affinity": [
+    "Sättigung in %",
+    "O₂-Partialdruck in mmHg",
+    "Gelb markiert die Sättigung beim gewählten Gewebedruck, Hellblau die bei 100 mmHg. Die violette Linie trifft die Kurve bei halber Sättigung. Der Hill-Exponent bleibt im Modell bei 2,8."
+  ],
+  "recycling": [
+    "Zuflüsse · bis 28 mg pro Tag",
+    "Bilanz · −2 bis +2 mg pro Tag",
+    "Äußerer Verlust fest bei 1 mg pro Tag",
+    "Oben zählt Gelb das wiederverwendete Eisen und Türkis den Zufluss von außen. Unten markiert die Mitte die Null. Links davon sinkt der Vorrat, rechts steigt er. Die beiden Skalen sind verschieden."
+  ],
+  "ferritin": [
+    "Vergleiche die beiden Muster. Was lässt sich aus einem einzigen Messwert schließen?",
+    [
+      "Transferrinsättigung",
+      "Ferritin",
+      "CRP",
+      "sinkt",
+      "steigt",
+      "unauffällig"
+    ],
+    [
+      "Muster A",
+      "Ein sinkendes Ferritin passt hier zu kleiner werdenden Vorräten. Das C-reaktive Protein (CRP) gibt im Beispiel keinen Hinweis auf eine ausgeprägte Entzündung."
+    ],
+    [
+      "Muster B",
+      "Bei einer Entzündung kann mehr Eisen in Zellen zurückgehalten werden. Zugleich kann Ferritin als Teil der Entzündungsreaktion steigen. Auch leere Speicher lassen sich damit allein nicht ausschließen."
+    ]
+  ],
+  "calcium": [
+    "Gesamtcalcium im Plasma",
+    "Freie und übrige Formen",
+    "Volle Breite jeweils 2,4 mmol/L",
+    "Türkis steht für freie Ca²⁺-Ionen. Gelb fasst die an Proteine gebundenen und die mit kleinen Teilchen verbundenen Formen zusammen. Die Gesamtmenge je Liter bleibt fest."
+  ],
+  "phosphate": [
+    "Ein Feld je mmol PO₄³⁻",
+    "Phosphor und Sauerstoff",
+    "Volle Breite unten 760 mg",
+    "Oben zählst du Millimol. Unten zeigt Gelb den Massenbeitrag von Phosphor, Türkis den aller vier Sauerstoffatome je Ion. Wir rechnen mit der vereinfachten Formel PO₄³⁻."
+  ],
+  "apatite": [
+    "Ca²⁺ · je zehn Plätze",
+    "PO₄³⁻ · je sechs Plätze",
+    "Vollständige Formeleinheiten",
+    "OH⁻ ist reichlich vorhanden",
+    "Eine volle Gruppe oben und eine volle Gruppe in der Mitte ergeben zusammen mit zwei OH⁻ eine Formeleinheit. Du siehst die Mengenverhältnisse eines idealen Kristalls. Das Wachstum eines echten Knochens folgt weiteren Regeln."
+  ],
+  "remodelling": [
+    "Abbau pro Abschnitt",
+    "Aufbau pro Abschnitt",
+    "Volle Breite jeweils 20 Einheiten",
+    "Beide Balken zählen Bewegungen im selben Zeitabschnitt. Der Anfangsbestand von 1 000 Einheiten gehört nicht auf diese Skala. Um die Veränderung zu berechnen, ziehst du den Abbau vom Aufbau ab."
+  ],
+  "regulation": [
+    "Gefiltert · 100 Einheiten",
+    "Verloren · bis 10 Einheiten",
+    "Unten zehnfach vergrößert",
+    "Türkis steht für zurückgewonnenes Calcium, Gelb für den Verlust. Der untere Balken zeigt denselben Verlust auf einer feineren Skala. Die Filtermenge ist im Modell fest."
+  ],
+  "signal": [
+    "Freies Ca²⁺ in Ruhe",
+    "Freies Ca²⁺ am Gipfel des Signals",
+    "Volle Breite jeweils 2 µmol/L",
+    "Beide Messungen beziehen sich auf die Flüssigkeit im Inneren der Muskelzelle. Wir vergleichen zwei Zeitpunkte. Die Balken zeigen weder den zeitlichen Verlauf noch die Calciumkonzentration im Blut."
+  ],
+  "muscle": [
+    "Verfolge einen Myosinkopf und den Zugang zu seiner Bindungsstelle.",
+    [
+      "Aktin",
+      "Tropomyosin",
+      "Myosinkopf",
+      "Troponin",
+      "Bindung",
+      "Zug"
+    ],
+    [
+      "Ruhe",
+      "Das gelbe Band aus Tropomyosin erschwert die feste Bindung des Myosinkopfes an Aktin. Violett markiert den Troponinkomplex."
+    ],
+    [
+      "Calcium bindet",
+      "Ca²⁺ bindet an Troponin C. Das Band verschiebt sich und gibt Stellen am Aktin frei. Ein vorbereiteter Kopf kann nun fest binden."
+    ],
+    [
+      "Kraft und Ablösung",
+      "Der gebundene Kopf schwenkt und zieht am Aktin. Neues ATP löst den Kopf. Pumpen benötigen ebenfalls ATP, um Calcium wieder in den Speicher zu bringen."
+    ]
+  ],
+  "magnesium": [
+    "ATP",
+    "Mg²⁺",
+    "Gebundene Paare",
+    "Ein Ion je Bindungsstelle",
+    "Jede Spalte kann höchstens ein Paar bilden. Für dieses Zählmodell nehmen wir vollständige Bindung an, solange beide Partner verfügbar sind. In einer Zelle besteht ein Gleichgewicht."
+  ],
+  "zinc": [
+    "Acht Enzyme mit je einer Stelle",
+    "Übriges Zink",
+    "Die Bügel stehen für Enzyme, die gelben Punkte für Zn²⁺. Alle verfügbaren Stellen binden im Modell jeweils ein Ion, solange eines vorhanden ist. Das Ion bleibt bei vielen Reaktionen am Enzym."
+  ],
+  "copper": [
+    "Verfolge ein Elektron beim Wechsel zwischen zwei Kupferformen.",
+    [
+      "Aufnahme",
+      "Abgabe",
+      "Eisen",
+      "Kupfer",
+      "weiter zu O₂"
+    ],
+    [
+      "Elektron aufnehmen",
+      "Ein Fe²⁺ gibt ein Elektron ab. Ein Kupferzentrum im Enzym kann dabei von Cu²⁺ zu Cu⁺ wechseln."
+    ],
+    [
+      "Elektron weitergeben",
+      "Über weitere Zentren gelangen Elektronen zum Sauerstoff. Das Kupfer wird erneut oxidiert. Für die vollständige Reduktion eines O₂ zu Wasser sind insgesamt vier Elektronen nötig."
+    ]
+  ],
+  "iodine": [
+    "T₄ · vier Jodatome je Molekül",
+    "T₃ · drei Jodatome je Molekül",
+    "Gold steht für Jod",
+    "Jedes helle Feld steht für ein Hormonmolekül. Die Punkte zählen nur die Jodatome. Alle anderen Atome sind weggelassen."
+  ],
+  "selenium": [
+    "Sechs T₄-Moleküle",
+    "Freies Jodid",
+    "Türkis zu T₃ · Violett zu rT₃",
+    "Verfolge eine Spalte von oben nach unten. Links stehen jeweils die beiden Jodatome am inneren Ring, rechts die beiden am äußeren. Bei T₃ fehlt rechts ein Punkt, bei reversem T₃ links. Hellblau zeigt das abgespaltene Jodid."
+  ],
+  "manganese": [
+    "Superoxid O₂•⁻",
+    "Wasserstoffperoxid H₂O₂",
+    "Sauerstoff O₂",
+    "Zwei H⁺ pro Reaktion verfügbar",
+    "Zwei gelbe Punkte in einer Spalte liefern zusammen mit zwei H⁺ die beiden Produkte darunter. Jeder Punkt steht für ein ganzes Teilchen. Ein einzelnes Superoxid reicht für diesen vollständigen Durchlauf noch nicht aus."
+  ],
+  "molybdenum": [
+    "Verbleibendes Sulfit SO₃²⁻",
+    "Entstandenes Sulfat SO₄²⁻",
+    "Übertragene Elektronen",
+    "Ein Schwefelatom je Spalte",
+    "Jedes Sulfition, das oben verschwindet, taucht unten als Sulfation auf. Die hellblauen Paare zählen die Elektronen, die andere Teilchen aufgenommen haben. Wasser und H⁺ sind ausgeblendet."
+  ],
+  "fluoride": [
+    "Vergleiche, in welche Richtung sich die Mineralbilanz des Zahns verschiebt.",
+    [
+      "Zahnschmelz",
+      "Flüssigkeit am Zahn",
+      "Abgabe",
+      "Einbau"
+    ],
+    [
+      "Säurephase",
+      "Säure verschiebt das Gleichgewicht. Calcium und Phosphat können den Kristall verlassen. Fluorid an der Oberfläche kann die Auflösung verlangsamen."
+    ],
+    [
+      "Erholung",
+      "Wenn der pH-Wert wieder steigt, können Calcium und Phosphat aus der Flüssigkeit eingebaut werden. Fluorid kann diesen Schritt begünstigen. Die Punkte stehen für Mineralbausteine."
+    ]
+  ],
+  "boundaries": [
+    "Cobalt in zwei Umgebungen",
+    "Freies Ion",
+    "Im Vitamin B₁₂",
+    "Gleiche Zahl an Cobaltatomen",
+    "Beide Seiten enthalten je ein Cobaltatom. Rechts gehört es zu einem viel größeren Molekül. Die vereinfachte Zeichnung zeigt nur, ob es eingebaut ist. Die Cobaltmenge allein sagt nicht, wie viel B₁₂ vorliegt."
+  ],
+  "electrolytes": [
+    "Na⁺ nach außen",
+    "K⁺ nach innen",
+    "Eine Spalte pro ATP",
+    "Jede helle Spalte zählt die Ionen, die während eines vollständigen Pumpenzyklus in entgegengesetzte Richtungen wandern. Ein Pluszeichen steht für eine positive Elementarladung."
+  ],
+  "label": [
+    "Portion · bis 500 g",
+    "Salzäquivalent · bis 4 g",
+    "Natrium · bis 1 600 mg",
+    "0,8 g Salz je 100 g Suppe",
+    "Die Skalen sind so gewählt, dass dieselbe Portion auf allen drei Skalen gleich weit reicht. Salzäquivalent und Natrium beschreiben denselben Beitrag auf zwei Arten. Sie werden nicht addiert."
+  ],
+  "availability": [
+    "Vergleiche zuerst die Testmahlzeiten und dann die mittlere Aufnahme in der Studie von Heaney und Kollegen.",
+    [
+      "Spinat",
+      "Milch",
+      "Zugeführt",
+      "Aufgenommen",
+      "Volle Breite jeweils 200 mg Calcium"
+    ],
+    [
+      "Im Essen",
+      "In beiden Testmahlzeiten waren 200 mg Calcium enthalten. Die Lebensmittelportionen mussten dafür nicht gleich schwer sein."
+    ],
+    [
+      "Im Körper",
+      "Die Mittelwerte der aufgenommenen Anteile ergeben umgerechnet 10,2 mg und 55,2 mg. Die Balken zeigen die Ergebnisse dieser Studie mit 13 Erwachsenen."
+    ]
+  ],
+  "balance": [
+    "Stuhl · insgesamt 800 mg pro Tag",
+    "Aus dem Essen aufgenommen",
+    "Bilanz · −180 bis +180 mg pro Tag",
+    "Zufuhr 1 000 mg · Hautverlust 50 mg",
+    "Die ersten beiden Skalen reichen bis 1 000 mg pro Tag. Gelb zeigt den körpereigenen Anteil im Stuhl. Der türkisfarbene Abschnitt ergänzt die scheinbare Absorption um genau diesen Betrag. Unten liegt null in der Mitte."
+  ],
+  "isotope": [
+    "Anteil der oralen Gabe von 10 mg",
+    "Anteil der venösen Gabe von 2 mg",
+    "Volle Breite jeweils 25 %",
+    "Beide Balken zeigen den im Urin erfassten Anteil der jeweiligen Gabe. Nur die orale Markierung muss durch die Darmwand. Der Quotient der Balkenlängen schätzt den Anteil, der diese Hürde genommen hat."
+  ],
+  "reference": [
+    "Phytat und Zink · EFSA",
+    "Phytat in mg pro Tag",
+    "Zink in mg pro Tag",
+    "PRI für erwachsene Frauen",
+    "Links steht die angenommene Phytatzufuhr. Rechts siehst du die zugehörige Referenzzufuhr für Zink für erwachsene Frauen außerhalb von Schwangerschaft und Stillzeit. Alle Balken reichen bis 15 mg Zink pro Tag."
+  ],
+  "population": [
+    "Jod im Urin · fünf Proben",
+    "Sortiert nach µg/L",
+    "Türkis ist die mittlere Probe in der sortierten Reihe, die gelbe Linie zeigt den Mittelwert. Das Rechenbeispiel mit fünf Werten erlaubt keine Aussage über die Versorgung einer Bevölkerung."
+  ],
+  "evidence": [
+    "Vergleiche die Schlaganfallraten mit dem in der Studie geschätzten Ratenverhältnis.",
+    [
+      "Salzersatz",
+      "Übliches Salz",
+      "Je 1 000 Personenjahre · bis 40",
+      "Ratenverhältnis · 95-%-Intervall",
+      "0,86 · Intervall von 0,77 bis 0,96"
+    ],
+    [
+      "Raten",
+      "Die Balken stehen für beobachtete Ereignisse pro Beobachtungszeit. Aus den veröffentlichten Raten errechnest du eine Differenz von 4,51 je 1 000 Personenjahre."
+    ],
+    [
+      "Verhältnis",
+      "Der Punkt zeigt die Schätzung der Studie. Der waagrechte Strich ist das 95-%-Konfidenzintervall. Die senkrechte Linie bei 1 markiert gleiche Raten. Die Studie vergleicht zwei Salzmischungen."
+    ]
+  ]
+}

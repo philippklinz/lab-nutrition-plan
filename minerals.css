@@ -1,0 +1,14 @@
+.mineral-cover text { fill: #e4f6fb; font-size: 23px; text-anchor: middle; }
+.mineral-cover .symbol { font-size: 43px; fill: var(--gold); }
+.mineral-cover .symbol.mint { fill: var(--mint); }
+.mineral-plate .dark { fill: #0e2028; }
+.mineral-plate .purple { fill: var(--violet); }
+.mineral-index { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem; }
+.mineral-index > div:last-child { grid-column: 1 / -1; }
+.mineral-index a { grid-template-columns: 2.2rem minmax(0,1fr) 1.6em; }
+.mineral-index > div:nth-child(2) b { color: var(--gold); }
+.mineral-index > div:last-child b { color: var(--violet); }
+@media (max-width: 34rem) {
+  .mineral-index { grid-template-columns: 1fr; }
+  .mineral-cover text { font-size: 26px; }
+}

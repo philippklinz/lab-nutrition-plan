@@ -1,0 +1,382 @@
+[
+  {
+    "id": "calcium",
+    "short": "Calcium in blood",
+    "title": "Where does the calcium in a glass of mineral water go?",
+    "lead": "Mineral water contains dissolved calcium ions, Ca²⁺. Some soya drinks contain added calcium, for example in the form of calcium carbonate. The calcium in such salts has to dissolve before it can cross the gut wall.",
+    "body": "Follow a Ca²⁺ ion that has entered the blood from the gut. It can attach to a protein, come free again and later become part of a bone. It remains the same element at every stage.",
+    "steps": [
+      [
+        "Where most calcium is stored",
+        "Bones and teeth hold about 99% of the calcium in the body. There it forms tiny solid crystals with phosphate. As bone tissue breaks down, some of its calcium returns to the blood. The small amount outside the skeleton helps nerves transmit signals and muscles generate force."
+      ],
+      [
+        "Which forms circulate in blood",
+        "The fluid in which blood cells are suspended is called plasma. About half of the calcium in plasma occurs as free Ca²⁺. Here “free” means that water surrounds the ion and no other partner is bound to it. Much of the remaining calcium binds to a protein called albumin. Smaller particles such as phosphate ions can also bind calcium."
+      ],
+      [
+        "What a measurement captures",
+        "Total calcium includes all these forms. The concentration of free calcium also depends on how many ions are bound at the time. A protein that responds to free Ca²⁺ can therefore change its activity even when the total amount of calcium stays the same."
+      ]
+    ],
+    "example": [
+      "Two fractions of one sample",
+      "A model plasma contains a total of 2.4 mmol of calcium per litre. If 50% is free, the free concentration is 2.4 × 0.50 = 1.2 mmol/L. The other 1.2 mmol/L is distributed among the binding partners."
+    ],
+    "check": [
+      "The total concentration stays the same, but 1.4 mmol/L is now bound. How much calcium is free? What does that tell you about the amount stored in bone?",
+      "The free concentration is 2.4 − 1.4 = 1.0 mmol/L. The sample tells you how calcium is distributed in plasma. It gives no direct measure of the amount in bone."
+    ],
+    "related": [
+      [
+        "Chemistry · Binding equilibrium",
+        "Investigate how the ratio of free to bound ions changes when another binding partner becomes available."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Calcium in foods and the body",
+        "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/"
+      ],
+      [
+        "DGE · Calcium from mineral water and other sources (in German)",
+        "https://www.dge.de/fileadmin/dok/gesunde-ernaehrung/faq/DGE-FAQ-Calcium-2013.pdf"
+      ],
+      [
+        "Endotext · Forms of calcium in blood and hormonal regulation",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279023/"
+      ]
+    ]
+  },
+  {
+    "id": "phosphate",
+    "short": "Phosphorus and phosphate",
+    "title": "How much phosphorus is in a phosphate ion?",
+    "lead": "Lentils and milk supply phosphorus. This is the element with the symbol P. In foods it is usually bonded to oxygen, for example in phosphate groups.",
+    "body": "In the phosphate ion PO₄³⁻, four oxygen atoms surround one phosphorus atom. The small 4 below the line counts oxygen atoms. The raised 3 with a minus sign gives the charge of the whole ion.",
+    "steps": [
+      [
+        "What changes in water",
+        "Phosphate can take up a positively charged hydrogen ion, H⁺. This converts PO₄³⁻ into HPO₄²⁻. Adding another H⁺ gives H₂PO₄⁻. Each H⁺ that binds reduces the negative charge by one unit. Both steps are reversible."
+      ],
+      [
+        "Why acidity matters",
+        "The pH of a solution describes how acidic it is. At a lower pH more H⁺ is available to bind. At a pH of about 7.4, HPO₄²⁻ is the main form of free phosphate in blood plasma. As the solution becomes more acidic, the share of H₂PO₄⁻ increases. The number of phosphorus atoms stays the same."
+      ],
+      [
+        "What phosphate connects in a cell",
+        "Phosphate groups can also form part of larger molecules. In DNA, the molecule that carries genetic information, they link neighbouring sugar units. In many of the fats in cell membranes, called phospholipids, they form part of the water-attracting head. Adenosine triphosphate, or ATP, has three phosphate groups. Cells can couple the removal of the last group to work such as moving ions."
+      ]
+    ],
+    "example": [
+      "Including the mass of oxygen",
+      "In round numbers, 1 mmol of phosphorus atoms has a mass of 31 mg and 1 mmol of oxygen atoms has a mass of 16 mg. So 1 mmol of PO₄³⁻ has a mass of 31 + 4 × 16 = 95 mg. Phosphorus accounts for 31 ÷ 95 ≈ 33% of this. For HPO₄²⁻ you also have to count the hydrogen."
+    ],
+    "check": [
+      "A sample contains 2 mmol of HPO₄²⁻ and 1 mmol of H₂PO₄⁻. How many milligrams of phosphorus does it contain?",
+      "Each ion contains one P atom. Together they supply 3 mmol of phosphorus atoms, or 3 × 31 mg = 93 mg of phosphorus."
+    ],
+    "related": [
+      [
+        "Chemistry · Acid–base buffers",
+        "A mixture of HPO₄²⁻ and H₂PO₄⁻ can take up and release H⁺. This helps explain how the mixture moderates changes in pH."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Phosphorus in foods, cells and bones",
+        "https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/"
+      ],
+      [
+        "Renal Contributions to Age-Related Changes in Mineral Metabolism · Phosphate species in plasma",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8520061/"
+      ]
+    ]
+  },
+  {
+    "id": "apatite",
+    "short": "Bone mineral",
+    "title": "How do calcium and phosphate form a solid framework?",
+    "lead": "Bone needs to hold its shape under load while tolerating small changes in shape. Its structure combines protein fibres with tiny crystals.",
+    "body": "A protein called collagen forms thin fibres that resist tension. Crystals belonging to a group called apatites lie within and between these fibres. The mineral gives bone stiffness. The fibres and their links to the mineral make it harder for cracks to spread.",
+    "steps": [
+      [
+        "Which particles repeat",
+        "A crystal contains a repeating arrangement of particles in space. Pure hydroxyapatite provides a simple model for bone mineral. Its formula Ca₁₀(PO₄)₆(OH)₂ gives the relative numbers of ions in the crystal. For every ten Ca²⁺ there are six PO₄³⁻ and two hydroxide ions, OH⁻. This group of ions counted together is called a formula unit. A number after a bracket applies to the whole group inside."
+      ],
+      [
+        "Why the charges balance",
+        "Ten calcium ions contribute 10 × 2 = 20 positive elementary charges. Six phosphate ions contribute 6 × 3 = 18 negative charges. The two hydroxide ions supply the two remaining negative charges. The sum is zero. This calculation describes the finished crystal. It leaves open how phosphates release H⁺ as they enter the crystal."
+      ],
+      [
+        "How particle counts differ from masses",
+        "The formula contains ten Ca atoms and six P atoms. On average, that gives 10 ÷ 6 ≈ 1.67 Ca atoms per P atom. To find the mass ratio, include the respective atomic masses. In round numbers it is (10 × 40) ÷ (6 × 31) ≈ 2.15. In real bone, carbonate ions can replace some phosphate groups, for example. The exact ratio can therefore vary."
+      ]
+    ],
+    "example": [
+      "Which building block runs out first",
+      "With 30 Ca²⁺, 24 PO₄³⁻ and plenty of OH⁻, the calcium can supply three formula units and the phosphate can supply four. Three units use 30 Ca²⁺, 18 PO₄³⁻ and 6 OH⁻. Six phosphate ions remain."
+    ],
+    "check": [
+      "How many more Ca²⁺ would you need to incorporate the last six phosphate ions under the same conditions?",
+      "Six phosphate ions make up the phosphate in one more formula unit. That requires ten more calcium ions. Two OH⁻ again balance the excess positive charge left after counting the phosphate."
+    ],
+    "related": [
+      [
+        "Materials science · Composite materials",
+        "Stiffness describes how strongly a material resists deformation. Toughness describes how much energy it can absorb before it breaks."
+      ]
+    ],
+    "sources": [
+      [
+        "Hydroxylapatite and Related Minerals · Crystal structure and mechanical properties",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152500/"
+      ],
+      [
+        "In Vitro Mineralization of Collagen · The composition of bone apatite",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11469168/"
+      ]
+    ]
+  },
+  {
+    "id": "remodelling",
+    "short": "Bone remodelling",
+    "title": "How can a bone stay the same weight as parts of it disappear?",
+    "lead": "Walking repeatedly loads bone tissue. This can cause tiny areas of damage. Specialised cells remove old sections and replace them with new tissue. This process is called bone remodelling.",
+    "body": "Some cells lie embedded in the solid tissue. These osteocytes reach out to one another through slender extensions. They sense how bone changes shape under load and send signals that influence where other cells become active.",
+    "steps": [
+      [
+        "How cells dissolve a crystal",
+        "A large cell with several nuclei, called an osteoclast, seals off a small space against the bone surface. It pumps H⁺ into this space. Phosphate ions bind H⁺, and OH⁻ combines with H⁺ to form water. This changes the equilibrium between crystal and solution. More mineral dissolves, releasing calcium and phosphate. Enzymes break down the exposed collagen. This removal of bone tissue is called resorption."
+      ],
+      [
+        "What fills the gap",
+        "A phase of bone formation follows resorption at the same site. Bone-forming cells called osteoblasts first lay down a framework of collagen and other proteins. New mineral gradually accumulates in it. Some osteoblasts become embedded in the tissue and develop into osteocytes."
+      ],
+      [
+        "How to account for remodelling",
+        "Consider many such sites over one period. Add the mineral deposited to the starting amount and subtract the mineral removed. The difference between formation and removal is the net change. It can be small even when both groups of cells have processed a great deal of material."
+      ]
+    ],
+    "example": [
+      "A small difference over several periods",
+      "A model bone starts with 1,000 units of mineral. It loses 12 and gains 10 in the first period. That leaves 1,000 − 12 + 10 = 998. Counting both directions, 12 + 10 = 22 units moved. If both amounts stay the same each period, after five periods it contains 1,000 − 5 × 2 = 990 units."
+    ],
+    "check": [
+      "Two bones maintain a constant amount of mineral. Bone A loses 4 units to resorption and bone B loses 16. Which has greater turnover?",
+      "A must have replaced 4 units and B must have replaced 16. B renewed four times as much material. The unchanged final amount alone would have hidden this difference."
+    ],
+    "related": [
+      [
+        "Mathematics · Stocks and flows",
+        "A stock refers to a particular moment. Inflows and outflows refer to a time interval. You need both kinds of information to account for a change."
+      ]
+    ],
+    "sources": [
+      [
+        "Endotext · Bone cells, acid and the breakdown of collagen",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279149/"
+      ],
+      [
+        "The osteocyte · How bone cells sense loads and regulate turnover",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4632148/"
+      ]
+    ]
+  },
+  {
+    "id": "regulation",
+    "short": "Calcium regulation",
+    "title": "How can blood calcium stay steady while bone loses mineral?",
+    "lead": "Less calcium enters the blood from the gut today than yesterday. At first, calcium continues to leave the blood for the tissues and urine. How does the body respond if the concentration of free Ca²⁺ starts to fall?",
+    "body": "Small glands called the parathyroid glands lie behind the thyroid gland in the neck. Proteins on the surface of their cells can bind Ca²⁺. These receptors sense the concentration of free calcium ions outside the cells.",
+    "steps": [
+      [
+        "A signal to several organs",
+        "When there is less free Ca²⁺, receptor activity falls. This causes the glands to release more parathyroid hormone, or PTH, into the blood. A hormone is a chemical messenger that travels through the blood to cells with matching receptors."
+      ],
+      [
+        "Which routes the kidneys control",
+        "The kidneys filter water and small dissolved particles, including free Ca²⁺, from the blood. As the filtrate passes through the kidneys, most of its calcium returns to the blood. PTH increases this reabsorption and allows more phosphate to pass into urine. It also stimulates the kidneys to convert more of a precursor into calcitriol. This active form of vitamin D promotes calcium absorption in the gut."
+      ],
+      [
+        "How the feedback loop closes",
+        "When PTH stays high, bone cells send more signals that promote the formation and activity of osteoclasts. Resorption releases calcium. As the free Ca²⁺ concentration rises again, receptors in the parathyroid glands reduce PTH release. This response that counteracts the original change is called negative feedback. If resorption exceeds formation over time, bone can lose mineral even while blood levels remain steady."
+      ]
+    ],
+    "example": [
+      "A small change with a large effect",
+      "A model kidney reabsorbs 98 out of 100 units of filtered calcium, or 98%. Two leave the body. If the kidney reabsorbs 99 with the same amount filtered, the loss falls from two units to one. It has halved."
+    ],
+    "check": [
+      "During one period 6 units enter the blood from the gut. The kidneys lose 2 and other routes account for 5. All stores except bone stay constant. How does the bone store change?",
+      "The whole-body balance is 6 − 2 − 5 = −1. As only the bone store can vary, it must fall by one unit."
+    ],
+    "related": [
+      [
+        "Control theory · Negative feedback",
+        "Trace the effect of a disturbance back to the measured quantity. This feedback loop can stabilise one quantity while another store declines."
+      ]
+    ],
+    "sources": [
+      [
+        "Endotext · Forms of calcium in blood and hormonal regulation",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279023/"
+      ],
+      [
+        "StatPearls · How parathyroid hormone acts on kidneys and bone",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482128/"
+      ],
+      [
+        "Endotext · Vitamin D and calcium reabsorption in the kidney",
+        "https://www.ncbi.nlm.nih.gov/books/NBK278935/"
+      ]
+    ]
+  },
+  {
+    "id": "signal",
+    "short": "Calcium signals",
+    "title": "How does a muscle cell produce a calcium signal in a fraction of a second?",
+    "lead": "You lift a glass. The muscle cells involved need free calcium ions immediately. They can draw on calcium already stored inside them.",
+    "body": "A skeletal muscle cell is so long that it is also called a muscle fibre. A network of fine tubes enclosed by membranes runs through it. This network, the sarcoplasmic reticulum, stores calcium separately from the surrounding cell fluid, the cytosol.",
+    "steps": [
+      [
+        "Why ions flow out of the store",
+        "The concentration of free Ca²⁺ inside the store is much higher than in the resting cytosol. A difference in concentration across space is called a concentration gradient. A membrane separates the two fluids. When a suitable channel opens in it, many ions can flow into the cytosol in a short time."
+      ],
+      [
+        "What opens the channel",
+        "A nerve signal triggers a brief change in the voltage across the cell membrane. This electrical excitation also travels along tubular folds of the membrane deep into the fibre. There a voltage-sensitive protein changes shape. It is coupled to a calcium channel in the neighbouring membrane of the store, the ryanodine receptor. The change in shape opens this channel."
+      ],
+      [
+        "How the store refills",
+        "When excitation ends, the release channels close. Pumps in the membrane of the store move Ca²⁺ back against the gradient. Under favourable conditions a pump called SERCA can move two Ca²⁺ for each ATP it splits. Some of the released ions bind temporarily to proteins. A measurement of free Ca²⁺ excludes those bound ions."
+      ]
+    ],
+    "example": [
+      "A brief rise in the cytosol",
+      "In a numerical example, the free concentration rises from 0.1 to 1 µmol/L. This is ten times the resting value. The increase is 0.9 µmol/L. Actual peaks can be higher. The total amount of calcium inside the cell can remain the same throughout the pulse."
+    ],
+    "check": [
+      "In an ideally coupled model, a pump must return 60 calcium ions to the store. What is the minimum number of ATP molecules required? Could you deduce the number from the concentration change alone?",
+      "At two ions per ATP the pump needs 60 ÷ 2 = 30 ATP molecules. The concentration change alone is insufficient. You would also need to know the volume and how many ions had bound temporarily, among other things."
+    ],
+    "related": [
+      [
+        "Physics · Electrochemical potential",
+        "For charged particles, the concentration gradient and the voltage act together. You can use them to predict which way an ion will move through an open channel."
+      ]
+    ],
+    "sources": [
+      [
+        "Regulation of the RyR channel · Voltage sensing and calcium release",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6082316/"
+      ],
+      [
+        "The Sarcoplasmic Reticulum of Skeletal Muscle Cells · Channels and pumps",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9026860/"
+      ],
+      [
+        "Measurements in human muscle fibres · Calcium transport per ATP",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3961094/"
+      ]
+    ]
+  },
+  {
+    "id": "muscle",
+    "short": "Muscle force",
+    "title": "How does a calcium signal turn into a pull on the glass?",
+    "lead": "Many thin and thick protein filaments run parallel to one another in a muscle fibre. The thin filaments consist mainly of actin, the thick ones of myosin. Moving parts of myosin called heads project from the thick filaments.",
+    "body": "A head can bind to actin, pull on it and let go. When the filaments slide past each other, the fibre shortens. When you hold the glass still, many heads can maintain tension together while the length of the muscle stays almost constant.",
+    "steps": [
+      [
+        "How calcium allows binding",
+        "At rest a long protein called tropomyosin covers key regions on actin. A group of proteins called troponin holds it there. As free Ca²⁺ rises in the cytosol, it binds to one part of the group, troponin C. The group changes shape and shifts tropomyosin. Myosin heads can now bind tightly to actin. This link is called a cross-bridge."
+      ],
+      [
+        "How one head can pull repeatedly",
+        "Start with a head still attached to actin after a pull. A new ATP molecule binds and the head detaches. The head uses water to split ATP into adenosine diphosphate, or ADP, and phosphate. Both stay on the head at first while it changes orientation. It binds to actin again at the next accessible site. Phosphate release is coupled to the swinging motion that generates a pull. Finally ADP leaves too."
+      ],
+      [
+        "Why relaxation requires ATP",
+        "As pumps return Ca²⁺ to the store, calcium comes off troponin. Tropomyosin again makes it harder for heads to bind tightly. Heads that are already attached need ATP to let go. Calcium thus controls access to actin, while both myosin cycling and pumping calcium back use ATP."
+      ]
+    ],
+    "example": [
+      "Two separate costs",
+      "Three heads each complete four working cycles. At one ATP per cycle they use 12 ATP molecules. If pumps also return 20 Ca²⁺ at two ions per ATP, they use another 10 ATP molecules. These two processes together account for 22 ATP molecules."
+    ],
+    "check": [
+      "What happens in this model if ATP is available but troponin C can no longer bind calcium?",
+      "The calcium signal can no longer shift tropomyosin by this route. The binding sites remain largely blocked despite the available ATP. The fibre can generate very little force in response to the stimulus."
+    ],
+    "related": [
+      [
+        "Mechanics · Force and work",
+        "The glass barely moves when you hold it still. Compare the external mechanical work done on the glass with the energy used inside the muscle."
+      ]
+    ],
+    "sources": [
+      [
+        "Molecular Biology of the Cell · Myosin as a molecular motor",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26888/"
+      ],
+      [
+        "StatPearls · Excitation and force generation in muscle",
+        "https://www.ncbi.nlm.nih.gov/books/NBK537140/"
+      ],
+      [
+        "The Sarcoplasmic Reticulum of Skeletal Muscle Cells · Channels and pumps",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9026860/"
+      ]
+    ]
+  },
+  {
+    "id": "magnesium",
+    "short": "Magnesium and ATP",
+    "title": "Why does muscle need magnesium if it already has ATP?",
+    "lead": "Almonds, oats and beans supply magnesium. Some of it enters the body through the gut. In a muscle cell the doubly positive magnesium ion, Mg²⁺, encounters ATP.",
+    "body": "Saying that a myosin head binds ATP often leaves out a reaction partner. Under cellular conditions, most ATP that myosin binds already has a magnesium ion attached.",
+    "steps": [
+      [
+        "Where magnesium binds to ATP",
+        "Oxygen atoms in the phosphate groups of ATP carry negative charges. Several of these oxygen atoms can bind the same Mg²⁺. Such an assembly is called a complex. Consider a form of ATP with four negative charges. When one Mg²⁺ binds, two negative charges remain on the complex MgATP²⁻."
+      ],
+      [
+        "How this helps the enzyme",
+        "The magnesium ion shields part of the negative charge and helps orient the phosphate groups in the active site of the enzyme. There myosin can split ATP. Many pumps that transport ions also use MgATP. A fall in the amount of available MgATP can limit the activity of these enzymes even if the total amount of ATP stays the same."
+      ],
+      [
+        "How often one ion can help",
+        "When ATP splits, it loses a phosphate group. Magnesium can stay bound to ADP for a time and then dissociate. The ion is then available to bind again. Inside a cell ATP, ADP and many other molecules compete for magnesium. Some magnesium also remains free."
+      ]
+    ],
+    "example": [
+      "How many pairs can exist at once?",
+      "A model contains eight ATP molecules and five Mg²⁺. Each ATP molecule has room for one ion. Assume binding is so tight that every possible pair forms. That gives five MgATP complexes and three ATP molecules without magnesium. This is an upper bound on the number of complexes for this mixture."
+    ],
+    "check": [
+      "Two of the five magnesium ions are now tightly bound to other molecules. How many MgATP complexes can form at once? How many ATP molecules remain without magnesium?",
+      "There are 5 − 2 = 3 ions available. They can form at most three MgATP complexes. Five of the eight ATP molecules then lack magnesium. The number of reactions per minute also depends on how quickly the partners become available again."
+    ],
+    "related": [
+      [
+        "Chemistry · Coordinate bonds",
+        "Use the lone pairs of electrons on oxygen atoms to explore how a metal ion arranges several binding partners in space."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Magnesium in foods, enzymes and membrane transport",
+        "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+      ],
+      [
+        "How Does Mg²⁺ Interact with ATP? · Binding to phosphate groups in solution",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11177255/"
+      ],
+      [
+        "Ge et al. · Comparing MgATP and CaATP at myosin",
+        "https://pubmed.ncbi.nlm.nih.gov/31556008/"
+      ]
+    ]
+  }
+]

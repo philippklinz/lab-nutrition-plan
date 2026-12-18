@@ -1,0 +1,449 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "Explain what happens to a mineral in your own words. All calculations use basic arithmetic. Food quantities and experimental data in this test are fictional.",
+    "tasks": [
+      {
+        "chapter": "mineral",
+        "prompt": "Lentil soup contains iron. Some water evaporates during cooking. Nothing splashes out of the pan and all the iron stays in the soup. How can 100 g of soup now contain more iron even though cooking has created no new iron?",
+        "solution": "The iron atoms stay in the pan. The soup weighs less after some water has evaporated. Stirring spreads the same amount of iron through fewer 100 g portions. Each portion now contains more iron.",
+        "rubric": [
+          "I explain what happens to the iron atoms in the whole pan.",
+          "I relate the same amount of iron to a smaller mass of soup."
+        ]
+      },
+      {
+        "chapter": "elements",
+        "prompt": "A child reads that iron is a trace element and calcium a major mineral. What do these names tell us?",
+        "options": [
+          "The body can make the trace element iron from other nutrients.",
+          "The body contains far less iron than calcium. Both are essential.",
+          "Calcium gives more energy than iron because the body contains more of it.",
+          "The body uses iron only briefly but can use calcium for years."
+        ],
+        "correct": 1,
+        "solution": "The difference concerns quantity. Even a very small amount of an element can perform a vital job. For instance, iron in haemoglobin, the red pigment in blood, helps carry oxygen."
+      },
+      {
+        "chapter": "charge",
+        "prompt": "An iron ion, Fe³⁺, gains one electron. What has the particle become?",
+        "options": [
+          "A different element because the charge has changed.",
+          "A neutral iron atom because the electron cancels the entire charge.",
+          "An Fe⁴⁺ ion because it has gained a particle.",
+          "An Fe²⁺ ion because the electron carries one negative charge."
+        ],
+        "correct": 3,
+        "solution": "Its positive charge falls by one. The number of protons in the nucleus is unchanged, so the element is still iron."
+      },
+      {
+        "chapter": "salts",
+        "prompt": "A child uses red counters for calcium ions, Ca²⁺, and blue ones for chloride ions, Cl⁻. How many blue counters will balance the charges of seven red ones?",
+        "options": [
+          "14",
+          "7",
+          "9",
+          "3"
+        ],
+        "correct": 0,
+        "solution": "Seven calcium ions carry 7 × 2 = 14 positive charges altogether. Each chloride ion balances one of them. Two blue counters go with each red one. This explains the little 2 in CaCl₂."
+      },
+      {
+        "chapter": "concentration",
+        "prompt": "The label on a bottle of mineral water lists 180 mg of calcium per litre. How many milligrams of calcium are in a glass containing a quarter of a litre of this water?",
+        "answer": 45,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "One litre fills four equal glasses of a quarter of a litre each. Each glass contains 180 ÷ 4 = 45 mg of calcium. Four such glasses add up to 180 mg again."
+      },
+      {
+        "chapter": "haem",
+        "prompt": "In a model, each of nine haemoglobin molecules has four working sites for oxygen. Seven sites already hold one oxygen molecule each. How many more oxygen molecules could fit?",
+        "answer": 29,
+        "tolerance": 0,
+        "unit": "O₂ molecules",
+        "solution": "Each site has a haem group with an iron ion. Together the molecules have 9 × 4 = 36 sites. That leaves 36 − 7 = 29 sites free. Each holds one whole O₂ molecule."
+      },
+      {
+        "chapter": "remodelling",
+        "prompt": "A model bone contains the same amount of mineral at the beginning and the end. In the meantime, cells have removed 15 units of mineral. What must other cells have achieved in that time? Why do the scales alone tell us so little about the activity of these cells?",
+        "solution": "Other cells have arranged for 15 units to be deposited again. Removal and deposition balance each other. The scales could give the same reading if no remodelling took place. Only separate observations show how much moved in each direction.",
+        "rubric": [
+          "I work out the amount deposited again.",
+          "I explain how different processes can lead to the same final reading."
+        ]
+      },
+      {
+        "chapter": "magnesium",
+        "prompt": "An enzyme in a model uses only pairs made of one magnesium ion and one ATP molecule. There are eleven magnesium ions and seven ATP molecules. What remains unpaired when as many pairs as possible have formed?",
+        "options": [
+          "Four ATP molecules",
+          "Seven magnesium ions",
+          "Four magnesium ions",
+          "Nothing, since each ATP molecule finds a partner"
+        ],
+        "correct": 2,
+        "solution": "Seven ATP molecules make seven pairs. This binds seven of the eleven magnesium ions. Four magnesium ions remain unpaired. Adding only more magnesium ions would produce no further pairs."
+      },
+      {
+        "chapter": "iodine",
+        "prompt": "The thyroid gland makes the hormones T₃ and T₄. A box contains models of two T₃ molecules and five T₄ molecules. How many iodine atoms do you need to build them all? Why does this number tell you so little about the iodine someone needs from food each day?",
+        "solution": "The small numbers give the number of iodine atoms in each molecule. The two T₃ molecules contain 2 × 3 = 6 and the five T₄ molecules contain 5 × 4 = 20 iodine atoms. That gives 26 in total. The box shows a stock of atoms. It tells us nothing about how many are lost and need replacing each day.",
+        "rubric": [
+          "I count the iodine atoms in both hormones and add them together.",
+          "I distinguish the amount present from the amount that needs replacing daily."
+        ]
+      },
+      {
+        "chapter": "availability",
+        "prompt": "Two dishes each contain 120 mg of calcium. In an experiment, one quarter of the calcium from dish A crosses the intestinal wall into the blood, compared with one sixth from dish B. Which provides more calcium to the blood and by how much? Why would the calcium content on the label alone be insufficient to answer this?",
+        "solution": "Dish A supplies 120 ÷ 4 = 30 mg to the blood, while B supplies 120 ÷ 6 = 20 mg. That is 10 mg more from A. The label gives the calcium present in the food. Other substances in a dish can bind calcium and make it harder to absorb.",
+        "rubric": [
+          "I calculate both amounts absorbed and their difference.",
+          "I explain how equal calcium contents can lead to different amounts reaching the blood."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Connect amounts of substance and electrical charges to biological processes. Show your working in open questions and justify your predictions. The experiments and food labels are fictional.",
+    "tasks": [
+      {
+        "chapter": "fraction",
+        "prompt": "A sample contains 375 mg of pure anhydrous calcium carbonate (CaCO₃). How many milligrams of this are calcium? Use rounded molar masses of 40, 12 and 16 g/mol for Ca, C and O respectively.",
+        "answer": 150,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "In this calculation, one mole of CaCO₃ weighs 40 + 12 + 3 × 16 = 100 g, of which 40 g is calcium. The same mass fraction of 40 ÷ 100 = 0.40 applies to the sample. It contains 375 × 0.40 = 150 mg of calcium."
+      },
+      {
+        "chapter": "transferrin",
+        "prompt": "All the iron ions in two samples of equal volume are bound to transferrin. The table counts all transferrin carriers, including empty ones. Calculate saturation in each. A student claims that higher saturation proves there is more bound iron. Evaluate this claim and show two ways of distributing the iron among the carriers in B.",
+        "table": [
+          [
+            "Sample",
+            "Carriers",
+            "Bound Fe³⁺"
+          ],
+          [
+            "A",
+            "15",
+            "9"
+          ],
+          [
+            "B",
+            "10",
+            "9"
+          ]
+        ],
+        "solution": "Each transferrin molecule has two binding sites. In A, 9 of 30 sites are occupied, giving 30 %. In B, 9 of 20 are occupied, giving 45 %. B has the same amount of bound iron spread over fewer available sites. Nine carriers could hold one ion each and one could be empty. Four carriers holding two ions each, one holding one and five empty carriers also give nine bound ions.",
+        "rubric": [
+          "I calculate both saturations from the number of binding sites.",
+          "I explain why saturation differs despite equal amounts of bound iron.",
+          "I give two ways of sharing the nine ions between the ten carriers in B."
+        ]
+      },
+      {
+        "chapter": "phosphate",
+        "prompt": "An analysis reports a total mass of 190 mg of phosphate groups in a sample, expressed as PO₄. What mass of phosphorus does this represent? Use 31 mg/mmol for phosphorus and 16 mg/mmol for oxygen.",
+        "answer": 62,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "A millimole of PO₄ groups weighs 31 + 4 × 16 = 95 mg. So 190 mg represents 2 mmol of groups. Each group contains one phosphorus atom. The 2 mmol of phosphorus weigh 2 × 31 = 62 mg."
+      },
+      {
+        "chapter": "apatite",
+        "prompt": "A model of hydroxyapatite starts with 54 Ca²⁺, 42 PO₄³⁻ and 8 OH⁻ ions. You build as many complete Ca₁₀(PO₄)₆(OH)₂ formula units as possible. How many phosphate ions remain unused?",
+        "answer": 18,
+        "tolerance": 0,
+        "unit": "phosphate ions",
+        "solution": "There is enough calcium for five whole units, phosphate for seven and hydroxide for only four. Four units incorporate 4 × 6 = 24 phosphate ions, leaving 42 − 24 = 18. The charges within each unit balance because 10 × 2 = 6 × 3 + 2 × 1."
+      },
+      {
+        "chapter": "muscle",
+        "prompt": "Two skeletal muscle fibre models receive the same brief electrical stimulus. In A, the calcium store cannot release Ca²⁺. In B, release works normally but the pumps that return Ca²⁺ to the store are much slower. ATP is available. Compare the rise and fall of force with those in an unaltered fibre. Explain the roles of troponin and tropomyosin.",
+        "solution": "In A, free Ca²⁺ in the cytosol fails to rise as usual. Too little Ca²⁺ binds to troponin to move tropomyosin far enough. Most sites on actin where myosin could bind remain covered. Force barely rises. In B, force can initially rise as usual. The pumps return Ca²⁺ to the store more slowly, so Ca²⁺ stays bound to troponin for longer. The fibre takes longer to relax.",
+        "rubric": [
+          "I predict how the lack of calcium release in A affects the rise in force.",
+          "I link troponin and tropomyosin to the binding sites on actin.",
+          "I explain why B can develop force initially but relaxes more slowly."
+        ]
+      },
+      {
+        "chapter": "zinc",
+        "prompt": "In a modified model of carbonic anhydrase II, the zinc ion can no longer bind a water molecule. CO₂ levels remain high. What would you expect to happen to bicarbonate formation?",
+        "options": [
+          "The reaction lacks zinc-bound OH⁻, so the enzyme is less effective at speeding up CO₂ conversion.",
+          "The reaction speeds up because CO₂ now takes the place of water at the zinc ion and forms HCO₃⁻ on its own.",
+          "Nothing changes because water serves only as a solvent.",
+          "The reaction continues until all zinc ions are used up. Each HCO₃⁻ takes one zinc ion with it."
+        ],
+        "correct": 0,
+        "solution": "In the unaltered enzyme, Zn²⁺ helps the bound water molecule release an H⁺. The remaining OH⁻ reacts with CO₂ to give HCO₃⁻. More CO₂ alone cannot replace this step. Zinc stays with the enzyme."
+      },
+      {
+        "chapter": "selenium",
+        "prompt": "In a model, a selenium-containing deiodinase converts eight T₄ molecules into eight active T₃ molecules. Which statement accounts for the atoms?",
+        "options": [
+          "All 32 iodine atoms remain in T₃ because the enzyme only changes the shape.",
+          "Eight selenium atoms replace eight iodine atoms in the products.",
+          "Twenty-four iodine atoms remain in T₃ and eight are released as iodide. The enzyme can react again.",
+          "Eight iodine atoms stay permanently attached to the enzyme. Each further T₄ molecule needs a new enzyme."
+        ],
+        "correct": 2,
+        "solution": "Of the 8 × 4 = 32 bound iodine atoms, 8 × 3 = 24 remain in T₃. Eight iodide ions are released. Selenium is part of the enzyme and enables the reaction without becoming a building block of T₃."
+      },
+      {
+        "chapter": "manganese",
+        "prompt": "In a mitochondrion, manganese superoxide dismutase processes 18 superoxide ions (O₂•⁻). There is enough H⁺. Which pair of products and conclusion go together?",
+        "options": [
+          "18 O₂ form. This removes all reactive oxygen species.",
+          "Nine O₂ and nine H₂O₂ form. Another enzyme can break down the hydrogen peroxide.",
+          "Nine O₂ and nine H₂O form. More H₂O₂ forms only outside the cell.",
+          "18 H₂O₂ form. Each superoxide ion uses up one manganese atom."
+        ],
+        "correct": 1,
+        "solution": "Two O₂•⁻ and two H⁺ give one H₂O₂ and one O₂. This reaction occurs nine times here. Hydrogen peroxide can still react with components of the cell. Removing it takes another step."
+      },
+      {
+        "chapter": "electrolytes",
+        "prompt": "In a membrane model, the sodium–potassium pump completes six cycles. At the same time five Na⁺ ions move back into the cell through a channel. There are no other currents. How many ATP molecules are used? Find the net change inside the cell for each ion and give the size and direction of the net transfer of positive charge in elementary charges.",
+        "solution": "The pump uses six ATP molecules. It moves 6 × 3 = 18 Na⁺ out and 6 × 2 = 12 K⁺ in. With five Na⁺ returning, the number of Na⁺ inside falls by 13 and the number of K⁺ rises by 12. Both ions carry one positive charge each. The net transfer is one positive elementary charge out of the cell.",
+        "rubric": [
+          "I determine ATP use and both movements through the pump.",
+          "I include the channel and find both changes inside the cell.",
+          "I give the size and direction of the net charge transfer."
+        ]
+      },
+      {
+        "chapter": "label",
+        "prompt": "A 300 g serving contains 240 mg of naturally occurring sodium and a further 360 mg of sodium from added ingredients. What mass of salt in grams per 100 g would appear on the EU nutrition label? Can you reconstruct the mass of table salt added?",
+        "solution": "The serving contains 600 mg of sodium, giving 200 mg or 0.20 g per 100 g. The EU salt declaration is total sodium multiplied by 2.5. That gives 0.50 g of salt per 100 g. This includes naturally occurring sodium and sodium from compounds other than sodium chloride. The contribution of table salt from individual ingredients remains unknown.",
+        "rubric": [
+          "I use total sodium and obtain the salt declaration per 100 g.",
+          "I explain why this does not uniquely determine the amount of table salt added."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Use a calculator. In open responses, justify your assumptions and distinguish what you can infer from what the data leave open. All measurements and studies in this test are fictional.",
+    "tasks": [
+      {
+        "chapter": "binding",
+        "prompt": "A solution contains 10 µmol/L of identical, independent binding sites. Each can bind one metal ion at most. At a total metal concentration of 12 µmol/L, 60 % of sites are occupied at equilibrium. There are no other binding partners. What is the dissociation constant Kd in µmol/L?",
+        "answer": 4,
+        "tolerance": 0,
+        "unit": "µmol/L",
+        "solution": "The concentration of bound metal ions is 0.60 × 10 = 6 µmol/L. This leaves a free concentration c = 12 − 6 = 6 µmol/L. Rearranging the occupied fraction f = c ÷ (Kd + c) gives Kd = c × (1 − f) ÷ f. This gives 6 × 0.40 ÷ 0.60 = 4 µmol/L. Using the total concentration for c would double the result."
+      },
+      {
+        "chapter": "affinity",
+        "prompt": "Two haemoglobin variants follow the model Hill equation Y = p² ÷ (P₅₀² + p²). Y is the fraction of sites occupied by O₂ and p is the partial pressure of oxygen in mmHg. Both samples can bind 170 µmol of O₂ each and reach equilibrium at each pressure. Calculate saturation at 80 and 20 mmHg and the amount of O₂ released as pressure falls. Evaluate the claim that the higher-affinity variant always delivers more oxygen to tissue. Name one further quantity you would need to determine delivery per minute in the body.",
+        "table": [
+          [
+            "Variant",
+            "P₅₀ in mmHg"
+          ],
+          [
+            "A",
+            "40"
+          ],
+          [
+            "B",
+            "20"
+          ]
+        ],
+        "solution": "For A the fractions are 6,400 ÷ 8,000 = 0.80 and 400 ÷ 2,000 = 0.20. A releases 170 × (0.80 − 0.20) = 102 µmol of O₂. For B the fractions are 6,400 ÷ 6,800 = 16/17 and 400 ÷ 800 = 0.50. B releases 170 × (16/17 − 0.50) = 75 µmol. B reaches half saturation at a lower pressure, indicating higher affinity. B loads more but also holds on to more at 20 mmHg. The difference determines release. To calculate delivery per minute one could use blood flow and O₂ content per unit volume of blood entering and leaving the tissue.",
+        "rubric": [
+          "I calculate both saturations for each variant.",
+          "I convert both differences in saturation into amounts released.",
+          "I compare the affinities and test the claim against oxygen release.",
+          "I name an appropriate additional measurement for delivery per unit time."
+        ]
+      },
+      {
+        "chapter": "recycling",
+        "prompt": "In a model, macrophages return 22 mg of iron from old red blood cells to plasma each day. The intestine transfers 1.8 mg of dietary iron into the blood daily. The body loses 1.2 mg to the outside each day. All other transfers stay within the body. By how many milligrams does total body iron increase in five days?",
+        "answer": 3,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "The 22 mg per day is already inside the body and changes location. Each day 1.8 mg enters and 1.2 mg leaves the body. The increase is 5 × (1.8 − 1.2) = 3 mg. This calculation tells us little about the fraction that remains in plasma."
+      },
+      {
+        "chapter": "ferritin",
+        "prompt": "Following an inflammatory stimulus, a model shows these changes from baseline with unchanged iron intake and transferrin concentration. Explain the pattern using the liver, ferroportin and macrophages. How might the supply to red blood cell precursors change? Assess the claim that a rise in ferritin proves an increase in iron stores. Propose a measurement in the model that would directly test for reduced iron release.",
+        "table": [
+          [
+            "Measurement",
+            "Change"
+          ],
+          [
+            "C-reactive protein (CRP)",
+            "Rises"
+          ],
+          [
+            "Hepcidin",
+            "Rises"
+          ],
+          [
+            "Serum ferritin",
+            "Rises"
+          ],
+          [
+            "Transferrin saturation",
+            "Falls"
+          ]
+        ],
+        "solution": "The rise in CRP is consistent with inflammation. The liver can respond by producing more hepcidin. Hepcidin blocks export through ferroportin and promotes its breakdown. Macrophages retain more iron from old red blood cells. Intestinal cells can also release less. As transferrin carries less iron, precursor cells may lack iron for making haem. Ferritin can rise in response to inflammation itself. The change in total stores remains uncertain. One could compare macrophages initially loaded with equal amounts of labelled iron, with and without raised hepcidin, and measure labelled iron released per cell per hour.",
+        "rubric": [
+          "I link the inflammatory stimulus to the effect on ferroportin through hepcidin.",
+          "I trace the consequences from macrophages to haem production.",
+          "I explain the limits of interpreting the rise in ferritin.",
+          "I propose a controlled comparison with a direct measurement of iron export."
+        ]
+      },
+      {
+        "chapter": "regulation",
+        "prompt": "Intestinal calcium absorption falls in a model. Free Ca²⁺ in the blood briefly falls and then returns to baseline while parathyroid hormone is raised. The kidneys filter 500 units of calcium in each period, reabsorbing 97 % initially and 99 % later. How does excretion change? Explain the feedback loop and assess whether the restored blood concentration establishes that calcium reserves in bone have stayed constant.",
+        "solution": "Initially 500 × 0.03 = 15 units are lost, falling to 500 × 0.01 = 5. The kidneys conserve ten units. Falling free Ca²⁺ stimulates the parathyroid glands to release parathyroid hormone. This promotes calcium reabsorption in the kidneys. As free Ca²⁺ rises again, the initial stimulus weakens. Bone can release calcium too. Whether bone loses calcium overall depends on the balance between resorption and deposition. The blood concentration alone cannot settle this.",
+        "rubric": [
+          "I determine both amounts excreted and their difference.",
+          "I explain the stimulus, hormonal response and weakening of the stimulus.",
+          "I explain how bone reserves could decline despite a stable blood concentration."
+        ]
+      },
+      {
+        "chapter": "balance",
+        "prompt": "The table gives daily averages from a calcium balance study. Calcium from the body’s own secretions accounts for 80 mg per day of the faecal calcium. Calculate apparent and true absorption as percentages of dietary intake and find the whole-body balance. A second team adds the 80 mg to the measured faecal loss. Evaluate this step. Can you be sure of the sign of the balance if other losses alone could differ from the table by up to 25 mg per day?",
+        "table": [
+          [
+            "Item",
+            "Calcium in mg per day"
+          ],
+          [
+            "Diet",
+            "800"
+          ],
+          [
+            "Total in faeces",
+            "600"
+          ],
+          [
+            "Urine",
+            "130"
+          ],
+          [
+            "Other losses",
+            "60"
+          ]
+        ],
+        "solution": "Apparent absorption is (800 − 600) ÷ 800 = 25 %. Dietary calcium accounts for 600 − 80 = 520 mg of faecal calcium. True absorption is therefore 800 − 520 = 280 mg or 35 %. Whole-body balance is 800 − 600 − 130 − 60 = +10 mg per day. This already includes the loss from secretions. Equivalently, 280 − 80 − 130 − 60 = +10 mg. Adding the 80 mg again to total faecal loss counts it twice. With other losses between 35 and 85 mg, the balance ranges from −15 to +35 mg per day. Either sign is possible.",
+        "rubric": [
+          "I use total faecal calcium to calculate apparent absorption.",
+          "I separate the two sources of faecal calcium and calculate true absorption.",
+          "I determine whole-body balance and explain the double count.",
+          "I give the possible range and evaluate the sign."
+        ]
+      },
+      {
+        "chapter": "isotope",
+        "prompt": "An experiment uses two distinguishable stable calcium isotopes as tracers. The table shows tracer amounts recovered above natural background in a pooled urine collection. Estimate the fraction of the oral dose absorbed. Why would the ratio of recovered masses alone give a wrong answer? State the key assumption about the tracers once they enter the blood. How would the estimate change if the oral tracer reached the blood so late that a smaller fraction of the absorbed amount appeared in urine before collection ended?",
+        "table": [
+          [
+            "Route",
+            "Given",
+            "In urine"
+          ],
+          [
+            "Oral",
+            "8 mg",
+            "0.24 mg"
+          ],
+          [
+            "Intravenous",
+            "1.5 mg",
+            "0.12 mg"
+          ]
+        ],
+        "solution": "The recovered fractions are 0.24 ÷ 8 = 3 % of the oral dose and 0.12 ÷ 1.5 = 8 % of the intravenous dose. Assuming equal mixing and equal fractional excretion of the tracers that reached the blood, absorption is 0.03 ÷ 0.08 = 0.375 or 37.5 %. The mass ratio 0.24 ÷ 0.12 = 2 ignores the different initial doses. Delayed entry with lower recovery in the collection period reduces the numerator. The calculation then underestimates absorption.",
+        "rubric": [
+          "I relate each recovered amount to its dose and explain the error in using the mass ratio alone.",
+          "I calculate the fraction absorbed using the intravenous tracer for comparison.",
+          "I state the condition for comparability after entry into the blood.",
+          "I infer the direction of bias with delayed excretion."
+        ]
+      },
+      {
+        "chapter": "reference",
+        "prompt": "A model of zinc requirements compares two otherwise similar groups of adults. The diet with more phytate gives a higher population reference intake (PRI). Which explanation best fits the result?",
+        "options": [
+          "At a higher phytate intake, cells must incorporate more zinc into each enzyme molecule.",
+          "The higher PRI gives the highest tolerable long-term intake of zinc.",
+          "Everyone in the group needs exactly the amount given by the PRI.",
+          "A lower fraction absorbed can require a higher intake to make the same amount available in the body."
+        ],
+        "correct": 3,
+        "solution": "Phytate can bind zinc in the intestine. Lower absorption from the same intake can increase the reference value for dietary zinc even when the need for absorbed zinc stays the same. The PRI is intended to cover the needs of nearly all healthy people in the reference group. It provides neither an individual requirement nor an upper limit."
+      },
+      {
+        "chapter": "population",
+        "prompt": "A class investigates what urinary iodine concentrations can tell us. The table shows fictional spot samples from seven children. Find the median and check what happens if the highest value is corrected to 420 µg/L. Another sample contains 24 µg of iodine in 0.20 L. What would the concentration be with the same amount in 0.40 L? Explain why these data cannot reliably establish the iodine status of one child or of the city as a whole.",
+        "table": [
+          [
+            "Samples",
+            "Iodine in µg/L"
+          ],
+          [
+            "A to D",
+            "125, 70, 155, 95"
+          ],
+          [
+            "E to G",
+            "210, 85, 140"
+          ]
+        ],
+        "solution": "In order, the concentrations are 70, 85, 95, 125, 140, 155 and 210 µg/L. The fourth value is 125 µg/L. Changing the highest value leaves its rank and the median unchanged. The other sample contains 24 ÷ 0.20 = 120 µg/L initially and 24 ÷ 0.40 = 60 µg/L after dilution. Concentrations also depend on fluid volume and the timing of sampling. A spot sample tells us little about a child’s usual intake. Seven children in one class also form a small and selective sample. A city-wide conclusion requires a sufficiently large, representative sample of the target population.",
+        "rubric": [
+          "I determine the median and explain the effect of the correction using the ranks.",
+          "I calculate both concentrations for the same amount of iodine.",
+          "I explain one limitation of a spot sample for assessing a child.",
+          "I explain how the selection of children limits generalisation."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "A fictional study randomly assigns whole villages to one of two types of salt. The substitute has less sodium and more potassium. Calculate stroke rates per 1,000 person-years, their difference and their ratio, comparing the substitute with usual salt. An analysis accounting for grouping by village gives a 95 % confidence interval of 0.52 to 1.17 for the rate ratio. Assess the headline “More potassium alone definitely prevents strokes”. Why does assigning whole villages matter for uncertainty?",
+        "table": [
+          [
+            "Group",
+            "Strokes",
+            "Person-years"
+          ],
+          [
+            "Substitute",
+            "72",
+            "4,000"
+          ],
+          [
+            "Usual salt",
+            "69",
+            "3,000"
+          ]
+        ],
+        "solution": "The rates are 72 ÷ 4,000 × 1,000 = 18 and 69 ÷ 3,000 × 1,000 = 23 per 1,000 person-years. The first rate is lower despite more events because follow-up time is longer. The difference is −5 per 1,000 person-years and the ratio is 18 ÷ 23 ≈ 0.78. The interval includes 1 and allows for a lower or a higher rate. Sodium and potassium also changed together. To assess potassium alone, one might hold sodium constant in both groups. People in the same village share living conditions and treatment allocation. Treating them as independently randomised individuals can underestimate uncertainty.",
+        "rubric": [
+          "I calculate both rates using the relevant follow-up times.",
+          "I determine the difference and ratio in the requested direction.",
+          "I assess the headline using the interval and the simultaneous changes in two nutrients.",
+          "I explain how assignment by village affects uncertainty."
+        ]
+      }
+    ]
+  }
+]

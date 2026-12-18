@@ -1,0 +1,219 @@
+{
+  "title": "Mineralstoffe und Spurenelemente – Labor 08 – Ernährung",
+  "label": "Labor 08 / Mineralstoffe und Spurenelemente",
+  "back": "Zur Übersicht",
+  "headline": "Was ist ein",
+  "accent": "Mineralstoff?",
+  "intro": "Ein Glas Mineralwasser kann Calcium liefern, eine Portion Linsen Eisen. Wie wird aus gelöstem Calcium ein fester Teil eines Knochens? Wie hilft ein einzelnes Eisenatom dabei, Sauerstoff zu transportieren?",
+  "descriptionArt": "Ein Glas Mineralwasser und eine Schale Linsen mit den chemischen Zeichen für Calcium und Eisen.",
+  "calcium": "Calcium",
+  "iron": "Eisen",
+  "path": "40 Kapitel · 3 Abschlusstests",
+  "jump": "Zum Elementverzeichnis",
+  "interpret": "Versuch auflösen",
+  "parts": [
+    "Vom Atom zur Bindung",
+    "Eisen und Sauerstoff",
+    "Knochen und Muskeln",
+    "Spurenelemente",
+    "Von der Portion zur Studie"
+  ],
+  "testTitle": "Wie gut verstehst du Mineralstoffe?",
+  "directory": {
+    "major": [
+      [
+        "calcium",
+        "Ca",
+        "Calcium"
+      ],
+      [
+        "phosphate",
+        "P",
+        "Phosphor"
+      ],
+      [
+        "magnesium",
+        "Mg",
+        "Magnesium"
+      ],
+      [
+        "electrolytes",
+        "Na",
+        "Natrium"
+      ],
+      [
+        "electrolytes",
+        "K",
+        "Kalium"
+      ],
+      [
+        "electrolytes",
+        "Cl",
+        "Chlorid"
+      ],
+      [
+        "molybdenum",
+        "S",
+        "Schwefel"
+      ]
+    ],
+    "trace": [
+      [
+        "release",
+        "Fe",
+        "Eisen"
+      ],
+      [
+        "zinc",
+        "Zn",
+        "Zink"
+      ],
+      [
+        "copper",
+        "Cu",
+        "Kupfer"
+      ],
+      [
+        "iodine",
+        "I",
+        "Jod"
+      ],
+      [
+        "selenium",
+        "Se",
+        "Selen"
+      ],
+      [
+        "manganese",
+        "Mn",
+        "Mangan"
+      ],
+      [
+        "molybdenum",
+        "Mo",
+        "Molybdän"
+      ]
+    ],
+    "context": [
+      [
+        "fluoride",
+        "F",
+        "Fluorid"
+      ],
+      [
+        "boundaries",
+        "Cr",
+        "Chrom"
+      ],
+      [
+        "boundaries",
+        "Co",
+        "Cobalt"
+      ]
+    ]
+  },
+  "connections": {
+    "charge": [
+      [
+        "Labor 04 · Atome und Bindungen",
+        "04_kohlenhydrate.html#atoms"
+      ]
+    ],
+    "binding": [
+      [
+        "Labor 06 · Bindungsstellen in Proteinen",
+        "06_proteine.html#binding"
+      ]
+    ],
+    "release": [
+      [
+        "Labor 07 · Vitamin C und Eisen",
+        "07_vitamine.html#ascorbate"
+      ]
+    ],
+    "enterocyte": [
+      [
+        "Labor 01 · Die Darmwand",
+        "01_verdauung.html#layers"
+      ]
+    ],
+    "haem": [
+      [
+        "Labor 06 · Aufbau aus Untereinheiten",
+        "06_proteine.html#assembly"
+      ]
+    ],
+    "affinity": [
+      [
+        "Labor 06 · Sauerstofftransport",
+        "06_proteine.html#transport"
+      ]
+    ],
+    "ferritin": [
+      [
+        "Labor 07 · Messwerte und Versorgung",
+        "07_vitamine.html#biomarkers"
+      ]
+    ],
+    "apatite": [
+      [
+        "Labor 07 · Vitamine im Knochen",
+        "07_vitamine.html#network"
+      ]
+    ],
+    "regulation": [
+      [
+        "Labor 07 · Wie Vitamin D zum Signal wird",
+        "07_vitamine.html#calciferol"
+      ]
+    ],
+    "muscle": [
+      [
+        "Labor 02 · Die Muskelzelle",
+        "02_stoffwechsel.html#muscle"
+      ]
+    ],
+    "magnesium": [
+      [
+        "Labor 02 · Die Rolle von ATP",
+        "02_stoffwechsel.html#atp"
+      ]
+    ],
+    "copper": [
+      [
+        "Labor 02 · Elektronenübertragung",
+        "02_stoffwechsel.html#redox"
+      ]
+    ],
+    "boundaries": [
+      [
+        "Labor 07 · Vitamin B₁₂",
+        "07_vitamine.html#cobalamin"
+      ]
+    ],
+    "electrolytes": [
+      [
+        "Labor 01 · Natrium und Glukosetransport",
+        "01_verdauung.html#sodium"
+      ]
+    ],
+    "isotope": [
+      [
+        "Labor 02 · Markierte Atome",
+        "02_stoffwechsel.html#tracer"
+      ]
+    ],
+    "reference": [
+      [
+        "Labor 07 · Bedarfsverteilung",
+        "07_vitamine.html#reference"
+      ]
+    ],
+    "evidence": [
+      [
+        "Labor 07 · Zeit bis zu einem Ereignis",
+        "07_vitamine.html#evidence"
+      ]
+    ]
+  }
+}
