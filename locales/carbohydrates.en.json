@@ -6,7 +6,7 @@
   "headline": "What do apples and potatoes have",
   "accent": "in common?",
   "afterAccent": "",
-  "intro": "An apple tastes sweet. A boiled potato hardly tastes sweet at all, yet it can contain more carbohydrate. The way sugar units are joined together helps explain why.",
+  "intro": "An apple tastes sweet and a boiled potato barely does. Yet the potato can contain more carbohydrate for the same weight. How is that possible?",
   "descriptionArt": "Sections of an apple and a potato. The insets compare single and paired sugar units with a branched starch chain.",
   "noScript": "All explanations and worked examples are available here. Enable JavaScript to switch views and run the experiments.",
   "art": [
@@ -74,10 +74,61 @@
   ],
   "chapters": [
     {
+      "short": "Sugars and starch",
+      "title": "What are carbohydrates?",
+      "lead": "Carbohydrates are a family of substances that includes sugars and starch. The simplest carbohydrate consists of a single sugar unit. Glucose, also called dextrose, is one example.",
+      "body": "Starch is also a carbohydrate. Plants use it as a reserve. A plant links many glucose units into long chains and stores them in places such as a potato tuber. When the potato sprouts, it draws on that reserve.",
+      "examples": {
+        "glucose": [
+          "Glucose is a simple sugar",
+          "Atoms are tiny particles. Atoms joined by chemical bonds can form a molecule. One glucose molecule contains 6 carbon atoms (C), 12 hydrogen atoms (H) and 6 oxygen atoms (O). Its formula is C₆H₁₂O₆. The yellow hexagon represents the entire sugar unit."
+        ],
+        "sucrose": [
+          "Table sugar is a disaccharide",
+          "Fructose, or fruit sugar, is another simple sugar. The turquoise circle represents fructose. One glucose unit and one fructose unit linked as shown form a single molecule of sucrose, the sugar you know as table sugar. A sugar made of two units is called a disaccharide."
+        ],
+        "starch": [
+          "Starch is a polysaccharide",
+          "In a potato, hundreds or thousands of glucose units form long chains. Some chains have branches. A carbohydrate made of many such units is called a polysaccharide. The drawing shows just a short section. Each line between two hexagons represents a chemical bond."
+        ]
+      },
+      "labels": {
+        "segment": "Part of a starch molecule",
+        "steps": [
+          "Part of a starch chain",
+          "Three shorter fragments",
+          "Eight separate glucose molecules"
+        ]
+      },
+      "comparison": "How does starch break down into glucose?",
+      "task": "Follow eight units from a boiled potato. Watch the lines between the hexagons as you switch views. When have all eight units separated?",
+      "views": [
+        [
+          "Potato",
+          "Why does a potato taste only faintly sweet?",
+          "Taste cells on your tongue respond to individual glucose molecules by sending a signal that you perceive as sweet. In starch, the units are linked together. The long chain barely triggers that signal."
+        ],
+        [
+          "Mouth",
+          "Saliva starts breaking up the chain",
+          "Saliva contains an enzyme called amylase. An enzyme speeds up a chemical reaction. Here it helps split bonds in the chain using water. In this example, two groups of three and one pair remain. Breakdown continues in the small intestine."
+        ],
+        [
+          "Intestine",
+          "Glucose can enter the bloodstream",
+          "Enzymes on the surface of the small intestine split the remaining bonds. The section shown yields eight separate glucose molecules. They pass through the intestinal wall into the blood. Muscle cells can take up glucose and use it to release energy for movement."
+        ]
+      ],
+      "insight": [
+        "Why does the apple taste sweeter?",
+        "Many sugars in a ripe apple are already dissolved in its juice. Much of the carbohydrate in a potato is starch. Sweetness alone therefore tells you little about the total amount of carbohydrate."
+      ]
+    },
+    {
       "short": "Plant cells",
-      "title": "Where are carbohydrates found in a plant?",
+      "title": "Where do plant cells store sugars and starch?",
       "lead": "The flesh of an apple and the inside of a potato consist of many tiny cells. A cell is the smallest living unit of a plant. Imagine slicing through one of these cells and looking inside.",
-      "body": "A cell contains several compartments. The location of a carbohydrate gives a clue to its role. Sugars can dissolve in cell sap, starch serves as a reserve and cellulose strengthens the cell wall.",
+      "body": "In the apple, much of the sugar is dissolved in cell sap. In the potato, starch is packed into tiny granules. Both cells also have a rigid wall. It contains another carbohydrate, cellulose.",
       "anatomy": "A plant cell from the outside in",
       "parts": {
         "wall": [
@@ -129,15 +180,15 @@
         "residue": "Glucose unit"
       },
       "insight": [
-        "Why does the apple taste sweeter?",
-        "Dissolved sugars in the apple reach your taste buds directly. Much of the glucose in a potato is bound in starch. A potato can therefore contain more carbohydrate and still taste less sweet. On food labels, sugars include single units and linked pairs, called monosaccharides and disaccharides. Starch is a polysaccharide."
+        "How can the same unit serve as fuel and building material?",
+        "The potato can break down starch when it sprouts. Cellulose in the wall supports the plant. Both consist of glucose units. The way the units are linked helps determine what the chain can do. To see how these links work, we first need to look inside individual sugars."
       ]
     },
     {
       "short": "Simple sugars",
       "title": "How can three sugars share a formula?",
       "lead": "A monosaccharide is a single sugar unit. Glucose, fructose and galactose all have the molecular formula C₆H₁₂O₆. It gives the number of atoms of each element. To see how those atoms are arranged, we need their structures.",
-      "body": "The drawings show open chains as Fischer projections. The vertical line connects six carbon atoms. Each cross has a carbon atom at its centre. H stands for hydrogen and O for oxygen. Each OH group contains one atom of each.The subscripts in the formula count atoms. The numbers to the left of the chain identify the individual carbon atoms.",
+      "body": "The drawings show open chains as Fischer projections. The vertical line connects six carbon atoms. Each cross has a carbon atom at its centre. H stands for hydrogen and O for oxygen. Each OH group contains one atom of each. The subscripts in the formula count atoms. The numbers to the left of the chain identify the individual carbon atoms.",
       "task": "Find the double bond to oxygen (C=O). Then compare the OH group at carbon four in glucose and galactose.",
       "views": [
         [

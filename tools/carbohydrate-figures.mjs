@@ -51,6 +51,45 @@ export function cover(names) {
     ${label(180,349,names[2],'gold-text') }${label(420,349,names[3],'gold-text')}`,600);
 }
 
+// Keep atom counts distinct from the unit symbols used throughout the lab.
+function glucoseAtoms(name) {
+  const atoms = (y, count, element, colour) =>
+    label(35,y+7,`${count} ${element}`) +
+    repeat(count, i => `<circle cx="${79+15*i}" cy="${y}" r="5.6" fill="${colour}"/>`);
+  return svg(144, atoms(22,6,'C','#8dbbda') + atoms(55,12,'H','#e6f4f6') +
+    atoms(88,6,'O','#ff9f91') + label(157,133,'C₆H₁₂O₆','gold-text') +
+    edge('M264 14h10v33l9 8-9 8v33h-10') +
+    unit('Glc',350,55,1.9) + label(350,133,name));
+}
+
+export function buildingBlocks({sugars}, {labels}) {
+  const main = Array.from({length:8}, (_,i) => [42+i*48,79]);
+  return {
+    glucose: glucoseAtoms(sugars.Glc),
+    sucrose: svg(126, edge('M129 42H291','#ffda91',5) +
+      unit('Glc',129,42,1.9) + unit('Fru',291,42,1.9) +
+      label(129,113,sugars.Glc) + label(291,113,sugars.Fru)),
+    starch: svg(146, edge('M186 79V24','#ffda91',5) +
+      strand([[186,24],[234,24],[282,24]]) + strand(main) +
+      label(210,137,labels.segment))
+  };
+}
+
+// Follow the same eight units. The middle view is one possible set of fragments.
+function digestionStep(row, view) {
+  const pieces = [[8], [3,2,3], [1,1,1,1,1,1,1,1]][view];
+  const gap = view===1 ? 70 : 51;
+  const pitch = 40;
+  const width = (8-pieces.length)*pitch + (pieces.length-1)*gap;
+  let left = (420-width)/2;
+  const chains = pieces.map(count => {
+    const points = Array.from({length:count}, (_,i) => [left+i*pitch,72]);
+    left += (count-1)*pitch + gap;
+    return count===1 ? unit('Glc',...points[0],.83) : strand(points);
+  });
+  return svg(160, chains.join('') + label(210,136,row.labels.steps[view],'gold-text'));
+}
+
 // Use the same section and the same landmarks in all four cell drawings.
 // Wall and membrane have separate contours so their labels point to different layers.
 function cellSection(potato = false) {
@@ -127,8 +166,7 @@ function wallDetail(names) {
     ${label(97,404,names.cellulose)}${unit('Glc',203,397,.52)}${label(311,404,names.residue,'gold-text')}`;
 }
 
-function plant(copy, i) {
-  const {parts, labels} = copy.chapters[0];
+function plant(copy, {parts, labels}, i) {
   const detail = i===0 ? appleContents(copy,labels) : i===1 ? potatoContents(labels) : wallDetail(labels);
   return svg(416, `${cellSection(i===1)}
     ${pointer(90,130,'V35','#e1caff')}
@@ -220,8 +258,7 @@ function cooking(i) {
     ${drops}${i?interior:''}${strands}`);
 }
 
-function absorption(c,i) {
-  const {route,views} = c.chapters[7];
+function absorption(c, {route,views}, i) {
   const arrow = (x,y,dy) => edge(`M${x} ${y}v${dy}m-6 -6 6 6 6 -6`,'#77e4d7',2.5);
   const start = label(210,31,views[i][0],'gold-text');
   if (i===3) return svg(360, start+strand([[100,72],[144,72],[188,72],[232,72],[276,72],[320,72]],true)+
@@ -240,15 +277,16 @@ function absorption(c,i) {
     ${label(210,382,route[3]+' → '+route[4],'mint-text')}`);
 }
 
-export function picture(copy, chapter, view, substrate) {
+export function picture(copy, chapter, row, view, substrate) {
   switch (chapter) {
-    case 0: return plant(copy,view);
-    case 1: return fischer(view);
-    case 2: return ring(view);
-    case 3: return pair(copy,substrate);
-    case 4: return polymer(view);
-    case 6: return cooking(view);
-    case 7: return absorption(copy,view);
+    case 'basics': return digestionStep(row,view);
+    case 'stores': return plant(copy,row,view);
+    case 'sugars': return fischer(view);
+    case 'rings': return ring(view);
+    case 'pairs': return pair(copy,substrate);
+    case 'polymers': return polymer(view);
+    case 'cooking': return cooking(view);
+    case 'absorption': return absorption(copy,row,view);
     default: throw new Error('Unknown carbohydrate plate');
   }
 }

@@ -54,12 +54,38 @@ test('the example portions use the same scale and list fibre separately', () => 
   }
 });
 
-test('plant anatomy comes first and each comparison labels only what it shows', () => {
-  const read = path => readFileSync(join(__dirname, '..', path), 'utf8');
+const read = path => readFileSync(join(__dirname, '..', path), 'utf8');
+const editions = [['de', '04_kohlenhydrate.html'], ['en', '04_carbohydrates.html']];
+
+test('the first chapter introduces the symbols and tracks eight units through digestion', () => {
+  const unitsIn = svg => [...svg.matchAll(/href="#unit-(\w+)"/g)].map(match => match[1]);
+  for (const [lang, file] of editions) {
+    const { chapters } = JSON.parse(read(`locales/carbohydrates.${lang}.json`));
+    const sections = read(file).split('<section class="chapter" id="');
+    assert.ok(sections[1].startsWith('basics"') && sections[2].startsWith('stores"'));
+    const [intro, stages] = sections[1].split('<div class="carb-stage">');
+    const examples = [...intro.matchAll(/<svg\b[\s\S]*?<\/svg>/g)].map(match => match[0]);
+    assert.equal(examples.length, 3);
+    assert.deepEqual(examples[0].split('</text>').slice(1,4).map(row => (row.match(/<circle /g) || []).length), [6,12,6]);
+    assert.deepEqual(unitsIn(examples[0]), ['Glc']);
+    assert.deepEqual(unitsIn(examples[1]), ['Glc','Fru']);
+    assert.ok(unitsIn(examples[2]).length > 2 && unitsIn(examples[2]).every(unit => unit === 'Glc'));
+
+    const pictures = [...stages.matchAll(/<div data-picture="\d">([\s\S]*?)<\/div>/g)];
+    assert.equal(pictures.length, 3);
+    for (const [i, [, drawing]] of pictures.entries()) {
+      assert.deepEqual(unitsIn(drawing), Array(8).fill('Glc'));
+      assert.ok(drawing.includes(chapters[0].labels.steps[i]));
+      assert.equal((drawing.match(/<path /g) || []).length, [1,3,0][i]);
+    }
+  }
+});
+
+test('plant anatomy precedes the comparison and each view labels only what it shows', () => {
   const labelsIn = svg => [...svg.matchAll(/<text\b[^>]*>([^<]+)<\/text>/g)].map(match => match[1]).sort();
-  for (const [lang, file] of [['de', '04_kohlenhydrate.html'], ['en', '04_carbohydrates.html']]) {
+  for (const [lang, file] of editions) {
     const { chapters, sugars } = JSON.parse(read(`locales/carbohydrates.${lang}.json`));
-    const { parts, labels } = chapters[0];
+    const { parts, labels } = chapters.find(row => row.parts);
     const chapter = read(file).split('<section class="chapter" id="stores"')[1].split('</section>')[0];
     const [intro, comparison] = chapter.split('<div class="carb-stage">');
     assert.match(intro, /class="plant-overview"/);

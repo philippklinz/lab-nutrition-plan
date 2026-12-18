@@ -6,7 +6,7 @@
   "headline": "Was haben Apfel und",
   "accent": "Kartoffel",
   "afterAccent": " gemeinsam?",
-  "intro": "Ein Apfel schmeckt süß. Eine gekochte Kartoffel schmeckt kaum süß und kann trotzdem mehr Kohlenhydrate enthalten. Der Schlüssel liegt darin, wie die Zuckerbausteine miteinander verbunden sind.",
+  "intro": "Der Apfel schmeckt süß, die gekochte Kartoffel kaum. Trotzdem kann die Kartoffel bei gleichem Gewicht mehr Kohlenhydrate enthalten. Wie passt das zusammen?",
   "descriptionArt": "Apfel und Kartoffel im Schnitt. Die Ausschnitte vergleichen einzelne und paarweise verbundene Zuckerbausteine mit einer verzweigten Stärkekette.",
   "noScript": "Alle Erklärungen und Beispielrechnungen sind lesbar. Mit JavaScript kannst du die Ansichten wechseln und die Versuche selbst durchführen.",
   "art": [
@@ -74,10 +74,61 @@
   ],
   "chapters": [
     {
+      "short": "Zucker und Stärke",
+      "title": "Was sind Kohlenhydrate?",
+      "lead": "Kohlenhydrate sind eine Familie von Stoffen, zu der Zucker und Stärke gehören. Der einfachste Fall ist ein einzelner Zuckerbaustein. Ein Beispiel dafür ist Glukose, auch Traubenzucker genannt.",
+      "body": "Auch Stärke ist ein Kohlenhydrat. Sie dient Pflanzen als Vorrat. Dafür verbindet die Pflanze viele Glukosebausteine zu langen Ketten und lagert sie zum Beispiel in einer Kartoffelknolle ein. Wenn die Knolle austreibt, nutzt sie diesen Vorrat.",
+      "examples": {
+        "glucose": [
+          "Glukose ist ein Einfachzucker",
+          "Atome sind winzige Teilchen. Sind mehrere Atome chemisch miteinander verbunden, können sie ein Molekül bilden. Ein Glukosemolekül besteht aus 6 Kohlenstoffatomen (C), 12 Wasserstoffatomen (H) und 6 Sauerstoffatomen (O). Das kürzt man mit C₆H₁₂O₆ ab. Das gelbe Sechseck steht für den ganzen Baustein."
+        ],
+        "sucrose": [
+          "Haushaltszucker ist ein Zweifachzucker",
+          "Der türkise Kreis steht für Fruktose, auch Fruchtzucker genannt. Sie ist ebenfalls ein Einfachzucker. Im Haushaltszucker sind je ein Glukose- und ein Fruktosebaustein zu einem einzigen Molekül verbunden. Dieses Zuckerpaar heißt Saccharose."
+        ],
+        "starch": [
+          "Stärke ist ein Vielfachzucker",
+          "Ein Stärkemolekül kann Hunderte oder Tausende von Glukosebausteinen enthalten. Manche Ketten haben Seitenäste. Hier siehst du einen kleinen Ausschnitt einer solchen Kette. Jede Linie zwischen zwei Sechsecken steht für eine chemische Bindung."
+        ]
+      },
+      "labels": {
+        "segment": "Ausschnitt aus Stärke",
+        "steps": [
+          "Ein Stück einer Stärkekette",
+          "Drei kürzere Stücke",
+          "Acht einzelne Glukosemoleküle"
+        ]
+      },
+      "comparison": "Wie wird aus der Stärke wieder Glukose?",
+      "task": "Verfolge acht Bausteine aus einer gekochten Kartoffel. Achte beim Wechsel auf die Linien zwischen den Sechsecken. Wann sind alle acht Bausteine voneinander getrennt?",
+      "views": [
+        [
+          "Kartoffel",
+          "Warum schmeckt die Kartoffel kaum süß?",
+          "Auf deiner Zunge sitzen Sinneszellen, die auf einzelne Glukosemoleküle mit einem Signal für „süß“ reagieren. In einer Stärkekette sind die Bausteine miteinander verbunden. Die lange Kette löst dieses Signal kaum aus."
+        ],
+        [
+          "Mund",
+          "Der Speichel beginnt die Kette zu zerlegen",
+          "Im Speichel steckt ein Enzym namens Amylase. Ein Enzym beschleunigt eine chemische Reaktion. Hier hilft es, mit Wasser Bindungen in der Kette zu spalten. Im Beispiel bleiben zwei Dreierstücke und ein Paar übrig. Im Dünndarm geht die Spaltung weiter."
+        ],
+        [
+          "Dünndarm",
+          "Die Glukose kann ins Blut gelangen",
+          "Enzyme an der Dünndarmwand spalten die letzten Bindungen. Aus dem gezeigten Stück entstehen acht einzelne Glukosemoleküle. Sie gelangen durch die Darmwand ins Blut. Muskelzellen können Glukose aufnehmen und daraus Energie für Bewegung gewinnen."
+        ]
+      ],
+      "insight": [
+        "Warum schmeckt der Apfel süßer?",
+        "Im reifen Apfel sind viele Zucker schon im Saft gelöst. In der Kartoffel steckt ein großer Teil der Kohlenhydrate in Stärke. Wie süß etwas schmeckt, verrät dir deshalb wenig über die Gesamtmenge an Kohlenhydraten."
+      ]
+    },
+    {
       "short": "Pflanzenzellen",
-      "title": "Wo stecken die Kohlenhydrate in einer Pflanze?",
+      "title": "Wo stecken Zucker und Stärke in Pflanzenzellen?",
       "lead": "Das Fruchtfleisch eines Apfels und das Innere einer Kartoffel bestehen aus vielen winzigen Zellen. Eine Zelle ist die kleinste lebende Einheit der Pflanze. Stell dir vor, du könntest eine davon aufschneiden und hineinsehen.",
-      "body": "Im Inneren hat die Zelle verschiedene Räume. Wo ein Kohlenhydrat sitzt, verrät etwas über seine Aufgabe. Zucker kann im Zellsaft gelöst sein, Stärke dient als Vorrat und Cellulose gibt der Zellwand Halt.",
+      "body": "Im Apfel findest du gelöste Zucker vor allem im Zellsaft. In der Kartoffel liegt die Stärke in kleinen Körnern vor. Beide Zellen haben außerdem eine feste Wand. Auch sie enthält ein Kohlenhydrat, die Cellulose.",
       "anatomy": "Die Pflanzenzelle von außen nach innen",
       "parts": {
         "wall": [
@@ -129,8 +180,8 @@
         "residue": "Glukosebaustein"
       },
       "insight": [
-        "Warum schmeckt der Apfel süßer?",
-        "Im Apfel erreichen gelöste Zucker direkt die Geschmacksknospen. In der Kartoffel ist viel Glukose in Stärke gebunden. Deshalb kann eine Kartoffel mehr Kohlenhydrate enthalten und trotzdem weniger süß schmecken. Auf der Verpackung zählen unter „davon Zucker“ die Einfach- und Zweifachzucker. Stärke gehört zu den Vielfachzuckern."
+        "Wie kann derselbe Baustein Vorrat und Baumaterial sein?",
+        "Die Kartoffel kann ihre Stärke abbauen, wenn sie austreibt. Die Cellulose in der Zellwand gibt der Pflanze Halt. Beide bestehen aus Glukosebausteinen. Wie diese miteinander verbunden sind, bestimmt mit, welche Aufgabe die Kette erfüllen kann. Dafür lohnt sich ein genauer Blick auf den Aufbau der einzelnen Zucker."
       ]
     },
     {
