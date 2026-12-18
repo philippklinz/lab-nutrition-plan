@@ -1,5 +1,5 @@
 import { chapterMenu, chapterOpening } from './chapters.mjs';
-import { cover, picture, unit } from './carbohydrate-figures.mjs';
+import { cover, picture, plantAnatomy, unit } from './carbohydrate-figures.mjs';
 import model from '../carbohydrates-model.js';
 
 const ids = ['stores', 'sugars', 'rings', 'pairs', 'polymers', 'hydrolysis', 'cooking', 'absorption', 'portions'];
@@ -12,7 +12,12 @@ function references(c, index) {
   const digestion = article(10710865, 'Nordic Nutrition Recommendations · Carbohydrates');
   const pairs = chemistry('8-disaccharides', 'Disaccharides');
   const sources = [
-    [article(4220645, 'Malus domestica · Sugar transport'), article(4405334, 'Potato tuber · Plastids')],
+    [
+      ['https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells', 'OpenStax · Eukaryotic cells'],
+      article(4220645, 'Malus domestica · Sugar transport'),
+      article(4405334, 'Potato tuber · Plastids'),
+      chemistry('9-polysaccharides-and-their-synthesis', 'Cellulose and starch')
+    ],
     [chemistry('2-representing-carbohydrate-stereochemistry-fischer-projections', 'Fischer projections'),
       chemistry('4-configurations-of-the-aldoses', 'Configurations of the aldoses')],
     [chemistry('5-cyclic-structures-of-monosaccharides-anomers', 'Anomers')],
@@ -52,6 +57,23 @@ function assay(c) {
     </div>`;
 }
 
+function cellIntroduction(row) {
+  const definitions = Object.values(row.parts).map(([name,description]) =>
+    `<div><dt>${name}</dt><dd>${description}</dd></div>`);
+  return `
+    <div class="plant-overview">
+      <figure class="carb-plate" data-theme="dark">
+        ${plantAnatomy(row)}
+        <figcaption>${row.scale}</figcaption>
+      </figure>
+      <div class="carb-reading">
+        <h3>${row.anatomy}</h3>
+        <dl>${definitions.join('\n          ')}</dl>
+      </div>
+    </div>
+    <h3 class="plant-comparison">${row.comparison}</h3>`;
+}
+
 function views(c, i) {
   const row = c.chapters[i];
   const choices = [], pictures = [], captions = [];
@@ -62,7 +84,7 @@ function views(c, i) {
     pictures.push(`<div data-picture="${j}"><noscript><strong>${name}</strong></noscript>${picture(c,i,j,pair)}</div>`);
     captions.push(`<div data-copy="${j}"><h3><noscript>${name} · </noscript>${heading}</h3><p>${explanation}</p></div>`);
   });
-  const units = {0:['Glc','Fru'],3:['Glc','Fru','Gal'],4:['Glc'],7:['Glc','Fru','Gal']};
+  const units = {3:['Glc','Fru','Gal'],4:['Glc'],7:['Glc','Fru','Gal']};
   return {
     plate: pictures.join('\n        ') + (units[i] ? legend(c,units[i]) : ''),
     controls: `<div class="carb-buttons" role="group" aria-label="${i===3 ? c.assay[0] : row.short}" data-controls hidden>
@@ -131,7 +153,7 @@ function article(c, row, i) {
   const action = [3,5,8].includes(i) ? c.tryIt : c.observe;
   const [heading, text] = row.insight;
   const detail = row.detail ? `<details><summary>${row.detail[0]}</summary><p>${row.detail[1]}</p></details>` : '';
-  return `${chapterOpening(ids[i], 'heading-'+ids[i], i, row)}
+  return `${chapterOpening(ids[i], 'heading-'+ids[i], i, row)}${i===0 ? cellIntroduction(row) : ''}
     <div class="carb-stage">
       <div class="carb-plate" data-theme="dark">
         ${plate}

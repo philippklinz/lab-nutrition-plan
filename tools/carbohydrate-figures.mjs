@@ -51,19 +51,91 @@ export function cover(names) {
     ${label(180,349,names[2],'gold-text') }${label(420,349,names[3],'gold-text')}`,600);
 }
 
-function plant(i) {
-  const wall = 'M55 60Q110 18 178 31L332 38Q383 68 388 138L371 237Q315 274 194 263L74 251Q43 225 33 151Z';
-  const vesicle = 'M77 91C131 47 247 72 304 66C357 69 363 129 343 207C308 250 151 222 102 221Q54 193 77 91Z';
-  return svg(295, `<path d="${wall}" fill="#21514e" stroke="${i===2?'#faca77':'#77c9a9'}" stroke-width="13"/>
-    ${edge(wall,'#112e29',2)}<path opacity="${i===1?0:1}" d="${vesicle}" fill="#113544" stroke="#67aea9" stroke-width="2"/>
-    <ellipse cx="176" cy="47" rx="19" ry="11" fill="#5c679c" stroke="#cfbbff"/>
-    ${i===0? [[106,102],[153,91],[188,114],[245,96],[308,102],[97,161],[172,187],[257,194],[320,184],[127,199],[257,134]].map(([x,y],j) => unit(j%3?'Fru':'Glc',x,y,.48)).join('')+
-      [0,1,2].map(j=>group(126+j*82,145+18*(j%2),1,edge('M0 0H25','#ffde93',4)+unit('Glc',0,0,.56)+unit('Fru',25,0,.56))).join(''):
-      i===1? [[108,106,.9],[197,119,1.3],[292,102,.74],[124,189,1.1],[228,197,.8],[312,170,1.1]].map(a=>grain(...a)).join(''):
-      `${edge('M62 233L111 198M346 250L315 198','#ffdc99',2)}
-       <rect x="89" y="93" width="242" height="116" fill="#0e2732" stroke="#ffce7e"/>
-       ${repeat(3,j=>group(109,120+31*j,1,edge('M0 0H199','#aaccbc',4)+repeat(9,k=>unit('Glc',25*k,0,.49))))}`}
-    `);
+// Use the same section and the same landmarks in all four cell drawings.
+// Wall and membrane have separate contours so their labels point to different layers.
+function cellSection(potato = false) {
+  const wall = 'M117 65H293Q365 65 380 123L383 192Q380 265 306 265H115Q44 265 36 201L38 128Q45 65 117 65Z';
+  const membrane = 'M117 78H293Q354 78 367 125L370 192Q366 252 306 252H115Q55 252 49 200L51 129Q58 78 117 78Z';
+  const vacuole = potato
+    ? 'M199 125Q209 98 254 98H291Q345 98 346 154L344 193Q341 231 297 232H225Q183 228 188 179Z'
+    : 'M134 130Q141 98 193 98H291Q345 98 346 154L344 193Q341 231 297 232H165Q97 231 121 173Z';
+  return `<path d="${wall}" fill="#17382e" stroke="#90d5a5" stroke-width="15"/>
+    ${edge(wall,'#549674',2)}
+    <path d="${membrane}" fill="#25554f" stroke="#79f8df" stroke-width="3.5"/>
+    <path d="${vacuole}" fill="#133f5c" stroke="#7abce2" stroke-width="2.5"/>
+    <ellipse cx="90" cy="142" rx="26" ry="20" fill="#8061a6" stroke="#d7bbff" stroke-width="2.5"/>
+    <ellipse cx="90" cy="142" rx="21" ry="15" stroke="#ae90ce" stroke-width="1.5"/>`;
+}
+
+// A dark underlay keeps a pointer distinct where it crosses the cell wall.
+function pointer(x, y, end, color = '#effafa') {
+  const path = `M${x} ${y}${end}`;
+  return edge(path,'#10252b',5) + edge(path,color,2) +
+    `<circle cx="${x}" cy="${y}" r="4.3" stroke="#10252b" stroke-width="2" fill="${color}"/>`;
+}
+
+export function plantAnatomy({parts}) {
+  return svg(334, `${cellSection()}
+    ${pointer(121,65,'V48L106 33','#c6f4ce')}
+    ${label(92,23,parts.wall[0])}
+    ${pointer(298,78,'V48L313 33','#79f8df')}
+    ${label(312,23,parts.membrane[0])}
+    ${pointer(90,145,'V293','#e1caff')}
+    ${label(90,319,parts.nucleus[0])}
+    ${pointer(298,242,'V282L311 294','#b9eddf')}
+    ${label(311,319,parts.cytoplasm[0])}
+    ${label(232,173,parts.vacuole[0])}`);
+}
+
+function amyloplast(x, y, scale) {
+  return group(x,y,scale,`<ellipse rx="47" ry="35" transform="rotate(-26)" fill="#214846" stroke="#85f8dd" stroke-width="3"/>
+    ${grain(0,0,.92)}`);
+}
+
+function sucrose(x,y,size) {
+  return group(x,y,size,edge('M-25 0H25','#ffde93',6)+unit('Glc',-25,0)+unit('Fru',25,0));
+}
+
+function appleContents(copy, names) {
+  const singles = [[157,139],[207,121],[265,163],[313,134],[197,177],[155,205],[307,204]];
+  return `${singles.map(([x,y],j)=>unit(j%3?'Fru':'Glc',x,y,.56)).join('')}
+    ${sucrose(239,205,.57)}${sucrose(193,149,.53)}
+    ${edge('M8 297H412','#50767e',1.5)}
+    ${unit('Glc',65,340,.84)}${label(65,390,copy.sugars.Glc)}
+    ${unit('Fru',205,340,.84)}${label(205,390,copy.sugars.Fru)}
+    ${sucrose(349,340,.84)}${label(349,390,names.sucrose)}`;
+}
+
+function potatoContents(names) {
+  return `${amyloplast(99,207,.91)}${amyloplast(152,118,.56)}
+    ${amyloplast(156,174,.54)}
+    ${edge('M73 229L157 343M135 211L252 311','#a4cbcd',1.6)}
+    ${amyloplast(210,351,1.31)}
+    ${label(70,357,names.amyloplast,'mint-text')}
+    ${pointer(152,352,'H134','#85f8dd')}
+    ${label(350,357,names.granule,'gold-text')}
+    ${pointer(233,352,'H278','#ffde93')}`;
+}
+
+function wallDetail(names) {
+  const row = y => group(57,y,1,edge('M0 0H306','#ffdc91',4) +
+    repeat(10,k=>unit('Glc',34*k,0,.63)));
+  return `${edge('M165 265H255','#ffc665',14)}
+    ${edge('M165 273L28 301M255 273L392 301','#ffd88d',2)}
+    <rect x="28" y="301" width="364" height="72" stroke="#ffcd7b" stroke-width="2" fill="#102d36"/>
+    ${row(322)}${row(352)}
+    ${label(97,404,names.cellulose)}${unit('Glc',203,397,.52)}${label(311,404,names.residue,'gold-text')}`;
+}
+
+function plant(copy, i) {
+  const {parts, labels} = copy.chapters[0];
+  const detail = i===0 ? appleContents(copy,labels) : i===1 ? potatoContents(labels) : wallDetail(labels);
+  return svg(416, `${cellSection(i===1)}
+    ${pointer(90,130,'V35','#e1caff')}
+    ${label(90,24,parts.nucleus[0])}
+    ${pointer(262,114,'V51L278 34','#9edfff')}
+    ${label(279,24,parts.vacuole[0])}
+    ${detail}`);
 }
 
 function fischer(i) {
@@ -170,7 +242,7 @@ function absorption(c,i) {
 
 export function picture(copy, chapter, view, substrate) {
   switch (chapter) {
-    case 0: return plant(view);
+    case 0: return plant(copy,view);
     case 1: return fischer(view);
     case 2: return ring(view);
     case 3: return pair(copy,substrate);

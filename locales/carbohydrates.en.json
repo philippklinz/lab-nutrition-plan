@@ -74,31 +74,63 @@
   ],
   "chapters": [
     {
-      "short": "Apple and potato",
-      "title": "Where is the sweetness in an apple?",
-      "lead": "Biting into an apple breaks open its cells. The released juice already contains dissolved sugars that reach your taste buds as you chew. In a potato, much of the carbohydrate is stored as starch in tiny granules.",
-      "body": "Carbohydrates are a family of substances. They include single sugar molecules, joined pairs and long chains. Plants use them to store energy and build rigid cell walls. Both tasks can involve the very same unit, glucose.",
-      "task": "Compare the cell sap with the starch granules. Then look at the outer boundary of both cells.",
+      "short": "Plant cells",
+      "title": "Where are carbohydrates found in a plant?",
+      "lead": "The flesh of an apple and the inside of a potato consist of many tiny cells. A cell is the smallest living unit of a plant. Imagine slicing through one of these cells and looking inside.",
+      "body": "A cell contains several compartments. The location of a carbohydrate gives a clue to its role. Sugars can dissolve in cell sap, starch serves as a reserve and cellulose strengthens the cell wall.",
+      "anatomy": "A plant cell from the outside in",
+      "parts": {
+        "wall": [
+          "Cell wall",
+          "The rigid outer layer gives the cell its shape. Cellulose fibres help the wall resist stretching."
+        ],
+        "membrane": [
+          "Cell membrane",
+          "This thin layer lies just inside the cell wall. It regulates which substances enter and leave the cell."
+        ],
+        "cytoplasm": [
+          "Cytoplasm",
+          "The green area represents the material around the cell structures. Many metabolic reactions take place here."
+        ],
+        "nucleus": [
+          "Nucleus",
+          "The purple oval contains most of the cell’s genetic information. The cell uses these instructions to make enzymes and other proteins."
+        ],
+        "vacuole": [
+          "Vacuole",
+          "The large blue compartment contains cell sap, which can hold dissolved sugars. As the vacuole takes up water, the cell contents press against the wall, helping the tissue stay firm."
+        ]
+      },
+      "scale": "Simplified cross-section of a plant cell. Colours and sizes are schematic.",
+      "comparison": "How do apple and potato cells differ?",
+      "task": "Find the blue vacuole in the apple cell. Switch to the potato and look for the starch granules. Then examine the cell wall, a feature both cell types share.",
       "views": [
         [
           "Apple",
-          "Sugars in the cell sap",
-          "The large fluid-filled compartment is a vacuole. In a ripe apple, it contains fructose (fruit sugar), glucose (dextrose) and sucrose (table sugar), among other compounds. The drawing shows examples. The numbers of symbols are illustrative."
+          "Dissolved sugars in the cell sap",
+          "Biting into a ripe apple breaks open cells. Their vacuoles release cell sap containing dissolved sugars. Glucose and fructose occur as individual molecules. A linked pair of the two represents sucrose, or table sugar. You can taste these sugars immediately."
         ],
         [
           "Potato",
-          "Starch in storage tissue",
-          "The tuber will feed the sprouting plant. Starch collects in granules inside small cell structures called amyloplasts. One granule contains many large molecules, each made of linked glucose units."
+          "A reserve for the next shoot",
+          "A potato cell has a vacuole too. The starch granules lie outside it, in compartments called amyloplasts. The enlarged view shows an amyloplast with a starch granule inside. The granule contains long chains of glucose units, some of them branched. The tuber draws on this reserve when it sprouts."
         ],
         [
           "Cell wall",
-          "Glucose as a building material",
-          "The cell wall surrounds the cell membrane. It contains strong bundles of cellulose chains. Cellulose also consists of glucose units. The way they are joined helps determine which enzymes can break them apart."
+          "What the two cells share",
+          "The yellow selection comes from the outer edge of the cell. The enlargement below shows parallel cellulose chains. Like starch, cellulose consists of glucose units. The units are linked differently, forming fibres that resist stretching in the cell wall."
         ]
       ],
+      "labels": {
+        "sucrose": "Sucrose",
+        "amyloplast": "Amyloplast",
+        "granule": "Starch granule",
+        "cellulose": "Cellulose chains",
+        "residue": "Glucose unit"
+      },
       "insight": [
-        "What counts as sugars?",
-        "In nutrition, sugars include single units and linked pairs, called monosaccharides and disaccharides. Starch belongs to the polysaccharides, which contain many units. This is how a potato can contain a lot of starch while its entry for sugars is small."
+        "Why does the apple taste sweeter?",
+        "Dissolved sugars in the apple reach your taste buds directly. Much of the glucose in a potato is bound in starch. A potato can therefore contain more carbohydrate and still taste less sweet. On food labels, sugars include single units and linked pairs, called monosaccharides and disaccharides. Starch is a polysaccharide."
       ]
     },
     {

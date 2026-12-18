@@ -1,5 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const { readFileSync } = require('node:fs');
+const { join } = require('node:path');
 const { cleave, chain, chainValues, portion, matchPotato, barWidth, formatGrams } = require('../carbohydrates-model.js');
 
 test('disaccharide specificity includes the two routes to hydrolyse maltose', () => {
@@ -49,5 +51,30 @@ test('the example portions use the same scale and list fibre separately', () => 
       assert.ok(Math.abs(carbohydrate - sugars - starch) < 1e-10);
       assert.ok(parseFloat(barWidth(carbohydrate)) <= 100);
     }
+  }
+});
+
+test('plant anatomy comes first and each comparison labels only what it shows', () => {
+  const read = path => readFileSync(join(__dirname, '..', path), 'utf8');
+  const labelsIn = svg => [...svg.matchAll(/<text\b[^>]*>([^<]+)<\/text>/g)].map(match => match[1]).sort();
+  for (const [lang, file] of [['de', '04_kohlenhydrate.html'], ['en', '04_carbohydrates.html']]) {
+    const { chapters, sugars } = JSON.parse(read(`locales/carbohydrates.${lang}.json`));
+    const { parts, labels } = chapters[0];
+    const chapter = read(file).split('<section class="chapter" id="stores"')[1].split('</section>')[0];
+    const [intro, comparison] = chapter.split('<div class="carb-stage">');
+    assert.match(intro, /class="plant-overview"/);
+    assert.deepEqual(labelsIn(intro), Object.values(parts).map(([name]) => name).sort());
+    for (const [name, description] of Object.values(parts)) {
+      assert.ok(description && intro.includes(`<dt>${name}</dt><dd>${description}</dd>`), name);
+    }
+
+    assert.doesNotMatch(comparison, /class="unit-key"/);
+    const pictures = [...comparison.matchAll(/<div data-picture="\d">([\s\S]*?)<\/div>/g)];
+    const common = [parts.nucleus[0], parts.vacuole[0]];
+    assert.deepEqual(pictures.map(match => labelsIn(match[1])), [
+      [...common, sugars.Glc, sugars.Fru, labels.sucrose].sort(),
+      [...common, labels.amyloplast, labels.granule].sort(),
+      [...common, labels.cellulose, labels.residue].sort()
+    ]);
   }
 });

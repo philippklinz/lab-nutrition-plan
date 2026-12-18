@@ -74,31 +74,63 @@
   ],
   "chapters": [
     {
-      "short": "Apfel und Kartoffel",
-      "title": "Wo steckt die Süße im Apfel?",
-      "lead": "Beißt du in einen Apfel, platzen Zellen auf. Ihr Saft enthält bereits gelöste Zucker, die beim Kauen deine Geschmacksknospen erreichen. In der Kartoffel liegt ein großer Teil der Kohlenhydrate als Stärke in winzigen Körnern vor.",
-      "body": "Kohlenhydrate sind eine Stoffgruppe. Dazu gehören einzelne Zuckermoleküle, verbundene Paare und lange Ketten. Eine Pflanze kann damit unter anderem Energie speichern oder feste Zellwände bilden. Bei beiden Aufgaben begegnet uns derselbe Baustein, die Glukose.",
-      "task": "Vergleiche den Zellsaft mit den Stärkekörnern. Achte dann auf die äußere Begrenzung beider Zellen.",
+      "short": "Pflanzenzellen",
+      "title": "Wo stecken die Kohlenhydrate in einer Pflanze?",
+      "lead": "Das Fruchtfleisch eines Apfels und das Innere einer Kartoffel bestehen aus vielen winzigen Zellen. Eine Zelle ist die kleinste lebende Einheit der Pflanze. Stell dir vor, du könntest eine davon aufschneiden und hineinsehen.",
+      "body": "Im Inneren hat die Zelle verschiedene Räume. Wo ein Kohlenhydrat sitzt, verrät etwas über seine Aufgabe. Zucker kann im Zellsaft gelöst sein, Stärke dient als Vorrat und Cellulose gibt der Zellwand Halt.",
+      "anatomy": "Die Pflanzenzelle von außen nach innen",
+      "parts": {
+        "wall": [
+          "Zellwand",
+          "Die feste äußere Hülle gibt der Zelle ihre Form. Fasern aus Cellulose machen die Wand zugfest."
+        ],
+        "membrane": [
+          "Zellmembran",
+          "Diese dünne Schicht liegt direkt unter der Zellwand. Sie regelt, welche Stoffe in die Zelle gelangen und welche sie verlassen."
+        ],
+        "cytoplasm": [
+          "Zellplasma",
+          "Die grüne Fläche zeigt den Bereich, in dem die Zellbestandteile liegen. Hier laufen viele Stoffwechselreaktionen ab."
+        ],
+        "nucleus": [
+          "Zellkern",
+          "Das violette Oval enthält den größten Teil der Erbinformation. Die Zelle nutzt diese Bauanleitungen unter anderem zur Herstellung von Enzymen."
+        ],
+        "vacuole": [
+          "Vakuole",
+          "Der große blaue Raum ist mit Zellsaft gefüllt. Darin können sich Zucker lösen. Nimmt die Vakuole Wasser auf, drückt der Zellinhalt gegen die Zellwand und das Gewebe bleibt prall."
+        ]
+      },
+      "scale": "Vereinfachter Schnitt durch eine Pflanzenzelle. Farben und Größen dienen der Orientierung.",
+      "comparison": "Was unterscheidet die Zellen von Apfel und Kartoffel?",
+      "task": "Suche die blaue Vakuole in der Apfelzelle. Wechsle zur Kartoffel und schau, wo die Stärkekörner liegen. Betrachte dann die Zellwand, die beide Zelltypen haben.",
       "views": [
         [
           "Apfel",
-          "Zucker im Zellsaft",
-          "Der große, flüssigkeitsgefüllte Raum heißt Vakuole. Im reifen Apfel enthält er unter anderem Fruktose (Fruchtzucker), Glukose (Traubenzucker) und Saccharose (Haushaltszucker). Die Zeichnung zeigt Beispiele, keine Mengenverhältnisse."
+          "Gelöster Zucker im Zellsaft",
+          "Beim Biss in einen reifen Apfel brechen Zellen auf. Aus den Vakuolen fließt Zellsaft mit gelösten Zuckern. Glukose und Fruktose kommen einzeln vor. Ein verbundenes Paar aus beiden steht für Saccharose, unseren Haushaltszucker. Diese Zucker schmeckst du sofort."
         ],
         [
           "Kartoffel",
-          "Stärke im Speichergewebe",
-          "Die Knolle versorgt später die austreibende Pflanze. In kleinen Zellbestandteilen, den Amyloplasten, sammelt sich Stärke als Korn an. Ein einzelnes Korn enthält viele große Moleküle aus miteinander verbundenen Glukosebausteinen."
+          "Ein Vorrat für den nächsten Austrieb",
+          "Auch die Kartoffelzelle hat eine Vakuole. Die Stärkekörner liegen außerhalb davon, in den sogenannten Amyloplasten. Die Vergrößerung zeigt einen Amyloplasten mit einem Stärkekorn. Darin stecken lange, teils verzweigte Ketten aus Glukosebausteinen. Diesen Vorrat nutzt die Knolle, wenn sie austreibt."
         ],
         [
           "Zellwand",
-          "Glukose als Baumaterial",
-          "Die Zellwand liegt außen um die Zellmembran. In ihr verlaufen feste Bündel aus Celluloseketten. Auch Cellulose besteht aus Glukosebausteinen. Die Art ihrer Verbindung entscheidet mit darüber, welche Enzyme sie zerlegen können."
+          "Was beide Zellen gemeinsam haben",
+          "Der gelbe Ausschnitt stammt vom äußeren Rand der Zelle. Die Vergrößerung darunter zeigt parallele Celluloseketten. Sie bestehen wie Stärke aus Glukosebausteinen. Die Bausteine sind anders verknüpft und bilden in der Zellwand zugfeste Fasern."
         ]
       ],
+      "labels": {
+        "sucrose": "Saccharose",
+        "amyloplast": "Amyloplast",
+        "granule": "Stärkekorn",
+        "cellulose": "Celluloseketten",
+        "residue": "Glukosebaustein"
+      },
       "insight": [
-        "Was zählt als Zucker?",
-        "In der Ernährung fasst man Einfach- und Zweifachzucker als Zucker zusammen. Stärke zählt zu den Vielfachzuckern. Deshalb kann eine Kartoffel viel Stärke enthalten, obwohl in der Nährwerttabelle bei „davon Zucker“ nur eine kleine Zahl steht."
+        "Warum schmeckt der Apfel süßer?",
+        "Im Apfel erreichen gelöste Zucker direkt die Geschmacksknospen. In der Kartoffel ist viel Glukose in Stärke gebunden. Deshalb kann eine Kartoffel mehr Kohlenhydrate enthalten und trotzdem weniger süß schmecken. Auf der Verpackung zählen unter „davon Zucker“ die Einfach- und Zweifachzucker. Stärke gehört zu den Vielfachzuckern."
       ]
     },
     {
