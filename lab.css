@@ -76,6 +76,7 @@
   margin-block: 1.5rem 3rem;
 }
 .notes details { border-block: 1px solid var(--mo-border-strong); }
+.chapter > .notes:last-child details { border-block: 0; }
 .notes summary { padding-block: 1rem; font-weight: 700; cursor: pointer; }
 .notes summary::marker { color: var(--mo-accent); }
 .notes p, .notes ul { margin-bottom: 1.25rem; }
