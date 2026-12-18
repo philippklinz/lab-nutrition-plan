@@ -15,12 +15,13 @@ work without JavaScript.
 | 02 | [Stoffwechsel](02_stoffwechsel.html) | [Metabolism](02_metabolism.html) |
 | 03 | [Energiehaushalt](03_energiehaushalt.html) | [Energy balance](03_energy.html) |
 | 04 | [Kohlenhydrate](04_kohlenhydrate.html) | [Carbohydrates](04_carbohydrates.html) |
+| 05 | [Fette](05_fette.html) | [Fats](05_fats.html) |
 
-The seven remaining science topics, food explorer and meal planner are planned.
+The six remaining science topics, food explorer and meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 The nutrition mark returns to the current lab’s entry in the overview.
-Labs 02 through 04 share a chapter menu in the masthead. The menu follows the
+Labs 02 through 05 share a chapter menu in the masthead. The menu follows the
 current chapter while scrolling and shows the full list on demand. The
 content keeps the full page width. On smaller screens the button keeps
 the chapter number and the menu still lists every title.
@@ -96,11 +97,27 @@ and symbols. All explanations and worked examples are available offline.
   Matching uses the nearest whole gram of potato. The comparison makes
   no prediction about individual blood glucose or dietary needs.
 
+## Lab 05 · Fats
+
+Nine chapters start with butter and rapeseed oil at room temperature. Follow
+a single triglyceride, compare cis and trans bonds, count from both ends of a
+fatty acid and trace long-chain lipids from the intestine to muscle.
+
+- [Saturation](05_fats.html#saturation) relates carbon count and double bonds
+  to the molecular formula of a free, unbranched fatty acid.
+- [Melting](05_fats.html#melting) compares rounded equilibrium thresholds
+  for three pure free acids. Food mixtures have a melting range.
+- [β-Oxidation](05_fats.html#oxidation) tracks carbon pairs in an even
+  saturated chain. The net equation covers complete oxidation of the free acid.
+- [Portions](05_fats.html#portion) compares fat and fatty acid classes as
+  the ratio of butter to rapeseed oil changes. The model uses two cited
+  Matvaretabellen entries and the EU labelling factors for energy from fat.
+
 ## Editing
 
 - The [overview](templates/overview.html), [digestion](templates/digestion.html),
-  [metabolism](templates/metabolism.html), [energy](templates/energy.html) and
-  [carbohydrates](templates/carbohydrates.html) templates share a [page shell](templates/page.html).
+  [metabolism](templates/metabolism.html), [energy](templates/energy.html),
+  [carbohydrates](templates/carbohydrates.html) and [fats](templates/fats.html) templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
   chapter openings from the same IDs and short titles. Shared presentation
@@ -124,7 +141,10 @@ and symbols. All explanations and worked examples are available offline.
   and diagrams in [tools/carbohydrate-figures.mjs](tools/carbohydrate-figures.mjs).
   The initial examples and the interactive controls share the same
   [model](carbohydrates-model.js). Run `node --test tests/carbohydrates.test.cjs` for the calculations.
-- Run `node tools/render-overview.mjs` to refresh all ten HTML files and
+- Edit the fat chapters in [tools/fats.mjs](tools/fats.mjs) and illustrations
+  in [tools/fat-figures.mjs](tools/fat-figures.mjs). Both language editions use
+  [fats-model.js](fats-model.js). Run `node --test tests/fats.test.cjs` to check the model.
+- Run `node tools/render-overview.mjs` to refresh all twelve HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 
