@@ -1,0 +1,353 @@
+[
+  {
+    "id": "muscle",
+    "short": "Muskelkraft",
+    "title": "Warum braucht dein Muskel ATP, wenn sich die Kiste keinen Millimeter bewegt?",
+    "lead": "Du hältst die Kiste auf halber Höhe an. Deine Hände üben weiter Kraft nach oben aus. Der Weg der Kiste ist jetzt null und damit auch die Arbeit an ihr.",
+    "body": "Kontraktion bedeutet, dass ein Muskel aktiv Kraft entwickelt. Dabei kann er kürzer werden oder seine Länge halten. Was kostet ihn das Halten?",
+    "steps": [
+      [
+        "Wo die Kraft entsteht",
+        "Eine Muskelfaser ist eine lange Zelle mit vielen sich wiederholenden Abschnitten, den Sarkomeren. In jedem Sarkomer ragen dünne Fäden aus dem Protein Aktin zwischen dickere Fäden aus Myosin. Die Myosinmoleküle haben bewegliche Köpfe. Ein Nervensignal setzt Calciumionen aus einem Speicher in der Zelle frei. Dadurch verschieben sich Proteine und geben Bindungsstellen am Aktin frei."
+      ],
+      [
+        "Ein Zyklus pro ATP",
+        "Ein vorgespannter Myosinkopf bindet an Aktin. Er schwenkt und zieht am Faden. Bindet ein neues ATP, löst sich der Kopf. Die Spaltung dieses ATP in ADP und Phosphat bringt den Kopf in seine Ausgangsstellung zurück. Viele Köpfe durchlaufen diesen Zyklus zeitlich versetzt. So bleibt der Zug erhalten, während einzelne Köpfe loslassen."
+      ],
+      [
+        "Kraft bei konstanter Länge",
+        "Beim Anheben können die Fäden aneinander vorbeigleiten und die Sarkomere kürzer werden. Entwickelt der Muskel bei gleichbleibender Gesamtlänge Kraft, heißt das isometrische Kontraktion. Dabei laufen weiter Bindungszyklen ab. Auch der Rücktransport von Calciumionen in den Speicher benötigt ATP."
+      ],
+      [
+        "Arbeit im Inneren",
+        "Eine Sehne verbindet Muskel und Knochen. Sie kann sich wie eine Feder dehnen. Ito und sein Team untersuchten bei neun Personen einen Schienbeinmuskel mit Ultraschall. Bei festem Winkel im Fußgelenk verkürzten sich die Muskelfaserbündel beim Kraftaufbau im Mittel von 90 auf 76 mm. Sie spannten dabei die Sehne. Ein Teil der inneren Arbeit steckte nun als elastische Energie in der Sehne."
+      ]
+    ],
+    "example": [
+      "Eine ruhende Kiste und zwei Rechnungen",
+      "Die 10 kg schwere Kiste erfordert eine Haltekraft von 98,1 N. Bei festem Ort ergibt das 98,1 N × 0 m = 0 J. Angenommen, der Körper setzt dabei 30 W mehr um als mit leeren Händen. In 20 s sind das zusätzlich 30 J/s × 20 s = 600 J. Prüfen ließe sich das mit einer eigenen Stoffwechselmessung."
+    ],
+    "check": [
+      "Du hebst die Kiste um 0,5 m an und hältst sie anschließend doppelt so lange. Wie viel Arbeit an der Kiste kommt durch das längere Halten hinzu?",
+      "Es kommen 0 J hinzu. Beim Anheben verrichtest du jeweils 98,1 N × 0,5 m = 49,05 J äußere Arbeit. Wie viel ATP die Muskelfasern zusätzlich umsetzen, bleibt offen."
+    ],
+    "related": [
+      [
+        "Elastizität",
+        "Bei einer idealen Feder steigt die Kraft mit der Dehnung proportional an. Die Fläche unter der Kraft-Weg-Kurve entspricht der gespeicherten Energie. An der Sehne lässt sich prüfen, wie gut diese Annahme passt."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Aktin, Myosin und Calcium im Muskel",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+      ],
+      [
+        "Russ et al. · ATP-Umsatz beim Aufbau und Halten von Kraft",
+        "https://pubmed.ncbi.nlm.nih.gov/11788378/"
+      ],
+      [
+        "Ito et al. · Mit Ultraschall gemessene Verkürzung im Muskel",
+        "https://pubmed.ncbi.nlm.nih.gov/9760310/"
+      ]
+    ]
+  },
+  {
+    "id": "cycling",
+    "short": "Wirkungsgrad",
+    "title": "Was misst das Ergometer, wenn es 100 Watt anzeigt?",
+    "lead": "Auf einem Fahrradergometer trittst du gegen einen einstellbaren Widerstand. Die 100 W auf der Anzeige bedeuten, dass du über die Kurbel jede Sekunde 100 J mechanische Arbeit an das Gerät abgibst.",
+    "body": "Um herauszufinden, wie viel chemische Energie dein Körper dafür umsetzt, brauchst du eine zweite Größe. Bei gleichmäßiger Belastung kannst du die Stoffwechselleistung zum Beispiel über die Atemgase schätzen.",
+    "steps": [
+      [
+        "Welcher Anteil die Kurbel erreicht",
+        "Teile die äußere Leistung durch die gesamte Stoffwechselleistung im selben Zeitraum. Dieser Bruch heißt Bruttowirkungsgrad. Sein Zeichen ist der griechische Buchstabe η, gesprochen Eta. Bei 100 W außen und 500 W insgesamt erhältst du η = 100 W / 500 W = 0,20 = 20 %. Bei bekanntem η kannst du umgekehrt die Stoffwechselleistung berechnen. Du erhältst 100 W / 0,20 = 500 W."
+      ],
+      [
+        "Wohin die übrige Energie geht",
+        "In 30 Minuten oder 1 800 s setzt der Körper 500 J/s × 1 800 s = 900 kJ um, rund 215 kcal. Die Kurbel erhält 180 kJ. Bleibt die Bewegungsenergie des Körpers im Mittel gleich und gibt es keine weitere äußere Arbeit, entstehen 720 kJ Wärme. Das entspricht 400 W. Wie schnell diese Wärme den Körper verlässt, ist eine eigene Frage."
+      ],
+      [
+        "Was sich nach Abzug der Ruhe ändert",
+        "Die 500 W enthalten bereits den Umsatz für Atmung, Kreislauf und andere laufende Prozesse. Für den Nettowirkungsgrad ziehst du im Nenner den zuvor gemessenen Ruhewert ab. Bei 80 W in Ruhe ergibt sich 100 / (500 − 80) ≈ 23,8 %. Der Zähler bleibt gleich."
+      ],
+      [
+        "Zwei Belastungsstufen vergleichen",
+        "Der Differenzwirkungsgrad oder Delta-Wirkungsgrad setzt die Zunahme der äußeren Leistung ins Verhältnis zur Zunahme der Stoffwechselleistung. Dazu brauchst du zwei Messungen bei jeweils stabiler Belastung. Trittfrequenz und Messdauer sollten vergleichbar sein."
+      ]
+    ],
+    "example": [
+      "Ein Anstieg um 50 W an der Kurbel",
+      "Steigt die äußere Leistung von 100 auf 150 W und der Stoffwechsel von 500 auf 700 W, beträgt der Differenzwirkungsgrad (150 − 100) / (700 − 500) = 25 %. Der Bruttowirkungsgrad der zweiten Stufe beträgt 150 / 700 ≈ 21,4 %."
+    ],
+    "check": [
+      "Welchen Differenzwirkungsgrad erhältst du, wenn du in beiden Stufen zuerst dieselben 80 W Ruheumsatz abziehst?",
+      "Die Differenz bleibt (700 − 80) − (500 − 80) = 200 W. Deshalb bleibt auch der Differenzwirkungsgrad bei 25 %. Ein gleicher Abzug fällt beim Bilden der Differenz heraus."
+    ],
+    "related": [
+      [
+        "Steigung einer Geraden",
+        "Trägst du die äußere Leistung über der Stoffwechselleistung auf, ist der Differenzwirkungsgrad die Steigung zwischen zwei Messpunkten. Der Bruttowirkungsgrad ist die Steigung vom Ursprung zu einem Punkt."
+      ]
+    ],
+    "sources": [
+      [
+        "Wie man Wirkungsgrade beim Radfahren bestimmt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3659296/"
+      ],
+      [
+        "Vergleich der Messverfahren und ihrer Grenzen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6557926/"
+      ],
+      [
+        "Energiebilanz beim Sport und Wärmebildung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397408/"
+      ]
+    ]
+  },
+  {
+    "id": "heat",
+    "short": "Wärmebilanz",
+    "title": "Wie kann der Körper 400 Watt Wärme erzeugen und nur 350 Watt abgeben?",
+    "lead": "Beim Radfahren entstehen gerade 400 J Wärme pro Sekunde. Gibst du im selben Moment nur 350 J an den Raum ab, bleiben in jeder Sekunde 50 J im Körper.",
+    "body": "Für die Wärmebilanz verfolgen wir ausschließlich die thermische Energie im Körper. Sie kann zunehmen, während gleichzeitig der chemische Energievorrat sinkt.",
+    "steps": [
+      [
+        "Die Grenze an der Haut",
+        "Berührt die Hand einen kühleren Metallgriff, fließt Energie durch direkten Kontakt in den Griff. Das heißt Wärmeleitung. Erwärmt die Haut die angrenzende Luft und strömt diese davon, transportiert sie Energie mit. Das nennt man Konvektion. Haut und Umgebung tauschen außerdem Wärmestrahlung aus, auch ohne Berührung. In der Nähe einer heißen Wand kann der Körper über Strahlung netto Energie aufnehmen."
+      ],
+      [
+        "Wasser als weiterer Weg",
+        "Beim Verdunsten von Schweiß verlässt Energie die Haut mit dem Wasserdampf. Auch erwärmte und angefeuchtete Atemluft trägt Energie fort. Addiere alle Beiträge nach außen und ziehe die Beiträge nach innen ab. Dieses Ergebnis ist hier die Wärmeabgabe. Eine bereits verrechnete Aufnahme aus der Umgebung darfst du also nicht nochmals abziehen."
+      ],
+      [
+        "Die Änderung im Körper berechnen",
+        "Ziehe von der Stoffwechselleistung zuerst die äußere Leistung ab. Wie beim Ergometer nehmen wir an, dass die Bewegungsenergie im Mittel gleich bleibt. Die Differenz ist die Wärmebildung. Ziehst du davon die Wärmeabgabe ab, erhältst du die thermische Speicherleistung. Ein positives Vorzeichen bedeutet Erwärmung, ein negatives Abkühlung. Ist die Speicherleistung fortlaufend null, ist die Wärmebilanz ausgeglichen."
+      ]
+    ],
+    "example": [
+      "Die ersten zehn Minuten",
+      "Bei 500 W Stoffwechsel, 100 W an der Kurbel und 350 W Wärmeabgabe bleiben 500 − 100 − 350 = 50 W. In 600 s nimmt die thermische Energie um 50 J/s × 600 s = 30 kJ zu. Aus dieser Gesamtmenge allein kennst du noch keine bestimmte Temperatur im Muskel oder an der Haut."
+    ],
+    "check": [
+      "Anschließend steigt die Wärmeabgabe auf 500 W. Die Wärmebildung bleibt bei 400 W. Wie lange dauert es im Modell, bis die zuvor gespeicherten 30 kJ abgegeben sind?",
+      "Die Speicherleistung beträgt 400 − 500 = −100 W. Pro Sekunde verliert der Körper 100 J. Für 30 000 J braucht er 300 s oder fünf Minuten. Über beide Abschnitte ist die Änderung null, obwohl sie zwischendurch deutlich positiv war."
+    ],
+    "related": [
+      [
+        "Wärmekapazität",
+        "Bei einem gleichmäßig temperierten Körper ergibt die aufgenommene Energie geteilt durch seine Wärmekapazität den Temperaturanstieg. Haut, Muskeln und innere Organe können sich unterschiedlich schnell erwärmen."
+      ]
+    ],
+    "sources": [
+      [
+        "Wärmebildung und Wärmeaustausch getrennt bestimmen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397408/"
+      ],
+      [
+        "Wie der Körper seine Temperatur reguliert",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/"
+      ]
+    ]
+  },
+  {
+    "id": "evaporation",
+    "short": "Verdunstung",
+    "title": "Wie viel Wärme entziehen 300 Gramm Schweiß der Haut?",
+    "lead": "Zwei Personen geben in einer Stunde jeweils 300 g Schweiß ab. Bei der einen trocknet die Haut laufend, bei der anderen tropft Schweiß auf den Boden. Beide verlieren gleich viel Wasser über den Schweiß. Wie viel davon kühlt sie durch Verdunstung?",
+    "body": "Beim Übergang von flüssigem Wasser zu Wasserdampf müssen Wassermoleküle die Anziehung ihrer Nachbarn überwinden. Die nötige Energie können sie der Haut entziehen. Dazu muss das Wasser den Siedepunkt nicht erreichen.",
+    "steps": [
+      [
+        "Die Energie pro Gramm",
+        "Die Energie für diesen Wechsel des Aggregatzustands heißt Verdunstungswärme. Bei Hauttemperatur rechnen wir mit rund 2,4 kJ pro Gramm Wasser. Wir behandeln Schweiß wie Wasser und nehmen an, dass die Haut die gesamte Energie zur Verdunstung liefert. Abtropfendes Wasser trägt zwar etwas Wärme mit sich. Wenn es später am Boden verdunstet, entzieht es die Verdunstungswärme dem Boden und seiner Umgebung."
+      ],
+      [
+        "Warum der Anteil schwankt",
+        "Ein Teil der Luft besteht aus Wasserdampf. Der Druck, den dieser Anteil ausübt, heißt Wasserdampfdruck. Ist er direkt an der nassen Haut höher als in der Umgebungsluft, kann Wasserdampf nach außen gelangen. Feuchte Luft verringert bei gleicher Temperatur diesen Unterschied. Luftbewegung kann die feuchte Luft unmittelbar an der Haut durch trockenere ersetzen. Auch Kleidung beeinflusst den Transport."
+      ],
+      [
+        "Vom Wasserverlust zur Leistung",
+        "Multipliziere die ausgeschiedene Masse zuerst mit dem Anteil, der auf der Haut verdunstet. Nur diese Masse geht in die Rechnung zur Verdunstungswärme ein. Multiplizierst du sie mit der Energie pro Gramm und teilst das Ergebnis in Joule durch die Zeit in Sekunden, erhältst du die mittlere Kühlleistung in Watt."
+      ]
+    ],
+    "example": [
+      "Wenn 60 % verdunsten",
+      "Von 300 g verdunsten 0,60 × 300 g = 180 g. Die übrigen 120 g tropfen ab. Die Verdunstung entzieht der Haut 180 g × 2,4 kJ/g = 432 kJ. In einer Stunde entspricht das 432 000 J / 3 600 s = 120 W. Für die vollständige Wärmebilanz kommen die übrigen Wege der Wärmeübertragung hinzu."
+    ],
+    "check": [
+      "Über die Verdunstung sollen im Modell 150 W für eine Stunde abgegeben werden. Welcher Anteil von 300 g Schweiß müsste dafür auf der Haut verdunsten?",
+      "150 J/s × 3 600 s ergeben 540 kJ. Bei 2,4 kJ/g müssen 540 / 2,4 = 225 g verdunsten. Das sind 225 / 300 = 75 %. Eine Messung der gesamten Schweißmenge allein würde diese Kühlleistung nicht belegen."
+    ],
+    "related": [
+      [
+        "Phasenübergänge",
+        "Beim Kondensieren von Wasserdampf wird die zuvor für die Verdunstung benötigte Energie wieder frei. So kann der Dampf Wärme von der Haut zu einer kühleren Oberfläche transportieren."
+      ]
+    ],
+    "sources": [
+      [
+        "Baker · Schweißdrüsen und Temperaturregelung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773238/"
+      ],
+      [
+        "Wie man Verdunstungsverluste misst",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397408/"
+      ],
+      [
+        "Luftbewegung, Feuchtigkeit und Verdunstung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/"
+      ]
+    ]
+  },
+  {
+    "id": "components",
+    "short": "Tagesumsatz",
+    "title": "Wann erhöht eine Stunde mit 300 kcal den Tagesumsatz nur um 240 kcal?",
+    "lead": "Stell dir vor, du hast für alle 24 Stunden bereits den Ruheenergieverbrauch angesetzt. Jetzt kennst du den gesamten Energieumsatz einer einzelnen Stunde mit Bewegung. Welcher Teil dieser Stunde steckt schon in deiner Rechnung?",
+    "body": "Wir ordnen den Energieumsatz eines Tages drei Ursachen zu. Jede davon kann zur selben Zeit beitragen. Deshalb müssen wir genau festlegen, welchen Anteil wir jeweils zählen.",
+    "steps": [
+      [
+        "Ruhe als Ausgangspunkt",
+        "Für die Versorgung der Zellen und die Arbeit der Organe setzen wir hier einen Ruheenergieverbrauch von 1 440 kcal pro Tag an. Verteilt auf 24 Stunden sind das 60 kcal pro Stunde. Wir verwenden diese Rate als rechnerischen Ausgangswert für jede Stunde. Die tatsächliche Leistung kann zum Beispiel im Schlaf davon abweichen."
+      ],
+      [
+        "Bewegung im Alltag und im Training",
+        "Zum Bewegungsanteil zählt nur der zusätzliche Umsatz oberhalb der Ruhe. Er umfasst geplantes Training und die Aktivität außerhalb des Trainings. Für die Alltagsaktivität findest du die Abkürzung NEAT, englisch non-exercise activity thermogenesis. Dazu gehören Wege im Alltag, Hausarbeit und selbst kleine Haltungsänderungen. Ein Spaziergang kann je nach Zweck unter Training oder Alltag fallen. Zähle ihn genau einmal."
+      ],
+      [
+        "Nahrung verarbeiten",
+        "Der thermische Effekt der Nahrung ist der Mehraufwand für Verdauung und weitere Verarbeitung. Im Beispiel erfassen wir diesen Anteil für den ganzen Tag getrennt. Unsere Stundenwerte für Bewegung enthalten deshalb nur Ruhe und Aktivität. Verwendest du stattdessen eine Messung des gesamten Umsatzes nach dem Essen, kann sie die laufende Verarbeitung bereits enthalten."
+      ]
+    ],
+    "example": [
+      "Eine Stunde austauschen",
+      "Der Bruttowert der aktiven Stunde beträgt 300 kcal. Ziehe die bereits gezählten 60 kcal ab. Netto kommen 240 kcal hinzu. Dasselbe ergibt die Rechnung mit 23 × 60 + 300 = 1 680 kcal für Ruhe und diese eine Aktivität. Weitere Alltagsbewegungen kosten netto 120 kcal. Damit kommen wir auf 360 kcal für Bewegung und zusammen mit 200 kcal für die Verarbeitung auf 1 440 + 360 + 200 = 2 000 kcal."
+    ],
+    "check": [
+      "Eine Messung über den ganzen Tag ergibt 2 000 kcal. Davon entfallen 1 440 kcal auf Ruhe und 200 kcal auf die Verarbeitung der Nahrung. Das Training trägt netto 240 kcal bei. Was bleibt im Modell für NEAT?",
+      "2 000 − 1 440 − 200 − 240 = 120 kcal. Ein Fehler im geschätzten Ruhewert würde dabei auch den berechneten Alltagsanteil verändern."
+    ],
+    "related": [
+      [
+        "Differenzmessung",
+        "Eine Restgröße übernimmt die Fehler aller abgezogenen Werte. Setzt du die Ruhe um 50 kcal zu hoch an, liegt der berechnete Rest bei sonst gleichen Zahlen um 50 kcal zu niedrig."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO und UNU · Bestandteile des Energieumsatzes",
+        "https://www.fao.org/4/y5686e/y5686e04.htm"
+      ],
+      [
+        "Alltagsaktivität und NEAT",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6058072/"
+      ],
+      [
+        "Wie eine Aktivitätsstudie Doppelzählungen vermeidet",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3215175/"
+      ]
+    ]
+  },
+  {
+    "id": "factors",
+    "short": "PAR, MET und PAL",
+    "title": "Wie wird aus den Faktoren einzelner Tätigkeiten ein Wert für den ganzen Tag?",
+    "lead": "Du kannst den Tag auch nach Zeitabschnitten zerlegen. Dazu brauchst du für jede Tätigkeit ihre Dauer und die gesamte Stoffwechselleistung während dieser Zeit.",
+    "body": "Tabellen geben die Leistung häufig als Vielfaches eines Bezugswerts an. Um eine Angabe wie „das Dreifache“ in Watt zu übersetzen, musst du zuerst wissen, welche Leistung als einfach zählt.",
+    "steps": [
+      [
+        "PAR für eine Tätigkeit",
+        "Teile die Leistung während einer Tätigkeit durch die Grundumsatzleistung. Das Verhältnis heißt Physical Activity Ratio, kurz PAR. Bei 180 W während der Tätigkeit und 60 W Grundumsatz erhältst du 180 W / 60 W = 3. Die Einheit Watt kürzt sich heraus. Der PAR erfasst die ganze Leistung in diesem Abschnitt. Gegenüber dem Grundumsatz sind es 120 W zusätzlich."
+      ],
+      [
+        "MET verwendet eine andere Bezugsgröße",
+        "Auch das metabolische Äquivalent (MET) beschreibt die Intensität einer Tätigkeit. Der Standard für Erwachsene setzt 1 MET mit einer Sauerstoffaufnahme von 3,5 Millilitern pro Kilogramm Körpermasse und Minute gleich. Bei 10,5 Millilitern pro Kilogramm und Minute erhältst du 10,5 / 3,5 = 3 MET. Die tatsächliche Sauerstoffaufnahme pro Kilogramm unter Grundumsatzbedingungen kann vom Standardwert abweichen. Deshalb darfst du 3 MET nicht einfach als PAR 3 übernehmen."
+      ],
+      [
+        "PAL für den ganzen Tag",
+        "Der Aktivitätsgrad, englisch Physical Activity Level oder PAL, ist der gesamte Tagesumsatz geteilt durch den Grundumsatz für dieselben 24 Stunden. Wie kommst du vom PAR dorthin? Die Energie eines Abschnitts ist Grundumsatzleistung × PAR × Dauer. Addiere alle Abschnitte und teile durch Grundumsatzleistung × 24 h. Die gemeinsame Grundumsatzleistung kürzt sich heraus. Es bleibt die Summe aller Produkte aus PAR und Dauer, geteilt durch 24 h."
+      ],
+      [
+        "Welche Anteile dazugehören",
+        "Ein PAL aus dem gesamten Tagesumsatz schließt den thermischen Effekt der Nahrung ein. Genau diesen Gesamtwert schätzen wir auch aus dem Tagesablauf. Die Verarbeitung der Nahrung lässt sich daraus nicht stundenweise ablesen. Ein eigener Zuschlag für sie würde sie doppelt zählen."
+      ]
+    ],
+    "example": [
+      "Ein Tag aus drei Abschnitten",
+      "Acht Stunden mit PAR 1, zwölf mit PAR 1,5 und vier mit PAR 3 ergeben 8 × 1 + 12 × 1,5 + 4 × 3 = 38 gewichtete Stunden. Der PAL beträgt 38 / 24 ≈ 1,58. Bei 60 W Grundumsatz sind das im Mittel 60 W × 38 / 24 = 95 W."
+    ],
+    "check": [
+      "Du bildest das einfache Mittel der drei Faktoren und erhältst (1 + 1,5 + 3) / 3 ≈ 1,83. Welche Zeitaufteilung hast du damit unterstellt?",
+      "Du gibst jedem Abschnitt dasselbe Gewicht, also acht Stunden. Damit gehen für die Tätigkeit mit PAR 3 doppelt so viele Stunden ein wie vorgesehen. Der berechnete Tagesmittelwert fällt zu hoch aus."
+    ],
+    "related": [
+      [
+        "Gewichtetes Mittel",
+        "Die Anteile 8/24, 12/24 und 4/24 addieren sich zu eins. Multipliziere jeden PAR mit seinem Anteil. Die Summe muss zwischen dem kleinsten und dem größten PAR liegen."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO und UNU · Definition von PAR und PAL",
+        "https://www.fao.org/4/y5686e/y5686e04.htm"
+      ],
+      [
+        "FAO, WHO und UNU · Tagesabläufe in Tabelle 5.1",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "Compendium of Physical Activities · Standardwert für 1 MET",
+        "https://pacompendium.com/corrected-mets/"
+      ]
+    ]
+  },
+  {
+    "id": "schedule",
+    "short": "24 Stunden",
+    "title": "Wie viel Energie steckt unter der Leistungskurve eines ganzen Tages?",
+    "lead": "Von Mitternacht bis Mitternacht gibt es 48 halbe Stunden. Jede bekommt genau eine Tätigkeit. Ein Wechsel ersetzt also immer einen Teil des bisherigen Tages.",
+    "body": "Für die Ausgangsrechnung verwenden wir den geschätzten Grundumsatz von 1 373,79 kcal pro Tag aus dem Schofield-Beispiel. Das sind 1 373,79 / 24 ≈ 57,24 kcal pro Stunde oder rund 66,53 W.",
+    "steps": [
+      [
+        "Eine Fläche für jede halbe Stunde",
+        "Die Höhe einer Stufe ist die Grundumsatzleistung mal PAR, die Breite beträgt 1 800 Sekunden. Beim Kochen mit PAR 2,1 ergeben sich rund 139,71 W. Die Fläche beträgt damit 139,71 J/s × 1 800 s ≈ 251 500 J oder 60,1 kcal. Diese Energie enthält bereits den Grundumsatz der halben Stunde."
+      ],
+      [
+        "Den Ausgangstag nachrechnen",
+        "Acht Stunden Schlaf und acht Stunden am Schreibtisch ergeben 8 × 1 + 8 × 1,5 = 20 gewichtete Stunden. Je eine Stunde Körperpflege, Essen, Kochen, Hausarbeit und Gehen liefern 2,3 + 1,5 + 2,1 + 2,8 + 3,2 = 11,9. Drei Stunden ruhige Freizeit ergänzen 3 × 1,4 = 4,2. Zusammen sind das 24 Stunden auf der Uhr und 36,1 gewichtete Stunden."
+      ],
+      [
+        "Von der Fläche zur mittleren Leistung",
+        "Der PAL beträgt 36,1 / 24 ≈ 1,50417. Rechne mit dem ungerundeten Bruch weiter. Für den Tag ergeben sich 1 373,79 kcal × 36,1 / 24 ≈ 2 066,41 kcal. Multiplizierst du mit 4 184 J/kcal und teilst durch 86 400 s, erhältst du im Mittel 100,07 W. Das ist die mittlere Stoffwechselleistung des ganzen Körpers."
+      ],
+      [
+        "Wie repräsentativ ist ein Tag?",
+        "Die Faktoren stammen aus einem Rechenbeispiel der FAO, WHO und UNU für Gruppen von Erwachsenen. Schon Schlaf mit PAR 1 ist eine Näherung. Ein einzelner Zeitplan sagt wenig über den üblichen Umsatz, wenn sich Arbeits- und freie Tage unterscheiden. Dafür müsstest du verschiedene Tagesabläufe nach ihrer Häufigkeit gewichten."
+      ]
+    ],
+    "example": [
+      "Warum die Originaltabelle 36,7 ergibt",
+      "Die erste Tagesrechnung in Tabelle 5.1 enthält eine Stunde Autofahrt mit PAR 2,0. In unserem Beispiel entfällt diese Stunde auf ruhige Freizeit mit PAR 1,4. Das erklärt den Unterschied von 2,0 − 1,4 = 0,6 gewichteten Stunden. Bei unserem Grundumsatz entspricht das 0,6 × 1 373,79 / 24 ≈ 34,34 kcal."
+    ],
+    "check": [
+      "Du teilst die Stunde Hausarbeit auf zwei getrennte halbe Stunden auf. Alle Tätigkeiten behalten ihre Gesamtdauer. Was ändert sich an der Kurve und am Tagesumsatz?",
+      "Die Stufen stehen an anderen Stellen. Ihre Gesamtfläche bleibt gleich, weil jede Tätigkeit denselben PAR und dieselbe Gesamtdauer behält. Ob die Reihenfolge den tatsächlichen Stoffwechsel beeinflusst, kann das Modell nicht prüfen."
+    ],
+    "related": [
+      [
+        "Numerische Integration",
+        "Bei einer stückweise konstanten Leistung gibt die Summe der Rechteckflächen das Integral exakt wieder. Die Näherung steckt hier schon in der Annahme, dass die Leistung innerhalb einer Stufe konstant ist."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO und UNU · Tagesabläufe und Grundumsatz in Tabellen 5.1 und 5.2",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "FAO, WHO und UNU · Üblicher Tagesumsatz und Beobachtungszeitraum",
+        "https://www.fao.org/4/y5686e/y5686e04.htm"
+      ]
+    ]
+  }
+]

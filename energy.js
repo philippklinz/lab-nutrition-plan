@@ -363,6 +363,34 @@
   action('equal').addEventListener('click', () => fillWeek(true));
   action('uniform').addEventListener('click', () => fillWeek(false));
 
+  for (const controls of document.querySelectorAll('[data-adjust]')) {
+    const id = controls.dataset.adjust;
+    const plate = controls.closest('figure');
+    const inputs = controls.querySelectorAll('input');
+    const digits = model.controls[id].digits ?? 3;
+    function update() {
+      const parameters = {};
+      for (const input of inputs) {
+        parameters[input.dataset.key] = input.valueAsNumber;
+        const label = fmt(input.valueAsNumber,digits)+' '+input.dataset.unit;
+        input.previousElementSibling.value = label;
+        input.setAttribute('aria-valuetext',label);
+      }
+      const result = model.investigations[id](parameters);
+      for (const span of plate.querySelectorAll('[data-reading]')) {
+        span.textContent = fmt(result[span.dataset.reading],digits);
+      }
+      plate.querySelector('[data-motion]').innerHTML = EnergyCharts[id](parameters,result);
+    }
+    controls.addEventListener('input',update);
+    controls.querySelector('[data-initial]').addEventListener('click',()=>{
+      for (const input of inputs) input.value = input.defaultValue;
+      update();
+    });
+    controls.hidden = false;
+    update();
+  }
+
   const resize = new ResizeObserver(entries => {
     for (const { target } of entries) {
       ({ rectangle: power, timeline, week: balance })[target.id]();

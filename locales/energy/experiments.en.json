@@ -1,0 +1,89 @@
+{
+  "lift": {
+    "task": "Lift the crate twice as high. What doubles and what stays the same?",
+    "kg": "Mass",
+    "rise": "Height",
+    "weight": "Weight",
+    "work": "Work on the crate"
+  },
+  "integral": {
+    "task": "Change the power at ten minutes. The dashed line joins only the first and last points. How much energy does this miss?",
+    "middle": "At 10 minutes",
+    "average": "Mean power",
+    "total": "With midpoint",
+    "endpoints": "Endpoints only"
+  },
+  "calorimeter": {
+    "task": "Halve the heat capacity of the instrument. What temperature rise now corresponds to the same sample?",
+    "capacity": "Heat capacity",
+    "delta": "Temperature rise",
+    "captured": "Calorimeter gains",
+    "reaction": "Sample change"
+  },
+  "usable": {
+    "task": "Start with 700 kcal of gross energy. Shift 20 kcal of loss from faeces to urine. Which subtotal changes?",
+    "faeces": "In faeces",
+    "urine": "In urine",
+    "digested": "Digestible energy",
+    "available": "Metabolisable energy"
+  },
+  "breathing": {
+    "task": "Keep flows fixed at 10 and 9.95 L/min. What difference does a change of 0.1 percentage points in expired oxygen make? This tests measurement sensitivity.",
+    "expired": "Expired O₂",
+    "incoming": "O₂ in",
+    "outgoing": "O₂ out",
+    "uptake": "O₂ uptake"
+  },
+  "weir": {
+    "task": "Double both gas flows. Compare power and extrapolated energy at the same ratio. Independent controls allow values outside steady resting conditions.",
+    "oxygen": "O₂ uptake",
+    "carbon": "CO₂ output",
+    "rate": "Expenditure",
+    "power": "Power",
+    "daily": "At this rate for 24 h"
+  },
+  "field": {
+    "task": "Mean CO₂ production is 360 L per day. How sensitive is the estimate to the assumed ratio of gases?",
+    "rq": "Assumed RQ",
+    "oxygen": "Inferred O₂ use",
+    "daily": "Mean daily expenditure"
+  },
+  "heat": {
+    "task": "Metabolic power is 500 W and the crank receives 100 W. Find a rate of heat loss that leaves thermal energy unchanged even after 20 minutes.",
+    "exported": "Heat loss",
+    "minutes": "Duration",
+    "retained": "Heat storage rate",
+    "change": "Thermal energy change"
+  },
+  "evaporation": {
+    "task": "The body produces 300 g of sweat in one hour. Vary only the fraction evaporating on the skin. The rest drips off.",
+    "fraction": "Fraction evaporated",
+    "evaporated": "Mass evaporated",
+    "cooling": "Evaporative heat loss",
+    "power": "Average cooling power"
+  },
+  "replacement": {
+    "task": "Replace an activity with walking at PAR 3.2. Vary the PAR of the displaced activity. This example uses a basal rate of 1,440 kcal/d.",
+    "duration": "Duration",
+    "previous": "Previous PAR",
+    "before": "Previous activity",
+    "after": "Walking",
+    "difference": "Change in day total"
+  },
+  "adaptation": {
+    "task": "Start with a surplus of 700 kcal per week. What happens when expenditure responds to the accumulated change in stores? The dashed line shows the case without feedback.",
+    "weeks": "Weeks",
+    "percent": "Feedback per week",
+    "linear": "No feedback",
+    "stored": "Change in stores",
+    "next": "Next week’s balance"
+  },
+  "uncertainty": {
+    "task": "The estimates are 2,200 and 2,100 kcal. Interpret errors first as absolute bounds and then separately as independent standard uncertainties. What can each interpretation tell you about the sign?",
+    "intakeError": "Intake ±",
+    "outputError": "Expenditure ±",
+    "min": "Lower bound",
+    "max": "Upper bound",
+    "standard": "Alternative · standard uncertainty"
+  }
+}

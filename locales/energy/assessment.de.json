@@ -1,0 +1,512 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Erkläre die Beobachtungen in eigenen Worten. Für die Rechnungen genügen die vier Grundrechenarten. Alle Messwerte und Beobachtungen sind für diesen Test erfunden.",
+    "tasks": [
+      {
+        "chapter": "energy",
+        "prompt": "Zwischen Abendessen und Frühstück schläft Nika acht Stunden. In dieser Zeit gibt ihr Körper Wärme an die kühle Luft ab. Woher kommt die Energie? Nenne eine Tätigkeit, die im Körper auch im Schlaf weitergeht.",
+        "solution": "Der Körper kann chemische Energie aus der letzten Mahlzeit und aus seinen Vorräten nutzen. Zum Beispiel zieht sich der Herzmuskel immer wieder zusammen und pumpt Blut. Dabei wird ein Teil der Energie als Wärme frei.",
+        "rubric": [
+          "Ich nenne eine Quelle für die Energie im Körper.",
+          "Ich gebe ein Beispiel für eine Tätigkeit im Schlaf, die Energie braucht."
+        ]
+      },
+      {
+        "chapter": "lift",
+        "prompt": "Ein Seil zieht einen Korb mit einer Kraft von 60 Newton drei Meter senkrecht nach oben. Wie viel Arbeit verrichtet die Zugkraft am Korb?",
+        "answer": 180,
+        "tolerance": 0,
+        "unit": "J",
+        "solution": "Der Weg zeigt in Richtung der Kraft. Für jeden Meter sind es 60 Joule. Insgesamt ergeben sich 60 N × 3 m = 180 J."
+      },
+      {
+        "chapter": "units",
+        "prompt": "In zwei Töpfen erwärmst du Wasser von 15 auf 25 °C. Topf A enthält einen Liter, Topf B zwei Liter. Betrachte nur das Wasser. Wie viel Energie nimmt das Wasser in B im Vergleich zu A auf?",
+        "options": [
+          "Gleich viel",
+          "Doppelt so viel",
+          "Halb so viel"
+        ],
+        "correct": 1,
+        "solution": "Jeder Liter wird um zehn Grad wärmer. In B musst du zwei Liter um diese zehn Grad erwärmen. Für die doppelte Wassermenge brauchst du bei gleicher Temperaturänderung doppelt so viel Energie."
+      },
+      {
+        "chapter": "power",
+        "prompt": "Zwei Fahrten am Heimtrainer enden mit einer Anzeige in Watt. Vergleiche die Arbeit, die an der Kurbel ankommt. Die Leistung ist während jeder Fahrt gleich geblieben.",
+        "table": [
+          [
+            "Fahrt",
+            "Leistung",
+            "Dauer"
+          ],
+          [
+            "A",
+            "100 W",
+            "60 s"
+          ],
+          [
+            "B",
+            "50 W",
+            "120 s"
+          ]
+        ],
+        "options": [
+          "Beide Fahrten liefern gleich viel Arbeit.",
+          "Fahrt A liefert doppelt so viel Arbeit.",
+          "Fahrt B liefert doppelt so viel Arbeit."
+        ],
+        "correct": 0,
+        "solution": "In A kommen jede Sekunde doppelt so viele Joule an wie in B. Dafür dauert B doppelt so lange. In A sind es 100 W × 60 s = 6 000 J, in B sind es 50 W × 120 s = 6 000 J."
+      },
+      {
+        "chapter": "fuels",
+        "prompt": "Du markierst die sechs Kohlenstoffatome eines Glukosemoleküls mit sechs roten Kugeln. Die Zelle baut die Glukose mit Sauerstoff vollständig zu Kohlendioxid und Wasser ab. Wo findest du die Kugeln am Ende?",
+        "options": [
+          "Alle sechs in einem einzigen CO₂-Molekül",
+          "Je eine in sechs Wassermolekülen",
+          "Je eine in sechs CO₂-Molekülen"
+        ],
+        "correct": 2,
+        "solution": "Die sechs Kohlenstoffatome bleiben erhalten. In CO₂ steht das C für ein Kohlenstoffatom. In Wasser, H₂O, kommt Kohlenstoff gar nicht vor. Also brauchst du sechs CO₂-Moleküle für die sechs Kugeln."
+      },
+      {
+        "chapter": "muscle",
+        "prompt": "Du hältst ein Buch mit ausgestrecktem Arm ganz ruhig. Dein Arm wird müde. Wie viel mechanische Arbeit verrichtest du in dieser Zeit am Buch? Warum braucht dein Muskel trotzdem Energie?",
+        "solution": "Das Buch legt keinen Weg zurück. Kraft mal null Meter ergibt null Joule. Damit der Arm oben bleibt, müssen die Muskeln ständig Spannung halten. Dafür setzen ihre Zellen ATP um.",
+        "rubric": [
+          "Ich begründe die Arbeit von null Joule mit dem fehlenden Weg.",
+          "Ich erkläre, was die Muskeln beim Halten leisten."
+        ]
+      },
+      {
+        "chapter": "organs",
+        "prompt": "Die Leber im Modell hat eine Masse von 2 kg. Wie viel Energie setzt sie in Ruhe an einem Tag um? Nutze die Tabelle.",
+        "table": [
+          [
+            "Organ",
+            "kcal pro kg und Tag"
+          ],
+          [
+            "Herz",
+            "440"
+          ],
+          [
+            "Leber",
+            "200"
+          ]
+        ],
+        "answer": 400,
+        "tolerance": 0,
+        "unit": "kcal/d",
+        "solution": "Für jedes Kilogramm Leber rechnet das Modell mit 200 kcal am Tag. Zwei Kilogramm tragen 2 × 200 = 400 kcal zum Tageswert bei. Die höhere Zahl beim Herzen gilt ebenfalls für ein ganzes Kilogramm."
+      },
+      {
+        "chapter": "evaporation",
+        "prompt": "Zwei Personen bilden gleich viel Schweiß. Bei Lea tropft fast alles ab, bei Sam verdunstet fast alles direkt auf der Haut. Bei wem führt die Verdunstung mehr Wärme ab?",
+        "options": [
+          "Bei Lea",
+          "Bei Sam",
+          "Bei beiden gleich viel"
+        ],
+        "correct": 1,
+        "solution": "Um aus flüssigem Wasser Wasserdampf zu machen, braucht es Energie. Verdunstet der Schweiß auf der Haut, entzieht er ihr Wärme. Ein Tropfen, der erst am Boden verdunstet, kühlt dort."
+      },
+      {
+        "chapter": "balance",
+        "prompt": "An zwei Tagen ändert sich der Energievorrat im Modell wie in der Tabelle. Ist am Ende mehr oder weniger Energie gespeichert als am Anfang? Zeige deine Rechnung und erkläre, warum der zweite Tag allein die Frage nicht beantwortet.",
+        "table": [
+          [
+            "Tag",
+            "Änderung"
+          ],
+          [
+            "1",
+            "+90 kcal"
+          ],
+          [
+            "2",
+            "−60 kcal"
+          ]
+        ],
+        "solution": "Am ersten Tag kommen 90 kcal hinzu. Am zweiten Tag beginnt der Körper also mit 90 kcal mehr als ganz am Anfang. Davon gehen 60 kcal wieder ab. Insgesamt bleiben 90 − 60 = 30 kcal zusätzlich gespeichert.",
+        "rubric": [
+          "Ich bestimme die Änderung über beide Tage mit dem richtigen Vorzeichen.",
+          "Ich erkläre, von welchem Vorrat der zweite Tag ausgeht."
+        ]
+      },
+      {
+        "chapter": "stores",
+        "prompt": "Mit jedem Gramm Glykogen speichert ein Modellkörper drei Gramm Wasser. Seine Vorräte wachsen um 40 g Glykogen samt dem zugehörigen Wasser. Um wie viel steigt die Masse insgesamt? Welcher Teil dient als Energievorrat?",
+        "solution": "Mit 40 g Glykogen kommen 3 × 40 g = 120 g Wasser hinzu. Zusammen sind das 160 g. Nur die 40 g Glykogen liefern beim Abbau Energie. Das Wasser erhöht die Masse auf der Waage.",
+        "rubric": [
+          "Ich rechne Glykogen und Wasser zur gesamten Masse zusammen.",
+          "Ich unterscheide den Energievorrat vom zugehörigen Wasser."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Verfolge, woher die Energie kommt, wohin sie geht und was die Geräte tatsächlich messen. Zeige bei offenen Rechnungen den Rechenweg. Die Versuche und Lebensmittelangaben sind für diesen Test konstruiert.",
+    "tasks": [
+      {
+        "chapter": "boundary",
+        "prompt": "In einer Stunde gelangen 480 kJ verwertbare Energie in einen Modellkörper. Er gibt 70 kJ als äußere Arbeit und 430 kJ als Wärme ab. Seine thermische Energie sinkt dabei um 30 kJ. Nur thermische und chemische Speicher ändern sich. Wie verändert sich der chemische Vorrat?",
+        "options": [
+          "−50 kJ",
+          "−20 kJ",
+          "+10 kJ",
+          "+50 kJ"
+        ],
+        "correct": 2,
+        "solution": "Beide Speicher zusammen ändern sich um 480 − 70 − 430 = −20 kJ. Auf den thermischen Speicher entfallen −30 kJ. Der chemische Speicher muss deshalb um −20 − (−30) = +10 kJ zunehmen."
+      },
+      {
+        "chapter": "atp",
+        "prompt": "Ein Aufbauschritt hat unter den Bedingungen einer Zelle ein ΔG von +65 kJ/mol. Für die ATP-Spaltung gilt ΔG = −45 kJ/mol. Wie viele ATP-Moleküle muss ein Mechanismus pro Aufbauschritt mindestens koppeln, damit das gesamte ΔG negativ wird? Prüfe die beiden entscheidenden Fälle. Warum genügt eine ATP-Spaltung anderswo in der Zelle nicht?",
+        "solution": "Ein ATP ergibt +65 − 45 = +20 kJ/mol. Zwei ATP ergeben +65 − 90 = −25 kJ/mol und sind damit das Minimum. Die Reaktionen müssen über einen gemeinsamen Mechanismus verbunden sein, etwa über ein Zwischenprodukt. Eine unabhängige Spaltung treibt den Aufbau nicht an.",
+        "rubric": [
+          "Ich bestimme das ΔG mit einem ATP.",
+          "Ich belege die kleinste ausreichende Anzahl durch die zweite Rechnung.",
+          "Ich erkläre die nötige Verbindung der Reaktionen."
+        ]
+      },
+      {
+        "chapter": "calorimeter",
+        "prompt": "Ein Heizdraht gibt zur Kalibrierung 18 kJ an ein Kalorimeter ab. Danach verbrennt im gleichen Gerät eine Probe. Die Wärmekapazität bleibt gleich, Verluste sind vernachlässigbar. Wie viel Energie nimmt das Gerät bei der Verbrennung auf?",
+        "table": [
+          [
+            "Durchgang",
+            "Erwärmung"
+          ],
+          [
+            "Heizdraht",
+            "1,5 K"
+          ],
+          [
+            "Probe",
+            "2,5 K"
+          ]
+        ],
+        "answer": 30,
+        "tolerance": 0,
+        "unit": "kJ",
+        "solution": "Die Kalibrierung ergibt 18 kJ ÷ 1,5 K = 12 kJ/K. Bei der Verbrennung nimmt das Gerät 12 kJ/K × 2,5 K = 30 kJ auf. Der Energieänderung der Probe würdest du das umgekehrte Vorzeichen geben."
+      },
+      {
+        "chapter": "usable",
+        "prompt": "Zwei Mahlzeiten liefern je 500 kcal Bruttoenergie. Die Verluste über Stuhl und Urin stehen in der Tabelle, weitere Verluste seien null. Welche Aussage trifft zu?",
+        "table": [
+          [
+            "Mahlzeit",
+            "Stuhl",
+            "Urin"
+          ],
+          [
+            "A",
+            "20 kcal",
+            "30 kcal"
+          ],
+          [
+            "B",
+            "40 kcal",
+            "10 kcal"
+          ]
+        ],
+        "options": [
+          "A liefert mehr verdauliche Energie, beide liefern gleich viel verwertbare Energie.",
+          "B liefert mehr verdauliche Energie, beide liefern gleich viel verwertbare Energie.",
+          "A liefert bei beiden Größen mehr.",
+          "Beide liefern gleich viel verdauliche Energie, B liefert mehr verwertbare Energie."
+        ],
+        "correct": 0,
+        "solution": "Nach Abzug der Stuhlverluste bleiben bei A 480 kcal und bei B 460 kcal verdauliche Energie. Ziehst du jeweils noch die Urinverluste ab, bleiben in beiden Fällen 450 kcal verwertbare Energie."
+      },
+      {
+        "chapter": "food",
+        "prompt": "Eine Portion enthält 50 g Kohlenhydrate und 20 g Protein. Rechne jeweils mit 4 kcal/g. Das Modell setzt für die Verarbeitung 5 bis 10 % der Kohlenhydratenergie und 20 bis 30 % der Proteinenergie an. Berechne die gesamte Spanne des zusätzlichen Umsatzes. Warum kann der kleinere Anteil in Gramm mehr Aufwand verursachen?",
+        "solution": "Die Kohlenhydrate liefern 200 kcal, davon entfallen 10 bis 20 kcal auf die Verarbeitung. Beim Protein ergeben 80 kcal einen Aufwand von 16 bis 24 kcal. Zusammen sind das 26 bis 44 kcal. Der höhere Prozentsatz beim Protein kann die kleinere Ausgangsmenge ausgleichen. Beispielsweise liegen 24 kcal über 20 kcal. Die Bereiche überlappen sich aber.",
+        "rubric": [
+          "Ich berechne den Beitrag der Kohlenhydrate.",
+          "Ich berechne den Beitrag des Proteins.",
+          "Ich nenne die Gesamtspanne und erkläre die mögliche Umkehr der Reihenfolge."
+        ]
+      },
+      {
+        "chapter": "basal",
+        "prompt": "Eine Person liegt nach dem Frühstück 30 Minuten ruhig und setzt dabei 36 kcal um. Eine Formel schätzt ihren Grundumsatz auf 1 500 kcal pro Tag. Rechne die Messung auf 24 Stunden hoch. Beweist der Unterschied einen Fehler der Formel? Begründe deine Antwort mit den Messbedingungen.",
+        "solution": "In 24 Stunden stecken 48 halbe Stunden. Bei gleichbleibender Rate wären das 48 × 36 = 1 728 kcal. Nach dem Frühstück kostet die Verarbeitung der Nahrung Energie. Für die Messung des Grundumsatzes müsste die Person unter anderem nüchtern sein. Aus der Differenz von 228 kcal lässt sich daher kein Fehler dieser Größe ableiten.",
+        "rubric": [
+          "Ich rechne die halbe Stunde bei gleicher Rate auf einen Tag hoch.",
+          "Ich erkläre, wie das Frühstück den Vergleich mit dem Grundumsatz beeinflusst."
+        ]
+      },
+      {
+        "chapter": "breathing",
+        "prompt": "Beide Luftströme sind trocken und auf dieselben Standardbedingungen umgerechnet. Wie viel Sauerstoff nimmt die Person pro Minute auf? Gib drei Nachkommastellen an.",
+        "table": [
+          [
+            "Richtung",
+            "L/min",
+            "O₂"
+          ],
+          [
+            "Ein",
+            "12,0",
+            "20,9 %"
+          ],
+          [
+            "Aus",
+            "11,9",
+            "17,0 %"
+          ]
+        ],
+        "answer": 0.485,
+        "tolerance": 0.0005,
+        "unit": "L/min",
+        "solution": "Pro Minute gelangen 12,0 × 0,209 = 2,508 L O₂ hinein und 11,9 × 0,17 = 2,023 L hinaus. Die Aufnahme beträgt 2,508 − 2,023 = 0,485 L/min. Die Differenz der Prozentsätze allein würde die unterschiedlichen Luftströme übergehen."
+      },
+      {
+        "chapter": "ratio",
+        "prompt": "Nach einem Sprint werden am Mund kurzzeitig 2,4 L/min CO₂-Abgabe und 2,0 L/min O₂-Aufnahme gemessen. Welchen Schluss lässt diese Messung zu?",
+        "options": [
+          "Der RER ist 0,83, weil die O₂-Aufnahme im Zähler steht.",
+          "Der RQ der Zellen beträgt sicher 1,20.",
+          "Ein Wert über 1 beweist einen Messfehler.",
+          "Der RER ist 1,20. Der Brennstoffmix lässt sich daraus hier nicht sicher ablesen."
+        ],
+        "correct": 3,
+        "solution": "Der RER am Mund ist 2,4 ÷ 2,0 = 1,20. Kurz nach Belastung können veränderte Atmung und die Freisetzung von CO₂ aus Puffersystemen die Abgabe erhöhen. Der Gasaustausch am Mund kann dann vom Verhältnis der Gase beim Abbau der Brennstoffe in den Zellen abweichen."
+      },
+      {
+        "chapter": "schedule",
+        "prompt": "Ein Tag ist vollständig in drei Zeitblöcke aufgeteilt. Der Grundumsatz beträgt 1 440 kcal pro Tag. Welchen Tagesumsatz ergibt die Tabelle? Die Faktoren enthalten bereits den gesamten Aufwand der jeweiligen Zeit.",
+        "table": [
+          [
+            "Tätigkeit",
+            "Stunden",
+            "PAR"
+          ],
+          [
+            "Schlafen",
+            "8",
+            "1,0"
+          ],
+          [
+            "Sitzen",
+            "14",
+            "1,5"
+          ],
+          [
+            "Gehen",
+            "2",
+            "3,2"
+          ]
+        ],
+        "answer": 2124,
+        "tolerance": 0,
+        "unit": "kcal",
+        "solution": "Pro Stunde sind es im Grundumsatz 1 440 ÷ 24 = 60 kcal. Die Zeitanteile ergeben 8 × 1 + 14 × 1,5 + 2 × 3,2 = 35,4 Stunden auf dem Niveau des Grundumsatzes. Daraus folgen 35,4 × 60 = 2 124 kcal."
+      },
+      {
+        "chapter": "components",
+        "prompt": "Ein Protokoll setzt für 24 Stunden Ruhe 1 680 kcal an. Eine Stunde davon wurde durch Radfahren mit einem Bruttoumsatz von 350 kcal ersetzt. Zusätzlich fallen 160 kcal für die Verarbeitung der Nahrung an, die in beiden Raten fehlen. Alles andere bleibt gleich. Berechne den Tagesumsatz. Was wäre beim einfachen Addieren aller drei Zahlen doppelt enthalten?",
+        "solution": "Eine Ruhestunde kostet 1 680 ÷ 24 = 70 kcal. Die 350 kcal erfassen bereits den gesamten Umsatz der Fahrstunde ohne Nahrungseffekt. Deshalb entfällt die bisher angesetzte Ruhestunde. Die Rechnung ergibt 1 680 − 70 + 350 + 160 = 2 120 kcal.",
+        "rubric": [
+          "Ich bestimme den Ruheumsatz für eine Stunde.",
+          "Ich begründe, warum der Bruttowert die Ruhestunde ersetzt.",
+          "Ich berechne die Tagessumme mit einmaligem Aufwand für die Nahrung."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Verwende einen Taschenrechner und erläutere bei offenen Aufgaben deine Annahmen, Rechnungen und Schlüsse. Alle Versuchs- und Studiendaten in diesem Test sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "integral",
+        "prompt": "Der Sensor speichert nur drei Messpunkte. Zwischen benachbarten Punkten verlaufe die Leistung linear. Welche Energie wurde über das gesamte Messfenster umgesetzt? Beachte die ungleichen Zeitabstände.",
+        "table": [
+          [
+            "Minute",
+            "Leistung"
+          ],
+          [
+            "0",
+            "80 W"
+          ],
+          [
+            "2",
+            "240 W"
+          ],
+          [
+            "5",
+            "120 W"
+          ]
+        ],
+        "answer": 51.6,
+        "tolerance": 0.001,
+        "unit": "kJ",
+        "solution": "Die ersten 120 s haben eine mittlere Leistung von (80 + 240) ÷ 2 = 160 W, die nächsten 180 s von (240 + 120) ÷ 2 = 180 W. Die Flächen ergeben 19 200 J + 32 400 J = 51,6 kJ. Ein einfaches Mittel der drei Messwerte gewichtet die Zeitabschnitte falsch."
+      },
+      {
+        "chapter": "coupling",
+        "prompt": "In einer Probe isolierter Mitochondrien bleibt die ATP-Produktion pro Minute konstant, während die O₂-Aufnahme steigt. Das Substrat bleibt gleich. Welche Veränderung könnte diesen Befund erklären?",
+        "options": [
+          "Die ATP-Ausbeute pro aufgenommenem O₂ steigt.",
+          "Mehr Protonen fließen an der ATP-Synthase vorbei zurück in die Matrix.",
+          "Pro ATP müssen bei sonst unveränderter Kopplung weniger Protonen durch die Synthase fließen.",
+          "Die Atmungskette stellt den Elektronentransport vollständig ein."
+        ],
+        "correct": 1,
+        "solution": "Gleich viel ATP bei mehr O₂ bedeutet weniger ATP pro O₂. Ein Leck lässt einen Teil der Protonen ohne ATP-Bildung zurückströmen. Die Atmungskette kann das durch höheren Umsatz ausgleichen. Die Messung passt dazu, beweist den Weg der Protonen aber noch nicht."
+      },
+      {
+        "chapter": "weir",
+        "prompt": "Eine ruhende Person nimmt im stabilen Zustand über 20 Minuten insgesamt 7,0 L O₂ auf und gibt 5,6 L CO₂ ab. Beide Volumina gelten für trockenes Gas unter denselben Standardbedingungen. Berechne die mittlere Stoffwechselleistung mit der verkürzten Weir-Gleichung. Runde erst am Ende auf zwei Nachkommastellen.",
+        "answer": 117.78,
+        "tolerance": 0.005,
+        "unit": "W",
+        "solution": "Über das gesamte Intervall ergeben sich 3,941 × 7,0 + 1,106 × 5,6 = 33,7806 kcal. Mit 4 184 J/kcal und 1 200 s erhältst du 33,7806 × 4 184 ÷ 1 200 ≈ 117,78 W. Die Eingaben waren Gesamtvolumina. Ein weiterer Faktor für Minuten wäre doppelt gezählt."
+      },
+      {
+        "chapter": "field",
+        "prompt": "Doppelt markiertes Wasser ergibt über zwölf Tage eine mittlere CO₂-Produktion von 315 L pro Tag. Gruppe A setzt für den mittleren RQ 0,75 an, Gruppe B für dieselben Daten 0,90. Leite für beide die O₂-Menge und den Tagesumsatz nach der verkürzten Weir-Gleichung her. Woher kommt die Differenz? Kann die Messung zwischen den Annahmen entscheiden?",
+        "solution": "Aus RQ = CO₂ ÷ O₂ folgen 315 ÷ 0,75 = 420 und 315 ÷ 0,90 = 350 L O₂ pro Tag. Mit 3,941 × O₂ + 1,106 × 315 ergeben sich für A 2 003,61 und für B 1 727,74 kcal pro Tag. Der kleinere RQ verlangt bei gleicher CO₂-Menge mehr O₂ und erhöht die Schätzung um 275,87 kcal pro Tag. Die Isotopendaten liefern hier keine unabhängige O₂-Menge. Zur Auswahl bräuchte man weitere Informationen über den Brennstoffmix.",
+        "rubric": [
+          "Ich bestimme beide O₂-Mengen aus dem Quotienten.",
+          "Ich berechne beide Tagesumsätze mit passenden Einheiten.",
+          "Ich erkläre die Richtung der Differenz bei gleichem CO₂.",
+          "Ich benenne die fehlende unabhängige Information."
+        ]
+      },
+      {
+        "chapter": "cycling",
+        "prompt": "Die Tabelle zeigt stabile Mittelwerte eines Ergometertests. Berechne den Brutto- und Nettowirkungsgrad auf Stufe B sowie den Differenzwirkungsgrad von A nach B. Welche Kennzahl prüft die Behauptung, für jedes zusätzliche Watt an der Kurbel seien in diesem Intervall vier weitere Watt Stoffwechselleistung nötig?",
+        "table": [
+          [
+            "Stufe",
+            "Kurbel",
+            "Stoffwechsel"
+          ],
+          [
+            "Ruhe",
+            "0 W",
+            "80 W"
+          ],
+          [
+            "A",
+            "70 W",
+            "400 W"
+          ],
+          [
+            "B",
+            "140 W",
+            "680 W"
+          ]
+        ],
+        "solution": "Brutto ergibt sich 140 ÷ 680 ≈ 20,6 %. Netto ziehst du die Ruhe ab und erhältst 140 ÷ (680 − 80) ≈ 23,3 %. Für den Schritt von A nach B gilt (140 − 70) ÷ (680 − 400) = 70 ÷ 280 = 25 %. Der Kehrwert dieses Differenzwirkungsgrads ist vier. Das bestätigt die Behauptung im Mittel zwischen diesen Stufen. Über den Verlauf dazwischen fehlen Messpunkte.",
+        "rubric": [
+          "Ich berechne den Bruttowirkungsgrad von B.",
+          "Ich berücksichtige beim Nettowert die Ruhe.",
+          "Ich bilde für den Differenzwert beide Leistungsänderungen.",
+          "Ich prüfe die Behauptung mit der passenden Kennzahl."
+        ]
+      },
+      {
+        "chapter": "heat",
+        "prompt": "Während einer Fahrt setzt der Körper 600 W um und gibt 120 W an die Kurbel ab. In den ersten acht Minuten gibt er insgesamt 420 W Wärme nach außen ab. Danach steigt die Wärmeabgabe auf 520 W. Die übrigen Leistungen bleiben gleich. Wie viel thermische Energie gewinnt der Körper zunächst und wie lange dauert es ab dem Wechsel, bis der Ausgangswert wieder erreicht ist?",
+        "solution": "Nach der äußeren Arbeit bleiben 600 − 120 = 480 W Wärmebildung. Zunächst werden 480 − 420 = +60 W gespeichert, in acht Minuten also 60 × 480 = 28 800 J. Danach beträgt die Speicherleistung 480 − 520 = −40 W. Für den Abbau der 28 800 J braucht es 28 800 ÷ 40 = 720 s oder zwölf weitere Minuten.",
+        "rubric": [
+          "Ich berechne die anfängliche Speicherleistung mit Vorzeichen.",
+          "Ich rechne sie in gespeicherte Energie um.",
+          "Ich berechne aus der zweiten Rate die Zeit bis zum Ausgleich."
+        ]
+      },
+      {
+        "chapter": "replacement",
+        "prompt": "In einem 24-Stunden-Plan mit 1 680 kcal Grundumsatz pro Tag ersetzt eine Gruppe 45 Minuten Sitzen durch Gehen. Am selben Tag entfallen dafür 30 Minuten Hausarbeit zugunsten von Sitzen. Der Rest bleibt gleich. Berechne die beiden Änderungen, ihren gemeinsamen Effekt auf den Tagesumsatz und die Änderung des PAL. Warum reicht der Bruttowert des Gehens für die Beurteilung nicht aus?",
+        "table": [
+          [
+            "Tätigkeit",
+            "PAR"
+          ],
+          [
+            "Sitzen",
+            "1,5"
+          ],
+          [
+            "Gehen",
+            "3,2"
+          ],
+          [
+            "Hausarbeit",
+            "2,8"
+          ]
+        ],
+        "solution": "Die Basis beträgt 1 680 ÷ 24 = 70 kcal/h. Der erste Tausch ergibt 70 × 0,75 × (3,2 − 1,5) = +89,25 kcal. Der zweite ergibt 70 × 0,5 × (1,5 − 2,8) = −45,5 kcal. Der Tagesumsatz steigt um 43,75 kcal. Der Bruttowert von 168 kcal für das Gehen lässt sowohl den vorherigen Aufwand fürs Sitzen als auch die entfallene Hausarbeit außer Acht. Der PAL steigt um 43,75 ÷ 1 680 ≈ 0,026.",
+        "rubric": [
+          "Ich bestimme den Mehrumsatz des ersten Tauschs.",
+          "Ich bestimme den Minderumsatz des zweiten Tauschs.",
+          "Ich bilanziere den Tag und erkläre, welche Zeiten ersetzt werden.",
+          "Ich bestimme die Änderung des PAL."
+        ]
+      },
+      {
+        "chapter": "adaptation",
+        "prompt": "Ein Modell startet mit E = 0 kcal zusätzlicher Speicherenergie. Jede Woche gilt E(neu) = E(alt) + 600 kcal − 0,20 × E(alt). Bestimme den Stand nach zwei Wochen und den Gleichgewichtswert. Zeige anhand des Abstands zum Gleichgewicht, ob das Modell dorthin zurückkehrt, wenn E einmalig auf 3 500 kcal gesetzt wird.",
+        "solution": "Nach einer Woche sind es 600 kcal, nach zwei Wochen 600 + 600 − 120 = 1 080 kcal. Aus 600 − 0,20 × E = 0 folgt E = 3 000 kcal. Ziehst du 3 000 auf beiden Seiten der Wochenformel ab, erhältst du E(neu) − 3 000 = 0,8 × (E(alt) − 3 000). Von 500 kcal Abstand bleiben erst 400, dann 320 kcal. Das Modell nähert sich von oben wieder dem Gleichgewicht.",
+        "rubric": [
+          "Ich führe zwei aufeinanderfolgende Schritte aus.",
+          "Ich setze die Wochenänderung für das Gleichgewicht gleich null.",
+          "Ich leite den Faktor für den verbleibenden Abstand her.",
+          "Ich erkläre den Verlauf nach der Störung mit einem Zahlenbeispiel."
+        ]
+      },
+      {
+        "chapter": "uncertainty",
+        "prompt": "Für denselben Tag werden 2 300 ± 80 kcal Zufuhr und 2 180 ± 60 kcal Umsatz angegeben. Behandle die Angaben zuerst als feste Fehlergrenzen, dann als unabhängige Standardunsicherheiten. Was folgt jeweils für die Bilanz und ihr Vorzeichen? Betrachte getrennt davon den Fall, dass beide Geräte genau 50 kcal zu viel anzeigen.",
+        "solution": "Der Schätzwert ist +120 kcal. Die festen Grenzen ergeben 2 220 − 2 240 = −20 und 2 380 − 2 120 = +260 kcal. Beide Vorzeichen sind möglich. Unabhängige Standardunsicherheiten ergeben √(80² + 60²) = 100 kcal. Der Bereich von einer Standardunsicherheit um die Schätzung reicht von +20 bis +220 kcal, ist aber keine feste Grenze. Ein negativer Wert bleibt möglich. Derselbe additive Fehler kürzt sich heraus, denn 2 250 − 2 130 ergibt ebenfalls +120 kcal.",
+        "rubric": [
+          "Ich bestimme beide Extremwerte der Bilanz.",
+          "Ich kombiniere die unabhängigen Standardunsicherheiten.",
+          "Ich erkläre die Aussagekraft beider Ergebnisse für das Vorzeichen.",
+          "Ich begründe die Wirkung des gemeinsamen Fehlers."
+        ]
+      },
+      {
+        "chapter": "reference",
+        "prompt": "Über 14 Tage ergibt doppelt markiertes Wasser im Mittel 2 200 kcal pro Tag. Ein Team vergleicht damit nur den ersten Bürotag der Tabelle und behauptet, die Protokolle unterschätzten jeden Tag um 200 kcal. Prüfe das mit allen Daten. Könnten sich selbst bei übereinstimmenden Mittelwerten Fehler der beiden Tagestypen verdecken? Konstruiere ein Zahlenbeispiel und schlage eine unabhängige Prüfung für einzelne Tage vor. Nenne auch eine Grenze dieser Prüfung.",
+        "table": [
+          [
+            "Tagestyp",
+            "Tage",
+            "Protokoll je Tag"
+          ],
+          [
+            "Büro",
+            "10",
+            "2 000 kcal"
+          ],
+          [
+            "Ausflug",
+            "4",
+            "2 700 kcal"
+          ]
+        ],
+        "solution": "Die Protokolle ergeben (10 × 2 000 + 4 × 2 700) ÷ 14 = 2 200 kcal pro Tag. Das Isotopenmittel sagt nichts über den ersten Bürotag allein. Auch echte Werte von 2 100 und 2 450 kcal ergäben dasselbe Mittel. Zehnmal 100 kcal Unterschätzung und viermal 250 kcal Überschätzung heben sich auf. Man könnte beide Tagesabläufe mehrfach in einer Stoffwechselkammer nachstellen und den Gasaustausch jeweils 24 Stunden messen. Die Kammer kann allerdings die Bewegungsmöglichkeiten verändern.",
+        "rubric": [
+          "Ich gewichte die Protokolle nach der Zahl der Tage.",
+          "Ich erkläre die zeitliche Grenze der Isotopenmessung.",
+          "Ich konstruiere gegenläufige Fehler, deren gewichtete Summe null ist.",
+          "Ich nenne eine unabhängige Messung mit passendem Zeitfenster und eine Grenze."
+        ]
+      }
+    ]
+  }
+]

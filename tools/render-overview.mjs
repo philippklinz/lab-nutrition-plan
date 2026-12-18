@@ -14,6 +14,7 @@ const labs = { digestion: digestionFields, metabolism: metabolismFields, energy:
 // Blocks three and four are subject-specific. Every course opens with
 // foundations and structure and finishes with nutrition and assessment.
 const courses = {
+  energy: ['measurement','activity'],
   carbohydrates: ['digestion','energy'],
   fats: ['transport','energy'],
   protein: ['function','synthesis']
@@ -63,7 +64,7 @@ function render(edition, page) {
   fields.extras = lab ? `
   <link rel="stylesheet" href="lab.css">${course ? `\n  <link rel="stylesheet" href="course.css">\n  <script defer src="assessment.js"></script>` : ''}
   <link rel="stylesheet" href="${page}.css">${['energy', 'carbohydrates', 'fats', 'protein'].includes(page) ? `\n  <script defer src="${page}-model.js"></script>` : ''}
-  <script defer src="${page}.js"></script>` : '';
+  ${page==='energy' ? '<script defer src="energy-charts.js"></script>\n  ' : ''}<script defer src="${page}.js"></script>` : '';
   if (page === 'metabolism') fields.extras += `
   <link rel="stylesheet" href="metabolism-chapters.css">
   <script defer src="metabolism-chapters.js"></script>`;

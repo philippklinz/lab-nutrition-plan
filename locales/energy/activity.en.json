@@ -1,0 +1,353 @@
+[
+  {
+    "id": "muscle",
+    "short": "Muscle force",
+    "title": "Why does your muscle need ATP when the crate stays perfectly still?",
+    "lead": "You pause halfway through lifting the crate. Your hands still exert an upward force. The crate now travels zero metres, so the work you do on it is zero.",
+    "body": "Contraction means that a muscle actively generates force. It can shorten or stay the same length. What does holding the load cost?",
+    "steps": [
+      [
+        "Where force comes from",
+        "A muscle fibre is a long cell with repeating sections called sarcomeres. In each sarcomere, thin strands of a protein called actin extend between thicker strands of myosin. Myosin molecules have movable heads. A nerve signal triggers the release of calcium ions from a store inside the cell. This causes proteins to move aside, exposing binding sites on actin."
+      ],
+      [
+        "One cycle per ATP",
+        "A primed myosin head binds to actin. It pivots, pulling on the strand. When a new ATP molecule binds, the head releases the actin. Splitting this ATP into ADP and phosphate returns the head to its starting position. It can bind again. Different heads go through this cycle at different times. This maintains tension while individual heads let go."
+      ],
+      [
+        "Force at constant length",
+        "During lifting, the strands can slide past each other and the sarcomeres can shorten. When a muscle generates force while its overall length stays constant, this is called an isometric contraction. The heads continue to bind and release. Pumping calcium ions back into storage also requires ATP."
+      ],
+      [
+        "Work inside the body",
+        "A tendon connects muscle to bone. It can stretch like a spring. Ito and colleagues used ultrasound to study a shin muscle in nine people. As force built up, the bundles of muscle fibres they observed shortened from 90 to 76 mm on average, even though the ankle angle stayed fixed. The bundles stretched the tendon. This stored some of the internal work as elastic energy."
+      ]
+    ],
+    "example": [
+      "One stationary crate, two calculations",
+      "Holding a 10 kg crate requires a force of 98.1 N. With no displacement, this gives 98.1 N × 0 m = 0 J. Suppose your body uses 30 W more while holding the crate than with empty hands. In 20 s the extra cost is 30 J/s × 20 s = 600 J. Testing that assumption would require a separate measurement of metabolic rate."
+    ],
+    "check": [
+      "You lift the crate 0.5 m and then hold it for twice as long as before. How much does the longer hold add to the work done on the crate?",
+      "It adds 0 J. Each lift requires 98.1 N × 0.5 m = 49.05 J of external work. You need more information to calculate how much ATP the muscle fibres use during the extra time."
+    ],
+    "related": [
+      [
+        "Elasticity",
+        "For an ideal spring, force rises in proportion to extension. The area under the force–displacement curve gives the stored energy. Tendon measurements can test how well this assumption holds."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Actin, myosin and calcium in muscle",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+      ],
+      [
+        "Russ et al. · ATP turnover when developing and maintaining force",
+        "https://pubmed.ncbi.nlm.nih.gov/11788378/"
+      ],
+      [
+        "Ito et al. · Ultrasound measurements of shortening inside a muscle",
+        "https://pubmed.ncbi.nlm.nih.gov/9760310/"
+      ]
+    ]
+  },
+  {
+    "id": "cycling",
+    "short": "Efficiency",
+    "title": "What does a reading of 100 watts on an exercise bike measure?",
+    "lead": "On a cycle ergometer you pedal against adjustable resistance. A reading of 100 W means that you deliver 100 J of mechanical work to the machine through the crank every second.",
+    "body": "To find out how much chemical energy your body uses, you need a second quantity. At a steady workload, one way to estimate metabolic power is to measure respiratory gases.",
+    "steps": [
+      [
+        "The fraction that reaches the crank",
+        "Divide external power by total metabolic power over the same period. This fraction is gross efficiency. Its symbol is the Greek letter η, pronounced eta. At 100 W of external power and 500 W in total, η = 100 W / 500 W = 0.20 = 20%. Conversely, given this efficiency you can calculate metabolic power as 100 W / 0.20 = 500 W."
+      ],
+      [
+        "Where the rest of the energy goes",
+        "In 30 minutes or 1,800 s your body uses 500 J/s × 1,800 s = 900 kJ, about 215 kcal. The crank receives 180 kJ. If the body’s kinetic energy stays constant on average and there is no other external work, the remaining 720 kJ appear as heat. This corresponds to 400 W. How quickly the heat leaves your body is a separate question."
+      ],
+      [
+        "Subtracting resting expenditure",
+        "The 500 W already include the energy used for breathing, circulation and other ongoing processes. For net efficiency, subtract the previously measured resting value from the denominator. At a resting power of 80 W, this gives 100 / (500 − 80) ≈ 23.8%. The numerator stays the same."
+      ],
+      [
+        "Comparing two workloads",
+        "Delta efficiency is the increase in external power divided by the increase in metabolic power. You need two measurements, each at a steady workload. Pedalling rate and measurement duration should be comparable."
+      ]
+    ],
+    "example": [
+      "An extra 50 W at the crank",
+      "Suppose external power rises from 100 to 150 W and metabolic power from 500 to 700 W. Delta efficiency is (150 − 100) / (700 − 500) = 25%. Gross efficiency at the second workload is 150 / 700 ≈ 21.4%."
+    ],
+    "check": [
+      "What delta efficiency do you get if you first subtract the same 80 W of resting power at both workloads?",
+      "The difference is still (700 − 80) − (500 − 80) = 200 W. Delta efficiency therefore stays at 25%. A common offset cancels when you take the difference."
+    ],
+    "related": [
+      [
+        "Slope of a straight line",
+        "Plot external power on the vertical axis against metabolic power on the horizontal axis. Delta efficiency is the slope between two measurements. Gross efficiency is the slope from the origin to a single point."
+      ]
+    ],
+    "sources": [
+      [
+        "Measuring efficiency in cycling",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3659296/"
+      ],
+      [
+        "Comparison of measurement methods and their limitations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6557926/"
+      ],
+      [
+        "Energy balance during exercise and heat production",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397408/"
+      ]
+    ]
+  },
+  {
+    "id": "heat",
+    "short": "Heat balance",
+    "title": "How can the body produce 400 watts of heat but lose only 350 watts?",
+    "lead": "While cycling, you are generating 400 J of heat every second. If only 350 J reach the room each second, 50 J remain in the body each second.",
+    "body": "For the heat balance we track just the body’s thermal energy. This can rise at the same time as its chemical energy stores decline.",
+    "steps": [
+      [
+        "Across the skin",
+        "When your hand touches a cooler metal handle, energy flows into the handle through direct contact. This is conduction. When air warmed by your skin moves away, it carries energy with it. This is convection. Your skin and surroundings also exchange thermal radiation even without contact. Near a hot wall your body may gain energy overall through radiation."
+      ],
+      [
+        "Another route through water",
+        "When sweat evaporates, energy leaves your skin with the water vapour. The air you breathe out also carries energy away after picking up heat and moisture. Add all outward transfers and subtract all inward transfers. We call the result net heat loss. If you have already included heat gained from the surroundings, subtracting it again would count it twice."
+      ],
+      [
+        "Calculating the change in the body",
+        "First subtract external power from metabolic power. As on the ergometer, we assume kinetic energy stays constant on average. The difference is the rate of heat production. Subtract the rate of net heat loss to get the rate of heat storage. A positive value means warming, a negative one cooling. If the storage rate remains zero, heat production and heat loss are in balance."
+      ]
+    ],
+    "example": [
+      "The first ten minutes",
+      "With 500 W of metabolic power, 100 W at the crank and 350 W of net heat loss, the storage rate is 500 − 100 − 350 = 50 W. In 600 s thermal energy rises by 50 J/s × 600 s = 30 kJ. This total alone cannot tell you the temperature at a particular point in a muscle or on the skin."
+    ],
+    "check": [
+      "Net heat loss then rises to 500 W. Heat production stays at 400 W. How long does it take to lose the 30 kJ stored earlier in the model?",
+      "The storage rate is 400 − 500 = −100 W. The body loses 100 J each second. Losing 30,000 J takes 300 s or five minutes. The change across both periods is zero, even though it was clearly positive partway through."
+    ],
+    "related": [
+      [
+        "Heat capacity",
+        "For an object at a uniform temperature, divide the energy absorbed by its heat capacity to find the temperature rise. Skin, muscle and internal organs can warm at different rates."
+      ]
+    ],
+    "sources": [
+      [
+        "Measuring heat production and heat exchange separately",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397408/"
+      ],
+      [
+        "How the body regulates its temperature",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/"
+      ]
+    ]
+  },
+  {
+    "id": "evaporation",
+    "short": "Evaporation",
+    "title": "How much heat do 300 grams of sweat draw from your skin?",
+    "lead": "Two people each produce 300 g of sweat in an hour. One person’s skin keeps drying. The other person’s sweat drips onto the floor. They lose the same amount of water through sweat. How much of it cools them by evaporation?",
+    "body": "To pass from liquid water to water vapour, water molecules must overcome the attraction of their neighbours. They can draw the energy needed from the skin. This can happen well below the boiling point.",
+    "steps": [
+      [
+        "Energy per gram",
+        "The energy needed for this change of state is the latent heat of vaporisation. At skin temperature we use about 2.4 kJ per gram of water. We treat sweat as water and assume the skin supplies all the energy for evaporation. Drops falling from your skin do carry some heat away. If they evaporate later on the floor, they draw the energy for evaporation from the floor and its surroundings."
+      ],
+      [
+        "Why the fraction varies",
+        "Some of the air around you is water vapour. The pressure exerted by this component is called water vapour pressure. When it is higher next to wet skin than in the surrounding air, water vapour can move outwards. More humid air at the same temperature reduces this difference. Air movement can replace the moist air next to the skin with drier air. Clothing also affects transport."
+      ],
+      [
+        "From water loss to power",
+        "First multiply the mass of sweat produced by the fraction evaporating on the skin. Only this mass enters the calculation of evaporative heat loss. Multiply it by the energy per gram and divide the result in joules by time in seconds. This gives average cooling power in watts."
+      ]
+    ],
+    "example": [
+      "When 60% evaporates",
+      "Of the 300 g, 0.60 × 300 g = 180 g evaporate. The remaining 120 g drip off. Evaporation draws 180 g × 2.4 kJ/g = 432 kJ from the skin. Over one hour this gives 432,000 J / 3,600 s = 120 W. The full heat balance also includes the other heat transfer routes."
+    ],
+    "check": [
+      "Suppose evaporation alone is to remove 150 W for an hour in the model. What fraction of 300 g of sweat would have to evaporate on the skin?",
+      "150 J/s × 3,600 s gives 540 kJ. At 2.4 kJ/g, the mass that must evaporate is 540 / 2.4 = 225 g. That is 225 / 300 = 75%. Measuring total sweat production alone would not demonstrate this cooling power."
+    ],
+    "related": [
+      [
+        "Phase changes",
+        "When water vapour condenses, it releases the energy previously required for evaporation. Vapour can therefore carry heat from the skin to a cooler surface."
+      ]
+    ],
+    "sources": [
+      [
+        "Baker · Sweat glands and temperature control",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773238/"
+      ],
+      [
+        "Measuring evaporative losses",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397408/"
+      ],
+      [
+        "Air movement, humidity and evaporation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/"
+      ]
+    ]
+  },
+  {
+    "id": "components",
+    "short": "Daily expenditure",
+    "title": "When does an hour that costs 300 kcal add only 240 kcal to the day?",
+    "lead": "Imagine you have already included resting energy expenditure for all 24 hours. Now you know the total energy cost of one active hour. How much of that hour have you already counted?",
+    "body": "We split daily energy expenditure into three components. All three can contribute at the same time. That makes it important to define exactly what each one includes.",
+    "steps": [
+      [
+        "Rest as the baseline",
+        "For the energy used to maintain cells and keep organs working, we assume a resting energy expenditure of 1,440 kcal per day. Spread over 24 hours, that gives 60 kcal per hour. This rate is our baseline for every hour. Actual power can differ, for example during sleep."
+      ],
+      [
+        "Daily movement and exercise",
+        "Only expenditure above rest counts towards activity here. It includes planned exercise and movement outside exercise. The latter is called non-exercise activity thermogenesis, or NEAT. Examples include walking to the shops, housework and even small changes in posture. Depending on its purpose, a walk could count as exercise or everyday movement. Count it once."
+      ],
+      [
+        "Processing food",
+        "The thermic effect of food is the extra energy used in digestion and further processing. We count this separately for the whole day. Our hourly figures for movement therefore include just rest and activity. A measurement of total expenditure after a meal may already include the processing still going on."
+      ]
+    ],
+    "example": [
+      "Replacing one hour",
+      "The gross cost of the active hour is 300 kcal. Subtract the 60 kcal already included. The net addition is 240 kcal. You get the same result by calculating 23 × 60 + 300 = 1,680 kcal for rest and this one activity. Other everyday movement costs another 120 kcal net. That gives 360 kcal for activity. Including 200 kcal for processing food brings the total to 1,440 + 360 + 200 = 2,000 kcal."
+    ],
+    "check": [
+      "A full day’s measurement gives 2,000 kcal. Rest accounts for 1,440 kcal and processing food for 200 kcal. Exercise adds 240 kcal net. How much does that leave for NEAT in the model?",
+      "2,000 − 1,440 − 200 − 240 = 120 kcal. An error in the estimate of resting expenditure would also change this calculated value for everyday movement."
+    ],
+    "related": [
+      [
+        "Measurement by difference",
+        "A residual inherits the errors in all the values subtracted. Overestimating resting expenditure by 50 kcal makes the calculated residual 50 kcal too low if everything else stays the same."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO and UNU · Components of energy expenditure",
+        "https://www.fao.org/4/y5686e/y5686e04.htm"
+      ],
+      [
+        "Everyday activity and NEAT",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6058072/"
+      ],
+      [
+        "How a physical activity study avoids double counting",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3215175/"
+      ]
+    ]
+  },
+  {
+    "id": "factors",
+    "short": "PAR, MET and PAL",
+    "title": "How do ratios for individual activities give one value for the whole day?",
+    "lead": "Another way to divide up a day is by time periods. For each activity you need its duration and the total metabolic power during that time.",
+    "body": "Tables often express power as a multiple of a reference value. To turn a description like “three times as much” into watts, you first need to know what counts as one unit.",
+    "steps": [
+      [
+        "PAR for one activity",
+        "Divide power during an activity by basal metabolic power. This gives the physical activity ratio, or PAR. With 180 W during the activity and 60 W at basal conditions, you get 180 W / 60 W = 3. The watts cancel. PAR covers the entire power during this period. The extra power above the basal rate is 120 W."
+      ],
+      [
+        "MET uses a different reference",
+        "The metabolic equivalent of task (MET) also describes activity intensity. In the standard adult system, 1 MET corresponds to an oxygen uptake of 3.5 millilitres per kilogram of body mass per minute. At 10.5 millilitres per kilogram per minute you get 10.5 / 3.5 = 3 MET. Actual oxygen uptake per kilogram under basal conditions can differ from this standard. You cannot simply treat 3 MET as a PAR of 3."
+      ],
+      [
+        "PAL for the whole day",
+        "Physical activity level, or PAL, is total daily expenditure divided by basal expenditure for the same 24 hours. How do you get there from PAR? The energy for one period is basal power × PAR × duration. Add all the periods and divide by basal power × 24 h. The common basal power cancels. This leaves the sum of all the products of PAR and duration divided by 24 h."
+      ],
+      [
+        "What is included",
+        "A PAL based on total daily expenditure includes the thermic effect of food. Our daily schedule also aims to estimate this total. It cannot tell you the cost of processing food hour by hour. A separate allowance for processing food would count it twice."
+      ]
+    ],
+    "example": [
+      "A day in three periods",
+      "Eight hours at PAR 1, twelve at PAR 1.5 and four at PAR 3 give 8 × 1 + 12 × 1.5 + 4 × 3 = 38 weighted hours. PAL is 38 / 24 ≈ 1.58. With 60 W of basal power, average power is 60 W × 38 / 24 = 95 W."
+    ],
+    "check": [
+      "Taking the simple average of the three ratios gives (1 + 1.5 + 3) / 3 ≈ 1.83. What allocation of time have you assumed?",
+      "You have given each period equal weight, or eight hours each. This gives the activity at PAR 3 twice as many hours as intended. The daily average comes out too high."
+    ],
+    "related": [
+      [
+        "Weighted mean",
+        "The fractions 8/24, 12/24 and 4/24 add up to one. Multiply each PAR by its fraction. The sum must lie between the smallest and largest PAR."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO and UNU · Definitions of PAR and PAL",
+        "https://www.fao.org/4/y5686e/y5686e04.htm"
+      ],
+      [
+        "FAO, WHO and UNU · Daily schedules in Table 5.1",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "Compendium of Physical Activities · Standard value for 1 MET",
+        "https://pacompendium.com/corrected-mets/"
+      ]
+    ]
+  },
+  {
+    "id": "schedule",
+    "short": "24 hours",
+    "title": "How much energy lies under a whole day’s power curve?",
+    "lead": "From midnight to midnight there are 48 half-hour periods. We assign exactly one activity to each. Any change therefore replaces part of the existing day.",
+    "body": "For the initial calculation we use the estimated basal metabolic rate of 1,373.79 kcal per day from the Schofield example. That gives 1,373.79 / 24 ≈ 57.24 kcal per hour, or about 66.53 W.",
+    "steps": [
+      [
+        "An area for each half hour",
+        "The height of each step is basal power times PAR. The width is 1,800 seconds. Cooking at PAR 2.1 gives about 139.71 W. The area is therefore 139.71 J/s × 1,800 s ≈ 251,500 J or 60.1 kcal. This energy already includes basal expenditure for the half hour."
+      ],
+      [
+        "Reconstructing the starting schedule",
+        "Eight hours of sleep and eight hours of desk work give 8 × 1 + 8 × 1.5 = 20 weighted hours. One hour each of personal care, eating, cooking, housework and walking adds 2.3 + 1.5 + 2.1 + 2.8 + 3.2 = 11.9. Three hours of quiet leisure add 3 × 1.4 = 4.2. The total is 24 hours on the clock and 36.1 weighted hours."
+      ],
+      [
+        "From area to average power",
+        "PAL is 36.1 / 24 ≈ 1.50417. Keep the unrounded fraction for the next step. Daily expenditure is 1,373.79 kcal × 36.1 / 24 ≈ 2,066.41 kcal. Multiply by 4,184 J/kcal and divide by 86,400 s to get 100.07 W on average. This is the average metabolic power of the whole body."
+      ],
+      [
+        "How representative is one day?",
+        "The ratios come from a worked example for groups of adults published by FAO, WHO and UNU. Even the value of 1 for sleep is an approximation. When working days differ from days off, a single schedule tells you little about usual expenditure. To estimate that, weight the different types of days by how often they occur."
+      ]
+    ],
+    "example": [
+      "Why the original table gives 36.7",
+      "The first schedule in Table 5.1 includes an hour of driving at PAR 2.0. In our example this hour goes to quiet leisure at PAR 1.4. This explains the difference of 2.0 − 1.4 = 0.6 weighted hours. At our basal rate that corresponds to 0.6 × 1,373.79 / 24 ≈ 34.34 kcal."
+    ],
+    "check": [
+      "You split the hour of housework into two separate half hours. The total duration of each activity stays the same. What changes in the curve and in daily expenditure?",
+      "The steps move to different positions. Their total area stays the same because each activity keeps the same PAR and total duration. The model cannot test whether the order actually affects metabolism."
+    ],
+    "related": [
+      [
+        "Numerical integration",
+        "For power that stays constant within each interval, the sum of the rectangle areas gives the exact integral. Here the approximation comes from assuming constant power within each step."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO and UNU · Schedules and basal metabolic rate in Tables 5.1 and 5.2",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "FAO, WHO and UNU · Usual daily expenditure and observation period",
+        "https://www.fao.org/4/y5686e/y5686e04.htm"
+      ]
+    ]
+  }
+]

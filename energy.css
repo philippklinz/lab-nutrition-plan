@@ -1,25 +1,4 @@
-/* Additional Liberation Serif Web subsets for variables, operators and units. */
-@font-face {
-  font-family: "Liberation Serif Web";
-  src: url("vendor/modern-objectivity-overview/fonts/liberation/LiberationSerifWeb-Regular.latin.woff2") format("woff2");
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+2010, U+2013-2014, U+2018-201A, U+201C-201E, U+20AC;
-}
-@font-face {
-  font-family: "Liberation Serif Web";
-  src: url("vendor/modern-objectivity-overview/fonts/liberation/LiberationSerifWeb-Regular.math.woff2") format("woff2");
-  font-display: swap;
-  unicode-range: U+2100-214F, U+2200-22FF;
-}
-@font-face {
-  font-family: "Liberation Serif Web";
-  src: url("vendor/modern-objectivity-overview/fonts/liberation/LiberationSerifWeb-Italic.greek.woff2") format("woff2");
-  font-style: italic;
-  font-display: swap;
-  unicode-range: U+0370-03FF, U+1F00-1FFF;
-}
-
-/* The opening graph is a fixed example. The editable day is in chapter 07. */
+/* The opening graph is a fixed example. The editable day is in the schedule chapter. */
 .energy { --pad: clamp(1rem, 2vw, 1.65rem); overflow-wrap: anywhere; }
 .energy :where(dl, dd, ol) { margin: 0; }
 .energy :where(summary, label, button) { font-weight: 700; }
@@ -46,10 +25,7 @@
 .preview:hover .preview-foot span:last-child { text-decoration: underline; }
 
 /* Reading notes and citations */
-.chapter > p:not(.label) { font-size: 1.0625rem; line-height: 1.65; max-width: 76ch; }
-.citations { font-size: .9375rem; color: var(--mo-muted); }
-.citations a { display: inline-block; padding: .5rem .3rem; font-weight: 700; }
-.equation, .trace, .greek { font-family: var(--mo-serif); }
+.equation, .trace { font-family: var(--mo-serif); }
 .equation { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.8rem; font-size: 1.35rem; }
 .equation sub, .equation sup { font-size: .68em; line-height: 0; }
 .rule { border-left: 3px solid var(--mo-accent); margin: 1.6rem 0; padding: .45rem 0 .45rem 1.35rem; }
@@ -62,7 +38,8 @@
 .derivation { padding-inline: var(--pad); }
 .derivation summary, .periods summary { padding-block: 1rem; color: var(--mo-accent-active); }
 .trace { padding: 0 0 .85rem; }
-#reference h3 { margin-top: 2rem; }
+.reference-index { margin-top: 1.5rem; }
+.reference-index summary { padding-block: .7rem; color: var(--mo-accent-active); }
 .formula-list > div, .terms > div { padding: .9rem 0; border-top: 1px solid var(--mo-border); }
 .formula-list dd { margin-top: .55rem; }
 .terms > div { display: grid; grid-template-columns: 28% 1fr; gap: 1rem; }
@@ -241,7 +218,6 @@
   .preview-title, .preview-foot { font-size: .75rem; }
   .preview text { font-size: 21px; }
   .energy { --pad: .875rem; }
-  .experiment { margin-inline: -.48rem; }
   .instrument, .day-board { padding-inline: .75rem; }
   .rule { padding-left: .7rem; }
   .stats { gap: .85rem .55rem; }
@@ -257,4 +233,21 @@
   .periods td:nth-child(3)::before { content: "PAR "; }
   .periods td:nth-child(4)::after { content: " W"; }
   .periods td:nth-child(5)::after { content: " kcal"; }
+}
+
+/* Keep the original day and week instruments full width. */
+.energy-prelude { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem clamp(2rem,4vw,4.125rem); font-size:1.0625rem; line-height:1.62; }
+.energy-plate text { fill:#e2f5fa; text-anchor:middle; font-size:18px; }
+.energy-plate .tick { font:700 14px var(--mo-mono); }
+.energy-plate .mint, .energy-plate strong { color:var(--mint); fill:var(--mint); }
+.energy-plate .gold { fill:var(--gold); }
+.energy-plate .adjust { margin-bottom:1rem; }
+.energy-results > div { display:flex; flex-wrap:wrap; gap:.3rem .6rem; padding:.75rem 0; align-items:baseline; }
+.energy-results > div + div { border-top:1px solid #37555c; }
+.energy-results dd { margin-left:auto; color:var(--mint); font:700 1rem/1.5 var(--mo-mono); }
+.energy-plate .adjust output { color:var(--mint); }
+.energy-plate .adjust input { accent-color:var(--mint); min-height:44px; }
+.energy-plate [data-adjust] strong { margin-right:.35rem; }
+@media (max-width:60rem) {
+  .energy-prelude { grid-template-columns:minmax(0,1fr); }
 }

@@ -1,0 +1,369 @@
+[
+  {
+    "id": "organs",
+    "short": "Organe und Gewebe",
+    "title": "Wie viel vom Ruheumsatz entfällt auf das Gehirn?",
+    "lead": "Du liegst still. Dein Herz pumpt Blut, in deiner Leber entstehen neue Eiweiße und deine Nervenzellen halten sich bereit, Signale weiterzugeben. All das kostet Energie. Den Energieumsatz des Körpers in Ruhe nennen wir Ruheumsatz.",
+    "body": "Für eine erste Schätzung teilen wir einen fiktiven Körper von 65 kg in sieben Gruppen auf. Für jede Gruppe brauchen wir zwei Angaben. Wie viel Gewebe ist vorhanden? Wie viel Energie setzt ein Kilogramm davon in Ruhe pro Tag um?",
+    "steps": [
+      [
+        "Warum Nervenzellen ATP brauchen",
+        "Innen und außen an der Zellmembran liegen geladene Teilchen, die Ionen, in verschiedenen Konzentrationen vor. So gibt es außen mehr Natriumionen als innen. Bei einem Signal können Natriumionen in die Zelle strömen. Pumpen befördern sie unter Verbrauch von ATP wieder hinaus. Auch zwischen Signalen müssen die Pumpen ständig kleine Ionenströme ausgleichen."
+      ],
+      [
+        "Vom Kilogramm zum Organ",
+        "Der Umsatz je Kilogramm Gewebe heißt spezifischer Umsatz k. Für das Gehirn setzen wir k = 240 kcal/(kg·Tag) an. Multiplizierst du k mit der Masse m in kg, kürzt sich kg weg. Bei m = 1,4 kg ergibt das 240 × 1,4 = 336 kcal pro Tag."
+      ],
+      [
+        "Die Beiträge addieren",
+        "Jedes Kilogramm darf nur einmal vorkommen. Zur Skelettmuskulatur zählen wir deshalb den Herzmuskel nicht mit. Die sieben Beiträge ergeben zusammen 1 570,3 kcal pro Tag. Die spezifischen Raten gehen auf Elia zurück. Wang und sein Team prüften solche Schätzungen anhand gemessener Organmassen und des gesamten Ruheumsatzes. Die Beispielmassen hier bleiben unabhängig von der späteren Modellperson."
+      ]
+    ],
+    "example": [
+      "Zwei Anteile mit verschiedenen Nennern",
+      "Das Gehirn stellt 1,4 ÷ 65 ≈ 2,2 % der Masse. Zum Ruheumsatz trägt es 336 ÷ 1 570,3 ≈ 21,4 % bei. Über alle Gewebe gemittelt ergibt sich ein Umsatz von 1 570,3 ÷ 65 ≈ 24,2 kcal je Kilogramm und Tag. Das Gehirn liegt mit 240 fast beim Zehnfachen."
+    ],
+    "check": [
+      "Zwei Modellkörper wiegen gleich viel. Einer hat 2 kg mehr Skelettmuskulatur und dafür 2 kg weniger Fettgewebe. Mit welchen Raten rechnest du und wie ändert sich die Summe?",
+      "Für Muskeln kommen 2 × 13 = 26 kcal pro Tag hinzu. Für Fettgewebe fallen 2 × 4,5 = 9 kcal pro Tag weg. Bei unveränderten übrigen Beiträgen steigt die Summe um 17 kcal pro Tag."
+    ],
+    "related": [
+      [
+        "Gewichtetes Mittel",
+        "Für den durchschnittlichen Umsatz pro Kilogramm zählt jede Gewebeart mit ihrem Massenanteil. Ein einfacher Mittelwert der sieben Raten würde dem Herzen dasselbe Gewicht geben wie der gesamten Skelettmuskulatur."
+      ]
+    ],
+    "sources": [
+      [
+        "Wang et al. · Gewebemassen und spezifische Ruheumsätze",
+        "https://pubmed.ncbi.nlm.nih.gov/21484913/"
+      ],
+      [
+        "Wang et al. · Beiträge der Organe zum Grundumsatz je Kilogramm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4192648/"
+      ],
+      [
+        "Ionengradienten und Energieumsatz bei Wirbeltieren",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5585156/"
+      ]
+    ]
+  },
+  {
+    "id": "basal",
+    "short": "Grund- und Ruheumsatz",
+    "title": "Wie werden aus 45 Minuten Ruhe 1 440 kcal pro Tag?",
+    "lead": "Statt die Organe einzeln zu betrachten, können wir den Energieumsatz des ganzen Körpers messen. Dazu müssen wir festlegen, was wir unter Ruhe verstehen. Wer nach dem Mittagessen still liegt, verarbeitet noch die Mahlzeit.",
+    "body": "Der Grundumsatz ist die Rate unter besonders streng festgelegten Ruhebedingungen. Die englische Bezeichnung basal metabolic rate liefert die Abkürzung BMR. Die Bedingungen sollen zusätzliche Arbeit durch Bewegung, Verdauung und Temperaturregulation möglichst klein halten.",
+    "steps": [
+      [
+        "Wach und nüchtern",
+        "Eine Messung des Grundumsatzes findet morgens nach einer ruhigen Nacht im Messlabor statt. Die Person liegt entspannt, ist wach und hat seit etwa zehn bis zwölf Stunden keine Energie über Essen oder Getränke aufgenommen. Im Schlaf kann der Umsatz noch niedriger liegen. Der Grundumsatz ist also kein absoluter Tiefstwert."
+      ],
+      [
+        "Ohne zusätzliche Arbeit gegen Kälte oder Hitze",
+        "In einer thermoneutralen Umgebung kann der Körper seine Temperatur ohne zusätzliches Heizen durch Zittern oder aufwendiges Kühlen durch Schwitzen halten. Welche Raumtemperatur dafür passt, hängt etwa von der Kleidung ab. Auch Aufregung und vorausgegangene Anstrengung können eine Messung beeinflussen."
+      ],
+      [
+        "Welche Rate gemessen wurde",
+        "Bei weniger strengen Bedingungen, etwa nach einer Anfahrt und einer Ruhepause im Labor, spricht man vom Ruheenergieverbrauch, englisch resting energy expenditure (REE). Für beide Größen wählt man eine Phase mit stabilen Messwerten. Man teilt den Energieumsatz in dieser Phase durch ihre Dauer und erhält eine mittlere Leistung."
+      ]
+    ],
+    "example": [
+      "Ein Messfenster, 32 gleiche Zeitabschnitte",
+      "In 45 Minuten wurden 45 kcal umgesetzt. Das ergibt 1 kcal/min oder 4 184 J ÷ 60 s ≈ 69,7 W. In 24 Stunden passen 1 440 ÷ 45 = 32 solche Abschnitte. Bei unveränderter Rate wären das 32 × 45 = 1 440 kcal. Die übrigen 31 Abschnitte sind eine Hochrechnung. Über die Aktivitäten des Tages ist damit noch nichts bekannt."
+    ],
+    "check": [
+      "Eine Person setzt nach der Anfahrt und einer Ruhepause 30 kcal in 30 Minuten um. Welche Zahl kannst du vergleichen? Ist damit der Grundumsatz bestätigt?",
+      "Die gemessene Rate beträgt ebenfalls 1 kcal/min. Ob sie als Grundumsatz gelten kann, entscheidet das Messprotokoll. Die Anfahrt am Morgen erfüllt die strengen Bedingungen hier nicht. Der gleiche Zahlenwert allein genügt nicht."
+    ],
+    "related": [
+      [
+        "Versuchsplanung",
+        "Gleiche Messbedingungen machen verschiedene Personen besser vergleichbar. Wiederholungen an mehreren Tagen zeigen zusätzlich, wie stark die Rate unter denselben Bedingungen schwankt."
+      ]
+    ],
+    "sources": [
+      [
+        "RICORS 1.0 · Messbedingungen für Grund-, Ruhe- und Schlafumsatz",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7526647/"
+      ],
+      [
+        "Von Messungen in Ruhe bis zum Energieumsatz im Alltag",
+        "https://onlinelibrary.wiley.com/doi/10.1002/oby.23469"
+      ],
+      [
+        "Endotext · Wie sich der Energieumsatz über den Tag verändert",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK278963/"
+      ]
+    ]
+  },
+  {
+    "id": "rest",
+    "short": "Schätzgleichungen",
+    "title": "Wie kommen Alter, Größe und Masse in eine Formel?",
+    "lead": "Stell dir eine Studie vor. Für jede Person zeichnest du auf der waagrechten Achse die Körpermasse ein und auf der senkrechten den gemessenen Grundumsatz. Auch bei gleicher Masse liegen die Punkte auf verschiedenen Höhen.",
+    "body": "Du suchst eine Gerade, die den Verlauf durch diese Punktwolke möglichst gut beschreibt. Bei der linearen Regression nach der Methode der kleinsten Quadrate wählst du die Gerade so, dass die Summe der quadrierten senkrechten Abstände möglichst klein ist. Durch das Quadrieren fallen große Abweichungen stärker ins Gewicht. Fehler in entgegengesetzte Richtungen können einander nicht aufheben.",
+    "steps": [
+      [
+        "Was die Zahlen bedeuten",
+        "Die Gerade hat die Form a × m + b. Die Masse m setzt du in kg ein. Die Steigung a gibt an, um wie viele kcal pro Tag sich der Schätzwert je zusätzlichem Kilogramm ändert. Die Konstante b verschiebt die ganze Gerade nach oben oder unten. Der rechnerische Wert bei 0 kg hat hier keine biologische Bedeutung."
+      ],
+      [
+        "Schofield schätzt den Grundumsatz",
+        "Wir verwenden Schofields Gleichungen mit der Körpermasse. Für Erwachsene gibt es pro Geschlechtskategorie drei Geraden. Das Modell wechselt mit 30 und 60 Jahren die Gerade. Dieser Wechsel erklärt einen Sprung im Ergebnis. Aus ihm lässt sich kein abrupter Wechsel im Stoffwechsel am Geburtstag ableiten."
+      ],
+      [
+        "Mifflin und St Jeor schätzen den Ruheenergieverbrauch",
+        "Ihr Team untersuchte 498 Erwachsene. In die vereinfachte Gleichung gehen neben Masse und Geschlechtskategorie auch Größe in cm und Alter in Jahren ein. Jeder Faktor beschreibt einen Unterschied bei gleichen übrigen Angaben. Beide historischen Modelle verwenden zwei Geschlechtskategorien. Die Massen einzelner Organe und Gewebe gehen in keine der beiden Rechnungen ein."
+      ]
+    ],
+    "example": [
+      "Zwei Rechnungen für dieselben Angaben",
+      "Für die weibliche Kategorie, 35 Jahre, 65 kg und 170 cm ergibt Schofield 8,126 × 65 + 845,6 = 1 373,79 kcal pro Tag. Mifflin–St Jeor ergibt 10 × 65 + 6,25 × 170 − 5 × 35 − 161 = 1 376,5 kcal pro Tag. Die Differenz von 2,71 kcal pro Tag sagt wenig über die Genauigkeit aus. Dafür bräuchten wir Messwerte unter den jeweils passenden Bedingungen."
+    ],
+    "check": [
+      "Zwei Personen haben identische Eingaben, aber unterschiedlich viel Muskelgewebe. Kannst du mit einer der beiden Gleichungen diesen Unterschied erkennen?",
+      "Beide Personen erhalten bei Schofield denselben Schätzwert und bei Mifflin–St Jeor ebenfalls. Die Angaben zum Muskelgewebe fehlen. Das Organmodell könnte diesen Unterschied berücksichtigen, wenn du auch die anderen Gewebemassen kennst."
+    ],
+    "related": [
+      [
+        "Statistik der Vorhersage",
+        "Die Differenz zwischen Messwert und Schätzwert heißt Residuum. Prüfe an einer unabhängigen Gruppe, ob die Fehler um null streuen oder bestimmte Gruppen systematisch zu hoch oder zu niedrig geschätzt werden."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO und UNU · Schofield-Gleichungen in Tabelle 5.2",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "Mifflin et al. · Datengrundlage und vereinfachte Gleichungen",
+        "https://pubmed.ncbi.nlm.nih.gov/2305711/"
+      ],
+      [
+        "Überblick zu Schätzverfahren und ihren Grenzen",
+        "https://onlinelibrary.wiley.com/doi/10.1002/oby.23469"
+      ]
+    ]
+  },
+  {
+    "id": "breathing",
+    "short": "Atemgase messen",
+    "title": "Wie viel Sauerstoff nimmt der Körper aus zehn Litern Luft auf?",
+    "lead": "Beim Abbau von Nährstoffen verbrauchen Zellen Sauerstoff (O₂) und bilden Kohlendioxid (CO₂). Die Lunge tauscht diese Gase zwischen Blut und Luft aus. Wir können deshalb aus der Atemluft auf den Energieumsatz schließen.",
+    "body": "Das Verfahren heißt indirekte Kalorimetrie. Zuerst müssen wir herausfinden, wie viel O₂ der Körper pro Minute aufnimmt und wie viel CO₂ er abgibt. Dazu vergleichen wir die einströmende und die ausströmende Luft.",
+    "steps": [
+      [
+        "Liter vergleichbar machen",
+        "Erwärmst du ein Gas bei gleichem Druck, nimmt dieselbe Zahl von Teilchen mehr Raum ein. Ausgeatmete Luft ist zudem feucht. Wir rechnen deshalb alle Gasvolumina auf trockenes Gas bei 0 °C und einem Druck von rund 101,3 Kilopascal um. Diese Bezugsbedingungen heißen kurz STPD. Jetzt entsprechen gleiche Gasvolumina näherungsweise gleich vielen Molekülen."
+      ],
+      [
+        "Vom Anteil zum Volumenstrom",
+        "Ein Volumenstrom gibt an, wie viele Liter in einer bestimmten Zeit vorbeiströmen. Bei 10 L/min eingeatmeter Luft und 20,9 % O₂ beträgt der einströmende Sauerstoff 10 × 0,209 = 2,09 L/min. Ausgeatmet werden 9,95 L/min mit 17,5 % O₂. Das ergibt 9,95 × 0,175 = 1,74125 L/min."
+      ],
+      [
+        "Die Richtung der Differenz",
+        "Für die O₂-Aufnahme ziehst du vom Eingang den Ausgang ab. Es bleiben 2,09 − 1,74125 = 0,34875 L/min. Für die CO₂-Abgabe rechnest du umgekehrt und ziehst vom ausgeatmeten CO₂ das eingeatmete ab. Eine positive Zahl gibt damit jeweils die Menge pro Zeit in der gesuchten Richtung an."
+      ],
+      [
+        "Warum die Luftströme verschieden groß sind",
+        "Der Körper kann mehr O₂ aufnehmen, als er CO₂ abgibt. Bleibt der Austausch aller anderen trockenen Gase insgesamt null, ist das ausgeatmete Volumen dann kleiner. Viele Geräte nutzen die Annahme, dass mit der Atemluft gleich viel Stickstoff hinein- und hinausströmt. Aus dessen Anteilen und einem Luftstrom lässt sich der andere berechnen."
+      ]
+    ],
+    "example": [
+      "Ein kleiner Fehler in der Differenz",
+      "Setzt du auch für die Ausatmung 10 L/min an, erhältst du 10 × 0,175 = 1,75 L/min O₂. Als Aufnahme bleiben 2,09 − 1,75 = 0,34 L/min. Der Fehler im Luftstrom liegt bei etwa 0,5 %. Bei der viel kleineren O₂-Aufnahme fehlen 0,00875 ÷ 0,34875 ≈ 2,5 %."
+    ],
+    "check": [
+      "Die trockenen Luftströme unterscheiden sich um 0,05 L/min. Die O₂-Aufnahme beträgt 0,34875 L/min. Wie hoch ist die CO₂-Abgabe, wenn alle anderen Gase ausgeglichen sind?",
+      "Der fehlende Luftstrom entspricht O₂-Aufnahme minus CO₂-Abgabe. Die CO₂-Abgabe beträgt damit 0,34875 − 0,05 = 0,29875 L/min."
+    ],
+    "related": [
+      [
+        "Ideales Gasgesetz",
+        "Der Druck mal dem Volumen ist bei einer festen Teilchenzahl proportional zur absoluten Temperatur in Kelvin. Das erklärt, warum eine Volumenmessung ohne Druck und Temperatur unvollständig ist."
+      ],
+      [
+        "Haldane-Transformation",
+        "Wenn die Stickstoffbilanz ausgeglichen ist, gilt für beide Richtungen derselbe Stickstoffstrom. Setzt du jeweils Luftstrom mal Stickstoffanteil ein, erhältst du eine Gleichung für den unbekannten Luftstrom."
+      ]
+    ],
+    "sources": [
+      [
+        "University of New Mexico · Gasvolumina und Umrechnung auf STPD",
+        "https://www.unm.edu/~rrobergs/426L11IndCalorim.pdf"
+      ],
+      [
+        "Rising et al. · Herleitung der Haldane-Transformation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5704087/"
+      ],
+      [
+        "Indirekte Kalorimetrie · Messprinzipien und Geräte",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10144739/"
+      ]
+    ]
+  },
+  {
+    "id": "ratio",
+    "short": "Verhältnis der Gase",
+    "title": "Warum braucht Palmitinsäure je Molekül CO₂ mehr Sauerstoff als Glukose?",
+    "lead": "Bei der vollständigen Oxidation von Glukose entsteht neben Kohlendioxid auch Wasser. Trotzdem entstehen genauso viele CO₂-Moleküle, wie O₂-Moleküle verbraucht werden. Die Erklärung steckt in den Sauerstoffatomen, die die Glukose selbst schon mitbringt.",
+    "body": "Teilst du die Zahl der im Stoffwechsel gebildeten CO₂-Moleküle durch die der verbrauchten O₂-Moleküle, erhältst du den respiratorischen Quotienten, kurz RQ. Er ist eine Zahl ohne Einheit. Für einen bestimmten Brennstoff kannst du ihn aus seiner Reaktionsgleichung berechnen.",
+    "steps": [
+      [
+        "Glukose bringt sechs Sauerstoffatome mit",
+        "Aus C₆H₁₂O₆ entstehen sechs CO₂ und sechs H₂O. Dafür brauchst du 6 × 2 + 6 = 18 Sauerstoffatome. Sechs stecken schon in der Glukose. Die fehlenden zwölf kommen aus sechs O₂. Damit ist der RQ für die vollständige Oxidation von Glukose 6 ÷ 6 = 1."
+      ],
+      [
+        "Palmitinsäure bringt nur zwei mit",
+        "Die Fettsäure Palmitinsäure hat die Formel C₁₆H₃₂O₂. Ihre 16 C-Atome ergeben 16 CO₂ und ihre 32 H-Atome ergeben 16 H₂O. Von den nötigen 48 O-Atomen liefert die Fettsäure zwei. Die übrigen 46 kommen aus 23 O₂. Bei vollständiger Oxidation ergibt sich ein RQ von 16 ÷ 23 ≈ 0,70."
+      ],
+      [
+        "Was du an der Lunge misst",
+        "Das Verhältnis von CO₂-Abgabe zu O₂-Aufnahme an der Lunge heißt respiratorisches Austauschverhältnis, englisch respiratory exchange ratio (RER). Du teilst die beiden Volumenströme unter gleichen Bezugsbedingungen. Bleiben die Gasvorräte im Körper stabil, entspricht das RER näherungsweise dem RQ des gesamten Stoffwechsels."
+      ],
+      [
+        "Wenn der Körper CO₂ abgibt, das schon vorher da war",
+        "Ein Teil des CO₂ liegt im Blut in umgewandelter Form als Hydrogencarbonat vor. Bei plötzlich verstärkter Atmung kann aus diesem Vorrat zusätzliches CO₂ entweichen. Dann kann das RER kurzzeitig über eins liegen. Aus so einem Atemwert lässt sich der gerade oxidierte Brennstoffmix kaum ablesen."
+      ]
+    ],
+    "example": [
+      "Gleicher Sauerstoffverbrauch für zwei Brennstoffe",
+      "Für Glukose und Palmitinsäure werden jeweils 1 L O₂ verbraucht. Daraus entstehen zusammen etwa 1 + 0,70 = 1,70 L CO₂. Geteilt durch 2 L O₂ ergibt das einen RQ von etwa 0,85. Gleich groß sind hier die Anteile am O₂-Verbrauch. Die verbrauchten Massen der Brennstoffe können dabei verschieden sein."
+    ],
+    "check": [
+      "Für die Glukoseoxidation dienen 4 L O₂, für die Palmitinsäure 1 L. Welchen RQ erwartest du insgesamt?",
+      "Insgesamt entstehen rund 4 × 1 + 1 × 0,70 = 4,70 L CO₂. Der Gesamtquotient beträgt 4,70 ÷ 5 ≈ 0,94. Glukose geht mit vier Fünfteln des Sauerstoffverbrauchs in die Rechnung ein."
+    ],
+    "related": [
+      [
+        "Stöchiometrie",
+        "Die Atombilanz legt die Mengenverhältnisse fest. Ob ein bestimmtes Sauerstoffatom später in Wasser oder CO₂ steckt, lässt sich an der Summengleichung allein nicht erkennen."
+      ],
+      [
+        "Säure-Basen-Chemie",
+        "Gelöstes CO₂ und Hydrogencarbonat können ineinander übergehen. Diese Reaktion verbindet die Atmung mit der Regulation des Säuregrads im Blut."
+      ]
+    ],
+    "sources": [
+      [
+        "CO₂ im Stoffwechsel · Oxidation von Glukose und Palmitat",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9264524/"
+      ],
+      [
+        "Gasaustausch bei Belastung · RER und CO₂ aus Hydrogencarbonat",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7522507/"
+      ],
+      [
+        "RICORS 1.0 · Atemgase und Interpretation der Messwerte",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7526647/"
+      ]
+    ]
+  },
+  {
+    "id": "weir",
+    "short": "Weir-Gleichung",
+    "title": "Wie werden aus Litern Atemgas Watt?",
+    "lead": "Ein Liter verbrauchter Sauerstoff steht je nach Brennstoff für etwas unterschiedlich viel umgesetzte Energie. Das Verhältnis der Gase verrät uns etwas über den Brennstoffmix. Damit können wir die Energie je Liter O₂ genauer abschätzen.",
+    "body": "Wir bezeichnen die Sauerstoffaufnahme mit V̇O₂ und die Kohlendioxidabgabe mit V̇CO₂. Der Punkt über dem V steht für Volumen pro Zeit. Wir verwenden Liter pro Minute unter denselben Bezugsbedingungen wie zuvor.",
+    "steps": [
+      [
+        "Energie je Liter Sauerstoff",
+        "Kennt man für verschiedene Brennstoffe die Energie aus ihrer Oxidation und die zugehörigen Gasmengen, kann man beides miteinander verknüpfen. In der verkürzten Gleichung von Weir ergibt sich die Energie pro Liter O₂ als 3,941 + 1,106 × RER in kcal/L. Bei RER = 1 sind das 5,047 kcal/L, bei 0,70 rund 4,72 kcal/L. Die Zahlen beruhen auf den Energie- und Gasbilanzen der Brennstoffe."
+      ],
+      [
+        "Aus einem Verhältnis werden zwei Beiträge",
+        "Multipliziere die Energie pro Liter O₂ mit V̇O₂. Im zweiten Term steht dann RER × V̇O₂. Setzt du für RER den Quotienten V̇CO₂ ÷ V̇O₂ ein, kürzt sich die Sauerstoffaufnahme heraus. Damit erhältst du den Energieumsatz pro Minute als 3,941 × V̇O₂ + 1,106 × V̇CO₂. Die Einheit ist kcal/min."
+      ],
+      [
+        "Was die Kurzform voraussetzt",
+        "Beim Eiweißabbau scheidet der Körper Stickstoff vor allem in Form von Harnstoff aus. Die ausführliche Gleichung zieht für jedes Gramm Stickstoff im Urin rund 2,17 kcal ab. Hier entfällt diese Korrektur. Außerdem müssen die Atemgase den oxidativen Stoffwechsel gut abbilden. Ändert sich der CO₂-Vorrat gerade stark, wird schon die Zuordnung der Gase unsicher."
+      ]
+    ],
+    "example": [
+      "Eine ruhige Messphase",
+      "Bei 0,25 L/min O₂ und 0,20 L/min CO₂ ist das RER 0,80. Die Rechnung ergibt 3,941 × 0,25 + 1,106 × 0,20 = 0,98525 + 0,2212 = 1,20645 kcal/min. Umgerechnet sind das 1,20645 × 4 184 ÷ 60 ≈ 84,1 W. Bliebe diese Rate einen ganzen Tag gleich, ergäben sich 1,20645 × 1 440 ≈ 1 737 kcal."
+    ],
+    "check": [
+      "Bei gleicher O₂-Aufnahme steigt die CO₂-Abgabe von 0,20 auf 0,25 L/min. Wie ändert sich die berechnete Leistung?",
+      "Nur der zweite Term ändert sich. Die Differenz beträgt 1,106 × 0,05 = 0,0553 kcal/min. Das entspricht 0,0553 × 4 184 ÷ 60 ≈ 3,9 W mehr. Ob der Stoffwechsel tatsächlich so viel mehr umsetzt, hängt von den Messbedingungen ab."
+    ],
+    "related": [
+      [
+        "Lineare Funktionen",
+        "Zeichne die Energie je Liter O₂ gegen das RER. Die Steigung 1,106 gibt an, wie stark sich das Ergebnis bei einer Änderung des Verhältnisses verschiebt. Der Achsenabschnitt bei null liegt außerhalb der betrachteten Brennstoffmischungen."
+      ]
+    ],
+    "sources": [
+      [
+        "Weir · Originalarbeit zur Berechnung des Energieumsatzes",
+        "https://physoc.onlinelibrary.wiley.com/doi/10.1113/jphysiol.1949.sp004363"
+      ],
+      [
+        "Vollständige Weir-Gleichung mit Stickstoffkorrektur",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10144739/"
+      ],
+      [
+        "Verkürzte Weir-Gleichung und Berechnung mit geschätztem RQ",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4670754/"
+      ]
+    ]
+  },
+  {
+    "id": "field",
+    "short": "Doppelt markiertes Wasser",
+    "title": "Wie misst man den Tagesumsatz ohne Atemmaske?",
+    "lead": "Für eine Messung im Alltag müsste man den Gasaustausch auch beim Schlafen, Gehen und Treppensteigen verfolgen. Eine Studie kann stattdessen über ein bis drei Wochen bestimmen, wie viel CO₂ die Teilnehmenden im Mittel pro Tag bilden.",
+    "body": "Dazu trinken die Teilnehmenden eine Portion Wasser, in dem zwei seltene Atomsorten angereichert sind. Man spricht von doppelt markiertem Wasser, englisch doubly labelled water (DLW). Den entscheidenden Hinweis liefert der Unterschied darin, wie schnell die beiden Markierungen aus dem Körper verschwinden.",
+    "steps": [
+      [
+        "Zwei Spuren im Körperwasser",
+        "Atome desselben Elements mit unterschiedlich vielen Neutronen im Kern heißen Isotope. Hier verwendet man zwei stabile, also nicht radioaktive Isotope. Deuterium (²H) ist eine schwere Form von Wasserstoff, ¹⁸O eine schwere Form von Sauerstoff. Das Labor bestimmt ihre natürlichen Anteile vor dem Trinken und verfolgt die zusätzliche Anreicherung etwa in Urinproben."
+      ],
+      [
+        "Ein zusätzlicher Weg für Sauerstoff",
+        "²H verlässt den Körper überwiegend mit Wasser. ¹⁸O kann denselben Weg nehmen. Über die Reaktionen zwischen Wasser, CO₂ und Hydrogencarbonat tauschen diese Stoffe aber auch Sauerstoffatome aus. So verlässt ¹⁸O den Körper zusätzlich im ausgeatmeten CO₂."
+      ],
+      [
+        "Von der Abnahme zur CO₂-Produktion",
+        "Je schneller die zusätzliche Markierung mit ¹⁸O im Vergleich zu ²H abnimmt, desto größer ist bei sonst gleichen Bedingungen die CO₂-Produktion. Für die Rechnung braucht man auch die Wassermenge, in der sich die jeweilige Markierung verteilt. Man berücksichtigt unter anderem, dass schwerere Wassermoleküle etwas seltener verdunsten."
+      ],
+      [
+        "Eine Annahme fehlt noch",
+        "Aus CO₂ allein ergibt sich kein eindeutiger Energieumsatz. Wir brauchen den mittleren RQ für die gesamte Zeit. Wenn sich die Energiespeicher und ihre Zusammensetzung kaum ändern, kann die Zusammensetzung der Nahrung einen Anhaltspunkt für die oxidierten Brennstoffe liefern. Dann lässt sich die O₂-Aufnahme als CO₂-Produktion geteilt durch RQ abschätzen."
+      ]
+    ],
+    "example": [
+      "360 Liter CO₂ am Tag",
+      "Bei angenommenem RQ = 0,80 ergeben sich 360 ÷ 0,80 = 450 L O₂ pro Tag. Setze beide Tagesmengen direkt in die verkürzte Weir-Gleichung ein. Das ergibt 3,941 × 450 + 1,106 × 360 = 2 171,61 kcal pro Tag. Der Faktor 1 440 entfällt, weil die Gasmengen bereits für einen ganzen Tag gelten."
+    ],
+    "check": [
+      "Eine Uhr zeichnet am Dienstag mehr Bewegung auf als am Mittwoch. Kann der DLW-Mittelwert über zwei Wochen zeigen, ob am Dienstag auch mehr Energie umgesetzt wurde?",
+      "Der Mittelwert verrät nichts über die Verteilung auf einzelne Tage. Ein Bewegungssensor erfasst den zeitlichen Verlauf, muss aber den Energieumsatz aus den Bewegungen schätzen. Zum Vergleich beider Methoden brauchst du zumindest denselben Zeitraum und dieselbe Zielgröße."
+    ],
+    "related": [
+      [
+        "Isotopenphysik",
+        "Die hochgestellte Zahl zählt die Kernteilchen eines Atoms. Ein Messgerät kann unterschiedlich schwere Varianten desselben Elements anhand ihrer Masse unterscheiden."
+      ],
+      [
+        "Zeitreihen",
+        "Viele verschiedene Tagesverläufe haben denselben Mittelwert. Welche einzelne Aktivität wie viel beigetragen hat, lässt sich aus einem einzigen Mittelwert nicht zurückrechnen."
+      ]
+    ],
+    "sources": [
+      [
+        "Westerterp · Prinzip und Anwendung von doppelt markiertem Wasser",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486561/"
+      ],
+      [
+        "Natürliche Isotopenanteile und Umrechnung der CO₂-Produktion",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6283043/"
+      ],
+      [
+        "Bewegungssensoren und doppelt markiertes Wasser im Vergleich",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428382/"
+      ]
+    ]
+  }
+]

@@ -71,18 +71,40 @@ estimates of concentrations, metabolic rates, elapsed time or personal needs.
 
 ## Lab 03 · Energy balance
 
-Nine linked chapters connect energy and power to heat, work, resting metabolism,
-food processing, a [24-hour profile](03_energy.html#schedule) and a seven-day
-balance. All chapter texts, formulae, the glossary and references are available
-offline without scripting. The eight interactive experiments use local scripts
-and SVG. Their inputs are temporary and do not enter links or browser storage.
+Thirty-two chapters connect the energy in food with the work of lifting a
+crate, heat exchange and metabolic power. The five parts introduce mechanics,
+cellular energy, measurement, activity and the interpretation of energy
+balances. Each chapter provides a worked example, a self-check with its
+solution, related knowledge and sources.
 
-A fictional example in chapter 04 supplies the Schofield baseline for chapter 07.
-The day consists of 48 half-hour periods. Replacing an interval preserves the
-24-hour total. Chapter 08 repeats that day and sums the signed differences
-between intake and expenditure. The tissue, cycling and food examples are
-independent. The model teaches units and estimation and offers no personal
-intake or weight prediction. Chapter 09 lists the sources and model limits.
+The course has 19 adjustable experiments, a selectable tissue atlas and
+12 fixed illustrations. The original chapters retain their fragment links.
+
+- Start with [lifting](03_energy.html#lift), convert [units](03_energy.html#units),
+  relate [energy to power](03_energy.html#power)
+  and compare two estimates of the [area under a power curve](03_energy.html#integral).
+  Define the [system boundary](03_energy.html#boundary) before you add up transfers.
+- Compare [calorimeter readings](03_energy.html#calorimeter) with
+  [metabolisable energy](03_energy.html#usable) and the separate metabolic
+  cost of [processing a meal](03_energy.html#food).
+- Derive oxygen uptake from [gas flows](03_energy.html#breathing). Follow
+  the [abbreviated Weir equation](03_energy.html#weir) and vary the assumed
+  respiratory quotient in a [multi-day estimate](03_energy.html#field).
+- Separate [crank work](03_energy.html#cycling), [heat storage](03_energy.html#heat)
+  and [evaporative cooling](03_energy.html#evaporation).
+- The fictional [Schofield example](03_energy.html#rest) supplies the basal
+  rate for the [48 half-hour periods](03_energy.html#schedule). Replacing a
+  period preserves the length of the day. The [week](03_energy.html#balance)
+  repeats this day seven times and accumulates the unrounded differences.
+  Other instruments are independent. Compare [error bounds](03_energy.html#uncertainty)
+  with standard uncertainties and [check the assumptions](03_energy.html#reference)
+  behind two apparently similar estimates.
+
+The [final tests](03_energy.html#assessment) offer ten tasks at each of
+three levels. Automatic scores and self-marked criteria are shown separately.
+The chapters, worked examples, formula collection and solutions are readable
+without JavaScript. Adjustments stay in memory. All models are educational
+examples and provide no individual intake targets or weight predictions.
 
 ## Lab 04 · Carbohydrates
 
@@ -371,9 +393,12 @@ breaks down, find the earliest missing step and improve the teaching there.
   The original labels, detail windows, stations and presets live in
   [tools/metabolism.mjs](tools/metabolism.mjs). Run `node --test tests/metabolism.test.mjs`
   to check the reading path, station links and controls in both languages.
-- Edit the chapter structure in [tools/energy.mjs](tools/energy.mjs) and the
-  shared numerical model in [energy-model.js](energy-model.js). Run
-  `node --test tests/energy.test.cjs` to validate the calculations.
+- Edit the energy chapters and tests in [locales/energy](locales/energy/).
+  [tools/energy.mjs](tools/energy.mjs) renders the original instruments and
+  [tools/energy-figures.mjs](tools/energy-figures.mjs) builds the new plates.
+  The renderer and browser share the [model](energy-model.js) and
+  [chart geometry](energy-charts.js). Run `node --test tests/energy.test.cjs`
+  to check the calculations, figures, course structure and assessment keys.
 - Edit carbohydrate chapters, diagram labels, experiments and tests in
   [locales/carbohydrates](locales/carbohydrates/). The cover and original
   activity labels are in [German](locales/carbohydrates.de.json) and
@@ -387,7 +412,7 @@ breaks down, find the earliest missing step and improve the teaching there.
   [tools/fat-figures.mjs](tools/fat-figures.mjs) draws the illustrations.
   Both language editions use [fats-model.js](fats-model.js).
   Run `node --test tests/fats.test.cjs` to check the models and assessment keys.
-- Labs 04–06 share the [course layout](tools/course.mjs),
+- Labs 03–06 share the [course layout](tools/course.mjs),
   [styles](course.css), [test renderer](tools/assessment.mjs) and
   [browser scoring](assessment.js). Each lab has its own chapters and tasks.
 - Protein chapter texts, figure labels and tests are in [locales/proteins](locales/proteins/).
