@@ -1,0 +1,128 @@
+{
+  "reactions": [
+    "Die 24 Punkte stehen zusammen für 2 mmol gelösten Stoff. Beim Verdünnen bleibt diese Menge erhalten. Die Höhe der Flüssigkeit zeigt das Volumen V."
+  ],
+  "enzymes": [
+    "Freie Energie in kJ/mol",
+    "Fortschritt der Reaktion",
+    "Beide Wege beginnen bei 0 und enden bei −15 kJ/mol. Ohne Enzym (gelb) liegt der höchste Punkt bei 80, mit Enzym (türkis) bei 45 kJ/mol. Die waagrechte Achse zeigt eine Folge von Zuständen, keine Zeit."
+  ],
+  "kinetics": [
+    "Der gelbe Punkt zeigt die Anfangsgeschwindigkeit v bei der gewählten Konzentration S. Die Hilfslinien schneiden sich bei der halben Maximalgeschwindigkeit und der zugehörigen Konzentration Km."
+  ],
+  "driving": [
+    "Für A ⇌ B gelten hier 310 K und ΔG°′ = +5 kJ/mol. Unter der Nulllinie ist die Richtung von A nach B begünstigt, darüber die Gegenrichtung. Die Kurve beginnt bei Q = 0,02."
+  ],
+  "redox": [
+    "NAD⁺ nimmt zwei Elektronen auf",
+    "FAD am Enzym",
+    "Die Pfeile zeigen jeweils die Reduktion. Beim Übergang von NAD⁺ zu NADH kommt ein Proton hinzu, bei FAD zu FADH₂ sind es zwei. Die Oxidation verläuft in Gegenrichtung."
+  ],
+  "glycolytic": [
+    "ATP eingesetzt",
+    "ATP gebildet",
+    "ATP netto",
+    "Ein Feld je ATP",
+    "Die drei Reihen haben dieselbe Skala. Die obere Reihe zählt die Vorbereitung, die mittlere die Ausbeute beider Dreiergruppen. Unten bleibt die Differenz."
+  ],
+  "lactate": [
+    "10 Pyruvat",
+    "Gelb · Laktatbildung",
+    "Türkis · Weg ins Mitochondrium",
+    "10 NADH im Zellplasma",
+    "Oben siehst du die Verteilung der Pyruvatmoleküle, unten die Verwendung der zehn NADH. Bei Türkis gelangen die Elektronen über ein Shuttle ins Mitochondrium. Das NADH selbst bleibt im Zellplasma."
+  ],
+  "pyruvate": [
+    "Ein Pyruvat · 3 C",
+    "Zwei C bleiben in der Acetylgruppe",
+    "Die Punkte zählen nur Kohlenstoffatome aus dem Pyruvat. Ein Kohlenstoffatom geht als CO₂ ab. Die beiden anderen gelangen gemeinsam an Coenzym A."
+  ],
+  "cycle": [
+    "Oxalacetat · C₄",
+    "Citrat · C₆",
+    "α-Ketoglutarat · C₅",
+    "C₄",
+    "Oben kommen zum Oxalacetat zwei C-Atome aus Acetyl-CoA hinzu. Die beiden nächsten Pfeile fassen die Schritte mit je einer CO₂-Abgabe zusammen. Aus einer Verbindung mit vier C-Atomen entsteht wieder Oxalacetat. Darunter steht die Bilanz einer Runde."
+  ],
+  "chain": [
+    "Gepumpte H⁺ je Elektronenpaar",
+    "Vier Paare gehen an zwei O₂",
+    "Jede Reihe steht für ein Elektronenpaar. Beim Einstieg über Komplex I werden im Modell zehn Protonen gepumpt (türkis), beim Einstieg auf Höhe von Q sechs (gelb)."
+  ],
+  "synthase": [
+    "40 gepumpte Protonen",
+    "ATP-Bildung",
+    "Leck",
+    "Die Pfeile zeigen die Aufteilung des Rückstroms. Die untere Reihe zählt ATP bei gerundet vier Protonenäquivalenten je nutzbarem ATP einschließlich Transport. Sie beschreibt die Gesamtbilanz der Membran."
+  ],
+  "yield": [
+    "Direkte Bildung einschließlich GTP",
+    "Über die Atmungskette",
+    "Summe pro Glukose",
+    "Hellblau steht für direkt gebildetes ATP oder GTP. Türkis und Gelb zeigen die geschätzte Ausbeute bei Eintritt der Elektronen über Komplex I bzw. über Q. Die Rechnung verwendet 2,5 und 1,5 ATP pro Elektronenpaar."
+  ],
+  "reserves": [
+    "Vier Glukoseeinheiten",
+    "Nettogewinn an ATP",
+    "Glykolyse bis Pyruvat",
+    "Gelb steht für freie Glukose, Türkis für einen mit Phosphat abgespaltenen Glykogenbaustein. Für ihn entfällt der erste ATP-Einsatz. Freie Glukose aus Verzweigungsstellen zählt zur gelben Gruppe."
+  ],
+  "gluconeogenesis": [
+    "Gewinn im Muskel",
+    "Aufwand in der Leber",
+    "Aufwand beider Organe zusammen",
+    "Jedes Feld zählt ein ATP- oder GTP-Äquivalent. Pro Runde bildet der Muskel zwei Laktat aus einer freien Glukose. Die Leber baut daraus eine Glukose auf. Die untere Reihe zeigt die verbleibenden Kosten."
+  ],
+  "lipids": [
+    "Kohlenstoffatome der Fettsäure",
+    "Zwei C je Acetylgruppe",
+    "Die Kreise zählen die C-Atome einer gesättigten, unverzweigten Fettsäure. Beim letzten Durchgang entstehen aus vier C-Atomen gleich zwei Zweiergruppen. Die Bilanz setzt vollständige Oxidation voraus."
+  ],
+  "nitrogen": [
+    "Zwei Quellen für Stickstoff",
+    "Aspartat",
+    "Harnstoff",
+    "Je ein N-Atom stammt aus Ammonium und aus Aspartat. Das zentrale C-Atom stammt aus Hydrogencarbonat. Die Zeichnung zeigt die Herkunft der Atome über mehrere Reaktionsschritte."
+  ],
+  "ketones": [
+    "In der Leber",
+    "Acetoacetat",
+    "Im Zielgewebe wieder 2 Acetyl-CoA",
+    "Für ein Acetoacetat werden in der Leber netto zwei Acetylgruppen gebraucht. Ein anderes Gewebe mit Mitochondrien und den passenden Enzymen kann daraus zwei Acetyl-CoA gewinnen."
+  ],
+  "signals": [
+    "Glukagon an der Leber",
+    "Proteinkinase A",
+    "Fruktose-2,6-bisphosphat ↓",
+    "Glykolyse ↓",
+    "Glukoneogenese ↑",
+    "Das Leberenzym wird phosphoryliert. Weniger Fruktose-2,6-bisphosphat schwächt die Aktivierung der Glykolyse und löst eine Hemmung der Glukoseneubildung. Die kleinen Pfeile zeigen die Tendenz bei sonst gleichen Bedingungen."
+  ],
+  "workload": [
+    "Phosphokreatinbedarf in mmol",
+    "Dauer in Sekunden",
+    "Für ein kurzes Zeitfenster fehlen der Muskelfaser jede Minute rechnerisch 1 mmol ATP. Die Linie zeigt die bis zum gewählten Zeitpunkt benötigte Menge Phosphokreatin bei gleichbleibender Lücke und ausreichendem Vorrat."
+  ],
+  "pool": [
+    "Abfluss in fünf Minuten",
+    "Im Kasten steht jeder Punkt für 1 µmol im Bestand. Die gleich breiten Pfeile zeigen gleich große Zu- und Abflüsse. In der unteren Reihe steht jeder helle Punkt für 5 µmol Abfluss. Auch neu zugeführte Moleküle können abfließen."
+  ],
+  "branches": [
+    "Zufluss · 10 µmol Glukose/min",
+    "Speicher",
+    "Pyruvat",
+    "Jedes kleine Paar stammt aus einer Glukose",
+    "Jeder Punkt oben steht für 1 µmol Glukose pro Minute. Gelb geht in den Speicher. Aus jeder türkis markierten Einheit entstehen zwei Einheiten Pyruvat. Weitere Wege sind hier ausgeschlossen."
+  ],
+  "tracer": [
+    "Zugeführte Glukose · 40 % markiert",
+    "Laktat · Anteil mit drei ¹³C",
+    "Laktat aus zugeführter Glukose",
+    "Gelb zeigt in den ersten beiden Reihen den Anteil vollständig markierter Moleküle. Türkis zeigt unten den gesamten Beitrag der Glukose zum Laktat, einschließlich der unmarkierten Moleküle aus dieser Quelle. Jede Reihe entspricht 100 %."
+  ],
+  "evidence": [
+    "Körpereigener Zufluss in µmol/min",
+    "Markierter Anteil in %",
+    "Die Infusion liefert immer 2 µmol markierte Glukose pro Minute. Je kleiner ihr Anteil im gut gemischten Bestand ist, desto mehr unmarkierte Glukose muss im stationären Zustand hinzukommen."
+  ]
+}

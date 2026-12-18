@@ -11,13 +11,14 @@ const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
 const shell = read('templates/page.html');
 const labs = { digestion: digestionFields, metabolism: metabolismFields, energy: energyFields, carbohydrates: carbohydrateFields, fats: fatFields, protein: proteinFields };
-// Blocks three and four are subject-specific. Every course opens with
-// foundations and structure and finishes with nutrition and assessment.
+// Preserve the reading order of each course independently of its subject names.
+const modules = (third, fourth) => ['foundations','structure',third,fourth,'nutrition'];
 const courses = {
-  energy: ['measurement','activity'],
-  carbohydrates: ['digestion','energy'],
-  fats: ['transport','energy'],
-  protein: ['function','synthesis']
+  metabolism: ['foundations','mechanisms','respiration','fuels','systems'],
+  energy: modules('measurement','activity'),
+  carbohydrates: modules('digestion','energy'),
+  fats: modules('transport','energy'),
+  protein: modules('function','synthesis')
 };
 const pages = ['overview', ...Object.keys(labs)];
 const symbols = read('assets/topics.svg');
@@ -49,7 +50,7 @@ function render(edition, page) {
     const part = name => JSON.parse(read(`locales/${folder}/${name}.${edition.lang}.json`));
     const common = JSON.parse(read(`locales/course.${edition.lang}.json`));
     Object.assign(extra,common,{exam:{ ...common.exam, title: extra.testTitle }});
-    extra.modules = ['foundations','structure',...course,'nutrition'].map(part);
+    extra.modules = course.map(part);
     extra.tests = part('assessment');
     extra.figures = part('figures');
     if (page !== 'protein') extra.exercises = part('experiments');
@@ -63,8 +64,8 @@ function render(edition, page) {
   fields.enPage = editions[1][page];
   fields.extras = lab ? `
   <link rel="stylesheet" href="lab.css">${course ? `\n  <link rel="stylesheet" href="course.css">\n  <script defer src="assessment.js"></script>` : ''}
-  <link rel="stylesheet" href="${page}.css">${['energy', 'carbohydrates', 'fats', 'protein'].includes(page) ? `\n  <script defer src="${page}-model.js"></script>` : ''}
-  ${page==='energy' ? '<script defer src="energy-charts.js"></script>\n  ' : ''}<script defer src="${page}.js"></script>` : '';
+  <link rel="stylesheet" href="${page}.css">${course ? `\n  <script defer src="${page}-model.js"></script>` : ''}
+  ${['energy','metabolism'].includes(page) ? `<script defer src="${page}-charts.js"></script>\n  ` : ''}<script defer src="${page}.js"></script>` : '';
   if (page === 'metabolism') fields.extras += `
   <link rel="stylesheet" href="metabolism-chapters.css">
   <script defer src="metabolism-chapters.js"></script>`;

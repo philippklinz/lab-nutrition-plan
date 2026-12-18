@@ -1,0 +1,62 @@
+      <nav class="modes" aria-label="{{views}}">
+        <a data-mode="cell" href="#capillary">{{cell}}</a>
+        <a data-mode="pathways" href="#uptake">{{pathways}}</a>
+        <a data-mode="experiment" href="#experiment">{{experiment}}</a>
+      </nav>
+      <noscript><p>{{muscleNote}}</p></noscript>
+      <div class="workbench" data-experiment data-mode="cell">
+        <section class="scene" data-theme="dark" aria-labelledby="section-title">
+          <div class="scene-bar">
+            <h2 id="section-title">{{section}}</h2>
+            <button type="button" class="mo-btn motion" data-play="{{play}}" data-pause="{{pause}}" hidden>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path class="stop-bars" d="M3 2h3v12H3zM10 2h3v12h-3z"/><path class="triangle" d="M3 1L15 8L3 15Z"/>
+              </svg>
+              <span>{{pause}}</span>
+            </button>
+          </div>
+          <div class="field">
+            <div class="diagram">
+              {{muscle}}
+              {{pins}}
+            </div>
+          </div>
+          <div class="key">
+            <span>{{sugar}}</span><span>{{energy}}</span>
+          </div>
+          <label class="picker" hidden>
+            <span class="mo-sr-only">{{pick}}</span>
+            <select>{{options}}</select>
+          </label>
+          <div class="response" aria-live="polite" aria-atomic="true" hidden>
+            {{readouts}}
+          </div>
+          <p class="mo-sr-only">{{sceneDescription}}</p>
+        </section>
+        <div class="reader">
+          {{lessonsMarkup}}
+          <section id="experiment" aria-labelledby="experiment-heading">
+            <h2 id="experiment-heading" tabindex="-1">{{experimentTitle}}</h2>
+            <div class="settings" hidden>
+              <label class="preset">{{situation}}
+                <select>{{presetsMarkup}}</select>
+              </label>
+              <div class="dials">{{sliders}}</div>
+              <div class="finding" aria-live="polite" aria-atomic="true">
+                {{findings}}
+              </div>
+              <div class="reset-row">
+                <span>{{qualitative}}</span>
+                <button type="button" class="mo-btn reset">{{reset}}</button>
+              </div>
+            </div>
+            <noscript><p>{{example}}</p></noscript>
+          </section>
+        </div>
+      </div>
+      <details class="muscle-guide">
+        <summary>{{guide}}</summary>
+        <p>{{diagramNote}}</p>
+        <p>{{scope}}</p>
+        <p>{{try}}</p>
+      </details>

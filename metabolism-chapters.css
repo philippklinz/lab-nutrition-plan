@@ -19,24 +19,7 @@
 }
 .carbon-trail text { font-size: 19px; }
 
-.crosslinks summary {
-  font-weight: 700;
-  cursor: pointer;
-  min-height: 44px;
-  padding-block: .625rem;
-  color: var(--mo-accent-active);
-}
-.connection, .investigation { overflow-wrap: anywhere; }
-.connection {
-  display: grid;
-  grid-template-columns: minmax(0, 2.15fr) minmax(0, 1fr);
-  gap: 2rem;
-  margin-block: 2rem;
-}
-.connection h3 { font-size: 1.3rem; line-height: 1.3; }
-.connection p { margin: 0; font-size: 1.0625rem; }
-.crosslinks { border-left: 1px solid var(--mo-border-strong); padding-left: 1.65rem; }
-.crosslinks > a, .recall, .example-link {
+.recall, .example-link {
   display: flex;
   align-items: center;
   min-height: 44px;
@@ -44,13 +27,11 @@
   font-weight: 700;
   color: var(--mo-accent-active);
 }
-.crosslinks ul { padding-left: 1.25rem; margin-top: .5rem; }
-.crosslinks li + li { margin-top: .6rem; }
 .recall { display: inline-flex; align-self: start; padding: .4rem 0; }
-#muscle .notes { margin-bottom: 1.5rem; }
 #muscle .reader .step-controls { margin-top: auto; }
 /* The plate and the adjacent explanation always refer to the same selection. */
 .investigation {
+  overflow-wrap: anywhere;
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   background: var(--mo-surface);
@@ -127,19 +108,15 @@
 @media (max-width: 60rem) {
   .investigation { grid-template-columns: minmax(0, 1fr); }
   .illustration > svg, .chart-scroll svg { max-height: 24rem; }
-  .connection { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 1.2rem; }
   .carbon-trail text { font-size: 23px; }
 }
 @media (max-width: 46rem) {
-  .connection { grid-template-columns: minmax(0, 1fr); }
   .carbon-trail { max-width: 31rem; width: 100%; margin: auto; }
   .carbon-trail text { font-size: 25px; }
   .illustration { padding: .75rem; }
   .illustration:has(svg) { padding-inline: .3rem; }
   .discovery { padding: 1.15rem 1rem; }
   .discovery .choices { margin-bottom: 1rem; }
-  .crosslinks { padding-left: 0; border-top: 1px solid var(--mo-border); border-left: 0; }
-  .connection { margin-block: 1.35rem; gap: 1rem; }
   .counts { gap: .65rem .5rem; }
   .atoms { gap: .16rem; }
 }
@@ -158,3 +135,57 @@
 @media (forced-colors: active) {
   .illustration, .carbon-trail { forced-color-adjust: none; }
 }
+
+/* Align the full-width instruments with the text above and below them. */
+.metabolic-prelude {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem clamp(2rem,4vw,4.125rem);
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  margin-bottom: 1.8rem;
+}
+.muscle-guide summary { padding-block: .9rem; color: var(--mo-accent-active); }
+.muscle-guide p { max-width: 72ch; }
+.motion svg { width: 1rem; height: 1rem; }
+.metabolic-plate text { fill: #e2f5fa; text-anchor: middle; font-size: 18px; }
+.metabolic-plate .tick { font: 700 15px var(--mo-mono); }
+.metabolic-plate .mint, .metabolic-plate strong { color: var(--mint); fill: var(--mint); }
+.metabolic-plate .gold { fill: var(--gold); }
+.metabolic-results { margin: 0; }
+.metabolic-results > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .6rem;
+  padding: .62rem 0;
+  align-items: baseline;
+}
+.metabolic-results > div + div { border-top: 1px solid #37555c; }
+.metabolic-results dd, .metabolic-dial output {
+  color: var(--mint);
+  font: 700 1rem/1.5 var(--mo-mono), var(--math), sans-serif;
+  margin-left: auto;
+}
+.metabolic-dial {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: .5rem;
+  margin-bottom: .85rem;
+}
+.metabolic-dial input {
+  margin: 0;
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  cursor: pointer;
+  accent-color: var(--mint);
+}
+.metabolic-plate [data-adjust] strong { margin-right: .35rem; }
+@media (max-width: 60rem) {
+  .metabolic-prelude { grid-template-columns: minmax(0,1fr); }
+}
+
+.metabolic-solution summary { color: var(--mint); min-height: 44px; padding-block: .6rem; }
+.metabolic-solution p { color: #e4f6fb; }

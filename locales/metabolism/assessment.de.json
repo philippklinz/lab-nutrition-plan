@@ -1,0 +1,411 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Erkläre die Beobachtungen in eigenen Worten. Für die Rechnungen genügen die vier Grundrechenarten. Alle Messwerte und Beobachtungen sind für diesen Test erfunden.",
+    "tasks": [
+      {
+        "chapter": "metabolism",
+        "prompt": "Glukose gelangt mit dem Blut zu einer Muskelzelle. Die Zelle nimmt sie auf und baut sie in Glykogen ein. Welcher Teil der Geschichte ist Transport, welcher eine chemische Veränderung? Erkläre daran, was Stoffwechsel bedeutet.",
+        "solution": "Im Blut und beim Durchtritt durch die Zellmembran wechselt die Glukose ihren Ort. Sie bleibt dabei Glukose. In der Zelle wird sie in mehreren Schritten verändert und mit anderen Bausteinen zu Glykogen verknüpft. Solche chemischen Reaktionen, mit denen der Körper Stoffe aufbaut, umbaut und abbaut, bilden zusammen den Stoffwechsel.",
+        "rubric": [
+          "Ich erkläre, was sich beim Transport der Glukose ändert.",
+          "Ich erkläre Stoffwechsel anhand des Aufbaus von Glykogen."
+        ]
+      },
+      {
+        "chapter": "nutrients",
+        "prompt": "Ein Stück Brot enthält Stärke und Eiweiß. Welches Paar von Bausteinen erhältst du, wenn die Verdauung beide vollständig zerlegt?",
+        "options": [
+          "Aus Stärke entstehen Aminosäuren, aus Eiweiß entsteht Glukose.",
+          "Aus Stärke entstehen Fettsäuren, aus Eiweiß entstehen Vitamine.",
+          "Aus Stärke entsteht Glukose, aus Eiweiß entstehen Aminosäuren."
+        ],
+        "correct": 2,
+        "solution": "Stärke besteht aus vielen verknüpften Glukosebausteinen. Eiweiße sind aus Aminosäuren aufgebaut. Beide können im selben Bissen stecken. Welche Bausteine frei werden, hängt vom Aufbau des jeweiligen Stoffes ab."
+      },
+      {
+        "chapter": "glucose",
+        "prompt": "Du legst ein kleines Stück Stärke als gerade Kette mit sieben Glukosebausteinen nach. Zwischen zwei Nachbarn sitzt jeweils eine Verbindung. Wie viele Verbindungen müssen die Enzyme lösen, damit alle sieben Bausteine einzeln vorliegen?",
+        "answer": 6,
+        "tolerance": 0,
+        "unit": "Verbindungen",
+        "solution": "Der erste Baustein kann allein liegen. Jeder der sechs weiteren braucht genau eine Verbindung zum vorherigen. Die Kette enthält also 7 − 1 = 6 Verbindungen. Bei der Verdauung wird für jede dieser Spaltungen Wasser gebraucht."
+      },
+      {
+        "chapter": "transport",
+        "prompt": "Ein Glukosemolekül aus dem Dünndarm erreicht später einen Beinmuskel. Welchen Weg nimmt es normalerweise direkt nach dem Übertritt ins Blut?",
+        "options": [
+          "Über die Lymphe direkt in den Beinmuskel",
+          "Über die Pfortader zuerst zur Leber",
+          "Als Bestandteil von Insulin zuerst zur Bauchspeicheldrüse"
+        ],
+        "correct": 1,
+        "solution": "Die Pfortader führt Blut vom Darm zur Leber. Glukose, die von dort weiterfließt, kann über den Kreislauf zum Muskel gelangen. Insulin übermittelt ein Signal an Zellen. Die Glukose reist als eigenes Molekül im Blut."
+      },
+      {
+        "chapter": "atp",
+        "prompt": "In einer arbeitenden Muskelzelle sind im Modell am Anfang einer Minute acht ATP-Moleküle vorhanden, am Ende sechs. Während der Minute werden 28 ATP-Moleküle gespalten. Wie viele mussten neu entstehen? Wie kann die Zelle mehr ATP nutzen, als zu Beginn vorhanden war?",
+        "solution": "Vom Vorrat fehlen am Ende zwei Moleküle. Von den 28 gespaltenen müssen also 28 − 2 = 26 ersetzt worden sein. Beim Spalten von ATP bleiben ADP und Phosphat übrig. Mit Energie aus dem Abbau von Nährstoffen kann die Zelle daraus wieder ATP herstellen. Das kann während der Minute viele Male geschehen.",
+        "rubric": [
+          "Ich bestimme die Zahl der neu gebildeten ATP-Moleküle.",
+          "Ich erkläre, wie die Zelle ihren kleinen Vorrat immer wieder ergänzt."
+        ]
+      },
+      {
+        "chapter": "network",
+        "prompt": "Auf einer Stoffwechselkarte führen zwei Wege zu Acetyl-CoA. Einer beginnt bei Glukose, der andere bei einer Fettsäure. Wieso ist Acetyl-CoA ein gemeinsamer Zwischenstoff und wohin kann sein Weg weiterführen? Kannst du einem einzelnen Molekül Acetyl-CoA ohne Markierung ansehen, woher es kam?",
+        "solution": "Die Zelle baut Glukose und Fettsäuren auf verschiedenen Wegen ab. Beide Wege können Acetyl-CoA liefern. Dessen Baustein mit zwei Kohlenstoffatomen kann zum Beispiel in den Citratzyklus gelangen. Das fertige Acetyl-CoA hat in beiden Fällen denselben Aufbau. Seine Herkunft lässt sich daraus allein nicht ablesen.",
+        "rubric": [
+          "Ich erkläre, wo sich die beiden Wege treffen und wie es weitergehen kann.",
+          "Ich erkläre, warum die Herkunft am Molekül allein nicht erkennbar ist."
+        ]
+      },
+      {
+        "chapter": "enzymes",
+        "prompt": "In zwei Gläsern liegt gleich viel Stärke. Nur in Glas A arbeitet ein zugesetztes Enzym. Was spricht laut Tabelle dafür, dass es die Spaltung der Stärke beschleunigt?",
+        "table": [
+          [
+            "Glas",
+            "Am Anfang",
+            "Nach 5 min"
+          ],
+          [
+            "A",
+            "20 mg",
+            "8 mg"
+          ],
+          [
+            "B",
+            "20 mg",
+            "19 mg"
+          ]
+        ],
+        "options": [
+          "In A verschwindet in den ersten fünf Minuten mehr Stärke.",
+          "In A war von Anfang an weniger Stärke.",
+          "In B ist nach fünf Minuten die gesamte Stärke abgebaut."
+        ],
+        "correct": 0,
+        "solution": "In A sind 20 − 8 = 12 mg Stärke abgebaut, in B nur 20 − 19 = 1 mg. Du vergleichst also die Veränderung in derselben Zeit. Der Versuch sagt noch nichts darüber aus, wie viel Stärke nach einer Stunde übrig sein wird."
+      },
+      {
+        "chapter": "balance",
+        "prompt": "Vier Glukosemoleküle werden vollständig zu Kohlendioxid und Wasser abgebaut. Glukose hat die Formel C₆H₁₂O₆. Wie viele CO₂-Moleküle enthalten zusammen alle Kohlenstoffatome dieser vier Moleküle?",
+        "answer": 24,
+        "tolerance": 0,
+        "unit": "CO₂-Moleküle",
+        "solution": "C₆ bedeutet sechs Kohlenstoffatome pro Glukosemolekül. Vier davon liefern 4 × 6 = 24 Kohlenstoffatome. Jedes CO₂ enthält genau eines davon. Die kleine 2 im CO₂ zählt die Sauerstoffatome."
+      },
+      {
+        "chapter": "reserves",
+        "prompt": "Ein Muskel und die Leber bauen beide Glykogen ab. Welches Organ kann aus diesem Vorrat direkt freie Glukose ins Blut abgeben, um andere Organe zu versorgen?",
+        "options": [
+          "Nur der Muskel",
+          "Nur die Leber",
+          "Beide auf dieselbe Weise"
+        ],
+        "correct": 1,
+        "solution": "Die Leber kann im letzten Schritt eine Phosphatgruppe abtrennen und freie Glukose abgeben. Dem Skelettmuskel fehlt dafür das entscheidende Enzym. Er nutzt seinen Glykogenvorrat vor allem für die eigene Arbeit."
+      },
+      {
+        "chapter": "day",
+        "prompt": "Zwei Personen haben zur gleichen Zeit dasselbe gegessen. Eine sitzt danach, die andere steigt mehrere Stockwerke hinauf. Warum brauchen die Beinmuskeln beim Stiegensteigen mehr ATP? Erkläre auch, wie die arbeitenden Muskeln mehr Glukose aufnehmen können, selbst wenn das Insulinsignal bei beiden gleich ist.",
+        "solution": "Beim Hinaufsteigen ziehen sich Muskeln immer wieder zusammen und heben den Körper gegen die Schwerkraft an. Das kostet ATP. Die Muskelarbeit kann auch selbst dafür sorgen, dass mehr Glukosetransporter vom Typ GLUT4 an die Oberfläche der Muskelzellen gelangen. Dann gibt es mehr Wege für Glukose in die Zellen.",
+        "rubric": [
+          "Ich verbinde die zusätzliche Muskelarbeit mit dem ATP-Bedarf.",
+          "Ich beschreibe, wie die Bewegung den Eintritt von Glukose erleichtern kann."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Verfolge die Stoffe von einer Reaktion zur nächsten. Achte darauf, welche Mengen sich ändern und welche erhalten bleiben. Zeige bei offenen Rechnungen den Rechenweg. Die Versuchsdaten sind für diesen Test erfunden.",
+    "tasks": [
+      {
+        "chapter": "reactions",
+        "prompt": "In 300 mL Lösung sind 0,90 mmol Maltose und noch keine freie Glukose. Eine Maltose enthält zwei verknüpfte Glukosebausteine. Bis zum Messzeitpunkt sind 75 % der Maltose mit Wasser gespalten. Das Volumen bleibt gleich. Welche Konzentration an freier Glukose misst du?",
+        "answer": 4.5,
+        "tolerance": 0,
+        "unit": "mmol/L",
+        "solution": "Von der Maltose wurden 0,75 × 0,90 = 0,675 mmol gespalten. Jede Spaltung liefert zwei Glukosemoleküle, zusammen also 1,35 mmol Glukose. Erst jetzt teilst du durch das Volumen von 0,300 L und erhältst 4,5 mmol/L."
+      },
+      {
+        "chapter": "kinetics",
+        "prompt": "Ein Enzym folgt im Versuch dem Michaelis-Menten-Modell. Aus weiteren Messungen ist Vmax = 18 µmol/min bekannt. Bestimme Km aus der Tabelle und berechne die Anfangsgeschwindigkeit bei 12 mmol/L Substrat. Warum vervierfacht sich die Geschwindigkeit beim Sprung von 3 auf 12 mmol/L nicht?",
+        "table": [
+          [
+            "Substrat in mmol/L",
+            "Anfangsrate in µmol/min"
+          ],
+          [
+            "1",
+            "4,5"
+          ],
+          [
+            "3",
+            "9"
+          ],
+          [
+            "6",
+            "12"
+          ]
+        ],
+        "solution": "Die Hälfte von 18 sind 9 µmol/min. Diese Rate erreicht das Enzym bei 3 mmol/L, also ist Km = 3 mmol/L. Bei 12 mmol/L folgt v = 18 × 12 ÷ (3 + 12) = 14,4 µmol/min. Mit steigender Konzentration sind immer mehr aktive Zentren besetzt. Zusätzliches Substrat findet immer weniger freie Zentren. Selbst bei vollständiger Sättigung wäre die Rate hier auf 18 µmol/min begrenzt.",
+        "rubric": [
+          "Ich bestimme Km über die halbe Maximalgeschwindigkeit.",
+          "Ich setze die Werte ein und bestimme die neue Geschwindigkeit.",
+          "Ich erkläre die begrenzte Steigerung mit der Belegung der aktiven Zentren."
+        ]
+      },
+      {
+        "chapter": "redox",
+        "prompt": "Bei einer Reaktion geht ein Elektronenpaar von einem Nährstoff auf NAD⁺ über. Als Produkt entsteht NADH. Welche Beschreibung stimmt?",
+        "options": [
+          "Der Nährstoff wird reduziert, NAD⁺ wird oxidiert.",
+          "Beide Partner werden reduziert, weil NADH mehr Wasserstoff enthält.",
+          "Mit jedem NADH muss in derselben Reaktion ein ATP entstehen.",
+          "Der Nährstoff wird oxidiert, NAD⁺ wird reduziert."
+        ],
+        "correct": 3,
+        "solution": "Oxidation bedeutet Elektronenabgabe, Reduktion bedeutet Elektronenaufnahme. Der Nährstoff ist der Geber und NAD⁺ der Empfänger. NADH kann die Elektronen später weitergeben. Wie viel ATP daraus entsteht, hängt vom weiteren Weg ab."
+      },
+      {
+        "chapter": "glycolytic",
+        "prompt": "In einer Zellprobe werden 7 µmol freie Glukose vollständig durch die Glykolyse bis zu Pyruvat umgesetzt. Wie viel ATP gewinnt die Probe netto allein in der Glykolyse? Lass alle weiteren Reaktionen weg.",
+        "answer": 14,
+        "tolerance": 0,
+        "unit": "µmol ATP",
+        "solution": "Pro Glukose werden zunächst zwei ATP eingesetzt. Die beiden entstehenden Dreiergruppen liefern später je zwei ATP. Von den 7 × 4 = 28 µmol gebildetem ATP ziehst du 7 × 2 = 14 µmol Einsatz ab. Netto bleiben 14 µmol ATP."
+      },
+      {
+        "chapter": "lactate",
+        "prompt": "Eine Muskelprobe bildet pro Minute durch Glykolyse je 14 µmol Pyruvat und NADH. Davon werden 5 µmol Pyruvat pro Minute zu Laktat reduziert. Der NADH-Gehalt im Zellplasma bleibt konstant. Als zweiten Weg gibt es nur die Übertragung von Elektronen auf die Mitochondrien über ein Shuttle. Bilanziere beide Wege für NADH und beurteile die Behauptung, die Laktatbildung beweise Sauerstoffmangel.",
+        "solution": "Für 5 µmol Laktat werden 5 µmol NADH zu NAD⁺ oxidiert. Das liefert der Glykolyse wieder NAD⁺. Damit sich NADH im Zellplasma nicht ansammelt, muss das Shuttle die Elektronen von weiteren 14 − 5 = 9 µmol NADH pro Minute übertragen, also 9 µmol Elektronenpaare pro Minute. Laktat kann auch bei vorhandenem Sauerstoff entstehen. Die Verteilung zeigt, wie die Zelle NAD⁺ zurückgewinnt. Für einen Sauerstoffmangel fehlt ein eigener Nachweis.",
+        "rubric": [
+          "Ich bestimme den Umsatz von NADH bei der Laktatbildung und nenne das entstehende NAD⁺.",
+          "Ich berechne die pro Minute über das Shuttle übertragenen Elektronenpaare.",
+          "Ich erkläre, was die Laktatbildung über den Sauerstoff aussagt."
+        ]
+      },
+      {
+        "chapter": "pyruvate",
+        "prompt": "Aus 4 mmol Glukose entsteht in der Glykolyse Pyruvat. Ein Viertel dieses Pyruvats wird zu Laktat, der gesamte Rest wird durch die Pyruvatdehydrogenase zu Acetyl-CoA umgesetzt. Welche Menge CO₂ entsteht allein bei diesem letzten Schritt, noch vor dem Citratzyklus?",
+        "answer": 6,
+        "tolerance": 0,
+        "unit": "mmol CO₂",
+        "solution": "4 mmol Glukose ergeben 8 mmol Pyruvat. Nach Abzug von 2 mmol für Laktat bleiben 6 mmol Pyruvat. Von den drei Kohlenstoffatomen pro Pyruvat gehen zwei in die Acetylgruppe und eines ins CO₂. Es entstehen also 6 mmol CO₂."
+      },
+      {
+        "chapter": "cycle",
+        "prompt": "Pro Runde des Citratzyklus gelangen zwei Kohlenstoffatome als Acetylgruppe hinein und zwei verlassen den Zyklus als CO₂. Was kannst du aus dieser Mengenbilanz allein ableiten?",
+        "options": [
+          "Die Anzahl ist ausgeglichen. Die Herkunft der austretenden Atome bleibt in der Rechnung offen.",
+          "Beide neuen Atome verlassen den Zyklus sofort wieder.",
+          "Alle vier Atome des Oxalacetats müssen am Ende dieselben sein wie am Anfang.",
+          "Pro Runde bleibt ein zusätzliches Molekül Oxalacetat übrig."
+        ],
+        "correct": 0,
+        "solution": "Aus vier Kohlenstoffatomen im Oxalacetat und zwei neuen werden zunächst sechs. Nach zwei Abspaltungen bleiben wieder vier. Die Zahl passt zur Regeneration von Oxalacetat. Um einzelne Atome zu verfolgen, brauchst du den genauen Reaktionsweg oder eine Markierung."
+      },
+      {
+        "chapter": "nitrogen",
+        "prompt": "In einer Modellleber stehen 12 mmol Stickstoffatome für die Harnstoffbildung bereit, passend auf beide Stickstoffquellen verteilt. Alles wird zu Harnstoff umgesetzt. Nenne die beiden Quellen, berechne die Harnstoffmenge und unterscheide beim direkten Aufwand des Harnstoffzyklus zwischen ATP-Molekülen und ATP-Äquivalenten.",
+        "solution": "Ein Stickstoffatom stammt aus Ammonium, eines aus Aspartat. Damit ergeben 12 mmol Stickstoffatome 6 mmol Harnstoff. Pro Harnstoff werden drei ATP eingesetzt, insgesamt 18 mmol ATP. Zwei ATP werden zu ADP, eines wird zu AMP und Pyrophosphat. Mit der anschließenden Spaltung des Pyrophosphats zählt der letzte Weg doppelt. Der Aufwand entspricht 6 × 4 = 24 mmol ATP-Äquivalenten.",
+        "rubric": [
+          "Ich nenne beide Stickstoffquellen.",
+          "Ich berechne die Harnstoffmenge aus der Zahl der Stickstoffatome.",
+          "Ich berechne beide Kosten und begründe den Unterschied."
+        ]
+      },
+      {
+        "chapter": "ketones",
+        "prompt": "Acetoacetat erreicht über das Blut verschiedene Zellen. Welche Zelle kann es unter geeigneten Bedingungen in ihren Mitochondrien zur ATP-Gewinnung nutzen?",
+        "options": [
+          "Ein reifes rotes Blutkörperchen",
+          "Eine Nervenzelle des Gehirns bei längerem Fasten",
+          "Eine ketonbildende Leberzelle über ihr eigenes Enzym SCOT",
+          "Alle drei, sobald genug Acetoacetat im Blut ist"
+        ],
+        "correct": 1,
+        "solution": "Das Gehirn kann bei längerem Fasten einen Teil seines Energiebedarfs aus Ketonkörpern decken. Reife rote Blutkörperchen besitzen keine Mitochondrien. Den ketonbildenden Leberzellen fehlt das Enzym SCOT für den üblichen Abbauweg. Die Zufuhr allein legt also die Nutzung nicht fest."
+      },
+      {
+        "chapter": "signals",
+        "prompt": "In einer Leberzelle sinkt nach einem Glukagonsignal die Konzentration von Fruktose-2,6-bisphosphat. Alle übrigen Einflüsse bleiben im Modell gleich. Wie verändert sich der Einfluss dieses Stoffes auf PFK-1 und auf das Enzym des Rückwegs, die Fruktose-1,6-bisphosphatase? Erkläre für jedes Enzym, welcher Stoffwechselweg dadurch begünstigt oder gebremst wird.",
+        "solution": "Fruktose-2,6-bisphosphat aktiviert PFK-1. Sinkt seine Konzentration, lässt dieser Antrieb für die Glykolyse nach. Zugleich hemmt der Stoff die Fruktose-1,6-bisphosphatase. Weniger davon lockert die Hemmung und begünstigt die Neubildung von Glukose. Die Richtung der Regulation ist damit klar, ihre genaue Stärke noch offen.",
+        "rubric": [
+          "Ich verbinde die veränderte Aktivierung der PFK-1 mit der Glykolyse.",
+          "Ich verbinde die veränderte Hemmung der Phosphatase mit der Glukoneogenese."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Verwende einen Taschenrechner und erläutere bei offenen Aufgaben deine Annahmen, Rechnungen und Schlüsse. Alle Versuchs- und Studiendaten in diesem Test sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "driving",
+        "prompt": "Für die Reaktion A ⇌ B gilt bei 310 K ein ΔG°′ von +7,00 kJ/mol für die Richtung von A nach B. Die Konzentrationen sind 2,00 mmol/L für A und 0,040 mmol/L für B. Nutze das Modell für verdünnte Lösungen mit R = 0,008314 kJ/(mol·K). Berechne ΔG für die Hinrichtung mit Vorzeichen und runde auf zwei Nachkommastellen.",
+        "answer": -3.08,
+        "tolerance": 0.005,
+        "unit": "kJ/mol",
+        "solution": "Für die Hinrichtung gilt Q = [B] ÷ [A] = 0,040 ÷ 2,00 = 0,020. Damit ist ΔG = ΔG°′ + RT ln Q = 7,00 + 0,008314 × 310 × ln(0,020) ≈ −3,08 kJ/mol. Bei so wenig Produkt ist die Hinrichtung trotz positivem Standardwert begünstigt. Die Geschwindigkeit folgt daraus noch nicht."
+      },
+      {
+        "chapter": "chain",
+        "prompt": "Die Atmungskette reduziert in einem Intervall 6 µmol O₂ vollständig zu Wasser. Dabei werden 8 µmol Matrix-NADH oxidiert. Alle übrigen Elektronen stammen aus Succinat. Ein Leck verbraucht 25 % der gepumpten H⁺-Äquivalente. Wie viel ATP kann das Modell aus dem Rest bereitstellen? Rechne mit 10 H⁺ je Elektronenpaar aus NADH, 6 H⁺ je Paar aus Succinat und effektiv 4 H⁺ je ATP.",
+        "answer": 19.5,
+        "tolerance": 0,
+        "unit": "µmol ATP",
+        "solution": "Jedes O₂ nimmt vier Elektronen auf. Für 6 µmol O₂ brauchst du 12 µmol Elektronenpaare. Nach 8 µmol aus NADH bleiben 4 µmol aus Succinat. Gepumpt werden 8 × 10 + 4 × 6 = 104 µmol H⁺. Nach dem Verlust bleiben 0,75 × 104 = 78 µmol H⁺-Äquivalente. Das reicht für 78 ÷ 4 = 19,5 µmol ATP."
+      },
+      {
+        "chapter": "yield",
+        "prompt": "Eine Probe oxidiert 5 µmol freie Glukose vollständig. Von den Elektronenpaaren aus dem NADH der Glykolyse gelangen 60 % über das Malat-Aspartat-Shuttle und 40 % über das Glycerin-3-phosphat-Shuttle in die Atmungskette. Setze 2,5 ATP je Einstieg über Komplex I und 1,5 ATP je Einstieg auf Höhe von Q an. Leite die gesamte ATP-Ausbeute her und prüfe die Rechnung „5 × 32 = 160 µmol“. Zähle ein GTP wie ein ATP.",
+        "solution": "Direkt entstehen netto 5 × (2 ATP + 2 GTP) = 20 µmol ATP-Äquivalente. Pro Glukose liefern Pyruvatabbau und Citratzyklus zusammen acht Matrix-NADH und zwei Elektronenpaare aus Succinat. Das ergibt 5 × (8 × 2,5 + 2 × 1,5) = 115 µmol ATP. Von den 10 µmol Elektronenpaaren der Glykolyse gelangen 6 über Komplex I und 4 auf Höhe von Q hinein. Sie liefern 6 × 2,5 + 4 × 1,5 = 21 µmol. Zusammen sind es 156 µmol. Die pauschale Rechnung überschätzt jedes der vier über Q eintretenden µmol um 1 µmol ATP.",
+        "rubric": [
+          "Ich bilanziere die direkte Nettobildung von ATP und GTP.",
+          "Ich berechne den Beitrag von Matrix-NADH und Succinat.",
+          "Ich verteile die Elektronenpaare der Glykolyse auf die beiden Einstiege.",
+          "Ich bilde die Summe und erkläre die Abweichung von 160 µmol."
+        ]
+      },
+      {
+        "chapter": "gluconeogenesis",
+        "prompt": "Ein Muskel setzt 10 mmol freie Glukose vollständig zu Laktat um. Die Leber bildet aus 60 % dieses Laktats wieder Glukose. Das übrige Laktat verlässt die Bilanzgrenze unverändert. Berechne die neu gebildete Glukose, die gemeinsame Bilanz an ATP-Äquivalenten für beide Organe und die Kohlenstoffmenge im übrigen Laktat. Zähle GTP wie ATP und berücksichtige nur die genannten Reaktionen.",
+        "solution": "Der Muskel bildet 20 mmol Laktat. Die Leber verwendet davon 12 mmol und bildet daraus 6 mmol Glukose. Der Muskel gewinnt 10 × 2 = 20 mmol ATP, die Leber verbraucht 6 × (4 ATP + 2 GTP) = 36 mmol ATP-Äquivalente. Gemeinsam ergibt das −16 mmol ATP-Äquivalente. In den übrigen 8 mmol Laktat verlassen 8 × 3 = 24 mmol Kohlenstoffatome das System. Weitere 36 mmol stecken in der neuen Glukose.",
+        "rubric": [
+          "Ich berechne die über Laktat zurückgewonnene Glukose.",
+          "Ich bilanziere Muskelgewinn und Leberaufwand mit Vorzeichen.",
+          "Ich bestimme die Menge der austretenden Kohlenstoffatome."
+        ]
+      },
+      {
+        "chapter": "lipids",
+        "prompt": "Eine freie, unverzweigte, gesättigte Fettsäure mit 18 Kohlenstoffatomen wird vollständig oxidiert. Ein Protokoll setzt neun Runden β-Oxidation und neun Acetyl-CoA an. Prüfe beides und leite die Nettoausbeute an ATP-Äquivalenten her. Nutze 2,5 ATP je NADH und 1,5 ATP je FADH₂-Äquivalent. Begründe auch die Kosten der Aktivierung.",
+        "solution": "18 C ergeben neun Zweiergruppen. Die letzte Spaltung trennt einen Viererrest in zwei Acetyl-CoA. Daher genügen acht Runden. Sie liefern über acht NADH und acht FADH₂-Äquivalente 8 × (2,5 + 1,5) = 32 ATP. Der Citratzyklus bringt mit der Atmungskette 9 × (3 × 2,5 + 1,5 + 1) = 90 ATP-Äquivalente. Zur Aktivierung wird ATP bis AMP gespalten und das Pyrophosphat anschließend hydrolysiert. Das kostet zwei ATP-Äquivalente. Netto bleiben 32 + 90 − 2 = 120.",
+        "rubric": [
+          "Ich begründe die Anzahl der Acetylgruppen und der Spaltungsrunden.",
+          "Ich berechne den Beitrag der β-Oxidation vor dem Citratzyklus.",
+          "Ich leite den Beitrag aller Citratzyklusrunden her.",
+          "Ich erkläre die Aktivierungskosten und ziehe sie zur Nettosumme ab."
+        ]
+      },
+      {
+        "chapter": "workload",
+        "prompt": "Ein Muskel hält seinen ATP-Bestand während zweier Belastungsphasen konstant. Die Tabelle gibt innerhalb jeder Phase konstante Raten in mmol ATP pro Minute an. Nur Phosphokreatin (PCr) gleicht die jeweilige Lücke aus. Berechne die PCr-Änderung für beide Phasen und die Gesamtabnahme. In der Erholung stehen nach Abzug aller anderen Kosten 1,8 mmol ATP pro Minute für die Neubildung von PCr bereit. Wie lange dauert es bei dieser Rate, den Ausgangswert zu erreichen? Prüfe die Aussage, die oxidative ATP-Bildung beginne erst nach Verbrauch des PCr.",
+        "table": [
+          [
+            "Phase",
+            "Bedarf",
+            "Oxidativ",
+            "Glykolyse"
+          ],
+          [
+            "A · 12 s",
+            "15",
+            "7",
+            "5"
+          ],
+          [
+            "B · 18 s",
+            "15",
+            "11",
+            "3"
+          ]
+        ],
+        "solution": "Die Lücken betragen 15 − 7 − 5 = 3 und 15 − 11 − 3 = 1 mmol ATP/min. Jedes PCr liefert eine Phosphatgruppe für ein ATP. Der Vorrat sinkt daher um 3 × 12 ÷ 60 = 0,6 und 1 × 18 ÷ 60 = 0,3 mmol, zusammen 0,9 mmol. Die Erholung dauert 0,9 ÷ 1,8 = 0,5 min oder 30 s. Bereits in Phase A entstehen oxidativ 7 mmol ATP/min, während PCr noch für beide Phasen verfügbar ist. Die Beiträge überlappen sich.",
+        "rubric": [
+          "Ich bestimme die beiden fehlenden ATP-Raten.",
+          "Ich berücksichtige die Dauer beider Phasen und bilanziere PCr.",
+          "Ich berechne die Erholungsdauer aus dem verfügbaren ATP.",
+          "Ich prüfe die zeitliche Aussage mit Daten aus der Tabelle."
+        ]
+      },
+      {
+        "chapter": "pool",
+        "prompt": "Zwei gut durchmischte Stoffpools enthalten dieselbe Konzentration. A hat ein Volumen von 1 L, B von 2 L. In beide fließen jeweils 3 µmol/min hinein und ebenso viel wieder hinaus. Welche Aussage über die mittlere Verweilzeit ist richtig?",
+        "options": [
+          "Sie ist gleich, weil die Konzentrationen gleich sind.",
+          "Sie ist in B halb so lang, weil das Volumen größer ist.",
+          "Sie ist in B doppelt so lang, weil bei gleichem Fluss doppelt so viel Stoff vorliegt.",
+          "Sie ist unendlich, weil sich die Stoffmengen nicht ändern."
+        ],
+        "correct": 2,
+        "solution": "Die Menge ist Konzentration mal Volumen. B enthält daher doppelt so viel wie A. Für die mittlere Verweilzeit teilst du die Menge durch den Abfluss. Bei gleichem Abfluss verdoppelt sich die Zeit. Ein konstanter Bestand kann dabei laufend ausgetauscht werden."
+      },
+      {
+        "chapter": "branches",
+        "prompt": "Eine Zelle nimmt pro Minute 16 µmol Glukose auf. Der Bestand an freier Glukose und Zwischenprodukten bleibt konstant. Zunächst sind nur Speicherung als Glykogen und Glykolyse zugelassen. Gemessen werden 12 µmol Laktat pro Minute, das gesamte Laktat stammt aus der Glykolyse. Pyruvat kann nur zu Laktat werden oder in die Mitochondrien gehen. Die Aufteilung ist unbekannt. Zeige mit zwei möglichen Aufteilungen, ob die Speicherrate schon feststeht. Eine zweite Messung ergibt zusätzlich 6 µmol Pyruvat pro Minute in die Mitochondrien. Bestimme nun beide Glukoseflüsse und prüfe die Kohlenstoffbilanz bis zu diesen Ausgängen.",
+        "solution": "Alle Flüsse gelten in µmol/min. Für Glykolyse G, Speicherung S und mitochondrialen Eintritt M gilt G + S = 16 und 2G = 12 + M. Möglich sind etwa G = 6, S = 10, M = 0 oder G = 10, S = 6, M = 8. Erst mit M = 6 folgt G = 9 und S = 7. Die 16 × 6 = 96 µmol C pro Minute verteilen sich auf 12 × 3 = 36 im Laktat, 6 × 3 = 18 im Pyruvat und 7 × 6 = 42 im Glykogen. Die Summe stimmt.",
+        "rubric": [
+          "Ich verbinde die Glukoseflüsse mit der Pyruvatbilanz.",
+          "Ich gebe zwei zulässige Aufteilungen vor der Zusatzmessung an.",
+          "Ich bestimme nach der Zusatzmessung beide Glukoseflüsse.",
+          "Ich prüfe die drei Ausgänge in Kohlenstoffeinheiten."
+        ]
+      },
+      {
+        "chapter": "tracer",
+        "prompt": "In zwei stationären Versuchen sind jeweils 30 % der aufgenommenen Glukose vollständig mit ¹³C markiert. Laktat entsteht direkt aus dieser Glukose oder aus unmarkiertem Glykogen. Es gibt keine Rückführung oder Durchmischung von Kohlenstoffatomen zwischen den Wegen. Die Tabelle zeigt den Anteil an vollständig markiertem Laktat (M+3). Hat sich der Laktatfluss aus aufgenommener Glukose halbiert? Berechne die Anteile und absoluten Raten für beide Quellen. Begründe eine weitere Annahme der Rechnung.",
+        "table": [
+          [
+            "Versuch",
+            "Laktat in µmol/min",
+            "M+3"
+          ],
+          [
+            "A",
+            "50",
+            "18 %"
+          ],
+          [
+            "B",
+            "100",
+            "9 %"
+          ]
+        ],
+        "solution": "Markierte und unmarkierte Glukose müssen mit gleicher Wahrscheinlichkeit in diesen Weg gelangen, damit der Anteil von 30 % auch für das daraus entstehende Laktat gilt. Der Glukoseanteil am gesamten Laktat beträgt in A 18 ÷ 30 = 60 %, in B 9 ÷ 30 = 30 %. Die übrigen 40 % und 70 % stammen aus Glykogen. Die Glukose liefert 0,60 × 50 = 30 und 0,30 × 100 = 30 µmol Laktat/min. Ihr Anteil halbiert sich bei gleichbleibendem Fluss. Glykogen liefert 20 und 70 µmol Laktat/min.",
+        "rubric": [
+          "Ich leite beide Quellenanteile aus der Markierung ab.",
+          "Ich berechne beide Laktatflüsse aus zugeführter Glukose.",
+          "Ich bestimme den Beitrag des Glykogens und beurteile die Behauptung.",
+          "Ich begründe eine Annahme über das Verhalten der Markierung."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "In beiden Phasen einer Modellstudie sind die Glukosekonzentration und der Anteil markierter Glukose im Blut gleich. Nur die Infusion liefert vollständig mit ¹³C markierte Glukose. Die einzige weitere Quelle ist die körpereigene, unmarkierte Glukose. Beide Varianten werden gleich verarbeitet. Beide Phasen sind stationär, der Pool ist gut gemischt und Markierung kehrt nicht zurück. Berechne den gesamten Abfluss und die körpereigene Zufuhr pro Phase. Ein Team schließt aus dem Vergleich auf mehr vollständige Glukoseoxidation im Beinmuskel. Was belegen die Daten? Schlage eine zusätzliche Messung vor und erkläre, welche Frage danach offenbleibt.",
+        "table": [
+          [
+            "Phase",
+            "Infusion in µmol/min",
+            "Markiert"
+          ],
+          [
+            "Ruhe",
+            "0,60",
+            "4 %"
+          ],
+          [
+            "Gehen",
+            "1,20",
+            "4 %"
+          ]
+        ],
+        "solution": "Die Infusion ersetzt genau die markierten 4 % des Abflusses. Insgesamt verlassen in Ruhe 0,60 ÷ 0,04 = 15 und beim Gehen 1,20 ÷ 0,04 = 30 µmol/min das Blut. Nach Abzug der Infusion stammen 14,4 und 28,8 µmol/min aus dem Körper. Der Gesamtfluss verdoppelt sich. Auch eine Aufnahme durch andere Gewebe oder eine Speicherung als Glykogen würde Glukose aus dem Blut entfernen. Man könnte bei gleicher Markierungsfraktion die Abgabe von ¹³CO₂ in der Atemluft pro Minute vergleichen und dabei die vorübergehende Speicherung von CO₂ berücksichtigen. Mehr markierter Kohlenstoff im Atem wäre ein Hinweis auf vermehrte Freisetzung als CO₂ im Körper. Der Anteil des Beinmuskels bliebe offen.",
+        "rubric": [
+          "Ich berechne beide Abflüsse aus der Bilanz der Markierung.",
+          "Ich trenne die Infusion von der körpereigenen Zufuhr.",
+          "Ich erkläre, warum Ort und Schicksal der Glukose offenbleiben.",
+          "Ich nenne eine passende Messung und die Grenze ihrer Aussage."
+        ]
+      }
+    ]
+  }
+]

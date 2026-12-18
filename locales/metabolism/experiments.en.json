@@ -1,0 +1,130 @@
+{
+  "reactions": {
+    "volume": "Volume V",
+    "concentration": "Concentration c",
+    "task": "Double the volume from 0.5 to 1 litre. First predict what happens to concentration.",
+    "solution": "At 0.5 L the 2 mmol occupy half a litre, giving 4 mmol/L. At 1 L they give 2 mmol/L. The number of dissolved particles stays the same, but on average a sample of the same volume now contains half as many."
+  },
+  "kinetics": {
+    "substrate": "Substrate S",
+    "km": "Km",
+    "rate": "Initial rate v",
+    "saturation": "Fraction of maximum rate",
+    "task": "Increase S from 0 to 2, then from 12 to 14 mmol/L. Where does the same addition have the larger effect? Then vary Km.",
+    "solution": "With Km = 2 mmol/L, v rises from 0 to 6 µmol/min in the first interval. In the second it rises only from about 10.29 to 10.50 µmol/min. Most sites are already occupied there. A higher Km requires more substrate to reach half the maximum rate."
+  },
+  "driving": {
+    "quotient": "Ratio Q",
+    "correction": "Term RT ln Q",
+    "delta": "Reaction free energy ΔG",
+    "task": "Find two adjacent values of Q where ΔG changes sign. Which substance could you remove to favour formation of B again?",
+    "solution": "At Q = 0.14, ΔG is still negative. At 0.15 it is positive. For ΔG = 0, ln Q = −5 ÷ (R × 310), giving an equilibrium ratio of about 0.144. Removing B reduces the numerator of Q and favours formation of B."
+  },
+  "glycolytic": {
+    "glucose": "Free glucose molecules",
+    "invested": "Invested",
+    "formed": "Produced",
+    "net": "Net gain",
+    "products": "Pyruvate molecules",
+    "reduced": "Reduced carriers",
+    "task": "Run three glucose molecules through glycolysis. Account for both halves of each glucose. How many of the twelve ATP remain?",
+    "solution": "Three glucose molecules yield six three-carbon units. Each produces two ATP for a total of twelve. The initial investment was two ATP per glucose, or six overall. Six ATP and six pyruvates remain."
+  },
+  "lactate": {
+    "split": "Pyruvate going to lactate",
+    "toLactate": "Lactate molecules",
+    "toOxidation": "Pyruvate for oxidation",
+    "transfer": "Pairs transferred by shuttle",
+    "task": "First convert all ten pyruvates to lactate. Then lower the number to four. How many NADH now need a different route to regenerate NAD⁺?",
+    "solution": "Forming four lactates regenerates four NAD⁺ from NADH. Six of the ten electron pairs remain for the shuttles. If that route also became unavailable, regeneration of NAD⁺ would be incomplete in this model."
+  },
+  "chain": {
+    "complexOne": "Pairs entering at complex I",
+    "pumped": "Pumped",
+    "oxygen": "Oxygen used",
+    "water": "Water at complex IV",
+    "task": "Send all four pairs through I, then send all four in at Q. What happens to oxygen demand?",
+    "solution": "Four pairs always supply eight electrons. Complex IV needs two O₂ to accept them. Pumping drops from 4 × 10 = 40 to 4 × 6 = 24 protons. Entry at Q bypasses the first pump for all four pairs."
+  },
+  "synthase": {
+    "leak": "Fraction leaking back",
+    "useful": "Useful return",
+    "bypass": "Bypass",
+    "estimate": "Estimated yield",
+    "task": "Keep the number of protons pumped fixed. Compare the yield with no leak and with 30% bypass.",
+    "solution": "With no leak, all 40 proton equivalents are available, enough for about ten ATP. A 30% leak diverts twelve. That leaves 28 ÷ 4, or about seven ATP for the same pumping effort."
+  },
+  "yield": {
+    "shuttle": "Cytosolic pairs via I",
+    "direct": "Direct production",
+    "viaFirst": "Entry through complex I",
+    "viaQ": "Entry at Q",
+    "total": "Total yield",
+    "task": "Distribute both cytosolic electron pairs. At 0 both enter at Q, at 2 both enter through I. Which line stays the same?",
+    "solution": "The four directly produced ATP equivalents stay constant. Each pair entering through I instead of Q raises the estimate by 2.5 − 1.5 = 1 ATP. The two extremes differ by two ATP. The middle setting illustrates a mixture of routes."
+  },
+  "reserves": {
+    "fromStock": "Units from glycogen",
+    "saved": "Saved",
+    "net": "Net production",
+    "products": "Pyruvate molecules",
+    "task": "Replace free glucose with phosphorylated units released from glycogen. The calculation excludes the earlier cost of building the store.",
+    "solution": "Four free glucose molecules yield 4 × 2 = 8 net ATP. Four phosphorylated units yield 4 × 3 = 12. Both routes produce eight pyruvates. The difference comes from the initial ATP investment."
+  },
+  "gluconeogenesis": {
+    "cycles": "Turns of the Cori cycle",
+    "acid": "Lactate molecules",
+    "muscleGain": "Muscle gains",
+    "liverATP": "ATP used by the liver",
+    "liverGTP": "GTP used by the liver",
+    "deficit": "Net cost in equivalents",
+    "task": "Follow three turns between muscle and liver. How much does the cost to the liver exceed the muscle gain? Count ATP and GTP equally.",
+    "solution": "The muscle gains six ATP. The liver spends twelve ATP and six GTP. The net cost of three rounds is 12 + 6 − 6 = 12 ATP equivalents. The carbon returns while the energy cost remains."
+  },
+  "lipids": {
+    "carbon": "Carbon atoms",
+    "rounds": "β-oxidation rounds",
+    "acetyl": "Acetyl-CoA",
+    "pairs": "Electron pairs from β-oxidation",
+    "net": "Net after activation",
+    "task": "Extend the chain from 16 to 18 carbons. Split the extra yield into one additional round and oxidation of another acetyl group.",
+    "solution": "The extra round gives one NADH and one electron pair entering at Q, worth about four ATP together. Another acetyl group adds about ten ATP. Activation costs stay fixed. The estimate rises from 106 to 120 ATP equivalents."
+  },
+  "workload": {
+    "seconds": "Time",
+    "drain": "Shortfall per minute",
+    "drawn": "Phosphocreatine needed",
+    "task": "Of 12 mmol of ATP needed per minute, oxidative phosphorylation and glycolysis supply 8 and 3. Compare phosphocreatine use after 6 and 15 seconds.",
+    "solution": "Six seconds are 6/60 of a minute and fifteen seconds are 15/60. At 1 mmol/min that gives 0.10 and 0.25 mmol. The contributions change over time in muscle, limiting the straight line to the assumed short interval."
+  },
+  "pool": {
+    "flow": "Inflow and outflow each",
+    "change": "Net rate of change",
+    "exchanged": "Outflow over five minutes",
+    "residence": "Mean residence time",
+    "task": "Double both flows from 4 to 8 µmol/min. Can the amount leaving in five minutes exceed the initial 20 µmol?",
+    "solution": "At 8 µmol/min, 40 µmol leave over five minutes. The same amount enters. The pool therefore stays at 20 µmol while mean residence time falls from five minutes to two and a half."
+  },
+  "branches": {
+    "stored": "Storage",
+    "broken": "To glycolysis",
+    "products": "Pyruvate formed",
+    "task": "Adjust storage until 12 µmol of pyruvate form per minute. Do both branches together account for all incoming glucose?",
+    "solution": "Producing 12 µmol of pyruvate takes 6 µmol of glucose. Of the 10 µmol per minute, 4 remain for storage. Carbon also balances at 4 × 6 + 12 × 3 = 60 µmol C per minute."
+  },
+  "tracer": {
+    "marked": "Measured M+3 fraction",
+    "share": "From incoming glucose",
+    "other": "From the second source",
+    "task": "Select 12% labelled lactate. What total fraction came from the incoming glucose? Check the extremes of 0 and 40%.",
+    "solution": "Glucose supplies 12 ÷ 40 = 0.30, or 30%. With no label in lactate the second source accounts for all of it in this model. At 40% all of it comes from incoming glucose. A value above 40% would contradict the assumptions."
+  },
+  "evidence": {
+    "fraction": "Labelled fraction",
+    "total": "Input including infusion",
+    "internal": "Endogenous input",
+    "removal": "Total removal",
+    "task": "Compare 10% at rest with 5% during steady exercise. Does endogenous input double exactly like total removal?",
+    "solution": "Total flow rises from 20 to 40 µmol/min. In both cases the infusion contributes 2. Endogenous input therefore rises from 18 to 38 µmol/min, slightly more than doubling. These values alone cannot identify a particular organ."
+  }
+}

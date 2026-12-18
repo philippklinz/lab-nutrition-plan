@@ -1,0 +1,130 @@
+{
+  "reactions": {
+    "volume": "Volumen V",
+    "concentration": "Konzentration c",
+    "task": "Verdopple das Volumen von 0,5 auf 1 Liter. Sage zuerst voraus, was mit der Konzentration passiert.",
+    "solution": "Bei 0,5 L verteilen sich 2 mmol auf einen halben Liter. Das sind 4 mmol/L. Bei 1 L sind es 2 mmol/L. Die Zahl der gelösten Teilchen bleibt gleich, aber in einer gleich großen Probe findest du im Mittel nur noch halb so viele."
+  },
+  "kinetics": {
+    "substrate": "Substrat S",
+    "km": "Km",
+    "rate": "Anfangsrate v",
+    "saturation": "Anteil der Maximalrate",
+    "task": "Erhöhe S zuerst von 0 auf 2, dann von 12 auf 14 mmol/L. In welchem Bereich bringt dieselbe Zugabe mehr? Verändere anschließend Km.",
+    "solution": "Bei Km = 2 mmol/L steigt v im ersten Intervall von 0 auf 6 µmol/min. Im zweiten steigt v nur von rund 10,29 auf 10,50 µmol/min. Dort sind schon die meisten Zentren besetzt. Erhöhst du Km, brauchst du für dieselbe halbe Maximalrate mehr Substrat."
+  },
+  "driving": {
+    "quotient": "Verhältnis Q",
+    "correction": "Beitrag RT ln Q",
+    "delta": "Freie Reaktionsenergie ΔG",
+    "task": "Suche die beiden benachbarten Werte von Q, zwischen denen das Vorzeichen von ΔG wechselt. Welchen Stoff müsstest du entfernen, damit wieder mehr B entsteht?",
+    "solution": "Bei Q = 0,14 ist ΔG noch negativ, bei 0,15 schon positiv. Für ΔG = 0 gilt ln Q = −5 ÷ (R × 310). Damit liegt das Gleichgewicht bei Q ≈ 0,144. Entziehst du der Lösung B, sinkt der Zähler von Q und die Bildung von B wird wieder günstiger."
+  },
+  "glycolytic": {
+    "glucose": "Freie Glukosemoleküle",
+    "invested": "Eingesetzt",
+    "formed": "Gebildet",
+    "net": "Verbleibend",
+    "products": "Pyruvatmoleküle",
+    "reduced": "Reduzierte Träger",
+    "task": "Lass drei Glukosemoleküle die Glykolyse durchlaufen. Zähle die beiden Hälften jeder Glukose mit. Wie viele ATP bleiben von den zwölf gebildeten übrig?",
+    "solution": "Aus drei Glukosemolekülen entstehen sechs Dreiergruppen. Jede liefert zwei ATP, zusammen zwölf. Der Einsatz betrug zwei ATP pro Glukose, zusammen sechs. Es bleiben sechs ATP und sechs Pyruvatmoleküle."
+  },
+  "lactate": {
+    "split": "Pyruvat für Laktat",
+    "toLactate": "Laktatmoleküle",
+    "toOxidation": "Pyruvat zur Oxidation",
+    "transfer": "Elektronenpaare über Shuttle",
+    "task": "Lass zuerst alle zehn Pyruvat zu Laktat werden. Senke den Anteil dann auf vier. Wie viele NADH müssen jetzt auf einem anderen Weg zu NAD⁺ werden?",
+    "solution": "Die Bildung von vier Laktatmolekülen setzt vier NAD⁺ aus NADH frei. Von den zehn Elektronenpaaren bleiben sechs für die Shuttle-Systeme. Würde auch dieser Weg ausfallen, wäre die Regeneration von NAD⁺ im Modell unvollständig."
+  },
+  "chain": {
+    "complexOne": "Paare über Komplex I",
+    "pumped": "Gepumpt",
+    "oxygen": "Verbrauchter Sauerstoff",
+    "water": "Wasser an Komplex IV",
+    "task": "Lass alle vier Paare über I eintreten und wechsle dann für alle zum Einstieg bei Q. Was ändert sich am Sauerstoffbedarf?",
+    "solution": "Vier Paare liefern immer acht Elektronen. Komplex IV benötigt dafür zwei O₂. Nur die Zahl gepumpter Protonen ändert sich von 4 × 10 = 40 auf 4 × 6 = 24. Bei Q überspringen alle vier Paare die erste Pumpe."
+  },
+  "synthase": {
+    "leak": "Anteil über das Leck",
+    "useful": "Nutzbarer Rückstrom",
+    "bypass": "Umgehung",
+    "estimate": "Geschätzte Ausbeute",
+    "task": "Halte die Zahl der gepumpten Protonen fest. Vergleiche die Ausbeute ohne Leck und bei 30 % Umgehung.",
+    "solution": "Ohne Leck stehen alle 40 Protonenäquivalente zur Verfügung, genug für rund zehn ATP. Bei 30 % gehen zwölf am nutzbaren Weg vorbei. Aus 28 ÷ 4 folgen rund sieben ATP bei gleicher Pumparbeit."
+  },
+  "yield": {
+    "shuttle": "Paare aus dem Zytosol über I",
+    "direct": "Direkte Bildung",
+    "viaFirst": "Eintritt über Komplex I",
+    "viaQ": "Eintritt bei Q",
+    "total": "Gesamtausbeute",
+    "task": "Verteile die zwei Elektronenpaare aus dem Zytosol auf die beiden Wege. Bei 0 gehen beide über Q, bei 2 beide über I. Welche Zeile bleibt unverändert?",
+    "solution": "Die vier direkt gewonnenen ATP-Äquivalente bleiben erhalten. Pro Paar, das über I statt über Q eintritt, steigt die Ausbeute um 2,5 − 1,5 = 1 ATP. Daher liegen zwischen den beiden Grenzfällen zwei ATP. Der Zwischenwert zeigt eine gemischte Nutzung im Modell."
+  },
+  "reserves": {
+    "fromStock": "Einheiten aus Glykogen",
+    "saved": "Eingespart",
+    "net": "Netto gebildet",
+    "products": "Pyruvatmoleküle",
+    "task": "Ersetze freie Glukose schrittweise durch bereits phosphorylierte Einheiten aus Glykogen. Die Kosten des früheren Speicheraufbaus bleiben hier außerhalb der Rechnung.",
+    "solution": "Vier freie Glukosemoleküle bringen 4 × 2 = 8 ATP netto. Vier bereits phosphorylierte Einheiten bringen 4 × 3 = 12. In beiden Fällen entstehen acht Pyruvatmoleküle. Der Unterschied liegt im ATP-Einsatz zu Beginn."
+  },
+  "gluconeogenesis": {
+    "cycles": "Runden im Cori-Zyklus",
+    "acid": "Laktatmoleküle",
+    "muscleGain": "Muskel gewinnt",
+    "liverATP": "ATP-Einsatz der Leber",
+    "liverGTP": "GTP-Einsatz der Leber",
+    "deficit": "Nettoaufwand in Äquivalenten",
+    "task": "Verfolge drei Runden zwischen Muskel und Leber. Prüfe, wie viel der Leberaufwand den Gewinn im Muskel übersteigt. ATP und GTP zählen hier gleich.",
+    "solution": "Der Muskel gewinnt sechs ATP. Die Leber setzt zwölf ATP und sechs GTP ein. Zusammen kosten die drei Runden 12 + 6 − 6 = 12 ATP-Äquivalente. Der Kohlenstoff kehrt zurück, der Energieaufwand bleibt."
+  },
+  "lipids": {
+    "carbon": "Kohlenstoffatome",
+    "rounds": "Runden der β-Oxidation",
+    "acetyl": "Acetyl-CoA",
+    "pairs": "Elektronenpaare aus β-Oxidation",
+    "net": "Netto nach Aktivierung",
+    "task": "Verlängere die Kette von 16 auf 18 C-Atome. Zerlege den Mehrertrag in eine zusätzliche Runde und die Oxidation einer weiteren Acetylgruppe.",
+    "solution": "Die zusätzliche Runde liefert ein NADH und ein Elektronenpaar über Q, zusammen rund vier ATP. Eine weitere Acetylgruppe liefert rund zehn ATP. Die Aktivierungskosten ändern sich nicht. Die Bilanz steigt von 106 auf 120 ATP-Äquivalente."
+  },
+  "workload": {
+    "seconds": "Zeit",
+    "drain": "Lücke pro Minute",
+    "drawn": "Benötigtes Phosphokreatin",
+    "task": "Von 12 mmol ATP pro Minute liefern Zellatmung und Glykolyse hier 8 und 3. Vergleiche den Verbrauch an Phosphokreatin nach 6 und 15 Sekunden.",
+    "solution": "Sechs Sekunden sind 6/60 einer Minute, fünfzehn Sekunden 15/60. Bei 1 mmol/min sind das 0,10 und 0,25 mmol. Im Muskel verändern sich die Beiträge mit der Zeit. Die Gerade eignet sich deshalb nur für das angenommene kurze Zeitfenster."
+  },
+  "pool": {
+    "flow": "Jeweils Zu- und Abfluss",
+    "change": "Bestandsänderung pro Minute",
+    "exchanged": "Abfluss in fünf Minuten",
+    "residence": "Mittlere Verweildauer",
+    "task": "Verdopple beide Flüsse von 4 auf 8 µmol/min. Können in fünf Minuten mehr als die anfangs vorhandenen 20 µmol abfließen?",
+    "solution": "Bei 8 µmol/min verlassen in fünf Minuten 40 µmol den Pool. Ebenso viel kommt nach. Deshalb bleibt der Bestand bei 20 µmol und die mittlere Verweildauer sinkt von fünf auf zweieinhalb Minuten."
+  },
+  "branches": {
+    "stored": "Einlagerung",
+    "broken": "Zur Glykolyse",
+    "products": "Gebildetes Pyruvat",
+    "task": "Stelle den Speicherfluss so ein, dass 12 µmol Pyruvat pro Minute entstehen. Prüfe, ob beide Abzweigungen zusammen den ganzen Glukosezufluss erklären.",
+    "solution": "12 µmol Pyruvat brauchen 6 µmol Glukose. Von den 10 µmol pro Minute bleiben 4 für den Speicher. Auch die Kohlenstoffbilanz stimmt. 4 × 6 + 12 × 3 = 60 µmol C pro Minute."
+  },
+  "tracer": {
+    "marked": "Gemessener M+3-Anteil",
+    "share": "Aus zugeführter Glukose",
+    "other": "Aus zweiter Quelle",
+    "task": "Wähle 12 % markiertes Laktat. Wie viel Laktat stammt insgesamt aus der zugeführten Glukose? Prüfe die Grenzfälle 0 und 40 %.",
+    "solution": "Der Anteil aus der Glukose ist 12 ÷ 40 = 0,30, also 30 %. Ohne Markierung im Laktat stammt im Modell alles aus der zweiten Quelle. Bei 40 % stammt alles aus der zugeführten Glukose. Mehr als 40 % würde den Annahmen widersprechen."
+  },
+  "evidence": {
+    "fraction": "Markierter Anteil",
+    "total": "Zufluss mit Infusion",
+    "internal": "Körpereigener Zufluss",
+    "removal": "Gesamter Abfluss",
+    "task": "Vergleiche 10 % in Ruhe mit 5 % bei gleichmäßiger Bewegung. Verdoppelt sich die körpereigene Zufuhr genau wie der gesamte Abfluss?",
+    "solution": "Der Gesamtfluss steigt von 20 auf 40 µmol/min. Davon kommen jeweils 2 aus der Infusion. Der körpereigene Beitrag steigt daher von 18 auf 38 µmol/min, etwas mehr als auf das Doppelte. Ein einzelnes Organ lässt sich aus diesen Werten noch nicht bestimmen."
+  }
+}

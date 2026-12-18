@@ -1,0 +1,377 @@
+[
+  {
+    "id": "glycolytic",
+    "short": "Glykolyse",
+    "title": "Wie gewinnt die Zelle ATP, wenn sie zuerst ATP ausgibt?",
+    "lead": "Ein Glukosemolekül aus dem Brot ist in einer Muskelzelle angekommen. Im flüssigen Teil der Zelle, dem Zytosol, bilden zehn Reaktionen zusammen die Glykolyse. Aus dem Zucker mit sechs Kohlenstoffatomen entstehen zwei Moleküle Pyruvat mit je drei.",
+    "body": "Für die Bilanz brauchen wir neben dem Kohlenstoff auch die Phosphatgruppen und die Elektronen. Verfolge besonders, welche Reaktionen pro Glukose einmal und welche zweimal ablaufen.",
+    "steps": [
+      [
+        "Schritte 1 bis 3 · Zwei ATP einsetzen",
+        "Das Enzym Hexokinase überträgt eine Phosphatgruppe von ATP auf die Glukose. Das Phosphat ist nun über ein Sauerstoffatom mit dem sechsten C-Atom verbunden. Das Produkt Glukose-6-phosphat kann den Glukosetransporter nicht mehr passieren. Eine Umlagerung ergibt Fruktose-6-phosphat. Das Enzym Phosphofruktokinase 1 überträgt eine Phosphatgruppe von einem zweiten ATP an das andere Ende der Kette. Der Zucker mit Phosphat an C1 und C6 heißt Fruktose-1,6-bisphosphat."
+      ],
+      [
+        "Schritte 4 und 5 · Die Kette teilen",
+        "Ein Enzym spaltet die Kette zwischen C3 und C4. Jedes der beiden verschiedenen Stücke trägt eine Phosphatgruppe. Eines heißt Glycerinaldehyd-3-phosphat. Das andere, Dihydroxyacetonphosphat, lässt sich in genau diesen Stoff umlagern. Für jedes der beiden Moleküle folgen jetzt dieselben fünf Reaktionen."
+      ],
+      [
+        "Schritte 6 bis 10 · Zweimal zwei ATP bilden",
+        "Bei der Oxidation jedes Dreierstücks nimmt NAD⁺ ein Elektronenpaar auf und wird zu NADH. Zugleich wird freies Phosphat eingebaut. So entsteht 1,3-Bisphosphoglycerat. Das Phosphat an C1 geht auf ADP über. Damit entsteht das erste ATP pro Stück. Im verbleibenden 3-Phosphoglycerat verschiebt ein Enzym die Phosphatgruppe von C3 auf C2. Aus diesem 2-Phosphoglycerat entsteht durch Abspaltung von Wasser Phosphoenolpyruvat. Die Pyruvatkinase überträgt dessen Phosphat auf ein weiteres ADP. Zurück bleibt Pyruvat. Die direkte ATP-Bildung durch Phosphatübertragung vom Zwischenprodukt heißt Substratkettenphosphorylierung."
+      ],
+      [
+        "Wo sich der Durchsatz regeln lässt",
+        "Die Schritte 1, 3 und 10 haben unter Zellbedingungen ein stark negatives ΔG und laufen praktisch nur vorwärts. In Schritt 3 dient ATP als Substrat. Bei hoher Konzentration kann es zusätzlich an eine andere Stelle des Enzyms binden und dessen Aktivität senken. So kann reichlich vorhandenes ATP den weiteren Glukoseabbau bremsen."
+      ]
+    ],
+    "example": [
+      "Bilanz für eine freie Glukose",
+      "Zwei Stücke liefern je zwei ATP. Von den vier gebildeten ATP ziehst du die zwei eingesetzten ab. Netto bleiben zwei ATP. Dazu kommen zwei NADH und zwei Pyruvat. Alle sechs C-Atome stecken noch im Pyruvat. Die Glykolyse selbst gibt kein CO₂ ab."
+    ],
+    "check": [
+      "Vier freie Glukosemoleküle durchlaufen die Glykolyse vollständig. Wie viele ATP werden gebildet, wie viele bleiben netto und wie oft muss NAD⁺ ein Elektronenpaar aufnehmen?",
+      "Viermal vier ergibt 16 gebildete ATP. Acht ATP wurden eingesetzt, acht bleiben netto. Die acht Dreierstücke benötigen insgesamt achtmal NAD⁺. Soll die Glykolyse weiterlaufen, muss die Zelle NAD⁺ zurückgewinnen."
+    ],
+    "related": [
+      [
+        "Organische Chemie · Nummerierung",
+        "Die Zahlen in Glukose-6-phosphat und Fruktose-6-phosphat bezeichnen die Position der Phosphatgruppe an der Kohlenstoffkette. Sie geben keine Anzahl von Phosphatgruppen an."
+      ],
+      [
+        "Allosterie",
+        "Bindet ein Stoff abseits des aktiven Zentrums, kann er die Form des Enzyms und damit die Umsetzung am aktiven Zentrum verändern. Das erklärt die zwei Rollen von ATP in Schritt 3."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Die zehn Schritte und die Regulation der Glykolyse",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8091952/"
+      ],
+      [
+        "StatPearls · Zwischenprodukte und Enzyme der Glykolyse",
+        "https://www.ncbi.nlm.nih.gov/books/NBK470170/"
+      ]
+    ]
+  },
+  {
+    "id": "lactate",
+    "short": "Laktat und NAD⁺",
+    "title": "Wie hilft Laktat der Glykolyse weiter?",
+    "lead": "Der Vorrat an NAD⁺ im Zytosol ist begrenzt. Jedes Mal, wenn ein Dreierstück in Schritt 6 Elektronen abgibt, entsteht NADH. Blieben die Elektronen dort, würde der Zelle bald NAD⁺ für die nächste Glukose fehlen.",
+    "body": "Einen passenden Empfänger für das Elektronenpaar stellt die Glykolyse selbst her. Es ist Pyruvat. Nimmt es die Elektronen auf, entsteht Laktat. Dabei bleiben alle drei Kohlenstoffatome zusammen.",
+    "steps": [
+      [
+        "Die beiden Reaktionen verbinden",
+        "Das Enzym Laktatdehydrogenase beschleunigt die umkehrbare Reaktion Pyruvat + NADH + H⁺ ⇌ Laktat + NAD⁺. Pro gebildetem Laktat steht wieder ein NAD⁺ bereit. Werden beide Pyruvatmoleküle aus einer Glukose zu Laktat, gleicht das den NAD⁺-Verbrauch der Glykolyse genau aus. Dieser letzte Schritt liefert selbst kein ATP."
+      ],
+      [
+        "Ein zweiter Weg für die Elektronen",
+        "Von den beiden Membranen des Mitochondriums lässt die innere das NADH aus dem Zytosol nicht frei durch. Zusammengehörige Reaktionen und Transporter können sein Elektronenpaar aber an andere Moleküle weiterreichen. Ein solches System heißt Shuttle. Dabei entsteht im Zytosol wieder NAD⁺. Das Elektronenpaar kann nun im Mitochondrium weitergegeben werden."
+      ],
+      [
+        "Laktat trotz Sauerstoff",
+        "Auch bei ausreichendem Sauerstoff kann die Glykolyse schneller NADH liefern, als die Shuttles seine Elektronen übertragen. Beide Wege können gleichzeitig arbeiten. Das Blut bringt Laktat beispielsweise zum Herzen. Dort kann die umgekehrte Reaktion wieder Pyruvat für den weiteren Abbau liefern. Die Leber kann aus Laktat auch neue Glukose bilden."
+      ]
+    ],
+    "example": [
+      "Zehn Pyruvat und zehn NADH",
+      "Fünf freie Glukosemoleküle liefern zehn Pyruvat und zehn NADH im Zytosol. Im Modell werden vier Pyruvat zu Laktat und sechs gelangen in Mitochondrien. Die Laktatbildung regeneriert vier NAD⁺. Bleibt der NADH-Bestand konstant und gibt es nur die beiden Wege, müssen die Shuttles die übrigen sechs Elektronenpaare übertragen."
+    ],
+    "check": [
+      "Bei gleicher Glykolyserate übertragen die Shuttles nur noch drei der zehn Elektronenpaare. Wie viele Laktatmoleküle müssen entstehen, damit der NADH-Bestand gleich bleibt?",
+      "Die Laktatbildung muss 10 − 3 = 7 NADH umsetzen. Es entstehen sieben Laktatmoleküle. Im Modell bleiben drei Pyruvat für die Mitochondrien. Dass beide Zahlen drei betragen, folgt aus unseren Modellannahmen. Der Pyruvattransport selbst verbraucht kein NADH aus dem Zytosol."
+    ],
+    "related": [
+      [
+        "Stoffbilanzen",
+        "Ein gleichbleibender Bestand bedeutet, dass Zufluss und Abfluss gleich groß sind. Wie groß jeder einzelne Abfluss ist, erfährst du erst durch zusätzliche Angaben."
+      ],
+      [
+        "Zellbiologie der roten Blutkörperchen",
+        "Reife rote Blutkörperchen haben keine Mitochondrien. Sie transportieren Sauerstoff und sind für ihre Glykolyse dennoch auf die Regeneration von NAD⁺ über Laktat angewiesen."
+      ]
+    ],
+    "sources": [
+      [
+        "Brooks · Bildung und Nutzung von Laktat bei verfügbarem Sauerstoff",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7284908/"
+      ],
+      [
+        "StatPearls · Regeneration von NAD⁺ und rote Blutkörperchen",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK546695/"
+      ],
+      [
+        "Shuttle-Systeme für Elektronen aus dem Zytosol",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8362162/"
+      ]
+    ]
+  },
+  {
+    "id": "pyruvate",
+    "short": "Pyruvat zu Acetyl-CoA",
+    "title": "Wo verlässt das erste C-Atom die Kette als CO₂?",
+    "lead": "Wir verfolgen jetzt den Weg zur vollständigen Oxidation. Beide Pyruvatmoleküle aus der Glukose gelangen in ein Mitochondrium. Sie bringen zusammen noch alle sechs Kohlenstoffatome aus dem Brot mit.",
+    "body": "Das Mitochondrium besitzt eine äußere und eine innere Membran. Den Raum innerhalb der inneren Membran nennt man Matrix. Für den Weg durch die innere Membran braucht Pyruvat ein eigenes Transportprotein. In der Matrix beginnt der Umbau.",
+    "steps": [
+      [
+        "Wo die Kette ein C-Atom verliert",
+        "Schreibe Pyruvat als CH₃–CO–COO⁻. Das rechte C-Atom ist mit zwei Sauerstoffatomen verbunden. Diese Gruppe heißt in ihrer geladenen Form Carboxylat. Ihr C-Atom wird als CO₂ abgespalten. Das Abspalten einer solchen Gruppe als CO₂ heißt Decarboxylierung."
+      ],
+      [
+        "Eine Zweiergruppe übertragen",
+        "Drei Enzyme arbeiten im Pyruvatdehydrogenase-Komplex, kurz PDH-Komplex, zusammen. Das erste spaltet CO₂ ab und hält den Rest zunächst gebunden. Ein beweglicher Teil des zweiten übernimmt den Rest, der dabei oxidiert wird. Das zweite Enzym überträgt die entstandene Acetylgruppe CH₃–CO– auf das Trägermolekül Coenzym A (CoA). So entsteht Acetyl-CoA."
+      ],
+      [
+        "Die Elektronen weitergeben",
+        "Das dritte Enzym stellt den Ausgangszustand des beweglichen Teils wieder her. Dabei gelangen die zwei aufgenommenen Elektronen über gebundenes FAD auf NAD⁺. Für die Bilanz zählt ein NADH pro Pyruvat. Das FAD ist am Ende wieder verfügbar. Es kommt kein zusätzliches FADH₂ als Produkt hinzu."
+      ],
+      [
+        "Eine Entscheidung für den weiteren Weg",
+        "Die Gesamtreaktion hat in der Zelle ein stark negatives ΔG und läuft praktisch nur in Richtung Acetyl-CoA. Soll aus Pyruvat später Glukose werden, muss es vorher einen anderen Weg nehmen. Die Zelle kann den Durchsatz des Komplexes regulieren. Ein weiteres Enzym überträgt dazu eine Phosphatgruppe auf das erste Enzym des Komplexes und hemmt es. Entfernt die Zelle die Gruppe wieder, kann der Komplex erneut arbeiten."
+      ]
+    ],
+    "example": [
+      "Die ersten zwei von sechs C-Atomen",
+      "Aus zwei Pyruvat entstehen zwei CO₂, zwei Acetyl-CoA und zwei NADH. Im CO₂ findest du 2 × 1 = 2 C-Atome aus der Glukose, in den Acetylgruppen 2 × 2 = 4. CoA selbst enthält ebenfalls Kohlenstoff. Es war schon vor der Reaktion da und hat nur die Gruppe übernommen."
+    ],
+    "check": [
+      "Von zehn Pyruvat werden vier zu Laktat. Die übrigen sechs setzt der PDH-Komplex um. Wie verteilen sich die ursprünglich 30 C-Atome?",
+      "Vier Laktat enthalten 4 × 3 = 12 C-Atome. Die sechs Acetylgruppen tragen 6 × 2 = 12 weitere. Sechs C-Atome stecken im CO₂. Zusammen sind das 12 + 12 + 6 = 30."
+    ],
+    "related": [
+      [
+        "Strukturformeln",
+        "In CH₃–CO–COO⁻ steht das mittlere CO für ein Kohlenstoffatom mit einer Doppelbindung zu Sauerstoff. Das Minuszeichen rechts oben bezeichnet eine elektrische Ladung."
+      ],
+      [
+        "Mehrstufige Katalyse",
+        "Ein beweglicher, am Enzym befestigter Molekülteil kann ein Zwischenprodukt von einem aktiven Zentrum zum nächsten tragen. Im PDH-Komplex erfüllt diese Aufgabe ein gebundener Liponsäurerest."
+      ]
+    ],
+    "sources": [
+      [
+        "Transport von Pyruvat in die mitochondriale Matrix",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059968/"
+      ],
+      [
+        "Aufbau, Reaktionsfolge und Regulation des PDH-Komplexes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059105/"
+      ],
+      [
+        "Cooper · Oxidative Decarboxylierung von Pyruvat",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK9903/"
+      ]
+    ]
+  },
+  {
+    "id": "cycle",
+    "short": "Citratzyklus",
+    "title": "Warum kann sich der Citratzyklus immer wiederholen?",
+    "lead": "Die Acetylgruppe trägt zwei C-Atome in eine Folge von acht Reaktionen ein. Am Ende sind zwei CO₂ entstanden. Zugleich liegt wieder die Verbindung vor, die am Anfang die Acetylgruppe aufgenommen hat. Darum sprechen wir von einem Zyklus.",
+    "body": "Diese Verbindung heißt Oxalacetat und besitzt vier C-Atome. Verfolge zunächst die Zahl der C-Atome im jeweiligen Zwischenprodukt. Die Frage, welche einzelnen Atome weiterwandern, braucht eine zweite Überlegung.",
+    "steps": [
+      [
+        "Aus vier und zwei werden sechs",
+        "In der Matrix verbindet sich die Acetylgruppe mit Oxalacetat. CoA wird frei. Das neue Molekül mit sechs C-Atomen heißt Citrat und gibt dem Citratzyklus seinen Namen. Durch Umlagerung entsteht Isocitrat. Dabei bleibt die Zahl der C-Atome gleich."
+      ],
+      [
+        "Zweimal ein CO₂ abgeben",
+        "Bei der ersten Oxidation entstehen aus Isocitrat ein CO₂ und eine Fünferkette, das α-Ketoglutarat. Eine weitere Oxidation mit CO₂-Abgabe ergibt eine Vierergruppe, die an CoA gebunden wird. Die Verbindung heißt Succinyl-CoA. Beide Schritte liefern je ein NADH."
+      ],
+      [
+        "Direkt eine Phosphatbindung aufbauen",
+        "Die Umwandlung von Succinyl-CoA zu Succinat setzt CoA frei. Die Reaktion treibt die Bildung von Guanosintriphosphat (GTP) aus Guanosindiphosphat (GDP) und freiem Phosphat an. GTP kann seine äußere Phosphatgruppe auf ADP übertragen. Wir zählen es deshalb als ein ATP. Manche Varianten des Enzyms bilden direkt ATP."
+      ],
+      [
+        "Oxalacetat zurückgewinnen",
+        "Bei der Oxidation von Succinat zu Fumarat übernimmt fest an ein Enzym gebundenes FAD ein Elektronenpaar. Wir zählen diesen Beitrag als ein FADH₂. Durch Anlagerung von Wasser wird Fumarat zu Malat. Dessen Oxidation liefert das dritte NADH und wieder Oxalacetat. Wird ein Zwischenprodukt etwa für den Aufbau einer Aminosäure entnommen, muss die Zelle den Bestand auffüllen. In der Leber etwa kann das Enzym Pyruvatcarboxylase dazu ein C-Atom an Pyruvat anfügen. Das C-Atom stammt aus Hydrogencarbonat (HCO₃⁻). Die Bildung von Oxalacetat auf diesem Weg kostet ein ATP."
+      ]
+    ],
+    "example": [
+      "Welche C-Atome verlassen die erste Runde?",
+      "Stell dir die beiden C-Atome der eintretenden Acetylgruppe markiert vor. Die C-Atome beider CO₂-Moleküle der ersten Runde stammen aus dem ursprünglichen Oxalacetat. Die zwei Markierungen findest du im neu gebildeten Oxalacetat wieder. Die Verbindung ist dieselbe, aber zwei ihrer vier C-Atome wurden ausgetauscht."
+    ],
+    "check": [
+      "Zwei Acetylgruppen durchlaufen je eine Runde. Welche Produkte zählen wir zusätzlich zu denen des PDH-Komplexes?",
+      "Zwei Runden liefern 4 CO₂, 6 NADH, 2 FADH₂-Beiträge und 2 GTP, die wir wie 2 ATP zählen. Pro Runde wird ein Oxalacetat gebraucht und eines zurückgebildet. Der Zyklus allein erzeugt also keinen Überschuss an Oxalacetat."
+    ],
+    "related": [
+      [
+        "Isotopenmarkierung",
+        "Ein schwereres Kohlenstoffatom lässt sich anhand seiner Masse von gewöhnlichem Kohlenstoff unterscheiden. Damit kannst du prüfen, ob der Kohlenstoff im ausgeatmeten CO₂ aus einer gerade zugeführten Verbindung stammt."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · Reaktionsfolge und Produkte des Citratzyklus",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26882/"
+      ],
+      [
+        "University of Wisconsin–Eau Claire · Kohlenstoff in der ersten Runde",
+        "https://www.chem.uwec.edu/Chem352_F18/pages/lecture_materials/unit_III/lecture-8/overheads/Chem352_Lecture-8_Part-III_print.pdf#page=22"
+      ],
+      [
+        "Pyruvatcarboxylase · Wie sich der Vorrat an Oxalacetat ergänzt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8066905/"
+      ]
+    ]
+  },
+  {
+    "id": "chain",
+    "short": "Atmungskette",
+    "title": "Wo braucht die Zelle den eingeatmeten Sauerstoff?",
+    "lead": "In den Gleichungen für Glykolyse, die PDH-Reaktion und den Citratzyklus tritt bisher kein O₂ als Reaktionspartner auf. Doch die dabei gebildeten Elektronenträger müssen ihre Elektronen wieder abgeben. In der Zellatmung übernimmt Sauerstoff sie am Ende.",
+    "body": "Dazwischen liegt die Atmungskette. Vier große Gruppen zusammenarbeitender Proteine, die Komplexe I bis IV, sitzen in der inneren Mitochondrienmembran. Zwischen dieser und der äußeren Membran liegt der Intermembranraum. Dorthin befördert die Atmungskette Wasserstoffionen (H⁺), auch Protonen genannt.",
+    "steps": [
+      [
+        "Zwei Einstiege in dieselbe Kette",
+        "Komplex I nimmt von NADH in der Matrix zwei Elektronen auf. NAD⁺ wird frei. Komplex II ist das Enzym, das im Citratzyklus Succinat zu Fumarat oxidiert. Es übernimmt die Elektronen über sein gebundenes FAD. Beide Komplexe geben die Elektronen an ein bewegliches Molekül in der Membran ab, das Coenzym Q. Mit zwei Elektronen und zwei H⁺ wird daraus QH₂."
+      ],
+      [
+        "Vom Elektronenpaar zu einzelnen Elektronen",
+        "QH₂ erreicht Komplex III. Eines seiner Elektronen geht an den beweglichen Träger Cytochrom c. Das andere gelangt auf ein weiteres Q. Ein zweites QH₂ liefert noch einmal ein Elektron für Cytochrom c und das fehlende zweite Elektron für das Q. Mit zwei H⁺ aus der Matrix entsteht daraus wieder ein QH₂. Netto ist also ein QH₂ verbraucht. Zwei Cytochrom-c-Moleküle bringen je ein Elektron zu Komplex IV."
+      ],
+      [
+        "Warum ein O₂ zwei Elektronenpaare braucht",
+        "Komplex IV überträgt insgesamt vier Elektronen auf ein O₂. Mit vier Protonen aus der Matrix entstehen zwei Wassermoleküle. Die Bilanz lautet O₂ + 4 e⁻ + 4 H⁺ → 2 H₂O. Fehlt der letzte Empfänger, stauen sich Elektronen auf den Trägern. NAD⁺ wird knapp und die Oxidationen im Citratzyklus werden gebremst."
+      ],
+      [
+        "Ein Gefälle über der Membran aufbauen",
+        "Bei der Übertragung von Elektronen auf Sauerstoff nimmt die freie Energie ab. Damit lässt sich H⁺ gegen sein Gefälle transportieren. Pro Elektronenpaar aus NADH befördert Komplex I vier H⁺ nach außen. Am Komplex III setzen die beiden QH₂ zusammen vier H⁺ auf der Außenseite frei. Komplex IV pumpt zwei weitere H⁺ nach außen, zusätzlich zu den Protonen, die er in der Matrix für die Wasserbildung verbraucht. Komplex II pumpt keine Protonen."
+      ]
+    ],
+    "example": [
+      "Gleicher Sauerstoffverbrauch, anderer Protonentransport",
+      "Zwei NADH liefern vier Elektronen für ein O₂. Dabei gelangen 2 × (4 + 4 + 2) = 20 H⁺ nach außen. Zwei Elektronenpaare aus Succinat verbrauchen ebenfalls ein O₂. Sie umgehen Komplex I und tragen nur 2 × (4 + 2) = 12 H⁺ zum Gefälle bei."
+    ],
+    "check": [
+      "Ein Elektronenpaar stammt aus NADH der Matrix, eines aus Succinat. Wie viele O₂, H₂O und transportierte H⁺ zählst du?",
+      "Vier Elektronen reduzieren ein O₂ zu zwei H₂O. Der erste Weg trägt zehn und der zweite sechs H⁺ bei. Es gelangen also 16 H⁺ auf die Seite des Intermembranraums."
+    ],
+    "related": [
+      [
+        "Redoxchemie · Halbreaktionen",
+        "Die Gleichung für die Wasserbildung beschreibt die Aufnahme der Elektronen. Für die vollständige Redoxreaktion gehört die Abgabe derselben Zahl von Elektronen durch die jeweiligen Donoren dazu."
+      ]
+    ],
+    "sources": [
+      [
+        "Aufbau und Funktion der Proteinkomplexe in Mitochondrien",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4625866/"
+      ],
+      [
+        "Komplex III · Reaktionen des Q-Zyklus und Protonenbilanz",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9777548/"
+      ],
+      [
+        "StatPearls · Elektronentransport und Reduktion von Sauerstoff",
+        "https://www.ncbi.nlm.nih.gov/books/NBK553192/"
+      ]
+    ]
+  },
+  {
+    "id": "synthase",
+    "short": "ATP-Synthase",
+    "title": "Wie treibt ein Protonengefälle die Bildung von ATP an?",
+    "lead": "Die Atmungskette hat positive Ladung aus der Matrix auf die andere Seite der inneren Membran verschoben. Dort ist nun die Konzentration der Protonen höher. Die Matrix ist gegenüber dieser Seite elektrisch negativ.",
+    "body": "Sowohl der Konzentrationsunterschied als auch die elektrische Spannung begünstigen den Rückstrom der H⁺. Zusammen bilden sie das elektrochemische Gefälle. Weil die innere Membran Protonen nur schwer durchlässt, kann das Gefälle Arbeit antreiben.",
+    "steps": [
+      [
+        "Ein drehbarer Ring in der Membran",
+        "Ein Weg zurück führt durch ein Enzym, die ATP-Synthase. Ein Proton erreicht vom Intermembranraum aus über einen kurzen Kanal eine Bindungsstelle an einem drehbaren Ring. Nach einem Teil der Drehung kann es über einen zweiten Kanal in die Matrix gelangen. Viele solcher Übergänge treiben den Ring und eine daran befestigte Achse an."
+      ],
+      [
+        "Drei Zentren ändern ihre Form",
+        "Die Achse ragt in den Teil des Enzyms, der in der Matrix liegt. Durch ihre Drehung ändern drei aktive Zentren nacheinander ihre Form. Jedes bindet ADP und freies Phosphat, verbindet sie zu ATP und gibt ATP wieder frei. Eine volle Drehung liefert drei ATP. Bei der ATP-Synthase von Säugetieren passieren dafür acht Protonen den Ring."
+      ],
+      [
+        "Wie viel Gefälle ein nutzbares ATP kostet",
+        "Für die Synthase allein ergeben sich 8 ÷ 3 ≈ 2,67 H⁺ je ATP. Die Zelle muss auch Phosphat hineinbringen und ATP gegen ADP austauschen. Beides zusammen beansprucht zusätzlich ungefähr die Triebkraft eines Protons pro ATP. Ein H⁺-Äquivalent bezeichnet hier die Energie eines Protons beim Rückstrom über dieses Gefälle. Für die folgenden Rechnungen runden wir 2,67 + 1 auf etwa vier H⁺-Äquivalente."
+      ],
+      [
+        "Was bei einem Umweg passiert",
+        "Ein Teil der Protonen fließt an der ATP-Synthase vorbei. Dann bleibt von der Energie der Oxidation weniger in ATP verfügbar und mehr wird als Wärme frei. Diese Trennung von Oxidation und ATP-Bildung heißt Entkopplung. Im braunen Fettgewebe kann das Protein UCP1 einen solchen Rückstrom zur Wärmebildung ermöglichen."
+      ]
+    ],
+    "example": [
+      "Vom Elektronenpaar zur mittleren Ausbeute",
+      "Für ein NADH aus der Matrix stehen zehn H⁺-Äquivalente bereit. Im gerundeten Modell ergibt das 10 ÷ 4 = 2,5 ATP. Beim Einstieg über Succinat sind es 6 ÷ 4 = 1,5 ATP. Die Bruchteile sind Mittelwerte. Für zehn NADH rechnest du mit 25 ganzen ATP."
+    ],
+    "check": [
+      "Die Atmungskette transportiert 100 H⁺ nach außen. Davon fließen 20 an der ATP-Synthase vorbei und tragen auch nicht zum Stofftransport bei. Wie viele ATP bleiben im Modell?",
+      "Für ATP-Bildung und Transport bleiben 100 − 20 = 80 H⁺-Äquivalente. Bei vier je ATP ergeben sich 20 ATP. Ohne diesen zusätzlichen Verlust wären es 25 ATP."
+    ],
+    "related": [
+      [
+        "Elektrizitätslehre",
+        "Die elektrische Energie einer Ladung hängt vom elektrischen Potenzial ab. Bei derselben Spannung kehrt sich die bevorzugte Bewegungsrichtung um, wenn das Teilchen eine negative statt einer positiven Ladung trägt."
+      ]
+    ],
+    "sources": [
+      [
+        "Kopplung von Elektronentransport, Drehung und Stofftransport",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7434914/"
+      ],
+      [
+        "Warum die ATP-Ausbeute pro Elektronenpaar keine ganze Zahl ist",
+        "https://pubmed.ncbi.nlm.nih.gov/21638612/"
+      ],
+      [
+        "UCP1 und die Wärmebildung im braunen Fettgewebe",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4733119/"
+      ]
+    ]
+  },
+  {
+    "id": "yield",
+    "short": "ATP-Bilanz",
+    "title": "Wie ergeben sich 30 oder 32 ATP aus einer Glukose?",
+    "lead": "Eine freie Glukose aus dem Brot wird vollständig oxidiert. Für die Bilanz trennen wir direkt gebildetes ATP von dem ATP, das die Zelle mithilfe der Atmungskette bildet. Die Kopplung der Oxidation an die ATP-Bildung heißt oxidative Phosphorylierung.",
+    "body": "Für die direkte Bildung zählen wir netto zwei ATP aus der Glykolyse und zwei GTP aus zwei Runden des Citratzyklus. Das sind zusammen vier ATP-Äquivalente. Für den übrigen Ertrag müssen wir wissen, wo jedes Elektronenpaar in die Atmungskette gelangt.",
+    "steps": [
+      [
+        "Die zwölf Elektronenpaare zählen",
+        "Die Glykolyse liefert zwei NADH im Zytosol. Der PDH-Komplex liefert zwei NADH in der Matrix und die beiden Runden des Citratzyklus weitere sechs. Das sind zehn NADH. Dazu kommen zwei über FADH₂ weitergereichte Elektronenpaare aus Succinat. Insgesamt sind es zwölf Paare. Je zwei Paare benötigen ein O₂. Damit sind sechs O₂ für die vollständige Oxidation erklärt."
+      ],
+      [
+        "Was beide Rechnungen gemeinsam haben",
+        "Acht NADH entstehen in der Matrix. Sie liefern im Modell 8 × 2,5 = 20 ATP. Die zwei Elektronenpaare aus Succinat liefern 2 × 1,5 = 3 ATP. Zusammen mit den vier direkt gebildeten ATP-Äquivalenten kommen wir auf 27. Offen sind noch die zwei NADH aus dem Zytosol."
+      ],
+      [
+        "Über Malat zu NADH in der Matrix",
+        "Beim Malat-Aspartat-Shuttle überträgt NADH im Zytosol ein Elektronenpaar auf Oxalacetat. Das entstandene Malat gelangt in die Matrix. Seine Oxidation überträgt das Paar auf dortiges NAD⁺. Weitere Reaktionen und der Transport der Aminosäure Aspartat schließen den Kreislauf. Die Elektronen erreichen Komplex I. Im Modell kommen 2 × 2,5 = 5 ATP hinzu, insgesamt 32."
+      ],
+      [
+        "Über Glycerin-3-phosphat zu Q",
+        "Beim Glycerin-3-phosphat-Shuttle übernimmt Dihydroxyacetonphosphat, eines der Dreierstücke aus der Glykolyse, das Elektronenpaar. So entsteht Glycerin-3-phosphat. Ein Enzym an der inneren Mitochondrienmembran überträgt die Elektronen über gebundenes FAD auf Q. Das Dreierstück steht erneut bereit. Dieser Weg umgeht Komplex I. Daher kommen 2 × 1,5 = 3 ATP hinzu, insgesamt 30."
+      ]
+    ],
+    "example": [
+      "Die Differenz über Protonen prüfen",
+      "Beim zweiten Weg fehlen für jedes der beiden Elektronenpaare die vier von Komplex I transportierten Protonen. Die Differenz beträgt 2 × 4 ÷ 4 = 2 ATP. Beide Rechnungen verwenden gerundete Werte, lassen zusätzliche Kosten der Shuttle-Systeme außer Acht und setzen eine feste Kopplung voraus. Die tatsächliche Ausbeute kann abweichen."
+    ],
+    "check": [
+      "Im Mittel gelangt eines der beiden Elektronenpaare aus dem Zytosol über Komplex I in die Kette, das andere direkt über Q. Wie ändern sich ATP-Ertrag und O₂-Verbrauch?",
+      "Zu den gemeinsamen 27 kommen 2,5 + 1,5 = 4 ATP. Das ergibt 31 ATP pro Glukose im Mittel. Die Zahl der Elektronenpaare bleibt zwölf. Somit bleibt auch der Verbrauch bei sechs O₂."
+    ],
+    "related": [
+      [
+        "Systemgrenzen",
+        "Die Bilanz beginnt bei freier Glukose in der Muskelzelle. Für die Verdauung des Brots und den Transport bis zur Zelle wären weitere Stoff- und Energieflüsse einzubeziehen."
+      ]
+    ],
+    "sources": [
+      [
+        "Baylor University · Rechnung mit beiden Shuttle-Systemen",
+        "https://case.web.baylor.edu/sites/g/files/ecbvkj1551/files/2024-08/CHE%204341%20Week%2015%20Resource.pdf#page=16"
+      ],
+      [
+        "Malat-Aspartat-Shuttle und Glycerin-3-phosphat-Shuttle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8362162/"
+      ],
+      [
+        "ATP-Ausbeute · Welche Annahmen die Rechnung verändern",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409486/"
+      ]
+    ]
+  }
+]

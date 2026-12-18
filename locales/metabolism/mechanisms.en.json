@@ -1,0 +1,308 @@
+[
+  {
+    "id": "network",
+    "short": "Metabolic network",
+    "title": "Where do the paths of bread and butter meet?",
+    "lead": "Your muscle cell can break down glucose from bread and fatty acids from butter. The first steps differ, but both pathways can supply the same group of two carbon atoms. The same enzymes can then take over.",
+    "body": "Start by tracing just the carbon. Here the shorthand C₆ means six carbon atoms in the part of the molecule we are following. We leave all the other atoms out of the count for the time being.",
+    "steps": [
+      [
+        "From six carbons to two pairs",
+        "In the first stage of glucose breakdown, glycolysis, one glucose (C₆) yields two molecules of pyruvate (C₃ each) in the cytosol. In a mitochondrion each pyruvate can lose one carbon as carbon dioxide (CO₂). The remaining two-carbon unit is called an acetyl group. It attaches to a helper molecule called coenzyme A (CoA). Together they form acetyl-CoA. Here C₂ counts only the acetyl group."
+      ],
+      [
+        "Several ways into a shared pathway",
+        "The cell can also remove acetyl groups from fatty acids and attach them to CoA. In the citrate cycle, the acetyl group joins a C₄ molecule to form citrate (C₆). Each turn releases two carbon atoms as CO₂ and regenerates a four-carbon molecule, hence the name cycle. Along the way, carriers accept electrons and pass them to the respiratory chain, a series of proteins in the inner mitochondrial membrane."
+      ],
+      [
+        "Why location matters",
+        "The muscle cell can also incorporate glucose into glycogen. Branch points like this and shared intermediates connect individual pathways into a metabolic network. For one reaction to feed another, the substances must be in the right place. A space enclosed by membranes is called a compartment. Acetyl-CoA cannot freely cross the inner mitochondrial membrane. One way to move its acetyl group out is to transport citrate."
+      ]
+    ],
+    "example": [
+      "Twelve carbons from two glucose molecules",
+      "Two glucose molecules produce four molecules of pyruvate. If all four are converted to acetyl-CoA, the original twelve carbons end up in four CO₂ molecules and four acetyl groups. Check the count with 4 × 1 + 4 × 2 = 12."
+    ],
+    "check": [
+      "You find four molecules of acetyl-CoA in a mitochondrion. Does that prove that their acetyl groups came from two glucose molecules?",
+      "No. The calculation shows that this origin is possible. Breaking down a fatty acid can supply the same groups. The shared product alone cannot tell you which path they took."
+    ],
+    "related": [
+      [
+        "Graph theory",
+        "Represent substances as points and transformations as arrows. For the same substance in two separate compartments, use two points. Transport between the compartments gets its own arrow."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Connections between nutrient pathways",
+        "https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways"
+      ],
+      [
+        "Alberts et al. · Where sugars and fatty acids become acetyl-CoA",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26882/"
+      ],
+      [
+        "Acetyl-CoA in different cell compartments · Transport of acetyl groups",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7689297/"
+      ]
+    ]
+  },
+  {
+    "id": "reactions",
+    "short": "Chemical equations",
+    "title": "How can digestion increase the number of sugar molecules?",
+    "lead": "Chewing bread has already produced some maltose from the starch. One molecule of this sugar consists of two linked glucose units. In the small intestine these become two separate glucose molecules. Where do the extra atoms needed to complete each unit come from?",
+    "body": "The equation is C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆. On the left are the reactants, maltose and water. On the right is the product, glucose. The arrow shows the direction in which we are considering the reaction.",
+    "steps": [
+      [
+        "A large two before the formula",
+        "The 2 in front of glucose is called a coefficient. It doubles every atom count in the formula. On the right you count 12 C, 24 H and 12 O atoms. On the left maltose supplies 12 C, 22 H and 11 O atoms. One water molecule supplies exactly the missing 2 H and 1 O. The number of atoms of each kind and hence the mass stay the same. The numerical relationships in a reaction are called its stoichiometry."
+      ],
+      [
+        "Water as a reactant",
+        "During cleavage, one unit receives an OH group from the water and the other receives an H. Splitting a molecule with water is called hydrolysis. Read the equation backwards and two molecules join, releasing water. That is a condensation reaction. Reversing the equation alone tells you little about how a cell actually builds the sugar."
+      ],
+      [
+        "From a molecule to a sample",
+        "The amount of substance n tells you how many particles of a specified kind are present. One mole (mol) corresponds to about 6.022 × 10²³ particles. A millimole (mmol) is one thousandth of a mole. The coefficients apply to these amounts as well. Complete hydrolysis of 1 mmol of maltose produces 2 mmol of glucose."
+      ],
+      [
+        "How closely the molecules are spaced",
+        "Divide the amount n by the volume V of the solution to get the molar concentration c = n/V. At a fixed volume, doubling the amount doubles the concentration. Distributing the same amount over twice the volume halves it."
+      ]
+    ],
+    "example": [
+      "Maltose in half a litre",
+      "Initially 0.5 L contains 2 mmol of maltose. Its concentration is 2 mmol / 0.5 L = 4 mmol/L. Complete hydrolysis yields 4 mmol of glucose. If the volume stays the same, the glucose concentration is 4 mmol / 0.5 L = 8 mmol/L."
+    ],
+    "check": [
+      "You add water to the fully hydrolysed sample to bring the volume up to 2 L. How much glucose is in it now and what is its concentration?",
+      "The amount stays at 4 mmol. The glucose is spread over 2 L, giving 4 mmol / 2 L = 2 mmol/L."
+    ],
+    "related": [
+      [
+        "Dimensional analysis",
+        "Rearrange the equation for the quantity you want. In n = c × V the litres cancel in mmol/L × L. If you have a volume unit left over, check your calculation."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Hydrolysis and condensation",
+        "https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules"
+      ],
+      [
+        "OpenStax · Amount of substance and the mole",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ],
+      [
+        "OpenStax · Concentration and dilution",
+        "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+      ]
+    ]
+  },
+  {
+    "id": "enzymes",
+    "short": "Enzymes",
+    "title": "How does an enzyme speed up the splitting of maltose?",
+    "lead": "Dissolve maltose in pure water at room temperature. After an hour almost all the maltose remains intact. At the surface of the cells lining the small intestine, the same reaction with water proceeds much faster.",
+    "body": "A substance that speeds up a reaction and is available for reuse at the end is called a catalyst. Enzymes are biological catalysts. Maltose gives us a way to trace how they change the route from reactant to product.",
+    "steps": [
+      [
+        "What happens at the active site",
+        "The molecule an enzyme acts on is called its substrate. Here it is maltose. It binds to a specific region of the enzyme called the active site. Several contacts hold the two sugar rings in a favourable position. Groups on the enzyme help break bonds and form new ones. Once both glucose molecules have left, the next maltose molecule can bind."
+      ],
+      [
+        "Why the arrangement of atoms matters",
+        "During the reaction the atoms briefly pass through a particularly unfavourable arrangement called the transition state. Reaching it requires the reacting system to overcome an energy barrier. The enzyme provides another route and stabilises the arrangement at the transition state. The barrier falls. At the same temperature, more molecules can now reach the product state per second."
+      ],
+      [
+        "What happens at equilibrium",
+        "In a closed sample the forward and reverse reactions can proceed simultaneously. When their rates match, concentrations stay constant. This is dynamic equilibrium. A catalyst makes both directions easier. The sample reaches the same equilibrium composition sooner. Equal rates do not require equal concentrations."
+      ]
+    ],
+    "example": [
+      "The same barrier from both sides",
+      "We measure energy in kilojoules per mole (kJ/mol) and set the starting level to zero in the model. The product is at −15 kJ/mol. Without the enzyme the highest point is +80 kJ/mol, with it +45 kJ/mol. The forward barrier drops from 80 to 45 kJ/mol. Going backwards, you start at −15. The barrier drops from 80 − (−15) = 95 to 45 − (−15) = 60 kJ/mol."
+    ],
+    "check": [
+      "Two identical samples contain different amounts of product after one minute. Only one received an enzyme. Does the difference prove that the enzyme shifted the equilibrium?",
+      "No. After one minute one sample may be closer to equilibrium. Compare the compositions once both samples have reached equilibrium under the same conditions."
+    ],
+    "related": [
+      [
+        "Measurement · Time resolution",
+        "A fast reaction may be nearly complete by the first measurement. To estimate its initial rate, mixing and the first measurement must be much faster than the change you want to observe."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Active site and transition state",
+        "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      ],
+      [
+        "OpenStax · How catalysts speed up the approach to equilibrium",
+        "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle"
+      ],
+      [
+        "OpenStax · Maltose and its two glucose units",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ]
+    ]
+  },
+  {
+    "id": "kinetics",
+    "short": "Enzyme kinetics",
+    "title": "Why does twice the substrate rarely give twice the rate?",
+    "lead": "Imagine several samples with the same amount of enzyme in the same volume. Only the substrate concentration varies. We measure how much product forms per minute at the start. We call this initial rate v. A micromole (µmol) is one millionth of a mole.",
+    "body": "The model describes a simple reaction with one substrate and one product. We measure early enough that there is little product to drive the reverse reaction. Substrate is in excess over enzyme. Its free concentration S changes very little during the short measurement.",
+    "steps": [
+      [
+        "The limit at high concentration",
+        "A free active site waits for a substrate molecule. Increasing S shortens the wait. The enzyme still needs time to convert the substrate and release the product. When almost all the sites are occupied, the enzyme is said to be saturated. The rate approaches its limiting value Vmax."
+      ],
+      [
+        "How many sites stay occupied",
+        "Call the occupied fraction f. The free fraction is 1 − f. After a brief initial phase, about as many sites become occupied each second as become free. Individual molecules keep moving. The rate of binding is a × S × (1 − f). The constant a describes how readily substrate binds. The rate at which sites become free is b × f. Here b includes both the release of unchanged substrate and the formation of product."
+      ],
+      [
+        "Solving for the fraction",
+        "Set the rates equal and divide by a. This gives S × (1 − f) = (b/a) × f. The ratio b/a has units of concentration and is called the Michaelis constant Km in this model. Expanding gives S − S × f = Km × f. Move both terms containing f to the same side. From S = (Km + S) × f we get f = S/(Km + S)."
+      ],
+      [
+        "From fraction to rate",
+        "Each occupied site releases product at the same average rate. So v = Vmax × f = Vmax × S/(Km + S). This is the Michaelis–Menten equation. At S = Km half the sites are occupied and v = Vmax/2. Here Km also depends on the catalytic step. It reflects more than binding alone."
+      ]
+    ],
+    "example": [
+      "From 2 to 4 mmol/L",
+      "With Vmax = 12 µmol/min and Km = 2 mmol/L, starting at S = 2 mmol/L gives 12 × 2/(2 + 2) = 6 µmol/min. At S = 4 mmol/L you get 12 × 4/(2 + 4) = 8 µmol/min. The occupied fraction grows from one half to two thirds."
+    ],
+    "check": [
+      "At what concentration does the model reach 9 µmol/min?",
+      "The required fraction is 9/12 = 3/4. Set S/(Km + S) = 3/4 and multiply by 4(Km + S). That gives 4S = 3(Km + S). Subtract 3S. This leaves S = 3Km = 6 mmol/L. Check by calculating 12 × 6/8 = 9 µmol/min."
+    ],
+    "related": [
+      [
+        "Mathematics · Limits",
+        "Divide the numerator and denominator of S/(Km + S) by S. In 1/(1 + Km/S), the term Km/S becomes arbitrarily small as S increases. The fraction therefore approaches 1."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Washington · Steady-state enzyme kinetics",
+        "https://faculty.washington.edu/jcv2/CHEM452_WI2023/html/enzyme_kinetics.html"
+      ],
+      [
+        "Portland State University · Deriving the Michaelis–Menten equation",
+        "https://web.pdx.edu/~rueterj/algae/notes/mm_derivation.html"
+      ]
+    ]
+  },
+  {
+    "id": "driving",
+    "short": "Reaction direction",
+    "title": "When does the same reaction run in the opposite direction?",
+    "lead": "An enzyme can speed up both the transformation of A into B and that of B into A. The notation A ⇌ B allows both directions. If the next enzyme continually consumes B, it can change the net direction of the first step.",
+    "body": "At fixed temperature and pressure, the direction in which the Gibbs free energy G of the system decreases is favoured. This quantity tells us, among other things, how much energy can at most be used for work such as pumping charged particles.",
+    "steps": [
+      [
+        "Reading the sign",
+        "Here ΔG is the change in Gibbs free energy per mole of reaction in the direction written. If ΔG is negative, more B forms than is converted back to A. If ΔG is positive, the reverse direction is favoured. At ΔG = 0 the reaction is at equilibrium. How quickly the mixture changes also depends on the energy barriers."
+      ],
+      [
+        "Comparing the mixture with a reference",
+        "Square brackets denote concentrations. In our model of a dilute solution the reaction quotient is Q = [B]/[A]. The units cancel. When Q = 1, ΔG equals the biochemical standard value ΔG°′. The small ° denotes the standard state. The prime refers to specified conditions such as a pH of 7. The pH describes how acidic a solution is."
+      ],
+      [
+        "Calculating the effect of concentration",
+        "The relationship is ΔG = ΔG°′ + RT ln Q. The gas constant R is approximately 0.00831446 kJ/(mol·K). T is the absolute temperature in kelvin. At 310 K, RT is about 2.57748 kJ/mol. The natural logarithm ln Q is zero at Q = 1, negative below 1 and positive above 1. A subsequent step removing B from solution lowers Q and hence ΔG."
+      ],
+      [
+        "Bringing in a second reaction",
+        "Recall hexokinase in the muscle cell. It transfers a phosphate group directly from ATP to glucose. For the calculation, split this into two reactions, ATP hydrolysis and the attachment of free phosphate to glucose with release of water. Phosphate and water cancel out. The actual ΔG values add up. Illustrative values of −50 and +5 kJ/mol give −45 kJ/mol. Two independent reactions would lack this coupling."
+      ]
+    ],
+    "example": [
+      "Lowering B reverses the direction",
+      "Return to the simple reaction A ⇌ B. Here ΔG°′ = +5 kJ/mol at 310 K. With equal amounts of A and B, the reverse direction is favoured. At [A] = 10 mmol/L and [B] = 1 mmol/L we get Q = 0.1. Using ln(0.1) ≈ −2.30259 gives ΔG ≈ 5 + 2.57748 × (−2.30259) ≈ −0.93 kJ/mol. There is now net production of B."
+    ],
+    "check": [
+      "You halve both concentrations in the example. Does the favoured direction change?",
+      "No. The ratio 0.5/5 is still 0.1, so ΔG stays the same. The rate can still change because molecules bind to active sites less often at lower concentrations."
+    ],
+    "related": [
+      [
+        "Mathematics · Inverse functions",
+        "The exponential function undoes the natural logarithm. Set ΔG = 0 and solve for Q. The equilibrium ratio here is exp(−5/2.58) ≈ 0.144."
+      ]
+    ],
+    "sources": [
+      [
+        "Cooper · Free energy and coupling in the cell",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK9903/"
+      ],
+      [
+        "OpenStax · Free energy and the reaction quotient",
+        "https://openstax.org/books/chemistry-2e/pages/16-4-free-energy"
+      ],
+      [
+        "OpenStax · Hexokinase in the first step of glucose breakdown",
+        "https://openstax.org/books/biology-2e/pages/7-2-glycolysis"
+      ]
+    ]
+  },
+  {
+    "id": "redox",
+    "short": "Electron carriers",
+    "title": "Why does glucose breakdown keep needing NAD⁺?",
+    "lead": "During glucose breakdown, electrons change partners along with the carbon atoms. An electron (e⁻) carries a negative charge. A particle that loses electrons is oxidised. Another accepts those electrons and is reduced.",
+    "body": "Both events belong to a redox reaction. In muscle cells, small helper molecules often act as acceptors. They pass the electrons on later. One of these carriers is called nicotinamide adenine dinucleotide, or NAD⁺.",
+    "steps": [
+      [
+        "Two electrons and one proton",
+        "Remove the electron from an ordinary hydrogen atom and you are left with the positively charged nucleus, a proton (H⁺). NAD⁺ accepts two electrons together with one proton. Its reduction can be written as NAD⁺ + 2 e⁻ + H⁺ → NADH. This is a half-equation. In the enzyme the electrons pass directly from the reaction partner to the carrier."
+      ],
+      [
+        "Where the second proton goes",
+        "Use XH₂ as shorthand for a substance from which the enzyme removes two hydrogen atoms. Its oxidation is XH₂ → X + 2 H⁺ + 2 e⁻. Add the reduction of NAD⁺. The electrons and one of the protons cancel. This leaves XH₂ + NAD⁺ → X + NADH + H⁺."
+      ],
+      [
+        "A second carrier",
+        "Flavin adenine dinucleotide (FAD) can take up a total of two electrons and two protons. The equation is FAD + 2 e⁻ + 2 H⁺ → FADH₂. In one step of the citrate cycle, FAD remains firmly bound to its enzyme and passes the electrons on from there. Counting one FADH₂ here means counting one transferred electron pair."
+      ],
+      [
+        "Why ATP cannot fill the gap",
+        "During the breakdown of one glucose into two pyruvate molecules, two NAD⁺ molecules each take up an electron pair. The next glucose requires two NAD⁺ molecules again. To regenerate NAD⁺, NADH can give its electrons to another acceptor. Splitting ATP cannot supply this enzyme with a replacement for the missing electron acceptor."
+      ]
+    ],
+    "example": [
+      "Four glucose molecules to pyruvate",
+      "Four glucose molecules require 4 × 2 = 8 transfers to NAD⁺. In all, 8 × 2 = 16 electrons change partners. The same carriers can take part several times if they are oxidised again between transfers."
+    ],
+    "check": [
+      "A model sample contains 6 µmol of NAD⁺. No NADH is converted back. How much glucose can glycolysis convert to pyruvate at most?",
+      "Each µmol of glucose requires 2 µmol of NAD⁺. The supply therefore suffices for at most 6/2 = 3 µmol of glucose. More ATP alone cannot remove this limit."
+    ],
+    "related": [
+      [
+        "Electrochemistry",
+        "A half-equation must conserve charge as well as atoms. The reduction of NAD⁺ involves two negative electron charges and one positive proton charge. The carrier’s charge decreases by one unit."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Electron transfer by NAD⁺ and FAD",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK526105/"
+      ],
+      [
+        "RCSB PDB-101 · FAD in succinate dehydrogenase",
+        "https://pdb101.rcsb.org/motm/154/"
+      ],
+      [
+        "OpenStax · Regenerating NAD⁺ for glycolysis",
+        "https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen"
+      ]
+    ]
+  }
+]

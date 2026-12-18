@@ -1,0 +1,373 @@
+[
+  {
+    "id": "balance",
+    "short": "Bread and breath",
+    "title": "How does carbon from bread reach your breath?",
+    "lead": "A carbon atom from the starch in bread has reached a muscle as part of a glucose molecule. After glycolysis it is in one of the two pyruvate molecules. How does it leave the cell again?",
+    "body": "We follow the case where the cell completely oxidises the glucose. Each of its six carbon atoms eventually ends up in a CO₂ molecule. They can leave the muscle at different times.",
+    "steps": [
+      [
+        "Where CO₂ forms",
+        "Converting the two pyruvate molecules into acetyl-CoA releases two carbon atoms as CO₂. The remaining four enter the citric acid cycle in acetyl groups. Each turn produces two CO₂. Which carbon atoms leave depends on their positions in the intermediates. The newly arrived carbons leave the cycle only in later turns."
+      ],
+      [
+        "How blood carries the carbon",
+        "CO₂ passes from muscle into blood. In red blood cells, the enzyme carbonic anhydrase speeds up the reaction of CO₂ with water. Carbonic acid forms and gives rise to a charged particle called bicarbonate. The overall reaction is CO₂ + H₂O ⇌ HCO₃⁻ + H⁺. Much of the carbon travels through the blood this way. In the lungs, the reaction runs in reverse. CO₂ enters the tiny air sacs and leaves when you breathe out."
+      ],
+      [
+        "Why the net yield is six H₂O",
+        "The balance is C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. At the end of the respiratory chain, each O₂ takes up four electrons and four H⁺ to form two H₂O. Six O₂ therefore give twelve H₂O. The half-reaction for glucose oxidation supplies the required 24 electrons and consumes six H₂O. Cancelling those six on both sides leaves six."
+      ],
+      [
+        "What a breath test measures",
+        "The ratio of CO₂ produced to O₂ consumed is the respiratory quotient. For glucose it is 6 / 6 = 1. In the lungs we measure the respiratory exchange ratio of CO₂ released to O₂ taken up. Changes in the bicarbonate store can temporarily make these two ratios differ."
+      ]
+    ],
+    "example": [
+      "Some carbon stays in the blood for a while",
+      "In a model, metabolism produces 6 mmol of CO₂ and consumes 6 mmol of O₂. Of the CO₂ produced, 1 mmol remains as bicarbonate. If O₂ stores stay unchanged, the breath measurement gives only (6 − 1) / 6 ≈ 0.83."
+    ],
+    "check": [
+      "In the next period metabolism processes the same amounts. You also breathe out the CO₂ held back earlier. What exchange ratio do you measure in this period and across the two together?",
+      "The second period gives (6 + 1) / 6 ≈ 1.17. Together the two periods give (5 + 7) / (6 + 6) = 1. The store is back to its starting size."
+    ],
+    "related": [
+      [
+        "Redox equations",
+        "For oxidation alone, C₆H₁₂O₆ + 6 H₂O → 6 CO₂ + 24 H⁺ + 24 e⁻. Check the charges as well as the atoms. The electrons balance the positive charge of the hydrogen ions."
+      ]
+    ],
+    "sources": [
+      [
+        "UCLA · Half-reactions for glucose oxidation",
+        "https://www.seas.ucla.edu/~stenstro/Redox.pdf#page=1"
+      ],
+      [
+        "NCBI Bookshelf · Carbon dioxide transport in blood",
+        "https://www.ncbi.nlm.nih.gov/books/NBK532988/"
+      ],
+      [
+        "Comparing respiratory gases and metabolism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477450/"
+      ]
+    ]
+  },
+  {
+    "id": "reserves",
+    "short": "Glycogen",
+    "title": "Who can use glucose stored after a meal?",
+    "lead": "A second glucose molecule from the bread becomes part of glycogen. This reserve consists of branching chains of glucose units. Both the liver and skeletal muscles build up stores.",
+    "body": "A small chemical group helps determine how these stores can be used. Most units already carry a phosphate when they leave the store. What can each type of cell do with it?",
+    "steps": [
+      [
+        "Starting at the ends of chains",
+        "After a meal cells can spend energy to add new glucose units to the chain ends. A different enzyme, glycogen phosphorylase, acts at these ends during breakdown. It uses free phosphate to release a unit. The phosphate is now on the first carbon atom. Another enzyme moves it to the sixth. This gives glucose 1-phosphate followed by glucose 6-phosphate."
+      ],
+      [
+        "What happens at a branch",
+        "Phosphorylase stops a few units short of the branch point. A second enzyme moves the outer units to another chain end and uses water to remove the last unit at the branch point. This releases free glucose. An accurate energy balance must distinguish between the two ways of releasing glucose units."
+      ],
+      [
+        "A supply for other tissues",
+        "In the liver, glucose-6-phosphatase removes the phosphate from glucose 6-phosphate. Only the free glucose can leave the cell through a glucose transporter and enter the blood. This allows the liver to supply cells with very small reserves of their own between meals."
+      ],
+      [
+        "A supply for the muscle",
+        "Skeletal muscle lacks the glucose-6-phosphatase needed for this route. It can feed glucose 6-phosphate straight into glycolysis. This skips the first ATP investment. By the pyruvate stage the net yield is 4 − 1 = 3 ATP compared with 4 − 2 = 2 ATP from free glucose. Conversion to lactate leaves this balance unchanged. This excludes the earlier cost of building the store."
+      ]
+    ],
+    "example": [
+      "Same carbon, different ATP gain",
+      "A muscle needs three glucose units to produce six lactate molecules. If phosphorylase releases all three, the net gain is 3 × 3 = 9 ATP. If phosphorylase releases two and the third comes out as free glucose, the gain is 2 × 3 + 2 = 8 ATP."
+    ],
+    "check": [
+      "A muscle cell in the model produces eight lactate molecules with a net gain of eleven ATP. How many of the four units already carried a phosphate when they entered glycolysis?",
+      "Four free glucose molecules would yield eight ATP. Each phosphate already present saves one ATP. The difference of 11 − 8 = 3 tells you that three units already carried a phosphate."
+    ],
+    "related": [
+      [
+        "Osmosis",
+        "A large glycogen molecule with many linked units contributes far fewer dissolved particles than the same number of free glucose molecules. This limits the movement of water into the cell."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Glycogen synthesis and breakdown in liver and muscle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7778149/"
+      ],
+      [
+        "Enzymes at chain ends and branch points",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592240/"
+      ],
+      [
+        "Energy from glycogen during exercise",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6071548/"
+      ]
+    ]
+  },
+  {
+    "id": "gluconeogenesis",
+    "short": "Gluconeogenesis",
+    "title": "How can the lactate released by muscle help supply glucose?",
+    "lead": "Muscle can release some of its carbon into the blood as lactate. The liver can turn it back into glucose. This gives other cells indirect access to carbon stored in muscle.",
+    "body": "Making glucose from precursors such as lactate is called gluconeogenesis. It takes place mainly in the liver and also in the kidneys. It begins while glycogen is still available.",
+    "steps": [
+      [
+        "Recovering two three-carbon fragments",
+        "Follow two lactate molecules into a liver cell. Here the reaction that formed lactate runs backwards. Each lactate transfers an electron pair to NAD⁺. This produces two NADH and two pyruvate molecules. All six carbons needed to make one glucose molecule are now available."
+      ],
+      [
+        "Bypassing three steps",
+        "Many reactions of glycolysis can run in reverse. For steps 10, 3 and 1, the free energy change in reverse is so unfavourable under cellular conditions that the cell needs different enzymes. The first bypass takes pyruvate through oxaloacetate to phosphoenolpyruvate. One carbon joins temporarily and leaves again as CO₂. This costs one ATP and one GTP per pyruvate."
+      ],
+      [
+        "Joining the halves",
+        "Further processing of the two three-carbon fragments costs a total of two ATP and both NADH. The fragments join to form fructose 1,6-bisphosphate. At each of the two remaining bypasses an enzyme uses water to remove a phosphate. The first gives fructose 6-phosphate, which can rearrange into glucose 6-phosphate. The final step releases free glucose."
+      ],
+      [
+        "Other carbon sources",
+        "The amino acid alanine can become pyruvate. Glycerol from fat can enter at the three-carbon stage. In humans, acetyl-CoA alone cannot supply extra glucose through the citric acid cycle. Two carbons enter per turn and two leave as CO₂. There is no extra oxaloacetate left for the return route."
+      ]
+    ],
+    "example": [
+      "The Cori cycle across two organs",
+      "When free glucose reaches muscle and its carbon returns to the liver in two lactate molecules, the cycle can close. The muscle gains two ATP net. The liver spends 2 × (1 ATP + 1 GTP) + 2 ATP = 4 ATP + 2 GTP. Counting each GTP as one ATP, the net cost of a complete Cori cycle is 6 − 2 = 4 ATP equivalents."
+    ],
+    "check": [
+      "Suppose the muscle starts with a glycogen unit released by phosphorylase instead of free glucose. The liver makes free glucose from the lactate. What is the combined cost for the two organs?",
+      "The muscle now gains three ATP and the liver spends six ATP equivalents. The net cost of the transfer is 6 − 3 = 3 ATP equivalents. Restoring the starting state would also require the muscle to put the glucose back into glycogen."
+    ],
+    "related": [
+      [
+        "Thermodynamics",
+        "An enzyme speeds up both directions of a reaction without shifting the equilibrium. Coupling a step to ATP or GTP consumption creates a different overall reaction with its own energy balance."
+      ]
+    ],
+    "sources": [
+      [
+        "Boston University · Precursors and bypasses in gluconeogenesis",
+        "https://www.bu.edu/aldolase/biochemistry2/29_Gluconeogensis.pdf#page=2"
+      ],
+      [
+        "Stanford University · Cori cycle and the balance from two pyruvate molecules",
+        "https://cmgm-new.stanford.edu/biochem/biochem200/OVERHEADS_GN.html"
+      ],
+      [
+        "Glucose production in the kidney",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10387387/"
+      ]
+    ]
+  },
+  {
+    "id": "lipids",
+    "short": "Fatty acid breakdown",
+    "title": "How does the liver get ATP from a fatty acid to make glucose?",
+    "lead": "A fat cell mainly stores triglycerides. Each molecule consists of three fatty acids bound to one glycerol. Enzymes can use water to split these three bonds one at a time. This breakdown is called lipolysis.",
+    "body": "Glycerol can supply carbon for the liver to make glucose. A released fatty acid can supply the energy. Follow palmitic acid. Its unbranched chain has 16 carbon atoms with no double bonds between them. Such fatty acids are called saturated.",
+    "steps": [
+      [
+        "Activating the fatty acid",
+        "An enzyme joins the fatty acid to coenzyme A. This splits one ATP into AMP and two phosphates still linked together. These phosphates then separate too. AMP has just one phosphate left. Restoring ATP from AMP requires adding two phosphates. We therefore count activation as a cost of two ATP equivalents."
+      ],
+      [
+        "Across the inner membrane",
+        "The long fatty acid chain attached to coenzyme A cannot cross the inner mitochondrial membrane directly. An enzyme transfers the fatty acid residue to a small carrier molecule called carnitine. A transport protein moves this compound into the matrix. There another coenzyme A takes over the chain. Free carnitine can return."
+      ],
+      [
+        "Removing two carbons",
+        "Counting from the end attached to coenzyme A, the second carbon is called α and the third β. In β-oxidation, changes at the third carbon prepare the chain for cleavage. The first oxidation is followed by addition of water and a second oxidation. An enzyme then uses another coenzyme A to release the first two carbons as acetyl-CoA. The shortened chain can start another round."
+      ],
+      [
+        "Counting the electrons",
+        "Each round supplies one electron pair via FAD and another via NAD⁺. The first reaches coenzyme Q in the respiratory chain through additional carriers, bypassing the first pump. Together with NADH this gives 1.5 + 2.5 = 4 ATP per round. Each acetyl-CoA that undergoes complete oxidation adds 3 × 2.5 + 1.5 + 1 = 10 ATP from the citric acid cycle and respiratory chain."
+      ]
+    ],
+    "example": [
+      "Why seven rounds give eight pieces",
+      "After six rounds, 16 − 6 × 2 = 4 carbons remain. The seventh split yields two acetyl-CoA at once, giving eight in total. Complete oxidation gives 7 × 4 + 8 × 10 − 2 = 106 ATP. This model estimate is for one free palmitic acid molecule at the assumed yields."
+    ],
+    "check": [
+      "Stearic acid is also saturated and unbranched. It has 18 carbon atoms. How much more ATP does it yield under the same assumptions?",
+      "Nine two-carbon units require eight splits. Activation still costs two ATP equivalents. The net yield is 8 × 4 + 9 × 10 − 2 = 120 ATP. The extra round and the extra acetyl-CoA together add 14 ATP."
+    ],
+    "related": [
+      [
+        "Sequences and sums",
+        "For an even number n of carbon atoms, you get n / 2 two-carbon units after n / 2 − 1 splits. An odd chain length leaves a three-carbon fragment that requires a different pathway."
+      ]
+    ],
+    "sources": [
+      [
+        "How fat cells break down triglycerides",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/"
+      ],
+      [
+        "Carnitine transport and the four reactions of β-oxidation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7521971/"
+      ],
+      [
+        "Louisiana State University · The balance for palmitic acid",
+        "https://www.medschool.lsuhsc.edu/biochemistry/Courses/Biochemistry201/Santanam/Biochem111_betaOxid.pdf#page=33"
+      ]
+    ]
+  },
+  {
+    "id": "nitrogen",
+    "short": "Urea cycle",
+    "title": "What happens to the nitrogen when the liver makes glucose from alanine?",
+    "lead": "Alanine is an amino acid, a possible building block of proteins. Its three carbon atoms are just enough for one pyruvate. It also contains a nitrogen atom, written N. Neither pyruvate nor glucose contains nitrogen.",
+    "body": "To follow alanine we therefore need two pathways. One takes its carbon skeleton towards glucose. The other takes its nitrogen into urea, which the kidneys can excrete in urine.",
+    "steps": [
+      [
+        "Transferring the nitrogen",
+        "An amino group containing nitrogen sits on the middle carbon of alanine. An enzyme transfers this group to α-ketoglutarate, an intermediate of the citric acid cycle. The carbon skeleton of alanine becomes pyruvate. The α-ketoglutarate becomes the amino acid glutamate. This kind of transfer is called transamination."
+      ],
+      [
+        "Two routes to urea",
+        "In the liver, glutamate can release its nitrogen as ammonium (NH₄⁺). It can also transfer the amino group to oxaloacetate, forming the amino acid aspartate. Both routes contribute to urea production. The formula for urea, CO(NH₂)₂, shows two nitrogen atoms. One comes from ammonium and the other from aspartate. Bicarbonate supplies the central carbon."
+      ],
+      [
+        "Why this is a cycle",
+        "In the matrix of a liver cell’s mitochondrion, enzymes join the first nitrogen to the carbon from bicarbonate. The group passes to a carrier called ornithine. This produces citrulline, which moves into the cytosol. There aspartate supplies the second nitrogen. Its carbon skeleton leaves as fumarate. An enzyme uses water to release urea from the resulting arginine. Ornithine remains for the next turn."
+      ],
+      [
+        "Using three ATP",
+        "The first reactions convert two ATP to ADP. Adding aspartate converts a further ATP to AMP. As with fatty acid activation, this last cost counts twice. The direct cost of the urea cycle is 1 + 1 + 2 = 4 ATP equivalents per urea molecule."
+      ]
+    ],
+    "example": [
+      "Checking the two balances separately",
+      "In the model two alanine molecules supply nitrogen through the two different routes. Their six carbons are available for one glucose via two pyruvate molecules. The two nitrogen atoms are enough for one urea. If you count seven carbons on the product side, you can trace the seventh back to the bicarbonate on the input side."
+    ],
+    "check": [
+      "The liver makes 5 mmol of urea. How much nitrogen does it contain and how many mmol of ATP does the cycle consume?",
+      "5 mmol of urea contain 10 mmol of nitrogen atoms. The cycle uses 5 × 3 = 15 mmol of ATP. Restoring that ATP costs 5 × 4 = 20 mmol of ATP equivalents."
+    ],
+    "related": [
+      [
+        "Stoichiometry",
+        "The subscript two after the parentheses in CO(NH₂)₂ doubles every atom inside them. One molecule contains one C, one O, two N and four H."
+      ]
+    ],
+    "sources": [
+      [
+        "New York University · Amino groups and the urea cycle",
+        "https://education.med.nyu.edu/mbm/aminoAcids/ureaCycle.shtml"
+      ],
+      [
+        "Louisiana State University · The two nitrogen sources and the ATP cost",
+        "https://www.medschool.lsuhsc.edu/biochemistry/Courses/Biochemistry201/Desai/Desai%20First%20lecture%20Urea%20cycle%202010.pdf#page=19"
+      ],
+      [
+        "Aspartate in the urea cycle and gluconeogenesis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536334/"
+      ]
+    ]
+  },
+  {
+    "id": "ketones",
+    "short": "Ketone bodies",
+    "title": "How can carbon from a fatty acid supply energy to the brain?",
+    "lead": "As time without food increases, more fatty acids reach the liver. β-oxidation can produce acetyl-CoA faster than the citric acid cycle can accept it. For instance, less oxaloacetate may be available when the liver uses it to make glucose.",
+    "body": "The liver can use acetyl groups to make small water-soluble molecules and release them into the blood. These ketone bodies make carbon from fatty acids available to other tissues. The brain can use them to meet part of its energy needs.",
+    "steps": [
+      [
+        "Two acetyl groups supply four carbons",
+        "In liver mitochondria two acetyl groups combine into a four-carbon unit. A third joins temporarily. The six-carbon intermediate is called HMG-CoA. Splitting it releases one acetyl-CoA again. This leaves the first ketone body, acetoacetate, with four carbons. The net input is 3 − 1 = 2 acetyl-CoA."
+      ],
+      [
+        "Two more ketone bodies",
+        "When acetoacetate accepts an electron pair from NADH, it becomes β-hydroxybutyrate. All four carbons remain. Both compounds travel in the blood to other organs. A small fraction of acetoacetate releases CO₂ instead. This forms acetone with three carbons, some of which can escape in the breath."
+      ],
+      [
+        "Making the carbon usable again",
+        "A heart muscle cell can oxidise β-hydroxybutyrate to acetoacetate in a mitochondrion, generating NADH. An enzyme known as SCOT then transfers coenzyme A to acetoacetate from succinyl-CoA, an intermediate in the citric acid cycle. The activated four-carbon unit can split into two acetyl-CoA, which enter the citric acid cycle."
+      ],
+      [
+        "When a component is missing",
+        "Liver cells lack SCOT, so they cannot use the ketone bodies they produce for energy through this route. Mature red blood cells have no mitochondria at all. They still need glucose for glycolysis. Many nerve cells have both the enzymes and the mitochondria needed to use ketone bodies."
+      ]
+    ],
+    "example": [
+      "One fatty acid, two possible sites of oxidation",
+      "One palmitic acid molecule yields eight acetyl-CoA. If all eight go into ketone production on a net basis, they can make four acetoacetate molecules. All 16 carbons are still present. The ATP from complete oxidation of those acetyl groups is now available to other tissues."
+    ],
+    "check": [
+      "Out of four acetoacetate molecules, two become β-hydroxybutyrate and one becomes acetone. How many carbons remain in the two types of ketone bodies that can be used via SCOT?",
+      "Two β-hydroxybutyrate molecules and one acetoacetate contain 3 × 4 = 12 carbons. The remaining four are in acetone with three carbons and the released CO₂ with one."
+    ],
+    "related": [
+      [
+        "Circulatory physiology",
+        "Owen and colleagues compared the blood flowing into and out of the brain in three people after prolonged fasting. The difference in ketone concentrations and the blood flow rate allow you to calculate net uptake per minute."
+      ]
+    ],
+    "sources": [
+      [
+        "Ketone production in the liver and breakdown via SCOT",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8922216/"
+      ],
+      [
+        "University of Utah · Formation of acetoacetate and acetone",
+        "https://library.med.utah.edu/NetBiochem/FattyAcids/10_2.html"
+      ],
+      [
+        "Owen et al. · Ketone uptake by the human brain",
+        "https://www.jci.org/articles/view/105650"
+      ]
+    ]
+  },
+  {
+    "id": "signals",
+    "short": "Hormones and enzymes",
+    "title": "How can the liver slow glucose breakdown and make glucose at the same time?",
+    "lead": "Glycolysis and gluconeogenesis share many intermediates. If breakdown matched synthesis at one step, the liver could spend ATP there without producing any net glucose.",
+    "body": "Adjusting the activity of a few enzymes can change how fast these pathways run. A signal from the pancreas can slow one pathway while speeding up the other.",
+    "steps": [
+      [
+        "A signal reaches the liver",
+        "As the glucose supply from the intestine falls, glucagon often gains influence relative to insulin. Glucagon binds to a receptor protein on a liver cell, the glucagon receptor. This triggers production of a second messenger inside the cell called cyclic AMP, or cAMP. It activates protein kinase A."
+      ],
+      [
+        "A phosphate changes an enzyme",
+        "A protein kinase transfers a phosphate from ATP to a protein. This phosphorylation can raise or lower the activity of the protein depending on the site. A phosphatase can remove the phosphate again. In the liver, protein kinase A modifies an enzyme with two functions. It can both make and break down a regulator called fructose 2,6-bisphosphate. After phosphorylation, breakdown predominates."
+      ],
+      [
+        "Why phosphate position matters",
+        "Fructose 1,6-bisphosphate is the intermediate in glycolysis. Fructose 2,6-bisphosphate has a phosphate at C2 instead of C1. It activates phosphofructokinase 1 (PFK-1), the enzyme that makes fructose 1,6-bisphosphate in glycolysis. It also inhibits fructose-1,6-bisphosphatase, which removes the phosphate at C1 on the return route. As the amount of regulator falls, the first pathway loses stimulation and the inhibition of the return route eases."
+      ],
+      [
+        "Different signals for different cells",
+        "After a meal containing bread, insulin favours the opposite direction and glycogen synthesis in the liver. In skeletal muscle it promotes glucose uptake via GLUT4. Skeletal muscle fibres show little direct response to glucagon. During exercise, adrenaline from the adrenal glands can stimulate muscle glycogen breakdown through its own receptors and cAMP."
+      ]
+    ],
+    "example": [
+      "The cost of opposing reactions",
+      "PFK-1 transfers 10 µmol of phosphate per minute from ATP to fructose 6-phosphate. In the same time the enzyme on the return route removes 4 µmol with water, making no ATP. The net rate towards breakdown is 10 − 4 = 6 µmol per minute. Achieving that net rate used 10 µmol of ATP per minute."
+    ],
+    "check": [
+      "After a signal, PFK-1 makes just 3 µmol of fructose 1,6-bisphosphate per minute. The return route processes 7 µmol per minute. Which way does the net reaction run and how much ATP does PFK-1 alone use?",
+      "3 − 7 = −4 µmol/min. The net result is production of 4 µmol of fructose 6-phosphate per minute towards glucose synthesis. PFK-1 still uses 3 µmol of ATP per minute."
+    ],
+    "related": [
+      [
+        "Allostery",
+        "A molecule can bind to an enzyme away from the site where that enzyme processes its substrate. When this changes the enzyme’s activity it is called allosteric regulation. This is how fructose 2,6-bisphosphate acts on PFK-1."
+      ]
+    ],
+    "sources": [
+      [
+        "Glucagon, insulin and glucose metabolism in the liver",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5777172/"
+      ],
+      [
+        "How the liver enzyme regulates fructose 2,6-bisphosphate",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1133864/"
+      ],
+      [
+        "Differences in signalling between liver and skeletal muscle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3331699/"
+      ]
+    ]
+  }
+]

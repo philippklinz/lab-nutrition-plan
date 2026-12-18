@@ -1,0 +1,411 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "Explain the observations in your own words. All calculations use basic arithmetic. All measurements and observations were invented for this test.",
+    "tasks": [
+      {
+        "chapter": "metabolism",
+        "prompt": "Blood carries glucose to a muscle cell. The cell takes it up and incorporates it into glycogen. Which part of the story is transport and which is a chemical change? Use this example to explain what metabolism means.",
+        "solution": "Glucose changes location as it travels in blood and crosses the cell membrane. It is still glucose. Inside the cell several reactions change it and link it to other units to build glycogen. Metabolism is the collection of chemical reactions that build, transform and break down substances in the body.",
+        "rubric": [
+          "I explain what changes when glucose is transported.",
+          "I explain metabolism using the example of glycogen synthesis."
+        ]
+      },
+      {
+        "chapter": "nutrients",
+        "prompt": "A piece of bread contains starch and protein. Which pair of building blocks do you get when digestion breaks both down completely?",
+        "options": [
+          "Starch yields amino acids and protein yields glucose.",
+          "Starch yields fatty acids and protein yields vitamins.",
+          "Starch yields glucose and protein yields amino acids."
+        ],
+        "correct": 2,
+        "solution": "Starch consists of linked glucose units. Proteins are built from amino acids. Both can occur in the same bite. The building blocks released depend on the structure of each substance."
+      },
+      {
+        "chapter": "glucose",
+        "prompt": "You model a short piece of starch as a straight chain of seven glucose units. Each pair of neighbours shares one link. How many links must enzymes break to release all seven units?",
+        "answer": 6,
+        "tolerance": 0,
+        "unit": "links",
+        "solution": "The first unit can stand alone. Each of the next six needs one link to the previous unit. The chain therefore has 7 − 1 = 6 links. Digestion uses water to split each one."
+      },
+      {
+        "chapter": "transport",
+        "prompt": "A glucose molecule from the small intestine eventually reaches a leg muscle. Which route does it normally take just after it enters the blood?",
+        "options": [
+          "Through the lymph directly to the leg muscle",
+          "Through the portal vein to the liver first",
+          "As part of insulin to the pancreas first"
+        ],
+        "correct": 1,
+        "solution": "The portal vein carries blood from the intestine to the liver. Glucose that flows on from there can reach a muscle through the circulation. Insulin sends a signal to cells. Glucose travels in the blood as a separate molecule."
+      },
+      {
+        "chapter": "atp",
+        "prompt": "A model of a working muscle cell starts a minute with eight ATP molecules and ends with six. During that minute 28 ATP molecules are split. How many had to be made? How can the cell use more ATP than it started with?",
+        "solution": "The supply drops by two molecules. Of the 28 molecules split, the cell must have replaced 28 − 2 = 26. Splitting ATP leaves ADP and phosphate. The cell can use energy from breaking down nutrients to make ATP from them again. This can happen many times in one minute.",
+        "rubric": [
+          "I find the number of ATP molecules made.",
+          "I explain how the cell repeatedly replenishes its small supply."
+        ]
+      },
+      {
+        "chapter": "network",
+        "prompt": "Two paths on a metabolic map lead to acetyl-CoA. One starts with glucose and the other with a fatty acid. Why is acetyl-CoA a shared intermediate, and where might its two-carbon unit go next? Can you tell where an individual molecule of acetyl-CoA came from just by looking at it, without a label?",
+        "solution": "Cells break down glucose and fatty acids along different paths. Both paths can produce acetyl-CoA. Its two-carbon unit can then enter the citric acid cycle, for example. The resulting acetyl-CoA has the same structure in either case. That structure alone does not reveal its origin.",
+        "rubric": [
+          "I explain where the two paths meet and what can happen next.",
+          "I explain why the molecule alone cannot reveal its source."
+        ]
+      },
+      {
+        "chapter": "enzymes",
+        "prompt": "Two jars start with equal amounts of starch. Only jar A has an active added enzyme. What evidence in the table suggests it speeds up starch breakdown?",
+        "table": [
+          [
+            "Jar",
+            "Start",
+            "After 5 min"
+          ],
+          [
+            "A",
+            "20 mg",
+            "8 mg"
+          ],
+          [
+            "B",
+            "20 mg",
+            "19 mg"
+          ]
+        ],
+        "options": [
+          "More starch disappears from A in the first five minutes.",
+          "A contained less starch from the start.",
+          "All the starch in B has broken down after five minutes."
+        ],
+        "correct": 0,
+        "solution": "A has lost 20 − 8 = 12 mg of starch and B just 20 − 19 = 1 mg. You are comparing changes over the same length of time. These readings cannot tell you how much starch will remain after an hour."
+      },
+      {
+        "chapter": "balance",
+        "prompt": "Four glucose molecules are completely broken down into carbon dioxide and water. The formula for glucose is C₆H₁₂O₆. How many CO₂ molecules together contain all the carbon atoms from those four molecules?",
+        "answer": 24,
+        "tolerance": 0,
+        "unit": "CO₂ molecules",
+        "solution": "C₆ means six carbon atoms per glucose molecule. Four molecules supply 4 × 6 = 24 carbon atoms. Each CO₂ contains exactly one of them. The small 2 in CO₂ counts oxygen atoms."
+      },
+      {
+        "chapter": "reserves",
+        "prompt": "A muscle and the liver both break down glycogen. Which of them can release free glucose from this store directly into the blood to supply other organs?",
+        "options": [
+          "Only the muscle",
+          "Only the liver",
+          "Both in the same way"
+        ],
+        "correct": 1,
+        "solution": "The liver can remove a phosphate group in the last step and release free glucose. Skeletal muscle lacks the key enzyme for this step. It uses its glycogen mainly for its own work."
+      },
+      {
+        "chapter": "day",
+        "prompt": "Two people eat the same meal at the same time. One sits down afterwards and the other climbs several flights of stairs. Why do the leg muscles need more ATP on the stairs? Explain how the working muscles can take up more glucose even if the insulin signal is the same in both people.",
+        "solution": "Climbing requires repeated contractions to lift the body against gravity. This costs ATP. The contractions themselves can bring more GLUT4 glucose transporters to the muscle cell surface. That gives glucose more routes into the cells.",
+        "rubric": [
+          "I link the extra muscle work to ATP demand.",
+          "I describe how the activity can help glucose enter muscle cells."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Follow substances from one reaction to the next. Identify what changes and what is conserved. Show your working in open calculations. All experimental data were invented for this test.",
+    "tasks": [
+      {
+        "chapter": "reactions",
+        "prompt": "A 300 mL solution contains 0.90 mmol of maltose and no free glucose. Each maltose consists of two linked glucose units. By the time you take a reading, 75% of the maltose has been hydrolysed. Volume stays constant. What free glucose concentration do you measure?",
+        "answer": 4.5,
+        "tolerance": 0,
+        "unit": "mmol/L",
+        "solution": "The amount of maltose split is 0.75 × 0.90 = 0.675 mmol. Each split releases two glucose molecules, giving 1.35 mmol of glucose. Dividing by the volume of 0.300 L gives 4.5 mmol/L."
+      },
+      {
+        "chapter": "kinetics",
+        "prompt": "An enzyme follows the Michaelis–Menten model in this experiment. Additional measurements give Vmax = 18 µmol/min. Use the table to find Km and calculate the initial rate at 12 mmol/L of substrate. Why does the rate fail to quadruple when substrate rises from 3 to 12 mmol/L?",
+        "table": [
+          [
+            "Substrate in mmol/L",
+            "Initial rate in µmol/min"
+          ],
+          [
+            "1",
+            "4.5"
+          ],
+          [
+            "3",
+            "9"
+          ],
+          [
+            "6",
+            "12"
+          ]
+        ],
+        "solution": "Half of 18 is 9 µmol/min. This occurs at 3 mmol/L, so Km = 3 mmol/L. At 12 mmol/L the rate is v = 18 × 12 ÷ (3 + 12) = 14.4 µmol/min. More active sites are occupied as concentration rises. Additional substrate finds fewer sites available. Even at full saturation the rate would be limited to 18 µmol/min.",
+        "rubric": [
+          "I find Km using half the maximum rate.",
+          "I substitute the values and find the new rate.",
+          "I explain the limited increase in terms of occupied active sites."
+        ]
+      },
+      {
+        "chapter": "redox",
+        "prompt": "In a reaction, a pair of electrons passes from a nutrient to NAD⁺, forming NADH. Which description is correct?",
+        "options": [
+          "The nutrient is reduced and NAD⁺ is oxidised.",
+          "Both partners are reduced because NADH contains more hydrogen.",
+          "Every NADH formed must be accompanied by an ATP in the same reaction.",
+          "The nutrient is oxidised and NAD⁺ is reduced."
+        ],
+        "correct": 3,
+        "solution": "Oxidation means losing electrons and reduction means gaining them. The nutrient is the donor and NAD⁺ the acceptor. NADH can pass the electrons on later. Any ATP yield depends on the route they take."
+      },
+      {
+        "chapter": "glycolytic",
+        "prompt": "A cell sample processes 7 µmol of free glucose all the way to pyruvate by glycolysis. What is the net ATP gain from glycolysis alone? Leave out all subsequent reactions.",
+        "answer": 14,
+        "tolerance": 0,
+        "unit": "µmol ATP",
+        "solution": "Two ATP are invested per glucose. Each of the two three-carbon products later yields two ATP. From the 7 × 4 = 28 µmol of ATP made, subtract the 7 × 2 = 14 µmol invested. Net gain is 14 µmol ATP."
+      },
+      {
+        "chapter": "lactate",
+        "prompt": "Each minute glycolysis in a muscle sample produces 14 µmol each of pyruvate and NADH. Of this pyruvate, 5 µmol per minute is reduced to lactate. Cytosolic NADH stays constant. The only other route is a shuttle transferring electrons to mitochondria. Account for NADH on both routes and assess the claim that lactate formation proves oxygen shortage.",
+        "solution": "Producing 5 µmol of lactate oxidises 5 µmol of NADH to NAD⁺, making it available for glycolysis again. To prevent cytosolic NADH accumulation, the shuttle transfers electrons from a further 14 − 5 = 9 µmol of NADH per minute, or 9 µmol of electron pairs per minute. Lactate can form even with oxygen available. The split shows how the cell regenerates NAD⁺. An oxygen shortage would require independent evidence.",
+        "rubric": [
+          "I find NADH use in lactate formation and identify the NAD⁺ produced.",
+          "I calculate how many electron pairs the shuttle transfers per minute.",
+          "I explain what lactate formation tells us about oxygen availability."
+        ]
+      },
+      {
+        "chapter": "pyruvate",
+        "prompt": "Glycolysis converts 4 mmol of glucose into pyruvate. A quarter of that pyruvate becomes lactate. Pyruvate dehydrogenase converts all the rest to acetyl-CoA. How much CO₂ is produced by this last step alone, before the citric acid cycle?",
+        "answer": 6,
+        "tolerance": 0,
+        "unit": "mmol CO₂",
+        "solution": "4 mmol of glucose yields 8 mmol of pyruvate. Subtracting 2 mmol for lactate leaves 6 mmol of pyruvate. Of its three carbon atoms, two enter the acetyl group and one leaves as CO₂. This gives 6 mmol of CO₂."
+      },
+      {
+        "chapter": "cycle",
+        "prompt": "In one turn of the citric acid cycle, two carbon atoms enter in an acetyl group and two leave as CO₂. What follows from this carbon count alone?",
+        "options": [
+          "The count balances. The calculation leaves the origin of the departing atoms open.",
+          "Both new atoms leave in that same turn.",
+          "All four carbon atoms in oxaloacetate must be the same ones as at the start.",
+          "Each turn leaves one extra molecule of oxaloacetate."
+        ],
+        "correct": 0,
+        "solution": "The four carbons in oxaloacetate plus two new ones give six at first. Losing two leaves four again, consistent with regeneration of oxaloacetate. Following particular atoms requires the detailed reaction pathway or a label."
+      },
+      {
+        "chapter": "nitrogen",
+        "prompt": "A model liver has 12 mmol of nitrogen atoms available for urea synthesis in the right proportions from the two nitrogen sources. All are converted into urea. Name both sources, calculate the amount of urea and distinguish ATP molecules from ATP equivalents when counting the direct cost of the urea cycle.",
+        "solution": "One nitrogen comes from ammonium and one from aspartate. Thus 12 mmol of nitrogen atoms gives 6 mmol of urea. Each urea costs three ATP, or 18 mmol of ATP in total. Two ATP become ADP and one becomes AMP plus pyrophosphate. Including subsequent pyrophosphate hydrolysis makes the last route count twice. The cost is 6 × 4 = 24 mmol of ATP equivalents.",
+        "rubric": [
+          "I identify both nitrogen sources.",
+          "I calculate urea production from the number of nitrogen atoms.",
+          "I calculate both costs and explain why they differ."
+        ]
+      },
+      {
+        "chapter": "ketones",
+        "prompt": "Acetoacetate reaches several cell types through the blood. Under suitable conditions, which cell can use it in its mitochondria to produce ATP?",
+        "options": [
+          "A mature red blood cell",
+          "A brain neuron during prolonged fasting",
+          "A ketone-producing liver cell using its own SCOT enzyme",
+          "All three once enough acetoacetate is available in blood"
+        ],
+        "correct": 1,
+        "solution": "During prolonged fasting the brain can meet part of its energy demand with ketone bodies. Mature red blood cells lack mitochondria. Ketone-producing liver cells lack SCOT for the usual oxidation pathway. Supply alone therefore cannot determine use."
+      },
+      {
+        "chapter": "signals",
+        "prompt": "In a liver cell, fructose 2,6-bisphosphate falls after a glucagon signal. The model holds all other influences constant. How does this change its effect on PFK-1 and on the enzyme of the reverse pathway, fructose 1,6-bisphosphatase? For each enzyme, explain which pathway is favoured or slowed.",
+        "solution": "Fructose 2,6-bisphosphate activates PFK-1. When its concentration falls, this stimulus to glycolysis weakens. It also inhibits fructose 1,6-bisphosphatase. A lower concentration relieves that inhibition, favouring gluconeogenesis. This identifies the direction of regulation but leaves its magnitude open.",
+        "rubric": [
+          "I connect the change in PFK-1 activation to glycolysis.",
+          "I connect the change in phosphatase inhibition to gluconeogenesis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Use a calculator and explain your assumptions, calculations and conclusions in open responses. All experimental and study data in this test are fictional.",
+    "tasks": [
+      {
+        "chapter": "driving",
+        "prompt": "For A ⇌ B at 310 K, ΔG°′ is +7.00 kJ/mol for the reaction from A to B. Concentrations are 2.00 mmol/L for A and 0.040 mmol/L for B. Use the dilute solution model with R = 0.008314 kJ/(mol·K). Calculate the signed ΔG for the forward reaction and round to two decimal places.",
+        "answer": -3.08,
+        "tolerance": 0.005,
+        "unit": "kJ/mol",
+        "solution": "For the forward reaction Q = [B] ÷ [A] = 0.040 ÷ 2.00 = 0.020. Hence ΔG = ΔG°′ + RT ln Q = 7.00 + 0.008314 × 310 × ln(0.020) ≈ −3.08 kJ/mol. With so little product, the forward reaction is favourable despite the positive standard value. This does not establish its rate."
+      },
+      {
+        "chapter": "chain",
+        "prompt": "Over one interval the respiratory chain fully reduces 6 µmol of O₂ to water and oxidises 8 µmol of matrix NADH. All remaining electrons come from succinate. A leak dissipates 25% of the pumped H⁺ equivalents. How much ATP can the model supply from the rest? Use 10 H⁺ per electron pair from NADH, 6 H⁺ per pair from succinate and an effective cost of 4 H⁺ per ATP.",
+        "answer": 19.5,
+        "tolerance": 0,
+        "unit": "µmol ATP",
+        "solution": "Each O₂ accepts four electrons. The 6 µmol of O₂ requires 12 µmol of electron pairs. After 8 µmol from NADH, 4 µmol come from succinate. Pumping totals 8 × 10 + 4 × 6 = 104 µmol of H⁺. After the loss, 0.75 × 104 = 78 µmol of H⁺ equivalents remain, enough for 78 ÷ 4 = 19.5 µmol of ATP."
+      },
+      {
+        "chapter": "yield",
+        "prompt": "A sample fully oxidises 5 µmol of free glucose. Of the electron pairs from glycolytic NADH, 60% enter the respiratory chain via the malate–aspartate shuttle and 40% via the glycerol 3-phosphate shuttle. Allow 2.5 ATP per pair entering through complex I and 1.5 ATP per pair entering at Q. Derive the total yield and assess the calculation “5 × 32 = 160 µmol”. Count one GTP as one ATP.",
+        "solution": "Direct net production is 5 × (2 ATP + 2 GTP) = 20 µmol of ATP equivalents. Per glucose, pyruvate oxidation and the cycle provide eight matrix NADH and two electron pairs from succinate. This gives 5 × (8 × 2.5 + 2 × 1.5) = 115 µmol of ATP. Of 10 µmol of glycolytic electron pairs, 6 enter through complex I and 4 at Q, yielding 6 × 2.5 + 4 × 1.5 = 21 µmol. The total is 156 µmol. The shortcut overcounts by 1 µmol of ATP per µmol of glycolytic pairs entering at Q.",
+        "rubric": [
+          "I account for direct net production of ATP and GTP.",
+          "I calculate the contribution of matrix NADH and succinate.",
+          "I allocate glycolytic electron pairs to the two entry points.",
+          "I find the total and explain its difference from 160 µmol."
+        ]
+      },
+      {
+        "chapter": "gluconeogenesis",
+        "prompt": "A muscle converts 10 mmol of free glucose entirely to lactate. The liver converts 60% of this lactate back to glucose. The remaining lactate leaves the system unchanged. Calculate the glucose regenerated, the combined ATP-equivalent balance for both organs and the amount of carbon in the remaining lactate. Count GTP like ATP and include only the stated reactions.",
+        "solution": "Muscle forms 20 mmol of lactate. The liver uses 12 mmol, producing 6 mmol of glucose. Muscle gains 10 × 2 = 20 mmol of ATP and the liver spends 6 × (4 ATP + 2 GTP) = 36 mmol of ATP equivalents. Together this gives −16 mmol of ATP equivalents. The remaining 8 mmol of lactate carries 8 × 3 = 24 mmol of carbon atoms out of the system. A further 36 mmol is in the regenerated glucose.",
+        "rubric": [
+          "I calculate the glucose recovered via lactate.",
+          "I combine muscle gain and liver cost with the correct signs.",
+          "I calculate the amount of carbon atoms leaving the system."
+        ]
+      },
+      {
+        "chapter": "lipids",
+        "prompt": "A free, straight-chain saturated fatty acid with 18 carbon atoms is completely oxidised. A record lists nine rounds of β-oxidation and nine acetyl-CoA. Check both counts and derive the net ATP-equivalent yield. Use 2.5 ATP per NADH and 1.5 ATP per FADH₂ equivalent. Explain the cost of activation as well.",
+        "solution": "Eighteen carbons yield nine two-carbon units. The last cleavage splits a four-carbon remainder into two acetyl-CoA, so eight rounds suffice. Eight NADH and eight FADH₂ equivalents supply 8 × (2.5 + 1.5) = 32 ATP. The citric acid cycle with the respiratory chain gives 9 × (3 × 2.5 + 1.5 + 1) = 90 ATP equivalents. Activation converts ATP to AMP, followed by pyrophosphate hydrolysis. This costs two ATP equivalents, leaving 32 + 90 − 2 = 120 net.",
+        "rubric": [
+          "I justify the number of acetyl groups and cleavage rounds.",
+          "I calculate the contribution from β-oxidation before the cycle.",
+          "I derive the contribution of all turns of the citric acid cycle.",
+          "I explain activation costs and subtract them for the net yield."
+        ]
+      },
+      {
+        "chapter": "workload",
+        "prompt": "A muscle maintains a constant ATP pool over two phases of exertion. The table gives rates in mmol ATP per minute, constant within each phase. Only phosphocreatine (PCr) covers each shortfall. Find the PCr change in each phase and the total decline. During recovery, 1.8 mmol of ATP per minute is available to restore PCr after all other costs. How long would restoration take at this rate? Assess the claim that oxidative ATP production starts only once PCr runs out.",
+        "table": [
+          [
+            "Phase",
+            "Demand",
+            "Oxidative",
+            "Glycolysis"
+          ],
+          [
+            "A · 12 s",
+            "15",
+            "7",
+            "5"
+          ],
+          [
+            "B · 18 s",
+            "15",
+            "11",
+            "3"
+          ]
+        ],
+        "solution": "The shortfalls are 15 − 7 − 5 = 3 and 15 − 11 − 3 = 1 mmol ATP/min. Each PCr supplies a phosphate group for one ATP. The store drops by 3 × 12 ÷ 60 = 0.6 and 1 × 18 ÷ 60 = 0.3 mmol, totalling 0.9 mmol. Recovery takes 0.9 ÷ 1.8 = 0.5 min or 30 s. Phase A already shows oxidative production of 7 mmol ATP/min while PCr is still available for both phases. The contributions overlap.",
+        "rubric": [
+          "I calculate both ATP shortfall rates.",
+          "I use both durations to calculate the PCr balance.",
+          "I calculate recovery time from the available ATP.",
+          "I test the claim about timing against the table."
+        ]
+      },
+      {
+        "chapter": "pool",
+        "prompt": "Two well-mixed pools have the same concentration. A has a volume of 1 L and B of 2 L. Each receives and loses 3 µmol/min. Which statement about mean residence time is correct?",
+        "options": [
+          "It is equal because concentrations are equal.",
+          "It is half as long in B because the volume is larger.",
+          "It is twice as long in B because the same flow serves twice the amount.",
+          "It is infinite because neither amount changes."
+        ],
+        "correct": 2,
+        "solution": "Amount equals concentration times volume, so B holds twice as much as A. Mean residence time is amount divided by outflow. With equal outflows the time doubles. A constant pool size can coexist with continual replacement."
+      },
+      {
+        "chapter": "branches",
+        "prompt": "A cell takes up 16 µmol of glucose per minute. Free glucose and intermediate pools stay constant. The only glucose routes are glycogen storage and glycolysis. Lactate output is 12 µmol per minute, all from glycolysis. Pyruvate can only enter mitochondria or become lactate. The split is unknown. Use two possible splits to show whether the storage rate is fixed. A second measurement finds that 6 µmol of pyruvate per minute also enters mitochondria. Find both glucose fluxes and check the carbon balance up to these outlets.",
+        "solution": "All fluxes are in µmol/min. With glycolysis G, storage S and mitochondrial entry M, G + S = 16 and 2G = 12 + M. Possible solutions include G = 6, S = 10, M = 0 and G = 10, S = 6, M = 8. Setting M = 6 gives G = 9 and S = 7. The 16 × 6 = 96 µmol of carbon per minute splits into 12 × 3 = 36 in lactate, 6 × 3 = 18 in pyruvate and 7 × 6 = 42 in glycogen. The amounts sum to 96.",
+        "rubric": [
+          "I link the glucose fluxes to the pyruvate balance.",
+          "I give two feasible splits before the extra measurement.",
+          "I find both glucose fluxes after the extra measurement.",
+          "I check all three outlets in carbon units."
+        ]
+      },
+      {
+        "chapter": "tracer",
+        "prompt": "In two steady-state experiments, 30% of the glucose taken up is fully labelled with ¹³C. Lactate comes directly from this glucose or from unlabelled glycogen. No carbon is recycled or rearranged between routes. The table gives the fraction of fully labelled lactate (M+3). Has the rate of lactate production from imported glucose halved? Calculate fractions and absolute rates for both sources. Explain one further assumption behind the calculation.",
+        "table": [
+          [
+            "Run",
+            "Lactate in µmol/min",
+            "M+3"
+          ],
+          [
+            "A",
+            "50",
+            "18%"
+          ],
+          [
+            "B",
+            "100",
+            "9%"
+          ]
+        ],
+        "solution": "Labelled and unlabelled glucose must be equally likely to enter this route for the 30% enrichment to carry through to its lactate. Imported glucose contributes 18 ÷ 30 = 60% of lactate in A and 9 ÷ 30 = 30% in B. Glycogen supplies the remaining 40% and 70%. Glucose yields 0.60 × 50 = 30 and 0.30 × 100 = 30 µmol of lactate/min. Its share halves while its flux stays constant. Glycogen supplies 20 and 70 µmol of lactate/min.",
+        "rubric": [
+          "I derive the source fractions from the labelling.",
+          "I calculate both lactate fluxes from imported glucose.",
+          "I find the glycogen contribution and assess the claim.",
+          "I justify an assumption about the behaviour of the label."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "In both phases of a model study, blood glucose concentration and the fraction of labelled glucose are the same. Only the infusion supplies glucose fully labelled with ¹³C. The only other source is unlabelled endogenous glucose. Both forms are processed equally. Both phases are at steady state, the pool is well mixed and no label returns. Calculate total removal and endogenous input in each phase. A team infers that leg muscle fully oxidises more glucose. What do the data establish? Propose an additional measurement and explain which question would remain open.",
+        "table": [
+          [
+            "Phase",
+            "Infusion in µmol/min",
+            "Labelled"
+          ],
+          [
+            "Rest",
+            "0.60",
+            "4%"
+          ],
+          [
+            "Walking",
+            "1.20",
+            "4%"
+          ]
+        ],
+        "solution": "The infusion exactly replaces the labelled 4% of the outflow. Removal is 0.60 ÷ 0.04 = 15 µmol/min at rest and 1.20 ÷ 0.04 = 30 µmol/min while walking. Subtracting the infusion gives endogenous rates of 14.4 and 28.8 µmol/min. Whole-body flux doubles. Other tissues taking up glucose or storage as glycogen could also remove glucose from blood. At equal glucose enrichment one could compare the rate of ¹³CO₂ exhalation, accounting for temporary CO₂ retention. More labelled carbon in breath would support greater release as CO₂ in the body. The contribution from leg muscle would remain unresolved.",
+        "rubric": [
+          "I use label balance to calculate both removal rates.",
+          "I separate the infusion from endogenous input.",
+          "I explain why the tissue and fate of glucose remain unresolved.",
+          "I propose a relevant measurement and identify its limit."
+        ]
+      }
+    ]
+  }
+]

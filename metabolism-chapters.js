@@ -1,4 +1,4 @@
-// Lab 02 · The eight investigations around the cell model.
+// Lab 02 · Illustrated investigations, clock and atom balance.
 (() => {
   'use strict';
   function select(stage, index) {
@@ -95,5 +95,33 @@
     });
     select(stage, 0);
     if (stage.dataset.topic === 'balance') countAtoms(stage);
+  }
+  // The initial SVG and readings work offline. Redraw only the variable layer.
+  const format = MetabolismModel.formatter(document.documentElement.lang);
+  for (const controls of document.querySelectorAll('[data-adjust]')) {
+    const id = controls.dataset.adjust;
+    const plate = controls.closest('figure');
+    const inputs = controls.querySelectorAll('input');
+    const overlay = plate.querySelector('[data-overlay]');
+    const readings = plate.querySelectorAll('[data-reading]');
+    function update() {
+      const values = {};
+      for (const input of inputs) {
+        values[input.dataset.key] = input.valueAsNumber;
+        const label = (format(input.valueAsNumber)+' '+input.dataset.unit).trim();
+        input.previousElementSibling.value = label;
+        input.setAttribute('aria-valuetext',label);
+      }
+      const result = MetabolismModel.calculate[id](values);
+      for (const span of readings) span.textContent = format(result[span.dataset.reading]);
+      overlay.innerHTML = MetabolismCharts[id](values,result);
+    }
+    controls.addEventListener('input',update);
+    controls.querySelector('[data-initial]').addEventListener('click',() => {
+      for (const input of inputs) input.value = input.defaultValue;
+      update();
+    });
+    controls.hidden = false;
+    update();
   }
 })();

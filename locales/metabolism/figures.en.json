@@ -1,0 +1,128 @@
+{
+  "reactions": [
+    "The 24 dots together represent 2 mmol of dissolved substance. Dilution preserves this amount. The height of the liquid shows volume V."
+  ],
+  "enzymes": [
+    "Free energy in kJ/mol",
+    "Reaction progress",
+    "Both paths start at 0 and end at −15 kJ/mol. The highest point is 80 without an enzyme (gold) and 45 kJ/mol with an enzyme (teal). The horizontal axis orders successive states along a reaction path. It does not measure time."
+  ],
+  "kinetics": [
+    "The gold dot marks the initial rate v at the chosen concentration S. The guides meet at half the maximum rate and the corresponding concentration Km."
+  ],
+  "driving": [
+    "For A ⇌ B at 310 K the model uses ΔG°′ = +5 kJ/mol. Below the zero line the forward reaction is favourable. Above it the reverse reaction is favourable. The curve starts at Q = 0.02."
+  ],
+  "redox": [
+    "NAD⁺ accepts two electrons",
+    "Enzyme-bound FAD",
+    "Each arrow shows a reduction. NAD⁺ takes up one proton to become NADH, while FAD takes up two to become FADH₂. Oxidation reverses these reactions."
+  ],
+  "glycolytic": [
+    "ATP spent",
+    "ATP formed",
+    "Net ATP",
+    "One square per ATP",
+    "The three rows use the same scale. The top row counts ATP invested in preparation. The middle row shows the combined yield from both three-carbon units. The last row shows the difference."
+  ],
+  "lactate": [
+    "10 pyruvate molecules",
+    "Gold · lactate production",
+    "Teal · mitochondrial route",
+    "10 cytosolic NADH",
+    "The top row shows where the pyruvate molecules go. The bottom row accounts for all ten NADH. In the teal fraction a shuttle carries the electrons into the mitochondrion while NADH itself stays in the cytosol."
+  ],
+  "pyruvate": [
+    "One pyruvate · 3 C",
+    "Two carbons remain in the acetyl group",
+    "The dots count only carbon atoms from pyruvate. One leaves in CO₂. The other two attach to coenzyme A as a pair."
+  ],
+  "cycle": [
+    "Oxaloacetate · C₄",
+    "Citrate · C₆",
+    "α-Ketoglutarate · C₅",
+    "C₄",
+    "At the top, two carbons from acetyl-CoA join oxaloacetate. Each of the next two arrows includes the release of CO₂. A four-carbon compound regenerates oxaloacetate. The totals below cover one turn."
+  ],
+  "chain": [
+    "H⁺ pumped per electron pair",
+    "Four pairs reduce two O₂",
+    "Each row represents a pair of electrons. Entry at complex I pumps ten protons in the model (teal). Entry at Q pumps six (gold)."
+  ],
+  "synthase": [
+    "40 protons pumped",
+    "ATP production",
+    "Leak",
+    "The arrows show how the returning protons are divided. The bottom row counts ATP at a rounded cost of four proton equivalents per available ATP, including transport. This is a balance for the whole membrane."
+  ],
+  "yield": [
+    "Direct formation including GTP",
+    "Via the respiratory chain",
+    "Total per glucose",
+    "Light blue denotes ATP or GTP formed directly. Teal and gold show the estimated yields for electrons entering at complex I and Q respectively. The calculation uses 2.5 and 1.5 ATP per electron pair."
+  ],
+  "reserves": [
+    "Four glucose units",
+    "Net ATP gain",
+    "Glycolysis to pyruvate",
+    "Gold marks free glucose. Teal marks a glycogen residue released using phosphate, which bypasses the first ATP investment. Free glucose from branch points belongs in the gold group."
+  ],
+  "gluconeogenesis": [
+    "Muscle gain",
+    "Liver cost",
+    "Combined net cost",
+    "Each square counts one ATP or GTP equivalent. In one turn the muscle makes two lactate molecules from one free glucose. The liver converts them back to one glucose. The bottom row shows the remaining cost."
+  ],
+  "lipids": [
+    "Carbons in the fatty acid",
+    "Two carbons per acetyl group",
+    "The circles count carbons in an unbranched saturated fatty acid. The last round divides four carbons into two pairs. The calculation assumes complete oxidation."
+  ],
+  "nitrogen": [
+    "Two sources of nitrogen",
+    "Aspartate",
+    "Urea",
+    "One nitrogen atom comes from ammonium and the other from aspartate. The central carbon comes from bicarbonate. The drawing traces the atoms across several reactions."
+  ],
+  "ketones": [
+    "In the liver",
+    "Acetoacetate",
+    "Back to 2 acetyl-CoA in the target tissue",
+    "One acetoacetate requires a net input of two acetyl groups in the liver. A different tissue with mitochondria and the right enzymes can recover two acetyl-CoA."
+  ],
+  "signals": [
+    "Glucagon in the liver",
+    "protein kinase A",
+    "Fructose 2,6-bisphosphate ↓",
+    "Glycolysis ↓",
+    "Gluconeogenesis ↑",
+    "Phosphorylation of the liver enzyme lowers fructose 2,6-bisphosphate. This weakens activation of glycolysis and relieves inhibition of gluconeogenesis. The small arrows show the tendency with other conditions held constant."
+  ],
+  "workload": [
+    "Phosphocreatine needed in mmol",
+    "Time in seconds",
+    "The shortfall in this brief interval is equivalent to 1 mmol of ATP per minute. The line shows the cumulative amount of phosphocreatine required, assuming a constant shortfall and adequate stores."
+  ],
+  "pool": [
+    "Outflow over five minutes",
+    "Each dot in the box represents 1 µmol in the pool. The equally wide arrows indicate equal inflow and outflow. Each bright dot in the bottom row represents 5 µmol leaving the pool. Newly arrived molecules can also leave."
+  ],
+  "branches": [
+    "Inflow · 10 µmol glucose/min",
+    "Storage",
+    "Pyruvate",
+    "Each small pair comes from one glucose",
+    "Each dot at the top represents 1 µmol of glucose per minute. Gold goes into storage. Each teal unit yields two units of pyruvate. The model excludes other routes."
+  ],
+  "tracer": [
+    "Incoming glucose · 40% labelled",
+    "Lactate · fraction with three ¹³C",
+    "Lactate from incoming glucose",
+    "Gold shows the fully labelled fraction in each of the top two rows. Teal shows the entire glucose contribution to lactate, including unlabelled molecules from this source. Each row represents 100%."
+  ],
+  "evidence": [
+    "Endogenous input in µmol/min",
+    "Labelled fraction in %",
+    "The infusion always delivers 2 µmol of labelled glucose per minute. At steady state a smaller labelled fraction in a well-mixed pool implies a larger supply of unlabelled glucose."
+  ]
+}

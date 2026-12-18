@@ -1,100 +1,21 @@
-  <main id="main" class="metabolism" tabindex="-1">
+  <main id="main" class="metabolism course" tabindex="-1">
     <div class="lab-cover" data-theme="dark">
       <div class="wrap cover-layout">
         <div class="lab-intro">
           <p class="label">{{label}}</p>
           <h1>{{headline}} <em>{{accent}}</em></h1>
           <p>{{intro}}</p>
+          <span class="course-length">{{path}}</span>
           <a class="cell-link" href="#muscle">{{skipCell}} ↘</a>
         </div>
         <a class="carbon-trail" href="#balance" aria-label="{{caption}}">
           <span class="label">{{caption}}</span>
-          {{coverArt}}
+          {{cover}}
         </a>
       </div>
     </div>
     <div class="wrap chapters">
-      <noscript><p>{{readingNote}}</p></noscript>
-      {{beforeCell}}
-      {{cellHeading}}
-      <nav class="modes" aria-label="{{views}}">
-        <a data-mode="cell" href="#capillary">{{cell}}</a>
-        <a data-mode="pathways" href="#uptake">{{pathways}}</a>
-        <a data-mode="experiment" href="#experiment">{{experiment}}</a>
-      </nav>
       <noscript><p>{{noScript}}</p></noscript>
-      <div class="workbench" data-mode="cell">
-        <section class="scene" data-theme="dark" aria-labelledby="section-title">
-          <div class="scene-bar">
-            <h2 id="section-title">{{section}}</h2>
-            <button type="button" class="mo-btn motion" data-play="{{play}}" data-pause="{{pause}}" hidden>
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-                <path class="stop-bars" d="M3 2h3v12H3zM10 2h3v12h-3z"/><path class="triangle" d="M3 1L15 8L3 15Z"/>
-              </svg>
-              <span>{{pause}}</span>
-            </button>
-          </div>
-          <div class="field">
-            <div class="diagram">
-              {{muscle}}
-              {{pins}}
-            </div>
-          </div>
-          <div class="key">
-            <span>{{sugar}}</span><span>{{energy}}</span>
-          </div>
-          <label class="picker" hidden>
-            <span class="mo-sr-only">{{pick}}</span>
-            <select>{{options}}</select>
-          </label>
-          <div class="response" aria-live="polite" aria-atomic="true" hidden>
-            {{readouts}}
-          </div>
-          <p class="mo-sr-only">{{sceneDescription}}</p>
-        </section>
-        <div class="reader">
-          {{lessonsMarkup}}
-          <section id="experiment" aria-labelledby="experiment-heading">
-            <h2 id="experiment-heading" tabindex="-1">{{experimentTitle}}</h2>
-            <div class="settings" hidden>
-              <label class="preset">{{situation}}
-                <select>{{presetsMarkup}}</select>
-              </label>
-              <div class="dials">{{sliders}}</div>
-              <div class="finding" aria-live="polite" aria-atomic="true">
-                {{findings}}
-              </div>
-              <div class="reset-row">
-                <span>{{qualitative}}</span>
-                <button type="button" class="mo-btn reset">{{reset}}</button>
-              </div>
-            </div>
-            <noscript><p>{{example}}</p></noscript>
-          </section>
-        </div>
-      </div>
-      <div class="notes">
-        <details>
-          <summary>{{guide}}</summary>
-          <p>{{diagramNote}}</p>
-          <p>{{scope}}</p>
-          <p>{{try}}</p>
-        </details>
-        <details>
-          <summary>{{sources}}</summary>
-          <ul lang="en">
-            <li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle">OpenStax · Skeletal Muscle</a> ·
-              <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation">Muscle Fiber Contraction and Relaxation</a></li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/40173020/">Richter, Bilan &amp; Klip (2025) · Muscle glucose uptake</a></li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/25969463/">Bradley et al. (2015) · GLUT4 in human skeletal muscle</a></li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/22199166/">Jensen &amp; Richter (2012) · Glucose and glycogen metabolism during and after exercise</a></li>
-            <li><a href="https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis">OpenStax · Polysaccharides and Their Synthesis</a></li>
-            <li><a href="https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism">OpenStax · Carbohydrate Metabolism</a></li>
-            <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK9885/">Cooper · The Mechanism of Oxidative Phosphorylation</a></li>
-          </ul>
-        </details>
-      </div>
-      {{cellEnding}}
-      {{afterCell}}
+      {{articles}}
     </div>
   </main>
