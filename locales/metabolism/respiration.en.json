@@ -1,0 +1,377 @@
+[
+  {
+    "id": "glycolytic",
+    "short": "Glycolysis",
+    "title": "How does a cell gain ATP if it spends ATP first?",
+    "lead": "A glucose molecule from the bread has entered a muscle cell. In the fluid part of the cell, the cytosol, ten reactions together make up glycolysis. The sugar with six carbon atoms yields two molecules of pyruvate with three each.",
+    "body": "To work out the balance we need to track phosphate groups and electrons as well as carbon. Pay particular attention to which reactions occur once per glucose molecule and which occur twice.",
+    "steps": [
+      [
+        "Steps 1 to 3 · Spending two ATP",
+        "The enzyme hexokinase transfers a phosphate group from ATP to glucose. The phosphate is now attached to the sixth carbon via an oxygen atom. The product, glucose 6-phosphate, can no longer pass through the glucose transporter. A rearrangement produces fructose 6-phosphate. The enzyme phosphofructokinase 1 transfers a phosphate group from a second ATP to the opposite end of the chain. The sugar with phosphate at C1 and C6 is called fructose 1,6-bisphosphate."
+      ],
+      [
+        "Steps 4 and 5 · Splitting the chain",
+        "An enzyme splits the chain between C3 and C4. Each of the two different fragments carries one phosphate group. One is called glyceraldehyde 3-phosphate. The other, dihydroxyacetone phosphate, can be rearranged to give exactly the same compound. Each molecule now goes through the same five reactions."
+      ],
+      [
+        "Steps 6 to 10 · Making two ATP twice",
+        "As each three-carbon fragment is oxidised, NAD⁺ accepts an electron pair and becomes NADH. Free phosphate joins the fragment at the same time, producing 1,3-bisphosphoglycerate. The phosphate at C1 passes to ADP, forming the first ATP per fragment. In the remaining 3-phosphoglycerate, an enzyme shifts the phosphate group from C3 to C2. Removing water from this 2-phosphoglycerate yields phosphoenolpyruvate. Pyruvate kinase transfers its phosphate to another ADP, leaving pyruvate. Making ATP directly by transferring phosphate from an intermediate is called substrate-level phosphorylation."
+      ],
+      [
+        "Where the cell can regulate the rate",
+        "Steps 1, 3 and 10 have a strongly negative ΔG under cellular conditions and run almost exclusively forwards. In step 3 ATP serves as a substrate. At high concentrations it can also bind to a different site on the enzyme and reduce its activity. Abundant ATP can therefore slow further glucose breakdown."
+      ]
+    ],
+    "example": [
+      "Balance for one free glucose molecule",
+      "Two fragments yield two ATP each. Subtract the two ATP spent from the four produced. The net gain is two ATP. You also have two NADH and two pyruvate molecules. All six carbon atoms are still in pyruvate. Glycolysis itself releases no CO₂."
+    ],
+    "check": [
+      "Four free glucose molecules complete glycolysis. How many ATP are produced, how many are gained overall and how many times must NAD⁺ accept an electron pair?",
+      "Four times four gives 16 ATP produced. Eight were spent, leaving a net gain of eight. The eight three-carbon fragments require NAD⁺ eight times in all. To keep glycolysis going, the cell must regenerate NAD⁺."
+    ],
+    "related": [
+      [
+        "Organic chemistry · Numbering",
+        "The numbers in glucose 6-phosphate and fructose 6-phosphate indicate the position of the phosphate group along the carbon chain. They tell you nothing about the number of phosphate groups."
+      ],
+      [
+        "Allostery",
+        "A molecule binding away from the active site can change the shape of the enzyme and thereby affect the reaction at the active site. This explains the two roles of ATP in step 3."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Ten steps and regulation of glycolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8091952/"
+      ],
+      [
+        "StatPearls · Intermediates and enzymes of glycolysis",
+        "https://www.ncbi.nlm.nih.gov/books/NBK470170/"
+      ]
+    ]
+  },
+  {
+    "id": "lactate",
+    "short": "Lactate and NAD⁺",
+    "title": "How does lactate help glycolysis continue?",
+    "lead": "The supply of NAD⁺ in the cytosol is limited. Each time a three-carbon fragment gives up electrons in step 6, NADH forms. If the electrons stayed there, the cell would soon run short of NAD⁺ for the next glucose molecule.",
+    "body": "Glycolysis itself produces a suitable recipient for the electron pair, pyruvate. When pyruvate accepts the electrons, it becomes lactate. All three carbon atoms stay together.",
+    "steps": [
+      [
+        "Connecting two reactions",
+        "The enzyme lactate dehydrogenase speeds up the reversible reaction pyruvate + NADH + H⁺ ⇌ lactate + NAD⁺. Each lactate formed makes one NAD⁺ available again. Converting both pyruvate molecules from one glucose to lactate exactly balances the NAD⁺ consumed by glycolysis. This final step makes no ATP of its own."
+      ],
+      [
+        "A second route for the electrons",
+        "Of the two membranes around a mitochondrion, the inner one prevents NADH from passing freely from the cytosol. A linked set of reactions and transporters can pass its electron pair on to other molecules. Such a system is called a shuttle. This regenerates NAD⁺ in the cytosol and allows the electron pair to continue on its way in the mitochondrion."
+      ],
+      [
+        "Lactate in the presence of oxygen",
+        "Even with ample oxygen, glycolysis can supply NADH faster than the shuttles can transfer its electrons. Both routes can operate at once. Blood can carry lactate to the heart, where the reverse reaction can produce pyruvate for further breakdown. The liver can also make new glucose from lactate."
+      ]
+    ],
+    "example": [
+      "Ten pyruvate and ten NADH",
+      "Five free glucose molecules yield ten pyruvate and ten NADH in the cytosol. In our model four pyruvate become lactate and six enter mitochondria. Lactate formation regenerates four NAD⁺. If the amount of NADH stays constant and only these two routes are available, the shuttles must transfer the remaining six electron pairs."
+    ],
+    "check": [
+      "At the same rate of glycolysis, the shuttles now transfer only three of the ten electron pairs. How many lactate molecules must form to keep the amount of NADH unchanged?",
+      "Lactate formation must use 10 − 3 = 7 NADH. Seven lactate molecules form. This leaves three pyruvate for the mitochondria in our model. The matching numbers follow from the two balances. Pyruvate transport itself consumes no cytosolic NADH."
+    ],
+    "related": [
+      [
+        "Material balances",
+        "A constant stock means that inflow equals outflow. You need additional information to work out how much each individual route contributes to the outflow."
+      ],
+      [
+        "Red blood cell biology",
+        "Mature red blood cells have no mitochondria. They carry oxygen and still rely on lactate formation to regenerate NAD⁺ for glycolysis."
+      ]
+    ],
+    "sources": [
+      [
+        "Brooks · Lactate production and use when oxygen is available",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7284908/"
+      ],
+      [
+        "StatPearls · NAD⁺ regeneration and red blood cells",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK546695/"
+      ],
+      [
+        "Shuttle systems for electrons from the cytosol",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8362162/"
+      ]
+    ]
+  },
+  {
+    "id": "pyruvate",
+    "short": "Pyruvate to acetyl-CoA",
+    "title": "Where does the first carbon atom leave the chain as CO₂?",
+    "lead": "We now follow the route to complete oxidation. Both pyruvate molecules from glucose enter a mitochondrion. Between them they still carry all six carbon atoms from the bread.",
+    "body": "A mitochondrion has an outer and an inner membrane. The region enclosed by the inner membrane is called the matrix. Pyruvate needs a specific transport protein to cross the inner membrane. Its conversion begins in the matrix.",
+    "steps": [
+      [
+        "Where the chain loses a carbon",
+        "Write pyruvate as CH₃–CO–COO⁻. The carbon on the right is attached to two oxygen atoms. This charged group is called a carboxylate. Its carbon leaves as CO₂. Removing such a group as CO₂ is called decarboxylation."
+      ],
+      [
+        "Transferring a two-carbon group",
+        "Three enzymes work together in the pyruvate dehydrogenase complex, or PDH complex. The first removes CO₂ and holds on to the remaining fragment. A flexible part of the second takes over the fragment as it is oxidised. The second enzyme transfers the resulting acetyl group CH₃–CO– to the carrier coenzyme A (CoA). This forms acetyl-CoA."
+      ],
+      [
+        "Passing on the electrons",
+        "The third enzyme restores the flexible part to its original state. In the process the two electrons pass via bound FAD to NAD⁺. Count one NADH per pyruvate. FAD is available again at the end. There is no additional FADH₂ product."
+      ],
+      [
+        "A decision about the next route",
+        "The overall reaction has a strongly negative ΔG in the cell and runs almost exclusively towards acetyl-CoA. To become glucose later, pyruvate must take a different route before this step. The cell can regulate the flow through the complex. Another enzyme transfers a phosphate group to the first enzyme in the complex and inhibits it. Removing that group allows the complex to work again."
+      ]
+    ],
+    "example": [
+      "The first two of six carbon atoms",
+      "Two pyruvate produce two CO₂, two acetyl-CoA and two NADH. Of the original glucose carbons, 2 × 1 = 2 are in CO₂ and 2 × 2 = 4 are in the acetyl groups. CoA itself also contains carbon. It was already present before the reaction and has simply taken up the group."
+    ],
+    "check": [
+      "Four of ten pyruvate become lactate. The PDH complex processes the remaining six. Where are the original 30 carbon atoms now?",
+      "Four lactate contain 4 × 3 = 12 carbons. The six acetyl groups carry another 6 × 2 = 12. Six carbons are in CO₂. Together that gives 12 + 12 + 6 = 30."
+    ],
+    "related": [
+      [
+        "Structural formulae",
+        "In CH₃–CO–COO⁻ the middle CO represents a carbon atom double-bonded to oxygen. The superscript minus sign on the right denotes an electrical charge."
+      ],
+      [
+        "Multistep catalysis",
+        "A flexible molecular group attached to an enzyme can carry an intermediate from one active site to the next. In the PDH complex a bound group derived from lipoic acid serves this purpose."
+      ]
+    ],
+    "sources": [
+      [
+        "Transport of pyruvate into the mitochondrial matrix",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059968/"
+      ],
+      [
+        "Structure, reaction sequence and regulation of the PDH complex",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059105/"
+      ],
+      [
+        "Cooper · Oxidative decarboxylation of pyruvate",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK9903/"
+      ]
+    ]
+  },
+  {
+    "id": "cycle",
+    "short": "Citric acid cycle",
+    "title": "Why can the citric acid cycle repeat itself?",
+    "lead": "An acetyl group supplies two carbon atoms to a sequence of eight reactions. By the end, two CO₂ molecules have formed. The compound that accepted the acetyl group at the start is available again. That is why we call it a cycle.",
+    "body": "This compound is called oxaloacetate and contains four carbon atoms. First track the number of carbons in each intermediate. Working out which individual atoms move on takes a second line of reasoning.",
+    "steps": [
+      [
+        "Four and two make six",
+        "In the matrix the acetyl group combines with oxaloacetate. CoA is released. The new six-carbon molecule is citrate, which gives the citric acid cycle its name. Rearrangement produces isocitrate without changing the number of carbon atoms."
+      ],
+      [
+        "Releasing CO₂ twice",
+        "The first oxidation converts isocitrate into CO₂ and a five-carbon chain called α-ketoglutarate. A second oxidation with CO₂ release yields a four-carbon group that attaches to CoA. The compound is called succinyl-CoA. Each step yields one NADH."
+      ],
+      [
+        "Forming a phosphate bond directly",
+        "The conversion of succinyl-CoA to succinate releases CoA. The reaction drives the formation of guanosine triphosphate (GTP) from guanosine diphosphate (GDP) and free phosphate. GTP can transfer its outer phosphate group to ADP. We therefore count it as one ATP. Some forms of the enzyme make ATP directly."
+      ],
+      [
+        "Regenerating oxaloacetate",
+        "When succinate is oxidised to fumarate, FAD bound tightly to an enzyme accepts an electron pair. We count this contribution as one FADH₂. Adding water to fumarate produces malate. Its oxidation gives the third NADH and restores oxaloacetate. If an intermediate leaves the cycle to help build an amino acid, for example, the cell must replenish its supply. In the liver, the enzyme pyruvate carboxylase can add one carbon to pyruvate for this purpose. The carbon comes from bicarbonate (HCO₃⁻). Making oxaloacetate this way costs one ATP."
+      ]
+    ],
+    "example": [
+      "Which carbons leave on the first turn?",
+      "Imagine marking the two carbons in the incoming acetyl group. The carbon atoms in both CO₂ molecules released on the first turn come from the original oxaloacetate. Both marks appear in the newly formed oxaloacetate. It is the same compound, but two of its four carbon atoms have been replaced."
+    ],
+    "check": [
+      "Two acetyl groups each go through one turn. Which products do we count in addition to those of the PDH complex?",
+      "Two turns yield 4 CO₂, 6 NADH, 2 FADH₂ equivalents and 2 GTP, which count as 2 ATP. Each turn uses one oxaloacetate and regenerates one. The cycle alone therefore produces no surplus oxaloacetate."
+    ],
+    "related": [
+      [
+        "Isotope labelling",
+        "A heavier carbon atom can be distinguished from ordinary carbon by its mass. This lets you test whether the carbon in exhaled CO₂ came from a compound just supplied."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · Reactions and products of the citric acid cycle",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26882/"
+      ],
+      [
+        "University of Wisconsin–Eau Claire · Carbon on the first turn",
+        "https://www.chem.uwec.edu/Chem352_F18/pages/lecture_materials/unit_III/lecture-8/overheads/Chem352_Lecture-8_Part-III_print.pdf#page=22"
+      ],
+      [
+        "Pyruvate carboxylase · Replenishing oxaloacetate",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8066905/"
+      ]
+    ]
+  },
+  {
+    "id": "chain",
+    "short": "Respiratory chain",
+    "title": "Where does the cell need the oxygen you breathe in?",
+    "lead": "Glycolysis, the PDH reaction and the citric acid cycle all proceed without using O₂ directly. Yet the electron carriers produced along the way must give up their electrons again. Oxygen is their final recipient in cellular respiration.",
+    "body": "In between lies the respiratory chain. Four large groups of cooperating proteins, complexes I to IV, sit in the inner mitochondrial membrane. The region between this and the outer membrane is the intermembrane space. The respiratory chain moves hydrogen ions (H⁺), also called protons, into this space.",
+    "steps": [
+      [
+        "Two ways into the same chain",
+        "Complex I accepts two electrons from NADH in the matrix, releasing NAD⁺. Complex II is the enzyme that oxidises succinate to fumarate in the citric acid cycle. It accepts electrons via its bound FAD. Both complexes pass electrons on to a mobile molecule in the membrane, coenzyme Q. With two electrons and two H⁺, Q becomes QH₂."
+      ],
+      [
+        "From a pair to individual electrons",
+        "QH₂ reaches complex III. One electron goes to the mobile carrier cytochrome c. The other goes to another Q molecule. A second QH₂ supplies one more electron for cytochrome c and the missing second electron for Q. With two H⁺ from the matrix this Q becomes QH₂ again. The net consumption is one QH₂. Two cytochrome c molecules each take one electron to complex IV."
+      ],
+      [
+        "Why one O₂ needs two electron pairs",
+        "Complex IV passes a total of four electrons to one O₂. Together with four protons from the matrix this produces two water molecules. The balance is O₂ + 4 e⁻ + 4 H⁺ → 2 H₂O. If the final recipient is missing, electrons accumulate on their carriers. NAD⁺ becomes scarce and oxidations in the citric acid cycle slow down."
+      ],
+      [
+        "Building a gradient across the membrane",
+        "Free energy decreases as electrons pass to oxygen. This can drive the transfer of H⁺ against their gradient. Per electron pair from NADH, complex I moves four H⁺ outwards. At complex III the two QH₂ molecules release four H⁺ in all on the outer side. Complex IV pumps two more H⁺ outwards in addition to the protons it consumes in the matrix to form water. Complex II pumps no protons."
+      ]
+    ],
+    "example": [
+      "Same oxygen use, different proton transport",
+      "Two NADH supply four electrons for one O₂. This moves 2 × (4 + 4 + 2) = 20 H⁺ outwards. Two electron pairs from succinate also consume one O₂. They bypass complex I and contribute only 2 × (4 + 2) = 12 H⁺ to the gradient."
+    ],
+    "check": [
+      "One electron pair comes from matrix NADH and one from succinate. How many O₂, H₂O and transported H⁺ do you count?",
+      "Four electrons reduce one O₂ to two H₂O. The first route contributes ten H⁺ and the second six. That brings 16 H⁺ to the intermembrane side."
+    ],
+    "related": [
+      [
+        "Redox chemistry · Half-reactions",
+        "The equation for water formation describes the acceptance of electrons. To complete the redox reaction, the respective donors must release the same number of electrons."
+      ]
+    ],
+    "sources": [
+      [
+        "Structure and function of mitochondrial protein complexes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4625866/"
+      ],
+      [
+        "Complex III · Reactions of the Q cycle and proton balance",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9777548/"
+      ],
+      [
+        "StatPearls · Electron transport and oxygen reduction",
+        "https://www.ncbi.nlm.nih.gov/books/NBK553192/"
+      ]
+    ]
+  },
+  {
+    "id": "synthase",
+    "short": "ATP synthase",
+    "title": "How does a proton gradient drive ATP formation?",
+    "lead": "The respiratory chain has moved positive charge from the matrix to the other side of the inner membrane. The proton concentration is now higher there. The matrix is electrically negative relative to that side.",
+    "body": "Both the concentration difference and the voltage favour the return of H⁺. Together they form the electrochemical gradient. Because protons have difficulty passing through the inner membrane, this gradient can drive work.",
+    "steps": [
+      [
+        "A rotating ring in the membrane",
+        "One route back runs through an enzyme called ATP synthase. A proton from the intermembrane space passes through a short channel to a binding site on a rotating ring. Once the ring has turned part of the way, the proton can enter the matrix through another channel. Many such transfers drive the ring and an attached shaft."
+      ],
+      [
+        "Three sites change shape",
+        "The shaft extends into the part of the enzyme that lies in the matrix. As it turns, three active sites change shape in sequence. Each binds ADP and free phosphate, joins them to form ATP and releases ATP. One full turn produces three ATP. In mammalian ATP synthase eight protons pass through the ring per turn."
+      ],
+      [
+        "How much of the gradient one usable ATP costs",
+        "The synthase alone uses 8 ÷ 3 ≈ 2.67 H⁺ per ATP. The cell must also bring in phosphate and exchange ATP for ADP. Together these steps use roughly the driving force of one extra proton per ATP. One H⁺ equivalent here means the energy of one proton moving back down this gradient. In the calculations that follow we round 2.67 + 1 to about four H⁺ equivalents."
+      ],
+      [
+        "When protons take another route",
+        "Some protons flow back without passing through ATP synthase. Less of the energy of oxidation then remains available in ATP and more is released as heat. This separation of oxidation from ATP production is called uncoupling. In brown adipose tissue the protein UCP1 can allow this return flow to generate heat."
+      ]
+    ],
+    "example": [
+      "From one electron pair to an average yield",
+      "One matrix NADH provides ten H⁺ equivalents. In our rounded model this gives 10 ÷ 4 = 2.5 ATP. Entering via succinate gives 6 ÷ 4 = 1.5 ATP. The fractions are averages. For ten NADH you would count 25 whole ATP molecules."
+    ],
+    "check": [
+      "The respiratory chain moves 100 H⁺ outwards. Of these, 20 flow back without passing through ATP synthase or contributing to transport. How many ATP does the model predict?",
+      "That leaves 100 − 20 = 80 H⁺ equivalents for ATP formation and transport. At four per ATP, the yield is 20 ATP. Without this extra loss it would be 25 ATP."
+    ],
+    "related": [
+      [
+        "Electricity",
+        "The electrical energy of a charge depends on the electrical potential. At the same voltage, the favoured direction of motion reverses if the particle has a negative instead of a positive charge."
+      ]
+    ],
+    "sources": [
+      [
+        "Coupling electron transport, rotation and membrane transport",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7434914/"
+      ],
+      [
+        "Why ATP yield per electron pair need not be an integer",
+        "https://pubmed.ncbi.nlm.nih.gov/21638612/"
+      ],
+      [
+        "UCP1 and heat production in brown adipose tissue",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4733119/"
+      ]
+    ]
+  },
+  {
+    "id": "yield",
+    "short": "ATP yield",
+    "title": "How can one glucose yield 30 or 32 ATP?",
+    "lead": "A free glucose molecule from the bread undergoes complete oxidation. In the calculation we separate ATP made directly from ATP made with the help of the respiratory chain. Coupling oxidation to ATP formation is called oxidative phosphorylation.",
+    "body": "For direct production we count a net two ATP from glycolysis and two GTP from two turns of the citric acid cycle. That makes four ATP equivalents. To find the rest of the yield, we need to know where each electron pair enters the respiratory chain.",
+    "steps": [
+      [
+        "Counting the twelve electron pairs",
+        "Glycolysis yields two NADH in the cytosol. The PDH complex yields two NADH in the matrix and the two turns of the citric acid cycle give another six. That makes ten NADH. Add the two electron pairs passed on via FADH₂ from succinate to give twelve pairs in all. Every two pairs require one O₂. This accounts for the six O₂ used in complete oxidation."
+      ],
+      [
+        "What both calculations share",
+        "Eight NADH form in the matrix. In this model they yield 8 × 2.5 = 20 ATP. The two electron pairs from succinate yield 2 × 1.5 = 3 ATP. Adding the four ATP equivalents made directly brings the total to 27. That leaves the two cytosolic NADH to account for."
+      ],
+      [
+        "Via malate to NADH in the matrix",
+        "In the malate–aspartate shuttle, cytosolic NADH transfers an electron pair to oxaloacetate. The resulting malate enters the matrix. Oxidising it transfers the pair to NAD⁺ there. Further reactions and transport of the amino acid aspartate complete the circuit. The electrons reach complex I. We add 2 × 2.5 = 5 ATP for a total of 32 in the model."
+      ],
+      [
+        "Via glycerol 3-phosphate to Q",
+        "In the glycerol 3-phosphate shuttle, the three-carbon fragment dihydroxyacetone phosphate from glycolysis accepts the electron pair. This forms glycerol 3-phosphate. An enzyme on the inner mitochondrial membrane transfers the electrons to Q via bound FAD. The three-carbon fragment is available again. This route bypasses complex I, so we add 2 × 1.5 = 3 ATP for a total of 30."
+      ]
+    ],
+    "example": [
+      "Checking the difference with protons",
+      "For each of the two electron pairs the second route misses out on the four protons moved by complex I. The difference is 2 × 4 ÷ 4 = 2 ATP. Both calculations use rounded values, ignore additional costs of the shuttles and assume fixed coupling. The actual yield can vary."
+    ],
+    "check": [
+      "On average one of the two cytosolic electron pairs enters the chain through complex I and the other directly via Q. How do ATP yield and O₂ use change?",
+      "Add 2.5 + 1.5 = 4 ATP to the 27 shared by both calculations. That gives an average of 31 ATP per glucose. There are still twelve electron pairs, so oxygen use stays at six O₂."
+    ],
+    "related": [
+      [
+        "System boundaries",
+        "The calculation begins with free glucose in the muscle cell. Including digestion of the bread and transport to the cell would require accounting for further flows of matter and energy."
+      ]
+    ],
+    "sources": [
+      [
+        "Baylor University · Calculation with both shuttle systems",
+        "https://case.web.baylor.edu/sites/g/files/ecbvkj1551/files/2024-08/CHE%204341%20Week%2015%20Resource.pdf#page=16"
+      ],
+      [
+        "Malate–aspartate and glycerol 3-phosphate shuttles",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8362162/"
+      ],
+      [
+        "ATP yield · How assumptions affect the calculation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409486/"
+      ]
+    ]
+  }
+]

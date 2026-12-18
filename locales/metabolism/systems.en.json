@@ -1,0 +1,312 @@
+[
+  {
+    "id": "day",
+    "short": "A day in the body",
+    "title": "Where does blood glucose come from before breakfast?",
+    "lead": "After an overnight fast, very little glucose from the last meal is still entering the blood from the intestine. The liver releases glucose into the blood. It gets some from glycogen and makes some from other compounds. The kidneys can contribute glucose too.",
+    "body": "Our example includes meals at 08:00, 13:00 and 19:00. To understand how the organs work together, consider two influences separately. How much glucose is entering the blood from the intestine? How much ATP do the muscles need right now?",
+    "steps": [
+      [
+        "When glucose from bread arrives",
+        "After breakfast, more glucose reaches the liver through the portal vein. Under the influence of insulin the liver reduces its own glucose output. It can now take up more glucose than it releases. Muscle cells also take up glucose through GLUT4. The amount they store as glycogen depends in part on muscle activity and how much glycogen they already hold."
+      ],
+      [
+        "As absorption from the gut subsides",
+        "Once the intestine has absorbed most of the nutrients from the last meal, the postabsorptive phase begins. As insulin signalling decreases, adipose tissue can release more fatty acids. Resting muscles can use them to make ATP. In the liver, fatty acid oxidation supplies some of the ATP for gluconeogenesis. Fat breakdown can therefore support the production of glucose from lactate. The carbon in that glucose comes from lactate."
+      ],
+      [
+        "What changes during a walk",
+        "At 09:00 breakfast was an hour ago. If the person goes for a walk now, muscle contraction also promotes the movement of GLUT4 to the cell membrane. This mechanism works before breakfast too, when the insulin signal is weaker. That is why chapter 06 lets you consider insulin signalling and muscle activity separately."
+      ]
+    ],
+    "example": [
+      "Three hours after lunch",
+      "At 16:00 it has been three hours since the last meal in our example. A muscle cell can use its own glycogen. A red blood cell continues to take up glucose from the blood and release lactate. The liver can combine the three carbon atoms of one lactate molecule with the three from another to make one glucose molecule. The time of day alone cannot tell you how fast this is happening."
+    ],
+    "check": [
+      "A muscle cell and a liver cell both break down glycogen before breakfast. Which can supply free glucose directly to other organs?",
+      "The liver cell can remove the phosphate group from glucose 6-phosphate and release free glucose. Skeletal muscle lacks the enzyme glucose-6-phosphatase needed for this step. It can send carbon to the liver in the form of lactate, for example."
+    ],
+    "related": [
+      [
+        "Experimental design · Two factors",
+        "Study rest and walking both before and after the same meal. These four combinations let you test whether the difference between rest and walking depends on the timing of the meal."
+      ]
+    ],
+    "sources": [
+      [
+        "Sharabi et al. · How the liver supplies glucose",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/"
+      ],
+      [
+        "Klip et al. · GLUT4 and glucose uptake by cells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6663870/"
+      ],
+      [
+        "Moreno-Cabañas and Gonzalez · Glucose turnover during exercise before and after feeding",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10635662/"
+      ]
+    ]
+  },
+  {
+    "id": "workload",
+    "short": "Starting exercise",
+    "title": "How does muscle get enough ATP for the very first step?",
+    "lead": "When you start walking, muscle fibres suddenly break down more ATP. Oxygen consumption rises gradually to the level needed for steady walking. The muscles can draw on existing ATP and rapidly replace what they use.",
+    "body": "Muscle contains phosphocreatine, abbreviated PCr. This is creatine carrying a transferable phosphate group. Transferring that group to ADP forms ATP again.",
+    "steps": [
+      [
+        "One ATP per phosphocreatine",
+        "The enzyme creatine kinase speeds up the transfer in both directions. In simplified form the reaction is PCr + ADP ⇌ creatine + ATP. As muscle work produces more ADP, the forward reaction can help keep ATP levels stable. Each molecule of ATP formed this way uses up one PCr molecule, limiting how long this supply can last."
+      ],
+      [
+        "Several pathways operate together",
+        "ATP production through glycolysis and oxidative phosphorylation also increases as exercise begins. Net PCr use depends on the gap between ATP demand and the ATP supplied at the same time by other pathways. A gradual increase in oxygen uptake is compatible with mitochondria already working in the first few seconds."
+      ],
+      [
+        "What reverses during recovery",
+        "When exercise ends, ATP demand for contraction falls rapidly. Using ATP from mitochondria, creatine kinase transfers phosphate back to creatine. In a study of six people, Yoshida and Watari measured phosphorus compounds in muscle during four minutes of exercise and the subsequent rest period. PCr levels fell at the onset of exercise and rose again during recovery."
+      ]
+    ],
+    "example": [
+      "Six seconds of muscle activity",
+      "In this example a piece of muscle needs 12 mmol of ATP per minute. Oxidative phosphorylation supplies 8 and glycolysis supplies a net 3 mmol of ATP per minute. We ignore other contributions. To keep ATP levels constant, creatine kinase must supply 12 − 8 − 3 = 1 mmol of ATP per minute. Six seconds is 6 ÷ 60 = 0.1 minutes. If the rates hold for that long, the PCr store falls by 0.1 mmol."
+    ],
+    "check": [
+      "How much PCr would the muscle use in 15 seconds at the same rates? What happens if oxidative ATP production then rises to 9 mmol per minute?",
+      "15 seconds is a quarter of a minute. PCr use is 1 × 0.25 = 0.25 mmol. After that, 9 + 3 = 12 mmol of ATP per minute exactly meets demand. The PCr store stops falling. Replenishing it would require additional ATP."
+    ],
+    "related": [
+      [
+        "Phosphorus-31 magnetic resonance spectroscopy",
+        "The signal from a phosphorus-31 nucleus in a magnetic field depends on its chemical surroundings. This lets researchers distinguish the signals of PCr and ATP in working muscle."
+      ]
+    ],
+    "sources": [
+      [
+        "Haseler et al. · Phosphocreatine at the onset of exercise",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1665010/"
+      ],
+      [
+        "Pathways of ATP supply during exercise",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6071548/"
+      ],
+      [
+        "Yoshida and Watari · Phosphate compounds in muscle during exercise and recovery",
+        "https://pubmed.ncbi.nlm.nih.gov/8354247/"
+      ]
+    ]
+  },
+  {
+    "id": "pool",
+    "short": "Pool size and flux",
+    "title": "How can ATP levels stay constant while muscle keeps breaking ATP down?",
+    "lead": "If the muscle produces as much ATP as it consumes each second, the amount stays constant. The amount alone therefore cannot tell you how fast the reactions are running.",
+    "body": "All the molecules of a substance in a defined space form a pool. Its size M is an amount of substance. A flux tells you how much enters or leaves per unit time.",
+    "steps": [
+      [
+        "What concentration tells you",
+        "Consider a well-mixed compartment containing 2 mL of fluid. At a concentration of 10 µmol per mL, it contains M = 10 µmol/mL × 2 mL = 20 µmol of the substance. Concentration is amount divided by volume. A constant concentration implies a constant amount only if the volume also stays the same."
+      ],
+      [
+        "The balance at an instant",
+        "Each minute 4 µmol are formed and 4 µmol are used. The amount changes at a rate of 4 − 4 = 0 µmol/min. We write the instantaneous rate of change as dM/dt. To find it, divide the change in amount by the time elapsed and consider ever shorter intervals. In general, dM/dt = inflow − outflow. Here both terms include chemical reactions."
+      ],
+      [
+        "Steady state and equilibrium",
+        "A pool is in a steady state when its size stays constant over time. A flux of 4 µmol per minute could still pass from a starting material through the pool to a product. In chemical equilibrium, the forward and reverse rates of each reversible reaction are equal. The net flux through that reaction is zero."
+      ],
+      [
+        "How long a molecule stays",
+        "At steady state the mean residence time is pool size divided by the flux through the pool. Each minute 4 out of 20 µmol leave, equivalent to one fifth of the pool. Dividing 20 µmol by 4 µmol/min gives 5 minutes. An individual molecule may stay for a shorter or longer time."
+      ]
+    ],
+    "example": [
+      "Five minutes later",
+      "In five minutes 5 × 4 = 20 µmol have left the pool. Have all the original molecules gone? In a well-mixed pool, molecules that have only just arrived can also leave. Some of the original molecules therefore stay longer than five minutes."
+    ],
+    "check": [
+      "Inflow and outflow both rise to 8 µmol/min. With volume unchanged, what happens to concentration and mean residence time?",
+      "The balance remains 8 − 8 = 0 µmol/min. Pool size stays at 20 µmol and concentration at 10 µmol/mL. The flux has doubled and the mean residence time falls to 20 ÷ 8 = 2.5 minutes."
+    ],
+    "related": [
+      [
+        "Exponential functions",
+        "In the continuous, well-mixed model every molecule has the same chance of leaving next. After one mean residence time the fraction of the original molecules still present is e⁻¹ ≈ 37%. The number e is the base of the natural exponential function."
+      ]
+    ],
+    "sources": [
+      [
+        "Kim et al. · Tracer models and metabolic flux in the body",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534847/"
+      ],
+      [
+        "Jang et al. · Metabolite amounts, turnover and isotope tracing",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6034115/"
+      ],
+      [
+        "Thermodynamic constraints on fluxes in metabolic networks",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6314121/"
+      ]
+    ]
+  },
+  {
+    "id": "branches",
+    "short": "Branching fluxes",
+    "title": "How much of the glucose taken up goes through glycolysis?",
+    "lead": "A muscle sample takes up 10 µmol of glucose per minute. If all of it went through glycolysis, the sample could produce 20 µmol of pyruvate per minute. Uptake alone cannot tell you how much glucose follows this route.",
+    "body": "Some of the glucose can end up in glycogen. We will build a model with just these two pathways and ask what extra measurement would reveal the split.",
+    "steps": [
+      [
+        "Where the paths diverge",
+        "Inside the cell, hexokinase transfers a phosphate group from ATP to glucose. The resulting glucose 6-phosphate can enter a sequence of reactions that adds a unit to glycogen or continue through glycolysis. For this calculation we leave out other pathways and the breakdown of existing glycogen. We assume the glucose 6-phosphate pool is in a steady state. The glycogen store can grow."
+      ],
+      [
+        "One equation for two unknown fluxes",
+        "Call the flux into storage S and the flux through glycolysis G. Both count glucose units in µmol per minute. Since nothing accumulates at the branch point, S + G = 10. Both S = 4 with G = 6 and S = 7 with G = 3 satisfy the equation. The balance limits the possibilities but leaves the split open."
+      ],
+      [
+        "A second observation",
+        "Each glucose molecule going through glycolysis yields two molecules of pyruvate. The rate of pyruvate formation by this route is therefore 2 × G. Measure this production rate or the rate at which glucose units accumulate in glycogen. Pyruvate concentration alone tells us little. It can stay constant if the cell uses pyruvate as fast as it forms."
+      ],
+      [
+        "What influences the split",
+        "Glucose 6-phosphate can bind to glycogen synthase and increase its activity. This enzyme extends glycogen chains. Whether the storage flux rises also depends on other reaction steps and the supply of building blocks. The balance alone cannot identify which enzymes control the split."
+      ]
+    ],
+    "example": [
+      "Working back from pyruvate to storage",
+      "If glycolysis produces 12 µmol of pyruvate per minute, G = 12 ÷ 2 = 6 µmol/min. That leaves S = 10 − 6 = 4 µmol/min for storage. Check the carbon balance. Each minute 10 × 6 = 60 µmol of carbon atoms arrive. Pyruvate accounts for 12 × 3 = 36 µmol and the stored units for 4 × 6 = 24 µmol of carbon atoms."
+    ],
+    "check": [
+      "The storage flux rises from 4 to 7 µmol/min. What rate of pyruvate formation do you expect at the same uptake once the branch point is in a steady state again?",
+      "The extra 3 µmol/min going into storage must come out of glycolysis. That leaves 10 − 7 = 3 µmol of glucose per minute for glycolysis. This yields 2 × 3 = 6 µmol of pyruvate per minute. A different measurement would give us reason to review the model assumptions."
+    ],
+    "related": [
+      [
+        "Linear algebra · Independent equations",
+        "The equation 2S + 2G = 20 contains the same information as S + G = 10. An independent condition such as 2G = 12, together with the balance equation, determines both fluxes."
+      ]
+    ],
+    "sources": [
+      [
+        "Orth et al. · Constraining metabolic fluxes with mass balances",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3108565/"
+      ],
+      [
+        "Regulation of muscle glucose and glycogen metabolism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3381815/"
+      ],
+      [
+        "Jang et al. · Metabolite amounts, turnover and isotope tracing",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6034115/"
+      ]
+    ]
+  },
+  {
+    "id": "tracer",
+    "short": "Labelled atoms",
+    "title": "How can we find carbon from glucose in lactate?",
+    "lead": "A drop contains lactate molecules from two sources. Some came from glucose in the blood, others from muscle glycogen. How could we determine the fraction from the first source?",
+    "body": "In a cell experiment, some of the glucose supplied carries a detectable label. Molecules labelled in this way are called tracers. Their atoms can be followed through glycolysis and into lactate.",
+    "steps": [
+      [
+        "A label in the atomic nucleus",
+        "Carbon comes in several forms called isotopes. A ¹³C atom has one more neutron in its nucleus than a ¹²C atom and is correspondingly heavier. Both isotopes are stable. In [U-¹³C₆]glucose all six carbon atoms are ¹³C. The U stands for uniform labelling of all positions. In this model, labelled and unlabelled molecules behave identically in chemical reactions."
+      ],
+      [
+        "Six labelled atoms become two sets of three",
+        "One fully labelled glucose molecule gives two pyruvate molecules with three labelled carbon atoms each by direct glycolysis. Conversion to lactate preserves the carbon skeleton. A mass spectrometer can detect the heavier form. If M denotes the mass of the light form, the signal three mass units higher is called M+3. We first correct for naturally occurring heavy isotopes."
+      ],
+      [
+        "Two sources dilute the label",
+        "Here we use enrichment to mean the fraction of labelled molecules. If 40% of the supplied glucose molecules are fully labelled, 40% of the lactate formed directly from them is M+3. The factor of two applies to both forms. A second source supplies only unlabelled lactate. We assume constant fluxes, uniform mixing, stable enrichment and no recycling of the label through other pathways."
+      ]
+    ],
+    "example": [
+      "Twelve labelled molecules in a hundred",
+      "Let f be the fraction of lactate made from the supplied glucose. A measured M+3 fraction of 12% gives 0.40 × f + 0 × (1 − f) = 0.12. Thus f = 0.12 ÷ 0.40 = 0.30. On average, 30 of every 100 lactate molecules come from the supplied glucose. Of these, 12 are labelled and 18 unlabelled. The other 70 come from the second source."
+    ],
+    "check": [
+      "The M+3 fraction stays at 12%. Can total lactate production still rise from 10 to 20 µmol/min if the labelled fraction of glucose stays constant?",
+      "Yes. If both inputs increase proportionally, the share from the supplied glucose stays at 30%. This glucose initially supplies lactate at 0.30 × 10 = 3 µmol/min and later at 0.30 × 20 = 6 µmol/min. The absolute rate requires another measurement."
+    ],
+    "related": [
+      [
+        "Mass spectrometry",
+        "The instrument separates electrically charged particles by their mass-to-charge ratio. For singly charged lactate ions, each extra ¹³C atom shifts the signal by about one mass unit."
+      ]
+    ],
+    "sources": [
+      [
+        "Buescher et al. · Interpreting ¹³C labelling patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4552607/"
+      ],
+      [
+        "Jang et al. · Metabolite amounts, turnover and isotope tracing",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6034115/"
+      ],
+      [
+        "Kim et al. · Tracer models and metabolic flux in the body",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534847/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "From bread to breath",
+    "title": "Does steady blood glucose prove that muscle is using very little glucose?",
+    "lead": "Blood glucose concentration can be the same at rest and during steady exercise. Perhaps little has changed. Or tissues might be removing twice as much glucose while the liver supplies the difference. How could you distinguish these possibilities?",
+    "body": "A tracer supplied at a known rate lets us calculate a flux in µmol per minute. The following numbers describe a small, fictional glucose pool.",
+    "steps": [
+      [
+        "Supply a known amount",
+        "An infusion continuously adds 2 µmol of fully labelled glucose per minute to the pool. Glucose supplied by the body is unlabelled. None enters from the intestine. Assume constant volume, thorough mixing and no recycling of the label. In each phase we wait for both the glucose concentration and the fraction of labelled molecules to stabilise."
+      ],
+      [
+        "Count the labelled molecules",
+        "At rest 10% of all glucose molecules are labelled. If the body processes both forms equally, 10% of the total outflow F is labelled too. Label must leave at the same rate as the infusion supplies it. Therefore 0.10 × F = 2 µmol/min and F = 2 ÷ 0.10 = 20 µmol/min. Total inflow is also 20 µmol/min. Subtract the infusion and the body supplies 20 − 2 = 18 µmol/min."
+      ],
+      [
+        "How much does the leg take up?",
+        "The infusion gives a result for all organs combined. For the leg alone, compare the glucose concentration in incoming arterial blood with that in outgoing venous blood. With equal blood flow in and out, the difference tells us how much glucose the leg removes per litre. Multiply by blood flow in litres per minute to obtain net uptake per minute."
+      ],
+      [
+        "Back to the bread",
+        "In a separate experiment the starch in bread could contain labelled carbon. Extra ¹³CO₂ appearing in exhaled air after the meal shows that carbon from the bread left the body by this route. Some ¹³CO₂ can stay in the body as bicarbonate before being exhaled. A single breath cannot identify the organ involved or the amount of ATP produced."
+      ]
+    ],
+    "example": [
+      "Same blood glucose, greater dilution of the label",
+      "During steady exercise the fraction of labelled molecules settles at 5%. The infusion rate stays the same. Now F = 2 ÷ 0.05 = 40 µmol/min. The body’s own contribution rises to 38 µmol/min. The flux has doubled while the concentration stayed constant."
+    ],
+    "check": [
+      "In a separate example, a leg removes 0.2 mmol of glucose per litre of blood at rest and 0.1 mmol during exercise. Blood flow rises from 2 to 6 L/min. Does the leg take up less glucose?",
+      "Net uptake increases from 0.2 × 2 = 0.4 to 0.1 × 6 = 0.6 mmol/min. The amount contributing to ATP production in muscle is still unknown. Some glucose might enter glycogen, for example."
+    ],
+    "related": [
+      [
+        "Experimental design · Baseline sample",
+        "Measure the natural proportion of ¹³CO₂ before the meal. A comparison meal with unlabelled bread helps distinguish changes in the background signal from the added label."
+      ],
+      [
+        "Exercise physiology",
+        "Moreno-Cabañas and Gonzalez describe how glucose turnover can more than double during moderate exercise with little change in plasma glucose concentration."
+      ]
+    ],
+    "sources": [
+      [
+        "Kim et al. · Tracer models and metabolic flux in the body",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534847/"
+      ],
+      [
+        "Moreno-Cabañas and Gonzalez · Glucose turnover during exercise before and after feeding",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10635662/"
+      ],
+      [
+        "Pallikarakis et al. · Delayed appearance of ¹³CO₂ in exhaled air",
+        "https://pubmed.ncbi.nlm.nih.gov/1761004/"
+      ]
+    ]
+  }
+]

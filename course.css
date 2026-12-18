@@ -37,7 +37,7 @@
 }
 .course .course-length { margin-top:1.55rem; }
 .chapter-menu .menu-group { background:var(--mo-surface-2); padding:.78rem .875rem; }
-:is(.protein-cover,.fat-cover,.carb-cover,.energy-cover), :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate) { border:0; margin:0; max-width:none; width:100%; min-width:0; }
+:is(.protein-cover,.fat-cover,.carb-cover,.energy-cover,.metabolic-cover), :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate) { border:0; margin:0; max-width:none; width:100%; min-width:0; }
 .course svg { display:block; width:100%; height:auto; }
 .course text { font-weight:700; font-family:"Liberation Sans Web", var(--math), var(--mo-font); }
 .course :is(h3,h4) { text-wrap:balance; margin-bottom:.65rem; }
@@ -53,9 +53,9 @@
   --mo-on-accent:var(--mo-bg);
   --mo-on-accent-hover:var(--mo-bg);
 }
-:is(.protein-stage,.fat-stage,.carb-stage,.energy-stage), :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth) { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
-:is(.protein-stage,.fat-stage,.carb-stage,.energy-stage) { border:1px solid var(--mo-border-strong); background:var(--mo-surface); }
-:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate) {
+:is(.protein-stage,.fat-stage,.carb-stage,.energy-stage,.metabolic-stage), :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth) { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+:is(.protein-stage,.fat-stage,.carb-stage,.energy-stage,.metabolic-stage) { border:1px solid var(--mo-border-strong); background:var(--mo-surface); }
+:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate) {
   background-color:#0e2028;
   background-image:linear-gradient(#84bdb911 1px, transparent 1px),linear-gradient(90deg,#84bdb911 1px,transparent 1px);
   background-size:24px 24px;
@@ -68,15 +68,15 @@
   grid-template-columns:minmax(0,1fr);
   gap:1.25rem;
 }
-:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate) > * { width:100%; max-width:30rem; }
-:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate) figcaption { color:#c2d7dd; line-height:1.52; font-size:1rem; text-wrap:pretty; }
-:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading), :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth) { font-size:1.0625rem; line-height:1.62; }
-:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading) { align-self:center; padding:var(--pad); }
-:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading) > div + div, :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth) > div > div + div { margin-top:1.45rem; }
-:is(.protein-depth,.fat-depth,.carb-depth,.energy-depth) { margin-top:2rem; gap:1.5rem clamp(2rem,4vw,4.125rem); }
-:is(.protein-check,.fat-check,.carb-check,.energy-check) h4, :is(.protein-check,.fat-check,.carb-check,.energy-check) summary { color:var(--mo-accent-active); }
-:is(.protein-check,.fat-check,.carb-check,.energy-check) p { margin:0; }
-:is(.protein-check,.fat-check,.carb-check,.energy-check) summary { padding:.65rem 0; font-size:1rem; }
+:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate) > * { width:100%; max-width:30rem; }
+:is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate) figcaption { color:#c2d7dd; line-height:1.52; font-size:1rem; text-wrap:pretty; }
+:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading,.metabolic-reading), :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth) { font-size:1.0625rem; line-height:1.62; }
+:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading,.metabolic-reading) { align-self:center; padding:var(--pad); }
+:is(.protein-reading,.fat-reading,.carb-reading,.energy-reading,.metabolic-reading) > div + div, :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth) > div > div + div { margin-top:1.45rem; }
+:is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth) { margin-top:2rem; gap:1.5rem clamp(2rem,4vw,4.125rem); }
+:is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check) h4, :is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check) summary { color:var(--mo-accent-active); }
+:is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check) p { margin:0; }
+:is(.protein-check,.fat-check,.carb-check,.energy-check,.metabolic-check) summary { padding:.65rem 0; font-size:1rem; }
 .course .notes { margin-bottom:0; }
 .course .notes ul { margin-top:0; padding-inline-start:1.3rem; }
 
@@ -124,14 +124,14 @@
 .exam-data th { background:var(--mo-surface-2); }
 .exam-data :is(th,td) { padding:.55rem; border:1px solid var(--mo-border); }
 @media (max-width:60rem) {
-  :is(.protein-stage,.fat-stage,.carb-stage,.energy-stage),:is(.protein-depth,.fat-depth,.carb-depth,.energy-depth) { grid-template-columns:minmax(0,1fr); }
-  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate) > * { max-width:27rem; }
-  :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth) { gap:1.45rem; }
+  :is(.protein-stage,.fat-stage,.carb-stage,.energy-stage,.metabolic-stage),:is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth) { grid-template-columns:minmax(0,1fr); }
+  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate) > * { max-width:27rem; }
+  :is(.protein-depth,.fat-depth,.carb-depth,.energy-depth,.metabolic-depth) { gap:1.45rem; }
 }
 @media (max-width:38rem) {
-  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate) { padding:.95rem .62rem; gap:.95rem; }
-  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate) > :not(svg) { padding-inline:.35rem; }
-  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate) figcaption { font-size:.94rem; }
+  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate) { padding:.95rem .62rem; gap:.95rem; }
+  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate) > :not(svg) { padding-inline:.35rem; }
+  :is(.protein-plate,.fat-plate,.carb-plate,.energy-plate,.metabolic-plate) figcaption { font-size:.94rem; }
   .exam-level > summary small { display:block; margin:.2rem 0 0 1.45rem; }
   .exam-data { font-size:.88rem; }
   .exam-data :is(th,td) { padding:.35rem; }

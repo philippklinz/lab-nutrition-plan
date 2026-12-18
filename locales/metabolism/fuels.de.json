@@ -1,0 +1,373 @@
+[
+  {
+    "id": "balance",
+    "short": "Brot und Atemluft",
+    "title": "Wie gelangt Kohlenstoff aus dem Brot in deine Atemluft?",
+    "lead": "Ein Kohlenstoffatom aus der Brotstärke hat als Teil einer Glukose den Muskel erreicht. Nach der Glykolyse steckt es in einem der beiden Pyruvatmoleküle. Wie verlässt es die Zelle wieder?",
+    "body": "Wir verfolgen den Fall, dass die Zelle die Glukose vollständig oxidiert. Dann findet sich jedes ihrer sechs C-Atome irgendwann in einem CO₂-Molekül wieder. Die sechs müssen den Muskel nicht gleichzeitig verlassen.",
+    "steps": [
+      [
+        "Wo das CO₂ entsteht",
+        "Bei der Umwandlung der beiden Pyruvatmoleküle in Acetyl-CoA werden zwei C-Atome als CO₂ frei. Die übrigen vier gelangen mit den Acetylgruppen in den Citratzyklus. Pro Runde entstehen dort zwei CO₂. Welche C-Atome gerade frei werden, hängt davon ab, wo sie in den Zwischenprodukten sitzen. Die frisch eingetretenen C-Atome verlassen den Zyklus erst in späteren Runden."
+      ],
+      [
+        "Wie das Blut den Kohlenstoff trägt",
+        "CO₂ gelangt aus dem Muskel ins Blut. In roten Blutkörperchen beschleunigt das Enzym Carboanhydrase die Reaktion von CO₂ mit Wasser. Über Kohlensäure entsteht das geladene Hydrogencarbonat. Zusammengefasst gilt CO₂ + H₂O ⇌ HCO₃⁻ + H⁺. So reist ein großer Teil des Kohlenstoffs durch das Blut. In der Lunge läuft die Reaktion zurück. CO₂ geht in die Lungenbläschen über und wird ausgeatmet."
+      ],
+      [
+        "Warum netto sechs H₂O entstehen",
+        "Die Bilanz lautet C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. Am Ende der Atmungskette nimmt jedes O₂ vier Elektronen und vier H⁺ auf und bildet zwei H₂O. Bei sechs O₂ sind das zwölf H₂O. Die Teilgleichung für die Oxidation der Glukose liefert die nötigen 24 Elektronen und verbraucht sechs H₂O. Kürzt du sie auf beiden Seiten, bleiben sechs übrig."
+      ],
+      [
+        "Was ein Atemtest erfasst",
+        "Das Verhältnis von gebildetem CO₂ zu verbrauchtem O₂ heißt respiratorischer Quotient. Für Glukose ist es 6 / 6 = 1. An der Lunge misst man das Austauschverhältnis von abgegebenem CO₂ zu aufgenommenem O₂. Ändert sich der Hydrogencarbonatvorrat, können die beiden Verhältnisse vorübergehend voneinander abweichen."
+      ]
+    ],
+    "example": [
+      "Ein Teil bleibt zunächst im Blut",
+      "In einem Modell entstehen 6 mmol CO₂ bei 6 mmol O₂-Verbrauch. Davon bleibt 1 mmol als Hydrogencarbonat zurück. Bei unverändertem O₂-Vorrat ergibt die Atemmessung nur (6 − 1) / 6 ≈ 0,83."
+    ],
+    "check": [
+      "Im nächsten Abschnitt setzt der Stoffwechsel dieselben Mengen um. Nun wird auch das zurückgehaltene CO₂ ausgeatmet. Welches Austauschverhältnis misst du in diesem Abschnitt und über beide zusammen?",
+      "Im zweiten Abschnitt sind es (6 + 1) / 6 ≈ 1,17. Über beide zusammen erhältst du (5 + 7) / (6 + 6) = 1. Der Vorrat ist am Ende wieder so groß wie am Anfang."
+    ],
+    "related": [
+      [
+        "Redoxgleichungen",
+        "Für die Oxidation allein gilt C₆H₁₂O₆ + 6 H₂O → 6 CO₂ + 24 H⁺ + 24 e⁻. Prüfe neben den Atomen die Ladungen. Die Elektronen gleichen die positive Ladung der Wasserstoffionen aus."
+      ]
+    ],
+    "sources": [
+      [
+        "UCLA · Teilgleichungen für die Oxidation von Glukose",
+        "https://www.seas.ucla.edu/~stenstro/Redox.pdf#page=1"
+      ],
+      [
+        "NCBI Bookshelf · CO₂-Transport im Blut",
+        "https://www.ncbi.nlm.nih.gov/books/NBK532988/"
+      ],
+      [
+        "Atemgase und Stoffwechsel im Vergleich",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477450/"
+      ]
+    ]
+  },
+  {
+    "id": "reserves",
+    "short": "Glykogen",
+    "title": "Wem nützt die Glukose, die nach dem Essen gespeichert wurde?",
+    "lead": "Eine zweite Glukose aus dem Brot wird zunächst in Glykogen eingebaut. Dieser Vorrat besteht aus verzweigten Ketten von Glukosebausteinen. Sowohl die Leber als auch die Skelettmuskeln legen ihn an.",
+    "body": "Für die spätere Verwendung kommt es auf eine kleine chemische Gruppe an. Die meisten Bausteine tragen beim Verlassen des Speichers bereits ein Phosphat. Was kann die jeweilige Zelle damit tun?",
+    "steps": [
+      [
+        "An den Kettenenden beginnen",
+        "Nach dem Essen können Zellen unter Energieaufwand neue Glukosebausteine an die Kettenenden anfügen. Beim Abbau arbeitet dort ein anderes Enzym, die Glykogenphosphorylase. Die Phosphorylase spaltet mit freiem Phosphat einen Baustein ab. Dieser trägt nun das Phosphat am ersten C-Atom. Ein weiteres Enzym verlagert es an das sechste. So entstehen nacheinander Glukose-1-phosphat und Glukose-6-phosphat."
+      ],
+      [
+        "Was an einer Verzweigung passiert",
+        "Die Phosphorylase hält einige Bausteine vor der Verzweigung an. Ein zweites Enzym verschiebt die äußeren Bausteine auf ein anderes Kettenende und spaltet den letzten Baustein am Astansatz mit Wasser ab. Hier entsteht freie Glukose. Für eine genaue Energiebilanz musst du die beiden Arten der Freisetzung unterscheiden."
+      ],
+      [
+        "Ein Vorrat für andere Gewebe",
+        "In der Leber spaltet die Glukose-6-Phosphatase das Phosphat von Glukose-6-phosphat ab. Erst die freie Glukose kann über einen Glukosetransporter aus der Zelle ins Blut gelangen. So kann die Leber zwischen Mahlzeiten auch Zellen versorgen, die kaum eigene Vorräte haben."
+      ],
+      [
+        "Ein Vorrat für den Muskel",
+        "Dem Skelettmuskel fehlt die Glukose-6-Phosphatase für diesen Weg. Er kann Glukose-6-phosphat direkt in die Glykolyse einschleusen. Der erste ATP-Einsatz entfällt. Bis zum Pyruvat bleiben 4 − 1 = 3 ATP statt 4 − 2 = 2 ATP aus freier Glukose. Die Umwandlung zu Laktat ändert diese Bilanz nicht. Die Kosten des früheren Speicheraufbaus sind hier ausgeklammert."
+      ]
+    ],
+    "example": [
+      "Gleicher Kohlenstoff, anderer ATP-Gewinn",
+      "Für sechs Laktatmoleküle braucht der Muskel drei Glukosebausteine. Kommen alle drei über die Phosphorylase, gewinnt er netto 3 × 3 = 9 ATP. Kommen zwei über die Phosphorylase und einer als freie Glukose, sind es 2 × 3 + 2 = 8 ATP."
+    ],
+    "check": [
+      "Eine Muskelzelle erzeugt im Modell acht Laktatmoleküle und gewinnt dabei elf ATP. Wie viele ihrer vier Bausteine trugen beim Eintritt in die Glykolyse bereits ein Phosphat?",
+      "Vier freie Glukosemoleküle würden acht ATP liefern. Jedes bereits vorhandene Phosphat spart ein ATP. Die Differenz von 11 − 8 = 3 zeigt, dass drei Bausteine schon ein Phosphat trugen."
+    ],
+    "related": [
+      [
+        "Osmose",
+        "Ein großes Glykogenmolekül mit vielen gebundenen Bausteinen trägt weit weniger zur Zahl der gelösten Teilchen bei als ebenso viele freie Glukosemoleküle. Das begrenzt den Wassereinstrom in die Zelle."
+      ]
+    ],
+    "sources": [
+      [
+        "Chandel · Auf- und Abbau von Glykogen in Leber und Muskel",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7778149/"
+      ],
+      [
+        "Enzyme an Kettenenden und Verzweigungen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592240/"
+      ],
+      [
+        "Energie aus Glykogen bei Muskelarbeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6071548/"
+      ]
+    ]
+  },
+  {
+    "id": "gluconeogenesis",
+    "short": "Glukoseneubildung",
+    "title": "Wie kann der Muskel mit seinem Laktat zur Versorgung mit Glukose beitragen?",
+    "lead": "Der Muskel kann einen Teil seines Kohlenstoffs als Laktat ins Blut abgeben. Die Leber kann daraus wieder Glukose herstellen. So kommt Kohlenstoff aus dem Muskelvorrat auf einem Umweg anderen Zellen zugute.",
+    "body": "Die Herstellung von Glukose aus Vorstufen wie Laktat heißt Glukoneogenese. Sie läuft vor allem in der Leber und auch in der Niere. Sie beginnt bereits, während noch Glykogen verfügbar ist.",
+    "steps": [
+      [
+        "Zwei Dreierstücke zurückgewinnen",
+        "Verfolge zwei Laktatmoleküle in eine Leberzelle. Dort läuft die Reaktion der Laktatbildung rückwärts. Jedes Laktat gibt ein Elektronenpaar an NAD⁺ ab. Es entstehen zwei NADH und zwei Pyruvatmoleküle. Damit stehen alle sechs C-Atome für eine Glukose bereit."
+      ],
+      [
+        "Drei Schritte umgehen",
+        "Viele Reaktionen der Glykolyse laufen auch in Gegenrichtung. Bei den Schritten 10, 3 und 1 ist die freie Energieänderung für den Rückweg unter Zellbedingungen so ungünstig, dass andere Enzyme nötig sind. Der erste Umweg führt von Pyruvat über Oxalacetat zu Phosphoenolpyruvat. Ein Kohlenstoffatom kommt vorübergehend hinzu und geht wieder als CO₂ ab. Pro Pyruvat kostet dieser Weg ein ATP und ein GTP."
+      ],
+      [
+        "Die Hälften verbinden",
+        "Die weitere Umwandlung beider Dreierstücke kostet insgesamt zwei ATP und die beiden NADH. Die Stücke verbinden sich zu Fruktose-1,6-bisphosphat. An den beiden übrigen Umwegen spalten Enzyme mit Wasser jeweils ein Phosphat ab. Zuerst entsteht Fruktose-6-phosphat, das sich in Glukose-6-phosphat umlagern lässt. Der letzte Schritt liefert freie Glukose."
+      ],
+      [
+        "Was noch Kohlenstoff liefert",
+        "Die Aminosäure Alanin kann zu Pyruvat werden. Glycerin aus Fett kann auf der Höhe der Dreierstücke einsteigen. Aus Acetyl-CoA allein entsteht über den Citratzyklus beim Menschen keine zusätzliche Glukose. Zwei C-Atome kommen pro Runde hinzu, zwei gehen als CO₂ verloren. Es bleibt kein zusätzliches Oxalacetat für den Rückweg übrig."
+      ]
+    ],
+    "example": [
+      "Der Cori-Zyklus über zwei Organe",
+      "Gelangt eine freie Glukose zum Muskel und ihr Kohlenstoff als zwei Laktatmoleküle zurück zur Leber, kann sich der Kreis schließen. Im Muskel entstehen netto zwei ATP. Die Leber verbraucht 2 × (1 ATP + 1 GTP) + 2 ATP = 4 ATP + 2 GTP. Zählt jedes GTP wie ein ATP, kostet der gesamte Cori-Zyklus netto 6 − 2 = 4 ATP-Äquivalente."
+    ],
+    "check": [
+      "Statt freier Glukose verwendet der Muskel einen von der Phosphorylase gelösten Glykogenbaustein. Die Leber macht aus dem Laktat freie Glukose. Was kostet dieser Weg beide Organe zusammen?",
+      "Der Muskel gewinnt diesmal drei ATP, die Leber verbraucht sechs ATP-Äquivalente. Netto kostet die Übertragung also 6 − 3 = 3 ATP-Äquivalente. Um den ursprünglichen Zustand wiederherzustellen, müsste der Muskel die Glukose noch in Glykogen einbauen."
+    ],
+    "related": [
+      [
+        "Thermodynamik",
+        "Ein Enzym beschleunigt Hin- und Rückreaktion, ohne die Gleichgewichtslage zu verschieben. Durch die Kopplung an den Verbrauch von ATP oder GTP entsteht eine andere Gesamtreaktion mit eigener Energiebilanz."
+      ]
+    ],
+    "sources": [
+      [
+        "Boston University · Vorstufen und Umwege der Glukoneogenese",
+        "https://www.bu.edu/aldolase/biochemistry2/29_Gluconeogensis.pdf#page=2"
+      ],
+      [
+        "Stanford University · Cori-Zyklus und Bilanz aus zwei Pyruvatmolekülen",
+        "https://cmgm-new.stanford.edu/biochem/biochem200/OVERHEADS_GN.html"
+      ],
+      [
+        "Glukosebildung in der Niere",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10387387/"
+      ]
+    ]
+  },
+  {
+    "id": "lipids",
+    "short": "Fettsäureabbau",
+    "title": "Wie gewinnt die Leber aus einer Fettsäure ATP für den Aufbau von Glukose?",
+    "lead": "Eine Fettzelle speichert vor allem Triglyceride. Bei jedem dieser Moleküle sind drei Fettsäuren an ein Glycerin gebunden. Enzyme können die drei Bindungen nacheinander mit Wasser spalten. Dieser Abbau heißt Lipolyse.",
+    "body": "Glycerin kann der Leber Kohlenstoff für Glukose liefern. Eine freigesetzte Fettsäure kann die nötige Energie beisteuern. Verfolge die Palmitinsäure. Ihre unverzweigte Kette hat 16 C-Atome und keine Doppelbindungen zwischen ihnen. Solche Fettsäuren heißen gesättigt.",
+    "steps": [
+      [
+        "Die Fettsäure aktivieren",
+        "Ein Enzym verbindet die Fettsäure mit Coenzym A. Dabei zerfällt ein ATP zu AMP und zwei noch verbundenen Phosphaten. Auch diese werden getrennt. AMP trägt nur noch ein Phosphat. Bis zum ATP müssen zwei Phosphate wieder angefügt werden. Deshalb setzen wir für die Aktivierung zwei ATP-Äquivalente an."
+      ],
+      [
+        "Durch die innere Membran",
+        "Die lange Fettsäurekette kann mit ihrem Coenzym A die innere Mitochondrienmembran nicht direkt passieren. Ein Enzym überträgt den Fettsäurerest auf das kleine Transportmolekül Carnitin. Ein Transportprotein bringt die Verbindung in die Matrix. Dort übernimmt ein anderes Coenzym A die Kette. Das freie Carnitin kann zurückkehren."
+      ],
+      [
+        "Zwei C-Atome abtrennen",
+        "Vom Ende mit Coenzym A aus heißt das zweite C-Atom α und das dritte β. Am dritten wird bei der β-Oxidation die Spaltung vorbereitet. Auf eine Oxidation folgen die Anlagerung von Wasser und eine zweite Oxidation. Dann trennt ein Enzym mithilfe eines weiteren Coenzyms A die ersten beiden C-Atome als Acetyl-CoA ab. Die verkürzte Kette kann die nächste Runde beginnen."
+      ],
+      [
+        "Die Elektronen mitzählen",
+        "Jede Runde liefert ein Elektronenpaar über FAD und eines über NAD⁺. Das erste gelangt über weitere Träger zum Coenzym Q der Atmungskette und umgeht die erste Pumpe. Zusammen mit dem NADH ergibt das 1,5 + 2,5 = 4 ATP pro Runde. Jedes vollständig oxidierte Acetyl-CoA bringt außerdem 3 × 2,5 + 1,5 + 1 = 10 ATP aus Citratzyklus und Atmungskette."
+      ]
+    ],
+    "example": [
+      "Warum sieben Runden für acht Stücke reichen",
+      "Nach sechs Runden bleiben 16 − 6 × 2 = 4 C-Atome. Die siebte Spaltung liefert zwei Acetyl-CoA auf einmal. Insgesamt entstehen acht. Bei vollständiger Oxidation ergibt die Rechnung 7 × 4 + 8 × 10 − 2 = 106 ATP. Dieser Modellwert gilt für eine freie Palmitinsäure bei den angenommenen Ausbeuten."
+    ],
+    "check": [
+      "Die ebenfalls gesättigte, unverzweigte Stearinsäure hat 18 C-Atome. Wie viel ATP kommt unter denselben Annahmen hinzu?",
+      "Neun Zweierstücke erfordern acht Spaltungen. Die Aktivierung kostet weiter zwei ATP-Äquivalente. Netto ergeben sich 8 × 4 + 9 × 10 − 2 = 120 ATP. Die zusätzliche Runde und das zusätzliche Acetyl-CoA liefern zusammen 14 ATP mehr."
+    ],
+    "related": [
+      [
+        "Folgen und Summen",
+        "Bei einer geraden Zahl n von C-Atomen erhältst du n / 2 Zweierstücke nach n / 2 − 1 Spaltungen. Für eine ungerade Kettenlänge bleibt am Ende ein Dreierstück, das einen eigenen Abbauweg benötigt."
+      ]
+    ],
+    "sources": [
+      [
+        "Wie Fettzellen Triglyceride zerlegen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/"
+      ],
+      [
+        "Carnitintransport und vier Reaktionen der β-Oxidation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7521971/"
+      ],
+      [
+        "Louisiana State University · Bilanz der Palmitinsäure",
+        "https://www.medschool.lsuhsc.edu/biochemistry/Courses/Biochemistry201/Santanam/Biochem111_betaOxid.pdf#page=33"
+      ]
+    ]
+  },
+  {
+    "id": "nitrogen",
+    "short": "Harnstoffzyklus",
+    "title": "Was passiert mit dem Stickstoff, wenn die Leber aus Alanin Glukose macht?",
+    "lead": "Alanin ist eine Aminosäure, also ein möglicher Baustein von Proteinen. Seine drei C-Atome passen genau zu einem Pyruvat. Es enthält aber auch ein Stickstoffatom, abgekürzt N. In Pyruvat und Glukose kommt kein N vor.",
+    "body": "Bei Alanin müssen wir deshalb zwei Wege verfolgen. Der eine führt vom Kohlenstoffgerüst zur Glukose. Der andere führt vom Stickstoff zum Harnstoff, den die Nieren über den Urin ausscheiden können.",
+    "steps": [
+      [
+        "Den Stickstoff übertragen",
+        "Am mittleren C-Atom des Alanins sitzt eine stickstoffhaltige Aminogruppe. Ein Enzym überträgt diese Gruppe auf α-Ketoglutarat, ein Zwischenprodukt des Citratzyklus. Das Kohlenstoffgerüst des Alanins wird zu Pyruvat. Aus α-Ketoglutarat entsteht die Aminosäure Glutamat. Eine solche Übertragung heißt Transaminierung."
+      ],
+      [
+        "Zwei Wege zum Harnstoff",
+        "Glutamat kann seinen Stickstoff in der Leber als Ammonium (NH₄⁺) abgeben. Es kann die Aminogruppe auch auf Oxalacetat übertragen. Dabei entsteht die Aminosäure Aspartat. Beide Wege tragen zur Bildung von Harnstoff bei. Seine Formel CO(NH₂)₂ zeigt zwei N-Atome. Eines stammt aus Ammonium und das andere aus Aspartat. Das zentrale C-Atom liefert Hydrogencarbonat."
+      ],
+      [
+        "Warum es ein Zyklus ist",
+        "In der Matrix eines Lebermitochondriums verbinden Enzyme den ersten Stickstoff mit dem Kohlenstoff aus Hydrogencarbonat. Die Gruppe gelangt auf den Träger Ornithin. Es entsteht Citrullin, das ins Zytosol wechselt. Dort liefert Aspartat das zweite N. Sein Kohlenstoffgerüst geht als Fumarat ab. Aus dem entstandenen Arginin spaltet ein Enzym mit Wasser Harnstoff ab. Ornithin bleibt für die nächste Runde übrig."
+      ],
+      [
+        "Drei ATP einsetzen",
+        "Zu Beginn werden zwei ATP zu ADP umgesetzt. Beim Einbau von Aspartat wird ein weiteres ATP zu AMP umgesetzt. Wie bei der Aktivierung einer Fettsäure zählt dieser letzte Einsatz doppelt. Der Harnstoffzyklus benötigt direkt 1 + 1 + 2 = 4 ATP-Äquivalente pro Harnstoffmolekül."
+      ]
+    ],
+    "example": [
+      "Die beiden Bilanzen getrennt prüfen",
+      "Im Modell geben zwei Alaninmoleküle ihren Stickstoff über die beiden verschiedenen Wege ab. Sechs C-Atome stehen über zwei Pyruvatmoleküle für eine Glukose bereit. Beide N-Atome reichen für einen Harnstoff. Zählst du rechts sieben C-Atome, findest du das siebte links im Hydrogencarbonat."
+    ],
+    "check": [
+      "Die Leber bildet 5 mmol Harnstoff. Wie viele mmol N-Atome enthält dieser Harnstoff und wie viele mmol ATP setzt der Zyklus ein?",
+      "5 mmol Harnstoff enthalten 10 mmol N-Atome. Der Zyklus setzt 5 × 3 = 15 mmol ATP ein. Für die Wiederherstellung der ATP-Menge sind 5 × 4 = 20 mmol ATP-Äquivalente anzusetzen."
+    ],
+    "related": [
+      [
+        "Stöchiometrie",
+        "Die tiefgestellte Zwei hinter der Klammer in CO(NH₂)₂ verdoppelt alle Atome in der Klammer. Ein Molekül enthält insgesamt ein C, ein O, zwei N und vier H."
+      ]
+    ],
+    "sources": [
+      [
+        "New York University · Aminogruppen und Harnstoffzyklus",
+        "https://education.med.nyu.edu/mbm/aminoAcids/ureaCycle.shtml"
+      ],
+      [
+        "Louisiana State University · Die beiden Stickstoffquellen und der ATP-Einsatz",
+        "https://www.medschool.lsuhsc.edu/biochemistry/Courses/Biochemistry201/Desai/Desai%20First%20lecture%20Urea%20cycle%202010.pdf#page=19"
+      ],
+      [
+        "Aspartat in Harnstoffzyklus und Glukoneogenese",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536334/"
+      ]
+    ]
+  },
+  {
+    "id": "ketones",
+    "short": "Ketonkörper",
+    "title": "Wie kann Kohlenstoff aus einer Fettsäure das Gehirn mit Energie versorgen?",
+    "lead": "Bei einer längeren Nahrungspause gelangen vermehrt Fettsäuren zur Leber. Durch die β-Oxidation kann dort schneller Acetyl-CoA entstehen, als der Citratzyklus aufnimmt. Zum Beispiel steht weniger Oxalacetat zur Verfügung, wenn die Leber daraus Glukose aufbaut.",
+    "body": "Die Leber kann aus den Acetylgruppen kleine wasserlösliche Moleküle bilden und ins Blut abgeben. Diese Ketonkörper machen den Kohlenstoff aus Fettsäuren für andere Gewebe verfügbar. Das Gehirn kann damit einen Teil seines Energiebedarfs decken.",
+    "steps": [
+      [
+        "Zwei Acetylgruppen für vier C-Atome",
+        "In den Mitochondrien der Leber verbinden sich zwei Acetylgruppen zu einem Viererstück. Eine dritte kommt vorübergehend hinzu. Das Zwischenprodukt mit sechs C-Atomen heißt HMG-CoA. Bei seiner Spaltung geht wieder ein Acetyl-CoA ab. Übrig bleibt der erste Ketonkörper, Acetoacetat mit vier C-Atomen. Der Nettoeinsatz beträgt 3 − 1 = 2 Acetyl-CoA."
+      ],
+      [
+        "Zwei weitere Ketonkörper",
+        "Nimmt Acetoacetat ein Elektronenpaar von NADH auf, entsteht β-Hydroxybutyrat. Dabei bleiben alle vier C-Atome erhalten. Beide Stoffe gelangen über das Blut zu anderen Organen. Ein kleiner Teil des Acetoacetats gibt stattdessen CO₂ ab. Es entsteht Aceton mit drei C-Atomen, das unter anderem über die Atemluft entweichen kann."
+      ],
+      [
+        "Den Kohlenstoff wieder nutzbar machen",
+        "Eine Herzmuskelzelle kann β-Hydroxybutyrat im Mitochondrium zu Acetoacetat oxidieren. Dabei entsteht NADH. Jetzt überträgt ein Enzym mit dem Kürzel SCOT Coenzym A von Succinyl-CoA, einem Zwischenprodukt des Citratzyklus, auf Acetoacetat. Das aktivierte Viererstück lässt sich in zwei Acetyl-CoA spalten, die in den Citratzyklus eintreten."
+      ],
+      [
+        "Wenn ein Bestandteil fehlt",
+        "Den Leberzellen fehlt SCOT. Sie können die von ihnen gebildeten Ketonkörper daher auf diesem Weg selbst nicht zur Energiegewinnung verwenden. Reife rote Blutkörperchen besitzen überhaupt keine Mitochondrien. Sie benötigen weiterhin Glukose für die Glykolyse. Dagegen besitzen viele Nervenzellen die Enzyme und Mitochondrien zur Nutzung von Ketonkörpern."
+      ]
+    ],
+    "example": [
+      "Eine Fettsäure, zwei mögliche Orte der Oxidation",
+      "Eine Palmitinsäure liefert acht Acetyl-CoA. Gehen alle acht netto in die Ketonkörperbildung, können daraus vier Acetoacetatmoleküle hervorgehen. Die 16 C-Atome sind noch vorhanden. Die Leber hat dann die ATP-Ausbeute aus der vollständigen Oxidation dieser Acetylgruppen anderen Geweben überlassen."
+    ],
+    "check": [
+      "Von vier Acetoacetatmolekülen werden zwei zu β-Hydroxybutyrat und eines zu Aceton. Wie viele C-Atome bleiben in den beiden Ketonkörperarten, die über SCOT verwertet werden können?",
+      "Zwei β-Hydroxybutyratmoleküle und ein Acetoacetat enthalten 3 × 4 = 12 C-Atome. Die vier übrigen stecken im Aceton mit drei C und im abgegebenen CO₂ mit einem C."
+    ],
+    "related": [
+      [
+        "Kreislaufphysiologie",
+        "Owen und sein Team verglichen bei drei Menschen nach längerem Fasten das zum Gehirn fließende Blut mit dem abfließenden. Aus der Differenz der Ketonkörperkonzentrationen und dem Blutfluss lässt sich die Nettoaufnahme pro Minute bestimmen."
+      ]
+    ],
+    "sources": [
+      [
+        "Ketonkörperbildung in der Leber und Abbau über SCOT",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8922216/"
+      ],
+      [
+        "University of Utah · Bildung von Acetoacetat und Aceton",
+        "https://library.med.utah.edu/NetBiochem/FattyAcids/10_2.html"
+      ],
+      [
+        "Owen et al. · Aufnahme von Ketonkörpern durch das menschliche Gehirn",
+        "https://www.jci.org/articles/view/105650"
+      ]
+    ]
+  },
+  {
+    "id": "signals",
+    "short": "Hormone und Enzyme",
+    "title": "Wie kann die Leber ihren Glukoseabbau bremsen und zugleich Glukose herstellen?",
+    "lead": "Glykolyse und Glukoneogenese haben viele Zwischenprodukte gemeinsam. Liefe der Abbau an einer Stelle genauso schnell wie der Aufbau, könnte die Leber dort ATP verbrauchen, ohne netto Glukose zu gewinnen.",
+    "body": "Wie stark die einzelnen Wege laufen, lässt sich an wenigen Enzymen verändern. Ein Signal aus der Bauchspeicheldrüse kann dafür sorgen, dass der eine Weg langsamer und der andere schneller wird.",
+    "steps": [
+      [
+        "Ein Signal erreicht die Leber",
+        "Sinkt die Glukosezufuhr aus dem Darm, nimmt der Einfluss von Glukagon gegenüber Insulin häufig zu. Glukagon bindet an ein Empfängerprotein, den Glukagonrezeptor der Leberzelle. Das Signal löst im Inneren die Bildung eines zweiten Botenstoffs aus, des zyklischen AMP, kurz cAMP. Dieses aktiviert die Proteinkinase A."
+      ],
+      [
+        "Ein Phosphat verändert ein Enzym",
+        "Eine Proteinkinase überträgt ein Phosphat von ATP auf ein Protein. Diese Phosphorylierung kann die Aktivität des Proteins je nach Bindungsstelle erhöhen oder senken. Eine Phosphatase kann das Phosphat wieder abspalten. In der Leber verändert die Proteinkinase A so ein Enzym mit zwei Funktionen. Es kann den Regler Fruktose-2,6-bisphosphat herstellen und wieder abbauen. Nach der Phosphorylierung überwiegt der Abbau."
+      ],
+      [
+        "Was die Position des Phosphats bedeutet",
+        "Fruktose-1,6-bisphosphat ist das Zwischenprodukt der Glykolyse. Fruktose-2,6-bisphosphat trägt ein Phosphat an C2 statt an C1. Es aktiviert die Phosphofruktokinase 1 (PFK-1), die in der Glykolyse Fruktose-1,6-bisphosphat bildet. Gleichzeitig hemmt es die Fruktose-1,6-Bisphosphatase, die auf dem Rückweg das Phosphat an C1 abspaltet. Sinkt die Menge des Reglers, verliert der erste Weg an Antrieb und die Hemmung des Rückwegs lässt nach."
+      ],
+      [
+        "Verschiedene Signale für verschiedene Zellen",
+        "Nach einer Mahlzeit mit Brot begünstigt Insulin in der Leber die Gegenrichtung und den Aufbau von Glykogen. Im Skelettmuskel fördert es die Aufnahme von Glukose über GLUT4. Auf Glukagon reagieren Skelettmuskelfasern kaum direkt. Bei Belastung kann dort Adrenalin aus der Nebenniere über eigene Rezeptoren und cAMP den Abbau von Glykogen anregen."
+      ]
+    ],
+    "example": [
+      "Was ein gegenläufiger Umsatz kostet",
+      "Die PFK-1 überträgt pro Minute 10 µmol Phosphat von ATP auf Fruktose-6-phosphat. Das Enzym des Rückwegs spaltet in derselben Zeit 4 µmol mit Wasser wieder ab. Dabei entsteht kein ATP. Netto gelangen 10 − 4 = 6 µmol pro Minute in Richtung Abbau. Für diesen Nettoumsatz wurden 10 µmol ATP pro Minute verbraucht."
+    ],
+    "check": [
+      "Nach einem Signal bildet die PFK-1 noch 3 µmol Fruktose-1,6-bisphosphat pro Minute. Auf dem Rückweg werden 7 µmol pro Minute umgesetzt. In welche Richtung läuft die Nettoreaktion und wie viel ATP kostet allein die PFK-1?",
+      "3 − 7 = −4 µmol/min. Netto entstehen 4 µmol Fruktose-6-phosphat pro Minute in Richtung Glukoseneubildung. Die PFK-1 verbraucht weiterhin 3 µmol ATP pro Minute."
+    ],
+    "related": [
+      [
+        "Allosterie",
+        "Ein Molekül kann abseits der Stelle binden, an der ein Enzym sein Substrat umsetzt. Ändert es dadurch die Aktivität des Enzyms, spricht man von allosterischer Regulation. So wirkt Fruktose-2,6-bisphosphat auf die PFK-1."
+      ]
+    ],
+    "sources": [
+      [
+        "Glukagon, Insulin und Glukoseumsatz der Leber",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5777172/"
+      ],
+      [
+        "Wie das Leberenzym Fruktose-2,6-bisphosphat reguliert",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1133864/"
+      ],
+      [
+        "Unterschiede der Signalwege in Leber und Skelettmuskel",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3331699/"
+      ]
+    ]
+  }
+]

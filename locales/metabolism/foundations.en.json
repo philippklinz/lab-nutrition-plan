@@ -1,0 +1,300 @@
+[
+  {
+    "id": "metabolism",
+    "short": "What is metabolism?",
+    "title": "What does your metabolism do with a bite of bread?",
+    "lead": "Metabolism is the sum of all the chemical reactions in a living organism. These reactions turn substances into other substances. Part of your bread can become a reserve in a muscle and later leave your body in the air you breathe out.",
+    "body": "How can something in solid bread later be part of a gas? Follow a single carbon atom. An atom is a tiny building block of matter. The different kinds of atoms are called chemical elements. Carbon is one of them.",
+    "steps": [
+      [
+        "What survives a reaction",
+        "Atoms held together by chemical bonds can form a molecule. In bread our carbon atom is part of a large molecule called starch. During digestion some bonds break and new ones form. This rearrangement is a chemical reaction. This produces smaller molecules, including a sugar called glucose. The carbon atom is still there. What has changed is which molecule it belongs to."
+      ],
+      [
+        "Digestion, transport and chemical change",
+        "Digestion prepares food for absorption. Teeth physically break a bite into pieces. Chemical digestion breaks down individual starch molecules. When glucose then travels from the intestine to the liver, the molecule simply changes location. This step is transport."
+      ],
+      [
+        "How reactions form a pathway",
+        "A cell is the smallest living unit in the body. In a muscle cell the product of one reaction often serves as the starting material for the next. Such a sequence is called a metabolic pathway. Some pathways break larger molecules down into smaller ones. This breakdown is called catabolism. Breaking down glucose completely with oxygen releases energy, some of which the muscle can use for movement."
+      ],
+      [
+        "How bread becomes a reserve",
+        "The muscle cell can also join many glucose units into a large molecule called glycogen. This stores sugar for later. Building larger molecules from smaller units is called anabolism. The energy it takes can come from breaking down other molecules."
+      ]
+    ],
+    "example": [
+      "The same atom the next morning",
+      "As you climb the stairs, the muscle cell takes a unit from glycogen and breaks it down completely. Our carbon atom combines with two oxygen atoms to form carbon dioxide. Blood carries the carbon to the lungs. When you breathe out, it leaves your body as part of a gas molecule."
+    ],
+    "check": [
+      "You find less glucose in the blood than before. Does this prove that the body has broken it down completely?",
+      "No. Glucose could have moved from the blood into a cell. The cell could also have incorporated the glucose units into glycogen. To tell the pathways apart, you would have to trace which substances the carbon appears in next."
+    ],
+    "related": [
+      [
+        "Chemistry · Conservation of atoms",
+        "In a chemical reaction you can count the atoms of each kind before and after the reaction. Even if a gas escapes, the totals still agree provided you include the gas in your count."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Building up and breaking down molecules in human metabolism",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-1-overview-of-metabolic-reactions"
+      ],
+      [
+        "OpenStax · Atoms, molecules and bonds",
+        "https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks"
+      ],
+      [
+        "OpenStax · Chemical digestion and absorption",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ]
+    ]
+  },
+  {
+    "id": "nutrients",
+    "short": "Nutrients",
+    "title": "Which substances in bread does a cell use, and what for?",
+    "lead": "A nutrient is a component of food that the body can use, for instance, as building material, as a source of energy or to help reactions take place. The flour in bread alone supplies substances for all three tasks.",
+    "body": "Carbohydrates, fats and proteins are the three main nutrients that supply energy. We need relatively large amounts of them, hence the name macronutrients. We also need large amounts of water. It supplies no food energy, but many of the substances that react with each other in a cell dissolve in it.",
+    "steps": [
+      [
+        "What a cell can build with",
+        "Starch is a carbohydrate. Its building blocks are sugars. Proteins consist of chains of a different kind of building block, the amino acids. In a typical fat molecule three long units, the fatty acids, attach to a small framework of glycerol. The cell can use fatty acids to build its thin outer covering. This covering is called the cell membrane."
+      ],
+      [
+        "How the cell speeds up reactions",
+        "The order of the amino acids helps determine the shape a protein chain folds into. This can create a site where certain molecules fit and can react more easily. A substance that speeds up a reaction and is available to do so again afterwards is called a catalyst. Biological catalysts are called enzymes. Most of them are proteins."
+      ],
+      [
+        "Why small quantities matter",
+        "Vitamins and minerals are called micronutrients because the body needs smaller amounts of them. Some enzymes require an additional helper to work. The body uses vitamin B₁, also called thiamin, to make such a helper for several enzymes. One of these enzymes acts on a substance formed during glucose breakdown. A mineral such as calcium can itself become a building material for bones."
+      ]
+    ],
+    "example": [
+      "From cereal protein to digestive enzyme",
+      "The intestine absorbs amino acids and short chains from cereal protein. Individual amino acids travel through the blood to the salivary gland. Cells there can join them in a different order to form a new protein. An amino acid from bread could later be part of an enzyme that breaks down starch in the next bite."
+    ],
+    "check": [
+      "An enzyme splits ten bonds in starch chains one after another. What is the smallest number of enzyme molecules needed?",
+      "One can be enough. After each reaction the enzyme can bind more suitable molecules. Counting the bonds broken therefore cannot tell you how many enzyme molecules were present."
+    ],
+    "related": [
+      [
+        "Molecular biology · Protein synthesis",
+        "Genetic information in the cell specifies the order of amino acids in its own proteins. This explains how the body makes many different enzymes from the same supply of amino acids."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Hawaiʻi · Nutrients and their functions",
+        "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/1-introduction/"
+      ],
+      [
+        "OpenStax · Enzymes as catalysts",
+        "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      ],
+      [
+        "NIH · The role of thiamin in metabolism",
+        "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "glucose",
+    "short": "Starch and glucose",
+    "title": "How does a single glucose molecule emerge from starch in bread?",
+    "lead": "Carbohydrates are a family of substances. They include individual sugars such as glucose and compounds made of sugar units joined together. A single sugar unit on its own is a simple sugar, or monosaccharide. Glucose is also called dextrose.",
+    "body": "A cereal plant stores many glucose units as starch in tiny granules. Some starch chains also have side branches. While a unit is part of the chain, the intestine cannot absorb it as free glucose.",
+    "steps": [
+      [
+        "What you can taste as you chew",
+        "An enzyme in saliva called amylase splits certain bonds inside the chains. Each split uses one water molecule. Its atoms become part of the two new ends. Splitting a bond with water like this is called hydrolysis. Alongside short chains, the reaction also produces maltose, a double sugar or disaccharide made of two glucose units. Maltose tastes sweet. This can change the flavour as you chew."
+      ],
+      [
+        "How to read the formula",
+        "In the small intestine other enzymes break the fragments down to glucose. Its molecular formula C₆H₁₂O₆ counts the atoms in one molecule. C stands for carbon, H for hydrogen and O for oxygen. Each small number below the line belongs to the preceding symbol. You count 6 + 12 + 6 = 24 atoms. In water, glucose usually forms a ring. Five of its six corners represent carbon atoms and one represents oxygen."
+      ],
+      [
+        "Detecting starch breakdown in the mouth",
+        "In one study twelve participants chewed samples of three different wheat breads. The team tested saliva after one third and two thirds of each participant’s chewing time and at the end. The amount of maltose per millilitre of saliva rose during chewing. This showed that a product of starch breakdown was already present in the mouth. The measurement cannot tell us how much free glucose later reaches the blood."
+      ]
+    ],
+    "example": [
+      "What water contributes to maltose hydrolysis",
+      "One molecule of maltose has the formula C₁₂H₂₂O₁₁. Two glucose molecules together require 12 C, 24 H and 12 O. That leaves a shortage of two H and one O. A water molecule H₂O provides precisely those atoms. An element symbol without a number after it means one atom."
+    ],
+    "check": [
+      "A straight chain fragment contains four glucose units. How many water molecules does it take to split the chain completely? How many carbon atoms are in all four sugar molecules afterwards?",
+      "Four units in a row have three links. The three splits use three water molecules. The four glucose molecules contain a total of 4 × 6 = 24 carbon atoms. Water contributes none of them."
+    ],
+    "related": [
+      [
+        "Experimental design · Control sample",
+        "How much maltose is already in the bread before chewing? A sample of the same bread without active amylase helps distinguish the initial amount from newly formed maltose."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Glucose, maltose and starch",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      [
+        "OpenStax · How enzymes break down starch",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "Joubert et al. · Maltose in saliva during bread chewing",
+        "https://pubmed.ncbi.nlm.nih.gov/27966720/"
+      ]
+    ]
+  },
+  {
+    "id": "transport",
+    "short": "Routes in the body",
+    "title": "How does glucose reach a muscle cell from the small intestine?",
+    "lead": "Free glucose is now inside the gut. A layer of tightly packed cells lies between it and the blood. To get through one intestinal cell, glucose has to cross a membrane twice.",
+    "body": "The middle of the membrane is water-repellent. Glucose dissolves easily in water and has trouble crossing this layer on its own. Some proteins embedded in the membrane bind specific substances and release them on the other side. These proteins are called transporters.",
+    "steps": [
+      [
+        "Through the intestinal cell to the liver",
+        "On the gut side a transporter takes up glucose together with electrically charged sodium particles. On the blood side another transporter lets glucose out again. It enters tiny blood vessels called capillaries. The portal vein collects the blood and carries it to the liver, which can take up some of the glucose. The rest travels via the heart and the circulation to capillaries in muscles and other tissues."
+      ],
+      [
+        "The message the blood carries",
+        "A hormone is a messenger that travels through the blood to other cells. A matching protein that receives the message on a target cell is called a receptor. The pancreas releases two hormones important to our route. After a meal insulin promotes glucose uptake by muscle cells and the formation of glycogen. Between meals glucagon acts mainly on the liver, stimulating it to supply glucose to the blood."
+      ],
+      [
+        "Why fat takes a different route",
+        "Intestinal cells use long-chain fatty acids from food to rebuild fat molecules. They package them with proteins into particles called chylomicrons. These are too large to enter the intestinal blood capillaries directly. They enter more permeable vessels that collect fluid from the tissues. The fluid in those vessels is called lymph. This route joins the bloodstream near the neck."
+      ]
+    ],
+    "example": [
+      "Three locations for the same sugar molecule",
+      "Glucose reaches a muscle capillary, crosses its wall and enters the fluid between the cells. It has left the blood but is still outside the muscle cell. Another transport step across the cell membrane brings it inside. Insulin can increase the number of transporters available to do this."
+    ],
+    "check": [
+      "A muscle cell has glucose transporters but no working insulin receptors. What fails? Does this rule out all glucose transport?",
+      "The cell can no longer receive the insulin signal through those receptors. Transporters already present can still carry glucose. A receptor receives the message and a transporter moves the sugar molecule."
+    ],
+    "related": [
+      [
+        "Anatomy · Hepatic portal circulation",
+        "The portal vein connects two networks of tiny blood vessels in series. Blood from the intestine passes through the liver before returning to the heart."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Routes into blood and lymph, Table 23.10",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "OpenStax · Insulin and glucagon from the pancreas",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+      ],
+      [
+        "How glucose moves from blood into muscle fibres",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008632/"
+      ]
+    ]
+  },
+  {
+    "id": "atp",
+    "short": "Energy and ATP",
+    "title": "How can glucose breakdown power a movement?",
+    "lead": "When you raise an arm, your muscles pull it upwards against gravity. In doing so they transfer energy to the arm. Energy transferred by a force acting over a distance is called mechanical work. How does energy from glucose breakdown reach the muscle filaments that do this work?",
+    "body": "The muscle cell uses a molecule called adenosine triphosphate, or ATP. It can make ATP with energy from glucose breakdown. When ATP subsequently reacts with water, the cell can put some of that energy to work.",
+    "steps": [
+      [
+        "What the three phosphates mean",
+        "ATP has three phosphate groups attached to a structure called adenosine. Each group contains a phosphorus atom surrounded by oxygen atoms. When ATP reacts with water, the outermost group can split off. This leaves adenosine diphosphate (ADP) with two groups and free inorganic phosphate (Pᵢ). We write ATP + water → ADP + Pᵢ."
+      ],
+      [
+        "Why the whole reaction matters",
+        "Breaking a chemical bond takes energy. The reaction also forms new bonds. In addition, the products attract water molecules differently from the starting materials. Under conditions in the cell the overall change makes energy available for other processes. In a muscle protein called myosin, the reaction of ATP is linked to changes in the shape of the protein. This allows it to pull on a muscle filament. A direct link between processes like this is called coupling."
+      ],
+      [
+        "How ADP becomes ATP again",
+        "The cell obtains some ATP in the first steps of glucose breakdown without oxygen. It can make much more in small structures inside the cell called mitochondria. There, proteins pass negatively charged particles called electrons along a chain. Oxygen accepts the electrons at the end. This keeps the chain running so it can provide the energy to make ATP from ADP and Pᵢ again."
+      ]
+    ],
+    "example": [
+      "Ten ATP molecules in stock, thirty reactions",
+      "A model starts with ten ATP molecules. Five react with water and the cell then makes five ATP from the products. Six rounds give 6 × 5 = 30 reactions of ATP with water. There are still ten ATP molecules at the end. A small supply can support many reactions if production keeps pace."
+    ],
+    "check": [
+      "Of ten ATP molecules, eight are used and only six are made in a short interval. How many remain? Does the reaction of ATP with water itself consume oxygen from the air?",
+      "There are 10 − 8 + 6 = 8 ATP molecules left. Hydrolysis itself requires just ATP and water. Oxygen plays a role in replenishing ATP in the mitochondria."
+    ],
+    "related": [
+      [
+        "Physics · Work and energy",
+        "When lifting at constant speed, the upward force times the height gained gives the energy transferred. To account for the full energy cost to the muscle, include heat production as well."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · How cells couple chemical reactions",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26838/"
+      ],
+      [
+        "ATP hydrolysis · Which bonds break and which bonds form",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12142379/"
+      ],
+      [
+        "OpenStax · Oxygen and ATP production",
+        "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+      ]
+    ]
+  },
+  {
+    "id": "muscle",
+    "short": "The muscle cell",
+    "title": "How does a muscle fibre use glucose from bread?",
+    "lead": "A muscle fibre is a long muscle cell. It contains many thin strands called myofibrils. In each strand myosin molecules pull on filaments made of a second protein called actin. A myosin head needs one ATP molecule for each new cycle of work.",
+    "body": "A transporter called GLUT4 plays an important part in taking up glucose from the fluid around the muscle fibre. Insulin and muscle contraction trigger different signals inside the cell. Both can move more GLUT4 from small sacs into the cell membrane. This is why movement can promote glucose uptake even with a weak insulin signal.",
+    "steps": [
+      [
+        "Why glucose moves inwards",
+        "The amount of glucose in a given volume of fluid is its concentration. GLUT4 can carry glucose in either direction. If free glucose is more concentrated outside than inside, more molecules enter than leave. In the watery fluid of the cell, the cytosol, an enzyme called hexokinase transfers a phosphate group from ATP to glucose. The phosphate now sits at the sixth carbon atom. The resulting glucose 6-phosphate no longer fits GLUT4. This keeps the concentration of free glucose low inside."
+      ],
+      [
+        "Where the routes diverge",
+        "In several steps the fibre can convert glucose 6-phosphate into units for its branched glycogen store. It can also break the sugar down further. The first stage of glucose breakdown is called glycolysis. One glucose molecule with six carbon atoms yields two molecules of a substance called pyruvate. Each has three carbon atoms. Further breakdown in the mitochondria allows the cell to make much more ATP."
+      ],
+      [
+        "What uptake tells you about use",
+        "After a meal a resting fibre can take up and store plenty of glucose. During vigorous activity it can take up glucose from the blood and release units from its own glycogen at the same time. Fatty acids can also contribute to ATP production. Glucose uptake alone therefore cannot tell you the demand for ATP."
+      ]
+    ],
+    "example": [
+      "Three glucose molecules to pyruvate",
+      "For each free glucose, glycolysis uses two ATP at the start and makes four later. This already includes the hexokinase reaction. Three glucose molecules yield six pyruvate molecules. The cell gains 3 × 4 − 3 × 2 = 6 ATP. No carbon has left the pathway yet. The six pyruvate molecules contain a total of 6 × 3 = 18 carbon atoms."
+    ],
+    "check": [
+      "A muscle fibre has many GLUT4 transporters on its surface. The concentration of free glucose is the same inside and outside. In which direction does GLUT4 now carry more glucose overall?",
+      "Neither. Molecules can move in both directions, but the amounts balance on average. When hexokinase uses free glucose inside again, the resulting concentration difference can drive an inward flow."
+    ],
+    "related": [
+      [
+        "Physics · Diffusion",
+        "Random motion of individual molecules continues even when concentrations on the two sides of a permeable boundary have become equal."
+      ]
+    ],
+    "sources": [
+      [
+        "Muscle glucose uptake · Transport and hexokinase",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977147/"
+      ],
+      [
+        "GLUT4 · How insulin and exercise affect transport",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6663870/"
+      ],
+      [
+        "OpenStax · The first steps of glucose breakdown",
+        "https://openstax.org/books/biology-2e/pages/7-2-glycolysis"
+      ]
+    ]
+  }
+]

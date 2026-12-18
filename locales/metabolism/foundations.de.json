@@ -1,0 +1,300 @@
+[
+  {
+    "id": "metabolism",
+    "short": "Was ist Stoffwechsel?",
+    "title": "Was passiert beim Stoffwechsel mit einem Bissen Brot?",
+    "lead": "Stoffwechsel, auch Metabolismus genannt, ist die Gesamtheit der chemischen Reaktionen in einem Lebewesen. Dabei werden Stoffe in andere Stoffe umgewandelt. So kann ein Teil deines Brotes zum Vorrat in einem Muskel werden und später mit der Atemluft den Körper verlassen.",
+    "body": "Wie kann etwas Festes aus dem Brot später in einem Gas stecken? Verfolge dazu ein einzelnes Kohlenstoffatom. Ein Atom ist ein winziger Baustein der Materie. Es gibt verschiedene Arten von Atomen, die chemischen Elemente. Kohlenstoff ist eines davon.",
+    "steps": [
+      [
+        "Was bei einer Reaktion bleibt",
+        "Wenn Atome durch chemische Bindungen zusammenhalten, können sie ein Molekül bilden. Im Brot steckt unser Kohlenstoffatom in einem großen Molekül namens Stärke. Bei der Verdauung werden Bindungen gelöst und neue geknüpft. Genau das geschieht bei einer chemischen Reaktion. Es entstehen kleinere Moleküle, darunter ein Zucker namens Glukose. Das Kohlenstoffatom ist noch da. Geändert hat sich, zu welchem Molekül es gehört."
+      ],
+      [
+        "Verdauen, transportieren, umwandeln",
+        "Die Verdauung bereitet Nahrung auf die Aufnahme vor. Die Zähne zerkleinern einen Bissen mechanisch. Bei der chemischen Verdauung werden einzelne Stärkemoleküle zerlegt. Gelangt die Glukose anschließend vom Darm zur Leber, wechselt sie nur den Ort. Dieser Schritt ist ein Transport."
+      ],
+      [
+        "Wie aus Reaktionen ein Weg wird",
+        "Eine Zelle ist die kleinste lebende Einheit des Körpers. In einer Muskelzelle dient das Ergebnis einer Reaktion oft als Ausgangsstoff der nächsten. Eine solche Folge heißt Stoffwechselweg. Manche Wege zerlegen größere Moleküle in kleinere. Diesen Abbau nennt man Katabolismus. Beim vollständigen Abbau von Glukose mit Sauerstoff wird Energie frei, die der Muskel zum Teil für Bewegung nutzen kann."
+      ],
+      [
+        "Wie das Brot zum Vorrat wird",
+        "Die Muskelzelle kann auch viele Glukosebausteine zu einem großen Molekül namens Glykogen verbinden. So speichert sie Zucker für später. Der Aufbau größerer Moleküle aus kleineren Bausteinen heißt Anabolismus. Die Energie dafür kann aus dem Abbau anderer Moleküle stammen."
+      ]
+    ],
+    "example": [
+      "Dasselbe Atom am nächsten Morgen",
+      "Die Muskelzelle holt beim Stiegensteigen einen Baustein aus dem Glykogen und baut ihn vollständig ab. Unser Kohlenstoffatom verbindet sich dabei mit zwei Sauerstoffatomen zu Kohlendioxid. Das Blut bringt den Kohlenstoff zur Lunge. Beim Ausatmen verlässt er als Teil eines Gasmoleküls den Körper."
+    ],
+    "check": [
+      "Du findest im Blut weniger Glukose als zuvor. Beweist das, dass der Körper sie vollständig abgebaut hat?",
+      "Nein. Glukose könnte aus dem Blut in eine Zelle gelangt sein. Die Zelle könnte ihre Bausteine auch in Glykogen eingebaut haben. Um die Wege zu unterscheiden, müsstest du verfolgen, in welchen Stoffen der Kohlenstoff wieder auftaucht."
+    ],
+    "related": [
+      [
+        "Chemie · Erhaltung der Atome",
+        "Bei einer chemischen Reaktion kannst du die Atome jeder Sorte vor und nach der Reaktion zählen. Selbst wenn ein Gas entweicht, bleibt die Rechnung vollständig, sofern du das Gas miterfasst."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Aufbau und Abbau im menschlichen Stoffwechsel",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-1-overview-of-metabolic-reactions"
+      ],
+      [
+        "OpenStax · Atome, Moleküle und Bindungen",
+        "https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks"
+      ],
+      [
+        "OpenStax · Chemische Verdauung und Aufnahme",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ]
+    ]
+  },
+  {
+    "id": "nutrients",
+    "short": "Nährstoffe",
+    "title": "Welche Stoffe aus dem Brot braucht eine Zelle wofür?",
+    "lead": "Ein Nährstoff ist ein Bestandteil der Nahrung, den der Körper etwa als Baumaterial, zur Energiegewinnung oder für den Ablauf von Reaktionen nutzen kann. Schon das Mehl im Brot liefert Stoffe für alle drei Aufgaben.",
+    "body": "Kohlenhydrate, Fette und Eiweiße sind die drei energieliefernden Hauptnährstoffe. Wir brauchen sie in vergleichsweise großen Mengen, daher der Name Makronährstoffe. Auch Wasser brauchen wir in großen Mengen. Es liefert keine Nahrungsenergie, aber in ihm lösen sich viele der Stoffe, die in einer Zelle miteinander reagieren.",
+    "steps": [
+      [
+        "Woraus die Zelle etwas bauen kann",
+        "Stärke gehört zu den Kohlenhydraten. Ihre Bausteine sind Zucker. Eiweiße, auch Proteine genannt, bestehen aus Ketten anderer Bausteine, den Aminosäuren. In einem typischen Fettmolekül hängen drei lange Bausteine, die Fettsäuren, an einem kleinen Gerüst aus Glycerin. Die Zelle kann Fettsäuren zum Aufbau ihrer dünnen äußeren Hülle nutzen. Diese Hülle heißt Zellmembran."
+      ],
+      [
+        "Wie die Zelle Reaktionen beschleunigt",
+        "Je nach Reihenfolge der Aminosäuren faltet sich eine Eiweißkette zu einer bestimmten räumlichen Form. So kann eine Stelle entstehen, an die bestimmte Moleküle passen und dort leichter miteinander reagieren. Ein Stoff, der eine Reaktion beschleunigt und danach erneut zur Verfügung steht, heißt Katalysator. Biologische Katalysatoren nennt man Enzyme. Die meisten sind Proteine."
+      ],
+      [
+        "Warum kleine Mengen wichtig sind",
+        "Vitamine und Mineralstoffe heißen Mikronährstoffe, weil der Körper kleinere Mengen davon benötigt. Manche Enzyme funktionieren erst mit einem zusätzlichen Hilfsstoff. Aus Vitamin B₁, auch Thiamin genannt, bildet der Körper einen solchen Helfer für mehrere Enzyme. Eines dieser Enzyme verarbeitet einen Stoff, der beim Glukoseabbau entsteht. Ein Mineralstoff wie Calcium kann dagegen selbst zum Baustoff für Knochen werden."
+      ]
+    ],
+    "example": [
+      "Vom Getreideprotein zum Verdauungsenzym",
+      "Der Darm nimmt Aminosäuren und kurze Ketten aus dem Getreideprotein auf. Über das Blut gelangen einzelne Aminosäuren zur Speicheldrüse. Deren Zellen können sie in anderer Reihenfolge zu einem neuen Protein verbinden. So kann eine Aminosäure aus dem Brot später Teil eines Enzyms sein, das Stärke im nächsten Bissen spaltet."
+    ],
+    "check": [
+      "Ein Enzym spaltet nacheinander zehn Bindungen in Stärkeketten. Wie viele Enzymmoleküle müssen dafür mindestens vorhanden sein?",
+      "Ein einziges kann genügen. Nach jeder Reaktion kann das Enzym weitere passende Moleküle binden. Aus der Zahl der gespaltenen Bindungen allein lässt sich daher die Zahl der Enzymmoleküle nicht ablesen."
+    ],
+    "related": [
+      [
+        "Molekularbiologie · Proteinsynthese",
+        "Die Erbinformation einer Zelle legt die Reihenfolge der Aminosäuren in ihren eigenen Proteinen fest. So lässt sich erklären, warum der Körper aus demselben Vorrat ganz verschiedene Enzyme herstellen kann."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Hawaiʻi · Nährstoffe und ihre Funktionen",
+        "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/1-introduction/"
+      ],
+      [
+        "OpenStax · Enzyme als Katalysatoren",
+        "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      ],
+      [
+        "NIH · Thiamin als Helfer im Stoffwechsel",
+        "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "glucose",
+    "short": "Stärke und Glukose",
+    "title": "Wie entsteht aus Stärke im Brot ein einzelnes Glukosemolekül?",
+    "lead": "Kohlenhydrate sind eine Stofffamilie. Dazu gehören einzelne Zucker wie Glukose und Stoffe, in denen solche Zucker als Bausteine miteinander verknüpft sind. Ein einzelner Zuckerbaustein für sich ist ein Einfachzucker. Glukose heißt auch Traubenzucker.",
+    "body": "Die Getreidepflanze speichert viele Glukosebausteine als Stärke in kleinen Körnern. Manche Stärkeketten tragen zusätzlich Seitenäste. Solange ein Baustein zur Kette gehört, kann der Darm ihn nicht als freie Glukose aufnehmen.",
+    "steps": [
+      [
+        "Was beim Kauen zu schmecken ist",
+        "Ein Enzym im Speichel, die Amylase, spaltet bestimmte Bindungen im Inneren der Ketten. Bei jeder Spaltung reagiert ein Wassermolekül mit. Seine Atome verteilen sich auf die neuen Enden. Eine solche Spaltung mit Wasser heißt Hydrolyse. Neben kurzen Ketten entsteht auch Maltose, ein Zweifachzucker aus zwei Glukosebausteinen. Maltose schmeckt süß. So kann sich der Geschmack beim Kauen verändern."
+      ],
+      [
+        "Wie du die Formel liest",
+        "Im Dünndarm spalten weitere Enzyme die Stücke bis zur Glukose. Ihre Summenformel C₆H₁₂O₆ zählt die Atome in einem Molekül. C steht für Kohlenstoff, H für Wasserstoff und O für Sauerstoff. Die kleine Zahl rechts unten gehört zum Zeichen davor. Du zählst also 6 + 12 + 6 = 24 Atome. In Wasser bildet Glukose meist einen Ring. Fünf der sechs Ecken stehen für Kohlenstoffatome, eine für ein Sauerstoffatom."
+      ],
+      [
+        "Wie sich der Abbau im Mund nachweisen lässt",
+        "In einer Studie kauten zwölf Personen Proben von drei verschiedenen Weizenbroten. Das Team untersuchte den Speichel dreimal während des Kauens, nach etwa einem Drittel der jeweiligen Kauzeit, nach zwei Dritteln und am Ende. Die Menge an Maltose pro Milliliter Speichel stieg beim Kauen an. Damit ließ sich schon im Mund ein Produkt der Stärkespaltung nachweisen. Wie viel freie Glukose später im Blut ankommt, sagt diese Messung nicht."
+      ]
+    ],
+    "example": [
+      "Was beim Spalten der Maltose dazukommt",
+      "Ein Molekül Maltose hat die Formel C₁₂H₂₂O₁₁. Für zwei Glukosemoleküle brauchst du insgesamt 12 C, 24 H und 12 O. Es fehlen zwei H und ein O. Genau diese Atome bringt ein Wassermolekül H₂O mit. Fehlt hinter einem Elementsymbol die Zahl, ist ein Atom gemeint."
+    ],
+    "check": [
+      "Ein gerades Kettenstück besteht aus vier Glukosebausteinen. Wie viele Wassermoleküle werden zur vollständigen Spaltung gebraucht? Wie viele Kohlenstoffatome stecken danach in allen vier Zuckermolekülen zusammen?",
+      "Vier Bausteine in einer Reihe haben drei Verbindungen. Für die drei Spaltungen brauchst du drei Wassermoleküle. Die vier Glukosemoleküle enthalten zusammen 4 × 6 = 24 Kohlenstoffatome. Wasser trägt keines davon bei."
+    ],
+    "related": [
+      [
+        "Versuchsplanung · Vergleichsprobe",
+        "Wie viel Maltose ist schon vor dem Kauen im Brot? Eine Probe desselben Brotes ohne aktive Amylase hilft, den anfänglichen Gehalt von neu gebildeter Maltose zu unterscheiden."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Glukose, Maltose und Stärke",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      [
+        "OpenStax · Wie Enzyme die Stärke zerlegen",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "Joubert et al. · Maltose im Speichel beim Kauen von Brot",
+        "https://pubmed.ncbi.nlm.nih.gov/27966720/"
+      ]
+    ]
+  },
+  {
+    "id": "transport",
+    "short": "Wege durch den Körper",
+    "title": "Wie kommt Glukose aus dem Dünndarm bis an eine Muskelzelle?",
+    "lead": "Die Glukose liegt jetzt frei im Inneren des Dünndarms. Zwischen ihr und dem Blut liegt eine Schicht dicht aneinanderliegender Zellen. Für den Weg durch eine Darmzelle muss Glukose zweimal eine Membran passieren.",
+    "body": "Im Inneren der Membran liegt eine wasserabweisende Schicht. Die gut wasserlösliche Glukose kommt allein kaum hindurch. In die Membran sind Proteine eingebaut, die bestimmte Stoffe binden und auf der anderen Seite wieder freigeben. Solche Proteine heißen Transporter.",
+    "steps": [
+      [
+        "Durch die Darmzelle zur Leber",
+        "Auf der Darmseite nimmt ein Transporter Glukose zusammen mit elektrisch geladenen Natriumteilchen auf. Auf der Blutseite lässt ein anderer Transporter die Glukose wieder hinaus. Sie gelangt in winzige Blutgefäße, die Kapillaren. Die Pfortader sammelt das Blut und führt es zur Leber, die einen Teil der Glukose aufnehmen kann. Der Rest gelangt über Herz und Kreislauf unter anderem zu den Kapillaren im Muskel."
+      ],
+      [
+        "Welche Nachricht das Blut mitbringt",
+        "Ein Hormon ist ein Botenstoff, der über das Blut andere Zellen erreicht. Ein passendes Empfängerprotein an der Zielzelle heißt Rezeptor. Die Bauchspeicheldrüse gibt zwei Hormone ab, die für unseren Weg wichtig sind. Insulin begünstigt nach dem Essen die Aufnahme von Glukose in Muskelzellen und den Aufbau von Glykogen. Glukagon regt zwischen den Mahlzeiten vor allem die Leber an, Glukose für das Blut bereitzustellen."
+      ],
+      [
+        "Warum Fett einen anderen Weg nimmt",
+        "Aus den langen Fettsäuren der Nahrung bauen Darmzellen wieder Fettmoleküle auf. Sie verpacken diese zusammen mit Proteinen in Teilchen, die Chylomikronen heißen. Diese sind zu groß für den direkten Weg in die Blutkapillaren des Darms. Sie gelangen in durchlässigere Gefäße, die Gewebsflüssigkeit sammeln. Die Flüssigkeit darin heißt Lymphe. Erst nahe dem Hals mündet dieser Weg in den Blutkreislauf."
+      ]
+    ],
+    "example": [
+      "Drei Orte für dasselbe Zuckermolekül",
+      "Die Glukose erreicht eine Muskelkapillare, durchquert deren Wand und liegt nun in der Flüssigkeit zwischen den Zellen. Sie hat das Blut verlassen, befindet sich aber noch außerhalb der Muskelzelle. Ein weiterer Transport durch die Zellmembran bringt sie hinein. Insulin kann die Zahl der dafür verfügbaren Transporter erhöhen."
+    ],
+    "check": [
+      "Eine Muskelzelle hat Glukosetransporter, aber keine funktionsfähigen Insulinrezeptoren. Was fällt aus? Ist damit jeder Glukosetransport ausgeschlossen?",
+      "Das Insulinsignal kann die Zelle über diese Rezeptoren nicht mehr erreichen. Bereits vorhandene Transporter können weiterhin Glukose befördern. Ein Rezeptor empfängt das Signal, ein Transporter bewegt das Zuckermolekül."
+    ],
+    "related": [
+      [
+        "Anatomie · Pfortaderkreislauf",
+        "Die Pfortader verbindet zwei Netze feiner Blutgefäße hintereinander. Blut aus dem Darm durchströmt die Leber, bevor es zum Herzen zurückkehrt."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Wege ins Blut und in die Lymphe, Tabelle 23.10",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "OpenStax · Insulin und Glukagon aus der Bauchspeicheldrüse",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+      ],
+      [
+        "Glukose auf dem Weg vom Blut in die Muskelfaser",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008632/"
+      ]
+    ]
+  },
+  {
+    "id": "atp",
+    "short": "Energie und ATP",
+    "title": "Wie treibt der Abbau von Glukose eine Bewegung an?",
+    "lead": "Hebst du einen Arm, ziehen die Muskeln ihn gegen die Schwerkraft nach oben. Dabei übertragen sie Energie auf den Arm. Diese Übertragung durch eine Kraft entlang eines Weges heißt mechanische Arbeit. Wie gelangt die Energie aus dem Abbau der Glukose zu den Muskelfäden, die diese Arbeit leisten?",
+    "body": "Die Muskelzelle nutzt ein Molekül namens Adenosintriphosphat, kurz ATP. Mit Energie aus dem Abbau von Glukose kann sie ATP herstellen. Wenn ATP anschließend mit Wasser reagiert, kann die Zelle einen Teil dieser Energie für Arbeit nutzen.",
+    "steps": [
+      [
+        "Was die drei Phosphate bedeuten",
+        "An einem Grundgerüst namens Adenosin hängen bei ATP drei Phosphatgruppen. Jede enthält ein Phosphoratom, umgeben von Sauerstoffatomen. Reagiert ATP mit Wasser, kann die äußerste Gruppe abgespalten werden. Übrig bleiben Adenosindiphosphat (ADP) mit zwei Gruppen und freies anorganisches Phosphat (Pᵢ). Kurz schreiben wir ATP + Wasser → ADP + Pᵢ."
+      ],
+      [
+        "Warum die ganze Reaktion zählt",
+        "Eine chemische Bindung zu lösen kostet Energie. Bei der Reaktion entstehen auch neue Bindungen. Außerdem ziehen die Produkte Wassermoleküle anders an als die Ausgangsstoffe. Unter den Bedingungen in der Zelle steht nach der gesamten Umwandlung Energie für andere Vorgänge zur Verfügung. Beim Muskelprotein Myosin ist die Umsetzung von ATP mit Änderungen der Form verbunden. So kann das Protein an einem Muskelfaden ziehen. Eine solche direkte Verknüpfung zweier Vorgänge heißt Kopplung."
+      ],
+      [
+        "Wie aus ADP wieder ATP wird",
+        "Die Zelle gewinnt schon bei den ersten Schritten des Glukoseabbaus etwas ATP ohne Sauerstoff. Viel mehr kann sie in kleinen Zellbestandteilen bilden, den Mitochondrien. Dort reichen Proteine negativ geladene Teilchen, die Elektronen, aneinander weiter. Am Ende nimmt Sauerstoff die Elektronen auf. So kann die Kette weiterlaufen und Energie liefern, um aus ADP und Pᵢ wieder ATP zu bilden."
+      ]
+    ],
+    "example": [
+      "Zehn ATP im Vorrat, dreißig Umsetzungen",
+      "Im Modell stehen zehn ATP-Moleküle bereit. Fünf reagieren mit Wasser, dann bildet die Zelle aus den Produkten wieder fünf ATP. Sechs solche Runden ergeben 6 × 5 = 30 Umsetzungen. Am Ende sind immer noch zehn ATP vorhanden. Ein kleiner Bestand reicht für viele Vorgänge, wenn die Neubildung Schritt hält."
+    ],
+    "check": [
+      "Von zehn ATP werden in einem kurzen Zeitraum acht umgesetzt und nur sechs neu gebildet. Wie viele bleiben? Verbraucht schon die Reaktion von ATP mit Wasser Sauerstoff aus der Atemluft?",
+      "Es bleiben 10 − 8 + 6 = 8 ATP. Für die Hydrolyse selbst genügen ATP und Wasser. Der Sauerstoff spielt beim Nachschub aus den Mitochondrien eine Rolle."
+    ],
+    "related": [
+      [
+        "Physik · Arbeit und Energie",
+        "Beim gleichmäßigen Heben ergibt die aufwärts gerichtete Kraft mal Hubhöhe die übertragene Energie. Um den gesamten Energieaufwand des Muskels zu verstehen, musst du auch die Wärmebildung berücksichtigen."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · Wie Zellen chemische Reaktionen koppeln",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26838/"
+      ],
+      [
+        "ATP-Hydrolyse · Welche Bindungen gelöst und gebildet werden",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12142379/"
+      ],
+      [
+        "OpenStax · Sauerstoff und die Bildung von ATP",
+        "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+      ]
+    ]
+  },
+  {
+    "id": "muscle",
+    "short": "Die Muskelzelle",
+    "title": "Was macht eine Muskelfaser mit der Glukose aus dem Brot?",
+    "lead": "Eine Muskelfaser ist eine lange Muskelzelle. In ihr liegen viele dünne Stränge, die Muskelfibrillen. In jedem Strang ziehen Myosinmoleküle an Fäden aus einem zweiten Protein, dem Aktin. Bei jedem neuen Arbeitszyklus braucht ein Myosinkopf ein ATP-Molekül.",
+    "body": "Für die Aufnahme der Glukose aus der Flüssigkeit um die Muskelfaser ist ein Transporter namens GLUT4 wichtig. Insulin und die Anspannung des Muskels lösen in der Zelle unterschiedliche Signale aus. Beide können mehr GLUT4 aus kleinen Bläschen in die Zellmembran bringen. Deshalb kann Bewegung die Glukoseaufnahme auch bei schwachem Insulinsignal fördern.",
+    "steps": [
+      [
+        "Warum Glukose nach innen strömt",
+        "Die Menge an Glukose in einem bestimmten Flüssigkeitsvolumen heißt Glukosekonzentration. GLUT4 kann Glukose in beide Richtungen befördern. Ist die Konzentration freier Glukose außen höher als innen, gelangen insgesamt mehr Moleküle hinein als hinaus. In der wässrigen Flüssigkeit der Zelle, dem Zytosol, überträgt das Enzym Hexokinase eine Phosphatgruppe von ATP auf Glukose. Die Gruppe sitzt nun am sechsten Kohlenstoffatom. Das entstandene Glukose-6-phosphat passt nicht mehr in GLUT4. So bleibt die Konzentration freier Glukose innen niedrig."
+      ],
+      [
+        "Wo sich die Wege trennen",
+        "Aus Glukose-6-phosphat kann die Muskelfaser über mehrere Schritte Bausteine für ihren verzweigten Glykogenvorrat bilden. Sie kann den Zucker auch weiter abbauen. Die erste Etappe des Glukoseabbaus heißt Glykolyse. Aus einem Glukosemolekül mit sechs Kohlenstoffatomen entstehen zwei Moleküle Pyruvat mit jeweils drei Kohlenstoffatomen. Beim weiteren Abbau in den Mitochondrien kann die Zelle viel zusätzliches ATP bilden."
+      ],
+      [
+        "Was die Aufnahme über den Verbrauch verrät",
+        "Eine ruhende Muskelfaser kann nach dem Essen viel Glukose aufnehmen und speichern. Bei kräftiger Arbeit kann sie gleichzeitig Glukose aus dem Blut aufnehmen und Bausteine aus dem eigenen Glykogen lösen. Auch Fettsäuren können zur ATP-Bildung beitragen. Aus der Glukoseaufnahme allein lässt sich der ATP-Bedarf deshalb nicht ablesen."
+      ]
+    ],
+    "example": [
+      "Drei Glukosemoleküle bis zum Pyruvat",
+      "Für jede freie Glukose setzt die Glykolyse anfangs zwei ATP ein und bildet später vier. Die Reaktion der Hexokinase ist schon mitgezählt. Bei drei Glukosemolekülen entstehen sechs Pyruvatmoleküle. Die Zelle gewinnt 3 × 4 − 3 × 2 = 6 ATP. Noch kein Kohlenstoffatom hat den Weg verlassen. Die sechs Pyruvatmoleküle enthalten zusammen 6 × 3 = 18 Kohlenstoffatome."
+    ],
+    "check": [
+      "Eine Muskelfaser hat viele GLUT4 an der Oberfläche. Innen und außen ist die Konzentration freier Glukose gleich. In welche Richtung transportiert GLUT4 jetzt insgesamt mehr Glukose?",
+      "In keine. Moleküle können in beide Richtungen wechseln, aber im Mittel gleichen sich die Mengen aus. Verbraucht die Hexokinase innen wieder freie Glukose, kann der Unterschied erneut einen Einstrom bewirken."
+    ],
+    "related": [
+      [
+        "Physik · Diffusion",
+        "Die ungeordnete Bewegung einzelner Moleküle geht auch dann weiter, wenn sich die Konzentrationen auf beiden Seiten einer durchlässigen Grenze bereits angeglichen haben."
+      ]
+    ],
+    "sources": [
+      [
+        "Glukoseaufnahme im Muskel · Transport und Hexokinase",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977147/"
+      ],
+      [
+        "GLUT4 · Wie Insulin und Muskelarbeit den Transport beeinflussen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6663870/"
+      ],
+      [
+        "OpenStax · Die ersten Schritte des Glukoseabbaus",
+        "https://openstax.org/books/biology-2e/pages/7-2-glycolysis"
+      ]
+    ]
+  }
+]

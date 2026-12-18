@@ -1,0 +1,308 @@
+[
+  {
+    "id": "network",
+    "short": "Stoffwechselnetz",
+    "title": "Wo treffen sich die Wege von Brot und Butter?",
+    "lead": "Deine Muskelzelle kann Glukose aus dem Brot und Fettsäuren aus der Butter abbauen. Die ersten Schritte unterscheiden sich. Beide Wege können aber dieselbe Gruppe aus zwei Kohlenstoffatomen liefern. Danach können dieselben Enzyme weiterarbeiten.",
+    "body": "Verfolge zunächst nur den Kohlenstoff. Die Abkürzung C₆ steht hier für sechs Kohlenstoffatome im betrachteten Molekülteil. Alle anderen Atome lassen wir beim Zählen vorübergehend weg.",
+    "steps": [
+      [
+        "Von sechs auf zweimal zwei",
+        "Beim ersten Abschnitt des Glukoseabbaus, der Glykolyse, entstehen im Zytosol aus einer Glukose (C₆) zwei Moleküle Pyruvat (je C₃). Im Mitochondrium kann jedes Pyruvat ein C als Kohlendioxid (CO₂) abgeben. Der verbleibende Teil mit zwei C heißt Acetylgruppe. Er bindet an ein Hilfsmolekül, das Coenzym A (CoA). Zusammen heißen sie Acetyl-CoA. Die Angabe C₂ zählt hier nur die Acetylgruppe."
+      ],
+      [
+        "Ein gemeinsamer Weg mit mehreren Zugängen",
+        "Auch aus Fettsäuren kann die Zelle Acetylgruppen abspalten und an CoA binden. Im Citratzyklus verbindet sich die Acetylgruppe mit einem C₄-Molekül zu Citrat (C₆). Im Verlauf einer Runde werden zwei C als CO₂ abgegeben. Am Ende steht wieder ein C₄-Molekül bereit. Daher heißt die Folge Zyklus. Unterwegs nehmen Träger Elektronen auf und reichen sie an die Atmungskette weiter, eine Reihe von Proteinen in der inneren Mitochondrienmembran."
+      ],
+      [
+        "Warum der Ort dazugehört",
+        "Die Muskelzelle kann Glukose auch in Glykogen einbauen. Solche Verzweigungen und gemeinsame Zwischenprodukte verbinden einzelne Wege zu einem Stoffwechselnetz. Für einen Anschluss müssen die Stoffe am richtigen Ort vorliegen. Einen durch Membranen abgegrenzten Reaktionsraum nennt man Kompartiment. Acetyl-CoA kann die innere Mitochondrienmembran nicht frei passieren. Für die Weitergabe seiner Acetylgruppe nach außen kann die Zelle beispielsweise Citrat transportieren."
+      ]
+    ],
+    "example": [
+      "Zwölf C aus zwei Glukosemolekülen",
+      "Aus zwei Glukosemolekülen entstehen vier Pyruvatmoleküle. Werden alle vier zu Acetyl-CoA umgesetzt, verteilen sich die ursprünglichen zwölf C auf vier CO₂ und vier Acetylgruppen. Zur Kontrolle zählst du 4 × 1 + 4 × 2 = 12."
+    ],
+    "check": [
+      "Du findest in einem Mitochondrium vier Moleküle Acetyl-CoA. Beweist das, dass die Acetylgruppen von zwei Glukosemolekülen stammen?",
+      "Nein. Die Rechnung zeigt, dass diese Herkunft möglich ist. Auch der Abbau einer Fettsäure kann dieselben Gruppen liefern. Am gemeinsamen Produkt allein erkennst du den zurückgelegten Weg nicht."
+    ],
+    "related": [
+      [
+        "Graphentheorie",
+        "Zeichne Stoffe als Punkte und Umwandlungen als Pfeile. Für denselben Stoff in zwei getrennten Räumen brauchst du zwei Punkte. Ein Transport zwischen den Räumen erhält einen eigenen Pfeil."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Gemeinsame Abschnitte im Nährstoffabbau",
+        "https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways"
+      ],
+      [
+        "Alberts et al. · Wo Zucker und Fettsäuren zu Acetyl-CoA werden",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26882/"
+      ],
+      [
+        "Acetyl-CoA in verschiedenen Zellräumen · Transport von Acetylgruppen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7689297/"
+      ]
+    ]
+  },
+  {
+    "id": "reactions",
+    "short": "Reaktionsgleichungen",
+    "title": "Wie kann bei der Verdauung die Zahl der Zuckermoleküle steigen?",
+    "lead": "Aus der Stärke im Brot ist beim Kauen unter anderem Maltose entstanden. Ein Molekül dieses Zuckers besteht aus zwei verbundenen Glukosebausteinen. Im Dünndarm werden daraus zwei einzelne Glukosemoleküle. Woher kommen die Atome, die den beiden Bausteinen noch fehlen?",
+    "body": "Die Bilanz lautet C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆. Links stehen Maltose und Wasser als Ausgangsstoffe, rechts steht Glukose als Produkt. Der Pfeil gibt an, in welcher Richtung wir die Reaktion betrachten.",
+    "steps": [
+      [
+        "Eine große Zwei vor der Formel",
+        "Die 2 vor der Glukose heißt Koeffizient. Sie verdoppelt jede Atomzahl der gesamten Formel. Rechts zählst du 12 C, 24 H und 12 O. Links liefert Maltose 12 C, 22 H und 11 O. Ein Wassermolekül ergänzt genau die fehlenden 2 H und das eine O. Jede Atomsorte und damit die Masse bleiben erhalten. Die Zahlenverhältnisse in der Reaktion nennt man Stöchiometrie."
+      ],
+      [
+        "Wasser als Reaktionspartner",
+        "Bei der Spaltung erhält ein Baustein eine OH-Gruppe aus dem Wasser, der andere ein H. Eine solche Spaltung mit Wasser heißt Hydrolyse. Liest du die Bilanz rückwärts, verbinden sich zwei Moleküle unter Abgabe von Wasser. Das ist eine Kondensation. Die umgekehrte Bilanz sagt noch nichts darüber aus, auf welchem Weg eine Zelle den Zucker tatsächlich aufbaut."
+      ],
+      [
+        "Vom einzelnen Molekül zur Probe",
+        "Die Stoffmenge n gibt an, wie viele Teilchen einer bestimmten Art vorliegen. Ein Mol (mol) entspricht rund 6,022 × 10²³ Teilchen. Ein Millimol (mmol) ist ein Tausendstel Mol. Die Koeffizienten gelten auch für diese Mengen. Aus 1 mmol Maltose entstehen bei vollständiger Hydrolyse 2 mmol Glukose."
+      ],
+      [
+        "Wie dicht die Moleküle verteilt sind",
+        "Teilst du die Stoffmenge n durch das Volumen V der Lösung, erhältst du die Stoffmengenkonzentration c = n/V. Bei gleichem Volumen verdoppelt die doppelte Stoffmenge die Konzentration. Verteilst du dieselbe Menge auf das doppelte Volumen, halbiert sie sich."
+      ]
+    ],
+    "example": [
+      "Maltose in einem halben Liter",
+      "In 0,5 L liegen anfangs 2 mmol Maltose vor. Ihre Konzentration ist 2 mmol / 0,5 L = 4 mmol/L. Bei vollständiger Spaltung entstehen 4 mmol Glukose. Bleibt das Volumen gleich, beträgt deren Konzentration 4 mmol / 0,5 L = 8 mmol/L."
+    ],
+    "check": [
+      "Du füllst die vollständig gespaltene Probe mit Wasser auf 2 L auf. Wie viel Glukose ist jetzt darin und wie hoch ist ihre Konzentration?",
+      "Die Stoffmenge bleibt 4 mmol. Die Glukose verteilt sich auf 2 L, also ergeben sich 4 mmol / 2 L = 2 mmol/L."
+    ],
+    "related": [
+      [
+        "Dimensionsanalyse",
+        "Stelle die Gleichung nach der gesuchten Größe um. Bei n = c × V kürzt sich der Liter aus mmol/L × L heraus. Bleibt eine Volumeneinheit stehen, prüfe die Rechnung."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Hydrolyse und Kondensation",
+        "https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules"
+      ],
+      [
+        "OpenStax · Stoffmenge und Mol",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ],
+      [
+        "OpenStax · Konzentration und Verdünnung",
+        "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+      ]
+    ]
+  },
+  {
+    "id": "enzymes",
+    "short": "Enzyme",
+    "title": "Wie beschleunigt ein Enzym die Spaltung von Maltose?",
+    "lead": "Löse Maltose in reinem Wasser. Bei Raumtemperatur bleibt nach einer Stunde fast die gesamte Maltose erhalten. An der Oberfläche der Dünndarmzellen läuft dieselbe Reaktion mit Wasser viel schneller ab.",
+    "body": "Ein Stoff, der eine Reaktion beschleunigt und am Ende wieder zur Verfügung steht, heißt Katalysator. Enzyme sind biologische Katalysatoren. Am Beispiel der Maltose kannst du verfolgen, wie sie den Weg zwischen Ausgangsstoff und Produkt verändern.",
+    "steps": [
+      [
+        "Was im aktiven Zentrum geschieht",
+        "Das Molekül, das ein Enzym umsetzt, heißt Substrat. Hier ist es Maltose. Sie bindet an einer bestimmten Stelle des Enzyms, dem aktiven Zentrum. Dort halten mehrere Kontakte die beiden Zuckerringe in einer günstigen Lage. Gruppen des Enzyms helfen, Bindungen zu lösen und neue zu bilden. Wenn beide Glukosemoleküle die Stelle verlassen haben, kann die nächste Maltose binden."
+      ],
+      [
+        "Warum die Anordnung der Atome zählt",
+        "Beim Umbau durchlaufen die Atome kurz eine besonders ungünstige Anordnung, den Übergangszustand. Um ihn zu erreichen, muss das reagierende System eine Energiebarriere überwinden. Das Enzym ermöglicht einen anderen Reaktionsweg und stabilisiert die Anordnung im Übergangszustand. Die Barriere sinkt. Bei gleicher Temperatur können sich so pro Sekunde mehr Substratmoleküle in Produkte verwandeln."
+      ],
+      [
+        "Was sich im Gleichgewicht abspielt",
+        "In einer geschlossenen Probe können Hin- und Rückreaktion gleichzeitig ablaufen. Sind beide gleich schnell, bleiben die Konzentrationen konstant. Das ist ein dynamisches Gleichgewicht. Ein Katalysator erleichtert beide Richtungen. Die Probe erreicht dieselbe Gleichgewichtslage schneller. Gleiche Geschwindigkeiten erfordern keine gleichen Konzentrationen."
+      ]
+    ],
+    "example": [
+      "Dieselbe Barriere von zwei Seiten",
+      "Wir geben die Energie in Kilojoule je Mol (kJ/mol) an und setzen den Ausgangswert im Modell auf null. Das Produkt liegt bei −15 kJ/mol. Ohne Enzym liegt der höchste Punkt bei +80 kJ/mol, mit Enzym bei +45 kJ/mol. Die Hürde sinkt vorwärts von 80 auf 45 kJ/mol. Rückwärts startest du bei −15. Die Hürde sinkt von 80 − (−15) = 95 auf 45 − (−15) = 60 kJ/mol."
+    ],
+    "check": [
+      "Zwei gleiche Proben enthalten nach einer Minute verschieden viel Produkt. Nur einer wurde ein Enzym zugesetzt. Beweist der Unterschied, dass dieses Enzym das Gleichgewicht verschoben hat?",
+      "Nein. Nach einer Minute kann eine Probe dem Gleichgewicht näher sein. Vergleiche die Zusammensetzung erst, wenn beide Proben bei gleichen Bedingungen ihr Gleichgewicht erreicht haben."
+    ],
+    "related": [
+      [
+        "Messmethoden · Zeitauflösung",
+        "Eine schnelle Reaktion kann schon vor dem ersten Messpunkt fast abgeschlossen sein. Um ihre Anfangsgeschwindigkeit zu bestimmen, müssen Mischen und erste Messung deutlich schneller erfolgen als die beobachtete Änderung."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Aktives Zentrum und Übergangszustand",
+        "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      ],
+      [
+        "OpenStax · Wie Katalysatoren das Erreichen des Gleichgewichts beschleunigen",
+        "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle"
+      ],
+      [
+        "OpenStax · Maltose und ihre beiden Glukosebausteine",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ]
+    ]
+  },
+  {
+    "id": "kinetics",
+    "short": "Enzymkinetik",
+    "title": "Warum verdoppelt doppelt so viel Substrat die Geschwindigkeit nur selten?",
+    "lead": "Mehrere Proben enthalten gleich viel Enzym im gleichen Volumen. Nur die Substratkonzentration variiert. Wir messen, wie viel Produkt anfangs pro Minute entsteht. Diese Anfangsgeschwindigkeit heißt v. Ein Mikromol (µmol) ist ein Millionstel Mol.",
+    "body": "Das Modell beschreibt einen einfachen Umsatz mit einem Substrat und einem Produkt. Wir messen so früh, dass kaum Produkt für die Rückreaktion vorliegt. Das Substrat ist im Überschuss gegenüber dem Enzym vorhanden. Seine freie Konzentration S ändert sich während der kurzen Messung kaum.",
+    "steps": [
+      [
+        "Die Grenze bei hoher Konzentration",
+        "Ein freies aktives Zentrum wartet auf ein Substratmolekül. Bei höherem S verkürzt sich die Wartezeit. Für die Umwandlung und die Freigabe des Produkts braucht das Enzym weiterhin Zeit. Sind fast alle Zentren besetzt, spricht man von Sättigung. Die Geschwindigkeit nähert sich ihrem Grenzwert Vmax."
+      ],
+      [
+        "Wie viele Zentren besetzt bleiben",
+        "Nenne den besetzten Anteil f. Der freie Anteil ist 1 − f. Nach einer kurzen Anfangsphase werden pro Sekunde etwa so viele Zentren besetzt wie frei. Dabei bleiben einzelne Moleküle in Bewegung. Die Rate der Bindung ist a × S × (1 − f). Die Konstante a beschreibt, wie leicht das Substrat bindet. Die Rate der Freigabe ist b × f. Dabei umfasst b sowohl das Ablösen unveränderten Substrats als auch die Produktbildung."
+      ],
+      [
+        "Den Anteil ausrechnen",
+        "Setze die Raten gleich und teile durch a. Dann gilt S × (1 − f) = (b/a) × f. Das Verhältnis b/a hat die Einheit einer Konzentration und heißt hier Michaelis-Konstante Km. Ausmultiplizieren ergibt S − S × f = Km × f. Bringe beide Terme mit f auf dieselbe Seite. Aus S = (Km + S) × f folgt f = S/(Km + S)."
+      ],
+      [
+        "Vom Anteil zur Geschwindigkeit",
+        "Alle besetzten Zentren bilden im Mittel gleich häufig Produkt. Daher gilt v = Vmax × f = Vmax × S/(Km + S). Das ist die Michaelis-Menten-Gleichung. Bei S = Km ist die Hälfte der Zentren besetzt und v = Vmax/2. Km hängt hier auch vom Umsatz ab. Es misst also mehr als die Bindung allein."
+      ]
+    ],
+    "example": [
+      "Von 2 auf 4 mmol/L",
+      "Mit Vmax = 12 µmol/min und Km = 2 mmol/L liefert S = 2 mmol/L zunächst 12 × 2/(2 + 2) = 6 µmol/min. Bei S = 4 mmol/L erhältst du 12 × 4/(2 + 4) = 8 µmol/min. Der besetzte Anteil wächst von der Hälfte auf zwei Drittel."
+    ],
+    "check": [
+      "Bei welcher Konzentration erreicht das Modell 9 µmol/min?",
+      "Der gesuchte Anteil beträgt 9/12 = 3/4. Setze S/(Km + S) = 3/4 und multipliziere mit 4(Km + S). Dann ist 4S = 3(Km + S). Ziehe 3S ab. Es bleibt S = 3Km = 6 mmol/L. Die Probe ergibt 12 × 6/8 = 9 µmol/min."
+    ],
+    "related": [
+      [
+        "Mathematik · Grenzwert",
+        "Teile in S/(Km + S) Zähler und Nenner durch S. In 1/(1 + Km/S) wird Km/S bei immer größerem S beliebig klein. Der Anteil nähert sich dadurch 1."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Washington · Enzymkinetik im stationären Zustand",
+        "https://faculty.washington.edu/jcv2/CHEM452_WI2023/html/enzyme_kinetics.html"
+      ],
+      [
+        "Portland State University · Herleitung der Michaelis-Menten-Gleichung",
+        "https://web.pdx.edu/~rueterj/algae/notes/mm_derivation.html"
+      ]
+    ]
+  },
+  {
+    "id": "driving",
+    "short": "Reaktionsrichtung",
+    "title": "Wann läuft dieselbe Reaktion in die andere Richtung?",
+    "lead": "Ein Enzym kann die Umwandlung von A in B und von B in A beschleunigen. Die Schreibweise A ⇌ B lässt beide Richtungen zu. Verbraucht ein nachfolgendes Enzym ständig B, kann das die Nettorichtung des ersten Schritts verändern.",
+    "body": "Bei fester Temperatur und festem Druck ist die Richtung begünstigt, in der die Gibbs-Energie G des Systems abnimmt. Diese Größe beschreibt unter anderem, wie viel Energie höchstens für Arbeit wie das Pumpen geladener Teilchen verfügbar ist.",
+    "steps": [
+      [
+        "Welches Vorzeichen zu welcher Richtung gehört",
+        "ΔG bezeichnet hier die Änderung der Gibbs-Energie pro Mol Umsatz in der geschriebenen Richtung. Ist ΔG negativ, entsteht mehr B, als zu A zurückreagiert. Bei positivem ΔG ist die Rückrichtung begünstigt. Bei ΔG = 0 liegt Gleichgewicht vor. Wie schnell sich das Gemisch verändert, hängt außerdem von den Energiebarrieren ab."
+      ],
+      [
+        "Das aktuelle Gemisch mit einem Bezug vergleichen",
+        "Eckige Klammern stehen für Konzentrationen. Im Modell einer verdünnten Lösung ist der Reaktionsquotient Q = [B]/[A]. Die Einheiten kürzen sich. Für Q = 1 gilt hier der biochemische Standardwert ΔG°′. Das kleine ° bezeichnet den Standardzustand, der Strich verweist auf festgelegte Bedingungen wie den pH-Wert 7. Der pH-Wert beschreibt, wie sauer eine Lösung ist."
+      ],
+      [
+        "Den Einfluss der Konzentrationen berechnen",
+        "Es gilt ΔG = ΔG°′ + RT ln Q. Die Gaskonstante R beträgt rund 0,00831446 kJ/(mol·K). T ist die absolute Temperatur in Kelvin. Bei 310 K ergibt RT rund 2,57748 kJ/mol. Der natürliche Logarithmus ln Q ist bei Q = 1 null, darunter negativ und darüber positiv. Entzieht ein Folgeschritt der Lösung B, sinken Q und damit ΔG."
+      ],
+      [
+        "Eine zweite Reaktion einbeziehen",
+        "Denk an die Hexokinase aus der Muskelzelle. Sie überträgt eine Phosphatgruppe von ATP direkt auf Glukose. Rechnerisch kannst du das in zwei Reaktionen zerlegen, die Spaltung von ATP mit Wasser und die Bindung von freiem Phosphat an Glukose unter Abgabe von Wasser. Phosphat und Wasser kürzen sich heraus. Die aktuellen ΔG-Werte addieren sich. Mit angenommenen −50 und +5 kJ/mol ergibt sich −45 kJ/mol. Zwei unabhängig ablaufende Reaktionen hätten diese Kopplung nicht."
+      ]
+    ],
+    "example": [
+      "Wenig B kehrt die Richtung um",
+      "Kehren wir zur einfachen Reaktion A ⇌ B zurück. Hier gilt ΔG°′ = +5 kJ/mol bei 310 K. Bei gleich viel A und B ist die Rückrichtung begünstigt. Bei [A] = 10 mmol/L und [B] = 1 mmol/L gilt Q = 0,1. Mit ln(0,1) ≈ −2,30259 ergibt sich ΔG ≈ 5 + 2,57748 × (−2,30259) ≈ −0,93 kJ/mol. Nun entsteht netto B."
+    ],
+    "check": [
+      "Du halbierst beide Konzentrationen aus dem Beispiel. Ändert sich die bevorzugte Richtung?",
+      "Nein. 0,5/5 ergibt wieder 0,1. Damit bleibt ΔG gleich. Die Geschwindigkeit kann sich dennoch ändern, weil bei geringerer Konzentration seltener Moleküle an die aktiven Zentren binden."
+    ],
+    "related": [
+      [
+        "Mathematik · Umkehrfunktion",
+        "Die Exponentialfunktion hebt den natürlichen Logarithmus auf. Setze ΔG = 0 und löse nach Q auf. Das Gleichgewichtsverhältnis beträgt hier exp(−5/2,58) ≈ 0,144."
+      ]
+    ],
+    "sources": [
+      [
+        "Cooper · Freie Energie und Kopplung in der Zelle",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK9903/"
+      ],
+      [
+        "OpenStax · Freie Energie und Reaktionsquotient",
+        "https://openstax.org/books/chemistry-2e/pages/16-4-free-energy"
+      ],
+      [
+        "OpenStax · Hexokinase im ersten Schritt des Glukoseabbaus",
+        "https://openstax.org/books/biology-2e/pages/7-2-glycolysis"
+      ]
+    ]
+  },
+  {
+    "id": "redox",
+    "short": "Elektronenträger",
+    "title": "Warum braucht der Glukoseabbau immer wieder NAD⁺?",
+    "lead": "Beim Abbau der Glukose wechseln neben den Kohlenstoffatomen auch Elektronen den Partner. Ein Elektron (e⁻) trägt eine negative Ladung. Ein Teilchen, das Elektronen abgibt, wird oxidiert. Ein anderes nimmt diese Elektronen auf und wird reduziert.",
+    "body": "Beide Vorgänge gehören zu einer Redoxreaktion. In der Muskelzelle übernehmen kleine Hilfsmoleküle häufig die Rolle des Empfängers. Später geben sie die Elektronen wieder ab. Eines dieser Trägermoleküle heißt Nicotinamidadenindinukleotid, kurz NAD⁺.",
+    "steps": [
+      [
+        "Zwei Elektronen und ein Proton",
+        "Entfernst du das Elektron eines gewöhnlichen Wasserstoffatoms, bleibt der positiv geladene Kern, ein Proton (H⁺). NAD⁺ nimmt zwei Elektronen zusammen mit einem Proton auf. Die Bilanz seiner Reduktion lautet NAD⁺ + 2 e⁻ + H⁺ → NADH. Das ist eine Teilgleichung. Im Enzym gehen die Elektronen direkt vom Reaktionspartner auf den Träger über."
+      ],
+      [
+        "Wo das zweite Proton bleibt",
+        "Schreibe vereinfacht XH₂ für einen Stoff, dem das Enzym zwei Wasserstoffatome entzieht. Seine Oxidation lautet XH₂ → X + 2 H⁺ + 2 e⁻. Addiere die Reduktion von NAD⁺. Die Elektronen und eines der Protonen kürzen sich heraus. Übrig bleibt XH₂ + NAD⁺ → X + NADH + H⁺."
+      ],
+      [
+        "Ein zweiter Träger",
+        "Flavinadenindinukleotid (FAD) kann insgesamt zwei Elektronen und zwei Protonen aufnehmen. Die Bilanz lautet FAD + 2 e⁻ + 2 H⁺ → FADH₂. Bei einem Schritt im Citratzyklus bleibt FAD fest an sein Enzym gebunden und reicht die Elektronen von dort aus weiter. Ein gezähltes FADH₂ steht hier für ein übertragenes Elektronenpaar."
+      ],
+      [
+        "Warum ATP die Lücke nicht füllt",
+        "Beim Abbau einer Glukose zu zwei Pyruvat nimmt zweimal NAD⁺ ein Elektronenpaar auf. Für die nächste Glukose müssen wieder zwei NAD⁺ bereitstehen. Dafür kann NADH seine Elektronen an einen anderen Empfänger abgeben. Die Spaltung von ATP liefert dem betroffenen Enzym keinen Ersatz für den fehlenden Elektronenempfänger."
+      ]
+    ],
+    "example": [
+      "Vier Glukosemoleküle bis zum Pyruvat",
+      "Für vier Glukosemoleküle brauchst du 4 × 2 = 8 Übertragungen auf NAD⁺. Insgesamt wechseln 8 × 2 = 16 Elektronen den Partner. Dieselben Trägermoleküle können mehrfach mitwirken, wenn sie zwischendurch wieder oxidiert werden."
+    ],
+    "check": [
+      "In einer Modellprobe stehen 6 µmol NAD⁺ bereit. Kein NADH wird zurückverwandelt. Wie viel Glukose kann die Glykolyse höchstens bis zum Pyruvat umsetzen?",
+      "Pro µmol Glukose werden 2 µmol NAD⁺ benötigt. Der Vorrat reicht damit für höchstens 6/2 = 3 µmol Glukose. Mehr ATP allein hebt diese Grenze nicht auf."
+    ],
+    "related": [
+      [
+        "Elektrochemie",
+        "Eine Teilgleichung muss neben den Atomen auch die Ladung erhalten. Bei der Reduktion von NAD⁺ stehen zwei negative Elektronenladungen einer positiven Protonenladung gegenüber. Die Ladung des Trägers sinkt um eine Einheit."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Elektronenübertragung durch NAD⁺ und FAD",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK526105/"
+      ],
+      [
+        "RCSB PDB-101 · FAD in der Succinatdehydrogenase",
+        "https://pdb101.rcsb.org/motm/154/"
+      ],
+      [
+        "OpenStax · Rückgewinnung von NAD⁺ für die Glykolyse",
+        "https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen"
+      ]
+    ]
+  }
+]

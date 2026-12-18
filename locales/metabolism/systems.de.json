@@ -1,0 +1,312 @@
+[
+  {
+    "id": "day",
+    "short": "Ein Tag im Körper",
+    "title": "Woher kommt morgens vor dem Frühstück noch Glukose ins Blut?",
+    "lead": "Aus dem Darm kommt nach der Nacht kaum noch Glukose von der letzten Mahlzeit. Die Leber gibt jetzt Glukose ins Blut ab. Einen Teil gewinnt sie aus Glykogen, einen Teil bildet sie neu. Auch die Nieren können Glukose beisteuern.",
+    "body": "Im Beispiel gibt es um 8, 13 und 19 Uhr eine Mahlzeit. Um die Zusammenarbeit der Organe zu verstehen, betrachten wir zwei Einflüsse getrennt. Wie viel Glukose erreicht das Blut aus dem Darm? Wie viel ATP brauchen die Muskeln gerade?",
+    "steps": [
+      [
+        "Wenn Glukose aus dem Brot eintrifft",
+        "Nach dem Frühstück steigt die Glukosezufuhr über die Pfortader zur Leber. Unter dem Einfluss von Insulin verringert die Leber ihre eigene Glukoseabgabe. Sie kann nun mehr Glukose aufnehmen als abgeben. Auch Muskelzellen nehmen über GLUT4 Glukose auf. Wie viel davon als Glykogen gespeichert wird, hängt unter anderem von der Muskelarbeit und den vorhandenen Vorräten ab."
+      ],
+      [
+        "Wenn die Aufnahme im Darm abklingt",
+        "Die Zeit nach der Aufnahme der Nährstoffe aus dem Darm heißt postabsorptive Phase. Mit nachlassendem Insulinsignal kann das Fettgewebe vermehrt Fettsäuren freisetzen. Ruhende Muskeln können damit ATP bilden. Die Leber gewinnt aus der Oxidation von Fettsäuren unter anderem ATP für die Glukoneogenese. So kann der Fettabbau die Neubildung von Glukose aus Laktat unterstützen. Der Kohlenstoff der Glukose stammt dabei aus dem Laktat."
+      ],
+      [
+        "Was ein Spaziergang verändert",
+        "Um 9 Uhr liegt das Frühstück eine Stunde zurück. Geht die Person jetzt spazieren, fördert auch die Kontraktion den Einbau von GLUT4 in die Muskelzellmembran. Dieser Weg wirkt ebenfalls vor dem Frühstück, wenn das Insulinsignal schwächer ist. In Kapitel 06 lassen sich deshalb Insulinsignal und Muskelaktivität getrennt betrachten."
+      ]
+    ],
+    "example": [
+      "Drei Stunden nach dem Mittagessen",
+      "Um 16 Uhr liegt die letzte Mahlzeit im Beispiel drei Stunden zurück. Eine Muskelzelle kann jetzt eigene Glykogenvorräte verwenden. Ein rotes Blutkörperchen erhält weiterhin Glukose aus dem Blut und gibt Laktat ab. Die Leber kann dessen drei Kohlenstoffatome zusammen mit denen eines zweiten Laktatmoleküls für ein Glukosemolekül nutzen. Die Uhrzeit allein verrät nicht, wie schnell das tatsächlich geschieht."
+    ],
+    "check": [
+      "Eine Muskelzelle und eine Leberzelle bauen vor dem Frühstück beide Glykogen ab. Welche kann damit unmittelbar andere Organe mit freier Glukose versorgen?",
+      "Die Leberzelle kann die Phosphatgruppe von Glukose-6-phosphat entfernen und freie Glukose abgeben. Dem Skelettmuskel fehlt dafür die Glukose-6-Phosphatase. Er kann Kohlenstoff etwa als Laktat an die Leber weitergeben."
+    ],
+    "related": [
+      [
+        "Versuchsplanung · Zwei Einflussgrößen",
+        "Untersuche Ruhe und Gehen jeweils vor und nach derselben Mahlzeit. Die vier Kombinationen erlauben dir zu prüfen, ob der Unterschied zwischen Ruhe und Gehen vom Zeitpunkt der Mahlzeit abhängt."
+      ]
+    ],
+    "sources": [
+      [
+        "Sharabi et al. · Wie die Leber Glukose bereitstellt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/"
+      ],
+      [
+        "Klip et al. · GLUT4 und die Aufnahme von Glukose in Zellen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6663870/"
+      ],
+      [
+        "Moreno-Cabañas und Gonzalez · Glukoseumsatz bei Bewegung vor und nach einer Mahlzeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10635662/"
+      ]
+    ]
+  },
+  {
+    "id": "workload",
+    "short": "Beginn der Belastung",
+    "title": "Wie kommt der Muskel schon beim ersten Schritt an genug ATP?",
+    "lead": "Beim Losgehen spalten die Muskelfasern plötzlich mehr ATP. Der Sauerstoffverbrauch steigt erst nach und nach auf den Wert für gleichmäßiges Gehen. Die Muskeln können vorhandenes ATP nutzen und verbrauchtes ATP sehr rasch wiederherstellen.",
+    "body": "Dazu enthält der Muskel Phosphokreatin, kurz PCr. Das ist Kreatin mit einer übertragbaren Phosphatgruppe. Diese Gruppe kann aus ADP wieder ATP machen.",
+    "steps": [
+      [
+        "Ein ATP pro Phosphokreatin",
+        "Das Enzym Kreatinkinase beschleunigt die Übertragung in beide Richtungen. In vereinfachter Schreibweise gilt PCr + ADP ⇌ Kreatin + ATP. Wenn bei Muskelarbeit mehr ADP entsteht, kann die Reaktion nach rechts den ATP-Vorrat stabilisieren. Für jedes so gebildete ATP sinkt der PCr-Vorrat um ein Molekül. Damit ist die Dauer dieses Beitrags begrenzt."
+      ],
+      [
+        "Mehrere Wege laufen gleichzeitig",
+        "Schon zu Beginn der Arbeit nehmen auch die ATP-Bildung in der Glykolyse und die oxidative Phosphorylierung zu. Wie viel PCr der Muskel netto verbraucht, hängt von der Lücke zwischen Bedarf und gleichzeitiger ATP-Bildung auf anderen Wegen ab. Ein langsamer Anstieg der Sauerstoffaufnahme bedeutet daher keineswegs, dass die Mitochondrien in den ersten Sekunden stillstehen."
+      ],
+      [
+        "Was sich in der Pause umkehrt",
+        "Endet die Belastung, fällt der ATP-Bedarf für die Kontraktion rasch. Mithilfe von ATP aus den Mitochondrien überträgt die Kreatinkinase wieder Phosphat auf Kreatin. In einem Versuch mit sechs Personen erfassten Yoshida und Watari Phosphorverbindungen im Muskel während einer vierminütigen Belastung und in der Pause danach. Der PCr-Gehalt sank bei Beginn der Arbeit und stieg in der Erholung wieder an."
+      ]
+    ],
+    "example": [
+      "Sechs Sekunden Muskelarbeit",
+      "Ein Muskelstück braucht im Rechenbeispiel 12 mmol ATP pro Minute. Die oxidative Phosphorylierung liefert 8 und die Glykolyse netto 3 mmol ATP pro Minute. Weitere Beiträge vernachlässigen wir. Bei konstantem ATP-Vorrat muss die Kreatinkinase 12 − 8 − 3 = 1 mmol ATP pro Minute liefern. Sechs Sekunden sind 6 ÷ 60 = 0,1 Minuten. Bleiben die Raten so lange gleich, sinkt der PCr-Vorrat um 0,1 mmol."
+    ],
+    "check": [
+      "Wie viel PCr wäre bei denselben Raten nach 15 Sekunden verbraucht? Was ändert sich, wenn danach die oxidative ATP-Bildung auf 9 mmol pro Minute steigt?",
+      "15 Sekunden sind eine Viertelminute. Der Verbrauch beträgt 1 × 0,25 = 0,25 mmol PCr. Danach decken 9 + 3 = 12 mmol ATP pro Minute genau den Bedarf. Der PCr-Vorrat sinkt nicht weiter. Um ihn aufzufüllen, müsste zusätzlich ATP verfügbar sein."
+    ],
+    "related": [
+      [
+        "Magnetresonanzspektroskopie mit ³¹P",
+        "Der Atomkern von Phosphor-31 liefert je nach chemischer Umgebung ein anderes Signal im Magnetfeld. Damit lassen sich die Signale von Phosphokreatin und ATP im arbeitenden Muskel unterscheiden."
+      ]
+    ],
+    "sources": [
+      [
+        "Haseler et al. · Phosphokreatin bei Beginn der Muskelarbeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1665010/"
+      ],
+      [
+        "ATP-Bereitstellung durch verschiedene Stoffwechselwege unter Belastung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6071548/"
+      ],
+      [
+        "Yoshida und Watari · Phosphatverbindungen im Muskel bei Arbeit und Erholung",
+        "https://pubmed.ncbi.nlm.nih.gov/8354247/"
+      ]
+    ]
+  },
+  {
+    "id": "pool",
+    "short": "Bestand und Stofffluss",
+    "title": "Wie kann der ATP-Vorrat gleich bleiben, obwohl der Muskel ständig ATP spaltet?",
+    "lead": "Wenn in jeder Sekunde genauso viel ATP entsteht, wie verbraucht wird, bleibt der Bestand gleich. Aus der Menge allein kannst du deshalb nicht ablesen, wie schnell die Reaktionen ablaufen.",
+    "body": "Alle Moleküle eines Stoffs in einem festgelegten Raum bilden zusammen einen Pool. Seine Größe M ist eine Stoffmenge. Ein Stofffluss gibt an, welche Menge pro Zeit hinzukommt oder verschwindet.",
+    "steps": [
+      [
+        "Was eine Konzentration verrät",
+        "Betrachte einen gut durchmischten Raum mit 2 mL Flüssigkeit. Bei einer Konzentration von 10 µmol pro mL enthält er M = 10 µmol/mL × 2 mL = 20 µmol des untersuchten Stoffs. Die Konzentration ist Menge geteilt durch Volumen. Nur wenn das Volumen gleich bleibt, folgt aus einer konstanten Konzentration auch eine konstante Menge."
+      ],
+      [
+        "Die Bilanz für einen Augenblick",
+        "Pro Minute entstehen 4 µmol und 4 µmol werden umgesetzt. Die Menge ändert sich mit der Rate 4 − 4 = 0 µmol/min. Für die momentane Änderungsrate schreibt man dM/dt. Das bedeutet, dass man die Mengenänderung durch die verstrichene Zeit teilt und dabei immer kürzere Zeitabschnitte betrachtet. Allgemein gilt dM/dt = Zufluss − Abfluss. Beide Begriffe schließen hier chemische Reaktionen ein."
+      ],
+      [
+        "Stationärer Zustand und Gleichgewicht",
+        "Bleibt die Menge über die Zeit konstant, ist der Pool stationär. Dabei können 4 µmol pro Minute von einem Ausgangsstoff über diesen Pool bis zum Produkt fließen. Im chemischen Gleichgewicht laufen dagegen bei jeder umkehrbaren Reaktion Hin- und Rückreaktion gleich schnell. Dann gibt es entlang dieser Reaktion keinen Nettofluss."
+      ],
+      [
+        "Wie lange ein Molekül im Pool bleibt",
+        "Im stationären Modell beträgt die mittlere Verweilzeit Bestand geteilt durch Durchfluss. Pro Minute verlassen 4 von 20 µmol den Pool, also im Mittel ein Fünftel des Bestands. Die Rechnung 20 µmol ÷ (4 µmol/min) ergibt 5 Minuten. Die Verweilzeit eines einzelnen Moleküls kann kürzer oder länger sein."
+      ]
+    ],
+    "example": [
+      "Nach fünf Minuten",
+      "In fünf Minuten sind 5 × 4 = 20 µmol aus dem Pool verschwunden. Sind damit alle Moleküle vom Anfang weg? Bei guter Durchmischung können auch gerade erst hinzugekommene Moleküle den Pool verlassen. Ein Teil der ursprünglichen Moleküle bleibt deshalb länger als fünf Minuten."
+    ],
+    "check": [
+      "Zufluss und Abfluss steigen gleichzeitig auf je 8 µmol/min. Was ändert sich bei unverändertem Volumen an Konzentration und mittlerer Verweilzeit?",
+      "Die Bilanz bleibt 8 − 8 = 0 µmol/min. Der Bestand bleibt bei 20 µmol und die Konzentration bei 10 µmol/mL. Der Durchfluss hat sich verdoppelt, die mittlere Verweilzeit sinkt auf 20 ÷ 8 = 2,5 Minuten."
+    ],
+    "related": [
+      [
+        "Exponentialfunktion",
+        "Im kontinuierlich und gleichmäßig durchmischten Modell hat jedes Molekül dieselbe Chance, als Nächstes auszuscheiden. Nach einer mittleren Verweilzeit ist vom Anfangsbestand noch der Anteil e⁻¹ ≈ 37 % da. Die Zahl e ist die Basis der natürlichen Exponentialfunktion."
+      ]
+    ],
+    "sources": [
+      [
+        "Kim et al. · Tracermodelle und Stoffflüsse im Körper",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534847/"
+      ],
+      [
+        "Jang et al. · Stoffmengen, Umsatz und Isotopenmarkierung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6034115/"
+      ],
+      [
+        "Thermodynamische Grenzen für Stoffflüsse in Reaktionsnetzen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6314121/"
+      ]
+    ]
+  },
+  {
+    "id": "branches",
+    "short": "Verzweigte Stoffflüsse",
+    "title": "Wie viel der aufgenommenen Glukose gelangt in die Glykolyse?",
+    "lead": "Eine Muskelprobe nimmt 10 µmol Glukose pro Minute auf. Daraus könnten bei vollständiger Glykolyse 20 µmol Pyruvat pro Minute entstehen. Die Aufnahme allein verrät aber noch nicht, wie viel Glukose diesen Weg nimmt.",
+    "body": "Ein Teil kann im Glykogen landen. Wir bauen ein Modell mit genau diesen beiden Wegen und prüfen, welche zusätzliche Messung die Aufteilung verraten würde.",
+    "steps": [
+      [
+        "Wo sich die Wege trennen",
+        "In der Zelle überträgt die Hexokinase eine Phosphatgruppe von ATP auf Glukose. Das entstandene Glukose-6-phosphat kann über weitere Schritte in Glykogen eingebaut oder in der Glykolyse weiter umgesetzt werden. Für die Rechnung lassen wir alle übrigen Wege und den Abbau von vorhandenem Glykogen weg. Den Pool von Glukose-6-phosphat betrachten wir als stationär. Der Glykogenspeicher darf wachsen."
+      ],
+      [
+        "Eine Gleichung für zwei unbekannte Flüsse",
+        "Nenne den Fluss in den Speicher S und den Fluss in die Glykolyse G. Beide zählen Glukosebausteine in µmol pro Minute. Weil sich am Verzweigungspunkt nichts ansammelt, gilt S + G = 10. Sowohl S = 4 und G = 6 als auch S = 7 und G = 3 erfüllen die Gleichung. Die Bilanz schränkt die Möglichkeiten ein, lässt die Aufteilung aber offen."
+      ],
+      [
+        "Eine zweite Beobachtung",
+        "Jede Glukose in der Glykolyse ergibt zwei Pyruvatmoleküle. Die Rate der Pyruvatbildung auf diesem Weg ist daher 2 × G. Miss diese Bildungsrate oder den Zuwachs an Glykogenbausteinen. Die Pyruvatkonzentration allein hilft wenig. Sie kann gleich bleiben, wenn die Zelle neu gebildetes Pyruvat genauso rasch weiterverarbeitet."
+      ],
+      [
+        "Was die Aufteilung verändert",
+        "Glukose-6-phosphat kann an die Glykogensynthase binden und ihre Aktivität erhöhen. Dieses Enzym verlängert die Glykogenketten. Ob der Speicherfluss steigt, hängt auch von weiteren Reaktionsschritten und vom Angebot an Bausteinen ab. Die Bilanz allein sagt dir nicht, welches Enzym die Aufteilung steuert."
+      ]
+    ],
+    "example": [
+      "Vom Pyruvat zurück zum Speicher",
+      "Bei 12 µmol Pyruvat pro Minute aus der Glykolyse beträgt G = 12 ÷ 2 = 6 µmol/min. Für den Speicher bleiben S = 10 − 6 = 4 µmol/min. Prüfe den Kohlenstoff. Pro Minute kommen 10 × 6 = 60 µmol C-Atome an. Im Pyruvat finden sich 12 × 3 = 36 und in den gespeicherten Bausteinen 4 × 6 = 24 µmol C-Atome wieder."
+    ],
+    "check": [
+      "Der Speicherfluss steigt von 4 auf 7 µmol/min. Welche Pyruvatbildung erwartest du bei gleicher Aufnahme und erneut stationärem Verzweigungspunkt?",
+      "Der zusätzliche Speicherfluss von 3 µmol/min fehlt der Glykolyse. Es bleiben 10 − 7 = 3 µmol Glukose pro Minute für die Glykolyse. Das ergibt 2 × 3 = 6 µmol Pyruvat pro Minute. Ein anderer Messwert wäre Anlass, die Modellannahmen zu prüfen."
+    ],
+    "related": [
+      [
+        "Lineare Algebra · Unabhängige Gleichungen",
+        "Die Gleichung 2S + 2G = 20 enthält dieselbe Information wie S + G = 10. Erst eine unabhängige Bedingung wie 2G = 12 bestimmt hier zusammen mit der Bilanz beide Flüsse."
+      ]
+    ],
+    "sources": [
+      [
+        "Orth et al. · Wie man mögliche Stoffflüsse durch Bilanzen eingrenzt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3108565/"
+      ],
+      [
+        "Regulation des Glukose- und Glykogenstoffwechsels im Muskel",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3381815/"
+      ],
+      [
+        "Jang et al. · Stoffmengen, Umsatz und Isotopenmarkierung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6034115/"
+      ]
+    ]
+  },
+  {
+    "id": "tracer",
+    "short": "Markierte Atome",
+    "title": "Wie lässt sich Kohlenstoff aus Glukose im Laktat wiederfinden?",
+    "lead": "Im selben Tropfen befinden sich Laktatmoleküle aus zwei Quellen. Einige stammen aus der Glukose im Blut, andere aus Muskelglykogen. Wie lässt sich der Anteil der ersten Quelle bestimmen?",
+    "body": "In einem Zellversuch bekommt ein Teil der zugeführten Glukose eine erkennbare Markierung. Solche markierten Moleküle heißen Tracer. An ihren Atomen lässt sich der Weg durch die Glykolyse bis zum Laktat verfolgen.",
+    "steps": [
+      [
+        "Eine Markierung im Atomkern",
+        "Kohlenstoff kommt in mehreren Varianten vor, den Isotopen. Ein Atom ¹³C enthält im Kern ein Neutron mehr als ¹²C und ist entsprechend schwerer. Beide Isotope sind stabil. Bei [U-¹³C₆]Glukose sind alle sechs Kohlenstoffatome ¹³C. Das U steht für die gleichmäßige Markierung aller Positionen. Im Modell verhalten sich markierte und unmarkierte Moleküle chemisch gleich."
+      ],
+      [
+        "Aus sechs markierten Atomen werden zweimal drei",
+        "Aus einer vollständig markierten Glukose entstehen auf direktem Weg zwei Pyruvatmoleküle mit je drei markierten C-Atomen. Bei der Umwandlung zu Laktat bleibt das Kohlenstoffgerüst erhalten. Ein Massenspektrometer kann die schwerere Variante erkennen. Bezeichnet M die Masse der leichten Variante, heißt das Signal mit drei zusätzlichen Masseneinheiten M+3. Den Beitrag natürlich vorkommender schwerer Isotope rechnen wir vorab heraus."
+      ],
+      [
+        "Zwei Quellen verdünnen die Markierung",
+        "Den Anteil markierter Moleküle nennen wir hier Anreicherung. Sind 40 % der zugeführten Glukosemoleküle vollständig markiert, sind auch 40 % des direkt daraus gebildeten Laktats M+3. Der Faktor zwei gilt für beide Varianten. Eine zweite Quelle liefert nur unmarkiertes Laktat. Wir nehmen konstante Flüsse, gleichmäßige Durchmischung, stabile Anreicherung und keine Rückführung der Markierung über andere Wege an."
+      ]
+    ],
+    "example": [
+      "Zwölf markierte Moleküle unter hundert",
+      "Sei f der Anteil des Laktats aus der zugeführten Glukose. Der gemessene M+3-Anteil von 12 % ergibt sich aus 0,40 × f + 0 × (1 − f) = 0,12. Also ist f = 0,12 ÷ 0,40 = 0,30. Von 100 Laktatmolekülen stammen im Mittel 30 aus der zugeführten Glukose. Davon sind 12 markiert und 18 unmarkiert. Die übrigen 70 stammen aus der zweiten Quelle."
+    ],
+    "check": [
+      "Der M+3-Anteil bleibt bei 12 %. Kann die gesamte Laktatbildung trotzdem von 10 auf 20 µmol/min steigen, wenn der Markierungsanteil der Glukose gleich bleibt?",
+      "Ja. Steigen beide Zuflüsse proportional, bleibt der Anteil bei 30 %. Die zugeführte Glukose liefert dann Laktat mit einer Rate von zunächst 0,30 × 10 = 3 und später 0,30 × 20 = 6 µmol/min. Für die absolute Rate brauchst du eine weitere Messung."
+    ],
+    "related": [
+      [
+        "Massenspektrometrie",
+        "Das Gerät trennt elektrisch geladene Teilchen nach dem Verhältnis von Masse zu Ladung. Bei einfach geladenen Ionen von Laktat verschiebt jedes zusätzliche ¹³C-Atom das Signal um rund eine Masseneinheit."
+      ]
+    ],
+    "sources": [
+      [
+        "Buescher et al. · Markierungsmuster mit ¹³C lesen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4552607/"
+      ],
+      [
+        "Jang et al. · Stoffmengen, Umsatz und Isotopenmarkierung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6034115/"
+      ],
+      [
+        "Kim et al. · Tracermodelle und Stoffflüsse im Körper",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534847/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "Vom Brot zur Atemluft",
+    "title": "Beweist ein gleichbleibender Blutzucker, dass der Muskel kaum Glukose verbraucht?",
+    "lead": "In Ruhe und bei gleichmäßiger Bewegung kann das Blut dieselbe Glukosekonzentration haben. Vielleicht ändert sich wenig. Vielleicht entnehmen Gewebe dem Blut aber auch doppelt so viel Glukose und die Leber liefert entsprechend mehr. Wie unterscheidest du diese Fälle?",
+    "body": "Ein Tracer mit bekannter Zufuhrrate ermöglicht eine Rechnung in µmol pro Minute. Die Zahlen beziehen sich auf einen kleinen, erfundenen Glukosepool.",
+    "steps": [
+      [
+        "Eine bekannte Menge zuführen",
+        "Eine Infusion führt dem Pool kontinuierlich 2 µmol vollständig markierte Glukose pro Minute zu. Die körpereigene Glukose ist unmarkiert. Aus dem Darm kommt keine hinzu. Wir nehmen ein konstantes Volumen, gute Durchmischung und keine Rückkehr der Markierung an. Für jede Phase warten wir, bis Glukosekonzentration und Anteil markierter Moleküle konstant sind."
+      ],
+      [
+        "Die markierten Moleküle zählen",
+        "In Ruhe sind 10 % aller Glukosemoleküle markiert. Verarbeitet der Körper beide Varianten gleich, sind auch 10 % des gesamten Abflusses F markiert. Pro Minute muss genauso viel markierte Glukose abfließen, wie die Infusion zuführt. Also gilt 0,10 × F = 2 µmol/min und damit F = 2 ÷ 0,10 = 20 µmol/min. Der gesamte Zufluss beträgt ebenfalls 20 µmol/min. Nach Abzug der Infusion bleiben 20 − 2 = 18 µmol/min körpereigene Zufuhr."
+      ],
+      [
+        "Welchen Anteil hat das Bein?",
+        "Die Infusion erfasst alle Organe zusammen. Für das Bein allein vergleiche die Glukosekonzentration im zufließenden arteriellen und im abfließenden venösen Blut. Bei gleich großem Blutstrom hinein und hinaus gibt die Differenz an, wie viel Glukose pro Liter das Bein netto entnimmt. Multipliziere sie mit dem Blutfluss in Litern pro Minute. So erhältst du die Nettoaufnahme pro Minute."
+      ],
+      [
+        "Zurück zum Brot",
+        "In einem eigenen Versuch könnte die Stärke im Brot markierten Kohlenstoff enthalten. Erscheint nach der Mahlzeit zusätzliches ¹³CO₂ in der Atemluft, hat Kohlenstoff aus dem Brot den Körper auf diesem Weg verlassen. Dabei kann ¹³CO₂ zunächst als Hydrogencarbonat im Körper verbleiben. Ein einzelner Atemzug verrät weder das beteiligte Organ noch die Menge des gebildeten ATP."
+      ]
+    ],
+    "example": [
+      "Gleicher Blutzucker, stärker verdünnte Markierung",
+      "Bei gleichmäßiger Bewegung sinkt der Markierungsanteil im neuen stationären Zustand auf 5 %. Die Infusion bleibt gleich. Jetzt ergibt sich F = 2 ÷ 0,05 = 40 µmol/min. Die körpereigene Zufuhr steigt auf 38 µmol/min. Bei unveränderter Konzentration hat sich der Durchfluss verdoppelt."
+    ],
+    "check": [
+      "In einem separaten Beispiel entnimmt ein Bein pro Liter Blut in Ruhe 0,2 mmol Glukose, bei Belastung 0,1 mmol. Der Blutfluss steigt von 2 auf 6 L/min. Nimmt das Bein weniger Glukose auf?",
+      "Die Nettoaufnahme steigt von 0,2 × 2 = 0,4 auf 0,1 × 6 = 0,6 mmol/min. Wie viel davon im Muskel zur ATP-Bildung beiträgt, bleibt offen. Ein Teil der Glukose könnte zum Beispiel in Glykogen gelangen."
+    ],
+    "related": [
+      [
+        "Versuchsplanung · Kontrollprobe",
+        "Bestimme den natürlichen Anteil an ¹³CO₂ vor der Mahlzeit. Eine Vergleichsmahlzeit mit unmarkiertem Brot hilft, Veränderungen des Hintergrundsignals von der zugeführten Markierung zu trennen."
+      ],
+      [
+        "Belastungsphysiologie",
+        "Moreno-Cabañas und Gonzalez beschreiben, wie sich bei mäßiger Belastung der Glukoseumsatz mehr als verdoppeln kann, während sich die Konzentration im Blutplasma nur wenig ändert."
+      ]
+    ],
+    "sources": [
+      [
+        "Kim et al. · Tracermodelle und Stoffflüsse im Körper",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534847/"
+      ],
+      [
+        "Moreno-Cabañas und Gonzalez · Glukoseumsatz bei Bewegung vor und nach einer Mahlzeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10635662/"
+      ],
+      [
+        "Pallikarakis et al. · Warum ¹³CO₂ verzögert in der Atemluft erscheint",
+        "https://pubmed.ncbi.nlm.nih.gov/1761004/"
+      ]
+    ]
+  }
+]

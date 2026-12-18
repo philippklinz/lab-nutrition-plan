@@ -1,6 +1,7 @@
 import { chapterFields, recall } from './metabolism-chapters.mjs';
 import { readFileSync } from 'node:fs';
 
+const bench = readFileSync(new URL('../templates/metabolism-muscle.html', import.meta.url), 'utf8');
 const muscle = readFileSync(new URL('../assets/metabolism/muscle.svg', import.meta.url), 'utf8');
 
 // Pins are [x, y, label row] on the 720 × 510 drawing. Negative rows sit on the left.
@@ -136,5 +137,10 @@ export function metabolismFields(copy) {
       throw new Error(`Incomplete metabolism station: ${id}`);
     }
   }
-  return { ...chapterFields(copy), ...drawing(copy), ...experiment(copy), lessonsMarkup: stations.map(id => lesson(id, copy)).join('\n') };
+  const fields = { ...copy, ...drawing(copy), ...experiment(copy), lessonsMarkup: stations.map(id => lesson(id, copy)).join('\n') };
+  const markup = bench.replace(/{{(\w+)}}/g, (_, key) => {
+    if (typeof fields[key] !== 'string') throw Error('Missing muscle translation for ' + key);
+    return fields[key];
+  });
+  return chapterFields(copy, markup);
 }

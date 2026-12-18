@@ -44,19 +44,34 @@ With JavaScript disabled, the labels link to all eleven sections in a single doc
 
 ## Lab 02 · Metabolism
 
-Nine chapters follow a bite of bread from starch to the carbon dioxide in a breath.
-Start with [breakdown and synthesis](02_metabolism.html#metabolism), compare
-nutrients, zoom in on glucose and explore how blood, hormones and ATP connect
-digestion to muscle work.
+Thirty-two chapters follow the carbon in a bite of bread from starch to
+exhaled carbon dioxide. Each chapter includes a worked example, a self-check
+with a solution, related knowledge and sources. All nine original chapter
+links still work. Six sets of illustrations and seven fixed diagrams accompany
+19 experiments, including the original muscle lab.
 
-[Chapter 06](02_metabolism.html#muscle) contains the original muscle lab.
-Seven structures and six pathways share one [longitudinal section](assets/metabolism/muscle.svg).
-Each station points back to the relevant explanation. The final chapters connect
-other fuels to those pathways, compare rest and walking on an illustrative
-[day](02_metabolism.html#day) and [balance the atoms](02_metabolism.html#balance)
-in glucose oxidation. The day links to settings in the muscle experiment.
-Its example meal times and phases are illustrative. All nine chapters and
-their explanations can be read offline without JavaScript.
+- Begin with [chemical change and transport](02_metabolism.html#metabolism).
+  Trace [glucose](02_metabolism.html#glucose) from the gut to a muscle.
+  [Chapter 06](02_metabolism.html#muscle) retains the seven structures,
+  six pathways and experiment on one [longitudinal section](assets/metabolism/muscle.svg).
+- Study [enzyme saturation](02_metabolism.html#kinetics) and [reaction direction](02_metabolism.html#driving)
+  separately. Changing a barrier and changing the ratio of product to
+  substrate have different consequences.
+- Follow carbon, ATP and electron pairs through [glycolysis](02_metabolism.html#glycolytic),
+  the [citric acid cycle](02_metabolism.html#cycle) and the [respiratory chain](02_metabolism.html#chain).
+  Compare the assumptions behind [30 and 32 ATP per glucose](02_metabolism.html#yield).
+- [Balance the atoms](02_metabolism.html#balance) in complete oxidation.
+  Compare glycogen, lactate, fatty acids, amino acids and ketone bodies.
+  The illustrative [day](02_metabolism.html#day) links back to corresponding
+  muscle settings for rest and walking.
+- Compare [pool size with turnover](02_metabolism.html#pool). Use [labelled carbon](02_metabolism.html#tracer)
+  to distinguish a source fraction from a flux. The [last case](02_metabolism.html#evidence)
+  asks what a study can establish about a specific muscle.
+
+The [final tests](02_metabolism.html#assessment) contain ten tasks on each
+of three levels. Automatic marks and self-assessed reasoning are reported
+separately. Text, initial diagrams, worked examples and solutions remain
+available without JavaScript. Responses stay in memory.
 
 The [experiment](02_metabolism.html#experiment) has five example situations.
 Each of four independent controls has three positions. A URL fragment such as
@@ -387,12 +402,15 @@ breaks down, find the earliest missing step and improve the teaching there.
 - Overview illustrations follow the symbol order in [assets/topics.svg](assets/topics.svg).
   All organ views reuse the paths in [anatomy.svg](assets/digestion/anatomy.svg).
   Edit their positions, annotations and route in [tools/digestion.mjs](tools/digestion.mjs).
-- Edit the metabolism chapters in [tools/metabolism-chapters.mjs](tools/metabolism-chapters.mjs)
-  and diagrams in [tools/metabolism-figures.mjs](tools/metabolism-figures.mjs).
-  [metabolism-chapters.js](metabolism-chapters.js) handles the six illustrated topics and two interactive exercises.
-  The original labels, detail windows, stations and presets live in
-  [tools/metabolism.mjs](tools/metabolism.mjs). Run `node --test tests/metabolism.test.mjs`
-  to check the reading path, station links and controls in both languages.
+- Edit metabolism lessons, figures, tasks and tests in [locales/metabolism](locales/metabolism/).
+  [tools/metabolism-chapters.mjs](tools/metabolism-chapters.mjs) combines
+  the [original illustrations](tools/metabolism-figures.mjs), [muscle model](tools/metabolism.mjs)
+  and [additional figures](tools/metabolism-plates.mjs). Static and interactive
+  versions share [calculations](metabolism-model.js) and [chart geometry](metabolism-charts.js).
+  [metabolism-chapters.js](metabolism-chapters.js) handles the investigations
+  around the [muscle workbench](templates/metabolism-muscle.html).
+  Run `node --test tests/metabolism.test.mjs` to check the reading path,
+  calculations, figures, station links and assessment keys.
 - Edit the energy chapters and tests in [locales/energy](locales/energy/).
   [tools/energy.mjs](tools/energy.mjs) renders the original instruments and
   [tools/energy-figures.mjs](tools/energy-figures.mjs) builds the new plates.
@@ -412,7 +430,7 @@ breaks down, find the earliest missing step and improve the teaching there.
   [tools/fat-figures.mjs](tools/fat-figures.mjs) draws the illustrations.
   Both language editions use [fats-model.js](fats-model.js).
   Run `node --test tests/fats.test.cjs` to check the models and assessment keys.
-- Labs 03–06 share the [course layout](tools/course.mjs),
+- Labs 02–06 share the [course layout](tools/course.mjs),
   [styles](course.css), [test renderer](tools/assessment.mjs) and
   [browser scoring](assessment.js). Each lab has its own chapters and tasks.
 - Protein chapter texts, figure labels and tests are in [locales/proteins](locales/proteins/).
