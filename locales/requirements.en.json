@@ -1,0 +1,218 @@
+{
+  "title": "Nutrient requirements – Lab 11 – Nutrition",
+  "label": "Lab 11 / Nutrient requirements",
+  "back": "Back to overview",
+  "headline": "What does",
+  "accent": "100% mean?",
+  "intro": "One glass supplies 100% of the reference value for vitamin C. Who chose the number on the label? How can we tell whether it covers one person’s needs?",
+  "descriptionArt": "A glass of a fictional drink. The label shows 40 mg of vitamin C per 100 mL and 80 mg per 200 mL serving, or 100% of the EU nutrient reference value.",
+  "path": "40 chapters · 3 final tests",
+  "jump": "Explore the distribution of requirements",
+  "interpret": "Explain the result",
+  "parts": [
+    "Intake and requirements",
+    "Deriving reference values",
+    "Choosing a reference",
+    "Assessing an individual",
+    "Assessing a population"
+  ],
+  "testTitle": "How well can you assess nutrient intake?",
+  "coverTitle": "Vitamin C",
+  "coverKey": "EU reference value",
+  "connections": {
+    "need": [
+      [
+        "Lab 02 · Nutrients in metabolism",
+        "02_metabolism.html#nutrients"
+      ]
+    ],
+    "units": [
+      [
+        "Lab 07 · Vitamin units",
+        "07_vitamins.html#units"
+      ]
+    ],
+    "portion": [
+      [
+        "Lab 04 · From package to portion",
+        "04_carbohydrates.html#portions"
+      ]
+    ],
+    "label": [
+      [
+        "Lab 07 · Reading a label",
+        "07_vitamins.html#label"
+      ]
+    ],
+    "absorption": [
+      [
+        "Lab 01 · Absorbing vitamins",
+        "01_digestion.html#vitamins"
+      ],
+      [
+        "Lab 08 · Bioavailability",
+        "08_minerals.html#availability"
+      ]
+    ],
+    "losses": [
+      [
+        "Lab 08 · Intake and losses",
+        "08_minerals.html#balance"
+      ]
+    ],
+    "stores": [
+      [
+        "Lab 07 · Vitamin pools",
+        "07_vitamins.html#pools"
+      ]
+    ],
+    "criterion": [
+      [
+        "Lab 07 · What vitamin C does",
+        "07_vitamins.html#ascorbate"
+      ]
+    ],
+    "balance": [
+      [
+        "Lab 06 · Nitrogen in the body",
+        "06_proteins.html#nitrogen"
+      ]
+    ],
+    "protein": [
+      [
+        "Lab 06 · Protein balance",
+        "06_proteins.html#balance"
+      ]
+    ],
+    "factorial": [
+      [
+        "Lab 08 · Calcium",
+        "08_minerals.html#calcium"
+      ]
+    ],
+    "response": [
+      [
+        "Lab 07 · Transport saturation",
+        "07_vitamins.html#saturation"
+      ]
+    ],
+    "skew": [
+      [
+        "Lab 08 · Iron recycling",
+        "08_minerals.html#recycling"
+      ]
+    ],
+    "adequate": [
+      [
+        "Lab 10 · Water in food and drinks",
+        "10_water.html#reference"
+      ]
+    ],
+    "range": [
+      [
+        "Lab 03 · Energy from food",
+        "03_energy.html#food"
+      ],
+      [
+        "Lab 05 · Replacing energy sources",
+        "05_fats.html#exchange"
+      ]
+    ],
+    "energy": [
+      [
+        "Lab 03 · Physical activity levels",
+        "03_energy.html#factors"
+      ],
+      [
+        "Lab 03 · Energy balance",
+        "03_energy.html#balance"
+      ]
+    ],
+    "stages": [
+      [
+        "Lab 06 · Protein turnover",
+        "06_proteins.html#turnover"
+      ]
+    ],
+    "zinc": [
+      [
+        "Lab 08 · Zinc",
+        "08_minerals.html#zinc"
+      ]
+    ],
+    "upper": [
+      [
+        "Lab 08 · Magnesium",
+        "08_minerals.html#magnesium"
+      ]
+    ],
+    "uncertainty": [
+      [
+        "Lab 07 · Upper limits",
+        "07_vitamins.html#limits"
+      ]
+    ],
+    "authorities": [
+      [
+        "Lab 07 · Vitamin reference values",
+        "07_vitamins.html#reference"
+      ]
+    ],
+    "usual": [
+      [
+        "Lab 10 · A daily balance",
+        "10_water.html#day"
+      ]
+    ],
+    "bias": [
+      [
+        "Lab 03 · Measurement uncertainty",
+        "03_energy.html#uncertainty"
+      ]
+    ],
+    "status": [
+      [
+        "Lab 08 · Iron stores and ferritin",
+        "08_minerals.html#ferritin"
+      ]
+    ],
+    "sources": [
+      [
+        "Lab 07 · Nutrient equivalents",
+        "07_vitamins.html#equivalents"
+      ]
+    ],
+    "population": [
+      [
+        "Lab 08 · Comparing groups",
+        "08_minerals.html#population"
+      ]
+    ],
+    "correlation": [
+      [
+        "Lab 03 · Energy expenditure in daily life",
+        "03_energy.html#field"
+      ]
+    ],
+    "study": [
+      [
+        "Lab 09 · Cause and effect",
+        "09_fibre.html#causality"
+      ]
+    ],
+    "verdict": [
+      [
+        "Lab 07 · Biomarkers",
+        "07_vitamins.html#biomarkers"
+      ]
+    ]
+  },
+  "normalTable": [
+    "The bell curve in numbers",
+    "Keep the standard deviation at 2 mg/day. Each z-score gives an intake of 10 + z × 2. The last two columns split the whole area at that point. Compare the rows for 1.96 and 2. Rounding up shifts the cut-off by 0.08 mg/day and increases coverage by about 0.225 percentage points.",
+    "z",
+    "Intake in mg/day",
+    "Up to cut-off",
+    "Above"
+  ]
+}

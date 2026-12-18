@@ -1,0 +1,370 @@
+[
+  {
+    "id": "need",
+    "short": "Nährstoffbedarf",
+    "title": "Was sagen „100 %“ auf einer Flasche über den Nährstoffbedarf aus?",
+    "lead": "Auf der Flasche eines erfundenen Getränks steht bei Vitamin C „100 % pro Glas“. Hundert Prozent bedeuten ein Ganzes. Was ist hier das Ganze?",
+    "body": "Die Zahl vergleicht den Vitamin-C-Gehalt im Glas mit einer festen Menge für die Kennzeichnung von Lebensmitteln. Um zu verstehen, wie viel ein Mensch braucht, müssen wir erst klären, was der Körper mit Vitamin C macht.",
+    "steps": [
+      [
+        "Wozu ein Nährstoff dient",
+        "Ein Nährstoff ist ein Stoff aus der Nahrung, den der Körper etwa als Energiequelle, als Baustoff oder für die Arbeit seiner Zellen nutzt. In der Haut bilden Zellen zum Beispiel Fasern aus einem Eiweiß namens Kollagen. Vitamin C hilft, die Bausteine des Kollagens so zu verändern, dass stabile Fasern entstehen. Sie geben der Haut Halt. Menschen können dieses Vitamin nicht selbst herstellen."
+      ],
+      [
+        "Welche Menge reicht?",
+        "Die Menge, die du mit Essen und Trinken zu dir nimmst, heißt Zufuhr. Der Bedarf aus der Nahrung ist die kleinste regelmäßige Zufuhr, die unter festgelegten Bedingungen für ein bestimmtes körperliches Ziel ausreicht. Ein solches Ziel kann sein, den Vorrat eines Nährstoffs im Körper auf einer bestimmten Höhe zu halten. Im Wachstum kommt oft der Aufbau neuer Gewebe hinzu."
+      ],
+      [
+        "Was schon im Körper ist",
+        "Der Versorgungszustand beschreibt, wie gut der Körper derzeit mit einem Nährstoff versorgt ist. Um ihn einzuschätzen, untersuchen Forschende zum Beispiel, wie viel von dem Stoff in einer Blutprobe steckt oder wie gut eine bestimmte Körperfunktion abläuft. Auch die Ernährung der vergangenen Wochen kann dabei eine Rolle spielen."
+      ]
+    ],
+    "example": [
+      "Gleiches Glas, andere Vorgeschichte",
+      "Zwei Menschen trinken je ein volles Glas desselben Getränks. Beide führen sich damit gleich viel Vitamin C zu. Einer hatte bisher reichlich Vitamin C im Körper, der andere wenig. Der Unterschied kann nach dem Trinken fortbestehen. Die Zahl auf dem Etikett bleibt für beide gleich."
+    ],
+    "check": [
+      "Zwei Menschen haben gestern gleich viel Vitamin C zu sich genommen. Welche der drei Größen kennen wir damit im Vergleich und welche bleiben offen?",
+      "Die gestrige Zufuhr war gleich. Um den Bedarf zu vergleichen, müssten wir mehr über die körperlichen Bedingungen und das Ziel wissen. Für den Versorgungszustand fehlt zudem die Information, wie viel Vitamin C schon im Körper vorhanden war."
+    ],
+    "related": [
+      [
+        "Mathematik · Grundwert",
+        "Ein Prozent ist ein Hundertstel einer Bezugsgröße, des Grundwerts. Zwei Angaben von jeweils 100 % können für ganz verschiedene Mengen stehen, wenn die Grundwerte verschieden sind."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Definition von Bedarf und Auswahl eines Kriteriums",
+        "https://www.nationalacademies.org/read/10872/chapter/6"
+      ],
+      [
+        "National Institutes of Health · Vitamin C und Kollagenbildung",
+        "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+      ],
+      [
+        "Institute of Medicine · Grenzen von Angaben zur Zufuhr",
+        "https://www.nationalacademies.org/read/9956/chapter/3"
+      ]
+    ]
+  },
+  {
+    "id": "units",
+    "short": "Menge und Zeit",
+    "title": "Wie können 0,08 und 80 000 dieselbe Menge sein?",
+    "lead": "Ein Glas unseres Getränks enthält 0,08 Gramm Vitamin C. In einer Tabelle könnte dafür auch 80 000 Mikrogramm stehen. Die Zahlen unterscheiden sich um den Faktor eine Million.",
+    "body": "Die Masse gibt an, wie viel von dem Stoff vorliegt. Eine Einheit legt fest, in wie große Teile wir diese Masse zum Zählen zerlegen. Je kleiner die Einheit, desto mehr davon brauchen wir für dieselbe Masse.",
+    "steps": [
+      [
+        "Vom Gramm zum Mikrogramm",
+        "Ein Gramm schreiben wir als 1 g. Die Vorsilbe Milli bedeutet ein Tausendstel. In 1 g stecken also 1 000 Milligramm (mg). Mikro bedeutet ein Millionstel. Ein Gramm entspricht 1 000 000 Mikrogramm (µg). Damit sind 1 mg genau 1 000 µg."
+      ],
+      [
+        "Die Einheit wechseln",
+        "Von Gramm zu Milligramm multiplizierst du die Zahl mit 1 000. Das ergibt 0,08 × 1 000 = 80 mg. Noch einmal mit 1 000 multipliziert ergeben sich 80 000 µg. Zur Kontrolle gehst du zurück. Teile 80 000 durch 1 000 für Milligramm und ein zweites Mal für Gramm."
+      ],
+      [
+        "Was der Schrägstrich ändert",
+        "Die Angabe mg/Tag liest du als Milligramm pro Tag. Dafür teilst du eine Menge durch eine Zeitspanne. So eine Menge je Zeiteinheit heißt Rate. Erst wenn du weißt, über wie viele Tage sie gilt, kannst du aus der durchschnittlichen Rate wieder eine Gesamtmenge berechnen. Die Abkürzung d steht für Tag."
+      ]
+    ],
+    "example": [
+      "Ein Glas in zwei Tagen",
+      "Am ersten Tag trinkt jemand das Glas mit 80 mg Vitamin C, am zweiten kein Glas. Dieses Getränk liefert in den zwei Tagen insgesamt 80 mg. Im Mittel sind das 80 mg ÷ 2 d = 40 mg/d. Multiplizierst du 40 mg/d mit 2 d, erhältst du wieder 80 mg. An keinem der beiden Tage waren es genau 40 mg."
+    ],
+    "check": [
+      "Eine Tabelle nennt für drei Tage insgesamt 0,12 g eines Nährstoffs. Wie viel ist das im Mittel pro Tag in Mikrogramm?",
+      "0,12 g entsprechen 120 mg oder 120 000 µg. Geteilt durch drei Tage ergeben sich 40 000 µg/Tag."
+    ],
+    "related": [
+      [
+        "Physik · Dimensionsanalyse",
+        "Eine Masse geteilt durch eine Zeit hat eine andere Bedeutung als eine Masse. Wenn du die Einheiten in der Rechnung mitführst, fällt ein fehlender Zeitfaktor auf."
+      ]
+    ],
+    "sources": [
+      [
+        "NIST · Vorsilben im internationalen Einheitensystem",
+        "https://www.nist.gov/pml/owm/metric-si-prefixes"
+      ],
+      [
+        "EFSA · Tägliche Zufuhr und Referenzwerte",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ]
+    ]
+  },
+  {
+    "id": "portion",
+    "short": "Glas und Flasche",
+    "title": "Wie viel Vitamin C steckt in dem Glas, das du tatsächlich einschenkst?",
+    "lead": "In der Nährwerttabelle steht „40 mg Vitamin C je 100 mL“. Das Glas fasst 200 mL, die Flasche 500 mL. Alle drei Angaben können gleichzeitig stimmen.",
+    "body": "Das Volumen bezeichnet den Raum, den die Flüssigkeit einnimmt. Ein Milliliter (mL) ist ein Tausendstel Liter (L). Die Angabe je 100 mL beschreibt, wie viel Vitamin C in einem festgelegten Volumen steckt.",
+    "steps": [
+      [
+        "Eine gemeinsame Größe zum Vergleichen",
+        "Die Masse eines Stoffes pro Volumen heißt Massenkonzentration. Teile 40 mg durch 100 mL. Damit erhältst du 0,4 mg/mL. Jeder Milliliter liefert im Mittel 0,4 mg Vitamin C. Wir rechnen mit einem gleichmäßig gemischten Getränk und behandeln die Etikettwerte im Beispiel als genau."
+      ],
+      [
+        "Von der Konzentration zur Portion",
+        "Eine Portion ist hier die Menge, die für ein Glas angegeben wird. Ein volles Glas mit 200 mL enthält zweimal 100 mL und damit 2 × 40 mg = 80 mg. Für jede beliebige Füllmenge kannst du die Konzentration mit dem Volumen multiplizieren. Bei 150 mL sind es 0,4 mg/mL × 150 mL = 60 mg."
+      ],
+      [
+        "Was in der Flasche bleibt",
+        "Die volle Flasche enthält 5 × 40 mg = 200 mg. Nach einem vollen Glas bleiben 300 mL mit 120 mg zurück. Zur Kontrolle addieren wir 80 mg im Glas und 120 mg in der Flasche und erhalten wieder 200 mg. Beim Aufteilen bleibt die Konzentration gleich."
+      ]
+    ],
+    "example": [
+      "Ein größeres Glas mit demselben Inhalt",
+      "Du gießt 200 mL Getränk mit 100 mL Wasser ohne Vitamin C auf. Im Glas sind jetzt 300 mL und weiterhin 80 mg Vitamin C. Je 100 mL der Mischung sind es nur noch 80 mg ÷ 3 ≈ 26,7 mg. Das Zeichen ≈ bedeutet ungefähr gleich."
+    ],
+    "check": [
+      "Von der gleichmäßig gemischten Verdünnung mit 300 mL trinkt jemand 150 mL. Wie viel Vitamin C liefert das?",
+      "Die Hälfte der Flüssigkeit enthält die Hälfte der 80 mg, also 40 mg. Mit der Konzentration des unverdünnten Getränks käme man fälschlich auf 60 mg."
+    ],
+    "related": [
+      [
+        "Mathematik · Direkte Proportionalität",
+        "Verdoppelst du das Volumen bei gleicher Konzentration, verdoppelt sich die Masse des gelösten Stoffes. Beim Verdünnen mit Wasser ändert sich die Konzentration. Dann gilt diese Rechnung mit dem alten Wert nicht mehr."
+      ]
+    ],
+    "sources": [
+      [
+        "Europäische Kommission · Angaben je 100 mL und je Portion",
+        "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/food-information-consumers-legislation/nutrition-labelling_en"
+      ],
+      [
+        "Verordnung (EU) Nr. 1169/2011 · Artikel 31 bis 33 zur Nährwertdeklaration",
+        "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+      ]
+    ]
+  },
+  {
+    "id": "label",
+    "short": "Prozent auf dem Etikett",
+    "title": "Wovon sind 80 Milligramm genau 100 Prozent?",
+    "lead": "Ein Glas liefert 80 mg Vitamin C. Ob das 50 %, 100 % oder 200 % sind, hängt davon ab, durch welche Menge wir diese 80 mg teilen.",
+    "body": "Für die Nährwertkennzeichnung in der Europäischen Union (EU) ist der Vergleichswert festgelegt. Die Verordnung (EU) Nr. 1169/2011 nennt in Anhang XIII für Erwachsene 80 mg Vitamin C als täglichen Nährstoffbezugswert. Auf Verpackungen steht dafür auch NRV, kurz für Nutrient Reference Value.",
+    "steps": [
+      [
+        "Zwei Bezugsgrößen auf einer Zeile",
+        "Die 100 mL in der Tabelle sagen, wie viel Getränk wir betrachten. Die 80 mg des Bezugswerts sagen, womit wir den Vitamin-C-Gehalt vergleichen. Beim Vergleich müssen oben und unten im Bruch Mengen desselben Nährstoffs in derselben Einheit stehen."
+      ],
+      [
+        "Aus einem Bruch wird eine Prozentzahl",
+        "In 100 mL sind 40 mg Vitamin C. Der Bruch 40 mg ÷ 80 mg ergibt 0,5. Die Milligramm kürzen sich heraus. Für die Prozentzahl multiplizierst du mit 100 und erhältst 50 %. Im Glas mit 200 mL sind es 80 mg ÷ 80 mg = 1, also 100 %."
+      ],
+      [
+        "Was auf der Packung steht",
+        "Bei unserem vorverpackten Getränk zeigt die Nährwerttabelle für das angegebene Vitamin C Menge und Prozentsatz je 100 mL. Eine zusätzliche Spalte je Portion ist möglich. Dazu gehören die Größe der Portion und die Zahl der Portionen in der Packung. Hier enthält die Flasche 500 mL ÷ 200 mL = 2,5 Portionen."
+      ]
+    ],
+    "example": [
+      "Mehr als hundert Prozent",
+      "Die Flasche enthält insgesamt 200 mg. Geteilt durch 80 mg ergibt das 2,5 oder 250 % des Bezugswerts. Damit kennen wir den Inhalt im Verhältnis zu einem festen Vergleichswert. Ob eine bestimmte Zufuhr ausreicht oder auf Dauer zu hoch wäre, lässt sich an dieser Prozentzahl allein nicht ablesen."
+    ],
+    "check": [
+      "Ein anderes Getränk liefert pro Portion 75 % desselben Vitamin-C-Bezugswerts. Was weißt du über die Menge und was fehlt für einen Vergleich je 100 mL?",
+      "75 Hundertstel von 80 mg sind 0,75 × 80 mg = 60 mg pro Portion. Um die Konzentration zu vergleichen, brauchst du noch das Volumen dieser Portion."
+    ],
+    "related": [
+      [
+        "Rechtskunde · Anhang einer EU-Verordnung",
+        "Artikel 32 und 33 regeln, wie die Angaben dargestellt werden. Anhang XIII Teil A enthält die Tabelle mit den Bezugswerten. Erst zusammen erklären diese Stellen die Prozentzahl."
+      ]
+    ],
+    "sources": [
+      [
+        "Verordnung (EU) Nr. 1169/2011 · Artikel 32 und 33 sowie Anhang XIII Teil A",
+        "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+      ],
+      [
+        "EFSA · Welche Fragen Referenzwerte für die Ernährung beantworten",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ]
+    ]
+  },
+  {
+    "id": "absorption",
+    "short": "Aufnahme im Darm",
+    "title": "Wie viel von einem Nährstoff kommt durch die Darmwand?",
+    "lead": "Zwei Mahlzeiten liefern gleich viel von einem Nährstoff. In einer davon ist er fest an andere Bestandteile gebunden. Was passiert, wenn sich bei der Verdauung nur ein Teil davon löst?",
+    "body": "Wir wechseln vom Vitamin C zu einem erfundenen Nährstoff X. So können wir einzelne Schritte getrennt untersuchen. Alle Zahlen für X sind frei gewählt. Wie viel Vitamin C aus dem Getränk ins Blut gelangt, bleibt dabei offen.",
+    "steps": [
+      [
+        "Die Grenze zum Körperinneren",
+        "Geschluckte Nahrung gelangt über den Magen in den Dünndarm. Sie befindet sich dort im Hohlraum eines langen Schlauchs. Um mit dem Blut zu anderen Organen zu gelangen, muss X erst die Darmwand überwinden. Diese Aufnahme aus dem Darm nennt man Resorption."
+      ],
+      [
+        "Von der Nahrung bis zur Zelle",
+        "Die Verdauung muss X zunächst aus der Nahrung freisetzen. Ein anderer Stoff kann X so binden, dass es die Darmwand nur schwer passiert. Nach der Resorption muss X noch in einer Form vorliegen, die Zellen nutzen oder speichern können. Der Anteil der Zufuhr, der dafür zur Verfügung steht, heißt Bioverfügbarkeit."
+      ],
+      [
+        "Welchen Anteil wir berechnen",
+        "Für X nehmen wir an, dass die gesamte resorbierte Menge nutzbar ist. Von 10 mg aus der Mahlzeit gelangen 3 mg durch die Darmwand. Der resorbierte Anteil beträgt 3 mg ÷ 10 mg = 0,30 oder 30 %. Die übrigen 7 mg verlassen den Darm im Modell mit dem Stuhl."
+      ]
+    ],
+    "example": [
+      "Gleicher Gehalt, andere Bindung",
+      "Aus Mahlzeit A werden 30 % der 10 mg resorbiert, aus Mahlzeit B wegen der stärkeren Bindung nur 20 %. Im ersten Fall sind es 10 mg × 0,30 = 3 mg, im zweiten 10 mg × 0,20 = 2 mg. Bei echten Nährstoffen kann sich der Anteil auch mit der zugeführten Menge und dem Versorgungszustand ändern."
+    ],
+    "check": [
+      "Mahlzeit C liefert 15 mg X, davon gelangen 20 % durch die Darmwand. Welche der beiden anderen Mahlzeiten liefert nach der Resorption gleich viel?",
+      "15 mg × 0,20 = 3 mg. Damit liefert C nach der Resorption so viel wie A. Hier gleicht die größere Menge den kleineren Anteil genau aus."
+    ],
+    "related": [
+      [
+        "Chemie · Löslichkeit und Bindung",
+        "Ein gelöster Stoff kann sich mit einem zweiten verbinden. Löst sich die Verbindung schlecht, bleiben weniger frei bewegliche Teilchen für den Transport durch die Darmwand übrig."
+      ]
+    ],
+    "sources": [
+      [
+        "Etcheverry und Kollegen · Freisetzung, Resorption und Bioverfügbarkeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429087/"
+      ],
+      [
+        "Institute of Medicine · Aufnahme und Bindung am Beispiel Zink",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222317/"
+      ]
+    ]
+  },
+  {
+    "id": "losses",
+    "short": "Verluste ersetzen",
+    "title": "Warum können 3 mg Verlust eine Zufuhr von 10 mg erfordern?",
+    "lead": "Beim Nährstoff X gelangen 30 % der Zufuhr durch die Darmwand. Wenn wir wissen, wie viel der Körper täglich ersetzen muss, können wir den Weg von der Nahrung ins Körperinnere rückwärts rechnen.",
+    "body": "Dazu betrachten wir einen Erwachsenen, der weder wächst noch seinen Vorrat verändern soll. Im Modell kann sein Körper X nicht selbst herstellen. Die täglichen Verluste und der resorbierte Anteil bleiben für diese Rechnung gleich.",
+    "steps": [
+      [
+        "Woher die ausgeschiedene Menge stammt",
+        "Über Urin, Haut und Verdauungssäfte können Stoffe aus dem Körper verloren gehen. Solche Verluste heißen endogen, also von innen stammend. Verdauungssäfte fließen zum Beispiel aus der Bauchspeicheldrüse in den Darm. Von dem darin enthaltenen X zählt nur der Teil als Verlust, den der Darm nicht wieder aufnimmt."
+      ],
+      [
+        "Welchen Bedarf der Körper hat",
+        "Auch bei knapper Zufuhr lassen sich manche Verluste nicht ganz verhindern. Man nennt sie obligatorisch. In unserem Modell gehen aus dem Körper jeden Tag 3 mg X verloren. Um den Vorrat zu erhalten, müssen täglich im Mittel 3 mg X im Körper ankommen. Das ist hier der physiologische Bedarf."
+      ],
+      [
+        "Welcher Zufuhr das entspricht",
+        "Bei 30 % Resorption liefert jedes Milligramm X aus der Nahrung nur 0,30 mg im Körper. Gesucht ist die Zufuhr, die mit 0,30 multipliziert genau 3 mg/Tag ergibt. Dazu teilen wir 3 mg/Tag durch 0,30. Das ergibt einen Bedarf aus der Nahrung von 10 mg/Tag."
+      ]
+    ],
+    "example": [
+      "Zwei Wege zur gleichen Bilanz",
+      "Von 10 mg Zufuhr verlassen 7 mg den Darm, ohne je resorbiert worden zu sein. Weitere 3 mg stammen aus dem Körper. Für die Bilanz, also die Differenz aus Zufuhr und Abgabe, rechnen wir 10 − 7 − 3 = 0 mg. Hinter der Darmwand rechnen wir 3 − 3 = 0 mg. Wer dort noch einmal 7 mg abzieht, zählt dieselbe Menge doppelt."
+    ],
+    "check": [
+      "Was passiert mit dem Bedarf aus der Nahrung, wenn bei gleichen Verlusten 60 % von X durch die Darmwand gelangen?",
+      "3 mg/Tag ÷ 0,60 = 5 mg/Tag. Der physiologische Bedarf bleibt gleich. Bei doppelt so hohem resorbiertem Anteil reicht im Modell die halbe Zufuhr."
+    ],
+    "related": [
+      [
+        "Physik · Systemgrenze",
+        "Je nachdem, wo du die Grenze ziehst, erfasst du unterschiedliche Zu- und Abgänge. Für die Rechnung hinter der Darmwand zählt nur, was diese Grenze tatsächlich passiert oder den Körper auf anderem Weg verlässt."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Körpereigene Verluste und erforderliche Resorption am Beispiel Zink",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222317/"
+      ],
+      [
+        "EFSA · Grundlagen zur Ableitung von Referenzwerten",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/1458"
+      ]
+    ]
+  },
+  {
+    "id": "stores",
+    "short": "Vorräte im Körper",
+    "title": "Was passiert an einem Tag, an dem weniger ankommt als verloren geht?",
+    "lead": "Der Körper verliert im Modell täglich 3 mg X. Am ersten Tag gelangen nur 2 mg durch die Darmwand. Woher kommt das fehlende Milligramm?",
+    "body": "Am Morgen sind bereits 20 mg X im Körper vorhanden. Aus diesem Vorrat stammt das fehlende Milligramm. Wir zählen hier alles verfügbare X im Körper zusammen, unabhängig davon, in welchem Gewebe es steckt.",
+    "steps": [
+      [
+        "Bestand und Veränderung",
+        "Der Bestand ist die Menge zu einem bestimmten Zeitpunkt. Die Bilanz beschreibt, wie sie sich über einen Zeitraum verändert. Ziehe von der Menge, die in diesem Zeitraum im Körper ankommt, die Verluste aus dem Körper ab. Am ersten Tag ergibt das 2 mg − 3 mg = −1 mg."
+      ],
+      [
+        "Ein Tag baut auf dem anderen auf",
+        "Addiere die Bilanz zum Anfangsbestand. Nach dem ersten Tag bleiben 20 mg − 1 mg = 19 mg. Am zweiten Tag werden 5 mg resorbiert. Nach Abzug von 3 mg Verlust kommen 2 mg zum Bestand hinzu. Wir starten mit den 19 mg vom Vorabend und erreichen 21 mg."
+      ],
+      [
+        "Die Grenzen des Ausgleichs",
+        "Am dritten Tag kommen wieder 2 mg an und 3 mg gehen verloren. Damit bleiben 20 mg. Ein verfügbarer Vorrat kann solche Unterschiede überbrücken. Wie viel ein Körper speichern und wieder freigeben kann, hängt vom Stoff ab. Bei echten Nährstoffen können sich auch die Resorption und die Verluste an den Bestand anpassen."
+      ]
+    ],
+    "example": [
+      "Drei Tage in einer Rechnung",
+      "Insgesamt hat der Körper 2 + 5 + 2 = 9 mg X aufgenommen und 3 × 3 mg = 9 mg verloren. Die Bilanz über drei Tage beträgt 0 mg. Daraus lässt sich weder der niedrigste Zwischenstand ablesen noch entscheiden, ob 20 mg überhaupt ein ausreichender Vorrat sind. Dafür fehlt uns ein Kriterium, also ein Merkmal, an dem wir ausreichende Versorgung erkennen."
+    ],
+    "check": [
+      "Verteile die gleichen 9 mg anders. Zuerst kommen 2 mg an, dann 2 mg, zuletzt 5 mg. Was verändert sich bei gleichem Anfangsbestand und gleichen Verlusten?",
+      "Die Abendbestände betragen 19, 18 und 20 mg. Der Endbestand bleibt gleich, aber der tiefste Abendbestand ist mit 18 mg um 1 mg niedriger."
+    ],
+    "related": [
+      [
+        "Mathematik · Partialsummen",
+        "Eine Partialsumme addiert nur die ersten Glieder einer Reihe. Addierst du die Tagesbilanzen bis zu einem bestimmten Abend zum Anfangsbestand, erhältst du den Bestand an diesem Abend."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Wie der Versorgungszustand die Aufnahme und Ausscheidung beeinflusst",
+        "https://www.ncbi.nlm.nih.gov/books/NBK221371/"
+      ],
+      [
+        "EFSA · Referenzwerte und die zeitliche Betrachtung der Zufuhr",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ]
+    ]
+  },
+  {
+    "id": "criterion",
+    "short": "Kriterien für den Bedarf",
+    "title": "Woran erkennt man, ob ein Vorrat ausreicht?",
+    "lead": "Wenn Zu- und Abgänge gleich groß sind, bleibt jeder Anfangsbestand im Modell stabil. Das gilt für 20 mg X ebenso wie für 5 mg. Wie entscheiden wir, welcher Bestand die Arbeit der Zellen ermöglicht?",
+    "body": "Dafür brauchen wir eine Beobachtung, die uns etwas über die Wirkung des Nährstoffs verrät. Beim Vitamin C lassen sich drei verschiedene Fragen untersuchen. Jede kann zu einer anderen Einschätzung der nötigen Zufuhr führen.",
+    "steps": [
+      [
+        "Bleiben Mangelzeichen aus?",
+        "Bei schwerem Vitamin-C-Mangel gelingt der Aufbau stabiler Kollagenfasern nur noch eingeschränkt. Das Bindegewebe verliert an Festigkeit. Die dadurch entstehende Krankheit heißt Skorbut. Man kann untersuchen, welche Zufuhr ihre typischen Zeichen verhindert. Wie groß der Vorrat darüber hinaus ist, bleibt dabei offen."
+      ],
+      [
+        "Bleibt ein bestimmter Vorrat erhalten?",
+        "Das Blutplasma ist der flüssige Teil des Blutes, in dem die Blutzellen schwimmen. Die Vitamin-C-Menge je Liter Plasma liefert Hinweise auf den Vorrat im Körper. Die Europäische Behörde für Lebensmittelsicherheit (EFSA) fragte 2013 bei gesunden Erwachsenen, welche Zufuhr die Verluste ausgleicht und einen als ausreichend bewerteten Vorrat erhält. Als Anhaltspunkt diente die Konzentration im Plasma vor dem Essen nach einer Nahrungspause."
+      ],
+      [
+        "Wann flacht die Kurve ab?",
+        "Erhöht man in einer Untersuchung die Zufuhr schrittweise, kann die gemessene Konzentration zunächst stark und später kaum noch steigen. Der flache Abschnitt heißt Plateau. Er deutet auf eine Sättigung der untersuchten Flüssigkeit oder Zellen hin. Ob eine weitere Steigerung der Zufuhr die Gesundheit verbessert, müsste man gesondert untersuchen."
+      ]
+    ],
+    "example": [
+      "Zwei Messorte bei denselben Menschen",
+      "Levine und sein Team untersuchten 1996 sieben gesunde Freiwillige. Bei mehreren Arten weißer Blutzellen erreichte die Vitamin-C-Konzentration bereits bei geringerer Zufuhr ein Plateau als im Blutplasma. Schon für die Frage nach der Sättigung muss man also angeben, wo man misst. Die kleine Studie liefert dafür ein Beispiel."
+    ],
+    "check": [
+      "Eine Studie berichtet nur, dass bei einer bestimmten Zufuhr keine Anzeichen von Skorbut auftraten. Kannst du daraus schließen, dass die Konzentration im Plasma schon ein Plateau erreicht hatte?",
+      "Nein. Dafür müsste man die Plasmakonzentration bei verschiedenen Zufuhrmengen vergleichen und prüfen, ob sie bei höherer Zufuhr noch steigt. Die Beobachtung beantwortet nur die Frage nach sichtbaren Mangelzeichen im untersuchten Zeitraum."
+    ],
+    "related": [
+      [
+        "Wissenschaftstheorie · Operationalisierung",
+        "Damit eine Aussage prüfbar wird, übersetzt man einen Begriff wie „ausreichend“ in eine konkrete Beobachtung und legt fest, welches Ergebnis dafür zählt."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Herleitung der Referenzwerte für Vitamin C bei Erwachsenen, 2013",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/3418"
+      ],
+      [
+        "Levine und Kollegen · Vitamin C in Plasma und Blutzellen, 1996",
+        "https://pubmed.ncbi.nlm.nih.gov/8623000/"
+      ],
+      [
+        "National Institutes of Health · Kollagenbildung und Skorbut",
+        "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+      ]
+    ]
+  }
+]

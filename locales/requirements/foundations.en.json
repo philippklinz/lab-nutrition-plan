@@ -1,0 +1,370 @@
+[
+  {
+    "id": "need",
+    "short": "Nutrient requirements",
+    "title": "What does “100%” on a bottle tell you about nutrient requirements?",
+    "lead": "Imagine a drink with “100% per glass” next to vitamin C on the label. A hundred per cent means the whole of something. What is the whole in this case?",
+    "body": "The figure compares the vitamin C in a glass with a fixed amount used for food labelling. To understand how much someone needs, we first have to ask how the body uses vitamin C.",
+    "steps": [
+      [
+        "What a nutrient does",
+        "A nutrient is a substance in food that the body uses to supply energy, build tissues or help cells do their work. In the skin, for instance, cells make fibres from a protein called collagen. The fibres give the skin strength. Vitamin C helps cells modify the building blocks of collagen so they can form stable fibres. Humans cannot make their own vitamin C."
+      ],
+      [
+        "How much is enough",
+        "The amount you consume in food and drink is your intake. A dietary requirement is the lowest regular intake that meets a particular bodily need under specified conditions. One aim might be to keep the amount of a nutrient in the body at a certain level. During growth the body also needs material to build new tissue."
+      ],
+      [
+        "What is already in the body",
+        "Nutritional status describes how well supplied the body is with a nutrient at a given time. Researchers might assess it by measuring how much of the nutrient a blood sample contains or how well a particular bodily process works. What a person has eaten over recent weeks can influence those findings."
+      ]
+    ],
+    "example": [
+      "Same drink, different histories",
+      "Two people each drink a full glass of the same drink. They get equal amounts of vitamin C from it. One had plenty of vitamin C in their body beforehand and the other had little. The difference may persist after they drink. The label reads the same for both."
+    ],
+    "check": [
+      "Two people consumed equal amounts of vitamin C yesterday. Which of the three quantities can we compare and which questions remain open?",
+      "Their intake yesterday was the same. To compare requirements we need to know about their circumstances and the criterion used. To assess their status we also lack information about the amount of vitamin C already present in their bodies."
+    ],
+    "related": [
+      [
+        "Mathematics · Percentage base",
+        "One per cent is one hundredth of a reference quantity, called the base. Two figures of 100% can refer to very different amounts if the bases differ."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Defining a requirement and selecting a criterion",
+        "https://www.nationalacademies.org/read/10872/chapter/6"
+      ],
+      [
+        "National Institutes of Health · Vitamin C and collagen formation",
+        "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+      ],
+      [
+        "Institute of Medicine · Limits of dietary intake data",
+        "https://www.nationalacademies.org/read/9956/chapter/3"
+      ]
+    ]
+  },
+  {
+    "id": "units",
+    "short": "Amount and time",
+    "title": "How can 0.08 and 80,000 describe the same amount?",
+    "lead": "A glass of our imaginary drink contains 0.08 grams of vitamin C. A table might give the same amount as 80,000 micrograms. The numbers differ by a factor of a million.",
+    "body": "Mass tells us how much of a substance we have. The unit determines the size of the pieces we count. The smaller the unit, the more of them we need to describe the same mass.",
+    "steps": [
+      [
+        "From grams to micrograms",
+        "We write one gram as 1 g. The prefix milli means one thousandth. So 1 g contains 1,000 milligrams (mg). Micro means one millionth. One gram equals 1,000,000 micrograms (µg). This makes 1 mg exactly 1,000 µg."
+      ],
+      [
+        "Changing the unit",
+        "To convert grams to milligrams, multiply the number by 1,000. This gives 0.08 × 1,000 = 80 mg. Multiplying by 1,000 again gives 80,000 µg. Check by working backwards. Divide 80,000 by 1,000 for milligrams and by 1,000 once more for grams."
+      ],
+      [
+        "What the slash changes",
+        "Read mg/day as milligrams per day. To get this figure, divide an amount by a period of time. An amount per unit of time is a rate. To recover the total amount from an average rate you need to know how long the rate applies. The symbol d stands for day."
+      ]
+    ],
+    "example": [
+      "One glass in two days",
+      "Someone drinks a glass containing 80 mg of vitamin C on the first day and none on the second. The drink supplies 80 mg over the two days. The average is 80 mg ÷ 2 d = 40 mg/d. Multiplying 40 mg/d by 2 d gives 80 mg again. The daily values were 80 mg and zero, even though the average was 40 mg."
+    ],
+    "check": [
+      "A table gives a total of 0.12 g of a nutrient over three days. What is the daily average in micrograms?",
+      "0.12 g equals 120 mg or 120,000 µg. Dividing by three days gives 40,000 µg/day."
+    ],
+    "related": [
+      [
+        "Physics · Dimensional analysis",
+        "Mass divided by time describes a different quantity from mass alone. Carrying the units through a calculation helps you spot a missing time factor."
+      ]
+    ],
+    "sources": [
+      [
+        "NIST · Prefixes in the International System of Units",
+        "https://www.nist.gov/pml/owm/metric-si-prefixes"
+      ],
+      [
+        "EFSA · Daily intakes and reference values",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ]
+    ]
+  },
+  {
+    "id": "portion",
+    "short": "Glass and bottle",
+    "title": "How much vitamin C is in the glass you pour?",
+    "lead": "The nutrition table says “40 mg of vitamin C per 100 mL”. The glass holds 200 mL and the bottle holds 500 mL. All three figures can be correct.",
+    "body": "Volume is the space a liquid takes up. One millilitre (mL) is one thousandth of a litre (L). The figure per 100 mL tells us how much vitamin C is in a fixed volume.",
+    "steps": [
+      [
+        "A common basis for comparison",
+        "The mass of a substance per unit volume is its mass concentration. Divide 40 mg by 100 mL to obtain 0.4 mg/mL. On average each millilitre contains 0.4 mg of vitamin C. We assume the drink is well mixed and treat the label values as exact in this example."
+      ],
+      [
+        "From concentration to portion",
+        "Here a portion is the amount specified for one glass. A full 200 mL glass holds two lots of 100 mL, giving 2 × 40 mg = 80 mg. For any fill level, multiply the concentration by the volume you poured. For 150 mL that gives 0.4 mg/mL × 150 mL = 60 mg."
+      ],
+      [
+        "What stays in the bottle",
+        "The full bottle contains 5 × 40 mg = 200 mg. After you pour a full glass, 300 mL containing 120 mg remain. The 80 mg in the glass and 120 mg in the bottle add up to the original 200 mg. Dividing the drink between containers leaves the concentration unchanged."
+      ]
+    ],
+    "example": [
+      "A larger glass with the same vitamin C",
+      "You dilute 200 mL of the drink with 100 mL of water containing no vitamin C. The glass now holds 300 mL and still contains 80 mg of vitamin C. Each 100 mL of the mixture contains only 80 mg ÷ 3 ≈ 26.7 mg. The sign ≈ means approximately equal to."
+    ],
+    "check": [
+      "Someone drinks 150 mL of the well-mixed 300 mL dilution. How much vitamin C does that supply?",
+      "Half the liquid contains half the 80 mg, or 40 mg. Using the concentration of the undiluted drink would give an incorrect result of 60 mg."
+    ],
+    "related": [
+      [
+        "Mathematics · Direct proportion",
+        "If you double the volume at a fixed concentration, the mass of the dissolved substance doubles. Dilution with water changes the concentration, so the original value no longer applies."
+      ]
+    ],
+    "sources": [
+      [
+        "European Commission · Information per 100 mL and per portion",
+        "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/food-information-consumers-legislation/nutrition-labelling_en"
+      ],
+      [
+        "Regulation (EU) No 1169/2011 · Articles 31 to 33 on the nutrition declaration",
+        "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/eng"
+      ]
+    ]
+  },
+  {
+    "id": "label",
+    "short": "Label percentages",
+    "title": "What is 80 milligrams exactly 100% of?",
+    "lead": "A glass supplies 80 mg of vitamin C. Whether that counts as 50%, 100% or 200% depends on the amount we divide the 80 mg by.",
+    "body": "The European Union (EU) sets a fixed comparison value for nutrition labelling. Annex XIII of Regulation (EU) No 1169/2011 lists 80 mg of vitamin C as the daily nutrient reference value for adults. Labels often abbreviate nutrient reference value to NRV.",
+    "steps": [
+      [
+        "Two reference quantities in one row",
+        "The 100 mL in the table tells us how much drink we are considering. The 80 mg reference value tells us what to compare its vitamin C content with. The quantities at the top and bottom of the fraction must refer to the same nutrient, expressed in the same unit."
+      ],
+      [
+        "Turning a fraction into a percentage",
+        "In 100 mL there are 40 mg of vitamin C. The fraction 40 mg ÷ 80 mg gives 0.5. The milligrams cancel out. Multiply by 100 to get the percentage, which is 50%. For the 200 mL glass, 80 mg ÷ 80 mg = 1, or 100%."
+      ],
+      [
+        "What the pack shows",
+        "The nutrition table on our prepacked drink gives both the amount and the percentage for vitamin C per 100 mL. It can also include a column per portion. The pack must then identify the portion size and the number of portions it contains. Here the bottle holds 500 mL ÷ 200 mL = 2.5 portions."
+      ]
+    ],
+    "example": [
+      "More than a hundred per cent",
+      "The whole bottle contains 200 mg. Dividing by 80 mg gives 2.5, or 250% of the reference value. We now know the contents relative to a fixed amount. The percentage alone cannot tell us whether a particular intake is sufficient or might be too high over time."
+    ],
+    "check": [
+      "Another drink supplies 75% of the same vitamin C reference value per portion. What do you know about the amount and what do you still need to compare the drinks per 100 mL?",
+      "Seventy-five hundredths of 80 mg gives 0.75 × 80 mg = 60 mg per portion. To compare concentrations, you also need the volume of that portion."
+    ],
+    "related": [
+      [
+        "Law · Annexes to an EU regulation",
+        "Articles 32 and 33 set out how the information is presented. Annex XIII, Part A contains the table of reference values. Together they explain the percentage."
+      ]
+    ],
+    "sources": [
+      [
+        "Regulation (EU) No 1169/2011 · Articles 32 and 33 and Annex XIII, Part A",
+        "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/eng"
+      ],
+      [
+        "EFSA · Questions that dietary reference values can answer",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ]
+    ]
+  },
+  {
+    "id": "absorption",
+    "short": "Intestinal absorption",
+    "title": "How much of a nutrient crosses the gut wall?",
+    "lead": "Two meals supply the same amount of a nutrient. In one meal it is tightly bound to other components. What happens if digestion releases only some of it?",
+    "body": "We now switch from vitamin C to a fictional nutrient X so we can examine each step separately. All figures for X are invented. How much vitamin C from our drink reaches the blood is still an open question.",
+    "steps": [
+      [
+        "A boundary inside the gut",
+        "After you swallow food, it passes through the stomach into the small intestine. It is now in the hollow space inside a long tube. Before the blood can carry X to other organs, X has to cross the intestinal wall. This transfer from the gut into the body is called absorption."
+      ],
+      [
+        "From food to cells",
+        "Digestion must first release X from the food. Another substance may bind X in a way that makes it hard to cross the intestinal wall. Once absorbed, X must also be in a form that cells can use or store. The fraction of intake available for these purposes is its bioavailability."
+      ],
+      [
+        "Which fraction are we calculating?",
+        "For X we assume that the entire absorbed amount is usable. Of the 10 mg in the meal, 3 mg cross the intestinal wall. The fraction absorbed is 3 mg ÷ 10 mg = 0.30 or 30%. In this model, the remaining 7 mg leave the gut in the stool."
+      ]
+    ],
+    "example": [
+      "Equal content, different binding",
+      "From meal A the body absorbs 30% of the 10 mg. Tighter binding in meal B brings this down to 20%. The first meal delivers 10 mg × 0.30 = 3 mg and the second 10 mg × 0.20 = 2 mg. For real nutrients the fraction can also vary with the amount consumed and the person’s nutritional status."
+    ],
+    "check": [
+      "Meal C provides 15 mg of X, of which 20% crosses the gut wall. Which of the other meals delivers the same amount after absorption?",
+      "15 mg × 0.20 = 3 mg. The body absorbs as much from C as from A. Here the greater amount eaten exactly offsets the smaller fraction absorbed."
+    ],
+    "related": [
+      [
+        "Chemistry · Solubility and binding",
+        "A dissolved substance can combine with another. If the resulting compound dissolves poorly, fewer free particles remain available for transport across the intestinal wall."
+      ]
+    ],
+    "sources": [
+      [
+        "Etcheverry and colleagues · Release, absorption and bioavailability",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429087/"
+      ],
+      [
+        "Institute of Medicine · Absorption and binding using the example of zinc",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222317/"
+      ]
+    ]
+  },
+  {
+    "id": "losses",
+    "short": "Replacing losses",
+    "title": "Why might a loss of 3 mg require an intake of 10 mg?",
+    "lead": "For nutrient X, 30% of the intake crosses the intestinal wall. Once we know how much the body needs to replace each day, we can work backwards to the amount needed in food.",
+    "body": "Consider an adult who has finished growing and aims to maintain the same amount of X in the body. In the model the body cannot make X. We hold daily losses and the fraction absorbed constant for this calculation.",
+    "steps": [
+      [
+        "Where the lost material comes from",
+        "Substances can leave the body in urine, through the skin or in digestive fluids. We call such losses endogenous, meaning they originate inside the body. For example, digestive juices flow from the pancreas into the gut. Of the X they contain, only the part that escapes reabsorption counts as a loss."
+      ],
+      [
+        "How much the body needs",
+        "Some losses are unavoidable even when intake is low. These are called obligatory losses. In our model the body loses 3 mg of X each day. To maintain its stores the body must absorb an average of 3 mg of X a day. That is the physiological requirement here."
+      ],
+      [
+        "What this means for intake",
+        "With 30% absorption, each milligram of X in food delivers just 0.30 mg to the body. We want the intake that gives exactly 3 mg/day when multiplied by 0.30. Divide 3 mg/day by 0.30 to obtain a dietary requirement of 10 mg/day."
+      ]
+    ],
+    "example": [
+      "Two ways to calculate the same balance",
+      "Of the 10 mg consumed, 7 mg leave the intestine without ever being absorbed. Another 3 mg come from inside the body. For the balance, which is the difference between intake and output, we calculate 10 − 7 − 3 = 0 mg. Beyond the intestinal wall we calculate 3 − 3 = 0 mg. Subtracting 7 mg again at this stage would count the same amount twice."
+    ],
+    "check": [
+      "What happens to the dietary requirement if 60% of X crosses the gut wall and the losses stay the same?",
+      "3 mg/day ÷ 0.60 = 5 mg/day. The physiological requirement stays the same. In the model, doubling the fraction absorbed halves the intake needed."
+    ],
+    "related": [
+      [
+        "Physics · System boundaries",
+        "Where you draw the boundary determines which inputs and outputs to record. Beyond the gut wall, count only the substances that cross that boundary or leave the body by another route."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Endogenous losses and the need for absorbed zinc",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222317/"
+      ],
+      [
+        "EFSA · Principles for deriving dietary reference values",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/1458"
+      ]
+    ]
+  },
+  {
+    "id": "stores",
+    "short": "Body stores",
+    "title": "What happens on a day when losses exceed absorption?",
+    "lead": "Our model body loses 3 mg of X each day. Only 2 mg crosses the intestinal wall on day one. Where does the missing milligram come from?",
+    "body": "At the start of the day the body already contains 20 mg of X. The missing milligram comes from this store. We count all the available X in the body together, regardless of which tissue contains it.",
+    "steps": [
+      [
+        "The amount and its change",
+        "The stock is the amount present at a particular moment. The balance describes its change over a period of time. Subtract the losses from the amount entering the body during that period. For day one this gives 2 mg − 3 mg = −1 mg."
+      ],
+      [
+        "Each day builds on the last",
+        "Add the balance to the starting amount. After day one, 20 mg − 1 mg = 19 mg remain. On day two the body absorbs 5 mg. After a loss of 3 mg, the store gains 2 mg. We start with the previous evening’s 19 mg and reach 21 mg."
+      ],
+      [
+        "How far the buffer can stretch",
+        "On day three the body again absorbs 2 mg and loses 3 mg. That leaves 20 mg. An accessible store can bridge these gaps. How much the body can store and release depends on the substance. With real nutrients, absorption and losses can also adjust to the amount already in the body."
+      ]
+    ],
+    "example": [
+      "Three days in one calculation",
+      "The body absorbed 2 + 5 + 2 = 9 mg of X in total and lost 3 × 3 mg = 9 mg. The three-day balance is 0 mg. This tells us neither the lowest amount present in the meantime nor whether a store of 20 mg is adequate. We still need a criterion, a feature by which we can recognise adequate supply."
+    ],
+    "check": [
+      "Distribute the same 9 mg differently. Start with 2 mg, then 2 mg, then 5 mg. What changes if the initial store and losses stay the same?",
+      "The evening amounts are 19, 18 and 20 mg. The final amount is unchanged, but the lowest evening amount has fallen by 1 mg to 18 mg."
+    ],
+    "related": [
+      [
+        "Mathematics · Partial sums",
+        "A partial sum adds just the first few terms of a series. Add the daily balances up to a particular evening to the initial store to find the amount on that evening."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · How nutritional status influences absorption and excretion",
+        "https://www.ncbi.nlm.nih.gov/books/NBK221371/"
+      ],
+      [
+        "EFSA · Reference values and the timescale of intake",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ]
+    ]
+  },
+  {
+    "id": "criterion",
+    "short": "Adequacy criteria",
+    "title": "How can we tell whether a store is sufficient?",
+    "lead": "When inputs and losses match, any initial store remains stable in the model. That holds for 20 mg of X just as it does for 5 mg. How can we tell which amount allows cells to do their work?",
+    "body": "We need an observation that tells us something about how the nutrient works. For vitamin C we can investigate three different questions. Each may lead to a different estimate of the intake needed.",
+    "steps": [
+      [
+        "Are signs of deficiency absent?",
+        "When the body is severely short of vitamin C, it becomes harder to form stable collagen fibres. Connective tissue loses strength. The resulting disease is called scurvy. Researchers can investigate the intake that prevents its characteristic signs. This still leaves open how much vitamin C the body holds in reserve."
+      ],
+      [
+        "Can the body maintain a particular store?",
+        "Plasma is the liquid part of blood in which the blood cells are suspended. The amount of vitamin C per litre of plasma gives clues about the total amount in the body. In 2013 the European Food Safety Authority (EFSA) asked what intake would replace losses and maintain an adequate body pool in healthy adults. The panel used the concentration in plasma after a period without food as an indicator."
+      ],
+      [
+        "When does the curve flatten?",
+        "As intake rises in steps in a study, a measured concentration may first rise steeply and then barely change. The flat section is called a plateau. It suggests saturation in the fluid or cells being studied. Whether increasing intake further improves health is a separate question."
+      ]
+    ],
+    "example": [
+      "Two measurements in the same people",
+      "In 1996 Levine and colleagues studied seven healthy volunteers. Vitamin C concentration in several types of white blood cell reached a plateau at a lower intake than the concentration in plasma did. This small study illustrates why even a question about saturation requires us to specify where we measure it."
+    ],
+    "check": [
+      "A study reports only that participants showed no signs of scurvy at a particular intake. Can you conclude that plasma concentration had already reached a plateau?",
+      "No. You would need to compare plasma concentrations at different intakes and check whether they still rise as intake increases. The observation only answers the question about visible signs of deficiency during the study period."
+    ],
+    "related": [
+      [
+        "Philosophy of science · Operationalisation",
+        "To make a claim testable, translate a concept such as adequacy into a specific observation and define which result would count as adequate."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Deriving adult vitamin C reference values, 2013",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/3418"
+      ],
+      [
+        "Levine and colleagues · Vitamin C in plasma and blood cells, 1996",
+        "https://pubmed.ncbi.nlm.nih.gov/8623000/"
+      ],
+      [
+        "National Institutes of Health · Collagen formation and scurvy",
+        "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+      ]
+    ]
+  }
+]

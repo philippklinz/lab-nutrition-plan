@@ -1,0 +1,331 @@
+{
+  "need": [
+    "Vitamin C im Glas",
+    "EU-Referenzwert · 100 %",
+    "Persönlicher Bedarf unbekannt",
+    "Das Etikett vergleicht zwei Mengen. Wie viel Vitamin C ein bestimmter Mensch braucht, ist dabei noch offen."
+  ],
+  "units": [
+    "Vitamin C · 0 bis 200 mg",
+    "Ein Feld entspricht 10 mg",
+    "Alle drei Angaben beschreiben dieselbe Masse. Ändert sich die Einheit, ändert sich die Zahl der Einheiten."
+  ],
+  "portion": [
+    "Portion",
+    "Rest",
+    "Volumen · je 0 bis 500 mL",
+    "Jeder Strich entspricht 100 mL. Beide Gefäße enthalten dasselbe Getränk mit 40 mg Vitamin C je 100 mL."
+  ],
+  "label": [
+    "Menge in einer Portion",
+    "EU-Referenzwert",
+    "Jeweils 0 bis 160 mg Vitamin C",
+    "Die Mitte beider Balken markiert 80 mg. Eine Portion mit doppelt so viel Vitamin C hat den doppelten Prozentwert."
+  ],
+  "absorption": [
+    "Verzehrte Menge X",
+    "Aufteilung im Darm",
+    "Jeweils 0 bis 20 mg",
+    "Türkis zeigt, wie viel X die Darmwand passiert. Gold bleibt im Darm. Was später in den Zellen genutzt wird, erfasst die Rechnung nicht."
+  ],
+  "losses": [
+    "Verlust aus dem Körper",
+    "Dazu nötige Zufuhr",
+    "Jeweils 0 bis 50 mg/d",
+    "Der türkise Anteil ersetzt den Verlust von X. Gold ist der Teil der Zufuhr, der nicht aufgenommen wird. Die Quote bleibt bei jeder Menge gleich."
+  ],
+  "stores": [
+    "Vorrat an X in mg",
+    "Tage seit Beginn",
+    "An Tag 0 sind 20 mg vorhanden. Täglich gehen 3 mg verloren. An Tag 1 und 3 kommen jeweils 2 mg im Körper an. Die Linien verbinden Tageswerte."
+  ],
+  "criterion": [
+    "Vergleiche, woran die Forschung eine ausreichende Zufuhr erkennt.",
+    [
+      "Vitamin C in der Nahrung",
+      "Beobachtung von Symptomen",
+      "Messung im Blut",
+      "Zeichen von Skorbut?",
+      "Weiterer Anstieg im Plasma?"
+    ],
+    [
+      "Mangelzeichen",
+      "Bei sehr geringer Zufuhr können typische Beschwerden auftreten. Ihr Ausbleiben sagt noch wenig über den Vorrat im Körper."
+    ],
+    [
+      "Konzentration",
+      "Ein Anstieg der Zufuhr verändert den Messwert im Blut ab einem gewissen Punkt nur noch wenig. Dieser Punkt beantwortet eine andere Frage."
+    ]
+  ],
+  "balance": [
+    "Zufuhr · 0 bis 13 g N/d",
+    "Verluste · 0 bis 13 g N/d",
+    "Bilanz · −3 bis +3 g N/d",
+    "N steht für Stickstoff",
+    "Blau steht für Urin, Violett für 1 g Stickstoff im Stuhl und Gold für sonstige Verluste. Die untere Skala hat ihren Nullpunkt in der Mitte."
+  ],
+  "protein": [
+    "Mittlerer Bedarf · 0,66 g/(kg·d)",
+    "Referenzzufuhr · 0,83 g/(kg·d)",
+    "Protein · je 0 bis 90 g/d",
+    "Die EFSA bezieht beide Größen auf ein Kilogramm Körpermasse gesunder Erwachsener. Die Balken zeigen die Tagesmengen für eine fiktive Körpermasse."
+  ],
+  "factorial": [
+    "Im Körper benötigt",
+    "Mit der Nahrung zugeführt",
+    "Jeweils 0 bis 30 mg X pro Tag",
+    "Blau ersetzt 3 mg Verlust. Türkis kommt für Wachstum hinzu. Gold passiert die Darmwand nicht. Im Modell wird der gesamte aufgenommene Anteil genutzt."
+  ],
+  "response": [
+    "Messsignal in Modellpunkten",
+    "Zufuhr von X in mg/d",
+    "Bis zum Knick bei 10 mg/d steigt der Messwert je zusätzlichem Milligramm um zwei Punkte. Danach bleibt dieser Messwert gleich."
+  ],
+  "spread": [
+    "Bedarf von vier Personen",
+    "X in mg/d",
+    "Jeder Punkt steht für eine Person. Die waagrechten Linien zeigen die Abstände zum Mittelwert von 10 mg/d. Je zwei Personen haben denselben Bedarf."
+  ],
+  "average": [
+    "Bedarf an X in mg/d",
+    "Vier Personen",
+    "Die Linie zeigt die Zufuhr, die alle vier erhalten. Türkis markiert, wessen Bedarf sie deckt. Gold steht für einen höheren Bedarf."
+  ],
+  "coverage": [
+    "Verteilung des Bedarfs",
+    "Bedarf an X in mg/d",
+    "Die senkrechte Linie markiert den Mittelwert plus die gewählte Zahl von Standardabweichungen. Der goldene Rest der Fläche entspricht dem Anteil mit höherem Bedarf."
+  ],
+  "skew": [
+    "Zehn Personen nach Bedarf geordnet",
+    "Bedarf an X in mg/d",
+    "Die Linie markiert den kleinsten beobachteten Wert, der mindestens den gewählten Anteil abdeckt. Alle Punkte auf der Linie zählen mit."
+  ],
+  "adequate": [
+    "Vergleiche einen Getränkezettel mit der vollständigen Zufuhr im Beispiel.",
+    [
+      "Wasser in der Ernährung",
+      "Getränke",
+      "Essen",
+      "Beitrag aus Speisen unbekannt",
+      "Zusammen 2,0 L"
+    ],
+    [
+      "Getränke",
+      "Die Liste der Getränke erfasst 1,4 L. Der dunkle Teil bleibt in dieser Ansicht unbekannt."
+    ],
+    [
+      "Alle Quellen",
+      "Die Speisen liefern weitere 0,6 L Wasser. Erst die Summe umfasst dieselben Quellen wie der AI der EFSA für Gesamtwasser."
+    ]
+  ],
+  "range": [
+    "Tagesenergie · 0 bis 2 800 kcal",
+    "Kohlenhydratanteil · 0 bis 100 %",
+    "Markierungen bei 45 und 60 %",
+    "Oben siehst du die Energie aus Kohlenhydraten in Türkis und die übrige Energie in Blau. Unten siehst du den Anteil an der jeweiligen Tagesenergie."
+  ],
+  "energy": [
+    "Grundumsatz",
+    "Gesamter Energieumsatz",
+    "Jeweils 0 bis 4 500 kcal/d",
+    "Der blaue Anteil ist in beiden Balken gleich. Türkis umfasst den gesamten Mehrverbrauch über den Grundumsatz hinaus, einschließlich der Verarbeitung der Nahrung."
+  ],
+  "stages": [
+    "Vergleiche, auf welche Zeiträume sich die Zuschläge zum Protein-PRI beziehen.",
+    [
+      "Schwangerschaft · EFSA 2012",
+      "Stillzeit · EFSA 2012",
+      "Erstes Drittel",
+      "Zweites Drittel",
+      "Letztes Drittel",
+      "Erste sechs Monate",
+      "Danach"
+    ],
+    [
+      "Schwangerschaft",
+      "Jeder Balken zeigt nur den Zuschlag im jeweiligen Drittel auf einer Skala bis 30 g pro Tag. Er wird einmal zur Ausgangsmenge addiert."
+    ],
+    [
+      "Stillzeit",
+      "Die Zuschläge beziehen sich auf die Milchbildung im jeweiligen Zeitraum. Auf der Skala bis 30 g pro Tag gilt immer nur eine Zeile."
+    ]
+  ],
+  "zinc": [
+    "Zink · Referenzzufuhr in mg/d",
+    "Phytatzufuhr in mg/d",
+    "Jedes Paar zeigt die EFSA-Werte für erwachsene Frauen links und Männer rechts. Das helle Paar gehört zur gewählten Phytatmenge. Schwangerschaft und Stillzeit sind ausgenommen."
+  ],
+  "upper": [
+    "Magnesium insgesamt",
+    "Für den UL gezählte Menge",
+    "Jeweils 0 bis 750 mg/d",
+    "Blau ist natürlich enthaltenes Magnesium aus Lebensmitteln, Gold stammt im Beispiel aus einem leicht löslichen Magnesiumsalz in einem Präparat. Die Linie markiert 250 mg/d."
+  ],
+  "uncertainty": [
+    "Ausgangspunkt · 90 mg/d",
+    "Abgeleitete Obergrenze",
+    "X · jeweils 0 bis 90 mg/d",
+    "Oben wird der fiktive Ausgangswert in gleich große Abschnitte zerlegt. Ein Abschnitt entspricht dem Ergebnis der Division durch den Unsicherheitsfaktor."
+  ],
+  "authorities": [
+    "Vergleiche je eine Tagesmenge Vitamin C. Alle Balken reichen bis 120 mg.",
+    [
+      "Frauen · Erwachsene",
+      "Männer · Erwachsene",
+      "EU-Etikett",
+      "EFSA · AR",
+      "EFSA · PRI"
+    ],
+    [
+      "Frauen",
+      "Für erwachsene Frauen außerhalb von Schwangerschaft und Stillzeit fallen die beiden ersten Zahlen zusammen. Sie haben trotzdem verschiedene Aufgaben."
+    ],
+    [
+      "Männer",
+      "Die Bezugsgröße auf dem Etikett bleibt gleich. Für erwachsene Männer setzt die EFSA einen höheren AR und PRI an."
+    ]
+  ],
+  "usual": [
+    "Menge X je Tag in mg",
+    "Tag der Erhebung",
+    "Der goldene Strich zeigt den Mittelwert der bisher berücksichtigten Tage in Türkis. Die übrigen Tage sind abgedunkelt."
+  ],
+  "records": [
+    "Die Linie markiert heute. Welche Zeit erfasst die jeweilige Methode?",
+    [
+      "Rückblick",
+      "Protokoll",
+      "Häufigkeitsfragebogen",
+      "Heute",
+      "Früher",
+      "Später",
+      "Was gab es gestern?",
+      "Was esse ich gerade?",
+      "Wie oft im letzten Monat?"
+    ],
+    [
+      "Rückblick",
+      "Das Interview rekonstruiert einen vergangenen Tag. Es hängt davon ab, woran sich die Person erinnert."
+    ],
+    [
+      "Protokoll",
+      "Ab heute hält die Person Mahlzeiten zeitnah fest. Die Beobachtung selbst kann das Essen beeinflussen."
+    ],
+    [
+      "Häufigkeit",
+      "Hier steht jedes Feld für einen längeren Zeitabschnitt. Die Antwort fasst viele Gelegenheiten zu einer Häufigkeit zusammen."
+    ]
+  ],
+  "bias": [
+    "Tatsächlich verzehrt",
+    "Aus dem Protokoll berechnet",
+    "Jeweils 0 bis 15 mg X",
+    "Die Mahlzeit enthält 150 g eines Lebensmittels mit 8 mg X je 100 g. Im Protokoll kann sowohl die Menge als auch der hinterlegte Gehalt abweichen."
+  ],
+  "variance": [
+    "Standardabweichung in mg/d",
+    "Zahl unabhängiger Tage",
+    "Türkis zeigt, wie stark die Mittelwerte derselben Person schwanken. Gold enthält zusätzlich die Unterschiede zwischen Menschen. Die Punkte markieren die gewählte Zahl an Tagen."
+  ],
+  "individual": [
+    "Verteilung des Bedarfs",
+    "Bedarf an X in mg/d",
+    "Die Linie ist die als bekannt angenommene übliche Zufuhr. Die goldene Fläche rechts zeigt, wie oft ein zufällig gezogener Bedarf darüber läge."
+  ],
+  "confidence": [
+    "Standardnormalverteilung",
+    "Abstand in Standardabweichungen",
+    "Die Linie markiert die standardisierte Differenz. Die türkise Fläche links davon entspricht dem einseitigen Vertrauensniveau im Modell."
+  ],
+  "status": [
+    "Betrachte zwei Einflüsse auf dieselbe Messgröße.",
+    [
+      "Gespeichertes Eisen",
+      "Ferritin im Blut",
+      "Entzündungsreaktion",
+      "Einfluss der Speicher"
+    ],
+    [
+      "Eisenspeicher",
+      "Das im Blut gemessene Ferritin gibt unter geeigneten Bedingungen Hinweise auf die Größe der Eisenspeicher."
+    ],
+    [
+      "Entzündung",
+      "Eine Entzündung kann den Wert zusätzlich erhöhen. Aus dem Messwert allein lässt sich der Beitrag der beiden Einflüsse dann nicht trennen."
+    ]
+  ],
+  "sources": [
+    "Alle Quellen · 0 bis 32 mg/d",
+    "Nur zugesetzte Mengen · 0 bis 32 mg/d",
+    "Violett markiert 30 mg/d",
+    "Blau steht für 8 mg aus übrigen Lebensmitteln plus 1 mg im Produkt. Gold wurde dem Produkt zugesetzt. Türkis kommt aus einem Präparat. Für X gilt die fiktive Obergrenze für alle Quellen zusammen."
+  ],
+  "population": [
+    "Übliche Zufuhr von X in mg/d",
+    "Personen nach Zufuhr geordnet",
+    "Die Linie markiert 10 mg/d. Gold liegt streng darunter. Der Mittelwert der fünf Zufuhren beträgt bei jeder Einstellung 12 mg/d."
+  ],
+  "cutpoint": [
+    "Zehn übliche Zufuhren",
+    "Zufuhr von X in mg/d",
+    "Je ein Punkt steht für eine Person. Gold zählt nur Werte links der Linie. Die Linie ist frei verschiebbar, um die Wahl des Schwellenwerts zu untersuchen."
+  ],
+  "probability": [
+    "Personen je Zufuhrgruppe",
+    "Übliche Zufuhr von X in mg/d",
+    "Die Balkenhöhe zählt Personen. Der goldene Teil zeigt die rechnerisch erwartete Zahl mit ungedecktem Bedarf. Dieser Erwartungswert darf Bruchteile enthalten."
+  ],
+  "correlation": [
+    "Folge den Linien vom Bedarf zur jeweiligen Zufuhr. Alle Mengen sind in mg pro Tag angegeben.",
+    [
+      "Bedarf",
+      "Zufuhr",
+      "0 von 3 unter dem eigenen Bedarf",
+      "1 von 3 unter dem eigenen Bedarf"
+    ],
+    [
+      "Gleich geordnet",
+      "Die Zufuhr ist bei allen drei Personen um 1 mg pro Tag höher als ihr Bedarf."
+    ],
+    [
+      "Umgekehrt",
+      "Die goldene Linie verbindet 12 mg Bedarf mit 9 mg Zufuhr. Nur die Zuordnung hat sich geändert."
+    ]
+  ],
+  "adjustment": [
+    "Verteilung der Zufuhr",
+    "X in mg/d",
+    "Gold zeigt die Verteilung der Erhebungsmittel, Türkis die der üblichen Zufuhr. Die Flächen links von 10 mg/d überlagern sich. Die Rechnung umfasst auch die im Bild abgeschnittenen Ränder der Modellkurven."
+  ],
+  "study": [
+    "Vergleiche zwei Auswertungen derselben US-Erhebung von 2009 bis 2012.",
+    [
+      "Unter dem EAR · 0 bis 100 %",
+      "Mittelwert · 0 bis 150 mg pro Tag",
+      "Natürlich enthalten",
+      "Mit Anreicherung",
+      "Auch mit Präparaten"
+    ],
+    [
+      "Anteil unter EAR",
+      "Newman und Team berechneten für jede Person die Zufuhr aus zunehmend mehr Quellen. Die Balken zeigen geschätzte Anteile in der Bevölkerung."
+    ],
+    [
+      "Mittlere Zufuhr",
+      "Hier steht die Balkenlänge für die mittlere Vitamin-C-Zufuhr. Aus diesem Mittel allein lassen sich die Anteile unter dem EAR nicht zurückrechnen."
+    ]
+  ],
+  "planning": [
+    "Verteilung der üblichen Zufuhr",
+    "X in mg/d",
+    "Gold liegt unter dem mittleren Bedarf von 10 mg/d, Violett über der Obergrenze von 30 mg/d. Der dritte Wert berücksichtigt zusätzlich die Bedarfsstreuung. Sehr kleine Anteile runden sich auf 0 %."
+  ],
+  "verdict": [
+    "Ein Glas · EU-Wert 80 mg",
+    "Tagesmittel · AR 90 mg/d",
+    "Tagesmittel · PRI 110 mg/d",
+    "Skala je 0 bis 160 mg",
+    "Gold liefert das Glas. Türkis kommt im Tagesmittel aus anderen Quellen hinzu. Verglichen wird mit der jeweiligen hellen Marke. AR und PRI gelten hier für gesunde erwachsene Männer nach EFSA."
+  ]
+}

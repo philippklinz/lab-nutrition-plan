@@ -1,0 +1,498 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "A class is checking the information on drinks bottles. Which questions can a label answer? The products are fictional. X stands for an imaginary nutrient. Explain your reasoning in the written answers.",
+    "tasks": [
+      {
+        "chapter": "need",
+        "prompt": "After breakfast, Mira says she ate 6 mg of X. Leo says her body must need 6 mg, then. What does Mira know about her breakfast? What would you need to know to check Leo’s claim?",
+        "rubric": [
+          "I identify 6 mg as the amount in the food eaten.",
+          "I explain what a requirement is and why one breakfast cannot tell us what it is."
+        ],
+        "solution": "Mira knows her intake at that meal. To find her requirement, we would need to know how much X her body needs over time to perform a particular task. One breakfast alone cannot tell us that."
+      },
+      {
+        "chapter": "units",
+        "prompt": "Two groups write down the amount of X in the same glass using different units. The first group writes 3 mg. Which answer from the second group matches?",
+        "options": [
+          "30 µg",
+          "300 µg",
+          "3,000 µg",
+          "30,000 µg"
+        ],
+        "correct": 2,
+        "solution": "One milligram is 1,000 micrograms. The smaller unit needs a larger number to describe the same amount. Multiplying 3 by 1,000 µg gives 3,000 µg."
+      },
+      {
+        "chapter": "portion",
+        "prompt": "A bottle says “18 mg of vitamin C per 100 mL”. How many milligrams of vitamin C are in a glass containing 300 mL of this drink?",
+        "answer": 54,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "The glass holds three lots of 100 mL. It contains 3 × 18 mg = 54 mg of vitamin C."
+      },
+      {
+        "chapter": "absorption",
+        "prompt": "Two meals each supply 8 mg of X. Half crosses the gut wall after meal A and a quarter after meal B. What follows?",
+        "options": [
+          "4 mg crosses after A and 2 mg after B.",
+          "8 mg crosses after both meals.",
+          "2 mg crosses after A and 4 mg after B.",
+          "The body must need twice as much X after B."
+        ],
+        "correct": 0,
+        "solution": "Half of 8 mg is 4 mg and a quarter is 2 mg. The meals contain the same amount of X, but different amounts enter the body. The body’s requirement is still unknown."
+      },
+      {
+        "chapter": "stores",
+        "prompt": "A store holds 12 mg of X in the morning. The table shows how much enters and leaves the store over the next two days. How much does it hold on the first and second evenings? Explain what happens to the surplus on the second day.",
+        "table": [
+          [
+            "Day",
+            "In",
+            "Out"
+          ],
+          [
+            "1",
+            "2 mg",
+            "4 mg"
+          ],
+          [
+            "2",
+            "6 mg",
+            "4 mg"
+          ]
+        ],
+        "rubric": [
+          "I calculate the amount left on the first evening.",
+          "I carry that amount forward and explain what the extra 2 mg replaces."
+        ],
+        "solution": "On the first evening 12 + 2 − 4 = 10 mg remains. The second day therefore starts with 10 mg. By evening the store holds 10 + 6 − 4 = 12 mg. The 2 mg surplus on day two exactly replaces the loss on day one."
+      },
+      {
+        "chapter": "stages",
+        "prompt": "A growing child and an adult eat bread from the same loaf. Why would you look at different rows in a table of requirements for the two of them?",
+        "options": [
+          "The amount of nutrients in the bread depends on the age of the person eating it.",
+          "Children always need exactly half the adult amount.",
+          "Only adults need to replace substances that leave the body.",
+          "A growing body also needs materials to build new tissue."
+        ],
+        "correct": 3,
+        "solution": "Both bodies need to replace losses. Growth also involves building new tissue. Choosing the appropriate age group helps account for such differences."
+      },
+      {
+        "chapter": "usual",
+        "prompt": "A notebook lists 4, 10 and 4 mg of X for three days. What is the daily average? Why might the average over the whole year differ?",
+        "rubric": [
+          "I calculate the average over the three days.",
+          "I give a reason why these days might be unrepresentative of the year."
+        ],
+        "solution": "The three days add up to 18 mg, giving an average of 6 mg per day. Perhaps the entries are from a school trip where the food was different from meals at home. In that case the record misses many typical days."
+      },
+      {
+        "chapter": "records",
+        "prompt": "The class wants to find out on how many days the children ate beans in the past four weeks. Which question best captures that information?",
+        "options": [
+          "How big was your portion of beans yesterday?",
+          "On how many days in the past four weeks did you eat beans?",
+          "How often would you like to eat beans next week?",
+          "Which kind of bean do you like best?"
+        ],
+        "correct": 1,
+        "solution": "The second question covers days with beans over the period of interest. Answers depend on how well everyone remembers. They still tell us little about portion sizes."
+      },
+      {
+        "chapter": "sources",
+        "prompt": "The total for all the food eaten in a day is 11 mg of X. This already includes 3 mg from bread. Drinks provide another 4 mg of X. How many milligrams of X does this add up to for the day?",
+        "answer": 15,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "Add 4 mg from drinks to the 11 mg from food to get 15 mg. Adding the 3 mg from bread again would count it twice."
+      },
+      {
+        "chapter": "label",
+        "prompt": "A label says one glass provides “100%” for vitamin C. The reference amount for adults on EU labels is 80 mg. Two children share the glass equally. How much does each child get? Is that exactly half of what each child needs?",
+        "rubric": [
+          "I calculate the amount of vitamin C in half a glass.",
+          "I distinguish the label reference amount from a child’s requirement."
+        ],
+        "solution": "The whole glass supplies 80 mg of vitamin C, so each half supplies 40 mg. That is 50% of the reference amount for adults. The label cannot tell us how much each child needs."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Use measurements to work out which intake meets a specific need. Decide which comparisons make sense for groups. Show your working and units in written calculations. The figures for X come from separate fictional models.",
+    "tasks": [
+      {
+        "chapter": "factorial",
+        "prompt": "In a model of growth the body loses 2.4 mg of X each day. It also needs to retain 0.6 mg of X per day in new tissue. Of the amount eaten, 25% crosses the gut wall. What daily intake exactly covers both components in the model?",
+        "answer": 12,
+        "tolerance": 0,
+        "unit": "mg/d",
+        "solution": "The body needs to absorb 2.4 + 0.6 = 3.0 mg each day. If that is one quarter of intake, intake must be 3.0 ÷ 0.25 = 12 mg/d. This already accounts for the fraction left in the gut."
+      },
+      {
+        "chapter": "balance",
+        "prompt": "A team reports a nitrogen balance of zero for one day. The first analysis omits skin losses. Reconstruct both balances. What can you infer about the long-term protein requirement?",
+        "table": [
+          [
+            "Item",
+            "Nitrogen"
+          ],
+          [
+            "Intake",
+            "12 g"
+          ],
+          [
+            "Urine",
+            "10.5 g"
+          ],
+          [
+            "Faeces",
+            "1.5 g"
+          ],
+          [
+            "Skin",
+            "0.4 g"
+          ]
+        ],
+        "rubric": [
+          "I reconstruct the balance without the missing item.",
+          "I give the sign, amount and unit of the complete balance.",
+          "I explain why these data cannot establish the exact long-term protein requirement."
+        ],
+        "solution": "Omitting skin losses gives 12 − 10.5 − 1.5 = 0 g of nitrogen. Including that loss gives a balance of −0.4 g of nitrogen for the day. Omitting a loss shifts the balance upwards. One day at one intake cannot show the response after adaptation or identify the intake that balances losses over time."
+      },
+      {
+        "chapter": "adequate",
+        "prompt": "Only an adequate intake (AI) is available for X. In one group, 35% have a usual intake below the AI. Which statement do the data support?",
+        "options": [
+          "Exactly 35% fail to meet their requirements.",
+          "The AI equals the group’s average requirement.",
+          "The proportion below the AI is known. The proportion falling short of requirements remains uncertain.",
+          "The other 65% exceed the safe upper level."
+        ],
+        "correct": 2,
+        "solution": "An AI may be based on observed intakes in apparently healthy groups. An appropriate distribution of requirements is missing here, so we cannot estimate the prevalence of inadequate intakes. The AI is not an upper level either."
+      },
+      {
+        "chapter": "coverage",
+        "prompt": "Requirements for X follow a normal distribution. The average requirement (AR) is 15 mg/d and the coefficient of variation is 10%. Use the two standard deviation rule to derive the population reference intake (PRI). What does the area to its right represent?",
+        "rubric": [
+          "I calculate the standard deviation from the mean and coefficient of variation.",
+          "I derive the PRI with its unit.",
+          "I interpret the right tail in terms of requirements and distinguish it from observed deficiency."
+        ],
+        "solution": "The standard deviation is 0.10 × 15 = 1.5 mg/d. The PRI is therefore 15 + 2 × 1.5 = 18 mg/d. Under the normal model about 2.3% of requirements exceed this amount. Whether people actually fall short also depends on their intakes. The curve does not measure clinical deficiency."
+      },
+      {
+        "chapter": "range",
+        "prompt": "A fictional day’s menu supplies 2,400 kcal. Digestible carbohydrates account for 55% of that energy. At 4 kcal per gram, how many grams of digestible carbohydrates does the menu contain?",
+        "answer": 330,
+        "tolerance": 0,
+        "unit": "g",
+        "solution": "The 55% refers to energy. Multiplying 0.55 × 2,400 kcal gives 1,320 kcal. Dividing by 4 kcal/g gives 330 g. With a different total energy intake, the same percentage would represent a different mass."
+      },
+      {
+        "chapter": "upper",
+        "prompt": "In this example the tolerable upper intake level (UL) of 9 mg/d for X applies only to X added to fortified foods and supplied by supplements. Daily intake from food averages 12 mg of naturally occurring X and 4 mg of added X. A supplement contributes another 3 mg. What amount do you compare with the UL?",
+        "options": [
+          "7 mg/d",
+          "19 mg/d",
+          "3 mg/d",
+          "12 mg/d"
+        ],
+        "correct": 0,
+        "solution": "Here the relevant sources contribute 4 + 3 = 7 mg/d. Total intake is 19 mg/d. For another substance the UL might apply to total intake. An upper level is not a target."
+      },
+      {
+        "chapter": "population",
+        "prompt": "The table shows usual intakes for five people in each of two groups, in mg of X per day. Calculate the group means and the proportions below 11 mg/d. How could a report giving only means hide an important difference?",
+        "table": [
+          [
+            "Group",
+            "Intakes by person"
+          ],
+          [
+            "A",
+            "11, 11, 12, 13, 13"
+          ],
+          [
+            "B",
+            "5, 9, 12, 16, 18"
+          ]
+        ],
+        "rubric": [
+          "I calculate both means.",
+          "I give the proportion below 11 mg/d in each group.",
+          "I explain why the mean alone cannot describe this feature of the distribution."
+        ],
+        "solution": "Each group totals 60 mg/d for five people, giving a mean of 12 mg/d. In A, 0 out of 5 are below 11 mg/d. In B, 2 out of 5 or 40% are below it. In B the high values offset the low ones in the calculation. The mean alone cannot tell us how many people fall below the threshold."
+      },
+      {
+        "chapter": "bias",
+        "prompt": "A program records the whole portion served at each meal. In reality, a quarter of every evenly mixed portion is left on the plate. What happens if the same method is used to record more days?",
+        "options": [
+          "The error changes sign each day.",
+          "After four days the missing quarter cancels out.",
+          "The recorded amount stays too high by a quarter of the amount eaten.",
+          "The recorded amount stays too high by a third of the amount eaten."
+        ],
+        "correct": 3,
+        "solution": "Three parts out of four are eaten, but the program counts four. The excess is one part per three parts eaten, or one third. Relative to the portion served it would be one quarter. Repetition cannot remove this systematic error."
+      },
+      {
+        "chapter": "protein",
+        "prompt": "For protein in healthy adults, EFSA (2012) gives an average requirement of 0.66 g and a population reference intake of 0.83 g per kg of body weight per day. What daily amount corresponds to the population reference intake for a fictional body mass of 80 kg?",
+        "answer": 66.4,
+        "tolerance": 0,
+        "unit": "g/d",
+        "solution": "Using the population reference intake gives 0.83 g/(kg · d) × 80 kg = 66.4 g/d. The average requirement would give 52.8 g/d. Both calculations scale group values to a body mass. The exact requirement of an individual remains unknown."
+      },
+      {
+        "chapter": "response",
+        "prompt": "A team compares mean enzyme activity at four intakes. What is the lowest tested intake at which the highest observed mean is reached? Does this establish the exact requirement of every person in the group?",
+        "table": [
+          [
+            "X in mg/d",
+            "Activity in units"
+          ],
+          [
+            "4",
+            "10"
+          ],
+          [
+            "8",
+            "19"
+          ],
+          [
+            "12",
+            "23"
+          ],
+          [
+            "16",
+            "23"
+          ]
+        ],
+        "rubric": [
+          "I identify the first tested intake on the observed plateau.",
+          "I explain what information is missing about individuals or intermediate intakes."
+        ],
+        "solution": "Mean activity first reaches 23 units at 12 mg/d and shows no further increase at 16 mg/d. There are no measurements between 8 and 12 mg/d. Different individual responses can also underlie the same mean. The observed plateau depends on which function is measured."
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Evaluate the conclusions each data set supports. Show your working, assumptions and limitations. Each task uses a separate model. The studies and figures for X are fictional. The final question returns to the actual reference values for vitamin C.",
+    "tasks": [
+      {
+        "chapter": "confidence",
+        "prompt": "One person’s intake of X averages 15 mg per day over four independent days of records. The estimated average requirement (EAR) is 12 mg/d. The standard deviation of requirements is 2 mg/d and that of day-to-day variation is 3 mg/d. Assume independent, normally distributed deviations. Treat the EAR as the known group mean. Calculate the standardised difference between observed intake and the EAR. What value does it approach as the number of days increases while the mean stays the same? How does the four-day result change if the database overestimated intake by exactly 2 mg each day?",
+        "rubric": [
+          "I calculate the standard error of the four-day intake mean.",
+          "I combine both variances and calculate the standardised difference.",
+          "I calculate the limiting value and identify the remaining uncertainty.",
+          "I correct the systematic error and calculate the new difference."
+        ],
+        "solution": "For four days the standard error is 3 ÷ √4 = 1.5 mg/d. Add the variance of the mean to the variance of requirements. The combined standard deviation is √(2² + 1.5²) = 2.5 mg/d. The standardised difference is (15 − 12) ÷ 2.5 = 1.2. As days accumulate, the contribution from day-to-day variation tends to zero. Uncertainty about the individual’s requirement remains. The difference approaches 3 ÷ 2 = 1.5. Correcting the four days gives (13 − 12) ÷ 2.5 = 0.4. Repetition alone cannot eliminate the database error."
+      },
+      {
+        "chapter": "adjustment",
+        "prompt": "In one population, the variance of single-day intakes is 20 (mg/d)² and the variance of two-day means is 12 (mg/d)². Treat both as exact. Random daily fluctuations are independent of each other and of usual intake. Their variance is the same on both days. What is the standard deviation of usual intake between individuals?",
+        "answer": 2,
+        "tolerance": 0,
+        "unit": "mg/d",
+        "solution": "Let B denote the between-person variance and W the variance of daily fluctuations. Then B + W = 20 and B + W/2 = 12. Subtraction gives W/2 = 8, hence W = 16 and B = 4, both in (mg/d)². The requested standard deviation is √4 = 2 mg/d."
+      },
+      {
+        "chapter": "skew",
+        "prompt": "A model gives the ten actual requirements in mg/d as 4, 5, 6, 6, 7, 7, 8, 8, 9 and 20. Find the mean, the median and the lowest intake sufficient for at least 90% of these ten people. A team wants to derive a precise value covering 97.5% of the entire population from these data. Assess this proposal.",
+        "rubric": [
+          "I calculate the mean and median and explain the difference.",
+          "I identify the lowest intake sufficient for at least nine of the ten people.",
+          "I explain why these data leave considerable uncertainty about the upper tail of the population distribution."
+        ],
+        "solution": "The sum is 80 mg/d, so the mean is 8 mg/d. Both middle values are 7 mg/d. The high value of 20 pulls the mean above the median. An intake of 8 mg/d would cover eight people and 9 mg/d would cover nine. The answer is 9 mg/d. In this group each additional person changes the proportion by ten percentage points. Covering at least 97.5% here would mean covering all ten. The largest observed value is a very uncertain basis for estimating a population’s 97.5th percentile."
+      },
+      {
+        "chapter": "probability",
+        "prompt": "For each of four usual intake levels, the table gives the probability that requirement exceeds intake. Treat the table entries as exact. What percentage of all 100 people would you expect to have inadequate intakes?",
+        "table": [
+          [
+            "mg/d",
+            "People",
+            "Risk"
+          ],
+          [
+            "8",
+            "10",
+            "84%"
+          ],
+          [
+            "10",
+            "30",
+            "50%"
+          ],
+          [
+            "12",
+            "40",
+            "16%"
+          ],
+          [
+            "14",
+            "20",
+            "2%"
+          ]
+        ],
+        "answer": 30.2,
+        "tolerance": 0,
+        "unit": "%",
+        "solution": "The first group contributes 10 × 0.84 = 8.4 to the expected count. The other contributions are 30 × 0.50 = 15, 40 × 0.16 = 6.4 and 20 × 0.02 = 0.4. The total is 30.2 out of 100 or 30.2%. The decimal describes an expectation across many possible groups. Simply averaging the four percentages would ignore the different group sizes."
+      },
+      {
+        "chapter": "cutpoint",
+        "prompt": "A team wants to estimate the prevalence of inadequate intakes from the proportion below the EAR. Which conditions best support this approximation?",
+        "options": [
+          "Good usual intake data are available. The cut-point is the PRI, which covers nearly all requirements.",
+          "Usual intakes vary more than requirements. They are independent of requirements, which are symmetrically distributed about the EAR.",
+          "Intake and requirement rise sharply together. Requirements are symmetrically distributed and the sample is large.",
+          "Intake is recorded on a single day. Day-to-day fluctuations account for almost all the variation."
+        ],
+        "correct": 1,
+        "solution": "With independence, symmetric requirements and a sufficiently broad distribution of usual intakes, misclassifications on the two sides of the EAR can approximately cancel. Increasing sample size cannot resolve dependence. Individual days add variability and the PRI would set the threshold too high."
+      },
+      {
+        "chapter": "correlation",
+        "prompt": "A file contains four usual intakes and four actual requirements in mg/d. The personal identifiers have been lost. The table shows two ways to match requirements (Req.) to intakes, A and B. Calculate the proportion with inadequate intakes for each pairing. How many people fall below the mean requirement in either analysis? What information is missing if only the two separate distributions are available?",
+        "table": [
+          [
+            "Intake",
+            "Req. A",
+            "Req. B"
+          ],
+          [
+            "7",
+            "6",
+            "12"
+          ],
+          [
+            "9",
+            "8",
+            "10"
+          ],
+          [
+            "11",
+            "10",
+            "8"
+          ],
+          [
+            "13",
+            "12",
+            "6"
+          ]
+        ],
+        "rubric": [
+          "I calculate the proportion for pairing A.",
+          "I calculate the proportion for pairing B.",
+          "I find the common threshold and proportion below it.",
+          "I explain the effect of pairing and the role of the independence assumption."
+        ],
+        "solution": "In A each intake exceeds the matching requirement by 1 mg/d. The proportion is 0%. In B the intakes of 7 and 9 mg/d fall short of the paired requirements of 12 and 10 mg/d. The other two intakes suffice. That gives 2 out of 4 or 50%. The mean requirement in both cases is 9 mg/d. Only the intake of 7 mg/d is strictly below this, giving 25%. Separate distributions do not show how requirements and intakes are related in the same people. Treating them as independent would be an additional assumption."
+      },
+      {
+        "chapter": "study",
+        "prompt": "A voluntary survey compares people who take a supplement with those who do not. The table counts participants whose total intake on the survey day was below the EAR. An article claims the supplement halves the prevalence of long-term inadequate intake. Calculate the absolute and relative differences using non-users as the reference group. Assess the claim and suggest an improvement to the survey.",
+        "table": [
+          [
+            "Use",
+            "Total",
+            "Below EAR"
+          ],
+          [
+            "No",
+            "200",
+            "60"
+          ],
+          [
+            "Yes",
+            "80",
+            "12"
+          ]
+        ],
+        "rubric": [
+          "I calculate both proportions with the correct denominators.",
+          "I distinguish percentage points from the relative difference.",
+          "I identify what is missing about longer-term intake and how it could be captured.",
+          "I identify a possible explanation for the group difference apart from supplement use."
+        ],
+        "solution": "Among non-users 60 of 200 or 30% fall below the EAR. Among users 12 of 80 or 15% do. The proportion is 15 percentage points lower, a relative reduction of (30 − 15) ÷ 30 = 50%. This describes the observed daily values. Repeated surveys on separate days could help estimate the distribution of usual intakes. Participants chose whether to take the supplement. Differences in the rest of their diets could affect the comparison. The figures alone cannot establish that the supplement caused a halving."
+      },
+      {
+        "chapter": "planning",
+        "prompt": "In this model X has an EAR of 10 mg/d and a UL of 20 mg/d from all sources combined. Compare usual intake distributions before and after fortification. Each row represents the same number of people. Calculate the proportions strictly below the EAR and strictly above the UL in each case. Find a uniform increase in whole mg/d that would reduce both proportions to zero from the original values, or show why this is impossible. What would remain uncertain even if both proportions were zero?",
+        "table": [
+          [
+            "Before in mg/d",
+            "After in mg/d"
+          ],
+          [
+            "7",
+            "10"
+          ],
+          [
+            "9",
+            "12"
+          ],
+          [
+            "13",
+            "16"
+          ],
+          [
+            "18",
+            "21"
+          ],
+          [
+            "19",
+            "22"
+          ]
+        ],
+        "rubric": [
+          "I calculate the proportions below the EAR before and after the change.",
+          "I calculate the proportions above the UL before and after the change.",
+          "I derive the constraints on a uniform increase from the two extreme values.",
+          "I explain the limitations of both thresholds when applied to individuals."
+        ],
+        "solution": "Initially two of five groups or 40% are below 10 mg/d and none exceed 20 mg/d. Afterwards 0% fall below the EAR and 40% exceed the UL. Raising 7 to 10 requires at least 3 mg/d more. Keeping 19 at or below 20 permits at most 1 mg/d more. These constraints are incompatible. Even above the EAR, intake can be inadequate for someone with a high requirement. A UL indicates low expected risk at habitual intakes up to that level. Exceeding it alone does not establish harm."
+      },
+      {
+        "chapter": "status",
+        "prompt": "Two groups report similar iron intakes. Group A has higher mean blood ferritin. Inflammation is also more common in this group. A report attributes the higher value to better intestinal iron absorption. Develop two explanations for the observation and describe how an additional analysis could help distinguish them. What would remain uncertain afterwards?",
+        "rubric": [
+          "I distinguish reported intake from the amount of iron actually absorbed.",
+          "I explain a possible role of iron stores.",
+          "I describe how inflammation could affect the comparison of ferritin concentrations.",
+          "I outline a useful additional analysis and identify a remaining limitation."
+        ],
+        "solution": "Absorption may vary at the same reported intake because meal composition differs. Past losses could also differ. Larger iron stores in A could explain the higher ferritin. Inflammation can also raise ferritin without any increase in iron stores. One could compare the groups within categories of similar inflammatory marker levels. A smaller difference would be consistent with a contribution from inflammation. Even a remaining difference would not directly measure absorption from the gut."
+      },
+      {
+        "chapter": "verdict",
+        "prompt": "An advert promises that one glass meets every adult man’s vitamin C requirement. A glass holds 250 mL with 32 mg per 100 mL. The EU labelling reference is 80 mg. For healthy adult men EFSA (2013) gives an AR of 90 mg/d and a PRI of 110 mg/d. In a model group of healthy adult men who do not smoke, everyone drinks one glass daily. Other sources provide a group mean of 25 mg/d. Compare the three benchmarks and calculate the group mean total intake. Construct two possible usual intake distributions with this mean but different proportions below the AR. Write a claim about the glass that the figures support.",
+        "rubric": [
+          "I calculate the amount per glass in mg and as a percentage of the EU label reference.",
+          "I calculate the mean total intake and compare it with the AR and PRI.",
+          "I construct two consistent distributions and give their respective proportions below the AR.",
+          "I write an accurate label statement and explain why it cannot guarantee adequacy for everyone."
+        ],
+        "solution": "The glass provides 2.5 × 32 = 80 mg of vitamin C or 100% of the EU reference amount for adults. Together with other sources the mean is 105 mg/d, above the average requirement of 90 and below the PRI of 110 mg/d intended to cover nearly all requirements. If everyone consumed 105 mg/d, nobody would fall below the AR. If half consumed 85 and the other half 125 mg/d, the mean would remain 105 mg/d but 50% would fall below the AR. Both distributions allow for the daily glass. The statement “One glass provides 100% of the EU reference amount for vitamin C” is arithmetically correct. Individual requirements remain unknown."
+      }
+    ]
+  }
+]

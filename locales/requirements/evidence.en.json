@@ -1,0 +1,374 @@
+[
+  {
+    "id": "population",
+    "short": "Comparing groups",
+    "title": "Can the same average intake tell two quite different stories?",
+    "lead": "Two canteens report the same mean intake of the fictional nutrient X among their customers. Both groups average 12 mg a day. How many people habitually get less than they need?",
+    "body": "In this example we know everyone’s usual intake from all sources, including meals eaten elsewhere. Everyone belongs to the same reference group.",
+    "steps": [
+      [
+        "What the mean leaves out",
+        "In group A all five people get 12 mg/day each. In group B the intakes are 6, 8, 12, 16 and 18 mg/day. Both add up to 60 mg/day. The two high values in B offset the two low ones in the calculation. The extra X in the larger portion stays with the person who ate it."
+      ],
+      [
+        "Counting people below a reference value",
+        "In our model the average requirement (AR) for X is 10 mg/day. Nobody in A falls below it. In B two out of five do, or 40%. The denominator is the number of people in each group."
+      ],
+      [
+        "What we want to know",
+        "The quantity we want is the prevalence of inadequate intake. This means the proportion of people whose usual intake falls short of their own requirement. Someone getting 12 mg/day might need 13 mg/day. Someone getting 8 mg/day might only need 7 mg/day. To infer prevalence from the proportion we counted, we need to consider how requirements vary."
+      ]
+    ],
+    "example": [
+      "Changing the reference reverses the ranking",
+      "The population reference intake (PRI) of 14 mg/day aims to cover the needs of almost everyone in the reference group. All five people in A and three in B fall below it. Reporting these figures of 100% and 60% as the prevalence of inadequate intake would treat a high planning value as a common minimum requirement."
+    ],
+    "check": [
+      "In B the person getting 6 mg/day now gets 11 and the one getting 18 mg/day now gets 13. What happens to the mean and the proportion below 10 mg/day?",
+      "The changes of +5 and −5 mg/day cancel in the total. The mean stays at 12 mg/day. Only one person, at 8 mg/day, still falls below the AR. That is 20% of the group."
+    ],
+    "related": [
+      [
+        "Statistics · Empirical cumulative distribution function",
+        "Put the five values in order and increase the proportion by one fifth for each person. The height of the staircase just to the left of 10 shows the proportion below 10 mg/day. Identical values combine into a larger step."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Using the estimated average requirement to assess groups",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222898/"
+      ],
+      [
+        "EFSA · Dietary reference values and their uses",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ]
+    ]
+  },
+  {
+    "id": "cutpoint",
+    "short": "The cut-point method",
+    "title": "How can the count be right when it picks out the wrong people?",
+    "lead": "One person usually gets 9 mg of X a day and needs 8 mg. Another gets 11 mg and needs 12 mg. Only the second person has an inadequate intake.",
+    "body": "If you set a threshold of 10 mg/day and count everyone below it, you pick out the first person. The count still comes out right. This potential for errors to cancel underlies the EAR cut-point method.",
+    "steps": [
+      [
+        "Two errors with opposite signs",
+        "The threshold is the estimated average requirement (EAR), here 10 mg/day just like the AR. Below it we count some people whose intake is adequate. Above it we miss some whose intake is inadequate. Take the original count, subtract those included in error and add those missed to get the true count."
+      ],
+      [
+        "How the errors can cancel",
+        "Suppose usual intake tells us nothing about a person's requirement. If requirements follow a smooth distribution symmetric about 10, a requirement of at most 9 is as likely as one above 11. The chances of making a mistake at those two intakes are equal. For similar numbers of errors, we also need similar numbers of people at comparable distances on either side of the threshold."
+      ],
+      [
+        "When the approximation works",
+        "It helps if the distribution of usual intakes is smooth and much wider than that of requirements. Then neighbouring intervals near the EAR often contain similar numbers of people. Strongly skewed requirements, as can arise from variation in menstrual iron losses, violate the symmetry assumption. In a continuous distribution almost nobody lands exactly on the threshold. Rounding can put many observations there."
+      ]
+    ],
+    "example": [
+      "Ten usual intakes",
+      "The values in mg/day are 6, 8, 9, 11, 12, 12, 13, 15, 16 and 18. Three out of ten fall below the EAR of 10 and seven below the PRI of 14. Only the first proportion, 30%, is a candidate estimate under the assumptions above. These ten values alone cannot establish those assumptions."
+    ],
+    "check": [
+      "Out of 100 people you count 25 below the EAR. Four of those meet their needs. Six more people above the EAR fall short of their own requirement. What is the true prevalence here?",
+      "25 − 4 + 6 = 27. Of 100 people, 27 have an inadequate intake. The estimate of 25% falls short by two percentage points."
+    ],
+    "related": [
+      [
+        "Statistics · Two-by-two tables",
+        "Use rows to record intake relative to the EAR and columns for intake relative to a person's own requirement. The two cells where the decisions differ show which counts would have to cancel."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Assumptions and limitations of the cut-point method",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222898/"
+      ],
+      [
+        "Institute of Medicine · Deriving the approximation",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222892/"
+      ]
+    ]
+  },
+  {
+    "id": "probability",
+    "short": "Averaging risks",
+    "title": "What do we gain by calculating a probability for each intake?",
+    "lead": "At a threshold of 10 mg/day a usual intake of 9.9 mg/day counts just as much as one of 4 mg/day. How can we use the fact that the second amount lies much further below the average requirement?",
+    "body": "Our model specifies the entire distribution of requirements for X. Requirement R follows a normal distribution with mean 10 and standard deviation 2 mg/day. We still assume that requirement and usual intake are independent.",
+    "steps": [
+      [
+        "An area for each value",
+        "At a given intake i, P(R > i) is the probability that the requirement exceeds that intake. It is the area to the right of i under the requirement curve. At 12 mg/day the boundary is (12 − 10) ÷ 2 = 1 standard deviation above the mean. About 34.1% of the area lies between the centre and the boundary. That leaves 50 − 34.1 = 15.9% to the right."
+      ],
+      [
+        "From area to expected count",
+        "Among 100 people each consuming a usual 12 mg/day, we expect 100 × 0.159 ≈ 16 inadequate intakes on average. We can calculate this expected count for each intake group, add the results and divide by the total number of people. That gives every person equal weight."
+      ],
+      [
+        "Which distribution do we need?",
+        "This probability approach also works for skewed requirements if we know the appropriate distribution. We then read the areas from that distribution. An adequate intake (AI) on its own lacks the information we need about the distribution of requirements."
+      ]
+    ],
+    "example": [
+      "Four groups of equal size",
+      "At 8, 10, 12 and 14 mg/day the boundaries are −1, 0, 1 and 2 standard deviations from the mean. The areas to the right are about 84.1%, 50%, 15.9% and 2.3%. For four equal groups this gives (84.1 + 50 + 15.9 + 2.3) ÷ 4 ≈ 38.1%. Here a quarter are exactly at the EAR. Counting only those strictly below it gives just 25%."
+    ],
+    "check": [
+      "Three quarters of a group have a risk of 16% at their intake and the remaining quarter have a risk of 84%. What proportion of inadequate intakes do you expect?",
+      "0.75 × 16% + 0.25 × 84% = 33%. A simple average of the two risks would give 50% and place too much weight on the smaller group."
+    ],
+    "related": [
+      [
+        "Probability · Law of total probability",
+        "Divide the population into groups by usual intake. Multiply each group's share of the population by its risk to find its contribution to the overall risk."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · The probability approach for groups",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222892/"
+      ],
+      [
+        "NIST · Area between the centre of a standard normal distribution and a z-score",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "correlation",
+    "short": "Dependence",
+    "title": "What information do we lose by sorting requirements and intakes separately?",
+    "lead": "Imagine that for once you know three people's exact requirements. They need 8, 10 and 12 mg of X a day. A second sheet lists usual intakes of 9, 11 and 13 mg/day. The names are missing.",
+    "body": "Each sheet gives a complete distribution for these three people. How to pair the values is an open question. The pairing can determine how many people meet their needs.",
+    "steps": [
+      [
+        "In the same order",
+        "Match the lowest intake to the lowest requirement and continue in order. The differences between intake and requirement are 9 − 8 = 1, 11 − 10 = 1 and 13 − 12 = 1 mg/day. All three get more than they need. Here higher requirements go with higher intakes. This is a positive correlation."
+      ],
+      [
+        "In reverse order",
+        "Now we get 13 − 8 = 5, 11 − 10 = 1 and 9 − 12 = −3 mg/day. One person out of three falls short. In both arrangements exactly one intake falls below 10 mg/day. Averaging the risks read from the same overall requirement curve would also give the same answer for both arrangements."
+      ],
+      [
+        "Finding the right comparison group",
+        "When the two quantities are dependent we need the distribution of requirements among people at each intake. At 9 mg/day the person in the first case needs 8 and the one in the second needs 12 mg/day. Applying the distribution of requirements of all three people to each intake discards the information about who gets what."
+      ]
+    ],
+    "example": [
+      "Why this matters for energy",
+      "People who do a lot of physical work often expend more energy and eat more to match. Two people might expend 8 and 12 megajoules a day over the long term and each consume exactly that amount. One person's intake falls below the mean expenditure of 10 megajoules. Both are in energy balance."
+    ],
+    "check": [
+      "Pair requirements of 8, 10 and 12 mg/day with intakes of 13, 9 and 11 mg/day in that order. How many requirements go unmet now?",
+      "Two. The people needing 10 and 12 mg/day each fall short by 1 mg/day. The same two lists can give zero, one or two inadequate intakes."
+    ],
+    "related": [
+      [
+        "Statistics · Joint and marginal distributions",
+        "Plot one point per person with intake and requirement as the two coordinates. The pairs are now visible. Counting the values separately along each axis leaves just the two marginal distributions."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Correlated intake and requirement in the case of energy",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222898/"
+      ],
+      [
+        "National Academies · Applications of the dietary reference intakes for energy",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK591020/"
+      ]
+    ]
+  },
+  {
+    "id": "adjustment",
+    "short": "Day-to-day variation",
+    "title": "Why do so many low values appear in a survey covering just one day?",
+    "lead": "A customer eats in the canteen on some days and at home on others. Ask everyone only about yesterday and people who had an unusually low intake that day end up near the bottom of the list. The reverse happens at the top.",
+    "body": "In our model the mean intake of X is 12 mg/day. Usual intakes vary between people with a standard deviation of 2 mg/day. Within each person, daily values fluctuate around their own mean with a standard deviation of 4 mg/day.",
+    "steps": [
+      [
+        "How widely do single-day intakes vary?",
+        "We assume that differences between people and fluctuations from day to day are independent and normally distributed. Their variances add up. For a single day the standard deviation is therefore √(2² + 4²) = √20 ≈ 4.47 mg/day. The bell curve is an approximation. Its small area below zero has no physical counterpart."
+      ],
+      [
+        "The area below 10 mg/day",
+        "For single days the threshold lies at (10 − 12) ÷ 4.47 ≈ −0.45 standard deviations. About 33% of daily intakes lie to its left. For usual intake the threshold lies at (10 − 12) ÷ 2 = −1. Only 15.9% of people average less than 10 mg/day in the long run."
+      ],
+      [
+        "What repeated observations tell us",
+        "Collecting reports for further, separate days from at least some people lets us see how much intake varies within each person. A statistical model can separate this component from the total variation. This lets us estimate the distribution of usual intakes even when the long-term value for any one customer remains uncertain. Foods that people systematically omit remain a problem."
+      ]
+    ],
+    "example": [
+      "Four days per person",
+      "When we average over n independent days, the daily variance component falls from 4² to 4² ÷ n. For four days the standard deviation is √(2² + 4² ÷ 4) = √8 ≈ 2.83 mg/day. The threshold lies at about −0.71 standard deviations. Roughly 24% of four-day means fall below it. Even after four days the distribution is still too wide."
+    ],
+    "check": [
+      "What is the standard deviation of means based on 16 independent days each? What value does it approach as the number of days increases?",
+      "√(4 + 16 ÷ 16) = √5 ≈ 2.24 mg/day. With more and more days the second term approaches zero. The standard deviation between people remains 2 mg/day."
+    ],
+    "related": [
+      [
+        "Measurement science · Repeatability",
+        "Weigh several objects repeatedly and you can separate fluctuations in the readings from differences in mass between objects. With dietary measurements the quantity eaten also varies."
+      ]
+    ],
+    "sources": [
+      [
+        "National Cancer Institute · Why single days widen the distribution",
+        "https://epi.grants.cancer.gov/diet/usualintakes/difficulties.html"
+      ],
+      [
+        "National Cancer Institute · Modelling usual intake",
+        "https://epi.grants.cancer.gov/diet/usualintakes/details.html"
+      ],
+      [
+        "NIST · Areas under the standard normal curve",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "study",
+    "short": "Vitamin C in the US",
+    "title": "How can one population yield three different percentages?",
+    "lead": "In 2019 Jill Newman and colleagues reported three proportions below the estimated average requirement for vitamin C from one US dataset. They were 50.1%, 33.7% and 26.7%. What changed between calculations?",
+    "body": "Data came from the US National Health and Nutrition Examination Survey (NHANES) for 2009–2012. The analysis included 16,975 people aged two and over. The comparison used the US EAR for the relevant demographic group in each case.",
+    "steps": [
+      [
+        "From participants to the population",
+        "The survey collected two 24-hour dietary recalls on separate days. A model developed by the US National Cancer Institute estimated the distribution of usual intakes. The team weighted the data. Differences in the chances of being selected, for instance, mean that one participant may represent more people in the population than another."
+      ],
+      [
+        "Which sources counted",
+        "The first estimate counted only vitamin C naturally present in foods and drinks. An estimated 50.1% fell below the EAR. Including the amounts added during food production gave 33.7%. Including reported dietary supplements as well gave 26.7%. All three estimates describe the same population."
+      ],
+      [
+        "What the data support",
+        "The three calculations break down reported intake by source. Nobody was assigned a treatment. We cannot tell what people would have eaten if fortified foods had been unavailable. Errors in remembering portion sizes or reporting supplement use could also shift the estimates."
+      ]
+    ],
+    "example": [
+      "Percentage points and relative change",
+      "The last two estimates differ by 33.7 − 26.7 = 7.0 percentage points. Relative to the value of 33.7%, the second proportion is 7.0 ÷ 33.7 ≈ 20.8% smaller. Both calculations describe the difference between estimates. Whether anyone's vitamin status improved was outside the scope of this comparison."
+    ],
+    "check": [
+      "Can you multiply 26.7% by 16,975 to conclude that the investigators found vitamin C deficiency in about 4,532 participants?",
+      "No. The percentage is a weighted population estimate. Multiplication cannot recover an actual head count. The outcome was usual intake below the EAR. Clinical deficiency would be a different finding."
+    ],
+    "related": [
+      [
+        "Survey research · Sampling weights",
+        "If a small group is deliberately sampled more often, a simple count would give it too much influence. Weights account for differences in selection probability among other factors."
+      ]
+    ],
+    "sources": [
+      [
+        "Newman et al. (2019) · NHANES 2009–2012, methods and Table 1, vitamin C",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686054/"
+      ],
+      [
+        "US Centers for Disease Control and Prevention · Weighting NHANES data",
+        "https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx"
+      ]
+    ]
+  },
+  {
+    "id": "planning",
+    "short": "Planning for groups",
+    "title": "How might a change in the menu affect the proportion falling short?",
+    "lead": "A canteen is considering a change to its menu. In our model the change raises every customer's usual intake of X by 2 mg/day. How does that affect the proportion with inadequate intake?",
+    "body": "We use two independent normal distributions. The mean requirement is 10 mg/day and mean usual intake starts at 12 mg/day. Both have a standard deviation of 2 mg/day. Shifting the intake mean to 14 mg/day leaves the spread unchanged.",
+    "steps": [
+      [
+        "What the threshold tells us",
+        "The AR of 10 mg/day initially lies one standard deviation below mean intake and then two. The proportion below the AR falls from 15.9% to 2.3%. Yet here requirements vary just as much as usual intakes. A key condition for the cut-point method is missing."
+      ],
+      [
+        "Calculating each person's margin",
+        "Call usual intake I and requirement R. There is a shortfall exactly when I − R is negative. The mean difference rises from 12 − 10 = 2 to 14 − 10 = 4 mg/day. When the quantities are independent their variances add even when we subtract one quantity from the other. Both unusually low intake and unusually high requirement can reduce the margin."
+      ],
+      [
+        "How many differences are negative?",
+        "The difference is normally distributed with standard deviation √(2² + 2²) ≈ 2.83 mg/day. Zero initially lies at (0 − 2) ÷ 2.83 ≈ −0.71 standard deviations and later at (0 − 4) ÷ 2.83 ≈ −1.41. The areas to the left give about 24% and 7.9%. These are the proportions falling short of their own requirements in the model."
+      ]
+    ],
+    "example": [
+      "Check the upper end too",
+      "In this example X has a tolerable upper intake level (UL) of 30 mg/day from all sources combined. At a mean intake of 28 mg/day the UL lies only one standard deviation above the mean. About 15.9% would exceed it. This alone cannot tell us how many people would experience adverse effects."
+    ],
+    "check": [
+      "The canteen now offers everyone an extra 2 mg/day. Why is the calculation still insufficient to predict what happens?",
+      "The calculation assumes that everyone consumes an extra 2 mg/day over the long term. Choices, leftovers and the replacement of other meals may affect each person's actual intake differently. We would need to estimate the distribution again after the change."
+    ],
+    "related": [
+      [
+        "Probability · Difference between independent normal variables",
+        "Changing R to −R reverses the sign of the mean. The squared distances from the mean stay the same. So −R contributes its full variance to the sum I + (−R)."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Planning for groups and checking both ends of the distribution",
+        "https://www.ncbi.nlm.nih.gov/books/NBK221364/"
+      ],
+      [
+        "Penn State · Difference between two independent normal variables",
+        "https://online.stat.psu.edu/stat500/Lesson07"
+      ],
+      [
+        "NIST · Areas under the standard normal curve",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "verdict",
+    "short": "Back to the glass",
+    "title": "What can you now establish from the 100% on the label?",
+    "lead": "The glass from the opening chapter is back on the table. The label of our fictional drink lists 40 mg of vitamin C per 100 mL. It also says ‘100%’ for a 200 mL glass. A customer says he now knows his daily requirement.",
+    "body": "Test his claim in three steps. What quantity does the figure refer to? Which value is in the denominator? And what observation would tell us something about this person?",
+    "steps": [
+      [
+        "Check the serving",
+        "The glass holds twice 100 mL. That gives 2 × 40 mg = 80 mg of vitamin C. For EU food labelling the adult nutrient reference value (NRV) is 80 mg. The serving therefore provides 80 ÷ 80 × 100% = 100% of that reference value."
+      ],
+      [
+        "Specify the time period",
+        "Our customer is a healthy adult man who does not smoke. Suppose he drinks exactly one such glass every day and gets a further 20 mg/day on average over the long term from all other sources combined. His usual intake is then 80 + 20 = 100 mg/day. We supplied the assumptions about frequency and the rest of his diet."
+      ],
+      [
+        "Choose the comparison",
+        "In 2013 the European Food Safety Authority (EFSA) derived an average requirement of 90 mg/day and a population reference intake of 110 mg/day for adult men. An intake of 100 mg/day lies between them. It might be enough for him. His exact requirement remains unknown. Additional evidence such as a plasma vitamin C concentration measured under defined conditions could help assess his vitamin status."
+      ]
+    ],
+    "example": [
+      "How the denominator changes the result",
+      "Divide the 100 mg/day from all sources by each daily reference value. That gives 125% of the NRV, about 111% of the AR or about 91% of the PRI. A claim of a 9% shortfall based on the 91% figure would by the same reasoning imply a surplus at 111%. These differences compare intake with group values. None measures the probability of adequate intake."
+    ],
+    "check": [
+      "He has the glass only three days a week. Other sources still average 20 mg/day. What can you say now?",
+      "The drink contributes 3 × 80 ÷ 7 ≈ 34.3 mg/day. Usual total intake is about 54.3 mg/day, below the AR. Under the appropriate assumptions this suggests an increased risk of inadequate intake. Whether he has a deficiency remains open. The figure of 100% per glass still holds."
+    ],
+    "related": [
+      [
+        "Mathematics · Percentage bases",
+        "Write out the full fraction behind each percentage. Even when the units cancel, the meaning of the denominator and the time period still matter."
+      ]
+    ],
+    "sources": [
+      [
+        "EU Regulation 1169/2011 · Annex XIII, Part A, nutrient reference values for adults",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02011R1169-20250401#page=58"
+      ],
+      [
+        "EFSA (2013) · Criterion of adequacy and reference values for vitamin C",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/3418"
+      ],
+      [
+        "EFSA · What dietary reference values can tell us about individuals",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ]
+    ]
+  }
+]

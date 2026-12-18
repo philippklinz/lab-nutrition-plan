@@ -1,0 +1,374 @@
+[
+  {
+    "id": "population",
+    "short": "Gruppen vergleichen",
+    "title": "Können zwei Gruppen im Mittel gleich viel bekommen und trotzdem ganz verschieden dastehen?",
+    "lead": "Zwei Kantinen melden für ihre Gäste dieselbe mittlere Zufuhr des erfundenen Nährstoffs X. In beiden Gruppen sind es 12 mg pro Tag. Wie viele Menschen nehmen auf Dauer weniger auf, als sie brauchen?",
+    "body": "Im Beispiel kennen wir für jeden Gast die übliche Zufuhr aus allen Quellen, auch aus Mahlzeiten außerhalb der Kantine. Alle Gäste gehören zur selben Referenzgruppe.",
+    "steps": [
+      [
+        "Was beim Mitteln verloren geht",
+        "In Gruppe A nehmen alle fünf Gäste je 12 mg/d auf. In Gruppe B sind es 6, 8, 12, 16 und 18 mg/d. Beide Summen ergeben 60 mg/d. In B gleichen die hohen Werte die niedrigen in der Summe aus. Das zusätzliche X aus einer großen Portion bekommt aber nur der Gast, der sie isst."
+      ],
+      [
+        "Personen unter einem Vergleichswert zählen",
+        "Der durchschnittliche Bedarf (AR) für X beträgt im Modell 10 mg/d. In A liegt niemand darunter, in B sind es zwei von fünf, also 40 %. Im Nenner steht jeweils die Zahl der Menschen in der Gruppe."
+      ],
+      [
+        "Was wir eigentlich wissen wollen",
+        "Gesucht ist die Prävalenz unzureichender Zufuhr. Das ist der Anteil der Menschen, deren übliche Zufuhr unter ihrem eigenen Bedarf liegt. Jemand mit 12 mg/d könnte 13 mg/d brauchen. Jemand mit 8 mg/d käme vielleicht mit 7 mg/d aus. Um vom gezählten Anteil auf die Prävalenz zu schließen, müssen wir die Verteilung des Bedarfs berücksichtigen."
+      ]
+    ],
+    "example": [
+      "Ein anderer Vergleichswert kehrt die Reihenfolge um",
+      "Der Bevölkerungsreferenzwert (PRI) von 14 mg/d soll den Bedarf fast aller in der Referenzgruppe decken. Darunter liegen in A alle fünf und in B drei von fünf. Wer diese Anteile von 100 % und 60 % als Häufigkeit unzureichender Zufuhr ausgibt, behandelt den hohen Planungswert wie einen einheitlichen Mindestbedarf."
+    ],
+    "check": [
+      "In B bekommt der Gast mit 6 mg/d nun 11 mg/d und der Gast mit 18 mg/d nur noch 13 mg/d. Was passiert mit dem Mittelwert und dem Anteil unter 10 mg/d?",
+      "Die Änderungen um +5 und −5 mg/d heben sich in der Summe auf. Das Mittel bleibt bei 12 mg/d. Nur noch eine Person liegt mit 8 mg/d unter dem AR, also 20 % der Gruppe."
+    ],
+    "related": [
+      [
+        "Statistik · Empirische Verteilungsfunktion",
+        "Sortiere die fünf Werte und erhöhe den Anteil bei jeder Person um ein Fünftel. Die Höhe der Treppe unmittelbar links von 10 zeigt den Anteil mit weniger als 10 mg/d. Bei identischen Werten fallen mehrere Stufen zusammen."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Den durchschnittlichen Bedarf zur Beurteilung einer Gruppe nutzen",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222898/"
+      ],
+      [
+        "EFSA · Referenzwerte und ihre Anwendungsbereiche",
+        "https://www.efsa.europa.eu/de/topics/topic/dietary-reference-values"
+      ]
+    ]
+  },
+  {
+    "id": "cutpoint",
+    "short": "Schwellenmethode",
+    "title": "Warum kann eine Zählung für die Gruppe stimmen, obwohl sie einzelne Menschen falsch einordnet?",
+    "lead": "Eine Person nimmt üblicherweise 9 mg X pro Tag auf und braucht 8 mg. Eine zweite nimmt 11 mg auf und braucht 12 mg. Nur die zweite hat eine zu geringe Zufuhr.",
+    "body": "Bei einer Schwelle von 10 mg/d zählst du nur die erste Person als unzureichend versorgt. Die Anzahl stimmt trotzdem. Dass sich Fehler ausgleichen können, ist die Idee der Schwellenmethode, auf Englisch EAR cut-point method.",
+    "steps": [
+      [
+        "Zwei Fehler mit verschiedenen Vorzeichen",
+        "Als Schwelle dient der geschätzte durchschnittliche Bedarf (EAR), hier wie der AR bei 10 mg/d. Unterhalb zählen wir einige Menschen mit ausreichender Zufuhr zu viel. Oberhalb übersehen wir einige mit unzureichender Zufuhr. Ziehe von deiner Zählung die zu viel erfassten Personen ab und addiere die übersehenen."
+      ],
+      [
+        "Warum sich die Fehler ausgleichen können",
+        "Nehmen wir an, die übliche Zufuhr verrät nichts über den individuellen Bedarf. Ist dessen Verteilung stetig und um 10 symmetrisch, dann ist ein Bedarf bis 9 genauso wahrscheinlich wie einer über 11. Die Fehlerwahrscheinlichkeiten bei diesen beiden Zufuhrwerten sind also gleich. Für ähnlich viele Fehler müssen auch ähnlich viele Menschen auf beiden Seiten so nahe an der Schwelle liegen."
+      ],
+      [
+        "Wann die Näherung trägt",
+        "Günstig ist eine glatte Verteilung der üblichen Zufuhr, die deutlich breiter ist als die des Bedarfs. Dann ändert sich die Zahl der Menschen in kleinen benachbarten Bereichen rund um den EAR oft nur wenig. Bei stark schiefem Bedarf, etwa durch sehr unterschiedliche Eisenverluste bei der Menstruation, fehlt schon die Symmetrie. Bei stetigen Verteilungen trifft kaum jemand genau die Schwelle. Gerundete Daten können dort viele Werte anhäufen."
+      ]
+    ],
+    "example": [
+      "Zehn übliche Zufuhren",
+      "Die Werte in mg/d sind 6, 8, 9, 11, 12, 12, 13, 15, 16 und 18. Unter dem EAR von 10 liegen drei von zehn, unter dem PRI von 14 sieben von zehn. Nur der erste Anteil von 30 % kommt unter den genannten Annahmen als Näherung infrage. Die zehn Zahlen allein belegen diese Annahmen nicht."
+    ],
+    "check": [
+      "Bei 100 Personen zählst du 25 unter dem EAR. Vier davon decken ihren Bedarf. Sechs weitere Personen oberhalb des EAR erreichen ihren Bedarf nicht. Wie groß ist die tatsächliche Prävalenz im Beispiel?",
+      "25 − 4 + 6 = 27. Von 100 Personen haben 27 eine unzureichende Zufuhr. Die Schätzung von 25 % liegt um zwei Prozentpunkte zu niedrig."
+    ],
+    "related": [
+      [
+        "Statistik · Vierfeldertafel",
+        "Ordne den Zeilen die Lage zum EAR und den Spalten die Lage zum eigenen Bedarf zu. Die beiden Felder mit abweichenden Entscheidungen zeigen, welche Anzahlen sich ausgleichen müssten."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Voraussetzungen und Grenzen der Schwellenmethode",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222898/"
+      ],
+      [
+        "Institute of Medicine · Mathematische Herleitung der Näherung",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222892/"
+      ]
+    ]
+  },
+  {
+    "id": "probability",
+    "short": "Risiken mitteln",
+    "title": "Was gewinnen wir, wenn wir für jede Zufuhr die Wahrscheinlichkeit einer Lücke berechnen?",
+    "lead": "Eine übliche Zufuhr von 9,9 mg/d und eine von 4 mg/d zählen bei einer Schwelle von 10 mg/d gleich viel. Wie können wir nutzen, dass die zweite Menge viel weiter unter dem durchschnittlichen Bedarf liegt?",
+    "body": "Für X kennen wir im Modell die ganze Bedarfsverteilung. Der Bedarf R ist normalverteilt mit Mittelwert 10 und Standardabweichung 2 mg/d. Wir nehmen weiter an, dass Bedarf und übliche Zufuhr voneinander unabhängig sind.",
+    "steps": [
+      [
+        "Eine Fläche für jeden Wert",
+        "Für eine gegebene Zufuhr i ist P(R > i) die Wahrscheinlichkeit, dass der Bedarf darüber liegt. Das ist die Fläche rechts von i unter der Bedarfskurve. Bei 12 mg/d liegt die Grenze um (12 − 10) ÷ 2 = 1 Standardabweichung über dem Mittel. Zwischen Mitte und Grenze liegen rund 34,1 % der Fläche. Rechts bleiben 50 − 34,1 = 15,9 %."
+      ],
+      [
+        "Von der Fläche zur erwarteten Anzahl",
+        "Nehmen 100 Menschen üblicherweise je 12 mg/d auf, erwarten wir im Mittel 100 × 0,159 ≈ 16 unzureichende Zufuhren. Wir können für jede Zufuhrgruppe die entsprechende Anzahl berechnen, alle Ergebnisse addieren und durch die Gesamtzahl der Personen teilen. So erhält jede Person das gleiche Gewicht."
+      ],
+      [
+        "Welche Verteilung du brauchst",
+        "Diese Wahrscheinlichkeitsmethode funktioniert auch bei schiefem Bedarf, sofern wir die passende Verteilung kennen. Dann lesen wir die Flächen aus dieser Verteilung ab. Ein Schätzwert für eine angemessene Zufuhr (AI) allein verrät uns zu wenig darüber, wie sich die Bedarfswerte verteilen."
+      ]
+    ],
+    "example": [
+      "Vier gleich große Gruppen",
+      "Bei 8, 10, 12 und 14 mg/d liegen die Grenzen bei −1, 0, 1 und 2 Standardabweichungen vom Mittel. Rechts davon liegen rund 84,1 %, 50 %, 15,9 % und 2,3 %. Für vier gleich große Gruppen ergibt das (84,1 + 50 + 15,9 + 2,3) ÷ 4 ≈ 38,1 %. Hier liegt ein Viertel genau auf dem EAR. Die einfache Zählung streng darunter erfasst nur 25 %."
+    ],
+    "check": [
+      "Für drei Viertel einer Gruppe beträgt das Risiko 16 %, für das übrige Viertel 84 %. Welchen Anteil unzureichender Zufuhren erwartest du?",
+      "0,75 × 16 % + 0,25 × 84 % = 33 %. Ein einfaches Mittel der beiden Risiken ergäbe 50 % und würde der kleineren Gruppe zu viel Gewicht geben."
+    ],
+    "related": [
+      [
+        "Stochastik · Satz der totalen Wahrscheinlichkeit",
+        "Du unterteilst die Bevölkerung nach ihrer üblichen Zufuhr. Der Anteil jeder Teilgruppe multipliziert mit ihrem Risiko gibt ihren Beitrag zum Gesamtrisiko an."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Die Wahrscheinlichkeitsmethode für Gruppen",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222892/"
+      ],
+      [
+        "NIST · Flächen zwischen der Mitte der Standardnormalverteilung und einem z-Wert",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "correlation",
+    "short": "Abhängigkeit",
+    "title": "Welche Information geht verloren, wenn wir Bedarf und Zufuhr getrennt sortieren?",
+    "lead": "Stell dir vor, du kennst ausnahmsweise die genauen Bedarfswerte dreier Menschen. Sie brauchen 8, 10 und 12 mg X pro Tag. Auf einem zweiten Blatt stehen die üblichen Zufuhren von 9, 11 und 13 mg/d. Die Namen fehlen.",
+    "body": "Jedes Blatt liefert eine vollständige Verteilung für diese drei Menschen. Die Zuordnung der Werte zueinander ist offen. Genau diese Zuordnung kann entscheiden, wie viele Menschen ihren Bedarf decken.",
+    "steps": [
+      [
+        "Gleiche Reihenfolge",
+        "Wir ordnen den kleinsten Zufuhrwert dem kleinsten Bedarf zu und fahren so fort. Die Differenzen Zufuhr minus Bedarf sind 9 − 8 = 1, 11 − 10 = 1 und 13 − 12 = 1 mg/d. Alle drei haben mehr als ihren Bedarf. Höhere Bedarfswerte gehen hier mit höheren Zufuhren einher. Das ist eine positive Korrelation."
+      ],
+      [
+        "Umgekehrte Reihenfolge",
+        "Nun ergeben sich 13 − 8 = 5, 11 − 10 = 1 und 9 − 12 = −3 mg/d. Eine von drei Personen hat eine unzureichende Zufuhr. In beiden Anordnungen liegt genau eine Zufuhr unter 10 mg/d. Auch das Mitteln von Risiken aus derselben allgemeinen Bedarfskurve würde auf beiden Blättern zum gleichen Ergebnis führen."
+      ],
+      [
+        "Die richtige Vergleichsgruppe suchen",
+        "Bei Abhängigkeit brauchen wir die Bedarfsverteilung unter den Menschen mit der jeweiligen Zufuhr. Bei einer Zufuhr von 9 mg/d hat die eine Person im ersten Fall einen Bedarf von 8, im zweiten von 12 mg/d. Die vereinfachte Rechnung verwendet bei jeder Zufuhr die Bedarfsverteilung aller drei. Sie verwirft damit die Information darüber, wer wie viel bekommt."
+      ]
+    ],
+    "example": [
+      "Warum das bei Energie zählt",
+      "Wer viel körperliche Arbeit verrichtet, setzt häufig mehr Energie um und isst entsprechend mehr. Zwei Menschen könnten auf Dauer 8 und 12 Megajoule täglich umsetzen und jeweils genau diese Menge aufnehmen. Eine Person liegt unter dem mittleren Umsatz von 10 Megajoule. Beide haben eine ausgeglichene Energiebilanz."
+    ],
+    "check": [
+      "Ordne den Bedarfswerten 8, 10 und 12 mg/d die Zufuhren 13, 9 und 11 mg/d in dieser Reihenfolge zu. Wie viele Bedarfswerte sind jetzt ungedeckt?",
+      "Zwei. Bei 10 und 12 mg/d Bedarf fehlt jeweils 1 mg/d. Trotz der gleichen beiden Listen sind damit null, eine oder zwei unzureichende Zufuhren möglich."
+    ],
+    "related": [
+      [
+        "Statistik · Gemeinsame Verteilung und Randverteilungen",
+        "Trägst du pro Person einen Punkt mit Zufuhr und Bedarf als Koordinaten ein, erkennst du die Paare. Beim getrennten Zählen entlang jeder Achse bleiben nur die beiden Randverteilungen erhalten."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Zusammenhang von Bedarf und Zufuhr am Beispiel Energie",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222898/"
+      ],
+      [
+        "National Academies · Anwendung der Referenzwerte für Energie",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK591020/"
+      ]
+    ]
+  },
+  {
+    "id": "adjustment",
+    "short": "Tagesstreuung",
+    "title": "Warum zeigt eine Befragung über einen einzigen Tag so viele niedrige Werte?",
+    "lead": "Ein Gast isst an manchen Tagen in der Kantine und an anderen zu Hause. Befragst du jeden Gast nur zu gestern, geraten Menschen mit einem ungewöhnlich niedrigen Tag ans untere Ende der Liste. Am oberen Ende geschieht das Gegenteil.",
+    "body": "Im Modell liegt die mittlere Zufuhr von X bei 12 mg/d. Die üblichen Zufuhren der Menschen haben eine Standardabweichung von 2 mg/d. Bei jeder Person schwanken die Tageswerte mit einer Standardabweichung von 4 mg/d um ihren eigenen Mittelwert.",
+    "steps": [
+      [
+        "Wie breit ist die Verteilung der Tageswerte?",
+        "Wir nehmen unabhängige, normalverteilte Unterschiede zwischen Personen und Schwankungen von Tag zu Tag an. Ihre Varianzen addieren sich. Für einen Tag beträgt die Standardabweichung daher √(2² + 4²) = √20 ≈ 4,47 mg/d. Die Glockenkurve ist eine Näherung. Ihr kleiner Anteil unter null hat keine körperliche Entsprechung."
+      ],
+      [
+        "Die Fläche unterhalb von 10 mg/d",
+        "Für einzelne Tage liegt die Schwelle bei (10 − 12) ÷ 4,47 ≈ −0,45 Standardabweichungen. Links davon liegen rund 33 % der Tageswerte. Bei den üblichen Zufuhren liegt sie bei (10 − 12) ÷ 2 = −1. Nur 15,9 % der Menschen nehmen im langfristigen Mittel weniger als 10 mg/d auf."
+      ],
+      [
+        "Was Wiederholungen leisten",
+        "Befragt man zumindest einen Teil der Menschen zu weiteren, getrennten Tagen, zeigen die Unterschiede bei derselben Person, wie groß die Tagesstreuung ist. Ein statistisches Modell kann diesen Anteil aus der Gesamtstreuung herausrechnen. Die Verteilung der üblichen Zufuhr lässt sich so schätzen, auch wenn der langfristige Wert einzelner Gäste ungewiss bleibt. Systematisch vergessene Lebensmittel bleiben ein Problem."
+      ]
+    ],
+    "example": [
+      "Vier Tage pro Person",
+      "Beim Mittel aus n unabhängigen Tagen bleibt von der Tagesvarianz 4² ÷ n übrig. Für vier Tage ergibt sich √(2² + 4² ÷ 4) = √8 ≈ 2,83 mg/d. Die Schwelle liegt bei etwa −0,71 Standardabweichungen. Rund 24 % der Viertagesmittel liegen darunter. Auch nach vier Tagen ist die Verteilung noch zu breit."
+    ],
+    "check": [
+      "Wie groß ist die Standardabweichung der Mittelwerte aus je 16 unabhängigen Tagen? Welcher Größe nähert sie sich bei immer mehr Tagen?",
+      "√(4 + 16 ÷ 16) = √5 ≈ 2,24 mg/d. Mit immer mehr Tagen verschwindet der zweite Summand. Die Unterschiede zwischen Menschen bleiben mit 2 mg/d bestehen."
+    ],
+    "related": [
+      [
+        "Messtechnik · Wiederholpräzision",
+        "Wiegst du mehrere Gegenstände jeweils mehrfach, kannst du die Schwankungen der Waage von den Massenunterschieden der Gegenstände trennen. Bei der Ernährung schwankt zusätzlich die gegessene Menge selbst."
+      ]
+    ],
+    "sources": [
+      [
+        "National Cancer Institute · Warum einzelne Tage die Verteilung verbreitern",
+        "https://epi.grants.cancer.gov/diet/usualintakes/difficulties.html"
+      ],
+      [
+        "National Cancer Institute · Modellierung der üblichen Zufuhr",
+        "https://epi.grants.cancer.gov/diet/usualintakes/details.html"
+      ],
+      [
+        "NIST · Flächen unter der Standardnormalverteilung",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "study",
+    "short": "Vitamin C in den USA",
+    "title": "Wie entstehen für dieselbe Bevölkerung drei verschiedene Prozentangaben?",
+    "lead": "Für einen US-Datensatz veröffentlichten Jill Newman und ihr Team 2019 drei Anteile unter dem geschätzten durchschnittlichen Bedarf an Vitamin C. Es waren 50,1 %, 33,7 % und 26,7 %. Was änderte sich zwischen den Rechnungen?",
+    "body": "Die Daten stammen aus der US-amerikanischen Gesundheits- und Ernährungserhebung NHANES der Jahre 2009 bis 2012. Die Auswertung umfasste 16 975 Menschen ab zwei Jahren. Der Vergleich bezog sich jeweils auf den US-amerikanischen EAR der betreffenden Personengruppe.",
+    "steps": [
+      [
+        "Von den Befragten zur Bevölkerung",
+        "Die Untersuchung erfasste die Ernährung an zwei getrennten Tagen durch Rückblick auf jeweils 24 Stunden. Ein Modell des US-amerikanischen National Cancer Institute schätzte die Verteilung der üblichen Zufuhr. Die Forschenden gewichteten die Daten. Eine befragte Person kann beispielsweise wegen unterschiedlicher Auswahlchancen für mehr Menschen in der Bevölkerung stehen als eine andere."
+      ],
+      [
+        "Welche Quellen mitgerechnet wurden",
+        "Zunächst zählte nur das von Natur aus in Lebensmitteln und Getränken enthaltene Vitamin C. Damit lagen geschätzt 50,1 % unter dem EAR. Einschließlich der bei der Herstellung zugesetzten Mengen waren es 33,7 %. Mit zusätzlich erfassten Nahrungsergänzungsmitteln ergaben sich 26,7 %. Die Anteile beziehen sich jeweils auf dieselbe Bevölkerung."
+      ],
+      [
+        "Welche Behauptung die Daten tragen",
+        "Die drei Rechnungen zerlegen die berichtete Zufuhr nach Quellen. Die Menschen wurden dabei keiner Behandlung zugeteilt. Wie sie ohne angereicherte Lebensmittel gegessen hätten, bleibt offen. Auch falsch erinnerte Portionsgrößen und ungenaue Angaben zur Einnahme von Präparaten können die Ergebnisse verschieben."
+      ]
+    ],
+    "example": [
+      "Prozentpunkte und relative Änderung",
+      "Die letzten beiden Schätzungen unterscheiden sich um 33,7 − 26,7 = 7,0 Prozentpunkte. Bezogen auf den Wert von 33,7 % ist der zweite Anteil um 7,0 ÷ 33,7 ≈ 20,8 % kleiner. Beide Rechnungen beschreiben den Unterschied der Schätzungen. Ob sich bei jemandem der Vitaminstatus verbessert hat, wurde damit nicht untersucht."
+    ],
+    "check": [
+      "Darfst du aus 26,7 % × 16 975 schließen, bei rund 4 532 Befragten sei ein Vitamin-C-Mangel festgestellt worden?",
+      "Nein. Der Prozentsatz ist eine gewichtete Schätzung für die Bevölkerung. Die Multiplikation liefert keine ausgezählte Personenzahl. Außerdem geht es um die übliche Zufuhr unter dem EAR. Ein klinischer Mangel wäre ein anderer Befund."
+    ],
+    "related": [
+      [
+        "Umfrageforschung · Stichprobengewichte",
+        "Wird eine kleine Bevölkerungsgruppe gezielt häufiger befragt, würde sie beim bloßen Abzählen zu stark ins Ergebnis eingehen. Gewichte berücksichtigen unter anderem die verschiedenen Auswahlwahrscheinlichkeiten."
+      ]
+    ],
+    "sources": [
+      [
+        "Newman et al. (2019) · NHANES 2009–2012, Methodik und Tabelle 1, Vitamin C",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686054/"
+      ],
+      [
+        "US Centers for Disease Control and Prevention · Gewichtung der NHANES-Daten",
+        "https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx"
+      ]
+    ]
+  },
+  {
+    "id": "planning",
+    "short": "Für Gruppen planen",
+    "title": "Was müsste sich ändern, damit weniger Menschen unter ihrem Bedarf bleiben?",
+    "lead": "Eine Kantine überlegt, ihr Angebot zu ändern. Im Modell steigt dadurch die übliche Zufuhr von X bei allen Gästen um 2 mg/d. Wie verändert sich der Anteil mit unzureichender Zufuhr?",
+    "body": "Wir verwenden zwei voneinander unabhängige Normalverteilungen. Der Bedarf liegt im Mittel bei 10 mg/d, die übliche Zufuhr zunächst bei 12 mg/d. Beide haben eine Standardabweichung von 2 mg/d. Die Verschiebung auf 14 mg/d lässt die Streuung unverändert.",
+    "steps": [
+      [
+        "Was die Schwelle erfasst",
+        "Vorher liegt der AR von 10 mg/d eine Standardabweichung unter der mittleren Zufuhr, danach zwei. Der Anteil unter dem AR sinkt von 15,9 % auf 2,3 %. Aber hier streut der Bedarf genauso stark wie die übliche Zufuhr. Eine wichtige Voraussetzung für die Schwellenmethode fehlt."
+      ],
+      [
+        "Den persönlichen Abstand berechnen",
+        "Nenne die übliche Zufuhr I und den Bedarf R. Eine Lücke besteht genau dann, wenn I − R negativ ist. Die mittlere Differenz steigt von 12 − 10 = 2 auf 14 − 10 = 4 mg/d. Bei unabhängigen Größen addieren sich auch bei der Differenz die Varianzen. Sowohl eine ungewöhnlich niedrige Zufuhr als auch ein ungewöhnlich hoher Bedarf können den Abstand verringern."
+      ],
+      [
+        "Wie viele Abstände sind negativ?",
+        "Die Differenz ist normalverteilt mit der Standardabweichung √(2² + 2²) ≈ 2,83 mg/d. Null liegt zuerst bei (0 − 2) ÷ 2,83 ≈ −0,71 und später bei (0 − 4) ÷ 2,83 ≈ −1,41 Standardabweichungen. Die Flächen links davon ergeben rund 24 % und 7,9 %. Das sind die gesuchten Anteile unter dem eigenen Bedarf im Modell."
+      ]
+    ],
+    "example": [
+      "Auch am oberen Ende nachsehen",
+      "Für X gilt im Beispiel eine tolerierbare obere Zufuhrmenge (UL) von 30 mg/d aus allen Quellen. Bei einer mittleren Zufuhr von 28 mg/d liegt sie nur eine Standardabweichung höher. Rund 15,9 % lägen darüber. Wie viele davon gesundheitliche Folgen hätten, sagt die Überschreitung allein nicht."
+    ],
+    "check": [
+      "Die Kantine bietet nun jedem Gast 2 mg/d mehr an. Warum ist die Rechnung damit noch keine Vorhersage?",
+      "Die Rechnung setzt voraus, dass alle Gäste dauerhaft 2 mg/d mehr aufnehmen. Auswahl, Reste und der Ersatz anderer Mahlzeiten können die tatsächliche Zufuhr unterschiedlich verändern. Deshalb müsste man die Verteilung nach der Umstellung erneut schätzen."
+    ],
+    "related": [
+      [
+        "Wahrscheinlichkeitsrechnung · Differenz unabhängiger Normalvariablen",
+        "Beim Vorzeichenwechsel von R zu −R dreht sich der Mittelwert um. Die quadrierten Abstände vom Mittel bleiben gleich. Daher trägt auch −R die volle Varianz zur Summe I + (−R) bei."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Für eine Gruppe planen und beide Enden der Verteilung berücksichtigen",
+        "https://www.ncbi.nlm.nih.gov/books/NBK221364/"
+      ],
+      [
+        "Penn State · Differenz zweier unabhängiger normalverteilter Größen",
+        "https://online.stat.psu.edu/stat500/Lesson07"
+      ],
+      [
+        "NIST · Flächen unter der Standardnormalverteilung",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "verdict",
+    "short": "Zurück zum Glas",
+    "title": "Was kannst du mit den 100 % auf dem Getränk jetzt belegen?",
+    "lead": "Vor dir steht wieder das Glas vom Anfang. Das fiktive Getränk enthält laut Etikett 40 mg Vitamin C je 100 mL. Für ein Glas von 200 mL steht dort auch „100 %“. Ein Gast sagt, damit kenne er jetzt seinen Tagesbedarf.",
+    "body": "Prüfe seine Aussage in drei Schritten. Auf welche Menge bezieht sich die Angabe? Welcher Wert steht im Nenner? Und welche Beobachtung würde etwas über diesen Menschen aussagen?",
+    "steps": [
+      [
+        "Die Portion nachrechnen",
+        "Das Glas enthält zweimal 100 mL. Mit 2 × 40 mg ergeben sich 80 mg Vitamin C. Für die Nährwertkennzeichnung von Lebensmitteln in der EU beträgt der Nährstoffbezugswert (NRV) für Erwachsene 80 mg. Somit liefert die Portion 80 ÷ 80 × 100 % = 100 % dieses Bezugswerts."
+      ],
+      [
+        "Den Zeitraum festlegen",
+        "Unser Gast ist ein gesunder erwachsener Mann, der nicht raucht. Angenommen, er trinkt täglich genau dieses Glas und nimmt aus allen anderen Quellen zusammen langfristig im Mittel weitere 20 mg/d auf. Dann beträgt seine übliche Zufuhr 80 + 20 = 100 mg/d. Die Annahmen zu Häufigkeit und übriger Ernährung kamen von uns."
+      ],
+      [
+        "Den passenden Vergleich wählen",
+        "Die Europäische Behörde für Lebensmittelsicherheit (EFSA) leitete 2013 für erwachsene Männer einen durchschnittlichen Bedarf von 90 mg/d und einen Bevölkerungsreferenzwert von 110 mg/d ab. Die 100 mg/d liegen dazwischen und könnten für diesen Mann ausreichen. Sein genauer Bedarf bleibt unbekannt. Für eine Beurteilung des Vitaminstatus wären weitere Befunde wie eine unter definierten Bedingungen gemessene Konzentration im Blutplasma hilfreich."
+      ]
+    ],
+    "example": [
+      "Wie der Nenner das Ergebnis verändert",
+      "Teile die 100 mg/d aus allen Quellen durch den jeweiligen Tageswert. Das ergibt 125 % des NRV, rund 111 % des AR oder rund 91 % des PRI. Wer aus den 91 % eine Lücke von 9 % ableitet, müsste mit demselben Argument aus den 111 % einen Überschuss ableiten. Die Abstände beschreiben Vergleiche mit Gruppenwerten. Keiner davon misst die Wahrscheinlichkeit einer ausreichenden Zufuhr."
+    ],
+    "check": [
+      "Der Gast trinkt das Glas nur an drei Tagen pro Woche. Die übrigen Quellen liefern im Mittel weiterhin 20 mg/d. Was kannst du jetzt sagen?",
+      "Das Getränk trägt 3 × 80 ÷ 7 ≈ 34,3 mg/d bei. Die übliche Gesamtzufuhr von rund 54,3 mg/d liegt unter dem AR. Das spricht bei passenden Annahmen für ein erhöhtes Risiko unzureichender Zufuhr. Ob ein Mangel besteht, bleibt offen. Die Angabe von 100 % pro Glas stimmt weiterhin."
+    ],
+    "related": [
+      [
+        "Mathematik · Bezugsgrößen der Prozentrechnung",
+        "Schreibe zu jeder Prozentzahl den vollständigen Bruch auf. Selbst wenn sich die Einheiten kürzen, bleiben die Bedeutung des Nenners und der Zeitraum entscheidend."
+      ]
+    ],
+    "sources": [
+      [
+        "EU-Verordnung 1169/2011 · Anhang XIII, Teil A, Nährstoffbezugswerte für Erwachsene",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A02011R1169-20250401#page=58"
+      ],
+      [
+        "EFSA (2013) · Bedarfskriterium und Referenzwerte für Vitamin C",
+        "https://www.efsa.europa.eu/de/efsajournal/pub/3418"
+      ],
+      [
+        "EFSA · Was Referenzwerte für einzelne Menschen aussagen",
+        "https://www.efsa.europa.eu/de/topics/topic/dietary-reference-values"
+      ]
+    ]
+  }
+]

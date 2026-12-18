@@ -1,0 +1,331 @@
+{
+  "need": [
+    "Vitamin C in the glass",
+    "EU reference value · 100%",
+    "Individual requirement unknown",
+    "The label compares two amounts. The requirement of a particular person remains an open question."
+  ],
+  "units": [
+    "Vitamin C · 0 to 200 mg",
+    "Each block represents 10 mg",
+    "All three readings describe the same mass. Changing the unit changes how many of those units you count."
+  ],
+  "portion": [
+    "Serving",
+    "Remainder",
+    "Volume · 0 to 500 mL each",
+    "Each mark represents 100 mL. Both containers hold the same drink with 40 mg of vitamin C per 100 mL."
+  ],
+  "label": [
+    "Amount in a serving",
+    "EU reference value",
+    "Both scales run from 0 to 160 mg",
+    "The centre mark on each bar is 80 mg. Doubling the vitamin C in a serving doubles the percentage."
+  ],
+  "absorption": [
+    "Amount of X eaten",
+    "Fate in the intestine",
+    "Both scales run from 0 to 20 mg",
+    "Teal crosses the gut wall. Gold stays in the gut. The calculation stops before any use by cells."
+  ],
+  "losses": [
+    "Loss from the body",
+    "Intake needed to replace it",
+    "Both scales run from 0 to 50 mg/day",
+    "Teal replaces the loss of X. Gold is the portion of intake that is never absorbed. This model assumes a constant absorption fraction."
+  ],
+  "stores": [
+    "Store of X in mg",
+    "Days since the start",
+    "The initial store is 20 mg. Losses are 3 mg each day. The body absorbs 2 mg on days 1 and 3. Lines connect daily values."
+  ],
+  "criterion": [
+    "Compare two ways researchers define adequate intake.",
+    [
+      "Vitamin C in food",
+      "Observation of symptoms",
+      "Blood measurement",
+      "Signs of scurvy?",
+      "Further rise in plasma?"
+    ],
+    [
+      "Deficiency signs",
+      "Very low intake can cause characteristic symptoms. Their absence tells us little about the size of the body pool."
+    ],
+    [
+      "Concentration",
+      "Beyond a certain point increasing intake changes the blood measurement very little. This point answers a different question."
+    ]
+  ],
+  "balance": [
+    "Intake · 0 to 13 g N/day",
+    "Losses · 0 to 13 g N/day",
+    "Balance · −3 to +3 g N/day",
+    "N stands for nitrogen",
+    "Blue denotes urine, purple the 1 g of nitrogen in faeces and gold other losses. The bottom scale has zero at its centre."
+  ],
+  "protein": [
+    "Average requirement · 0.66 g/(kg·d)",
+    "Reference intake · 0.83 g/(kg·d)",
+    "Protein · 0 to 90 g/day each",
+    "EFSA expresses both quantities per kilogram of body weight for healthy adults. The bars show daily amounts for an illustrative body weight."
+  ],
+  "factorial": [
+    "Needed in the body",
+    "Supplied by food",
+    "Both scales show 0 to 30 mg X per day",
+    "Blue replaces 3 mg lost. Teal supports growth. Gold never crosses the gut wall. The model assumes full use of the absorbed amount."
+  ],
+  "response": [
+    "Response in arbitrary units",
+    "Intake of X in mg/day",
+    "Up to the bend at 10 mg/day each extra milligram raises the response by two units. Beyond the bend this measure stays constant."
+  ],
+  "spread": [
+    "Requirements of four people",
+    "X in mg/day",
+    "Each dot represents one person. Horizontal lines show distances from the mean of 10 mg/day. Two people share each value."
+  ],
+  "average": [
+    "Requirement for X in mg/day",
+    "Four people",
+    "The line shows the intake supplied to everyone. Teal marks people whose requirements are met. Gold indicates higher requirements."
+  ],
+  "coverage": [
+    "Distribution of requirements",
+    "Requirement for X in mg/day",
+    "The vertical line marks the mean plus the chosen number of standard deviations. The remaining gold area is the fraction with a higher requirement."
+  ],
+  "skew": [
+    "Ten people ordered by requirement",
+    "Requirement for X in mg/day",
+    "The line marks the smallest observed value covering at least the selected fraction. Dots on the line count towards coverage."
+  ],
+  "adequate": [
+    "Compare a drinks record with the full intake in this example.",
+    [
+      "Water in the diet",
+      "Drinks",
+      "Food",
+      "Water from food unknown",
+      "Total of 2.0 L"
+    ],
+    [
+      "Drinks",
+      "The drinks record captures 1.4 L. The dark section is unknown from this record alone."
+    ],
+    [
+      "All sources",
+      "Food supplies another 0.6 L of water. The total now covers the same sources as EFSA’s adequate intake for total water."
+    ]
+  ],
+  "range": [
+    "Daily energy · 0 to 2,800 kcal",
+    "Carbohydrate share · 0 to 100%",
+    "Marks at 45 and 60%",
+    "Teal shows energy from carbohydrate and blue shows the remaining energy. The second bar shows the proportion of that day’s energy."
+  ],
+  "energy": [
+    "Basal metabolic rate",
+    "Total energy expenditure",
+    "Both scales run from 0 to 4,500 kcal/day",
+    "The blue part is the same in both bars. Teal includes all expenditure above basal metabolism, including the cost of processing food."
+  ],
+  "stages": [
+    "Compare the periods covered by additions to the protein PRI.",
+    [
+      "Pregnancy · EFSA 2012",
+      "Lactation · EFSA 2012",
+      "First trimester",
+      "Second trimester",
+      "Third trimester",
+      "First six months",
+      "Later"
+    ],
+    [
+      "Pregnancy",
+      "Each bar shows just the addition for that trimester on a scale up to 30 g per day. Add it to the baseline once."
+    ],
+    [
+      "Lactation",
+      "Each addition accounts for milk production during that period. Only one line on the scale to 30 g per day applies at a time."
+    ]
+  ],
+  "zinc": [
+    "Zinc · reference intake in mg/day",
+    "Phytate intake in mg/day",
+    "Each pair shows EFSA values for adult women on the left and men on the right. The bright pair corresponds to the selected phytate intake. Pregnancy and lactation are excluded."
+  ],
+  "upper": [
+    "Total magnesium",
+    "Amount counted towards the UL",
+    "Both scales run from 0 to 750 mg/day",
+    "Blue is magnesium naturally present in food. Gold represents a readily dissociable magnesium salt in a supplement. The line marks 250 mg/day."
+  ],
+  "uncertainty": [
+    "Reference point · 90 mg/day",
+    "Derived upper level",
+    "X · both scales run from 0 to 90 mg/day",
+    "The fictional reference point is divided into equal sections above. One section shows the result of dividing by the uncertainty factor."
+  ],
+  "authorities": [
+    "Compare daily amounts of vitamin C. All bars extend to 120 mg.",
+    [
+      "Adult women",
+      "Adult men",
+      "EU label",
+      "EFSA · AR",
+      "EFSA · PRI"
+    ],
+    [
+      "Women",
+      "For adult women outside pregnancy and lactation the first two numbers coincide. They still serve different purposes."
+    ],
+    [
+      "Men",
+      "The reference on the label stays the same. EFSA sets a higher AR and PRI for adult men."
+    ]
+  ],
+  "usual": [
+    "Daily amount of X in mg",
+    "Day of recording",
+    "The gold line shows the mean of the days included so far, shown in teal. The other days are dimmed."
+  ],
+  "records": [
+    "The line marks today. What time span does each method cover?",
+    [
+      "Recall",
+      "Food record",
+      "Frequency questionnaire",
+      "Today",
+      "Earlier",
+      "Later",
+      "What did I eat yesterday?",
+      "What am I eating now?",
+      "How often in the past month?"
+    ],
+    [
+      "Recall",
+      "The interview reconstructs a past day. It depends on what the person remembers."
+    ],
+    [
+      "Record",
+      "Starting today the person records meals as they happen. Recording can itself change what a person eats."
+    ],
+    [
+      "Frequency",
+      "Each block here represents a longer period. The answer summarises many occasions as a frequency."
+    ]
+  ],
+  "bias": [
+    "Amount actually eaten",
+    "Estimate from the record",
+    "Both scales run from 0 to 15 mg X",
+    "The meal contains 150 g of a food with 8 mg X per 100 g. Both the reported amount and the concentration in the database can differ."
+  ],
+  "variance": [
+    "Standard deviation in mg/day",
+    "Number of independent days",
+    "Teal shows how much repeated averages for one person vary. Gold also includes differences between people. Dots mark the chosen number of days."
+  ],
+  "individual": [
+    "Distribution of requirements",
+    "Requirement for X in mg/day",
+    "The line marks usual intake, assumed known. The gold area to its right shows how often a randomly drawn requirement would exceed it."
+  ],
+  "confidence": [
+    "Standard normal distribution",
+    "Distance in standard deviations",
+    "The line marks the standardised difference. Teal area to its left gives the one-sided confidence level in the model."
+  ],
+  "status": [
+    "Consider two influences on the same measurement.",
+    [
+      "Stored iron",
+      "Blood ferritin",
+      "Inflammatory response",
+      "Effect of iron stores"
+    ],
+    [
+      "Iron stores",
+      "Under suitable conditions ferritin measured in blood gives information about the size of iron stores."
+    ],
+    [
+      "Inflammation",
+      "Inflammation can also raise the reading. The measurement alone cannot separate the two influences."
+    ]
+  ],
+  "sources": [
+    "All sources · 0 to 32 mg/day",
+    "Added sources only · 0 to 32 mg/day",
+    "Violet marks 30 mg/day",
+    "Blue represents 8 mg from other foods plus 1 mg naturally present in the product. Gold is added to that product. Teal comes from a supplement. The fictional upper level for X covers all sources."
+  ],
+  "population": [
+    "Usual intake of X in mg/day",
+    "People ordered by intake",
+    "The line marks 10 mg/day. Gold lies strictly below it. The five intakes always average 12 mg/day."
+  ],
+  "cutpoint": [
+    "Ten usual intakes",
+    "Intake of X in mg/day",
+    "Each dot represents one person. Only values to the left of the line count as gold. Move the line to examine the choice of cut-off."
+  ],
+  "probability": [
+    "People in each intake group",
+    "Usual intake of X in mg/day",
+    "Each column counts people. Its gold portion shows the expected number whose intake falls short. An expected count can include fractions."
+  ],
+  "correlation": [
+    "Follow each line from requirement to intake. All quantities are in mg per day.",
+    [
+      "Requirement",
+      "Intake",
+      "0 of 3 below their own requirement",
+      "1 of 3 below their own requirement"
+    ],
+    [
+      "Same order",
+      "Each person’s intake exceeds their requirement by 1 mg per day."
+    ],
+    [
+      "Reversed",
+      "The gold line links a requirement of 12 mg with an intake of 9 mg. Only the pairing has changed."
+    ]
+  ],
+  "adjustment": [
+    "Distribution of intake",
+    "X in mg/day",
+    "Gold shows the distribution of recorded averages and teal the distribution of usual intakes. Shaded areas overlap below 10 mg/day. Calculations include the tails beyond the plot."
+  ],
+  "study": [
+    "Compare two summaries of the same US survey from 2009 to 2012.",
+    [
+      "Below EAR · 0 to 100%",
+      "Mean · 0 to 150 mg per day",
+      "Naturally present",
+      "With fortification",
+      "Also with supplements"
+    ],
+    [
+      "Below EAR",
+      "Newman and colleagues included more sources in each successive estimate. The bars show estimated proportions in the population."
+    ],
+    [
+      "Mean intake",
+      "Bar length now shows mean vitamin C intake. This mean alone cannot recover the proportions below the EAR."
+    ]
+  ],
+  "planning": [
+    "Distribution of usual intake",
+    "X in mg/day",
+    "Gold lies below the average requirement of 10 mg/day and violet above the upper level of 30 mg/day. The third reading also includes variation in requirements. Very small proportions round to 0%."
+  ],
+  "verdict": [
+    "One glass · EU value 80 mg",
+    "Daily mean · AR 90 mg/day",
+    "Daily mean · PRI 110 mg/day",
+    "All scales run from 0 to 160 mg",
+    "Gold is the contribution of the glass. Teal adds the daily mean from other sources. Each pale mark gives the comparison value. AR and PRI here refer to healthy adult men in EFSA’s assessment."
+  ]
+}

@@ -21,12 +21,13 @@ work without JavaScript.
 | 08 | [Mineralstoffe und Spurenelemente](08_mineralstoffe.html) | [Minerals and trace elements](08_minerals.html) |
 | 09 | [Ballaststoffe und Darmmikrobiom](09_ballaststoffe.html) | [Fibre and the gut microbiome](09_fibre.html) |
 | 10 | [Wasser und Elektrolyte](10_wasser.html) | [Water and electrolytes](10_water.html) |
+| 11 | [Nährstoffbedarf](11_naehrstoffbedarf.html) | [Nutrient requirements](11_requirements.html) |
 
-Nutrient requirements, the food explorer and the meal planner are planned.
+All eleven science labs are available. The food explorer and meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 The nutrition mark returns to the current lab’s entry in the overview.
-Labs 01 through 10 share a chapter menu in the masthead. The menu follows the
+Labs 01 through 11 share a chapter menu in the masthead. The menu follows the
 current chapter while scrolling and shows the full list on demand. The
 content keeps the full page width. On smaller screens the button keeps
 the chapter number and the menu still lists every title.
@@ -361,6 +362,40 @@ and do not set personal intake targets. The three [final tests](10_water.html#as
 have ten tasks each. The browser marks choices and calculations. Readers
 score their explanations against criteria and worked answers.
 
+## Lab 11 · Nutrient requirements
+
+A glass of a fictional drink supplies 100% of the EU nutrient reference
+value for vitamin C. Does that cover the needs of everyone who drinks it?
+By the [last chapter](11_requirements.html#verdict) readers can reconstruct
+the percentage, choose a reference for a particular question and explain
+which information the label leaves out.
+
+| Chapters | Question |
+| --- | --- |
+| [01–08](11_requirements.html#need) | How do intake, absorption, losses, stores and nutritional status differ? |
+| [09–16](11_requirements.html#balance) | How do balance studies and the distribution of requirements inform a reference intake? |
+| [17–24](11_requirements.html#adequate) | Which reference applies to this life stage, nutrient, food source and purpose? |
+| [25–32](11_requirements.html#usual) | What does a short food record tell us about a person's usual intake? |
+| [33–40](11_requirements.html#population) | When can we estimate the prevalence of inadequate intake from a survey? |
+
+Each chapter includes a worked example, a self-check, related knowledge and
+sources. The 31 adjustable models, eight groups of alternate views and one
+fixed illustration distinguish published values from fictional examples.
+The fictional nutrient X lets readers vary a single assumption at a time.
+The course makes no personal intake recommendations.
+
+Start with [four individual requirements](11_requirements.html#average).
+Then [change the spread](11_requirements.html#coverage) of a normal
+distribution and compare the areas at 1.96 and 2 standard deviations.
+Later, [pair the same requirements and intakes](11_requirements.html#correlation)
+in two different ways. Which conclusions survive the change? Apply that
+distinction to [US survey estimates](11_requirements.html#study) and
+[population planning](11_requirements.html#planning).
+
+Each of the three [final tests](11_requirements.html#assessment) has ten
+tasks. The browser marks choices and numerical answers. Readers use the
+worked solutions and scoring criteria to assess their explanations.
+
 ## How we build a learning lab
 
 Two foods each provide 8 g of protein. Do they contain the same proteins?
@@ -544,8 +579,8 @@ breaks down, find the earliest missing step and improve the teaching there.
   [metabolism](templates/metabolism.html), [energy](templates/energy.html),
   [carbohydrates](templates/carbohydrates.html), [fats](templates/fats.html),
   [proteins](templates/protein.html), [vitamins](templates/vitamins.html),
-  [minerals](templates/minerals.html), [fibre](templates/fibre.html) and
-  [water](templates/water.html) templates share a [page shell](templates/page.html).
+  [minerals](templates/minerals.html), [fibre](templates/fibre.html), [water](templates/water.html)
+  and [nutrient requirements](templates/requirements.html) templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
   chapter openings from the same IDs and short titles. Shared presentation
@@ -591,9 +626,9 @@ breaks down, find the earliest missing step and improve the teaching there.
   [tools/fat-figures.mjs](tools/fat-figures.mjs) draws the illustrations.
   Both language editions use [fats-model.js](fats-model.js).
   Run `node --test tests/fats.test.cjs` to check the models and assessment keys.
-- Labs 01, 02, 07, 08, 09 and 10 share the [numeric exercise renderer](tools/experiment.mjs)
+- Labs 01, 02, 07, 08, 09, 10 and 11 share the [numeric exercise renderer](tools/experiment.mjs)
   and [interactive controls](experiments.js).
-- Labs 01–10 share the [course layout](tools/course.mjs),
+- Labs 01–11 share the [course layout](tools/course.mjs),
   [styles](course.css), [test renderer](tools/assessment.mjs) and
   [browser scoring](assessment.js). Each lab has its own chapters and tasks.
 - Protein chapter texts, figure labels and tests are in [locales/proteins](locales/proteins/).
@@ -609,7 +644,7 @@ breaks down, find the earliest missing step and improve the teaching there.
   [tools/minerals.mjs](tools/minerals.mjs) renders the directory, lessons and figures.
   The static and live examples share [calculations](minerals-model.js)
   and [chart geometry](minerals-charts.js). The alternate views in Labs 07,
-  08, 09 and 10 use the same [renderer](tools/experiment.mjs).
+  08, 09, 10 and 11 use the same [renderer](tools/experiment.mjs).
   Run `node --test tests/minerals.test.mjs` to check the element index, models,
   conservation rules, study results and assessment keys.
 - Edit the fibre chapters, labels and tests in [locales/fibre](locales/fibre/).
@@ -622,7 +657,14 @@ breaks down, find the earliest missing step and improve the teaching there.
   and [browser](water.js) share [calculations](water-model.js) and
   [chart geometry](water-charts.js). Run `node --test tests/water.test.mjs`
   to check the models, balance equations, trial data and assessment keys.
-- Run `node tools/render-overview.mjs` to refresh all twenty-two HTML files and
+- Edit the chapters, labels, experiments and tests for nutrient requirements in
+  [locales/requirements](locales/requirements/). [tools/requirements.mjs](tools/requirements.mjs)
+  renders both editions. The static examples, normal probability table and
+  [browser](requirements.js) use the same [model](requirements-model.js).
+  [requirements-charts.js](requirements-charts.js) draws the variable parts of the diagrams.
+  Run `node --test tests/requirements.test.mjs` to check the reference values,
+  distributions, model settings, cross-references and assessment keys.
+- Run `node tools/render-overview.mjs` to refresh all twenty-four HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 

@@ -1,0 +1,374 @@
+[
+  {
+    "id": "usual",
+    "short": "Usual intake",
+    "title": "How much does one glass on one day contribute to usual intake?",
+    "lead": "The glass in the first chapter provides 80 mg of vitamin C. It makes a big difference whether someone has a glass every morning or only on Sundays.",
+    "body": "Usual intake is the amount a person consumes per day on average over a longer period. To estimate it, include the days when a particular source is absent.",
+    "steps": [
+      [
+        "Choose a time period",
+        "Someone drinks a glass every Sunday for four weeks. That gives 4 × 80 mg over 28 days. The drink contributes about 11.4 mg per day on average. To work out total vitamin C intake we would also need the other foods and drinks."
+      ],
+      [
+        "From a few days to many",
+        "The record covers all 28 days. To draw conclusions about a whole year, we now treat them as a sample, a selection of days from that year. If habits vary, holidays, seasons or differences between weekdays and weekends can all affect the estimate."
+      ],
+      [
+        "What an average leaves out",
+        "The arithmetic spreads the total amount evenly over the days. It does not tell us when the body had to handle particular amounts. How well it can accommodate fluctuations depends in part on the stores available."
+      ]
+    ],
+    "example": [
+      "Two patterns for the fictional nutrient X",
+      "Intakes on four days are 6, 14, 8 and 12 mg. They add up to 40 mg. Dividing by four days gives 10 mg per day. Four days at 10 mg each yield the same average. A single day from the first series can differ from that shared average by up to 4 mg."
+    ],
+    "check": [
+      "A survey covers only Mondays to Fridays. What contribution would it report for the Sunday glass? Would more weekdays help?",
+      "It would report 0 mg per day. Even a hundred more days from Monday to Friday would miss the Sunday glass. The design systematically leaves out certain days."
+    ],
+    "related": [
+      [
+        "Statistics · Weighted mean",
+        "When weekdays and weekends are recorded separately, their daily averages receive weights of 5/7 and 2/7 respectively in the mean for a full week."
+      ]
+    ],
+    "sources": [
+      [
+        "National Cancer Institute · Usual intake and day-to-day variation",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/learn/usual.html"
+      ],
+      [
+        "Institute of Medicine · What a few days of observation can tell us",
+        "https://www.nationalacademies.org/read/9956/chapter/8"
+      ]
+    ]
+  },
+  {
+    "id": "records",
+    "short": "Dietary assessment",
+    "title": "How does the Sunday glass get into the data?",
+    "lead": "To estimate the drink’s contribution to usual intake we need two pieces of information. How often is it served and how much does the person actually drink?",
+    "body": "A dietary study might ask about yesterday, have people keep a diary as they eat, or cover many weeks in one question. Each method can lose different details.",
+    "steps": [
+      [
+        "Reconstruct yesterday",
+        "In a 24-hour recall, a person works through a full day’s food and drink from memory, in an interview or on a screen. Questions about glass size, refills and leftovers help establish amounts. A Monday interview about Sunday can capture our drink. It leaves open how often the drink usually appears."
+      ],
+      [
+        "Record food as you eat",
+        "In a food diary the person records what they eat and drink and how much, at or near the time of consumption. They can check the packaging and account for leftovers. To save time on paperwork, they might simplify their meals. A change in behaviour in response to being observed is called reactivity."
+      ],
+      [
+        "Ask about frequency",
+        "A food frequency questionnaire, or FFQ, lists foods and drinks. For each item the person reports how often they had it over a period such as the past month. Some forms also ask about portion sizes. A single category for all fruit drinks can hide differences in vitamin content."
+      ]
+    ],
+    "example": [
+      "One answer, two amounts",
+      "“Once a week” fits both 100 mL and 200 mL. At 40 mg of vitamin C per 100 mL these amounts provide 40 or 80 mg per week. A diary recording the product name and the amount consumed could distinguish the two."
+    ],
+    "check": [
+      "Someone reports a glass a week on an FFQ. The drink is absent from two single-day recalls. What else would you need to know before suspecting a contradiction?",
+      "First check the days selected. Two recalls covering Tuesdays are consistent with a glass every Sunday. The time periods and the drink categories also need to match."
+    ],
+    "related": [
+      [
+        "Psychology · Episodic memory",
+        "Remembering a particular breakfast table may yield different details from thinking about breakfast in general. This helps explain why specific prompts can be useful."
+      ]
+    ],
+    "sources": [
+      [
+        "National Cancer Institute · 24-hour dietary recall",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/profiles/recall/"
+      ],
+      [
+        "National Cancer Institute · Food record",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/profiles/record/"
+      ],
+      [
+        "National Cancer Institute · Food frequency questionnaire",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/profiles/questionnaire/"
+      ]
+    ]
+  },
+  {
+    "id": "bias",
+    "short": "Measurement error",
+    "title": "What good is a longer diary if the glass size is always underestimated?",
+    "lead": "Even if someone drinks exactly the same amount every morning, the amounts they record may vary. Here the variation enters through measurement.",
+    "body": "To calculate intake we combine the amount eaten with the nutrient content from a table or database. Either figure can be wrong.",
+    "steps": [
+      [
+        "Variation around the true value",
+        "A glass always holds 200 mL. One entry says 180 mL, another 220 mL. Random errors that can go either way and average zero in the long run tend to cancel out over many independent observations. A few observations may still be some way off."
+      ],
+      [
+        "An error with a direction",
+        "If the same glass always goes down as 150 mL, every entry misses 50 mL. This systematic tendency is called bias. The average of twenty such entries will still be 150 mL."
+      ],
+      [
+        "Find the right database entry",
+        "Even a precisely weighed portion can give the wrong answer. Cooked foods often contain a different amount of water per gram from raw foods. That alone can change their nutrient content per 100 g. The food, its preparation and the weight used as a basis for comparison all need to match."
+      ]
+    ],
+    "example": [
+      "Two errors in one portion",
+      "A 150 g serving of a dish containing 8 mg of X per 100 g provides exactly 1.5 × 8 = 12 mg. If a quarter of the amount eaten is missing from the diary, the entry reads 112.5 g. That gives 9 mg. If the selected database entry also lists only 6 mg per 100 g, the estimate falls to 1.125 × 6 = 6.75 mg."
+    ],
+    "check": [
+      "Only the portion size is corrected to 150 g. Why is the estimate still low?",
+      "The incorrect nutrient content gives 1.5 × 6 = 9 mg. The remaining shortfall of 3 mg now comes entirely from the database entry."
+    ],
+    "related": [
+      [
+        "Measurement science · Precision and trueness",
+        "Scales can give almost the same reading every time and still be off by 20 g. A known test weight reveals the offset."
+      ]
+    ],
+    "sources": [
+      [
+        "Systematic review · Omitted foods and portion size errors",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9776649/"
+      ],
+      [
+        "Dietary assessment methods · Sources of error and food composition databases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8338737/"
+      ]
+    ]
+  },
+  {
+    "id": "variance",
+    "short": "Variation in intake",
+    "title": "How much more precise does a mean become with each extra day?",
+    "lead": "Two daily records differ by 5 mg. What that difference tells us depends on whether the records come from the same person or from two different people.",
+    "body": "Daily amounts vary around a person’s usual intake. Usual intakes also differ between people. How much of each source of variation appears in a study depends on how many days it covers.",
+    "steps": [
+      [
+        "Variation within one person",
+        "Suppose the standard deviation of daily intakes of X for one person is 4 mg per day. Its square is called the variance, here 16 (mg/day)². Assume that the days are sampled independently and without bias from a period of stable habits."
+      ],
+      [
+        "Why a square root appears",
+        "Call the number of days observed n. The sum of n independent daily values has variance n × 16. To obtain the mean we divide the sum by n. Because variance uses squared deviations, we divide the variance of the sum by n². That leaves 16/n. Its square root is the standard error of the mean, the spread we would see if we repeatedly sampled n days at a time. It equals 4/√n mg per day."
+      ],
+      [
+        "Variation between people",
+        "Now suppose everyone has the same amount of day-to-day variation. Usual intakes across the group have a standard deviation of 2 mg per day. Their variance of 2² combines with the uncertainty of each person’s mean. The variance of the observed means across people is therefore 4 + 16/n in (mg/day)²."
+      ]
+    ],
+    "example": [
+      "Four days per person",
+      "The standard error for one person drops to 4/√4 = 2 mg per day. The observed means across the group have a standard deviation of √(4 + 16/4) = √8 ≈ 2.83 mg per day. Differences between people remain even with a very large number of days."
+    ],
+    "check": [
+      "How many independent days does the model need to halve the standard error from 2 to 1 mg per day?",
+      "From 4/√n = 1 we obtain √n = 4, so n = 16. Halving the standard error requires four times as many days."
+    ],
+    "related": [
+      [
+        "Time series · Autocorrelation",
+        "Eating leftovers from the same dish several days in a row can produce similar daily intakes. With positive correlation, adjacent days provide less independent information than the calculation assumes."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Day-to-day variation and differences across a group",
+        "https://www.ncbi.nlm.nih.gov/books/NBK221370/"
+      ],
+      [
+        "Institute of Medicine · Uncertainty in an individual mean",
+        "https://www.nationalacademies.org/read/9956/chapter/19"
+      ]
+    ]
+  },
+  {
+    "id": "individual",
+    "short": "Unknown requirement",
+    "title": "How likely are 12 mg a day to be enough if the average requirement is 10 mg?",
+    "lead": "Suppose that, for once, we know someone’s usual intake of the fictional nutrient X exactly. It is 12 mg per day. Our information about the individual’s requirement still comes from their reference group.",
+    "body": "In this group, requirements follow an approximately normal distribution with a mean of 10 and a standard deviation of 2 mg per day. We assume that knowing the intake tells us nothing further about the requirement.",
+    "steps": [
+      [
+        "Write the question as an inequality",
+        "Call the unknown requirement R and the known intake I. Intake falls short when R is greater than I. We write the probability of this event as P(R > I). On the horizontal axis of the requirement distribution, the region of interest lies to the right of the intake."
+      ],
+      [
+        "Express the distance on a common scale",
+        "Subtract the mean requirement from intake and divide by the standard deviation of requirements. The resulting distance in standard deviations is called a z-score. At 12 mg per day the score is z = (12 − 10)/2 = 1. The units cancel."
+      ],
+      [
+        "Read an area",
+        "The whole area under the normal curve represents 100%. A standard normal table gives about 34.1% between the centre and z = 1. Of the right half, 50 − 34.1 = 15.9% lies beyond that point. This is the estimated share with a requirement above 12 mg per day."
+      ]
+    ],
+    "example": [
+      "What 15.9% means",
+      "Under the model assumptions, about 159 out of 1,000 comparable people with this usual intake would have a higher requirement. We cannot identify them from the curve. The area cannot tell us how much an individual falls short by or establish that they have a deficiency."
+    ],
+    "check": [
+      "How large is the area to the right of 8 mg per day?",
+      "The distance is (8 − 10)/2 = −1. By symmetry, 15.9% lies to the left. About 84.1% remains on the right."
+    ],
+    "related": [
+      [
+        "Probability · Complementary events",
+        "For each person, either R > I or R ≤ I. The two probabilities add up to 1. A table listing only the area to the left of a value is therefore sufficient."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Probabilities from the requirement distribution",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222898/"
+      ],
+      [
+        "NIST · Areas under the standard normal curve",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "confidence",
+    "short": "Two uncertainties",
+    "title": "What changes if the 12 mg comes from just four days?",
+    "lead": "Now 12 mg per day is the mean of four observations. A different sample from the same month could give a higher or lower value.",
+    "body": "How strong is the evidence that usual intake is adequate? In 2000 the US Institute of Medicine proposed a method that takes uncertainty on both sides into account.",
+    "steps": [
+      [
+        "Estimate the gap",
+        "We use the Estimated Average Requirement, or EAR, for the appropriate group. The observed difference D is the mean recorded intake minus the EAR. For X this gives 12 − 10 = 2 mg per day. The true gap between usual intake and personal requirement remains unknown."
+      ],
+      [
+        "Combine the two uncertainties",
+        "Requirements have a standard deviation of 2 mg per day. Daily intakes within one person have a standard deviation of 4 mg per day. For n independent days the variance of the mean is 4²/n. Why add the variances for a difference? Squaring the difference between two deviations a and b gives (a − b)² = a² + b² − 2ab. If they are independent and both average zero, their product also averages zero. The combined standard deviation is √(2² + 4²/n) mg per day."
+      ],
+      [
+        "Check the assumptions",
+        "The method assumes approximately normal distributions of both requirements and daily intakes, independent errors, suitable estimates of variation and unbiased records. An occasional vitamin C drink might contribute nothing on many days and a large amount on a few. Such a skewed distribution fits the model poorly."
+      ]
+    ],
+    "example": [
+      "From a gap of 2 mg to a z-score",
+      "Four days give √(4 + 16/4) = √8 ≈ 2.83 mg per day. Divide D by this standard deviation. The z-score of 2/√8 ≈ 0.707 has about 76% of the standard normal area to its left. This one-sided confidence level for adequacy is lower than the roughly 84% obtained when intake was known exactly. The conclusion depends on the model."
+    ],
+    "check": [
+      "What remains uncertain with very many independent days and the same observed mean?",
+      "The term 16/n approaches zero. The standard deviation of requirements remains 2 mg per day. The z-score approaches 2/2 = 1."
+    ],
+    "related": [
+      [
+        "Statistics · Propagation of uncertainty",
+        "For dependent quantities the variance of a difference also contains a term describing how they vary together, the covariance. Independence makes that term zero."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Deriving the difference and its standard deviation",
+        "https://www.nationalacademies.org/read/9956/chapter/19"
+      ],
+      [
+        "Institute of Medicine · Interpreting levels of confidence",
+        "https://www.nationalacademies.org/read/9956/chapter/8"
+      ],
+      [
+        "NIST · Standard normal table",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "status",
+    "short": "Iron status",
+    "title": "Can a blood test tell whether the diet provides enough iron?",
+    "lead": "A food record describes what a person ate. A blood measurement can tell us something about how much iron the body has in store. The two observations concern different stages.",
+    "body": "Nutritional status also depends on how much of a nutrient the body has absorbed, used or lost. A measurable biological quantity that gives us information about this is called a biomarker.",
+    "steps": [
+      [
+        "What ferritin indicates",
+        "Ferritin is a protein that stores iron in cells. A small amount of ferritin also circulates in the blood. It can be measured in serum, the liquid left after blood clots. In otherwise healthy people its concentration gives an indication of the size of iron stores."
+      ],
+      [
+        "How inflammation changes the picture",
+        "Inflammation alters the production of several proteins. Ferritin concentrations can rise even when iron stores are small. A second measurement, such as C-reactive protein (CRP), provides evidence about inflammation. This allows us to check another possible explanation for the ferritin result."
+      ],
+      [
+        "When the record and the marker agree",
+        "Low iron intake over a long period and low ferritin are consistent with more iron leaving stores than entering them. Those observations alone cannot tell us whether the cause was little iron in food, poor absorption from the gut or large losses."
+      ]
+    ],
+    "example": [
+      "The same blood samples, a different estimate",
+      "In 2017 a team from the BRINDA research project published an analysis that included eight surveys of 24,844 women aged 15 to 49. Accounting for two markers of inflammation raised the estimated proportion with depleted iron stores by a median of 2 to 8 percentage points depending on the method. A change from 20% to 25%, for example, would be 5 percentage points."
+    ],
+    "check": [
+      "A study reports a rise from 16% to 22% after accounting for inflammation in the same blood samples. How large is the change? Did iron stores fall in the meantime?",
+      "The estimate rises by 6 percentage points. Both analyses refer to the same samples. Their interpretation changed. The two figures tell us nothing about changes in iron stores over time."
+    ],
+    "related": [
+      [
+        "Measurement theory · Indirect measurement",
+        "When two distinct causes can shift the same measurement, separating their contributions requires additional information."
+      ]
+    ],
+    "sources": [
+      [
+        "World Health Organization · Ferritin and markers of inflammation",
+        "https://www.who.int/publications/i/item/9789240000124"
+      ],
+      [
+        "Namaste and colleagues · BRINDA study of inflammation and ferritin",
+        "https://pubmed.ncbi.nlm.nih.gov/28615259/"
+      ],
+      [
+        "National Institutes of Health · Iron absorption, losses and stores",
+        "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "sources",
+    "short": "Sources of intake",
+    "title": "What belongs in the sum when a food is already fortified?",
+    "lead": "A breakfast cereal naturally contains a nutrient. The manufacturer adds more of it. If the nutrition declaration gives the total content, that figure already includes the addition.",
+    "body": "To estimate usual total intake, all sources must cover the same period. Which parts count towards an upper level depends on the definition of that level.",
+    "steps": [
+      [
+        "Distinguish the sources",
+        "Fortification means adding a nutrient to a food. A food supplement supplies it as a separate product, such as a tablet. For both, we need the nutrient content of the amount consumed and the frequency of use. A label stating an amount per tablet leaves the daily intake open."
+      ],
+      [
+        "Use common units",
+        "A fictional record shows a total of 42 mg of X from a supplement over seven days. This contributes 6 mg per day on average. Before adding amounts we also need the nutrient forms to be comparable. Here we assume that all figures already refer to the same form of X."
+      ],
+      [
+        "Check which sources count",
+        "A tolerable upper intake level (UL) can include all sources or apply only to particular forms and sources. For a limit covering only X added to foods and X from supplements, the amount added must be known separately. The total content of the cereal alone cannot tell us that amount."
+      ]
+    ],
+    "example": [
+      "Count each milligram once",
+      "On average, unfortified foods supply 8 mg of X per day and the fortified cereal provides 4 mg. Of those 4 mg, 1 mg occurs naturally and the manufacturer added 3 mg. Including the supplement gives 8 + 4 + 6 = 18 mg per day. This is below the fictional all-source UL of 30 mg per day. An analysis restricted to additions and supplements would count 3 + 6 = 9 mg per day."
+    ],
+    "check": [
+      "An analysis reports 8 + 4 + 3 + 6 = 21 mg per day. Where did the extra 3 mg come from?",
+      "The added nutrient was counted twice. Use either 4 mg for the whole cereal or 1 mg and 3 mg as separate entries."
+    ],
+    "related": [
+      [
+        "Set theory · Overlap",
+        "A subset is already included in the whole. Splitting a set into disjoint parts lets us recombine the same data to answer different questions."
+      ]
+    ],
+    "sources": [
+      [
+        "National Cancer Institute · Dietary supplements and total intake",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/learn/intake.html"
+      ],
+      [
+        "EFSA · Deriving and applying upper intake levels",
+        "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.9052"
+      ]
+    ]
+  }
+]

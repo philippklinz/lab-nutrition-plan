@@ -1,0 +1,374 @@
+[
+  {
+    "id": "usual",
+    "short": "Übliche Zufuhr",
+    "title": "Wie viel trägt ein Glas an einem einzigen Tag zur üblichen Zufuhr bei?",
+    "lead": "Das Glas aus dem ersten Kapitel liefert 80 mg Vitamin C. Es macht einen großen Unterschied, ob es jeden Morgen auf dem Tisch steht oder nur am Sonntag.",
+    "body": "Die übliche Zufuhr ist die Menge, die eine Person über einen längeren Zeitraum im Mittel pro Tag zu sich nimmt. Zur Schätzung brauchst du auch die Tage, an denen eine bestimmte Quelle fehlt.",
+    "steps": [
+      [
+        "Den Zeitraum festlegen",
+        "Eine Person trinkt das Getränk vier Wochen lang jeden Sonntag. Das sind 4 × 80 mg in 28 Tagen. Damit trägt das Getränk im Mittel rund 11,4 mg pro Tag bei. Für die gesamte Vitamin-C-Zufuhr fehlen noch die anderen Lebensmittel und Getränke."
+      ],
+      [
+        "Von wenigen Tagen auf viele schließen",
+        "Die 28 Tage sind vollständig gezählt. Soll das Ergebnis für ein ganzes Jahr gelten, werden sie zur Stichprobe, also einer Auswahl aus allen Tagen des Jahres. Bei wechselnden Gewohnheiten können etwa Urlaub, Jahreszeit oder der Unterschied zwischen Werktagen und Wochenenden die Schätzung verschieben."
+      ],
+      [
+        "Was beim Mitteln verloren geht",
+        "Ein Mittelwert verteilt die Gesamtmenge rechnerisch gleichmäßig. Wann der Körper welche Mengen verarbeiten musste, bleibt offen. Wie gut er Schwankungen ausgleichen kann, hängt unter anderem von seinen Speichern ab."
+      ]
+    ],
+    "example": [
+      "Zwei Verläufe für den erfundenen Nährstoff X",
+      "An vier Tagen kommen 6, 14, 8 und 12 mg zusammen. Die Summe ist 40 mg. Geteilt durch vier Tage ergeben sich 10 mg pro Tag. Dasselbe Mittel ergibt sich bei viermal 10 mg. Ein einzelner Tag aus der ersten Reihe kann die gemeinsame Durchschnittsmenge um bis zu 4 mg verfehlen."
+    ],
+    "check": [
+      "Eine Befragung erfasst nur Montage bis Freitage. Wie groß erscheint der Beitrag des Sonntagsglases? Würden mehr Werktage helfen?",
+      "Er erscheint mit 0 mg pro Tag. Auch hundert zusätzliche Montage bis Freitage würden das Sonntagsglas verfehlen. Es fehlen gezielt bestimmte Tage."
+    ],
+    "related": [
+      [
+        "Statistik · Gewichteter Mittelwert",
+        "Wenn Werktage und Wochenende getrennt erfasst wurden, gehen ihre jeweiligen Tagesmittel mit den Gewichten 5/7 und 2/7 in eine volle Woche ein."
+      ]
+    ],
+    "sources": [
+      [
+        "National Cancer Institute · Übliche Zufuhr und Tagesschwankungen",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/learn/usual.html"
+      ],
+      [
+        "Institute of Medicine · Aussagekraft weniger Beobachtungstage",
+        "https://www.nationalacademies.org/read/9956/chapter/8"
+      ]
+    ]
+  },
+  {
+    "id": "records",
+    "short": "Erhebungsmethoden",
+    "title": "Wie kommt das Sonntagsglas in die Daten?",
+    "lead": "Für die Schätzung der üblichen Zufuhr brauchst du zwei Angaben zum Getränk. Wie oft steht es auf dem Tisch und wie viel davon wird tatsächlich getrunken?",
+    "body": "Eine Ernährungsstudie kann nach gestern fragen, beim Essen mitschreiben lassen oder viele Wochen in einer Frage zusammenfassen. Dabei können jeweils andere Einzelheiten verloren gehen.",
+    "steps": [
+      [
+        "Den Vortag rekonstruieren",
+        "Beim 24-Stunden-Recall geht eine Person im Gespräch oder am Bildschirm die Mahlzeiten und Getränke eines ganzen Tages aus dem Gedächtnis durch. Rückfragen nach Glasgröße, Nachschenken und Resten helfen bei der Mengenangabe. Eine Befragung am Montag über den Sonntag kann unser Getränk erfassen. Wie oft es sonst vorkommt, bleibt offen."
+      ],
+      [
+        "Beim Essen aufzeichnen",
+        "In einem Verzehrprotokoll hält die Person zeitnah fest, was sie in welcher Menge isst oder trinkt. Sie kann Packungen nachsehen und Reste berücksichtigen. Wer das aufwendige Aufschreiben vermeiden will, vereinfacht vielleicht seine Mahlzeiten. Diese Veränderung durch die Beobachtung selbst heißt Reaktivität."
+      ],
+      [
+        "Nach der Häufigkeit fragen",
+        "Ein Häufigkeitsfragebogen, englisch Food Frequency Questionnaire oder FFQ, listet Lebensmittel und Getränke auf. Die Person gibt an, wie oft sie diese etwa im letzten Monat konsumiert hat. Manche Bögen erfragen auch Portionsgrößen. Eine gemeinsame Kategorie für alle Fruchtgetränke kann Unterschiede im Vitamingehalt verdecken."
+      ]
+    ],
+    "example": [
+      "Eine Angabe, zwei mögliche Mengen",
+      "„Einmal pro Woche“ passt zu 100 mL ebenso wie zu 200 mL. Bei 40 mg Vitamin C je 100 mL ergeben sich daraus 40 oder 80 mg pro Woche. Ein Protokoll mit Produktnamen und tatsächlicher Menge kann die beiden Fälle unterscheiden."
+    ],
+    "check": [
+      "Eine Person berichtet im FFQ von einem Glas pro Woche. In zwei Rückblicken auf einzelne Tage fehlt das Getränk. Worüber müsste man mehr wissen, bevor man einen Widerspruch vermutet?",
+      "Zuerst über die ausgewählten Tage. Zwei Rückblicke auf Dienstage sind mit einem Glas an jedem Sonntag vereinbar. Auch die Bezugszeiträume und die Getränkekategorien müssen zusammenpassen."
+    ],
+    "related": [
+      [
+        "Psychologie · Episodisches Gedächtnis",
+        "Die Erinnerung an einen konkreten Frühstückstisch kann andere Details liefern als die allgemeine Vorstellung vom eigenen Frühstück. Das erklärt den Nutzen gezielter Rückfragen."
+      ]
+    ],
+    "sources": [
+      [
+        "National Cancer Institute · 24-Stunden-Recall",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/profiles/recall/"
+      ],
+      [
+        "National Cancer Institute · Verzehrprotokoll",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/profiles/record/"
+      ],
+      [
+        "National Cancer Institute · Häufigkeitsfragebogen",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/profiles/questionnaire/"
+      ]
+    ]
+  },
+  {
+    "id": "bias",
+    "short": "Messfehler",
+    "title": "Was bringt ein längeres Protokoll, wenn das Glas immer zu klein geschätzt wird?",
+    "lead": "Selbst wenn jemand jeden Morgen genau gleich viel trinkt, können die aufgeschriebenen Mengen schwanken. Hier liegt der Unterschied schon in der Erfassung.",
+    "body": "Um die Zufuhr zu berechnen, verknüpft man eine verzehrte Menge mit einem Nährstoffgehalt aus einer Tabelle oder Datenbank. Beide Angaben können fehlerhaft sein.",
+    "steps": [
+      [
+        "Schwankungen um den wahren Wert",
+        "Ein Glas enthält tatsächlich immer 200 mL. Einmal werden 180 mL angegeben, einmal 220 mL. Fehler, die zufällig in beide Richtungen gehen und im Mittel null ergeben, gleichen sich über viele unabhängige Beobachtungen zunehmend aus. Bei wenigen Beobachtungen kann ein Rest bleiben."
+      ],
+      [
+        "Ein Fehler mit Richtung",
+        "Wird für dieses Glas immer 150 mL eingetragen, fehlen bei jeder Erhebung 50 mL. Die Schätzung ist systematisch verzerrt. Diese Verzerrung heißt auch Bias. Der Mittelwert von zwanzig solchen Einträgen liegt immer noch bei 150 mL."
+      ],
+      [
+        "Den passenden Datensatz finden",
+        "Auch eine exakt gewogene Portion kann zum falschen Ergebnis führen. Gekochte Lebensmittel enthalten oft eine andere Menge Wasser pro Gramm als rohe. Schon deshalb kann ihr Nährstoffgehalt je 100 g abweichen. Für die Rechnung müssen Produkt, Zubereitung und Bezugsmenge zusammenpassen."
+      ]
+    ],
+    "example": [
+      "Zwei Fehler in einer Portion",
+      "Im Beispiel enthalten 150 g einer Speise bei 8 mg X pro 100 g genau 1,5 × 8 = 12 mg. Fehlt im Protokoll ein Viertel der gegessenen Menge, stehen dort 112,5 g. Daraus ergeben sich 9 mg. Führt der gewählte Tabelleneintrag zusätzlich nur 6 mg je 100 g auf, werden daraus 1,125 × 6 = 6,75 mg."
+    ],
+    "check": [
+      "Nur die Portionsangabe wird auf 150 g berichtigt. Wieso bleibt die Schätzung zu niedrig?",
+      "Mit dem falschen Gehalt ergeben sich 1,5 × 6 = 9 mg. Die fehlenden 3 mg erklären sich jetzt allein durch den Tabelleneintrag."
+    ],
+    "related": [
+      [
+        "Messtechnik · Präzision und Richtigkeit",
+        "Eine Waage kann bei jeder Wiederholung fast denselben Wert anzeigen und trotzdem um 20 g danebenliegen. Ein bekanntes Prüfgewicht macht den Versatz sichtbar."
+      ]
+    ],
+    "sources": [
+      [
+        "Systematische Übersicht · Ausgelassene Lebensmittel und falsch geschätzte Portionen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9776649/"
+      ],
+      [
+        "Erhebungsmethoden · Fehlerquellen und Lebensmitteldatenbanken",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8338737/"
+      ]
+    ]
+  },
+  {
+    "id": "variance",
+    "short": "Streuung der Zufuhr",
+    "title": "Wie viel genauer wird der Mittelwert mit jedem weiteren Tag?",
+    "lead": "Zwei Tagesprotokolle unterscheiden sich um 5 mg. Wie wir diesen Unterschied deuten, hängt davon ab, ob beide Protokolle von derselben Person stammen.",
+    "body": "Die Tageswerte einer Person schwanken um ihre übliche Zufuhr. Zusätzlich unterscheiden sich die üblichen Zufuhrmengen verschiedener Menschen. Wie viel von jeder Streuung in einer Studie sichtbar bleibt, hängt von der Zahl der erfassten Tage ab.",
+    "steps": [
+      [
+        "Die Streuung innerhalb einer Person",
+        "Für X betrage die Standardabweichung der Tageswerte einer Person 4 mg pro Tag. Ihr Quadrat heißt Varianz und beträgt hier 16 (mg/Tag)². Wir nehmen an, dass die Tage unabhängig voneinander und ohne systematische Verzerrung aus einem stabilen Zeitraum ausgewählt werden."
+      ],
+      [
+        "Warum die Wurzel zählt",
+        "Die Zahl der beobachteten Tage nennen wir n. Die Varianzen unabhängiger Tageswerte addieren sich. Für die Summe ergeben sich n × 16. Für den Mittelwert teilen wir die Summe durch n. Weil die Abweichungen in der Varianz quadriert werden, teilen wir die Varianz der Summe durch n². Es bleiben 16/n. Die Wurzel daraus ist der Standardfehler des Mittelwerts, also seine Streuung bei wiederholter Auswahl von jeweils n Tagen. Er beträgt 4/√n mg pro Tag."
+      ],
+      [
+        "Die Streuung zwischen Personen",
+        "Nun habe jede Person dieselbe Tagesstreuung. Die üblichen Zufuhrmengen in der Gruppe haben eine Standardabweichung von 2 mg pro Tag. Zu ihrer Varianz 2² kommt die Varianz der Schätzfehler der einzelnen Mittelwerte. Für die beobachteten Personenmittel ergibt sich damit die Varianz 4 + 16/n in (mg/Tag)²."
+      ]
+    ],
+    "example": [
+      "Vier Tage pro Person",
+      "Der Standardfehler für eine Person sinkt auf 4/√4 = 2 mg pro Tag. Die Mittelwerte in der Gruppe streuen dagegen mit √(4 + 16/4) = √8 ≈ 2,83 mg pro Tag. Auch bei sehr vielen Tagen bleiben die Unterschiede zwischen Menschen bestehen."
+    ],
+    "check": [
+      "Wie viele unabhängige Tage braucht das Modell, um den Standardfehler von 2 auf 1 mg pro Tag zu halbieren?",
+      "Aus 4/√n = 1 folgt √n = 4 und damit n = 16. Eine Halbierung des Standardfehlers erfordert viermal so viele Tage."
+    ],
+    "related": [
+      [
+        "Zeitreihen · Autokorrelation",
+        "Wer mehrere Tage hintereinander Reste desselben Gerichts isst, kann ähnliche Tageswerte haben. Bei positiver Korrelation liefern benachbarte Tage weniger unabhängige Information als die Rechnung voraussetzt."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Tagesstreuung und Unterschiede in der Gruppe",
+        "https://www.ncbi.nlm.nih.gov/books/NBK221370/"
+      ],
+      [
+        "Institute of Medicine · Unsicherheit des individuellen Mittelwerts",
+        "https://www.nationalacademies.org/read/9956/chapter/19"
+      ]
+    ]
+  },
+  {
+    "id": "individual",
+    "short": "Unbekannter Bedarf",
+    "title": "Wie sicher reichen 12 mg am Tag bei einem mittleren Bedarf von 10 mg?",
+    "lead": "Nehmen wir an, die übliche Zufuhr des erfundenen Nährstoffs X sei ausnahmsweise genau bekannt. Sie beträgt 12 mg pro Tag. Den Bedarf der einzelnen Person kennen wir weiterhin nur über ihre Vergleichsgruppe.",
+    "body": "In dieser Gruppe sei der Bedarf annähernd normalverteilt mit einem Mittelwert von 10 und einer Standardabweichung von 2 mg pro Tag. Wir nehmen an, dass die Höhe der Zufuhr keine weitere Information über den Bedarf liefert.",
+    "steps": [
+      [
+        "Die Frage als Ungleichung",
+        "Wir nennen den unbekannten Bedarf R und die bekannte Zufuhr I. Zum Unterschreiten des Bedarfs kommt es, wenn R größer als I ist. P(R > I) bezeichnet die Wahrscheinlichkeit dafür. Auf der waagrechten Achse der Bedarfskurve liegt der gesuchte Bereich rechts von der Zufuhr."
+      ],
+      [
+        "Den Abstand vergleichbar machen",
+        "Vom Wert der Zufuhr ziehen wir den mittleren Bedarf ab und teilen durch die Standardabweichung des Bedarfs. Dieser Abstand in Standardabweichungen heißt z-Wert. Bei 12 mg pro Tag ist z = (12 − 10)/2 = 1. Die Einheiten kürzen sich heraus."
+      ],
+      [
+        "Eine Fläche lesen",
+        "Die gesamte Fläche unter der Normalverteilung entspricht 100 %. Zwischen der Mitte und z = 1 liegen nach der Tabelle der Standardnormalverteilung rund 34,1 %. Von der rechten Hälfte bleiben jenseits dieser Grenze 50 − 34,1 = 15,9 %. So groß ist der geschätzte Anteil mit einem Bedarf über 12 mg pro Tag."
+      ]
+    ],
+    "example": [
+      "Was die 15,9 % bedeuten",
+      "Unter den Annahmen des Modells hätten von 1 000 vergleichbaren Menschen mit dieser üblichen Zufuhr etwa 159 einen höheren Bedarf. Wer dazugehört, bleibt offen. Aus der Fläche lässt sich weder die fehlende Menge einer Person ablesen noch bei ihr ein Mangel nachweisen."
+    ],
+    "check": [
+      "Wie groß ist die Fläche rechts von 8 mg pro Tag?",
+      "Der Abstand beträgt (8 − 10)/2 = −1. Wegen der Symmetrie liegen links davon 15,9 %. Rechts bleiben rund 84,1 %."
+    ],
+    "related": [
+      [
+        "Wahrscheinlichkeitsrechnung · Gegenereignis",
+        "Für jede Person gilt entweder R > I oder R ≤ I. Die beiden Wahrscheinlichkeiten ergänzen sich zu 1. Deshalb genügt auch eine Tabelle, die nur die Fläche links eines Wertes angibt."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Wahrscheinlichkeiten aus der Bedarfsverteilung",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222898/"
+      ],
+      [
+        "NIST · Flächen unter der Standardnormalverteilung",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "confidence",
+    "short": "Zwei Unsicherheiten",
+    "title": "Was ändert sich, wenn die 12 mg nur aus vier Tagen stammen?",
+    "lead": "Jetzt sind 12 mg pro Tag der Mittelwert aus vier Beobachtungen. Ein anderer Ausschnitt aus demselben Monat könnte höher oder niedriger ausfallen.",
+    "body": "Wie überzeugend spricht ein solcher Mittelwert für eine ausreichende Zufuhr? Das US-amerikanische Institute of Medicine schlug dafür im Jahr 2000 ein Verfahren vor, das die Unsicherheit beider Seiten berücksichtigt.",
+    "steps": [
+      [
+        "Den Abstand schätzen",
+        "Wir verwenden den geschätzten mittleren Bedarf der passenden Gruppe, den Estimated Average Requirement oder EAR. Die beobachtete Differenz D ist der Mittelwert der protokollierten Zufuhr minus EAR. Für X beträgt sie 12 − 10 = 2 mg pro Tag. Der wirkliche Abstand zwischen üblicher Zufuhr und persönlichem Bedarf bleibt unbekannt."
+      ],
+      [
+        "Die Streuungen zusammenführen",
+        "Der Bedarf streut mit 2 mg pro Tag. Die Tageswerte derselben Person streuen mit 4 mg pro Tag. Bei n unabhängigen Tagen beträgt die Varianz des Mittelwerts 4²/n. Für die Differenz addieren wir die beiden Varianzen. Warum? Beim Quadrieren zweier Abweichungen a und b entsteht (a − b)² = a² + b² − 2ab. Wenn beide unabhängig sind und im Mittel null ergeben, verschwindet auch ihr Produkt im Mittel. Die gemeinsame Standardabweichung beträgt √(2² + 4²/n) mg pro Tag."
+      ],
+      [
+        "Die Voraussetzungen prüfen",
+        "Das Verfahren setzt annähernd normalverteilte Bedarfswerte und Tageszufuhren, unabhängige Fehler, passende Streuungsangaben und eine unverzerrte Erhebung voraus. Bei einem nur gelegentlich getrunkenen Vitamin-C-Getränk können viele Tage ohne diesen Beitrag und einzelne hohe Werte auftreten. Solch eine schiefe Verteilung passt schlecht zum Modell."
+      ]
+    ],
+    "example": [
+      "Von 2 mg Abstand zu einem z-Wert",
+      "Bei vier Tagen ergibt sich √(4 + 16/4) = √8 ≈ 2,83 mg pro Tag. Wir teilen D durch diese Streuung. Zum z-Wert 2/√8 ≈ 0,707 gehört links unter der Standardnormalverteilung eine Fläche von rund 76 %. Dieses einseitige Vertrauensniveau für eine ausreichende Zufuhr liegt unter den rund 84 % bei genau bekannter Zufuhr. Die Aussage gilt innerhalb des Modells."
+    ],
+    "check": [
+      "Was bleibt bei sehr vielen unabhängigen Tagen und unverändertem Mittelwert ungewiss?",
+      "Der Anteil 16/n nähert sich null. Die Streuung des Bedarfs bleibt bei 2 mg pro Tag. Der z-Wert nähert sich 2/2 = 1."
+    ],
+    "related": [
+      [
+        "Statistik · Fehlerfortpflanzung",
+        "Bei abhängigen Größen enthält die Varianz einer Differenz zusätzlich einen Term für die gemeinsame Schwankung, die Kovarianz. Unabhängigkeit lässt diesen Term verschwinden."
+      ]
+    ],
+    "sources": [
+      [
+        "Institute of Medicine · Herleitung der Differenz und ihrer Streuung",
+        "https://www.nationalacademies.org/read/9956/chapter/19"
+      ],
+      [
+        "Institute of Medicine · Einordnung der berechneten Sicherheit",
+        "https://www.nationalacademies.org/read/9956/chapter/8"
+      ],
+      [
+        "NIST · Tabelle der Standardnormalverteilung",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "status",
+    "short": "Eisenstatus",
+    "title": "Kann ein Blutwert entscheiden, ob die Ernährung genug Eisen liefert?",
+    "lead": "Ein Protokoll erfasst, was eine Person gegessen hat. Ein Blutwert kann Hinweise darauf geben, wie viel Eisen im Körper gespeichert ist. Beide Beobachtungen beziehen sich auf unterschiedliche Schritte.",
+    "body": "Der Versorgungszustand oder Status eines Nährstoffs hängt auch davon ab, wie viel der Körper aufgenommen, verbraucht oder verloren hat. Eine messbare biologische Größe, die darüber Auskunft gibt, heißt Biomarker.",
+    "steps": [
+      [
+        "Was Ferritin anzeigt",
+        "Ferritin ist ein Protein, das Eisen in Zellen speichert. Eine kleine Menge Ferritin findet sich auch im Blutserum, dem flüssigen Anteil, der nach der Gerinnung übrig bleibt. Bei ansonsten gesunden Menschen gibt seine Konzentration Hinweise auf die Größe der Eisenspeicher."
+      ],
+      [
+        "Wie eine Entzündung das Bild verändert",
+        "Bei einer Entzündung verändert sich die Bildung verschiedener Proteine. Die Ferritinkonzentration kann steigen, obwohl die Eisenspeicher klein sind. Ein zweiter Messwert, etwa das C-reaktive Protein (CRP), liefert Hinweise auf eine Entzündungsreaktion. So lässt sich eine weitere Erklärung für den Ferritinwert prüfen."
+      ],
+      [
+        "Wenn Protokoll und Marker zusammenpassen",
+        "Eine über längere Zeit geringe Eisenzufuhr und niedriges Ferritin passen zu der Vermutung, dass den Speichern mehr Eisen entnommen als zugeführt wurde. Ob dafür wenig Eisen im Essen, eine geringe Aufnahme aus dem Darm oder hohe Verluste verantwortlich waren, lässt sich daraus allein nicht bestimmen."
+      ]
+    ],
+    "example": [
+      "Dieselben Blutproben, eine andere Schätzung",
+      "2017 veröffentlichte ein Team des Forschungsprojekts BRINDA eine Auswertung von Daten aus acht Erhebungen mit 24 844 Frauen im Alter von 15 bis 49 Jahren. Berücksichtigte das Team zwei Entzündungsmarker, stieg der geschätzte Anteil mit erschöpften Eisenspeichern je nach Verfahren im Median um 2 bis 8 Prozentpunkte. Ein Anstieg von 20 auf 25 % entspräche zum Beispiel 5 Prozentpunkten."
+    ],
+    "check": [
+      "Eine Studie berichtet nach Berücksichtigung der Entzündungswerte einen Anstieg von 16 auf 22 % bei denselben Blutproben. Wie groß ist die Änderung? Sind in der Zwischenzeit Eisenspeicher geschrumpft?",
+      "Die Schätzung steigt um 6 Prozentpunkte. Beide Auswertungen beziehen sich auf dieselben Proben. Geändert hat sich ihre Interpretation. Über eine zeitliche Veränderung der Speicher sagen die beiden Zahlen nichts aus."
+    ],
+    "related": [
+      [
+        "Messtheorie · Indirekte Messung",
+        "Wenn zwei verschiedene Ursachen denselben Messwert verschieben können, braucht man zusätzliche Information, um ihre Beiträge zu trennen."
+      ]
+    ],
+    "sources": [
+      [
+        "Weltgesundheitsorganisation · Ferritin und Entzündungsmarker",
+        "https://www.who.int/publications/i/item/9789240000124"
+      ],
+      [
+        "Namaste und Team · BRINDA-Studie zu Entzündungen und Ferritin",
+        "https://pubmed.ncbi.nlm.nih.gov/28615259/"
+      ],
+      [
+        "National Institutes of Health · Aufnahme, Verluste und Speicher von Eisen",
+        "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "sources",
+    "short": "Zufuhrquellen",
+    "title": "Was gehört in die Summe, wenn ein Lebensmittel schon angereichert ist?",
+    "lead": "Ein Müsli enthält von Natur aus einen Nährstoff. Bei der Herstellung kommt mehr davon hinzu. Steht der Gesamtgehalt bereits in der Nährwerttabelle, steckt der Zusatz in dieser Zahl.",
+    "body": "Für die übliche Gesamtzufuhr müssen alle Quellen im selben Zeitraum erfasst sein. Welche Anteile du für den Vergleich mit einer Obergrenze brauchst, hängt von der Definition dieser Grenze ab.",
+    "steps": [
+      [
+        "Die Quellen auseinanderhalten",
+        "Bei der Anreicherung wird einem Lebensmittel ein Nährstoff zugesetzt. Ein Nahrungsergänzungsmittel liefert ihn als eigenes Produkt, etwa in einer Tablette. In beiden Fällen zählen der Gehalt pro verzehrter Menge und die Häufigkeit. Eine Packungsangabe pro Tablette verrät noch keine Tageszufuhr."
+      ],
+      [
+        "Gleiche Einheiten herstellen",
+        "Ein erfundenes Protokoll nennt insgesamt 42 mg X aus einem Ergänzungsmittel in sieben Tagen. Dieser Beitrag entspricht im Mittel 6 mg pro Tag. Vor dem Addieren müssen auch die Nährstoffformen vergleichbar sein. Hier setzen wir voraus, dass alle Angaben bereits dieselbe Form von X betreffen."
+      ],
+      [
+        "Den Geltungsbereich prüfen",
+        "Eine tolerierbare obere Zufuhrmenge (UL) kann alle Quellen einschließen oder nur bestimmte Formen und Quellen. Für eine Grenze, die ausschließlich zugesetztes X und X aus Ergänzungsmitteln umfasst, muss der zugesetzte Anteil getrennt bekannt sein. Der Gesamtgehalt eines Müslis allein genügt dafür nicht."
+      ]
+    ],
+    "example": [
+      "Jedes Milligramm einmal zählen",
+      "Im Tagesmittel kommen 8 mg X aus nicht angereicherten Lebensmitteln und 4 mg aus dem angereicherten Müsli. Darin stecken 1 mg von Natur aus und 3 mg als Zusatz. Mit dem Ergänzungsmittel ergeben sich 8 + 4 + 6 = 18 mg pro Tag. Das liegt unter dem fiktiven UL von 30 mg pro Tag für alle Quellen. Für eine Auswertung nur der Zusätze und Ergänzungsmittel zählen dagegen 3 + 6 = 9 mg pro Tag."
+    ],
+    "check": [
+      "Eine Auswertung weist 8 + 4 + 3 + 6 = 21 mg pro Tag aus. Woher kommen die zusätzlichen 3 mg?",
+      "Der Zusatz wurde zweimal erfasst. Man kann entweder 4 mg für das ganze Müsli einsetzen oder 1 mg und 3 mg getrennt addieren."
+    ],
+    "related": [
+      [
+        "Mengenlehre · Überschneidungen",
+        "Eine Teilmenge ist in der Gesamtmenge bereits enthalten. Eine Aufteilung in getrennte Teilmengen erlaubt es, dieselben Daten für unterschiedliche Fragestellungen neu zusammenzusetzen."
+      ]
+    ],
+    "sources": [
+      [
+        "National Cancer Institute · Nahrungsergänzungsmittel und Gesamtzufuhr",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/learn/intake.html"
+      ],
+      [
+        "EFSA · Herleitung und Anwendung oberer Zufuhrmengen",
+        "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.9052"
+      ]
+    ]
+  }
+]
