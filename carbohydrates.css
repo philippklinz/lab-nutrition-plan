@@ -1,0 +1,126 @@
+/* Lab 04. Keep the same reading width and figure grid as the metabolism lab. */
+@font-face {
+  font-family: "Liberation Serif Web";
+  src: url("vendor/modern-objectivity-overview/fonts/liberation/LiberationSerifWeb-Regular.math.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+2100-214F, U+2200-22FF;
+}
+.carbohydrates {
+  --inset: clamp(1.1rem, 2.5vw, 2.125rem);
+  --gold: #ffcd7b;
+  --mint: #78ebd7;
+  overflow-wrap: anywhere;
+}
+.carbohydrates .chapter { font-family: "Liberation Sans Web", "Liberation Serif Web", var(--mo-font); }
+.carbohydrates .specimens { margin: 0; border: 0; }
+.carbohydrates svg { display: block; width: 100%; }
+.carbohydrates text { text-anchor: middle; font: 700 19px var(--mo-font); fill: #e2f5fa; }
+.carbohydrates .gold-text { fill: var(--gold); }
+.carbohydrates .mint-text { fill: var(--mint); }
+.carbohydrates .number { fill: #a4c6cf; font: 700 16px var(--mo-mono); }
+.carbohydrates .anomer { fill: var(--mint); font-size: 32px; }
+.specimens .specimen-left { text-anchor: end; }
+.specimens .specimen-right { text-anchor: start; }
+
+.carb-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  border: 1px solid var(--mo-border-strong);
+  background: var(--mo-surface);
+}
+.carb-plate {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-content: center;
+  justify-items: center;
+  gap: 1.25rem;
+  padding: var(--inset);
+  color: #e2f5fa;
+  background-color: #0e2028;
+  background-image: linear-gradient(#84bdb911 1px, transparent 1px), linear-gradient(90deg, #84bdb911 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: center;
+}
+.carb-plate [data-picture] { width: min(100%, 30rem); }
+.carb-plate .released, .split .linked { display: none; }
+.split .released { display: inline; }
+.unit-key { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem 1.25rem; font-size: .9375rem; }
+.unit-key span { display: flex; align-items: center; gap: .4rem; }
+.unit-key svg { width: 1.15rem; }
+.carb-reading { align-self: center; padding: var(--inset); min-width: 0; }
+.carb-reading .assignment { color: var(--mo-muted); margin: 0 0 1.35rem; }
+.carb-reading strong { color: var(--mo-accent-active); margin-right: .25rem; }
+.carb-buttons { display: flex; gap: .45rem; flex-wrap: wrap; }
+.carb-buttons .mo-btn { flex: 1 1 auto; min-width: 0; white-space: normal; padding-inline: .8rem; }
+.carb-stage [aria-pressed="true"] { border-color: var(--mo-accent); background: var(--mo-accent-light); color: var(--mo-accent-active); }
+.carb-reading [data-copy], .assay { margin-top: 1.4rem; }
+.carb-reading [data-copy] p, .carb-note p { margin: 0; font-size: 1.0625rem; }
+.carb-reading h3, .carb-note h3 { font-size: 1.3rem; line-height: 1.3; }
+.assay { border-top: 1px solid var(--mo-border); padding-top: 1.25rem; }
+.reaction { margin: 1.1rem 0 0; padding: .8rem 1rem; border-left: 3px solid var(--mo-accent); background: var(--mo-surface-2); }
+.assay .reaction { margin-bottom: 1rem; }
+.sugar-comparison { display: none; }
+.carb-note { margin: 1.8rem 0 1.5rem; max-width: 85ch; }
+.carbohydrates .notes { margin-bottom: 0; }
+.carbohydrates .notes details:only-child { grid-column: 1 / -1; }
+.carbohydrates .notes p { max-width: 78ch; }
+
+/* The gap before a glucose unit opens when its bond is hydrolysed. */
+.split-chain { isolation: isolate; display: flex; width: 100%; justify-content: center; gap: 2%; margin-block: 1rem; }
+.split-chain span { position: relative; flex: 0 1 3.2rem; min-width: 0; aspect-ratio: 1.1; }
+.split-chain span::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  background: radial-gradient(at 35% 20%, #fff1be, #ec9a31);
+}
+.split-chain .free::after { transform: scale(.85); }
+.split-chain span:not(.separate, :first-child)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: calc(50% - 2px);
+  left: -50%;
+  width: 65%;
+  height: 4px;
+  background: var(--gold);
+}
+.carb-range { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .4rem; align-items: center; font-weight: 700; margin-bottom: 1rem; }
+.carb-range input { grid-column: 1 / -1; width: 100%; min-height: 44px; margin: 0; cursor: pointer; accent-color: var(--mo-accent); }
+.carb-range output { font: 700 1.4rem var(--mo-mono); color: var(--mo-accent-active); }
+.carb-plate dl { width: 100%; margin: 0; }
+.carb-plate dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem .6rem; }
+.carb-plate dd { margin: 0; font: 700 1rem/1.5 var(--mo-mono); }
+.mass div { border-top: 1px solid #45626a; padding-block: .6rem; }
+.mass dd { color: var(--mint); }
+.mass [data-quantity="formula"], .mass [data-quantity="balance"] { color: var(--gold); font-size: 1.125rem; }
+
+/* Both bars share a constant scale. The table keeps the values readable without colour. */
+.food-chart { width: 100%; }
+.food-chart h3 { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; color: inherit; font-size: 1.2rem; }
+.food-chart h3 span { color: var(--mint); font-family: var(--mo-mono); }
+.food-chart [data-food] + [data-food] { margin-top: 1.6rem; padding-top: 1.4rem; border-top: 1px solid #45626a; }
+.carb-bar { display: flex; height: 1.2rem; margin-block: .75rem; background: #25414b; }
+.food-chart .sugars { --segment: var(--gold); }
+.food-chart .starch { --segment: var(--mint); }
+.carb-bar span, .food-chart dt:is(.sugars, .starch)::before { background: var(--segment); }
+.food-chart dt:is(.sugars, .starch)::before { display: inline-block; content: ""; width: .72em; height: .72em; margin-right: .5em; }
+.food-chart dl div:first-child { font-weight: 700; }
+.food-chart dl div:last-child { margin-top: .5rem; color: #bfd9de; }
+.food-chart p { margin: 1.25rem 0 0; font-size: .94rem; color: #bfd9de; }
+
+@media (max-width: 60rem) {
+  .carb-stage { grid-template-columns: minmax(0, 1fr); }
+  .sugar-comparison { display: block; margin: .75rem 0 0; }
+  .carb-plate [data-picture] { max-width: 24rem; }
+}
+@media (max-width: 38rem) {
+  .carb-plate { padding: .85rem; gap: .75rem; }
+  .carb-buttons .mo-btn { padding-inline: .6rem; }
+  .unit-key { gap: .4rem .8rem; font-size: .875rem; }
+  .specimens text { font-size: 22px; }
+  .carb-plate dl div { font-size: .94rem; }
+  .mass [data-quantity="balance"] { font-size: 1rem; }
+}

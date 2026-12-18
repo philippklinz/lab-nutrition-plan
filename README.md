@@ -14,12 +14,13 @@ work without JavaScript.
 | 01 | [Verdauung](01_verdauung.html) | [Digestion](01_digestion.html) |
 | 02 | [Stoffwechsel](02_stoffwechsel.html) | [Metabolism](02_metabolism.html) |
 | 03 | [Energiehaushalt](03_energiehaushalt.html) | [Energy balance](03_energy.html) |
+| 04 | [Kohlenhydrate](04_kohlenhydrate.html) | [Carbohydrates](04_carbohydrates.html) |
 
-The eight remaining science topics, food explorer and meal planner are planned.
+The seven remaining science topics, food explorer and meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 The nutrition mark returns to the current lab’s entry in the overview.
-Labs 02 and 03 share a chapter menu in the masthead. The menu follows the
+Labs 02 through 04 share a chapter menu in the masthead. The menu follows the
 current chapter while scrolling and shows the full list on demand. The
 content keeps the full page width. On smaller screens the button keeps
 the chapter number and the menu still lists every title.
@@ -78,17 +79,35 @@ between intake and expenditure. The tissue, cycling and food examples are
 independent. The model teaches units and estimation and offers no personal
 intake or weight prediction. Chapter 09 lists the sources and model limits.
 
+## Lab 04 · Carbohydrates
+
+Nine chapters compare a raw apple with a boiled potato. Start in plant cells,
+compare open-chain and ring structures, then follow sugars and starch through
+cooking, digestion and absorption. The diagrams use simplified projections
+and symbols. All explanations and worked examples are available offline.
+
+- [Enzymes](04_carbohydrates.html#pairs) tests three substrates against three
+  intestinal enzymes. Two of these enzymes can split maltose.
+- [Hydrolysis](04_carbohydrates.html#hydrolysis) releases one unit at a time
+  from an unbranched chain of two to ten glucose units. The example uses
+  nominal molar masses and keeps track of the water incorporated.
+- [Portions](04_carbohydrates.html#portions) uses two food entries from
+  Matvaretabellen. The fixed scale compares grams per edible portion.
+  Matching uses the nearest whole gram of potato. The comparison makes
+  no prediction about individual blood glucose or dietary needs.
+
 ## Editing
 
 - The [overview](templates/overview.html), [digestion](templates/digestion.html),
-  [metabolism](templates/metabolism.html) and [energy](templates/energy.html) templates share a [page shell](templates/page.html).
+  [metabolism](templates/metabolism.html), [energy](templates/energy.html) and
+  [carbohydrates](templates/carbohydrates.html) templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
   chapter openings from the same IDs and short titles. Shared presentation
   lives in [overview.css](overview.css) and [lab.css](lab.css). The header
   behaviour lives in [overview.js](overview.js). Use real links for relevant
   cross-references and let adjacent chapters follow each other in the text.
-  Run `node --test` for the navigation, metabolism and energy checks.
+  Run `node --test` for the navigation and lab checks.
 - Overview illustrations follow the symbol order in [assets/topics.svg](assets/topics.svg).
   All organ views reuse the paths in [anatomy.svg](assets/digestion/anatomy.svg).
   Edit their positions, annotations and route in [tools/digestion.mjs](tools/digestion.mjs).
@@ -101,14 +120,18 @@ intake or weight prediction. Chapter 09 lists the sources and model limits.
 - Edit the chapter structure in [tools/energy.mjs](tools/energy.mjs) and the
   shared numerical model in [energy-model.js](energy-model.js). Run
   `node --test tests/energy.test.cjs` to validate the calculations.
-- Run `node tools/render-overview.mjs` to refresh all eight HTML files and
+- Edit the carbohydrate chapters in [tools/carbohydrates.mjs](tools/carbohydrates.mjs)
+  and diagrams in [tools/carbohydrate-figures.mjs](tools/carbohydrate-figures.mjs).
+  The initial examples and the interactive controls share the same
+  [model](carbohydrates-model.js). Run `node --test tests/carbohydrates.test.cjs` for the calculations.
+- Run `node tools/render-overview.mjs` to refresh all ten HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 
 ## Design and assets
 
 The header, title area and catalogue follow the [Early Earth overview](https://github.com/philippklinz/lab-early-earth/tree/b1b4b4453e737dbf6c6df02ff9d4c127978aae46).
-The nutrition mark, schematic apple section and topic emblems are original SVGs.
+The nutrition mark, apple and potato sections and topic emblems are original SVGs.
 The emblems are visual identifiers, not chemical structure diagrams.
 
 The [Modern Objectivity stylesheet](vendor/modern-objectivity-overview/modern-objectivity.css)
