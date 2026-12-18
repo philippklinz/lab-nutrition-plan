@@ -1,0 +1,308 @@
+[
+  {
+    "id": "energy",
+    "short": "Energie",
+    "title": "Was hat die Energie im Essen mit einer Treppe zu tun?",
+    "lead": "Du trägst eine Kiste die Treppe hinauf und stellst sie ab. Die Kiste steht wieder still. Trotzdem hat sich etwas verändert. Wenn du sie jetzt an einem Seil herunterlässt, kann sie dabei ein Gegengewicht nach oben ziehen.",
+    "body": "Was du beim Anheben auf die Kiste überträgst und sie beim Sinken wieder abgeben kann, nennen wir Energie. Sie lässt sich messen, kann ihre Form wechseln und bleibt insgesamt erhalten. So können wir die Energie, die die Kiste gewinnt, mit der Energie vergleichen, die dein Körper beim Tragen umsetzt.",
+    "steps": [
+      [
+        "Wo die Energie nach dem Tragen steckt",
+        "Je höher die Kiste steht, desto weiter kann sie beim Sinken ein Gegengewicht anheben. Die Energie, die von ihrer Höhe über dem Boden abhängt, heißt Lageenergie. Sie gehört streng genommen zu Kiste und Erde gemeinsam, denn die Erde zieht die Kiste an. Lässt du die Kiste frei fallen, wird aus Lageenergie nach und nach Bewegungsenergie. Die Kiste wird schneller."
+      ],
+      [
+        "Was die Muskeln antreibt",
+        "Deine Muskeln können unter anderem Traubenzucker mit Sauerstoff umsetzen. Dabei entstehen Kohlendioxid und Wasser. Der Unterschied in der chemischen Energie zwischen den Ausgangsstoffen und den Produkten steht für weitere Vorgänge zur Verfügung. Beim Heben überträgst du einen Teil davon auf die Kiste. Ein anderer Teil erhöht zunächst die thermische Energie deines Körpers. Das merkst du daran, dass dir warm wird."
+      ],
+      [
+        "Was im Schlaf weiterläuft",
+        "Das Herz bewegt Blut und die Atemmuskeln bewegen Luft. Reibung im strömenden Blut wandelt Bewegungsenergie in thermische Energie um. Über die warme Haut gelangt Energie als Wärme in die kühlere Umgebung. Selbst wenn die Körpertemperatur gleich bleibt, kann also ständig Energie nach außen fließen."
+      ],
+      [
+        "Vorrat und Übertragung",
+        "Ein Vorrat beschreibt einen Zustand zu einem Zeitpunkt. Wie viel chemische Energie ist um Mitternacht im Körperfett gespeichert? Eine Übertragung gehört zu einem Zeitraum. Wie viel Energie hat der Körper zwischen Mitternacht und sieben Uhr abgegeben? Beides lässt sich in derselben Einheit messen."
+      ]
+    ],
+    "example": [
+      "Die Kiste bleibt oben",
+      "Du stellst die Kiste abends im ersten Stock ab. Morgens steht sie genauso hoch. Ihre Lageenergie ist gleich geblieben. Die Kiste brauchte dafür über Nacht keine Energiezufuhr. Der schlafende Körper konnte seine Temperatur dagegen nur halten, weil er die abgegebene Energie aus anderen Quellen ersetzte."
+    ],
+    "check": [
+      "Eine Kiste sinkt langsam und gleichmäßig ab und zieht über ein Seil eine zweite Kiste hoch. Welche Energie ändert sich bei jeder der beiden, obwohl beide gleich schnell bleiben?",
+      "Die Lageenergie der sinkenden Kiste nimmt ab, die der steigenden Kiste zu. Die Bewegungsenergie jeder Kiste bleibt gleich. Bei Reibung kann sich zusätzlich die Seilrolle erwärmen."
+    ],
+    "related": [
+      [
+        "Mechanik · Bezugshöhe",
+        "Du kannst die Höhe ab dem Keller oder ab dem Gehsteig messen. Beim Vergleich zweier Stockwerke fällt der gemeinsame Bezugspunkt aus der Differenz heraus."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Energieumsatz im Schlaf und bei Bewegung",
+        "https://openstax.org/books/college-physics-2e/pages/7-8-work-energy-and-power-in-humans"
+      ],
+      [
+        "FAO, WHO und UNU · Welche Körperfunktionen Energie benötigen",
+        "https://www.fao.org/4/y5686e/y5686e04.htm"
+      ],
+      [
+        "OpenStax · Energieerhaltung in lebenden Systemen",
+        "https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics"
+      ]
+    ]
+  },
+  {
+    "id": "lift",
+    "short": "Kraft und Arbeit",
+    "title": "Wie viel Arbeit verrichtest du beim Heben einer Kiste?",
+    "lead": "Du hältst eine Kiste vor dem Bauch. Deine Hände drücken nach oben. Hebst du die Kiste höher, drücken sie ebenfalls nach oben. Was kommt beim Heben hinzu?",
+    "body": "Die Hände bewegen sich mitsamt der Kiste in die Richtung, in die sie drücken. Eine Kraft kann auf diese Weise Energie übertragen. Die so übertragene Energie heißt mechanische Arbeit. Um sie zu berechnen, brauchen wir die Stärke der Kraft und den Weg, auf dem sie wirkt.",
+    "steps": [
+      [
+        "Wie man eine Kraft misst",
+        "Ein Schub oder Zug ist eine Kraft. Ob ein Körper schneller wird, hängt davon ab, welche Kraft nach dem Zusammenfassen aller Kräfte übrig bleibt. Die Änderung der Geschwindigkeit pro Zeit heißt Beschleunigung. Nimmt die Geschwindigkeit in jeder Sekunde um 1 Meter pro Sekunde zu, beträgt die Beschleunigung 1 m/s². Um eine Masse von 1 Kilogramm (kg) so zu beschleunigen, braucht es eine Kraft von 1 Newton (N)."
+      ],
+      [
+        "Warum 10 kg mit rund 98 N nach unten ziehen",
+        "Die gesamte Kraft F ist das Produkt aus Masse m und Beschleunigung a. Es gilt F = m · a. Im freien Fall nahe der Erdoberfläche beträgt die Beschleunigung ohne Luftwiderstand etwa 9,81 m/s². Wir nennen sie g. Die Gewichtskraft der Kiste beträgt deshalb m · g = 10 kg × 9,81 m/s² = 98,1 N. Beim gleichförmigen Heben gleicht deine Kraft diese Gewichtskraft gerade aus."
+      ],
+      [
+        "Von der Kraft zur Arbeit",
+        "Wirkt eine konstante Kraft F in Bewegungsrichtung entlang des Weges s, beträgt ihre Arbeit F · s. Ein Newton mal ein Meter ergibt ein Joule (J). Beim senkrechten Heben um die Höhe h verrichten deine Hände also die Arbeit m · g · h. Die Schwerkraft wirkt entgegengesetzt und verrichtet ebenso viel negative Arbeit. Die Geschwindigkeit bleibt gleich, die Lageenergie nimmt zu."
+      ],
+      [
+        "Warum Halten trotzdem anstrengt",
+        "Beim Halten ist der Weg der Hände null. Am ruhenden Gegenstand verrichten sie folglich keine mechanische Arbeit. In den angespannten Muskeln laufen weiterhin chemische Vorgänge ab, die Energie umsetzen."
+      ]
+    ],
+    "example": [
+      "Zwei Meter über dem Boden",
+      "Für den Hub um 2 m ergibt sich 98,1 N × 2 m = 196,2 J. Das gilt auch, wenn die Kiste anfangs und am Ende ruht. Die zusätzliche Bewegungsenergie vom Anheben verliert sie beim Abbremsen wieder. Wir vernachlässigen Reibungsverluste."
+    ],
+    "check": [
+      "Du hebst zuerst eine Kiste mit 10 kg um 2 m. Dann hebst du zwei Kisten mit je 5 kg einzeln um je 2 m. Wie unterscheiden sich die Arbeiten an den Lasten?",
+      "Pro kleiner Kiste sind es 5 × 9,81 × 2 = 98,1 J. Zusammen ergeben sie wieder 196,2 J. Ob dein Körper dabei gleich viel Energie umsetzt, bleibt offen. Vielleicht gehst du die Treppe zweimal."
+    ],
+    "related": [
+      [
+        "Vektorrechnung · Skalarprodukt",
+        "Bei einer schrägen Kraft zählt der Anteil in Bewegungsrichtung. Steht die Kraft senkrecht zum Weg, ist ihr Beitrag zur Arbeit null."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Masse, Beschleunigung und Gewichtskraft",
+        "https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system"
+      ],
+      [
+        "OpenStax · Arbeit und Kraftrichtung",
+        "https://openstax.org/books/college-physics-2e/pages/7-1-work-the-scientific-definition"
+      ],
+      [
+        "OpenStax · Herleitung der Lageenergie",
+        "https://openstax.org/books/college-physics-2e/pages/7-3-gravitational-potential-energy"
+      ]
+    ]
+  },
+  {
+    "id": "units",
+    "short": "Joule und Kalorie",
+    "title": "Was verbindet das Joule mit der Kilokalorie?",
+    "lead": "Auf der Packung stehen Kilojoule und Kilokalorien. Beim Heben hast du mit Newton und Metern gerechnet. Wie lassen sich beide Messungen auf dieselbe Einheit bringen?",
+    "body": "Das Newton konnten wir auf Masse, Länge und Zeit zurückführen. Es gilt 1 N = 1 kg · m/s². Für die Arbeit kommt ein weiterer Meter dazu. Damit ist 1 J = 1 N · m = 1 kg · m²/s². Du kannst die gleiche Energiemenge auch auf Wasser übertragen und an seiner Erwärmung nachweisen.",
+    "steps": [
+      [
+        "Temperatur und Wärme",
+        "Die Temperatur gibt an, wie warm oder kalt etwas ist. Fließt wegen eines Temperaturunterschieds Energie von einem wärmeren Körper zu einem kälteren, nennen wir die übertragene Energie Wärme. Erhöht sich die Temperatur von 20 auf 21 Grad Celsius, ist sie um ein Kelvin (K) gestiegen. Ein Schritt auf der Kelvinskala ist genauso groß wie ein Grad auf der Celsiusskala."
+      ],
+      [
+        "Wie viel Wasser du erwärmst",
+        "Um 1 kg Wasser bei Zimmertemperatur um 1 K zu erwärmen, brauchst du ungefähr 4 180 J. Bei 2 kg musst du für denselben Temperaturanstieg doppelt so viel Energie zuführen. Die benötigte Energie pro Kilogramm und pro Kelvin heißt spezifische Wärmekapazität. Sie hängt vom Stoff und etwas von der Temperatur ab. Hier vernachlässigen wir die Erwärmung des Gefäßes."
+      ],
+      [
+        "Warum die Umrechnung exakt sein kann",
+        "Historisch orientierte sich die Kalorie an der Erwärmung von einem Gramm Wasser um ein Grad. Die Messbedingungen machten einen kleinen Unterschied. Für die thermochemische Kalorie gilt heute per Definition 1 cal = 4,184 J. Die Vorsilbe Kilo bedeutet tausend. Damit gilt 1 kcal = 1 000 cal = 4 184 J = 4,184 kJ. In der Ernährung meint „Kalorie“ im Alltag meist eine Kilokalorie."
+      ]
+    ],
+    "example": [
+      "Eine Mahlzeit mit 600 kcal",
+      "Multipliziere 600 kcal mit 4,184 kJ pro kcal. Die Einheit kcal kürzt sich heraus. Übrig bleiben 2 510,4 kJ oder 2 510 400 J. Mega steht für eine Million. Du kannst dieselbe Energie also auch als 2,5104 MJ schreiben. Der Umrechnungsfaktor ist exakt. Wie viel Energie dein Körper aus der Mahlzeit gewinnt, lässt sich weniger genau angeben."
+    ],
+    "check": [
+      "Die Kiste gewinnt beim Heben 196,2 J. Wie oft müsstest du diese Arbeit addieren, um ungefähr 1 kcal zu erreichen?",
+      "4 184 J ÷ 196,2 J ≈ 21,3. Etwa 21 solche Hübe ergeben zusammen knapp eine Kilokalorie an mechanischer Arbeit. Der Körper setzt mehr Energie um, unter anderem weil sich die Muskeln beim Heben erwärmen."
+    ],
+    "related": [
+      [
+        "Messkunde · Einheiten und Genauigkeit",
+        "Eine Umrechnung kann viele Nachkommastellen erzeugen. Wie genau du das Ergebnis kennst, hängt weiterhin von der Unsicherheit der ursprünglichen Messung ab."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Wärme, Masse und Temperaturänderung",
+        "https://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity"
+      ],
+      [
+        "NIST · Definitionen der Kalorie im Vergleich, Tabelle C",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+      ],
+      [
+        "FAO · Kilokalorien und Kilojoule in der Ernährung, Fußnote 1",
+        "https://www.fao.org/4/y5022e/y5022e02.htm"
+      ]
+    ]
+  },
+  {
+    "id": "power",
+    "short": "Leistung in Watt",
+    "title": "Was ändert sich, wenn du die Kiste schneller anhebst?",
+    "lead": "Die Kiste mit 10 kg steht wieder 2 m höher. Ob du dafür zwei oder vier Sekunden gebraucht hast, an den 196,2 J zusätzlicher Lageenergie ändert sich nichts. Im schnelleren Versuch musstest du pro Sekunde im Mittel doppelt so viel Energie übertragen.",
+    "body": "Wie viel Energie in einer bestimmten Zeit übertragen oder umgewandelt wird, beschreibt die Leistung. Wir verwenden dafür den Buchstaben P. Eine konstante Leistung von einem Watt (W) bedeutet, dass in jeder Sekunde ein Joule umgesetzt wird. Kurz geschrieben gilt 1 W = 1 J/s.",
+    "steps": [
+      [
+        "Von der Energie zur mittleren Leistung",
+        "Mit E bezeichnen wir die bisher übertragene Energie, mit t die Zeit. Das Zeichen Δ vor einer Größe bedeutet Endwert minus Anfangswert. Die mittlere Leistung ist der Quotient P = ΔE/Δt. Für den schnellen Hub erhältst du 196,2 J ÷ 2 s = 98,1 W. Für den langsamen sind es 196,2 J ÷ 4 s = 49,05 W. Die Leistung darf während des Hebens schwanken."
+      ],
+      [
+        "Von der Leistung zur Energie",
+        "Multipliziere beide Seiten mit Δt. Dann gilt ΔE = P · Δt. Zählst du Zeit und übertragene Energie von null an, wird daraus E = P · t. Bei konstanter Leistung ist die Rechnung im Diagramm sichtbar. Die Höhe des Rechtecks ist die Leistung, die Breite die Dauer. Ihr Produkt ist die Fläche und gibt die übertragene Energie an."
+      ],
+      [
+        "Warum eine Wattstunde eine Energie ist",
+        "Eine Stunde (h) hat 60 × 60 = 3 600 Sekunden. Eine Wattstunde (Wh) entspricht also 1 J/s × 3 600 s = 3 600 J. Eine Kilowattstunde (kWh) sind 1 000 Wh oder 3,6 MJ. Die Angabe „Watt pro Stunde“ würde beschreiben, wie schnell die Leistung selbst sich ändert."
+      ]
+    ],
+    "example": [
+      "Dieselbe Energie in einer Stunde oder in acht",
+      "Ein Gerät läuft acht Stunden bei 50 W. Das ergibt 50 W × 8 h = 400 Wh. Ein zweites Gerät erreicht mit 400 W die gleiche Energiemenge in einer Stunde. In beiden Fällen sind es 400 × 3 600 J = 1 440 000 J oder 1,44 MJ."
+    ],
+    "check": [
+      "Ein Messgerät zeigt für eine halbe Stunde insgesamt 90 kJ übertragene Energie an. Welche mittlere Leistung ergibt das? Kannst du die höchste Leistung bestimmen?",
+      "Teile 90 000 J durch 1 800 s. Das ergibt 50 W im Mittel. Die Spitze bleibt unbekannt. Sowohl durchgehend 50 W als auch 100 W in der ersten Hälfte und 0 W in der zweiten passen zum Messwert."
+    ],
+    "related": [
+      [
+        "Elektrotechnik · Stromzähler",
+        "Ein Stromzähler summiert die übertragene elektrische Energie in kWh. Die Differenz zweier Zählerstände geteilt durch die dazwischenliegenden Stunden ergibt die mittlere Leistung in kW."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Leistung und Kilowattstunden",
+        "https://openstax.org/books/college-physics-2e/pages/7-7-power"
+      ],
+      [
+        "OpenStax · Mechanische Leistung und Energieumsatz des Körpers",
+        "https://openstax.org/books/college-physics-2e/pages/7-8-work-energy-and-power-in-humans"
+      ]
+    ]
+  },
+  {
+    "id": "integral",
+    "short": "Veränderliche Leistung",
+    "title": "Wie berechnest du die Energie unter einer Leistungskurve?",
+    "lead": "Ein Messgerät zeigt zu Beginn 60 W an, nach zehn Minuten 180 W und nach zwanzig Minuten wieder 60 W. Wenn du nur Anfang und Ende kennst, übersiehst du den ganzen Anstieg dazwischen.",
+    "body": "Zu jedem Zeitpunkt t gehört eine Leistung. Wir schreiben dafür P(t). Um die übertragene Energie zu bestimmen, müssen wir berücksichtigen, wie lange jede Leistung anliegt. Drei Messpunkte allein verraten uns noch nicht, was dazwischen passiert ist.",
+    "steps": [
+      [
+        "Die Kurve in Streifen teilen",
+        "Bei einer Treppe aus zwei Leistungsstufen sei P₁ die Leistung während der ersten Zeitspanne Δt₁ und P₂ die während der zweiten Zeitspanne Δt₂. Addiere die beiden Rechteckflächen. Du erhältst ΔE = P₁ · Δt₁ + P₂ · Δt₂. Für die mittlere Leistung teilst du durch die gesamte Dauer Δt₁ + Δt₂. So erhält eine doppelt so lange Stufe das doppelte Gewicht."
+      ],
+      [
+        "Von den Streifen zum Integral",
+        "Bei einer glatten Kurve kannst du zunächst auf jedem Zeitabschnitt den Wert am rechten Rand als Höhe nehmen. Die Rechtecke sind jetzt eine Näherung. Lass die Breite auch des breitesten Streifens gegen null gehen. Der Wert, dem sich die Summe dabei nähert, heißt bestimmtes Integral. Für den Zeitraum von a bis b schreiben wir ΔE = ∫ₐᵇ P(t) dt. Das Zeichen ∫ steht für das Aufsummieren. Das dt am Ende zeigt an, dass wir die Leistung über die Zeit aufsummieren."
+      ],
+      [
+        "Die Rechnung umkehren",
+        "Betrachte die bis zum Zeitpunkt t übertragene Energie E(t). Die Steigung zwischen zwei Punkten dieser Kurve ist die mittlere Leistung ΔE/Δt. Rücken die Punkte immer näher zusammen, erhältst du an einer glatten Stelle die momentane Leistung. Diese Steigung heißt Ableitung. Man schreibt P(t) = dE/dt."
+      ],
+      [
+        "Eine Gerade zwischen zwei Messungen",
+        "Bei gleichmäßigem Anstieg entsteht unter der Geraden ein Rechteck mit einem Dreieck darauf. Das Dreieck füllt die Hälfte des zusätzlichen Rechtecks bis zur Endhöhe. Die mittlere Höhe ist also der Mittelwert der beiden Randwerte. Dasselbe gilt beim Abfall. Diese Flächenrechnung heißt Trapezregel. Für gerade Teilstücke ist sie exakt."
+      ]
+    ],
+    "example": [
+      "Zwei Abschnitte zu je 600 Sekunden",
+      "Im ersten Abschnitt beträgt die mittlere Leistung bei geradem Anstieg (60 + 180) ÷ 2 = 120 W. Der Abfall ergibt denselben Mittelwert. Zusammen sind das 2 × 120 W × 600 s = 144 kJ. Die Gerade zwischen Anfang und Ende allein liefert 60 W × 1 200 s = 72 kJ. Sie lässt die Hälfte der Energie aus."
+    ],
+    "check": [
+      "Statt der Geraden gilt ein Stufenmodell. In den ersten 10 Minuten setzt du den Messwert vom Ende dieses Abschnitts an, also 180 W. Für die nächsten 10 Minuten nimmst du 60 W. Welche Energie ergibt sich?",
+      "Die beiden Rechtecke ergeben 180 × 600 J + 60 × 600 J = 144 000 J. Das entspricht ebenfalls 144 kJ. In der ersten Hälfte überschätzt du die Fläche unter der Geraden um 36 kJ, in der zweiten unterschätzt du sie um genauso viel. Das gleicht sich in diesem Beispiel aus."
+    ],
+    "related": [
+      [
+        "Messtechnik · Abtastrate",
+        "Eine kurze Spitze kann vollständig zwischen zwei Messzeitpunkten liegen. Mehr Rechenschritte auf einer angenommenen Geraden liefern keine neuen Messdaten."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Flächen durch Rechtecke annähern",
+        "https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas"
+      ],
+      [
+        "OpenStax · Zusammenhang von Integral und Ableitung",
+        "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus"
+      ],
+      [
+        "OpenStax · Trapezregel und Näherungsfehler",
+        "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration"
+      ]
+    ]
+  },
+  {
+    "id": "boundary",
+    "short": "Systemgrenzen",
+    "title": "Welche Energie verlässt den Körper tatsächlich?",
+    "lead": "Dein Herz pumpt Blut. Deine Beine treiben die Pedale eines Fahrrads an. In beiden Fällen verrichten Muskeln Arbeit. Warum taucht nur die Arbeit an den Pedalen als eigener Ausgang in der Energiebilanz des Körpers auf?",
+    "body": "Für eine Bilanz legen wir zuerst fest, was wir untersuchen. Diesen Teil der Welt nennen wir System. Die gedachte Grenze um den Körper trennt ihn von der Umgebung. Sowohl Stoffe wie Nahrung und Atemluft als auch Energie können diese Grenze passieren. Der Körper ist deshalb ein offenes System.",
+    "steps": [
+      [
+        "Was über die Grenze geht",
+        "Wir verwenden als Zufuhr die verwertbare Energie der Nahrung. Darin sind chemische Energieverluste etwa über Stuhl und Urin schon abgezogen. Nach außen gelangt Energie durch Arbeit an den Pedalen und als Wärme, unter anderem über Haut, Atmung und Verdunstung von Schweiß. Wir rechnen hier mit der Wärmeabgabe abzüglich einer möglichen Wärmezufuhr von außen."
+      ],
+      [
+        "Wie die Vorzeichen entstehen",
+        "Energie kann den Ort und die Form wechseln. Insgesamt bleibt sie erhalten. Das ist der erste Hauptsatz der Thermodynamik. Alles, was ins System gelangt, erhöht dessen Energie. Alles, was es verlässt, verringert sie. Mit positiven Beträgen für die beiden Ausgänge lautet unsere Bilanz über denselben Zeitraum daher ΔE = Zufuhr − äußere Arbeit − Wärmeabgabe."
+      ],
+      [
+        "Was die Differenz bedeutet",
+        "Bei 2 400 kcal Zufuhr, 200 kcal äußerer Arbeit und 2 200 kcal Wärmeabgabe ist ΔE null. Wenn der Körper am Ende ebenso warm ist, sich genauso schnell bewegt und sich auf derselben Höhe befindet, nehmen wir im Modell an, dass auch seine chemischen Vorräte insgesamt gleich geblieben sind. Einzelne Vorräte können sich trotzdem verändert haben."
+      ],
+      [
+        "Wenn du die Grenze verschiebst",
+        "Das Herz überträgt Energie auf das Blut innerhalb des Körpers. Zählst du diese Arbeit und später die daraus entstehende Wärmeabgabe, erfasst du dieselbe Energie doppelt. Ziehst du die Grenze um Körper und Standfahrrad gemeinsam, liegt auch die Kraftübertragung an den Pedalen innen. Die Bremse erwärmt sich und gibt Wärme an die Umgebung ab."
+      ]
+    ],
+    "example": [
+      "Wenn sich der Körper während des Versuchs erwärmt",
+      "In einem kurzen Versuch setzen wir die Energiezufuhr gleich null. 20 kJ verlassen den Körper als Arbeit und 50 kJ als Wärme. Seine Energie sinkt insgesamt um 70 kJ. Gleichzeitig hat seine thermische Energie um 10 kJ zugenommen. Wenn sich sonst nur die chemischen Vorräte ändern, müssen sie um 80 kJ abgenommen haben. Denn −80 kJ + 10 kJ = −70 kJ."
+    ],
+    "check": [
+      "Am Ende eines Versuchs stecken 5 kJ der Pedalarbeit noch im schnell rotierenden Rad. Wo verbuchst du sie für den Körper allein und wo für Körper und Rad zusammen?",
+      "Für den Körper gehören die 5 kJ zur abgegebenen Arbeit. Für Körper und Rad zusammen stecken sie noch als Bewegungsenergie im System. Erst wenn das Rad abgebremst wird, kann dieser Anteil die Bremse erwärmen."
+    ],
+    "related": [
+      [
+        "Thermodynamik · Vorzeichenkonventionen",
+        "Manche Lehrbücher zählen Arbeit am System positiv, andere die Arbeit des Systems. Prüfe vor dem Einsetzen in eine Formel, welche Richtung das jeweilige Zeichen meint."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Offene Systeme und ihre Umgebung",
+        "https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics"
+      ],
+      [
+        "OpenStax · Erster Hauptsatz, Arbeit und Wärme",
+        "https://openstax.org/books/college-physics-2e/pages/15-1-the-first-law-of-thermodynamics"
+      ],
+      [
+        "FAO · Von der Bruttoenergie zur verwertbaren Energie, Abb. 3.1",
+        "https://www.fao.org/4/y5022e/y5022e04.htm"
+      ]
+    ]
+  }
+]

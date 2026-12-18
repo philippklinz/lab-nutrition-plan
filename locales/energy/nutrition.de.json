@@ -1,0 +1,296 @@
+[
+  {
+    "id": "replacement",
+    "short": "Zeit neu verteilen",
+    "title": "Wie viel ändert eine Stunde Gehen am Tagesumsatz?",
+    "lead": "In einem Rechenbeispiel kostet eine Stunde Gehen 192 kcal. Wieso steigt der gesamte Tagesumsatz beim Einplanen des Spaziergangs dann nur um 102 kcal?",
+    "body": "Ein Tag hat 24 Stunden. Wer eine Stunde geht, hätte in derselben Zeit etwas anderes getan. Um die Änderung zu bestimmen, brauchst du auch den Energieumsatz dieser anderen Tätigkeit.",
+    "steps": [
+      [
+        "Zwei Versionen desselben Tages",
+        "Nimm zwei Tagespläne, die sich nur zwischen 14 und 15 Uhr unterscheiden. Für beide wählen wir hier einen Grundumsatz von 1 440 kcal pro Tag. Das entspricht 1 440 ÷ 24 = 60 kcal pro Stunde. Ein Aktivitätsfaktor (PAR) von 1,5 bedeutet, dass in dieser Zeit das 1,5-Fache des Grundumsatzes anfällt."
+      ],
+      [
+        "Welche Stunde fällt weg?",
+        "In Plan A entfallen auf die Stunde am Schreibtisch 1,5 × 60 = 90 kcal. In Plan B sind es beim Gehen 3,2 × 60 = 192 kcal. Ziehst du die Tagessummen voneinander ab, heben sich die 23 gleichen Stunden auf. Übrig bleiben 192 − 90 = 102 kcal. Für eine andere Dauer multiplizierst du die Differenz der stündlichen Raten mit der Zeit in Stunden."
+      ],
+      [
+        "Was ein Versuch zusätzlich erfasst",
+        "Nach dem Spaziergang könnte jemand später am Tag länger sitzen. Dann ändern sich mehrere Abschnitte. Hand und sein Team losten aus, wer in einer von zwei Gruppen trainierte und wer zur Vergleichsgruppe gehörte. Bei den 60 Personen, die den Versuch abschlossen, stieg der Aufwand fürs Training je nach Gruppe unterschiedlich stark. Für die Veränderung des gesamten Tagesumsatzes ließ sich kein eindeutiger Gruppenunterschied nachweisen. Welcher Abschnitt sich bei einer einzelnen Person geändert hat, bleibt dabei offen."
+      ]
+    ],
+    "example": [
+      "Eine Stunde aus zwei Teilen",
+      "Im ersten Plan entfallen 30 Minuten auf den Schreibtisch und 30 Minuten auf Hausarbeit mit PAR 2,8. Zusammen ergibt das 0,5 × 90 + 0,5 × 2,8 × 60 = 129 kcal. Ersetzt Gehen beide Abschnitte, steigt die Summe um 192 − 129 = 63 kcal."
+    ],
+    "check": [
+      "Wie ändert sich der Tageswert, wenn 45 Minuten mit PAR 4 durch Gehen mit PAR 3,2 ersetzt werden?",
+      "45 Minuten sind 0,75 Stunden. Die Differenz beträgt (3,2 − 4) × 60 × 0,75 = −36 kcal. Der Tageswert sinkt, weil die verdrängte Tätigkeit mehr Energie gekostet hätte."
+    ],
+    "related": [
+      [
+        "Kausale Inferenz",
+        "Die Alternative, die unter denselben Bedingungen möglich gewesen wäre, heißt kontrafaktischer Verlauf. Du kannst dieselbe Stunde nur einmal beobachten. Eine zufällige Zuteilung hilft, vergleichbare Gruppen für beide Abläufe zu bilden."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO und UNU · Tagesabläufe und Aktivitätsfaktoren in Tabelle 5.1",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "Hand et al. · Kontrollierte Studie zu Training und Tagesumsatz",
+        "https://pubmed.ncbi.nlm.nih.gov/32176862/"
+      ]
+    ]
+  },
+  {
+    "id": "balance",
+    "short": "Die Wochenbilanz",
+    "title": "Wie kann die Tagesbilanz negativ und die Wochenbilanz positiv sein?",
+    "lead": "Am Montag kommen 100 kcal hinzu, am Dienstag stammen 40 kcal aus den Vorräten. Am Dienstagabend sind noch 60 kcal mehr gespeichert als zu Beginn der Woche.",
+    "body": "Die Tagesbilanz beschreibt eine Änderung. Die Summe aller bisherigen Tagesbilanzen beschreibt, wie weit der Energieinhalt der Vorräte inzwischen vom Startwert entfernt ist. Diese fortlaufende Summe heißt kumulierte Bilanz.",
+    "steps": [
+      [
+        "Dieselbe Zeitspanne auf beiden Seiten",
+        "Ziehe vom verwertbaren Energiegehalt der Nahrung den gesamten Stoffwechselumsatz desselben Tages ab. Wir betrachten die chemischen Vorräte des Körpers. Bei positivem Ergebnis nehmen sie insgesamt Energie auf. Bei negativem Ergebnis liefern sie die Differenz. Der Umsatz umfasst schon die Verarbeitung der Nahrung und den Aufwand für äußere Arbeit."
+      ],
+      [
+        "Den Wert von gestern übernehmen",
+        "Zu Beginn setzen wir die bisherige Änderung auf null. Der Körper hat zu diesem Zeitpunkt bereits Vorräte. Jeden Abend addierst du die Bilanz dieses Tages zum gestrigen Stand. Ein abwärts führender Abschnitt der Kurve bedeutet daher, dass an diesem Tag mehr Energie umgesetzt als zugeführt wurde. Um die Tagesbilanz zurückzugewinnen, ziehst du vom neuen Stand den vorigen ab."
+      ],
+      [
+        "Siebenmal derselbe Tagesplan",
+        "Das Wochenmodell wiederholt den Tagesplan aus Kapitel 26. Mit den Ausgangswerten ergibt sich ein Umsatz von rund 2 066,409 kcal pro Tag. Bei einer angenommenen Zufuhr von täglich 2 100 kcal beträgt die Differenz rund +33,591 kcal pro Tag. Nach sieben Tagen ergibt das etwa +235,14 kcal. Die Rechnung verwendet intern die ungerundeten Werte. In einer Messwoche könnte jeder Tag einen anderen Umsatz haben."
+      ]
+    ],
+    "example": [
+      "Zwei Wege zum selben Ergebnis",
+      "Über drei Tage seien die Zufuhrwerte 2 100, 1 900 und 2 200 kcal, die Umsätze 2 000, 2 150 und 2 000 kcal. Die Tagesbilanzen sind +100, −250 und +200 kcal. Die laufende Summe erreicht +100, −150 und schließlich +50 kcal. Zur Kontrolle ergibt die Differenz der Gesamtsummen ebenfalls 6 200 − 6 150 = 50 kcal."
+    ],
+    "check": [
+      "Vertausche im Dreitagesbeispiel die ersten beiden Tage vollständig. Wann erreicht die laufende Summe jetzt ihren tiefsten Wert?",
+      "Nach Tag eins liegt sie bei −250 kcal, nach Tag zwei bei −150 kcal und am Ende bei +50 kcal. Der Tiefpunkt verschiebt sich. Die Endsumme bleibt gleich, solange die Werte selbst unverändert bleiben."
+    ],
+    "related": [
+      [
+        "Differenzen und Summen",
+        "Die Änderungen zwischen aufeinanderfolgenden Messwerten ergeben zusammen Endwert minus Anfangswert. Jeder Zwischenwert tritt einmal mit Plus und einmal mit Minus auf. In der Mathematik heißt das Teleskopsumme."
+      ]
+    ],
+    "sources": [
+      [
+        "Hall et al. · Zufuhr, Umsatz und Energiespeicher des Körpers",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3302369/"
+      ],
+      [
+        "FAO, WHO und UNU · Tagesabläufe und Aktivitätsfaktoren in Tabelle 5.1",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ]
+    ]
+  },
+  {
+    "id": "stores",
+    "short": "Masse und Vorräte",
+    "title": "Warum verrät eine Waage so wenig über die Energiebilanz?",
+    "lead": "Trinkst du 300 g Wasser und stellst dich gleich danach auf die Waage, zeigt sie unter sonst gleichen Bedingungen 300 g mehr an. Aus dem Wasser selbst kann dein Stoffwechsel keine chemische Energie gewinnen.",
+    "body": "Zur gewogenen Masse gehören auch der Inhalt von Magen und Darm und das Wasser in den Geweben. Um von einer Massenänderung auf eine Energieänderung zu schließen, müsstest du wissen, welche Stoffe in welchen Mengen hinzugekommen oder verschwunden sind.",
+    "steps": [
+      [
+        "Glukose als Vorrat",
+        "Leber und Muskeln können viele Glukosebausteine zu verzweigten Ketten verknüpfen. Der so gebildete Speicherstoff heißt Glykogen. Die Leber kann daraus Glukose für das Blut bereitstellen. Muskelzellen verwenden ihr Glykogen vor allem selbst. Beim Aufbauen und Abbauen dieser Vorräte ändert sich häufig auch der Wassergehalt des Gewebes."
+      ],
+      [
+        "Wasser im Muskel",
+        "Nehmen wir für ein Beispiel an, mit jedem zusätzlichen Gramm Glykogen nimmt der Muskel 3 g Wasser auf. Von zusammen 4 g entfällt dann 1 g, also ein Viertel, auf Glykogen. In einem Versuch von Fernández-Elías und seinem Team waren es bei geringer Flüssigkeitszufuhr nach Belastung rund 3 g Wasser pro Gramm neu gespeichertem Glykogen. Bei stärkerem Flüssigkeitsausgleich nahm der Wassergehalt wesentlich mehr zu. Das Verhältnis ist veränderlich."
+      ],
+      [
+        "Woraus Fettgewebe besteht",
+        "Der größte chemische Energievorrat liegt in Fettmolekülen, vor allem in Triglyceriden. Eine Fettzelle speichert sie in einem Tropfen. Zum Fettgewebe gehören auch Wasser, Eiweiß und Mineralstoffe. Enthielte eine Probe von 100 g Gewebe 80 % Fett, entfielen 80 g auf Fett und 20 g auf andere Bestandteile. Der Fettanteil einer Probe sagt für sich genommen wenig über die Zusammensetzung einer kurzfristigen Massenänderung aus."
+      ]
+    ],
+    "example": [
+      "Zwei Möglichkeiten für dieselben 200 g",
+      "Im vereinfachten Modell ergeben 50 g zusätzliches Glykogen und 150 g zusätzliches Wasser zusammen 200 g. Auch 200 g zusätzliches Wasser allein ergeben 200 g. Nur im ersten Fall wächst bei sonst gleichen Vorräten die gespeicherte chemische Energie."
+    ],
+    "check": [
+      "Der Körper speichert 40 g Glykogen und nimmt dazu im Modell 120 g Wasser auf. Gleichzeitig sinkt die Masse des Darminhalts um 160 g. Was zeigt die Waage bei sonst unveränderten Massen?",
+      "Die Änderung beträgt 40 + 120 − 160 = 0 g. Die Waage zeigt denselben Wert wie zuvor. Der Glykogenvorrat hat trotzdem zugenommen."
+    ],
+    "related": [
+      [
+        "Magnetresonanzspektroskopie",
+        "Kohlenstoffatome der Sorte ¹³C liefern je nach chemischer Umgebung unterschiedliche Signale im Magnetfeld. Damit lässt sich Glykogen im Muskel gezielter verfolgen als durch Wiegen."
+      ]
+    ],
+    "sources": [
+      [
+        "Shiose et al. · Messung von Glykogen und Wasser im Muskel",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9823884/"
+      ],
+      [
+        "Fernández-Elías et al. · Muskelwasser und Glykogen nach körperlicher Belastung",
+        "https://pubmed.ncbi.nlm.nih.gov/25911631/"
+      ],
+      [
+        "Shen et al. · Fettgewebe und sein Fettanteil",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1894646/"
+      ]
+    ]
+  },
+  {
+    "id": "adaptation",
+    "short": "Rückkopplung",
+    "title": "Warum kann die Wochenbilanz bei gleichbleibender Zufuhr kleiner werden?",
+    "lead": "Aus einer Bilanz von +700 kcal in Woche eins würden nach zehn Wochen +7 000 kcal, falls jede Woche gleich verliefe. Was passiert, wenn sich der Energieumsatz mit der Zeit verändert?",
+    "body": "Schon das Bewegen einer veränderten Körpermasse kann den Aufwand für denselben Weg verändern. Auch der Ruheumsatz hängt von der Menge und Art der Gewebe ab. Wenn eine Änderung der Vorräte den künftigen Umsatz beeinflusst, wirkt die bisherige Bilanz auf die nächste zurück. Das heißt Rückkopplung.",
+    "steps": [
+      [
+        "Eine Regel für jeweils eine Woche",
+        "Nenne die bisherige Änderung der gespeicherten Energie E. Am Anfang gilt E = 0 kcal. Gehe von einer ausgeglichenen Bilanz aus. Ab Woche eins liegt die wöchentliche Zufuhr konstant um 700 kcal über dem ursprünglichen Wert. In einem erfundenen Modell steigt der Umsatz in der folgenden Woche um 10 % der bisherigen Speicheränderung. Bei E = 700 kcal wären das 70 kcal zusätzlich in dieser Woche."
+      ],
+      [
+        "Von einer Woche zur nächsten",
+        "Der neue Stand entsteht aus dem alten Stand plus Zufuhränderung minus Umsatzänderung. Eₙ steht für den Stand nach n abgeschlossenen Wochen. Der Stand eine Woche später ist dann Eₙ₊₁ = Eₙ + 700 kcal − 0,1 × Eₙ. Nach der ersten Woche sind es 700 kcal, nach der zweiten 700 + 700 − 70 = 1 330 kcal. In Woche drei kommen 700 − 133 = 567 kcal hinzu."
+      ],
+      [
+        "Wann bleibt der Stand gleich?",
+        "Die Vorräte ändern sich im Modell genau dann nicht mehr, wenn 700 kcal − 0,1 × E = 0 gilt. Teile 700 kcal durch 0,1 und du erhältst E = 7 000 kcal als Gleichgewicht. Darunter ist der nächste Zuwachs positiv, darüber negativ. Diese Rückkopplung wirkt einer Abweichung vom Gleichgewicht entgegen. Die gewählten 10 % dienen allein der Rechnung."
+      ]
+    ],
+    "example": [
+      "Wie weit ist das Gleichgewicht noch entfernt?",
+      "Der Abstand beginnt bei 7 000 kcal. In Woche eins bleibt davon 7 000 − 700 = 6 300 kcal. In jeder Woche schließt sich ein Zehntel der verbleibenden Lücke, denn 700 − 0,1 × E = 0,1 × (7 000 − E). Nach zehn Wochen bleiben 7 000 × 0,9¹⁰ ≈ 2 441 kcal Abstand. Gespeichert sind zusätzlich rund 4 559 kcal."
+    ],
+    "check": [
+      "Wo liegt das Gleichgewicht bei 20 % Rückkopplung? Was passiert bei 0 %?",
+      "Bei 20 % ergibt 700 ÷ 0,2 = 3 500 kcal den Gleichgewichtswert. Bei 0 % bleibt die Wochenbilanz immer +700 kcal. Die Summe wächst dann jede Woche um denselben Betrag und erreicht kein Gleichgewicht."
+    ],
+    "related": [
+      [
+        "Geometrische Folgen",
+        "Wird jeder Abstand mit demselben Faktor multipliziert, bilden die Abstände eine geometrische Folge. Ein Faktor zwischen null und eins lässt sie gegen null gehen. Der konstante Faktor in diesem Beispiel ist eine Modellannahme."
+      ]
+    ],
+    "sources": [
+      [
+        "Hall et al. · Wie der Energieumsatz auf Veränderungen reagiert",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3880593/"
+      ],
+      [
+        "Hall et al. · Zufuhr, Umsatz und Energiespeicher des Körpers",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3302369/"
+      ],
+      [
+        "OpenStax · Rechnen mit geometrischen Folgen",
+        "https://openstax.org/books/college-algebra-corequisite-support/pages/9-3-geometric-sequences"
+      ]
+    ]
+  },
+  {
+    "id": "uncertainty",
+    "short": "Messunsicherheit",
+    "title": "Wie sicher ist das Plus vor einer Bilanz von 100 kcal?",
+    "lead": "Für denselben Tag werden 2 200 kcal Zufuhr und 2 100 kcal Umsatz geschätzt. Ihre Differenz ist +100 kcal. Für die Zufuhr steht daneben ±150 kcal, für den Umsatz ±120 kcal.",
+    "body": "Ob du daraus Grenzen für die Bilanz ableiten kannst, hängt von der Bedeutung des Zeichens ± ab. Wir rechnen denselben Fall mit zwei unterschiedlichen Annahmen durch.",
+    "steps": [
+      [
+        "Feste Grenzen",
+        "Angenommen, die Abweichungen sind garantiert höchstens so groß wie angegeben. Die Zufuhr liegt dann zwischen 2 050 und 2 350 kcal, der Umsatz zwischen 1 980 und 2 220 kcal. Die kleinste mögliche Differenz ergibt sich aus kleiner Zufuhr und großem Umsatz, also 2 050 − 2 220 = −170 kcal. Die umgekehrte Kombination ergibt 2 350 − 1 980 = +370 kcal. Beide Vorzeichen sind möglich."
+      ],
+      [
+        "Ein Maß für die Streuung",
+        "Diesmal seien die Zahlen Standardunsicherheiten. Sie geben die Streuung möglicher Werte als Standardabweichung an. Deren Quadrat, die Varianz, misst die mittlere quadratische Abweichung vom Mittelwert. Einzelne Abweichungen können größer sein als eine Standardabweichung."
+      ],
+      [
+        "Warum sich Varianzen addieren",
+        "Nenne die Abweichungen der beiden Größen von ihren Mittelwerten a und b. Die Bilanz weicht dann um a − b ab. Quadrieren ergibt (a − b)² = a² + b² − 2ab. Bei unabhängigen Abweichungen hat das Produkt a × b den Mittelwert null. Also addieren sich die beiden Varianzen. Die Wurzel führt zurück zu kcal. Die Standardunsicherheit der Bilanz beträgt √(150² + 120²) ≈ 192 kcal. Aus diesen Angaben allein lässt sich das Vorzeichen nicht sicher bestimmen. Eine feste Grenze ergibt sich daraus nicht."
+      ],
+      [
+        "Wenn Abweichungen zusammenhängen",
+        "Bei zusammenhängenden Abweichungen kann der Mittelwert des Produkts a × b positiv oder negativ sein. Dieser Mittelwert heißt Kovarianz. Im Extremfall a = b verschwindet die gemeinsame Abweichung in der Differenz ganz. Ein systematischer Fehler nur auf einer Seite verschiebt dagegen die Bilanz bei jeder Wiederholung in dieselbe Richtung."
+      ]
+    ],
+    "example": [
+      "Ein Fehler mit gleichbleibender Richtung",
+      "Fehlen im Tagesprotokoll regelmäßig 80 kcal und stimmt der Umsatz, dann ist jede berechnete Bilanz um 80 kcal zu niedrig. Nach sieben Tagen fehlen in der Summe 560 kcal. Auch im Tagesmittel bleiben 560 ÷ 7 = 80 kcal Fehler."
+    ],
+    "check": [
+      "Ab welcher Bedingung ist die Bilanz von +100 kcal bei festen Fehlergrenzen sicher positiv? Prüfe ±40 kcal für die Zufuhr und ±60 kcal für den Umsatz.",
+      "Die Summe der beiden Grenzen muss kleiner als 100 kcal sein. Hier ergibt die ungünstigste Kombination 100 − 40 − 60 = 0 kcal. Eine ausgeglichene Bilanz ist also noch möglich."
+    ],
+    "related": [
+      [
+        "Statistik des Mittelwerts",
+        "Bei unabhängigen zufälligen Fehlern mit gleicher Streuung teilst du die Standardunsicherheit einer Messung durch die Wurzel der Anzahl der Messungen. Vier solcher Messungen halbieren diesen Anteil der Unsicherheit des Mittelwerts. Ein gemeinsamer Kalibrierfehler bleibt bestehen."
+      ]
+    ],
+    "sources": [
+      [
+        "NIST · Standardunsicherheit und systematische Einflüsse",
+        "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-5-combined-standard-uncertainty"
+      ],
+      [
+        "NIST · Fortpflanzung von Unsicherheiten und Kovarianz",
+        "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty"
+      ],
+      [
+        "Hall et al. · Zufuhr, Umsatz und Energiespeicher des Körpers",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3302369/"
+      ]
+    ]
+  },
+  {
+    "id": "reference",
+    "short": "Methodenvergleich",
+    "title": "Was haben 100 Watt an der Kurbel mit 100 Watt im Tagesmittel zu tun?",
+    "lead": "Ein Ergometer zeigt eine halbe Stunde lang 100 W. Für denselben Tag wird die mittlere Stoffwechselleistung mit rund 100 W angegeben. Wie kann der Körper während der Fahrt noch Wärme abgeben, wenn schon die Kurbel 100 W aufnimmt?",
+    "body": "Die Kurbel erfasst mechanische Leistung während der Fahrt. Das Tagesmittel verteilt den gesamten Energieumsatz auf 24 Stunden. Um die Angaben zu vergleichen, müssen wir bei beiden klären, was gemessen wurde und wie lange.",
+    "steps": [
+      [
+        "Die halbe Stunde auf dem Rad",
+        "In 30 Minuten liefert die Person 100 J/s × 1 800 s = 180 000 J = 180 kJ an die Kurbel. Bei einem angenommenen Bruttowirkungsgrad von 20 % setzt der Körper dafür 180 ÷ 0,20 = 900 kJ um. Das sind im Mittel 500 W während der Fahrt. Die übrigen 720 kJ kann der Körper als Wärme abgeben oder vorübergehend als thermische Energie speichern."
+      ],
+      [
+        "Der ganze Tag",
+        "Bei genau 100 W über 86 400 Sekunden ergeben sich 8,64 MJ oder rund 2 065 kcal. Darin ist die Fahrt bereits enthalten. Für die übrigen 23,5 Stunden bleiben 8,64 − 0,90 = 7,74 MJ. Teile 7 740 000 J durch 84 600 s und du erhältst rund 91,5 W. So passen 500 W während der Fahrt zu 100 W im Tagesmittel."
+      ],
+      [
+        "Zwei Schätzungen im Alltag",
+        "Im Tagesplan aus Kapitel 26 ergaben sich aus Grundumsatz und Aktivitätsgrad rund 2 066,41 kcal, also 100,07 W. Das war ein eigener Plan ohne diese Radfahrt. Angenommen, ein Versuch mit doppelt markiertem Wasser ergibt für dieselbe Person über 14 Tage eine mittlere CO₂-Abgabe von 360 L pro Tag. Mit einem angenommenen respiratorischen Quotienten (RQ) von 0,80 ergeben sich wie in Kapitel 19 rund 2 171,61 kcal pro Tag. Kann die Differenz von 105,20 kcal pro Tag einen Fehler im Plan belegen?"
+      ]
+    ],
+    "example": [
+      "Was eine einzelne Annahme ausmacht",
+      "Bei einem Quotienten von 0,85 entspricht dieselbe CO₂-Menge einem Sauerstoffumsatz von 360 ÷ 0,85 ≈ 423,53 L pro Tag. Die verkürzte Weir-Gleichung ergibt 3,941 × 423,53 + 1,106 × 360 ≈ 2 067,29 kcal pro Tag. Die fast perfekte Übereinstimmung belegt wenig. Der Quotient braucht eine unabhängige Begründung. Außerdem kann ein einzelner Tag vom Mittel der 14 Tage abweichen."
+    ],
+    "check": [
+      "Wie würdest du prüfen, ob Tagespläne den mittleren Umsatz einzelner Personen gut treffen?",
+      "Erfasse für jede Person alle 14 Tage parallel zur Messung mit doppelt markiertem Wasser. Begründe den Quotienten vor dem Vergleich und prüfe weitere plausible Werte. Vergleiche je Person die beiden Mittelwerte für denselben Zeitraum. Betrachte die Streuung der Differenzen und ihre Richtung. Große Abweichungen mit entgegengesetzten Vorzeichen können sich im Gruppenmittel aufheben."
+    ],
+    "related": [
+      [
+        "Bland-Altman-Diagramm",
+        "Trage für jede Person die Differenz der beiden Schätzungen gegen ihren Mittelwert auf. So erkennst du, ob die Abweichungen mit zunehmendem Umsatz größer werden."
+      ],
+      [
+        "Übereinstimmung von Messmethoden",
+        "Sharifzadeh und sein Team werteten 38 Studien aus. Bei dreitägigen Aktivitätsprotokollen hingen die Ergebnisse auf Gruppenebene mit den Schätzungen aus doppelt markiertem Wasser zusammen. Für einzelne Personen war die Übereinstimmung nach den Kriterien der Studie zu gering."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO und UNU · Tagesabläufe und Aktivitätsfaktoren in Tabelle 5.1",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "Westerterp · Den Alltagsumsatz mit doppelt markiertem Wasser erfassen",
+        "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/exercise-energy-expenditure-and-energy-balance-as-measured-with-doubly-labelled-water/A00FAD78FB18AC376B94DAE63B5024BB"
+      ],
+      [
+        "Sharifzadeh et al. · Vergleich von Aktivitätsfragebögen und doppelt markiertem Wasser",
+        "https://pubmed.ncbi.nlm.nih.gov/32718378/"
+      ]
+    ]
+  }
+]

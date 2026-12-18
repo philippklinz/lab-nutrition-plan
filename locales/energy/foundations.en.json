@@ -1,0 +1,308 @@
+[
+  {
+    "id": "energy",
+    "short": "Energy",
+    "title": "What does the energy in food have to do with a flight of stairs?",
+    "lead": "You carry a crate upstairs and put it down. The crate is at rest again, yet something has changed. If you now lower it on a rope, it can pull a counterweight upwards.",
+    "body": "What you transfer to the crate as you lift it and what it can give back as it descends is called energy. It can be measured, it can change form and its total is conserved. This lets us compare the energy the crate gains with the energy your body uses in the process.",
+    "steps": [
+      [
+        "Where the energy goes",
+        "The higher the crate starts, the further it can lift a counterweight as it descends. The energy that depends on the height of the crate above the ground is called gravitational potential energy. Strictly speaking, it belongs to the crate and Earth together, because Earth attracts the crate. If you let the crate fall freely, potential energy gradually turns into the energy of motion, called kinetic energy. The crate speeds up."
+      ],
+      [
+        "What drives your muscles",
+        "Your muscles can use a sugar called glucose in a reaction with oxygen. The products are carbon dioxide and water. The difference in chemical energy between the starting substances and the products is available for other processes. As you lift the crate, you transfer some of that energy to it. Another part initially increases the thermal energy of your body. You feel yourself warming up."
+      ],
+      [
+        "What continues during sleep",
+        "Your heart moves blood and your breathing muscles move air. Friction in the flowing blood converts kinetic energy into thermal energy. Energy passes from your warm skin to the cooler surroundings as heat. Energy can keep flowing out even while your body temperature stays the same."
+      ],
+      [
+        "Stores and transfers",
+        "A store describes a state at a particular moment. How much chemical energy is stored in body fat at midnight? A transfer takes place over a period of time. How much energy has the body given off between midnight and seven in the morning? We can measure both quantities in the same unit."
+      ]
+    ],
+    "example": [
+      "The crate stays upstairs",
+      "In the evening you leave the crate on the landing. In the morning it is at the same height. Its potential energy has stayed the same without any energy input overnight. To maintain its temperature during sleep, your body had to draw on other sources to replace the energy it lost."
+    ],
+    "check": [
+      "One crate descends slowly at a steady speed, pulling a second crate up on a rope. Which form of energy changes for each crate even though both speeds stay constant?",
+      "The descending crate loses gravitational potential energy and the rising crate gains it. Their kinetic energies stay constant. Friction can also warm the pulley."
+    ],
+    "related": [
+      [
+        "Mechanics · Reference height",
+        "You can measure height from the basement or from the pavement. When you compare two floors, the common reference point cancels out of the difference."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Energy use in sleep and activity",
+        "https://openstax.org/books/college-physics-2e/pages/7-8-work-energy-and-power-in-humans"
+      ],
+      [
+        "FAO, WHO and UNU · Bodily functions that require energy",
+        "https://www.fao.org/4/y5686e/y5686e04.htm"
+      ],
+      [
+        "OpenStax · Conservation of energy in living systems",
+        "https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics"
+      ]
+    ]
+  },
+  {
+    "id": "lift",
+    "short": "Force and work",
+    "title": "How much work do you do when you lift a crate?",
+    "lead": "You are holding a crate in front of you. Your hands push upwards. When you lift the crate higher, they also push upwards. What changes when you lift it?",
+    "body": "Your hands move along with the crate in the direction in which they push. A force can transfer energy this way. We call the energy transferred mechanical work. To calculate it we need the strength of the force and the distance over which it acts.",
+    "steps": [
+      [
+        "How to measure a force",
+        "A push or pull is a force. Whether an object speeds up depends on the net force left when you combine all the forces acting on it. The change in velocity per unit time is called acceleration. If the speed increases by 1 metre per second every second, the acceleration is 1 m/s². To accelerate a mass of 1 kilogram (kg) at this rate takes a net force of 1 newton (N)."
+      ],
+      [
+        "Why 10 kg pulls down with about 98 N",
+        "The net force F equals mass m times acceleration a. We write F = m · a. Near the surface of Earth, the acceleration of a freely falling object without air resistance is about 9.81 m/s². We call it g. The weight of the crate is therefore m · g = 10 kg × 9.81 m/s² = 98.1 N. As you lift at constant speed, the force you apply just balances that weight."
+      ],
+      [
+        "From force to work",
+        "A constant force F acting in the direction of motion over a distance s does work F · s. One newton times one metre equals one joule (J). Lifting the crate vertically through a height h, your hands do work m · g · h. Gravity acts in the opposite direction and does an equal amount of negative work. The speed stays constant and the potential energy increases."
+      ],
+      [
+        "Why holding still takes effort",
+        "When you hold the crate still, your hands move zero metres. They do no mechanical work on the stationary crate. Chemical processes that use energy continue inside your tensed muscles."
+      ]
+    ],
+    "example": [
+      "Two metres above the ground",
+      "Lifting the crate through 2 m takes 98.1 N × 2 m = 196.2 J of work. This also holds if the crate starts and ends at rest. The extra kinetic energy it gains as it starts to move is lost again as it slows down. We neglect frictional losses."
+    ],
+    "check": [
+      "You lift a 10 kg crate through 2 m. Then you lift two 5 kg crates separately through 2 m each. How does the work done on the loads compare?",
+      "Each small crate takes 5 × 9.81 × 2 = 98.1 J. Together they take 196.2 J again. Whether your body uses the same amount of energy is a separate question. You may have to climb the stairs twice."
+    ],
+    "related": [
+      [
+        "Vectors · Dot product",
+        "When a force acts at an angle, only the component along the direction of motion counts. A force at right angles to the displacement contributes zero work."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Mass, acceleration and weight",
+        "https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system"
+      ],
+      [
+        "OpenStax · Work and the direction of a force",
+        "https://openstax.org/books/college-physics-2e/pages/7-1-work-the-scientific-definition"
+      ],
+      [
+        "OpenStax · Deriving gravitational potential energy",
+        "https://openstax.org/books/college-physics-2e/pages/7-3-gravitational-potential-energy"
+      ]
+    ]
+  },
+  {
+    "id": "units",
+    "short": "Joules and calories",
+    "title": "How is a joule related to a kilocalorie?",
+    "lead": "Food labels give energy in kilojoules and kilocalories. Lifting a crate involved newtons and metres. How can we express both measurements in the same unit?",
+    "body": "We traced the newton back to mass, length and time. We have 1 N = 1 kg · m/s². Work introduces another metre, so 1 J = 1 N · m = 1 kg · m²/s². You can transfer the same amount of energy to water and detect it through the rise in temperature.",
+    "steps": [
+      [
+        "Temperature and heat",
+        "Temperature tells us how hot or cold something is. When energy flows from a warmer object to a cooler one because of a temperature difference, we call the energy transferred heat. A temperature rise from 20 to 21 degrees Celsius is a rise of one kelvin (K). A step on the kelvin scale is the same size as a degree on the Celsius scale."
+      ],
+      [
+        "How much water are you heating?",
+        "Raising the temperature of 1 kg of water at room temperature by 1 K takes about 4,180 J. With 2 kg you must supply twice the energy for the same temperature rise. The energy required per kilogram per kelvin is called the specific heat capacity. It depends on the substance and to some extent on temperature. Here we ignore the energy that warms the container."
+      ],
+      [
+        "Why the conversion can be exact",
+        "Historically the calorie was based on warming one gram of water by one degree. The conditions of measurement made a small difference. Today the thermochemical calorie has an exact definition of 1 cal = 4.184 J. The prefix kilo means one thousand. That gives 1 kcal = 1,000 cal = 4,184 J = 4.184 kJ. In everyday talk about food, a “calorie” usually means a kilocalorie."
+      ]
+    ],
+    "example": [
+      "A meal containing 600 kcal",
+      "Multiply 600 kcal by 4.184 kJ per kcal. The units of kcal cancel, leaving 2,510.4 kJ or 2,510,400 J. Mega means one million. You can therefore write the same energy as 2.5104 MJ. The conversion factor is exact. How much energy your body obtains from the meal is less certain."
+    ],
+    "check": [
+      "The crate gains 196.2 J with each lift. How many times would you have to add up that amount of work to reach roughly 1 kcal?",
+      "4,184 J ÷ 196.2 J ≈ 21.3. About 21 such lifts add up to just under a kilocalorie of mechanical work. The body uses more energy, in part because the muscles warm up as you lift."
+    ],
+    "related": [
+      [
+        "Measurement · Units and precision",
+        "A conversion can produce many decimal places. How precisely you know the result still depends on the uncertainty of the original measurement."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Heat, mass and change in temperature",
+        "https://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity"
+      ],
+      [
+        "NIST · Definitions of the calorie compared, table C",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+      ],
+      [
+        "FAO · Kilocalories and kilojoules in nutrition, footnote 1",
+        "https://www.fao.org/4/y5022e/y5022e02.htm"
+      ]
+    ]
+  },
+  {
+    "id": "power",
+    "short": "Power in watts",
+    "title": "What changes when you lift the crate faster?",
+    "lead": "The 10 kg crate is again 2 m higher. Whether you took two or four seconds, the gain in potential energy is still 196.2 J. In the faster lift you had to transfer twice as much energy per second on average.",
+    "body": "Power describes the rate at which energy is transferred or converted. We use the letter P for power. At a constant power of one watt (W), one joule is transferred every second. In symbols, 1 W = 1 J/s.",
+    "steps": [
+      [
+        "From energy to average power",
+        "Let E denote the energy transferred so far and t the time. The symbol Δ before a quantity means its final value minus its initial value. Average power is the ratio P = ΔE/Δt. For the faster lift you get 196.2 J ÷ 2 s = 98.1 W. For the slower one it is 196.2 J ÷ 4 s = 49.05 W. Power can vary during the lift."
+      ],
+      [
+        "From power to energy",
+        "Multiply both sides by Δt to get ΔE = P · Δt. If you start counting time and transferred energy from zero, this becomes E = P · t. For constant power you can see the calculation in the graph. The height of the rectangle represents power and the width represents duration. Their product is the area, which gives the energy transferred."
+      ],
+      [
+        "Why a watt-hour is a unit of energy",
+        "An hour (h) contains 60 × 60 = 3,600 seconds. A watt-hour (Wh) therefore equals 1 J/s × 3,600 s = 3,600 J. One kilowatt-hour (kWh) is 1,000 Wh or 3.6 MJ. The expression “watts per hour” would describe how fast power itself changes."
+      ]
+    ],
+    "example": [
+      "The same energy in one hour or eight",
+      "One appliance runs for eight hours at 50 W. That gives 50 W × 8 h = 400 Wh. A second appliance operating at 400 W reaches the same total in an hour. Both use 400 × 3,600 J = 1,440,000 J or 1.44 MJ."
+    ],
+    "check": [
+      "A meter records a total of 90 kJ transferred in half an hour. What was the average power? Can you determine the peak power?",
+      "Divide 90,000 J by 1,800 s to obtain an average of 50 W. The peak is unknown. A steady 50 W fits the reading, as does 100 W in the first half and 0 W in the second."
+    ],
+    "related": [
+      [
+        "Electrical engineering · Electricity meters",
+        "An electricity meter adds up electrical energy transferred in kWh. Divide the difference between two readings by the hours between them to find the average power in kW."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Power and kilowatt-hours",
+        "https://openstax.org/books/college-physics-2e/pages/7-7-power"
+      ],
+      [
+        "OpenStax · Mechanical power and metabolic rate",
+        "https://openstax.org/books/college-physics-2e/pages/7-8-work-energy-and-power-in-humans"
+      ]
+    ]
+  },
+  {
+    "id": "integral",
+    "short": "Varying power",
+    "title": "How do you calculate the energy under a power curve?",
+    "lead": "A meter reads 60 W at the start, 180 W after ten minutes and 60 W again after twenty minutes. Looking only at the start and end would miss the whole rise in between.",
+    "body": "At each instant t there is a corresponding power, which we write as P(t). To work out the energy transferred we need to account for how long each power level lasts. Three readings alone cannot tell us what happened between them.",
+    "steps": [
+      [
+        "Divide the curve into strips",
+        "Consider two steps of constant power. Let P₁ be the power during the first time interval Δt₁ and P₂ the power during the second interval Δt₂. Add the areas of the two rectangles to get ΔE = P₁ · Δt₁ + P₂ · Δt₂. To find the average power, divide by the total duration Δt₁ + Δt₂. A step that lasts twice as long gets twice the weight."
+      ],
+      [
+        "From strips to an integral",
+        "For a smooth curve, start by using the value at the right edge of each time interval as the height. The rectangles now give an approximation. Let the width of even the widest strip approach zero. The value the sum approaches is called the definite integral. For the interval from a to b we write ΔE = ∫ₐᵇ P(t) dt. The symbol ∫ means we are adding contributions. The dt at the end tells us that we are integrating power over time."
+      ],
+      [
+        "Reversing the calculation",
+        "Consider the energy E(t) transferred up to time t. The slope between two points on this curve is the average power ΔE/Δt. Bring the two points closer and closer together. At a smooth point of the curve you obtain the instantaneous power. This slope is called the derivative. We write P(t) = dE/dt."
+      ],
+      [
+        "A straight line between readings",
+        "For a steady rise, the area under the line is a rectangle with a triangle on top. The triangle fills half the extra rectangle up to the final height. The mean height is therefore the average of the two end values. The same holds for a steady fall. This method of finding the area is called the trapezoidal rule. It is exact for straight segments."
+      ]
+    ],
+    "example": [
+      "Two intervals of 600 seconds each",
+      "For a straight rise in the first interval the average power is (60 + 180) ÷ 2 = 120 W. The fall gives the same average. Together the two intervals give 2 × 120 W × 600 s = 144 kJ. The line connecting just the start and end gives 60 W × 1,200 s = 72 kJ. It misses half the energy."
+    ],
+    "check": [
+      "Try a step model instead. For the first 10 minutes use the reading at the end of that interval, 180 W. For the next 10 minutes use 60 W. What energy do you obtain?",
+      "The two rectangles give 180 × 600 J + 60 × 600 J = 144,000 J. That is also 144 kJ. In the first half you overestimate the area under the straight line by 36 kJ. In the second half you underestimate by exactly as much. The errors cancel in this example."
+    ],
+    "related": [
+      [
+        "Measurement · Sampling rate",
+        "A short peak can fall entirely between two readings. More calculation steps along an assumed straight line cannot provide new measurements."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Approximating areas with rectangles",
+        "https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas"
+      ],
+      [
+        "OpenStax · How integrals and derivatives are related",
+        "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus"
+      ],
+      [
+        "OpenStax · The trapezoidal rule and approximation error",
+        "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration"
+      ]
+    ]
+  },
+  {
+    "id": "boundary",
+    "short": "System boundaries",
+    "title": "Which energy actually leaves the body?",
+    "lead": "Your heart pumps blood. Your legs turn the pedals on a bicycle. Both involve muscles doing work. Why does only the work at the pedals appear as a separate output in the energy balance of the body?",
+    "body": "To draw up a balance we first choose what to study. We call this part of the world the system. An imaginary boundary separates the body from its surroundings. Matter such as food and air can cross this boundary, and so can energy. That makes the body an open system.",
+    "steps": [
+      [
+        "What crosses the boundary",
+        "Our input is the metabolisable energy in food. Chemical energy losses in faeces and urine, for instance, have already been deducted. Energy leaves the body through work at the pedals and as heat, including losses through the skin, breathing and the evaporation of sweat. Here we use heat lost to the surroundings minus any heat gained from them."
+      ],
+      [
+        "Where the signs come from",
+        "Energy can change form and move from one place to another. Its total is conserved. This is the first law of thermodynamics. Any energy entering the system increases its energy. Any energy leaving reduces it. Using positive amounts for both outputs, our balance over a single time interval becomes ΔE = intake − external work − heat loss."
+      ],
+      [
+        "What the difference means",
+        "With an intake of 2,400 kcal, external work of 200 kcal and heat loss of 2,200 kcal, ΔE is zero. If the body ends at the same temperature, speed and elevation as at the start, our model assumes that its chemical energy stores have stayed the same overall. Individual stores could still have changed."
+      ],
+      [
+        "Moving the boundary",
+        "The heart transfers energy to the blood inside the body. Counting this work and later the resulting heat loss would count the same energy twice. Draw the boundary around both the body and an exercise bike and the transfer at the pedals becomes internal too. The brake warms up and gives off heat to the surroundings."
+      ]
+    ],
+    "example": [
+      "When the body warms up during a trial",
+      "We set energy input to zero for a short trial. The body loses 20 kJ as work and 50 kJ as heat. Its total energy falls by 70 kJ. At the same time its thermal energy increases by 10 kJ. If only chemical stores change in addition, they must have fallen by 80 kJ, since −80 kJ + 10 kJ = −70 kJ."
+    ],
+    "check": [
+      "At the end of a trial 5 kJ of work from the pedals is still in the fast-spinning wheel. Where do you count it for the body alone and for the body and wheel together?",
+      "For the body the 5 kJ counts as work delivered. For the body and wheel together it is still kinetic energy inside the system. That energy can warm the brake once the wheel is slowed down."
+    ],
+    "related": [
+      [
+        "Thermodynamics · Sign conventions",
+        "Some textbooks count work done on the system as positive. Others count work done by the system as positive. Before using a formula, check which direction its signs represent."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Open systems and their surroundings",
+        "https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics"
+      ],
+      [
+        "OpenStax · The first law, work and heat",
+        "https://openstax.org/books/college-physics-2e/pages/15-1-the-first-law-of-thermodynamics"
+      ],
+      [
+        "FAO · From gross to metabolisable energy, Figure 3.1",
+        "https://www.fao.org/4/y5022e/y5022e04.htm"
+      ]
+    ]
+  }
+]

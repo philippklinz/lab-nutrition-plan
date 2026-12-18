@@ -1,0 +1,134 @@
+{
+  "energy": [
+    "Chemische Energie",
+    "Körper",
+    "Arbeit",
+    "Wärme",
+    "Vorrat",
+    "Die Pfeile zeigen mögliche Wege der Energie aus der Nahrung. Der Körper kann einen Teil speichern und später für Arbeit oder Wärmebildung nutzen."
+  ],
+  "units": [
+    "Wasser erwärmen",
+    "kg",
+    "Für den gleichen Temperaturanstieg braucht die doppelte Wassermasse etwa doppelt so viel Energie. Die Werte für Wasser sind gerundet."
+  ],
+  "integral": [
+    "Zeit in Minuten"
+  ],
+  "fuels": [
+    "Kohlenstoff verfolgen",
+    "6 C vor und nach der Reaktion",
+    "Gold zeigt die sechs Kohlenstoffatome der Glukose, Blau den Sauerstoff im Kohlendioxid. Die Zeichnung verfolgt nur den Kohlenstoff bis zum Endprodukt."
+  ],
+  "atp": [
+    "Spaltung mit Wasser",
+    "Gekoppelter Schritt +30 kJ/mol",
+    "Pro gekoppeltem Umsatz wird ein ATP gespalten. Die beiden Änderungen der freien Energie addieren sich. Pᵢ ist anorganisches Phosphat."
+  ],
+  "coupling": [
+    "Außen · viele Protonen",
+    "Pumpe",
+    "Synthase",
+    "Leck",
+    "Wärme",
+    "Innen · Matrix",
+    "Die innere Membran eines Mitochondriums im Schnitt. Die Atmungskette pumpt H⁺ aus der Matrix. Beim Rückfluss durch die ATP-Synthase kann ATP entstehen. Ein Leck umgeht die Synthase."
+  ],
+  "basal": [
+    "Ein Tag in 32 Abschnitten",
+    "Nur das goldene Zeitfenster wurde gemessen. Die blauen Felder übernehmen dieselbe Rate für die Hochrechnung."
+  ],
+  "ratio": [
+    "Glukose",
+    "Palmitinsäure",
+    "Je ein Punkt entspricht einem Molekül des jeweiligen Gases. Oben entstehen aus sechs verbrauchten O₂ sechs CO₂, unten aus 23 O₂ nur 16 CO₂."
+  ],
+  "muscle": [
+    "Halten",
+    "Anheben",
+    "Türkis zeigt die Kraft der Hände, Gold den Weg der Kiste. Beim Halten ist dieser Weg null. In beiden Fällen brauchen die Muskeln ATP."
+  ],
+  "components": [
+    "Beispieltag · 2 000 kcal",
+    "Ruhe",
+    "Bewegung",
+    "Verarbeitung",
+    "Die Anteile sind frei gewählt. Die Bewegung enthält hier nur den zusätzlichen Aufwand oberhalb der Ruhe."
+  ],
+  "factors": [
+    "Aktivitätsfaktor über 24 h",
+    "1",
+    "1,5",
+    "3",
+    "Die Breite steht für Stunden, die Höhe für den jeweiligen PAR. Die Fläche jeder Stufe geht in den Tagesmittelwert ein."
+  ],
+  "stores": [
+    "Vereinfachtes Beispiel",
+    "Glykogen",
+    "Wasser",
+    "Bei angenommenen drei Gramm Wasser pro Gramm Glykogen entfällt nur ein Viertel der gemeinsamen Masse auf den Energieträger."
+  ],
+  "adaptation": [
+    "Zeit in Wochen"
+  ],
+  "reference": [
+    "Zweimal 100 Watt",
+    "Kurbel · 30 min",
+    "Körper · 24 h",
+    "8,64 MJ",
+    "Der linke Wert beschreibt abgegebene mechanische Arbeit, der rechte den gesamten Energieumsatz des Tages."
+  ],
+  "lift": [
+    "Gewichtskraft",
+    "Die Höhe der Kiste liest du an der Unterkante ab. Die Länge des türkisen Strichs rechts zeigt die Kraft, mit der die Erde an der Kiste zieht."
+  ],
+  "calorimeter": [
+    "Wasserbad",
+    "Probe + O₂",
+    "Die Temperaturänderung rechts bezieht sich auf das ganze Gerät mit Wasserbad. Im geschlossenen Stahlgefäß bleibt das Volumen konstant."
+  ],
+  "usable": [
+    "Bruttoenergie",
+    "Nach Abzug der Stuhlverluste",
+    "Nach Abzug der Urinverluste",
+    "Alle drei Balken verwenden denselben Maßstab. Gasverluste sind im Beispiel null."
+  ],
+  "breathing": [
+    "Eingeatmeter Sauerstoff",
+    "Ausgeatmet und aufgenommen",
+    "Der obere Balken zeigt den gesamten eingeatmeten Sauerstoff. Davon wird der gelbe Anteil wieder ausgeatmet. Die türkise Differenz bleibt im Körper."
+  ],
+  "weir": [
+    "Term für O₂",
+    "Term für CO₂",
+    "Summe in kcal/min",
+    "Die farbigen Anteile sind die beiden Summanden der Weir-Gleichung. Beide beziehen sich auf denselben Stoffwechsel."
+  ],
+  "field": [
+    "0,7",
+    "0,8",
+    "0,9",
+    "1,0",
+    "Bei gleicher CO₂-Abgabe ergibt ein niedrigerer RQ einen höheren berechneten Sauerstoffverbrauch. Die Kurve zeigt, wie das den geschätzten Umsatz verändert."
+  ],
+  "heat": [
+    "Kurbel und Wärmebildung",
+    "Kurbel und Wärmeabgabe",
+    "Gelb steht für die Kurbelarbeit. Oben siehst du die entstehende Wärme in Türkis, unten die abgegebene Wärme in Blau. Die weiße Marke liegt bei 500 W."
+  ],
+  "evaporation": [
+    "Verdunstet",
+    "Abgetropft",
+    "Jeder Tropfen steht für 15 g Schweiß. Für die Verdunstungskühlung zählen nur die türkisen Tropfen."
+  ],
+  "replacement": [
+    "Vorher",
+    "Nachher · Gehen",
+    "Die Balken stehen für die gesamte Energie im selben Zeitfenster. Nur ihr Unterschied geht als Änderung in den Modelltag ein."
+  ],
+  "uncertainty": [
+    "Feste Fehlergrenzen",
+    "Eine Standardunsicherheit je Seite",
+    "Die Punkte markieren die geschätzte Bilanz. Die senkrechte Linie zeigt null. Nur der obere Balken bezeichnet feste Grenzen."
+  ]
+}

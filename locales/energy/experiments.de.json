@@ -1,0 +1,89 @@
+{
+  "lift": {
+    "task": "Heb die Kiste doppelt so hoch. Was verdoppelt sich und was bleibt gleich?",
+    "kg": "Masse",
+    "rise": "Höhe",
+    "weight": "Gewichtskraft",
+    "work": "Arbeit an der Kiste"
+  },
+  "integral": {
+    "task": "Verändere die Leistung nach zehn Minuten. Die gestrichelte Linie verbindet nur Anfang und Ende. Welche Energie übersiehst du dabei?",
+    "middle": "Nach 10 Minuten",
+    "average": "Mittlere Leistung",
+    "total": "Mit Zwischenmessung",
+    "endpoints": "Nur Anfang und Ende"
+  },
+  "calorimeter": {
+    "task": "Halbiere die Wärmekapazität des Geräts. Welche Erwärmung passt nun zur gleichen Probe?",
+    "capacity": "Wärmekapazität",
+    "delta": "Temperaturanstieg",
+    "captured": "Gerät nimmt auf",
+    "reaction": "Änderung der Probe"
+  },
+  "usable": {
+    "task": "Ausgangswert sind 700 kcal Bruttoenergie. Verschiebe je 20 kcal Verlust vom Stuhl in den Urin. Welche Zwischensumme ändert sich?",
+    "faeces": "Über den Stuhl",
+    "urine": "Über den Urin",
+    "digested": "Verdauliche Energie",
+    "available": "Verwertbare Energie"
+  },
+  "breathing": {
+    "task": "Halte die Luftströme bei 10 und 9,95 L/min fest. Was bewirkt ein Unterschied von 0,1 Prozentpunkten beim ausgeatmeten Sauerstoff? Das ist eine Rechnung zur Messgenauigkeit.",
+    "expired": "O₂ in der Ausatemluft",
+    "incoming": "O₂ hinein",
+    "outgoing": "O₂ hinaus",
+    "uptake": "O₂-Aufnahme"
+  },
+  "weir": {
+    "task": "Verdopple beide Gasströme. Vergleiche Leistung und Hochrechnung bei gleichbleibendem Verhältnis. Die Regler sind unabhängig und erlauben auch Werte außerhalb eines stabilen Ruhezustands.",
+    "oxygen": "O₂-Aufnahme",
+    "carbon": "CO₂-Abgabe",
+    "rate": "Umsatz",
+    "power": "Leistung",
+    "daily": "Bei 24 h gleicher Rate"
+  },
+  "field": {
+    "task": "Die mittlere CO₂-Abgabe beträgt 360 L pro Tag. Welchen Unterschied macht die Annahme über das Verhältnis der Gase?",
+    "rq": "Angenommener RQ",
+    "oxygen": "Berechneter O₂-Bedarf",
+    "daily": "Mittlerer Tagesumsatz"
+  },
+  "heat": {
+    "task": "Bei 500 W Stoffwechselleistung gehen 100 W an die Kurbel. Finde die Wärmeabgabe, bei der sich die thermische Energie im Körper auch nach 20 Minuten nicht ändert.",
+    "exported": "Wärmeabgabe",
+    "minutes": "Dauer",
+    "retained": "Thermische Speicherleistung",
+    "change": "Thermische Änderung"
+  },
+  "evaporation": {
+    "task": "In einer Stunde entstehen 300 g Schweiß. Ändere nur den Anteil, der auf der Haut verdunstet. Die restliche Menge tropft ab.",
+    "fraction": "Verdunsteter Anteil",
+    "evaporated": "Verdunstete Masse",
+    "cooling": "Verdunstungswärme",
+    "power": "Mittlere Kühlleistung"
+  },
+  "replacement": {
+    "task": "Ersetze eine Tätigkeit durch Gehen mit PAR 3,2. Variiere den PAR der verdrängten Tätigkeit. Der Grundumsatz dieses Beispiels beträgt 1 440 kcal/d.",
+    "duration": "Dauer",
+    "previous": "Bisheriger PAR",
+    "before": "Bisherige Tätigkeit",
+    "after": "Gehen",
+    "difference": "Änderung im Tageswert"
+  },
+  "adaptation": {
+    "task": "Jede Woche kommen zunächst 700 kcal hinzu. Wie verläuft die Kurve, wenn der zusätzliche Umsatz auf die bisherige Speicheränderung reagiert? Die gestrichelte Linie zeigt den Verlauf ohne Rückkopplung.",
+    "weeks": "Wochen",
+    "percent": "Rückkopplung je Woche",
+    "linear": "Ohne Rückkopplung",
+    "stored": "Speicheränderung",
+    "next": "Bilanz der Folgewoche"
+  },
+  "uncertainty": {
+    "task": "Die Schätzungen betragen 2 200 und 2 100 kcal. Deute die beiden Fehlerangaben einmal als feste Grenzen und getrennt davon als unabhängige Standardunsicherheiten. Was kannst du jeweils über das Vorzeichen sagen?",
+    "intakeError": "Zufuhr ±",
+    "outputError": "Umsatz ±",
+    "min": "Untere Grenze",
+    "max": "Obere Grenze",
+    "standard": "Alternativ · Standardunsicherheit"
+  }
+}

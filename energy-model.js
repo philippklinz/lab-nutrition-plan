@@ -84,7 +84,88 @@ const EnergyModel = (() => {
     return cumulative;
   }
 
-  return { units, watts, toKcal, exchange, tissues, tissueTotal, resting, cycling, nutrients,
+  // Independent teaching examples. All gas volumes refer to dry gas at
+  // the same standard conditions. The Weir approximation omits urinary N.
+  const weir = (oxygen, carbonDioxide) => 3.941 * oxygen + 1.106 * carbonDioxide;
+  function responseSeries(weeks, excess, feedback) {
+    const series = [0];
+    for (let i=0; i<weeks; i++) {
+      const current = series.at(-1);
+      series.push(current + excess - feedback*current);
+    }
+    return series;
+  }
+  // Controls are [key, minimum, maximum, initial value, step, unit].
+  const controls = {
+    lift: { inputs:[["kg",1,25,10,1,"kg"],["rise",0,4,2,0.25,"m"]], units:{"weight":"N","work":"J"} },
+    integral: { inputs:[["middle",60,300,180,10,"W"]], units:{"average":"W","total":"kJ","endpoints":"kJ"} },
+    calorimeter: { inputs:[["capacity",4,16,8,1,"kJ/K"],["delta",0,6,2.5,0.1,"K"]], units:{"captured":"kJ","reaction":"kJ"} },
+    usable: { inputs:[["faeces",0,140,70,10,"kcal"],["urine",0,90,30,10,"kcal"]], units:{"digested":"kcal","available":"kcal"} },
+    breathing: { digits:5, inputs:[["expired",15,20,17.5,0.1,"%"]], units:{"incoming":"L/min","outgoing":"L/min","uptake":"L/min"} },
+    weir: { digits:5, inputs:[["oxygen",0.15,0.6,0.25,0.01,"L/min"],["carbon",0.12,0.6,0.2,0.01,"L/min"]], units:{"rate":"kcal/min","power":"W","daily":"kcal"} },
+    field: { inputs:[["rq",0.7,1,0.8,0.01,""]], units:{"oxygen":"L/d","daily":"kcal/d"} },
+    heat: { inputs:[["exported",250,550,350,10,"W"],["minutes",5,30,10,5,"min"]], units:{"retained":"W","change":"kJ"} },
+    evaporation: { inputs:[["fraction",0,100,60,5,"%"]], units:{"evaporated":"g","cooling":"kJ","power":"W"} },
+    replacement: { inputs:[["duration",15,120,60,15,"min"],["previous",1,4,1.5,0.1,""]], units:{"before":"kcal","after":"kcal","difference":"kcal"} },
+    adaptation: { inputs:[["weeks",1,20,10,1,""],["percent",0,25,10,1,"%"]], units:{"linear":"kcal","stored":"kcal","next":"kcal"} },
+    uncertainty: { inputs:[["intakeError",0,250,150,10,"kcal"],["outputError",0,250,120,10,"kcal"]], units:{"min":"kcal","max":"kcal","standard":"kcal"} }
+  };
+  const investigations = {
+    lift({kg,rise}) {
+      const weight = kg * 9.81;
+      return { weight, work:weight * rise };
+    },
+    integral({middle}) {
+      // Piecewise linear power over two consecutive 600-second intervals.
+      const trapezoid = (60+middle)/2 * 600 / 1000;
+      return { average:(60+middle)/2, total:2*trapezoid, endpoints:60*1200/1000 };
+    },
+    calorimeter({capacity,delta}) {
+      const captured = capacity * delta;
+      return { captured, reaction:-captured };
+    },
+    usable({faeces,urine}) {
+      const digested = 700 - faeces;
+      return { digested, available:digested - urine };
+    },
+    breathing({expired}) {
+      const incoming = 10 * 0.209;
+      const outgoing = 9.95 * expired/100;
+      return { incoming, outgoing, uptake:incoming-outgoing };
+    },
+    weir({oxygen,carbon}) {
+      const rate = weir(oxygen,carbon);
+      return { rate, power:rate*4184/60, daily:rate*1440 };
+    },
+    field({rq}) {
+      const oxygen = 360/rq;
+      return { oxygen, daily:weir(oxygen,360) };
+    },
+    heat({exported,minutes}) {
+      const retained = 500 - 100 - exported;
+      return { retained, change:retained*minutes*60/1000 };
+    },
+    evaporation({fraction}) {
+      const evaporated = 300*fraction/100;
+      const cooling = 2.4*evaporated;
+      return { evaporated, cooling, power:cooling*1000/3600 };
+    },
+    replacement({duration,previous}) {
+      const before = 1440/24 * previous * duration/60;
+      const after = 1440/24 * 3.2 * duration/60;
+      return { before, after, difference:after-before };
+    },
+    adaptation({weeks,percent}) {
+      const series = responseSeries(weeks,700,percent/100);
+      return { linear:700*weeks, stored:series.at(-1), next:700-series.at(-1)*percent/100 };
+    },
+    uncertainty({intakeError,outputError}) {
+      const width = intakeError + outputError;
+      return { min:100-width, max:100+width, standard:Math.hypot(intakeError,outputError) };
+    }
+  };
+
+  return { controls, investigations, responseSeries, weir, units, watts, toKcal, exchange, tissues, tissueTotal, resting, cycling, nutrients,
     meal, par, count, slotHours, schedule, change, day, balance };
 })();
 

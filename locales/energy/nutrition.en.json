@@ -1,0 +1,296 @@
+[
+  {
+    "id": "replacement",
+    "short": "Reallocating time",
+    "title": "How much does an hour of walking change daily expenditure?",
+    "lead": "In one example an hour of walking costs 192 kcal. Why does adding the walk to the schedule raise total daily expenditure by only 102 kcal?",
+    "body": "A day lasts 24 hours. Someone who walks for an hour would otherwise have spent that hour doing something else. To work out the change, you also need the energy cost of the activity the walk replaces.",
+    "steps": [
+      [
+        "Two versions of the same day",
+        "Consider two schedules that differ only between 2 pm and 3 pm. For this example both have a basal metabolic rate of 1,440 kcal per day. That works out to 1,440 ÷ 24 = 60 kcal per hour. A physical activity ratio (PAR) of 1.5 means that energy expenditure during the activity is 1.5 times the basal rate."
+      ],
+      [
+        "Which hour does the walk replace?",
+        "In schedule A the hour at a desk costs 1.5 × 60 = 90 kcal. In schedule B walking costs 3.2 × 60 = 192 kcal. Subtract the daily totals and the other 23 hours cancel out. That leaves 192 − 90 = 102 kcal. For a different duration multiply the difference between the hourly rates by the time in hours."
+      ],
+      [
+        "What an experiment can pick up",
+        "Someone who takes a walk might spend longer sitting later in the day. Several periods would then change. Hand and colleagues randomly assigned participants to two exercise groups and a comparison group. Among the 60 people who completed the study, the increase in energy spent on exercise differed between groups. The researchers found no clear group difference in the change in total daily expenditure. This comparison alone cannot identify which other parts of an individual’s day changed."
+      ]
+    ],
+    "example": [
+      "An hour in two parts",
+      "The original schedule includes 30 minutes at a desk and 30 minutes doing housework at a PAR of 2.8. Together they cost 0.5 × 90 + 0.5 × 2.8 × 60 = 129 kcal. Walking for the whole hour raises the total by 192 − 129 = 63 kcal."
+    ],
+    "check": [
+      "What happens to the daily total if walking at a PAR of 3.2 replaces 45 minutes of an activity with a PAR of 4?",
+      "45 minutes is 0.75 hours. The change is (3.2 − 4) × 60 × 0.75 = −36 kcal. The daily total falls because the activity that walking replaced would have cost more energy."
+    ],
+    "related": [
+      [
+        "Causal inference",
+        "The outcome that would have occurred under an alternative set of circumstances is called a counterfactual. You can observe the same hour only once. Random assignment helps create comparable groups for the two alternatives."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO and UNU · Daily activities and activity ratios in Table 5.1",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "Hand et al. · Controlled trial of exercise training and daily energy expenditure",
+        "https://pubmed.ncbi.nlm.nih.gov/32176862/"
+      ]
+    ]
+  },
+  {
+    "id": "balance",
+    "short": "The weekly balance",
+    "title": "How can the balance be negative today and positive for the week so far?",
+    "lead": "On Monday the body stores an extra 100 kcal. On Tuesday it draws 40 kcal from its reserves. By Tuesday evening it still holds 60 kcal more than at the start of the week.",
+    "body": "The daily balance describes a change. Adding up all the daily balances tells you how far the energy in the stores now differs from its initial value. This running total is called the cumulative balance.",
+    "steps": [
+      [
+        "Use the same period on both sides",
+        "Subtract total metabolic expenditure for the day from the metabolisable energy in the food consumed that day. We are tracking chemical energy in the body. A positive result means the stores have gained energy overall. A negative result means the stores supplied the difference. Expenditure already includes food processing and the energy cost of external work."
+      ],
+      [
+        "Carry yesterday’s total forward",
+        "Set the initial change to zero. The body already has reserves at this point. Each evening add that day’s balance to the previous total. A downward section of the curve therefore means expenditure exceeded intake that day. To recover one day’s balance, subtract the previous total from the new one."
+      ],
+      [
+        "The same schedule seven times",
+        "The weekly model repeats the schedule from chapter 26. With the initial settings, expenditure is about 2,066.409 kcal per day. An assumed daily intake of 2,100 kcal gives a difference of about +33.591 kcal per day. Over seven days this adds up to about +235.14 kcal. The calculation uses unrounded values throughout. In an actual study, expenditure could differ from day to day."
+      ]
+    ],
+    "example": [
+      "Two ways to reach the same result",
+      "Suppose intakes over three days are 2,100, 1,900 and 2,200 kcal, with expenditures of 2,000, 2,150 and 2,000 kcal. The daily balances are +100, −250 and +200 kcal. The running total goes from +100 to −150 and finally to +50 kcal. As a check, the difference between the totals is also 6,200 − 6,150 = 50 kcal."
+    ],
+    "check": [
+      "Swap the first two days in the three-day example, moving intake and expenditure together. When does the running total reach its lowest point now?",
+      "After day one it is −250 kcal, after day two −150 kcal and at the end +50 kcal. The low point shifts. The final total stays the same as long as the values themselves stay the same."
+    ],
+    "related": [
+      [
+        "Differences and sums",
+        "Adding the changes between successive readings gives the final reading minus the initial one. Each intermediate reading occurs once with a plus sign and once with a minus sign. Mathematicians call this a telescoping sum."
+      ]
+    ],
+    "sources": [
+      [
+        "Hall et al. · Energy intake, expenditure and body stores",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3302369/"
+      ],
+      [
+        "FAO, WHO and UNU · Daily activities and activity ratios in Table 5.1",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ]
+    ]
+  },
+  {
+    "id": "stores",
+    "short": "Mass and stores",
+    "title": "Why does a scale tell you so little about energy balance?",
+    "lead": "Drink 300 g of water and step straight back on the scale. All else being equal, the reading goes up by 300 g. Your metabolism gains no usable chemical energy from the water itself.",
+    "body": "The scale includes the contents of the stomach and intestines as well as the water in tissues. To infer a change in energy from a change in mass, you would need to know which substances the body gained or lost and in what amounts.",
+    "steps": [
+      [
+        "Storing glucose",
+        "The liver and muscles can join many glucose units into branching chains. The resulting storage material is called glycogen. The liver can release glucose from it into the blood. Muscle cells mainly use their glycogen themselves. As these stores build up or break down, the water content of the tissue often changes too."
+      ],
+      [
+        "Water in muscle",
+        "For this example, assume muscle gains 3 g of water for each extra gram of glycogen. Of the combined 4 g, 1 g or one quarter is glycogen. In an experiment by Fernández-Elías and colleagues, when participants drank little after exercise, muscle gained about 3 g of water per gram of glycogen stored. With more fluid replacement, muscle water increased much more. The ratio can vary."
+      ],
+      [
+        "What adipose tissue contains",
+        "Fat molecules, mainly triglycerides, hold the body’s largest chemical energy reserve. A fat cell stores these molecules in a droplet. Adipose tissue also contains water, protein and minerals. If a 100 g sample of tissue were 80% fat, it would contain 80 g of fat and 20 g of other constituents. The fat fraction of a sample tells you little about the composition of a short-term change in body mass."
+      ]
+    ],
+    "example": [
+      "Two ways to gain the same 200 g",
+      "In the simplified model an extra 50 g of glycogen and 150 g of water add up to 200 g. Another possibility is 200 g of water alone. With all other reserves unchanged, only the first case increases stored chemical energy."
+    ],
+    "check": [
+      "The body stores 40 g of glycogen and gains 120 g of water in this model. At the same time the mass of the gut contents falls by 160 g. What will the scale show if all other masses remain constant?",
+      "The change is 40 + 120 − 160 = 0 g. The reading is unchanged even though glycogen stores have increased."
+    ],
+    "related": [
+      [
+        "Magnetic resonance spectroscopy",
+        "Carbon-13 atoms (¹³C) give different signals in a magnetic field depending on their chemical surroundings. These signals can track glycogen in muscle more specifically than weighing can."
+      ]
+    ],
+    "sources": [
+      [
+        "Shiose et al. · Measuring muscle glycogen and hydration",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9823884/"
+      ],
+      [
+        "Fernández-Elías et al. · Muscle water and glycogen after exercise",
+        "https://pubmed.ncbi.nlm.nih.gov/25911631/"
+      ],
+      [
+        "Shen et al. · Distinguishing adipose tissue from fat",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1894646/"
+      ]
+    ]
+  },
+  {
+    "id": "adaptation",
+    "short": "Feedback",
+    "title": "Why can the weekly balance shrink while intake stays the same?",
+    "lead": "An energy balance of +700 kcal in week one would add up to +7,000 kcal over ten weeks if every week were the same. What happens when expenditure changes over time?",
+    "body": "A change in body mass can affect the energy cost of covering the same distance. Resting expenditure also depends on the amounts and types of tissue present. If changes in the stores affect future expenditure, the balance so far influences the next one. This is called feedback.",
+    "steps": [
+      [
+        "A rule for one week at a time",
+        "Let E stand for the change in stored energy so far. Initially E = 0 kcal. Start from a balanced state. From week one onwards, suppose weekly intake stays exactly 700 kcal above its original level. In an invented model, the extra expenditure in the coming week equals 10% of the change in stores so far. At E = 700 kcal this would add 70 kcal to that week’s expenditure."
+      ],
+      [
+        "From one week to the next",
+        "The new total is the old total plus the change in intake minus the change in expenditure. Write Eₙ for the total change after n completed weeks. One week later the value is Eₙ₊₁ = Eₙ + 700 kcal − 0.1 × Eₙ. After week one it is 700 kcal, after week two 700 + 700 − 70 = 1,330 kcal. Week three adds another 700 − 133 = 567 kcal."
+      ],
+      [
+        "When does the total stay constant?",
+        "In the model, the stores stay constant when 700 kcal − 0.1 × E = 0. Dividing 700 by 0.1 gives the equilibrium value E = 7,000 kcal. Below that value the next change is positive, above it the change is negative. This feedback counteracts departures from equilibrium. The 10% rate was chosen solely to illustrate the calculation."
+      ]
+    ],
+    "example": [
+      "How far away is equilibrium?",
+      "The gap starts at 7,000 kcal. After week one, 7,000 − 700 = 6,300 kcal remain. Each week closes one tenth of the remaining gap because 700 − 0.1 × E = 0.1 × (7,000 − E). After ten weeks the gap is 7,000 × 0.9¹⁰ ≈ 2,441 kcal. The stores have gained about 4,559 kcal."
+    ],
+    "check": [
+      "Where is equilibrium with 20% feedback? What happens at 0%?",
+      "At 20% the equilibrium value is 700 ÷ 0.2 = 3,500 kcal. At 0% the weekly balance stays at +700 kcal. The total grows by the same amount every week and never reaches equilibrium."
+    ],
+    "related": [
+      [
+        "Geometric sequences",
+        "If you multiply each gap by the same factor to get the next one, the gaps form a geometric sequence. A factor between zero and one makes them approach zero. Using a constant factor here is a modelling assumption."
+      ]
+    ],
+    "sources": [
+      [
+        "Hall et al. · Modelling changes in energy expenditure over time",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3880593/"
+      ],
+      [
+        "Hall et al. · Energy intake, expenditure and body stores",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3302369/"
+      ],
+      [
+        "OpenStax · Geometric sequences",
+        "https://openstax.org/books/college-algebra-corequisite-support/pages/9-3-geometric-sequences"
+      ]
+    ]
+  },
+  {
+    "id": "uncertainty",
+    "short": "Uncertainty",
+    "title": "How sure can we be of the plus sign in a balance of 100 kcal?",
+    "lead": "Estimated intake and expenditure for the same day are 2,200 kcal and 2,100 kcal. The difference is +100 kcal. The intake estimate comes with a figure of ±150 kcal, the expenditure estimate with ±120 kcal.",
+    "body": "Whether these numbers give you limits for the balance depends on the meaning of the ± sign. We can work through the same example under two different assumptions.",
+    "steps": [
+      [
+        "Fixed limits",
+        "Suppose the errors are guaranteed to be no larger than the stated amounts. Intake lies between 2,050 and 2,350 kcal and expenditure between 1,980 and 2,220 kcal. The smallest possible difference combines low intake with high expenditure, giving 2,050 − 2,220 = −170 kcal. The opposite combination gives 2,350 − 1,980 = +370 kcal. Both signs are possible."
+      ],
+      [
+        "A measure of spread",
+        "This time suppose the figures are standard uncertainties. They express the spread of possible values as a standard deviation. Its square, the variance, is the average squared deviation from the mean. Individual deviations can exceed one standard deviation."
+      ],
+      [
+        "Why the variances add",
+        "Let a and b be the deviations of the two quantities from their respective means. The balance then deviates by a − b. Squaring gives (a − b)² = a² + b² − 2ab. If the deviations are independent, their product a × b has a mean of zero. The two variances therefore add. Taking the square root brings us back to kcal. The standard uncertainty of the balance is √(150² + 120²) ≈ 192 kcal. These figures alone cannot establish the sign with certainty. This calculation provides no fixed bounds."
+      ],
+      [
+        "When errors move together",
+        "If the two errors tend to vary together, the average product a × b may be positive or negative. This average is called the covariance. In the extreme case a = b, the common deviation cancels completely in the difference. A systematic error on just one side shifts the balance in the same direction each time."
+      ]
+    ],
+    "example": [
+      "An error in a consistent direction",
+      "If the daily record regularly omits 80 kcal and expenditure is accurate, the calculated balance is 80 kcal too low every day. After seven days the total is short by 560 kcal. The daily average still has an error of 560 ÷ 7 = 80 kcal."
+    ],
+    "check": [
+      "What condition on the fixed error limits guarantees that the +100 kcal balance is positive? Test ±40 kcal for intake and ±60 kcal for expenditure.",
+      "The two limits must add up to less than 100 kcal. Here the most unfavourable combination gives 100 − 40 − 60 = 0 kcal. An exactly balanced day is still possible."
+    ],
+    "related": [
+      [
+        "Statistics of the mean",
+        "For independent random errors with the same spread, divide the standard uncertainty of a single measurement by the square root of the number of measurements. Four such measurements halve this contribution to the uncertainty of the mean. A shared calibration error remains."
+      ]
+    ],
+    "sources": [
+      [
+        "NIST · Combined standard uncertainty and systematic effects",
+        "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-5-combined-standard-uncertainty"
+      ],
+      [
+        "NIST · Propagation of uncertainty and covariance",
+        "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty"
+      ],
+      [
+        "Hall et al. · Energy intake, expenditure and body stores",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3302369/"
+      ]
+    ]
+  },
+  {
+    "id": "reference",
+    "short": "Comparing methods",
+    "title": "How do 100 watts at the crank relate to a daily average of 100 watts?",
+    "lead": "A cycle ergometer reads 100 W for half an hour. Average metabolic power for the same day is reported as about 100 W. How can the body still give off heat during the ride if 100 W already goes to the crank?",
+    "body": "The crank registers mechanical power during the ride. The daily average spreads total energy expenditure over 24 hours. Before comparing the readings, we need to identify what was measured and for how long.",
+    "steps": [
+      [
+        "Half an hour on the bike",
+        "In 30 minutes the rider delivers 100 J/s × 1,800 s = 180,000 J = 180 kJ to the crank. Assuming a gross efficiency of 20%, the body expends 180 ÷ 0.20 = 900 kJ. That averages 500 W during the ride. Of the 900 kJ, 720 kJ remain to be accounted for as heat loss or thermal storage."
+      ],
+      [
+        "The whole day",
+        "Exactly 100 W over 86,400 seconds gives 8.64 MJ or about 2,065 kcal. This already includes the ride. That leaves 8.64 − 0.90 = 7.74 MJ for the other 23.5 hours. Divide 7,740,000 J by 84,600 s and you get roughly 91.5 W. This explains how 500 W during the ride fits a daily mean of 100 W."
+      ],
+      [
+        "Two estimates of everyday expenditure",
+        "In chapter 26, basal expenditure and physical activity level gave about 2,066.41 kcal or 100.07 W. That was a separate schedule without this bike ride. Suppose a study using doubly labelled water estimates mean CO₂ production of 360 L per day over 14 days for the same person. Assuming a respiratory quotient (RQ) of 0.80 gives about 2,171.61 kcal per day as in chapter 19. Does the difference of 105.20 kcal per day establish an error in the schedule?"
+      ]
+    ],
+    "example": [
+      "The effect of one assumption",
+      "At a quotient of 0.85 the same CO₂ production implies oxygen consumption of 360 ÷ 0.85 ≈ 423.53 L per day. The abbreviated Weir equation gives 3.941 × 423.53 + 1.106 × 360 ≈ 2,067.29 kcal per day. The near-perfect agreement proves little. The choice of quotient needs an independent justification. A single day may also differ from the 14-day average."
+    ],
+    "check": [
+      "How would you test whether daily schedules capture each person’s average expenditure accurately?",
+      "Record all 14 days for each person in parallel with the doubly labelled water measurements. Justify the quotient before comparing the results and test other plausible values. Compare each person’s two estimates for the same period. Examine the spread and direction of the differences. Large discrepancies of opposite signs can cancel out in the group mean."
+    ],
+    "related": [
+      [
+        "Bland–Altman plot",
+        "For each person, plot the difference between the two estimates against their mean. Look for discrepancies that grow as energy expenditure increases."
+      ],
+      [
+        "Agreement between methods",
+        "Sharifzadeh and colleagues reviewed 38 studies. At group level the results of three-day activity diaries were correlated with estimates from doubly labelled water. For individuals the agreement fell short of the review’s criteria."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO and UNU · Daily activities and activity ratios in Table 5.1",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "Westerterp · Measuring free-living energy expenditure with doubly labelled water",
+        "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/exercise-energy-expenditure-and-energy-balance-as-measured-with-doubly-labelled-water/A00FAD78FB18AC376B94DAE63B5024BB"
+      ],
+      [
+        "Sharifzadeh et al. · Comparing activity questionnaires with doubly labelled water",
+        "https://pubmed.ncbi.nlm.nih.gov/32718378/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "fuels",
+    "short": "Brennstoffe",
+    "title": "Wie gewinnt ein Muskel Energie aus Traubenzucker?",
+    "lead": "Wenn du die Kiste anhebst, können deine Muskelzellen dafür Traubenzucker nutzen. Dieser Zucker heißt Glukose. Beim vollständigen Abbau reagiert er mit Sauerstoff aus der Atemluft. Dabei entstehen Kohlendioxid und Wasser.",
+    "body": "Die gleichen Endprodukte entstehen, wenn du Glukose vollständig verbrennst. Im Muskel laufen viele einzelne Reaktionen ab. Wir können zunächst alle Zwischenschritte weglassen und zählen, welche Teilchen am Anfang und am Ende vorhanden sind.",
+    "steps": [
+      [
+        "Was die kleinen Zahlen bedeuten",
+        "Die Formel C₆H₁₂O₆ beschreibt ein Glukosemolekül. Das ist eine Gruppe miteinander verbundener Atome. Die tiefgestellten Zahlen geben an, wie viele Atome jeder Art dazugehören. Hier sind es sechs Kohlenstoffatome (C), zwölf Wasserstoffatome (H) und sechs Sauerstoffatome (O). Steht hinter einem Buchstaben keine Zahl, zählt das Atom einmal."
+      ],
+      [
+        "Woher der zusätzliche Sauerstoff kommt",
+        "Alle sechs C müssen am Ende in sechs Molekülen Kohlendioxid (6 CO₂) stecken. Die zwölf H ergeben sechs Moleküle Wasser (6 H₂O). Zähle nun die O auf dieser Seite. Du brauchst 6 × 2 + 6 × 1 = 18. Die Glukose bringt sechs mit. Die fehlenden zwölf kommen aus sechs Sauerstoffmolekülen (6 O₂)."
+      ],
+      [
+        "Warum dabei Energie frei wird",
+        "Eine chemische Bindung hält Atome zusammen. Um gebundene Atome zu trennen, musst du Energie aufwenden. Wenn sich Bindungen bilden, wird Energie frei. Bei der Verbrennung der Glukose mit Sauerstoff setzt die Bildung der neuen Bindungen insgesamt mehr Energie frei, als zum Trennen der alten nötig ist."
+      ],
+      [
+        "Was im Muskel anders abläuft",
+        "Elektronen sind negativ geladene Teilchen. Bei der Reaktion gehen Elektronen schrittweise von der Glukose über weitere Stoffe auf Sauerstoff über. Die Abgabe von Elektronen heißt Oxidation, die Aufnahme Reduktion. Spezialisierte Moleküle, die Enzyme, beschleunigen einzelne Schritte. So kann die Zelle einen Teil der frei werdenden Energie für Arbeit nutzen."
+      ]
+    ],
+    "example": [
+      "Die vollständige Bilanz",
+      "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. Die große 6 vor dem Wasser vervielfacht das ganze Molekül. Sie zählt also zwölf H und sechs O. Auf beiden Seiten stehen jeweils 6 C, 12 H und 18 O."
+    ],
+    "check": [
+      "Beweist die Gleichung, dass jedes O im ausgeatmeten CO₂ direkt aus einem eingeatmeten O₂ stammt?",
+      "Nein. Du weißt, wie viele Atome insgesamt beteiligt sind. Welchen Weg ein einzelnes O durch die Zwischenschritte nimmt, lässt die Bilanz offen."
+    ],
+    "related": [
+      [
+        "Isotopenchemie",
+        "Atome desselben Elements können unterschiedlich schwer sein. Mit schwerem Sauerstoff (¹⁸O) lässt sich verfolgen, in welchen Produkten die markierten Atome auftauchen."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · Wie Zellen Energie aus Nahrung gewinnen",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26882/"
+      ],
+      [
+        "OpenStax · Energie beim Trennen und Bilden von Bindungen",
+        "https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds"
+      ]
+    ]
+  },
+  {
+    "id": "atp",
+    "short": "ATP und freie Energie",
+    "title": "Wie treibt eine Reaktion eine andere an?",
+    "lead": "Eine Muskelzelle hängt beim ersten Schritt des Glukoseabbaus eine Phosphatgruppe an den Zucker. Diese Gruppe enthält ein Phosphoratom und Sauerstoffatome. Unter den Bedingungen in der Zelle wäre die Übertragung aus freiem Phosphat energetisch ungünstig.",
+    "body": "Die Zelle nutzt einen anderen Weg. Das Enzym Hexokinase bindet Glukose und ein zweites Molekül, das die Phosphatgruppe direkt an die Glukose abgibt. Dieser zweite Partner ist Adenosintriphosphat, kurz ATP.",
+    "steps": [
+      [
+        "Drei Phosphatgruppen am selben Molekül",
+        "Am Molekülteil Adenosin hängt eine Kette aus drei Phosphatgruppen. Spaltest du mit Wasser die letzte Gruppe ab, bleiben Adenosindiphosphat (ADP) mit zwei Gruppen und freies anorganisches Phosphat (Pᵢ). Eine Spaltung mithilfe von Wasser heißt Hydrolyse. Vereinfacht gilt ATP + H₂O → ADP + Pᵢ."
+      ],
+      [
+        "Wie du die Richtung erkennst",
+        "Wie viel Energie kann eine Reaktion höchstens für Arbeit wie das Anheben der Kiste liefern? Bei konstanter Temperatur und konstantem Druck ist dafür die Abnahme der freien Enthalpie maßgeblich. Wir nennen sie hier Gibbs-Energie oder freie Energie. Ihre Änderung heißt ΔG. Du ziehst den Anfangswert vom Endwert ab. Bei ΔG < 0 ist die Vorwärtsreaktion begünstigt, bei ΔG > 0 die Rückreaktion. Bei ΔG = 0 herrscht Gleichgewicht. Das Vorzeichen verrät weder die Geschwindigkeit noch die abgegebene Wärmemenge."
+      ],
+      [
+        "Zwei Rechnungen für einen Vorgang",
+        "Schreibe zur ATP-Hydrolyse die zweite Reaktion Glukose + Pᵢ → Glukosephosphat + H₂O. Beim Addieren kürzen sich Wasser und freies Phosphat heraus. Übrig bleibt ATP + Glukose → ADP + Glukosephosphat. Die Hexokinase verknüpft die beiden Vorgänge durch die direkte Übertragung. Zwei unabhängig voneinander ablaufende Reaktionen würden diese Kopplung nicht leisten."
+      ]
+    ],
+    "example": [
+      "Ein Rechenbeispiel für die Kopplung",
+      "Ein Mol (mol) steht für rund 6,022 × 10²³ Teilchen. Pro Mol Umsatz nehmen wir beispielhaft −50 kJ/mol für die ATP-Hydrolyse und +30 kJ/mol für die zweite Reaktion an. Bei einer Kopplung eins zu eins ist ΔG = −50 + 30 = −20 kJ/mol. Diese Modellwerte sind frei gewählt. In der Zelle hängen die Werte auch von den Konzentrationen der beteiligten Stoffe ab."
+    ],
+    "check": [
+      "Was ändert sich, wenn die ATP-Hydrolyse nur noch −25 kJ/mol beiträgt und der gekoppelte Schritt weiterhin +30 kJ/mol braucht?",
+      "Die Summe ist +5 kJ/mol. Unter diesen Bedingungen ist die Rückrichtung begünstigt. Mehr vom gleichen Enzym ändert das Vorzeichen nicht."
+    ],
+    "related": [
+      [
+        "Thermodynamik",
+        "Die Gibbs-Gleichung ΔG = ΔH − TΔS verbindet die Änderung der Enthalpie H mit der Änderung der Entropie S bei konstanter absoluter Temperatur T. Der Entropieterm erklärt, warum die Wärmebilanz allein die Richtung nicht festlegt."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Aufbau und Funktion von ATP",
+        "https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate"
+      ],
+      [
+        "Alberts et al. · Mitochondrien und freie Energie der ATP-Spaltung",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26894/"
+      ],
+      [
+        "OpenStax · Erste Schritte des Glukoseabbaus",
+        "https://openstax.org/books/microbiology/pages/c-metabolic-pathways"
+      ]
+    ]
+  },
+  {
+    "id": "coupling",
+    "short": "ATP erneuern",
+    "title": "Wie entsteht aus ADP wieder ATP?",
+    "lead": "Jede ATP-Spaltung hinterlässt ADP. Der umgekehrte Weg braucht einen Antrieb. In deinen Muskelzellen liefern ihn unter anderem die Mitochondrien, kleine Zellbestandteile mit zwei Hüllen, den Membranen.",
+    "body": "Ihre innere Membran trennt den Innenraum, die Matrix, vom Raum zwischen den Membranen. Die Zelle nutzt den Abbau der Glukose, um auf beiden Seiten dieser Grenze unterschiedliche Bedingungen zu schaffen.",
+    "steps": [
+      [
+        "Wohin die Elektronen gelangen",
+        "Beim schrittweisen Abbau der Glukose nimmt ein Trägermolekül namens NAD⁺ zwei Elektronen und einen positiv geladenen Wasserstoffkern auf. Diesen Kern nennt man Proton und schreibt H⁺. Die beladene Form NADH gibt die Elektronen an eine Reihe von Eiweißmolekülen in der inneren Membran ab. Solche Moleküle heißen Proteine. Diese Atmungskette reicht sie bis zum Sauerstoff weiter. Dort entsteht mit Protonen Wasser."
+      ],
+      [
+        "Wie die Atmungskette einen Unterschied aufbaut",
+        "Einige Proteine der Kette nutzen die frei werdende Energie, um Protonen aus der Matrix zu pumpen. Außen steigt die Zahl der Protonen pro Volumen. Innen wird es elektrisch negativer. Damit begünstigen sowohl der Konzentrationsunterschied als auch die elektrische Spannung den Rückweg der Protonen. Zusammen bilden sie das elektrochemische Gefälle."
+      ],
+      [
+        "Zwei Wege zurück",
+        "Protonen durchqueren die Membran kaum von selbst. Fließen sie durch die ATP-Synthase, dreht sich ein Teil dieses Proteins. Dadurch ändern andere Teile ihre Form, binden ADP und Phosphat, bilden ATP und geben es frei. Im braunen Fettgewebe kann das Protein UCP1 Protonen an der Synthase vorbeileiten. Dann wird Energie des Gefälles als Wärme frei. Diese Trennung von Oxidation und ATP-Bildung heißt Entkopplung."
+      ]
+    ],
+    "example": [
+      "Ein konstanter Vorrat bei hohem Umsatz",
+      "In einer Gewebeprobe sind anfangs 2 mmol ATP vorhanden. Ein Millimol ist ein Tausendstel Mol. Pro Minute werden im Beispiel 3 mmol gespalten und 3 mmol neu gebildet. Nach vier Minuten wurden 4 × 3 = 12 mmol umgesetzt. Der Vorrat beträgt noch immer 2 + 12 − 12 = 2 mmol."
+    ],
+    "check": [
+      "Zwei Proben verbrauchen gleich viel Sauerstoff und pumpen gleich viele Protonen. In einer fließt ein größerer Teil durch ein Leck zurück. Entsteht an der Synthase gleich viel ATP?",
+      "Bei gleichem Protonenbedarf pro ATP entsteht dort weniger ATP. Ein kleinerer Teil der zurückströmenden Protonen treibt die Synthase an. Der Sauerstoffverbrauch allein zeigt diese Aufteilung nicht."
+    ],
+    "related": [
+      [
+        "Elektrotechnik",
+        "Die Membran kann wie ein Kondensator getrennte Ladungen halten. Mit der Beziehung zwischen Ladung, Spannung und Arbeit lässt sich der elektrische Beitrag zum Protonentransport berechnen."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · Mitochondrien und freie Energie der ATP-Spaltung",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26894/"
+      ],
+      [
+        "Alberts et al. · Elektronentransport und Protonenpumpen",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26904/"
+      ],
+      [
+        "Azzu und Brand · Wie Entkopplungsproteine wirken",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3640847/"
+      ]
+    ]
+  },
+  {
+    "id": "calorimeter",
+    "short": "Kalorimetrie",
+    "title": "Wie lässt sich der Brennwert einer Probe messen?",
+    "lead": "In der Muskelzelle kann ein Teil der Energie aus Glukose zunächst zur Bildung von ATP dienen. Für eine Messung des gesamten Brennwerts verbrennt man die Probe vollständig in Sauerstoff. Die frei werdende Energie erwärmt das Messgerät.",
+    "body": "Ein Gerät zur Messung von Wärmemengen heißt Kalorimeter. In einem Bombenkalorimeter befindet sich die Probe in einem druckfesten, geschlossenen Gefäß mit festem Volumen, der sogenannten Bombe. Ein Wasserbad nimmt zusammen mit dem Gefäß die Wärme auf.",
+    "steps": [
+      [
+        "Zuerst das Gerät vermessen",
+        "Wie viel Energie braucht das ganze Gerät samt Wasser für eine Erwärmung um ein Kelvin (K)? Diese Größe heißt Wärmekapazität C. Ein Temperaturunterschied von 1 K entspricht einem Unterschied von 1 °C. Verbrenne zur Kalibrierung einen Stoff mit bekannter Energiefreisetzung. Nimmt das Gerät dabei 16 kJ auf und erwärmt sich um 2 K, gilt C = 16 kJ / 2 K = 8 kJ/K."
+      ],
+      [
+        "Vom Thermometer zur Energie",
+        "Die Temperaturänderung ΔT ist Endtemperatur minus Anfangstemperatur. Das Gerät nimmt die Wärme Q = C × ΔT auf. Bei einem Anstieg um 2,5 K sind das 8 kJ/K × 2,5 K = 20 kJ. Im ideal isolierten Aufbau gewinnt das Gerät 20 kJ. Das reagierende Gemisch aus Probe und Sauerstoff verliert 20 kJ an innerer Energie. Wegen des festen Volumens leistet es keine Ausdehnungsarbeit. Die Zündenergie vernachlässigen wir hier."
+      ],
+      [
+        "Was man an einem Menschen messen kann",
+        "Ein Raumkalorimeter erfasst, wie viel Wärme ein Mensch an die Umgebung abgibt, auch über verdunstetes Wasser. Das heißt direkte Kalorimetrie. Erwärmt sich der Körper, bleibt ein Teil der erzeugten Wärme zunächst in ihm. Um vom Messwert auf den gesamten Energieumsatz zu schließen, musst du auch diese Änderung und die nach außen abgegebene Arbeit berücksichtigen."
+      ]
+    ],
+    "example": [
+      "Brennwert pro Gramm",
+      "Stammen die gemessenen 20 kJ aus 1,25 g Probe, beträgt ihr Brennwert 20 kJ / 1,25 g = 16 kJ/g. Bei gleicher Zusammensetzung würden 2,5 g dem Gerät 40 kJ zuführen."
+    ],
+    "check": [
+      "Ein Körper gibt in einer Stunde 280 kJ Wärme ab und verrichtet 40 kJ äußere Arbeit. Seine thermische Energie nimmt um 15 kJ zu. Wie groß war der Umsatz, wenn sich Höhe und Geschwindigkeit nicht ändern?",
+      "Die umgesetzte Energie beträgt 280 + 40 + 15 = 335 kJ. Die 15 kJ kommen hinzu, weil sie in der gemessenen Wärmeabgabe noch fehlen."
+    ],
+    "related": [
+      [
+        "Messtechnik",
+        "Ein Leerversuch ohne Probe zeigt, welchen Beitrag die Zündung zur Erwärmung leistet. Diesen Anteil kannst du bei der Auswertung abziehen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Wärmekapazität und Kalorimetrie",
+        "https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry"
+      ],
+      [
+        "Physiological Reviews · Wärmebilanz des Menschen",
+        "https://journals.physiology.org/doi/10.1152/physrev.00047.2021"
+      ],
+      [
+        "Ganzkörperkalorimetrie · Messung der Wärmeabgabe bei körperlicher Arbeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5902215/"
+      ]
+    ]
+  },
+  {
+    "id": "usable",
+    "short": "Verwertbare Energie",
+    "title": "Warum steht auf der Packung ein anderer Brennwert?",
+    "lead": "Auch Stoffe, die den Körper wieder verlassen, können im Kalorimeter brennen. Für die Ernährung interessiert uns deshalb, wie viel von der gesamten Verbrennungsenergie der Nahrung nach diesen Verlusten übrig bleibt.",
+    "body": "Ziehe die Systemgrenze um den Körper. Die Nahrung bringt Bruttoenergie hinein. Mit Stuhl, Urin und brennbaren Gasen wie Methan gelangt ein Teil der chemischen Energie wieder hinaus.",
+    "steps": [
+      [
+        "Zwei Abzüge mit unterschiedlicher Bedeutung",
+        "Zuerst ziehst du vom Bruttowert die Energie im Stuhl ab. Das Ergebnis heißt verdauliche Energie. Dieser Messwert ist eine Näherung, weil der Stuhl auch Bakterien und körpereigenes Material enthält. Dann ziehst du die Energie im Urin und in brennbaren Gasen ab. Übrig bleibt die verwertbare oder metabolisierbare Energie."
+      ],
+      [
+        "Was der Urin damit zu tun hat",
+        "Eiweiße, auch Proteine genannt, bestehen aus stickstoffhaltigen Bausteinen. Beim Abbau dieser Bausteine verarbeitet die Leber einen Teil des Stickstoffs zu Harnstoff. Über die Nieren gelangt er in den Urin. Harnstoff lässt sich noch weiter oxidieren. Die dabei frei werdende Energie steht dem Körper nach der Ausscheidung nicht mehr zur Verfügung."
+      ],
+      [
+        "Wie aus Gramm ein Schätzwert wird",
+        "Die allgemeinen Atwater-Faktoren schätzen die verwertbare Energie je Gramm. Für Kohlenhydrate, Protein und Fett sind das der Reihe nach 4, 4 und 9 kcal/g. Die EU verwendet diese Zahlen für Kohlenhydrate außer mehrwertigen Alkoholen, für Protein und für Fett. In kJ/g schreibt sie 17, 17 und 37 vor. Für weitere Bestandteile gelten eigene Faktoren, etwa 8 kJ/g und 2 kcal/g für Ballaststoffe."
+      ]
+    ],
+    "example": [
+      "Eine Probe in zwei Einheiten",
+      "Eine Portion enthält 10 g Stärke, 5 g Protein und 20 g Fett als einzige Energieträger. Du erhältst (10 + 5) × 4 + 20 × 9 = 240 kcal und (10 + 5) × 17 + 20 × 37 = 995 kJ. Die direkte Umrechnung ergibt 240 × 4,184 = 1 004,16 kJ. Die Abweichung entsteht durch die gerundeten Faktoren. Schon für 1 g Fett ergeben 9 kcal umgerechnet 37,656 kJ."
+    ],
+    "check": [
+      "Von 700 kcal Bruttoenergie gehen 70 kcal über den Stuhl und 30 kcal über den Urin verloren. Brennbare Gase vernachlässigen wir. Eine zweite Rechnung mit Atwater-Faktoren ergibt für dieselbe Nahrung 600 kcal. Stimmen die Ergebnisse überein?",
+      "Ja. 700 − 70 = 630 kcal sind verdaulich, 630 − 30 = 600 kcal verwertbar. Die Atwater-Faktoren berücksichtigen solche Verluste bereits. Ziehst du die 100 kcal dort erneut ab, erfasst du dieselben Verluste zweimal. In der Praxis stimmen Schätzung und Messung selten genau überein."
+    ],
+    "related": [
+      [
+        "Analytische Chemie",
+        "Mit einer Stickstoffbilanz kannst du untersuchen, welcher Anteil des aufgenommenen Stickstoffs im Körper verblieben ist. Dazu müssen Zufuhr und Ausscheidung für denselben Zeitraum erfasst werden."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO · Vom Brennwert zu den Atwater-Faktoren",
+        "https://www.fao.org/4/y5022e/y5022e04.htm"
+      ],
+      [
+        "EU-Verordnung 1169/2011 · Umrechnungsfaktoren in Anhang XIV",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A02011R1169-20250401#page=59"
+      ]
+    ]
+  },
+  {
+    "id": "food",
+    "short": "Verdauung und Wärme",
+    "title": "Warum steigt der Energieumsatz nach dem Essen?",
+    "lead": "Die 600 kcal verwertbare Energie aus dem letzten Beispiel gelangen auf die Seite der Zufuhr. Zugleich muss der Körper Nahrung durch den Darm bewegen, Verdauungssäfte herstellen, Bausteine aufnehmen und Vorräte anlegen. Diese Vorgänge kosten Energie.",
+    "body": "Der zusätzliche Umsatz nach dem Essen heißt nahrungsinduzierte Thermogenese. In der Fachliteratur findest du auch die Abkürzung TEF für „thermic effect of food“. Wie kannst du diesen Anteil von der Energie trennen, die der Körper ohnehin umgesetzt hätte?",
+    "steps": [
+      [
+        "Den zeitlichen Verlauf messen",
+        "Miss zunächst die Leistung in Ruhe vor dem Essen. Verfolge sie danach unter vergleichbaren Bedingungen, bis sie wieder zum Ausgangswert zurückkehrt. In jedem Zeitabschnitt zählt die Differenz zur angenommenen Leistung ohne Mahlzeit. Die Fläche zwischen den beiden Kurven ergibt die zusätzliche Energie. Verkürzt du die Messzeit, fehlt ein Teil dieser Fläche."
+      ],
+      [
+        "Warum der Aufwand vom Nährstoff abhängt",
+        "Zellen können aufgenommene Fettbausteine mit vergleichsweise geringem Aufwand wieder zu Speicherfett verbinden. Der Aufbau von Proteinen aus ihren Bausteinen erfordert viele Reaktionsschritte, die ATP verbrauchen. Auch die Bildung von Harnstoff beim Abbau der Bausteine kostet Energie. Für dieselbe zugeführte Energie kann die Verarbeitung also unterschiedlich viel Arbeit erfordern."
+      ],
+      [
+        "Wie das Modell die Spanne berechnet",
+        "Multipliziere die Masse eines Nährstoffs in Gramm mit seinem Brennwert e je Gramm. So erhältst du dessen Energiebeitrag. Davon setzen wir für die Verarbeitung den Anteil f an. Für Kohlenhydrate rechnen wir mit 5 bis 10 %, für Protein mit 20 bis 30 % und für Fett mit 0 bis 3 %. Addiere getrennt alle unteren und alle oberen Werte. Die Spanne beschreibt Modellannahmen. Sie sagt nicht, wie wahrscheinlich ein bestimmter Messwert ist."
+      ],
+      [
+        "Wo dieser Umsatz in die Tagesbilanz eingeht",
+        "Der Aktivitätsgrad PAL gibt den gesamten Tagesumsatz als Vielfaches des Grundumsatzes an, also des Umsatzes unter festgelegten Ruhebedingungen. Im gesamten Tagesumsatz steckt die Verarbeitung der Nahrung bereits. Würdest du den TEF zusätzlich ansetzen, hättest du ihn zweimal gezählt."
+      ]
+    ],
+    "example": [
+      "Der Beitrag von 25 g Protein",
+      "25 g × 4 kcal/g ergeben 100 kcal Zufuhr. Die untere Schätzung für die Verarbeitung beträgt 100 kcal × 0,20 = 20 kcal, die obere 100 kcal × 0,30 = 30 kcal. Beide beziehen sich nur auf das Protein dieser Mahlzeit."
+    ],
+    "check": [
+      "Eine Messung ergibt zwei Stunden lang im Mittel 15 W über dem Ausgangswert. Wie viel zusätzliche Energie wurde erfasst? Was ändert sich an der Deutung, wenn die Person zwischendurch Treppen gestiegen ist?",
+      "15 J/s × 7 200 s = 108 000 J = 108 kJ. Das Treppensteigen erhöht den Umsatz ebenfalls. Ohne eine passende Vergleichsmessung lässt sich der Anteil der Mahlzeit dann nicht bestimmen."
+    ],
+    "related": [
+      [
+        "Versuchsplanung",
+        "In einer Überkreuzstudie erhält dieselbe Person an verschiedenen Tagen beide Mahlzeiten. Eine zufällige Reihenfolge hilft, den Einfluss der Reihenfolge von dem der Zusammensetzung zu trennen."
+      ]
+    ],
+    "sources": [
+      [
+        "Westerterp · Nahrungsinduzierte Thermogenese und ihre Messung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC524030/"
+      ],
+      [
+        "Bendtsen et al. · Energieaufwand der Proteinverarbeitung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3941822/"
+      ],
+      [
+        "FAO, WHO und UNU · Tagesumsatz und Aktivitätsgrad",
+        "https://www.fao.org/4/Y5686E/y5686e04.htm"
+      ]
+    ]
+  }
+]

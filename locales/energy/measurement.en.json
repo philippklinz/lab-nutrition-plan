@@ -1,0 +1,369 @@
+[
+  {
+    "id": "organs",
+    "short": "Organs and tissues",
+    "title": "How much of resting energy use goes to the brain?",
+    "lead": "You are lying still. Your heart is pumping blood, your liver is making proteins and your nerve cells are ready to send signals. All of this costs energy. The rate at which the body uses energy at rest is its resting metabolic rate.",
+    "body": "For a first estimate, divide a fictional 65 kg body into seven groups of tissues. We need two pieces of information for each group. How much tissue is there? How much energy does a kilogram of that tissue use in a day at rest?",
+    "steps": [
+      [
+        "Why nerve cells need ATP",
+        "Charged particles called ions occur at different concentrations inside and outside the cell membrane. There are more sodium ions outside than inside. When the cell sends a signal, sodium ions can flow in. Pumps use ATP to move them back out. Even between signals the pumps must continually compensate for small flows of ions."
+      ],
+      [
+        "From a kilogram to a whole organ",
+        "The rate per kilogram of tissue is called the specific metabolic rate k. For the brain we use k = 240 kcal/(kg·day). Multiplying k by the mass m in kg cancels the kilograms. With m = 1.4 kg, this gives 240 × 1.4 = 336 kcal per day."
+      ],
+      [
+        "Adding the contributions",
+        "Count each kilogram once. For example, we exclude heart muscle from the skeletal muscle group. The seven contributions add up to 1,570.3 kcal per day. Elia proposed the specific rates. Wang and colleagues evaluated estimates of this kind using measured organ masses and whole-body resting expenditure. The example masses here are independent of the model person introduced later."
+      ]
+    ],
+    "example": [
+      "Two shares with different denominators",
+      "The brain accounts for 1.4 ÷ 65 ≈ 2.2% of body mass. Its share of resting energy expenditure is 336 ÷ 1,570.3 ≈ 21.4%. Averaging across all tissues gives 1,570.3 ÷ 65 ≈ 24.2 kcal per kilogram per day. The brain uses almost ten times that much per kilogram at 240."
+    ],
+    "check": [
+      "Two model bodies have the same mass. One has 2 kg more skeletal muscle and 2 kg less adipose tissue. Which rates do you use and how does the total change?",
+      "The extra muscle contributes 2 × 13 = 26 kcal per day. The reduction in adipose tissue subtracts 2 × 4.5 = 9 kcal per day. With all other contributions unchanged, the total rises by 17 kcal per day."
+    ],
+    "related": [
+      [
+        "Weighted mean",
+        "To calculate the average rate per kilogram, weight each tissue by its share of total mass. A simple average of the seven rates would give the heart the same weight as all the skeletal muscle combined."
+      ]
+    ],
+    "sources": [
+      [
+        "Wang et al. · Tissue masses and specific resting metabolic rates",
+        "https://pubmed.ncbi.nlm.nih.gov/21484913/"
+      ],
+      [
+        "Wang et al. · Organ contributions to basal metabolic rate per kilogram",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4192648/"
+      ],
+      [
+        "Ion gradients and energy expenditure in vertebrates",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5585156/"
+      ]
+    ]
+  },
+  {
+    "id": "basal",
+    "short": "Basal and resting rates",
+    "title": "How do 45 minutes at rest become 1,440 kcal per day?",
+    "lead": "We can also measure energy expenditure for the body as a whole. First we need to decide what counts as rest. Someone lying still after lunch is still processing the meal.",
+    "body": "Basal metabolic rate (BMR) is the rate measured under particularly strict resting conditions. The aim is to minimise additional work due to movement, digestion and temperature regulation.",
+    "steps": [
+      [
+        "Awake and fasting",
+        "A basal measurement takes place in the morning after a quiet night in the laboratory. The person lies relaxed and awake and has taken in no energy from food or drinks for about ten to twelve hours. Metabolic rate can fall even lower during sleep. BMR is therefore no absolute minimum."
+      ],
+      [
+        "Avoiding extra work in heat or cold",
+        "In a thermoneutral environment the body can maintain its temperature without additional heating by shivering or intensive cooling by sweating. The right room temperature depends in part on clothing. Excitement and earlier exertion can also affect the measurement."
+      ],
+      [
+        "Which rate was measured?",
+        "Measurements made under less strict conditions, for instance after travelling to the laboratory and resting there, are called resting energy expenditure (REE) measurements. For both BMR and REE, select a period with stable readings. Dividing energy expenditure over that period by its duration gives the mean power."
+      ]
+    ],
+    "example": [
+      "One measurement, 32 equal intervals",
+      "In 45 minutes the body used 45 kcal. That gives 1 kcal/min or 4,184 J ÷ 60 s ≈ 69.7 W. There are 1,440 ÷ 45 = 32 such intervals in 24 hours. If the rate stayed the same, this would give 32 × 45 = 1,440 kcal. The other 31 intervals are an extrapolation. We still know nothing about the activities of the day."
+    ],
+    "check": [
+      "After travelling to the laboratory and resting, a person uses 30 kcal in 30 minutes. Which number can you compare? Does this confirm BMR?",
+      "The measured rate is again 1 kcal/min. Whether it qualifies as BMR depends on the measurement protocol. Travelling to the laboratory that morning falls outside our strict conditions. Matching numbers alone cannot settle this."
+    ],
+    "related": [
+      [
+        "Experimental design",
+        "Standard conditions make comparisons between people easier. Repeated measurements on different days also show how much the rate varies under the same conditions."
+      ]
+    ],
+    "sources": [
+      [
+        "RICORS 1.0 · Measuring basal, resting and sleeping metabolic rates",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7526647/"
+      ],
+      [
+        "From resting measurements to energy expenditure in daily life",
+        "https://onlinelibrary.wiley.com/doi/10.1002/oby.23469"
+      ],
+      [
+        "Endotext · Changes in energy expenditure throughout the day",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK278963/"
+      ]
+    ]
+  },
+  {
+    "id": "rest",
+    "short": "Prediction equations",
+    "title": "How do age, height and mass enter an equation?",
+    "lead": "Imagine a study in which you plot body mass along the horizontal axis and measured BMR along the vertical axis for each person. Even at the same mass the points lie at different heights.",
+    "body": "You want a straight line that describes the pattern in this scatter of points. In least-squares linear regression you choose the line that makes the sum of squared vertical distances as small as possible. Squaring gives larger deviations more weight. Errors in opposite directions cannot cancel one another out.",
+    "steps": [
+      [
+        "Reading the numbers",
+        "The line has the form a × m + b. Enter mass m in kg. The slope a tells you how many kcal per day the estimate changes by for each extra kilogram. The constant b shifts the whole line up or down. The calculated value at 0 kg has no biological meaning here."
+      ],
+      [
+        "Schofield estimates basal metabolic rate",
+        "We use the Schofield equations based on body mass. For adults there are three lines for each sex category. The model switches lines at ages 30 and 60. This explains a jump in the result. It gives no reason to infer a sudden change in metabolism on a birthday."
+      ],
+      [
+        "Mifflin and St Jeor estimate resting energy expenditure",
+        "Their team studied 498 adults. The simplified equation includes height in cm and age in years alongside mass and sex category. Each coefficient describes a difference with the other inputs held constant. Both historical models use two sex categories. Neither takes the masses of individual organs or tissues into account."
+      ]
+    ],
+    "example": [
+      "Two calculations with the same inputs",
+      "For the female category, age 35, mass 65 kg and height 170 cm, Schofield gives 8.126 × 65 + 845.6 = 1,373.79 kcal per day. Mifflin–St Jeor gives 10 × 65 + 6.25 × 170 − 5 × 35 − 161 = 1,376.5 kcal per day. The difference of 2.71 kcal per day tells us little about accuracy. To assess that, we would need measurements under the appropriate conditions for each equation."
+    ],
+    "check": [
+      "Two people have identical inputs but different amounts of muscle tissue. Can either equation detect that difference?",
+      "Both people get the same Schofield estimate and the same Mifflin–St Jeor estimate. Muscle mass is missing from the inputs. The organ model could account for the difference if you also knew the other tissue masses."
+    ],
+    "related": [
+      [
+        "Statistics of prediction",
+        "The difference between a measured value and its estimate is called a residual. Use an independent group to check whether the errors scatter around zero or whether the estimates are systematically high or low for certain groups."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO and UNU · Schofield equations in Table 5.2",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "Mifflin et al. · Study population and simplified equations",
+        "https://pubmed.ncbi.nlm.nih.gov/2305711/"
+      ],
+      [
+        "Review of prediction equations and their limitations",
+        "https://onlinelibrary.wiley.com/doi/10.1002/oby.23469"
+      ]
+    ]
+  },
+  {
+    "id": "breathing",
+    "short": "Measuring breath gases",
+    "title": "How much oxygen does the body take up from ten litres of air?",
+    "lead": "As cells break down nutrients they consume oxygen (O₂) and produce carbon dioxide (CO₂). The lungs exchange these gases between blood and air. We can therefore use the air we breathe to estimate energy expenditure.",
+    "body": "This method is called indirect calorimetry. First we need to know how much O₂ the body takes up and how much CO₂ it releases each minute. We compare the air flowing in and out.",
+    "steps": [
+      [
+        "Making litres comparable",
+        "If you warm a gas at constant pressure, the same number of particles takes up more space. Exhaled air is also moist. We convert all volumes to dry gas at 0 °C and a pressure of about 101.3 kilopascals. These reference conditions are abbreviated STPD, for standard temperature and pressure, dry. Equal gas volumes now correspond to approximately equal numbers of molecules."
+      ],
+      [
+        "From a fraction to a flow rate",
+        "A volume flow rate tells you how many litres pass in a given time. For an inhaled airflow of 10 L/min containing 20.9% O₂, the incoming oxygen flow is 10 × 0.209 = 2.09 L/min. The exhaled airflow is 9.95 L/min with 17.5% O₂. This gives 9.95 × 0.175 = 1.74125 L/min."
+      ],
+      [
+        "Which way to subtract",
+        "For O₂ uptake subtract the outgoing flow from the incoming flow. That leaves 2.09 − 1.74125 = 0.34875 L/min. Reverse the calculation for CO₂ release, subtracting inhaled CO₂ from exhaled CO₂. In each case a positive value gives the flow in the direction of interest."
+      ],
+      [
+        "Why the two airflows can differ",
+        "The body can take up more O₂ than it releases as CO₂. If the net exchange of all other dry gases is zero, the exhaled volume is then smaller. Many instruments assume that as much nitrogen enters with the air as leaves. Its fractions in both airflows and the size of one flow allow you to calculate the other."
+      ]
+    ],
+    "example": [
+      "A small error in the difference",
+      "Using 10 L/min for exhalation too gives 10 × 0.175 = 1.75 L/min of exhaled O₂. The estimated uptake becomes 2.09 − 1.75 = 0.34 L/min. The airflow error is about 0.5%. In the much smaller oxygen uptake, the shortfall is 0.00875 ÷ 0.34875 ≈ 2.5%."
+    ],
+    "check": [
+      "Dry airflows differ by 0.05 L/min. Oxygen uptake is 0.34875 L/min. How much CO₂ is released if the other gases are in balance?",
+      "The shortfall in outgoing airflow equals O₂ uptake minus CO₂ release. CO₂ release is therefore 0.34875 − 0.05 = 0.29875 L/min."
+    ],
+    "related": [
+      [
+        "Ideal gas law",
+        "For a fixed number of particles, pressure times volume is proportional to absolute temperature in kelvin. This explains why a gas volume measurement needs both pressure and temperature."
+      ],
+      [
+        "Haldane transformation",
+        "If nitrogen is in balance, the nitrogen flow is the same in both directions. Write each flow as airflow times nitrogen fraction to obtain an equation for the unknown airflow."
+      ]
+    ],
+    "sources": [
+      [
+        "University of New Mexico · Gas volumes and conversion to STPD",
+        "https://www.unm.edu/~rrobergs/426L11IndCalorim.pdf"
+      ],
+      [
+        "Rising et al. · Deriving the Haldane transformation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5704087/"
+      ],
+      [
+        "Indirect calorimetry · Measurement principles and instruments",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10144739/"
+      ]
+    ]
+  },
+  {
+    "id": "ratio",
+    "short": "Gas ratios",
+    "title": "Why does palmitic acid need more oxygen per CO₂ molecule than glucose does?",
+    "lead": "Complete oxidation of glucose produces water as well as carbon dioxide. Yet the number of CO₂ molecules produced equals the number of O₂ molecules consumed. The explanation lies in the oxygen atoms already present in glucose.",
+    "body": "Divide the number of CO₂ molecules produced by metabolism by the number of O₂ molecules consumed. This gives the respiratory quotient, or RQ, a number without units. You can calculate it for a particular fuel from the equation for its oxidation.",
+    "steps": [
+      [
+        "Glucose supplies six oxygen atoms",
+        "One molecule of C₆H₁₂O₆ yields six CO₂ and six H₂O molecules. These require 6 × 2 + 6 = 18 oxygen atoms. Six are already present in glucose. The other twelve come from six O₂ molecules. The RQ for complete oxidation of glucose is therefore 6 ÷ 6 = 1."
+      ],
+      [
+        "Palmitic acid supplies only two",
+        "The fatty acid palmitic acid has the formula C₁₆H₃₂O₂. Its 16 carbon atoms give 16 CO₂ molecules and its 32 hydrogen atoms give 16 H₂O molecules. The fatty acid supplies two of the 48 oxygen atoms required. The other 46 come from 23 O₂ molecules. Complete oxidation gives an RQ of 16 ÷ 23 ≈ 0.70."
+      ],
+      [
+        "What you measure at the lungs",
+        "The ratio of CO₂ release to O₂ uptake at the lungs is the respiratory exchange ratio (RER). Divide the two volume flow rates under the same reference conditions. When the body’s gas stores remain stable, RER approximates the RQ of the whole body."
+      ],
+      [
+        "Releasing CO₂ already in the body",
+        "The blood carries some CO₂ in a converted form called bicarbonate. A sudden increase in breathing can release extra CO₂ from this store. RER can then rise above one for a short time. A breath reading under these conditions tells you little about the mix of fuels currently being oxidised."
+      ]
+    ],
+    "example": [
+      "Equal oxygen use for two fuels",
+      "Glucose and palmitic acid oxidation each consume 1 L of O₂. Together they produce about 1 + 0.70 = 1.70 L of CO₂. Dividing by 2 L of O₂ gives an RQ of about 0.85. Here the two fuels account for equal shares of oxygen consumption. The masses of fuel consumed can still differ."
+    ],
+    "check": [
+      "Glucose oxidation uses 4 L of O₂ and palmitic acid oxidation uses 1 L. What overall RQ do you expect?",
+      "Total CO₂ production is about 4 × 1 + 1 × 0.70 = 4.70 L. The overall quotient is 4.70 ÷ 5 ≈ 0.94. Glucose accounts for four fifths of the oxygen consumed."
+    ],
+    "related": [
+      [
+        "Stoichiometry",
+        "Balancing atoms fixes the proportions. The overall equation alone cannot tell you whether a particular oxygen atom ends up in water or CO₂."
+      ],
+      [
+        "Acid–base chemistry",
+        "Dissolved CO₂ and bicarbonate can be converted into each other. This reaction connects breathing with the regulation of blood acidity."
+      ]
+    ],
+    "sources": [
+      [
+        "CO₂ in metabolism · Glucose and palmitate oxidation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9264524/"
+      ],
+      [
+        "Gas exchange during exercise · RER and CO₂ from bicarbonate",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7522507/"
+      ],
+      [
+        "RICORS 1.0 · Respiratory gases and interpretation of measurements",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7526647/"
+      ]
+    ]
+  },
+  {
+    "id": "weir",
+    "short": "Weir equation",
+    "title": "How do litres of gas become watts?",
+    "lead": "A litre of oxygen consumed represents a slightly different amount of energy depending on the fuel. The ratio of the two gases tells us something about the fuel mix. This helps us estimate energy per litre of O₂ more accurately.",
+    "body": "We write V̇O₂ for oxygen uptake and V̇CO₂ for carbon dioxide release. The dot above V means volume per unit time. We use litres per minute under the same reference conditions as before.",
+    "steps": [
+      [
+        "Energy per litre of oxygen",
+        "Knowing the energy released by oxidising different fuels and the quantities of gas involved lets us relate the two. In the abbreviated Weir equation, energy per litre of O₂ is 3.941 + 1.106 × RER in kcal/L. At an RER of 1 this gives 5.047 kcal/L, and at 0.70 about 4.72 kcal/L. The coefficients come from the energy and gas balances for the fuels."
+      ],
+      [
+        "From a ratio to two terms",
+        "Multiply energy per litre of O₂ by V̇O₂. The second term now contains RER × V̇O₂. Replace RER with the ratio V̇CO₂ ÷ V̇O₂ and the oxygen uptake cancels out in that term. This gives energy expenditure per minute as 3.941 × V̇O₂ + 1.106 × V̇CO₂. The unit is kcal/min."
+      ],
+      [
+        "Assumptions of the abbreviated equation",
+        "When the body breaks down protein, it excretes nitrogen mainly in the form of urea. The full equation subtracts about 2.17 kcal per gram of nitrogen in urine. We omit this correction here. Respiratory gases must also reflect oxidative metabolism closely. If the CO₂ store changes rapidly, even the link between the gases and metabolism becomes uncertain."
+      ]
+    ],
+    "example": [
+      "A quiet measurement period",
+      "At 0.25 L/min of O₂ and 0.20 L/min of CO₂ the RER is 0.80. We obtain 3.941 × 0.25 + 1.106 × 0.20 = 0.98525 + 0.2212 = 1.20645 kcal/min. Converting units gives 1.20645 × 4,184 ÷ 60 ≈ 84.1 W. If this rate held for a full day, expenditure would be 1.20645 × 1,440 ≈ 1,737 kcal."
+    ],
+    "check": [
+      "At the same O₂ uptake, CO₂ release rises from 0.20 to 0.25 L/min. How does the calculated power change?",
+      "Only the second term changes. The difference is 1.106 × 0.05 = 0.0553 kcal/min. Power rises by 0.0553 × 4,184 ÷ 60 ≈ 3.9 W. Whether metabolism has actually increased by this much depends on the measurement conditions."
+    ],
+    "related": [
+      [
+        "Linear functions",
+        "Plot energy per litre of O₂ against RER. The slope of 1.106 tells you how sensitive the result is to a change in the ratio. The intercept at zero lies outside the range of fuel mixtures considered."
+      ]
+    ],
+    "sources": [
+      [
+        "Weir · Original paper on calculating metabolic rate",
+        "https://physoc.onlinelibrary.wiley.com/doi/10.1113/jphysiol.1949.sp004363"
+      ],
+      [
+        "Full Weir equation with nitrogen correction",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10144739/"
+      ],
+      [
+        "Abbreviated Weir equation and calculation using an estimated RQ",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4670754/"
+      ]
+    ]
+  },
+  {
+    "id": "field",
+    "short": "Doubly labelled water",
+    "title": "How can we measure daily expenditure without a breathing mask?",
+    "lead": "Measuring gas exchange in everyday life would mean tracking it while people sleep, walk and climb stairs. Instead, a study can determine how much CO₂ the participants produce per day on average over one to three weeks.",
+    "body": "Participants drink a portion of water enriched in two rare forms of atoms. This is called doubly labelled water (DLW). The key is the difference in how quickly the two labels disappear from the body.",
+    "steps": [
+      [
+        "Two traces in body water",
+        "Atoms of the same element with different numbers of neutrons in their nuclei are called isotopes. We use two stable isotopes, meaning they are not radioactive. Deuterium (²H) is a heavy form of hydrogen, and ¹⁸O is a heavy form of oxygen. The laboratory measures their natural abundance before the drink and tracks the additional enrichment, for instance in urine samples."
+      ],
+      [
+        "An extra route for oxygen",
+        "Most ²H leaves the body in water. The ¹⁸O label can leave by the same route. But reactions involving water, CO₂ and bicarbonate also allow these molecules to exchange oxygen atoms. Some ¹⁸O therefore leaves in exhaled CO₂ as well."
+      ],
+      [
+        "From loss of label to CO₂ production",
+        "The faster the excess ¹⁸O declines compared with ²H, the greater the CO₂ production, all else being equal. The calculation also needs the amount of water in which each label is distributed. Among other corrections, it accounts for the slightly lower tendency of heavier water molecules to evaporate."
+      ],
+      [
+        "One more assumption",
+        "CO₂ alone cannot give a unique value for energy expenditure. We need an average RQ for the entire period. If the size and composition of the body’s energy stores change little, the composition of the diet can give us a clue to the fuels being oxidised. We can then estimate O₂ uptake as CO₂ production divided by RQ."
+      ]
+    ],
+    "example": [
+      "360 litres of CO₂ a day",
+      "Assuming RQ = 0.80 gives 360 ÷ 0.80 = 450 L of O₂ per day. Put both daily volumes directly into the abbreviated Weir equation. This gives 3.941 × 450 + 1.106 × 360 = 2,171.61 kcal per day. We omit the factor of 1,440 because the gas volumes already cover a full day."
+    ],
+    "check": [
+      "A watch records more movement on Tuesday than on Wednesday. Can a two-week DLW average tell you whether expenditure was also higher on Tuesday?",
+      "The average reveals nothing about the distribution across days. A movement sensor tracks changes over time but has to estimate energy expenditure from motion. To compare the methods you need at least the same time period and the same outcome."
+    ],
+    "related": [
+      [
+        "Isotope physics",
+        "The superscript counts the particles in the nucleus of an atom. An instrument can distinguish heavier and lighter forms of the same element by their mass."
+      ],
+      [
+        "Time series",
+        "Many different daily patterns share the same mean. A single average cannot tell us how much each activity contributed."
+      ]
+    ],
+    "sources": [
+      [
+        "Westerterp · Principle and application of doubly labelled water",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486561/"
+      ],
+      [
+        "Natural isotope abundance and conversion of CO₂ production to energy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6283043/"
+      ],
+      [
+        "Comparing motion sensors and doubly labelled water",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428382/"
+      ]
+    ]
+  }
+]

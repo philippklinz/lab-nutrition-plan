@@ -1,9 +1,9 @@
-import { chapterMenu, chapterOpening } from './chapters.mjs';
+import { courseFields } from './course.mjs';
+import { energyPlate } from './energy-figures.mjs';
 import { readFileSync } from 'node:fs';
 import model from '../energy-model.js';
 
 const asset = name => readFileSync(new URL('../assets/energy/' + name + '.svg', import.meta.url), 'utf8');
-const ids = ['power', 'boundary', 'organs', 'rest', 'cycling', 'food', 'schedule', 'balance', 'reference'];
 const pad = n => String(n).padStart(2, '0');
 const sources = [
   ['NIST · Guide for the Use of the International System of Units, Appendix B', 'https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf'],
@@ -22,7 +22,6 @@ const sources = [
   ['Analysis of energy metabolism in humans · Methods', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5081410/'],
   ['Diet-induced thermogenesis · Nutrient ranges, section 4.1', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9408971/']
 ];
-const citations = [[1, 2], [3, 14], [4, 12], [5, 6, 7, 14], [8], [9, 10, 15], [6], [3, 11, 13]];
 const person = { age: 35, mass: 65, height: 170, sex: 'f' };
 const example = model.day(model.resting(person).basal, model.schedule());
 
@@ -192,60 +191,85 @@ function equations(c) {
   const total = sub('E', de ? 'Tag' : 'day');
   const input = sub('E', de ? 'zu' : 'in');
   const base = de ? 'GU' : 'BMR';
-  return [
-    ['1 W = 1 J/s', '<i>P</i> = <i>dE</i>/<i>dt</i>', '<i>E</i> = <i>P</i> · <i>t</i> &nbsp; (<i>P</i> = const.)'],
-    [`${delta} = ${input} − ${sub('W', de ? 'außen' : 'out')} − ${sub('Q', de ? 'ab' : 'out')}`],
-    [`${sub('E', 'i')} = ${sub('k', 'i')} · ${sub('m', 'i')} · 1 d`, `<i>E</i> = ∑ ${sub('E', 'i')}`],
-    [`${base} = <i>a</i> · <i>m</i> + <i>b</i>`, `${sub('P', base)} = ${base} · 4 184 J/kcal` + ' / (86 400 s/d)'],
-    [`<i>η</i> = ${sub('P', de ? 'Kurbel' : 'crank')} / ${sub('P', 'met')}`, `${sub('P', de ? 'Wärme' : 'heat')} = (1 − <i>η</i>) · ${sub('P', 'met')}`],
-    [`<i>E</i> = ∑ ${sub('m', 'i')} · ${sub('e', 'i')}`, `${sub('E', 'TEF')} ≈ ∑ ${sub('E', 'i')} · ${sub('f', 'i')}`],
-    [`${total} = <span class="integral"><span>∫</span><sup>24 h</sup><sub>0</sub></span> ${power}(<i>t</i>) <i>dt</i> ≈ ∑ ${sub('P', 'i')} · <i>Δt</i><sub>i</sub>`,
+  return {
+    lift: ['<i>W</i> = <i>m</i> · <i>g</i> · <i>h</i>'],
+    units: ['1 kcal = 4 184 J', '1 Wh = 3 600 J'],
+    power: ['1 W = 1 J/s', `${sub('P', de ? 'mittel' : 'mean')} = <i>ΔE</i>/<i>Δt</i>`, '<i>E</i> = <i>P</i> · <i>t</i> &nbsp; (<i>P</i> = const.)'],
+    integral: ['<i>P</i>(<i>t</i>) = <i>dE</i>/<i>dt</i>', '<i>ΔE</i> = ∫ₐᵇ <i>P</i>(<i>t</i>) <i>dt</i>'],
+    boundary: [`${delta} = ${input} − ${sub('W', de ? 'außen' : 'out')} − ${sub('Q', de ? 'ab' : 'out')}`],
+    atp: ['<i>ΔG</i> = <i>ΔG</i>₁ + <i>ΔG</i>₂'],
+    calorimeter: ['<i>Q</i> = <i>C</i> · <i>ΔT</i>'],
+    organs: [`${sub('E', 'i')} = ${sub('k', 'i')} · ${sub('m', 'i')} · 1 d`, `<i>E</i> = ∑ ${sub('E', 'i')}`],
+    rest: [`${base} = <i>a</i> · <i>m</i> + <i>b</i>`, `${sub('P', base)} = ${base} · 4 184 J/kcal` + ' / (86 400 s/d)'],
+    ratio: ['RER = V̇CO₂ / V̇O₂'],
+    weir: [de ? 'kcal/min ≈ 3,941 · V̇O₂ + 1,106 · V̇CO₂' : 'kcal/min ≈ 3.941 · V̇O₂ + 1.106 · V̇CO₂',
+      de ? 'Gasströme in L/min' : 'Gas flows in L/min'],
+    cycling: [`<i>η</i> = ${sub('P', de ? 'Kurbel' : 'crank')} / ${sub('P', 'met')}`, `${sub('P', de ? 'Wärme' : 'heat')} = (1 − <i>η</i>) · ${sub('P', 'met')}`],
+    heat: [de ? 'ΔE<sub>therm</sub> = (P<sub>met</sub> − P<sub>außen</sub> − P<sub>ab</sub>) · Δt' :
+      'ΔE<sub>thermal</sub> = (P<sub>met</sub> − P<sub>out</sub> − P<sub>loss</sub>) · Δt'],
+    evaporation: [de ? 'Q ≈ m<sub>verdunstet</sub> · 2,4 kJ/g' : 'Q ≈ m<sub>evaporated</sub> · 2.4 kJ/g'],
+    food: [`<i>E</i> = ∑ ${sub('m', 'i')} · ${sub('e', 'i')}`, `${sub('E', 'TEF')} ≈ ∑ ${sub('E', 'i')} · ${sub('f', 'i')}`],
+    schedule: [`${total} = <span class="integral"><span>∫</span><sup>24 h</sup><sub>0</sub></span> ${power}(<i>t</i>) <i>dt</i> ≈ ∑ ${sub('P', 'i')} · <i>Δt</i><sub>i</sub>`,
       `PAL = ∑ (PAR<sub>i</sub> · <i>Δt</i><sub>i</sub>) / 24 h`, `${total} ≈ ${base} · PAL · 1 d`],
-    [`${delta} = ∑ (${sub('E', de ? 'zu,i' : 'in,i')} − ${sub('E', de ? 'Tag,i' : 'day,i')})`]
-  ].map(row => row.map(item => `<span>${item}</span>`).join(''));
+    balance: [`${delta} = ∑ (${sub('E', de ? 'zu,i' : 'in,i')} − ${sub('E', de ? 'Tag,i' : 'day,i')})`]
+  };
 }
 
-function reference(c, formulas) {
-  return `<h3>${c.formulas}</h3>
-    <dl class="formula-list">${formulas.map((formula, i) =>
-      `<div><dt><a href="#${ids[i]}">${pad(i + 1)} · ${c.chapters[i].short}</a></dt>
-       <dd class="equation">${formula}</dd></div>`).join('')}</dl>
-    <h3>${c.terms}</h3>
-    <dl class="terms">${c.glossary.map(([name, text]) => `<div><dt>${name}</dt><dd>${text}</dd></div>`).join('')}</dl>
-    <h3>${c.limits}</h3><p>${c.limitText}</p>
-    <h3>${c.reading}</h3>
-    <ol class="reading">${sources.map(([name, url], i) =>
-      `<li id="ref-${i + 1}"><a href="${url}">${name}</a></li>`).join('')}</ol>`;
+const equation = items => items.map(item=>`<span>${item}</span>`).join('');
+
+function reference(c, formulas, chapters) {
+  const block = (name, body) => `<details><summary>${name}</summary>${body}</details>`;
+  const list = chapters.map(({id,short},index)=>{
+    if (!formulas[id]) return '';
+    const formula = equation(formulas[id]);
+    return `<div><dt><a href="#${id}">${pad(index+1)} · ${short}</a></dt>
+        <dd class="equation">${formula}</dd></div>`;
+  });
+  const terms = c.glossary.map(([name,text])=>`<div><dt>${name}</dt><dd>${text}</dd></div>`);
+  const links = sources.map(([name,url],i)=>`<li id="ref-${i+1}"><a href="${url}">${name}</a></li>`);
+  return `
+    <div class="reference-index">
+      ${block(c.formulas,`<dl class="formula-list">${list.join('')}</dl>`)}
+      ${block(c.terms,`<dl class="terms">${terms.join('')}</dl>`)}
+      ${block(c.limits,`<p>${c.limitText}</p>`)}
+      ${block(c.reading,`<ol class="reading">${links.join('')}</ol>`)}
+    </div>`;
+}
+
+const stages = {power, boundary, organs, rest, cycling, food, schedule, balance};
+function instrument(c,id,formula) {
+  const row = c.instruments[id];
+  const explore = id !== 'organs';
+  return `
+    <div class="equation rule">${formula}</div>
+    <form class="experiment" data-lab="${id}"${explore?' data-experiment':''} autocomplete="off" hidden>
+      <div class="stage-head"><h3>${row.lab}</h3>${button('reset', c.reset)}</div>
+      <p class="task"><strong>${explore ? c.tryIt : c.observe}</strong> ${row.task}</p>
+      ${stages[id](c)}
+      <details class="derivation">
+        <summary>${c.showMath}</summary>
+        <div class="trace" data-trace="${id}"></div>
+      </details>
+      <details class="derivation">
+        <summary>${c.solution}</summary>
+        <p>${row.example}</p>
+      </details>
+    </form>
+    <noscript><p>${row.task}</p><p>${row.example}</p></noscript>`;
 }
 
 export function energyFields(c) {
-  const stages = [power, boundary, organs, rest, cycling, food, schedule, balance];
   const formulas = equations(c);
-  const articles = c.chapters.map((row, i) => {
-    const id = ids[i];
-    const prompt = id === 'organs' ? c.observe : c.tryIt;
-    const experiment = stages[i] && `<div class="equation rule">${formulas[i]}</div>
-      <form class="experiment" data-lab="${id}" autocomplete="off" hidden>
-        <div class="stage-head"><h3>${row.lab}</h3>${button('reset', c.reset)}</div>
-        <p class="task"><strong>${prompt}</strong> ${row.task}</p>
-        ${stages[i](c)}
-        <details class="derivation">
-          <summary>${c.showMath}</summary>
-          <div class="trace" data-trace="${id}"></div>
-        </details>
-        <details class="derivation">
-          <summary>${c.solution}</summary>
-          <p>${row.example}</p>
-        </details>
-      </form>
-      <p>${row.after}</p>
-      <div class="citations">${c.sources} ${citations[i].map(n => `<a href="#ref-${n}">[${n}]</a>`).join(' ')}</div>`;
-    const opening = chapterOpening(id, 'heading-' + id, i, {
-      ...row, lead: row.lead.replaceAll('η', '<i class="greek">η</i>')
-    });
-    return `${opening}
-      ${experiment || reference(c, formulas)}
-    </section>`;
-  }).join('\n');
-  return { examplePower: String(Math.round(example.average)), skyline: skyline(c), chapterMenu: chapterMenu(c, ids, c.chapters), articles };
+  const modules = c.modules.map(rows=>rows.map(row=>{
+    const link = c.connections[row.id];
+    return link ? {...row,sources:[...row.sources,link]} : row;
+  }));
+  const chapters = modules.flat();
+  function display(copy,{id}) {
+    if (stages[id]) return { instrument:instrument(copy,id,equation(formulas[id])) };
+    const result = energyPlate(copy,id);
+    if (id==='reference') result.appendix = reference(copy,formulas,chapters);
+    return result;
+  }
+  return { ...courseFields({...c,modules},'','energy',display), examplePower:String(Math.round(example.average)), skyline:skyline(c) };
 }

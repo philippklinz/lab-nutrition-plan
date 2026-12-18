@@ -1,0 +1,512 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "Explain the observations in your own words. All calculations use basic arithmetic. All measurements and observations were invented for this test.",
+    "tasks": [
+      {
+        "chapter": "energy",
+        "prompt": "Nika sleeps for eight hours between dinner and breakfast. Her body gives off heat to the cool air throughout the night. Where does the energy come from? Name one activity that continues inside her body while she sleeps.",
+        "solution": "The body can draw on chemical energy from the last meal and its own stores. For instance, the heart muscle keeps contracting to pump blood. This releases some of the energy as heat.",
+        "rubric": [
+          "I identify an energy source inside the body.",
+          "I give an example of a process that uses energy during sleep."
+        ]
+      },
+      {
+        "chapter": "lift",
+        "prompt": "A rope pulls a basket vertically upwards through three metres with a force of 60 newtons. How much work does the pulling force do on the basket?",
+        "answer": 180,
+        "tolerance": 0,
+        "unit": "J",
+        "solution": "The basket moves in the direction of the force. The rope does 60 joules of work per metre, giving 60 N × 3 m = 180 J."
+      },
+      {
+        "chapter": "units",
+        "prompt": "You heat water from 15 to 25 °C in two pans. Pan A holds one litre and pan B holds two litres. Consider only the water. How much energy does the water in B gain compared with A?",
+        "options": [
+          "The same amount",
+          "Twice as much",
+          "Half as much"
+        ],
+        "correct": 1,
+        "solution": "Each litre warms by ten degrees. In B you have two litres to warm by ten degrees each. Twice the amount of water takes twice the energy for the same temperature rise."
+      },
+      {
+        "chapter": "power",
+        "prompt": "Two rides on an exercise bike end with a reading in watts. Compare the work delivered to the pedals. Power stayed constant throughout each ride.",
+        "table": [
+          [
+            "Ride",
+            "Power",
+            "Time"
+          ],
+          [
+            "A",
+            "100 W",
+            "60 s"
+          ],
+          [
+            "B",
+            "50 W",
+            "120 s"
+          ]
+        ],
+        "options": [
+          "Both rides deliver the same amount of work.",
+          "Ride A delivers twice as much work.",
+          "Ride B delivers twice as much work."
+        ],
+        "correct": 0,
+        "solution": "Ride A delivers twice as many joules per second as B. Ride B lasts twice as long. A gives 100 W × 60 s = 6,000 J and B gives 50 W × 120 s = 6,000 J."
+      },
+      {
+        "chapter": "fuels",
+        "prompt": "You mark the six carbon atoms in one glucose molecule with six red beads. A cell uses oxygen to break the glucose down completely into carbon dioxide and water. Where do the beads end up?",
+        "options": [
+          "All six in a single CO₂ molecule",
+          "One in each of six water molecules",
+          "One in each of six CO₂ molecules"
+        ],
+        "correct": 2,
+        "solution": "The six carbon atoms are conserved. The C in CO₂ stands for one carbon atom. Water, H₂O, contains no carbon. So it takes six CO₂ molecules to account for the six beads."
+      },
+      {
+        "chapter": "muscle",
+        "prompt": "You hold a book still at arm’s length. Your arm gets tired. How much mechanical work do you do on the book during this time? Why does your muscle still need energy?",
+        "solution": "The book travels no distance. Force times zero metres gives zero joules. The muscles must keep producing tension to hold the arm up. Their cells use ATP to do this.",
+        "rubric": [
+          "I explain why zero movement means zero work on the book.",
+          "I explain what the muscles do while holding the book."
+        ]
+      },
+      {
+        "chapter": "organs",
+        "prompt": "The liver in a model has a mass of 2 kg. How much energy does it use in one day at rest? Use the table.",
+        "table": [
+          [
+            "Organ",
+            "kcal per kg per day"
+          ],
+          [
+            "Heart",
+            "440"
+          ],
+          [
+            "Liver",
+            "200"
+          ]
+        ],
+        "answer": 400,
+        "tolerance": 0,
+        "unit": "kcal/d",
+        "solution": "The model assigns 200 kcal per day to each kilogram of liver. Two kilograms contribute 2 × 200 = 400 kcal to the daily total. The higher figure for the heart is also per full kilogram."
+      },
+      {
+        "chapter": "evaporation",
+        "prompt": "Two people produce the same amount of sweat. Most of it drips off Lea, while most of Sam’s sweat evaporates directly from the skin. Who loses more heat through evaporation?",
+        "options": [
+          "Lea",
+          "Sam",
+          "Both lose the same amount"
+        ],
+        "correct": 1,
+        "solution": "Turning liquid water into vapour takes energy. Sweat that evaporates on the skin draws heat from it. A drop that evaporates on the floor cools the floor instead."
+      },
+      {
+        "chapter": "balance",
+        "prompt": "The energy stored in a model changes over two days as shown. Is there more or less stored energy at the end than at the start? Show your working and explain why day two alone cannot answer the question.",
+        "table": [
+          [
+            "Day",
+            "Change"
+          ],
+          [
+            "1",
+            "+90 kcal"
+          ],
+          [
+            "2",
+            "−60 kcal"
+          ]
+        ],
+        "solution": "The first day adds 90 kcal. Day two therefore starts with 90 kcal more than the original amount. It uses up 60 kcal of that gain. The overall increase is 90 − 60 = 30 kcal.",
+        "rubric": [
+          "I find the change over both days with the correct sign.",
+          "I explain which store level the second day starts from."
+        ]
+      },
+      {
+        "chapter": "stores",
+        "prompt": "A model body stores three grams of water with each gram of glycogen. Its stores grow by 40 g of glycogen plus the associated water. How much mass does it gain in total? Which part stores chemical energy for the body to use?",
+        "solution": "The 40 g of glycogen comes with 3 × 40 g = 120 g of water. Together they add 160 g. Only the 40 g of glycogen provides energy when broken down. The water contributes to the reading on the scales.",
+        "rubric": [
+          "I add the glycogen and water to find the total mass.",
+          "I distinguish the energy store from the water stored with it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Trace where energy comes from, where it goes and what each instrument measures. Show your working in open calculations. The experiments and food data were devised for this test.",
+    "tasks": [
+      {
+        "chapter": "boundary",
+        "prompt": "A model body takes in 480 kJ of metabolisable energy in one hour. It transfers 70 kJ as external work and 430 kJ as heat. Its thermal energy drops by 30 kJ. Only the thermal and chemical stores change. What is the change in chemical energy?",
+        "options": [
+          "−50 kJ",
+          "−20 kJ",
+          "+10 kJ",
+          "+50 kJ"
+        ],
+        "correct": 2,
+        "solution": "The two stores together change by 480 − 70 − 430 = −20 kJ. The thermal store accounts for −30 kJ. The chemical store must therefore increase by −20 − (−30) = +10 kJ."
+      },
+      {
+        "chapter": "atp",
+        "prompt": "Under the conditions inside a cell, a synthesis step has a ΔG of +65 kJ/mol. ATP hydrolysis has a ΔG of −45 kJ per mole of ATP. What is the minimum number of ATP molecules a mechanism must couple to each synthesis step to give a negative overall ΔG? Check the two decisive cases. Why would ATP hydrolysis elsewhere in the cell be insufficient?",
+        "solution": "One ATP gives +65 − 45 = +20 kJ/mol. Two give +65 − 90 = −25 kJ/mol, so two are the minimum. The reactions must share a mechanism, for instance through an intermediate. Independent hydrolysis cannot drive the synthesis step.",
+        "rubric": [
+          "I calculate ΔG with one ATP.",
+          "I establish the minimum number with the second calculation.",
+          "I explain how the reactions must be linked."
+        ]
+      },
+      {
+        "chapter": "calorimeter",
+        "prompt": "A heating wire supplies 18 kJ to calibrate a calorimeter. A sample is then burned in the same instrument. Heat capacity stays constant and losses are negligible. How much energy does the instrument absorb during combustion?",
+        "table": [
+          [
+            "Run",
+            "Temperature rise"
+          ],
+          [
+            "Heater",
+            "1.5 K"
+          ],
+          [
+            "Sample",
+            "2.5 K"
+          ]
+        ],
+        "answer": 30,
+        "tolerance": 0,
+        "unit": "kJ",
+        "solution": "Calibration gives 18 kJ ÷ 1.5 K = 12 kJ/K. During combustion the instrument absorbs 12 kJ/K × 2.5 K = 30 kJ. The change in the energy of the sample has the opposite sign."
+      },
+      {
+        "chapter": "usable",
+        "prompt": "Two meals each supply 500 kcal of gross energy. The table shows energy losses in faeces and urine. Assume no other losses. Which statement is correct?",
+        "table": [
+          [
+            "Meal",
+            "Faeces",
+            "Urine"
+          ],
+          [
+            "A",
+            "20 kcal",
+            "30 kcal"
+          ],
+          [
+            "B",
+            "40 kcal",
+            "10 kcal"
+          ]
+        ],
+        "options": [
+          "A supplies more digestible energy and both supply equal metabolisable energy.",
+          "B supplies more digestible energy and both supply equal metabolisable energy.",
+          "A is higher on both measures.",
+          "Both supply equal digestible energy and B supplies more metabolisable energy."
+        ],
+        "correct": 0,
+        "solution": "Subtracting faecal losses leaves 480 kcal of digestible energy for A and 460 kcal for B. Subtracting urinary losses as well leaves 450 kcal of metabolisable energy in both cases."
+      },
+      {
+        "chapter": "food",
+        "prompt": "A portion contains 50 g of carbohydrate and 20 g of protein. Use 4 kcal/g for each. The model assigns 5 to 10% of carbohydrate energy and 20 to 30% of protein energy to processing. Find the full range of extra expenditure. How can the smaller mass cost more to process?",
+        "solution": "Carbohydrate supplies 200 kcal, with 10 to 20 kcal spent on processing. Protein supplies 80 kcal, with 16 to 24 kcal spent on processing. The combined range is 26 to 44 kcal. The higher percentage for protein can outweigh its smaller quantity. For instance, 24 kcal exceeds 20 kcal. The ranges do overlap.",
+        "rubric": [
+          "I calculate the carbohydrate contribution.",
+          "I calculate the protein contribution.",
+          "I give the total range and explain how the smaller mass can cost more."
+        ]
+      },
+      {
+        "chapter": "basal",
+        "prompt": "A person lies still for 30 minutes after breakfast and uses 36 kcal. An equation predicts a basal metabolic rate of 1,500 kcal per day. Extrapolate the measurement to 24 hours. Does the difference prove the equation wrong? Use the measurement conditions to justify your answer.",
+        "solution": "There are 48 half hours in a day. At a constant rate this gives 48 × 36 = 1,728 kcal. Processing breakfast costs energy. A basal measurement requires fasting, among other conditions. The gap of 228 kcal therefore cannot establish an error of that size.",
+        "rubric": [
+          "I extrapolate the half hour to a day at the same rate.",
+          "I explain how breakfast affects the comparison with basal metabolism."
+        ]
+      },
+      {
+        "chapter": "breathing",
+        "prompt": "Both airflows are dry and expressed at the same standard conditions. How much oxygen does the person take up per minute? Give three decimal places.",
+        "table": [
+          [
+            "Direction",
+            "L/min",
+            "O₂"
+          ],
+          [
+            "In",
+            "12.0",
+            "20.9%"
+          ],
+          [
+            "Out",
+            "11.9",
+            "17.0%"
+          ]
+        ],
+        "answer": 0.485,
+        "tolerance": 0.0005,
+        "unit": "L/min",
+        "solution": "Each minute 12.0 × 0.209 = 2.508 L of O₂ enters and 11.9 × 0.17 = 2.023 L leaves. Uptake is 2.508 − 2.023 = 0.485 L/min. Subtracting the percentages alone would ignore the different airflows."
+      },
+      {
+        "chapter": "ratio",
+        "prompt": "Shortly after a sprint, measurements at the mouth show CO₂ output of 2.4 L/min and O₂ uptake of 2.0 L/min. Which conclusion is justified?",
+        "options": [
+          "RER is 0.83 because oxygen uptake goes in the numerator.",
+          "Cellular RQ must be 1.20.",
+          "A value above 1 proves a measurement error.",
+          "RER is 1.20. The fuel mix cannot reliably be inferred here."
+        ],
+        "correct": 3,
+        "solution": "RER at the mouth is 2.4 ÷ 2.0 = 1.20. Changes in breathing and CO₂ released from chemical buffers can raise CO₂ output just after exertion. Gas exchange at the mouth can then differ from the ratio for fuel oxidation in cells."
+      },
+      {
+        "chapter": "schedule",
+        "prompt": "Three time blocks account for a whole day. Basal metabolic rate is 1,440 kcal per day. What is the total expenditure for this day? Each factor already covers the full cost of its time block.",
+        "table": [
+          [
+            "Activity",
+            "Hours",
+            "PAR"
+          ],
+          [
+            "Sleep",
+            "8",
+            "1.0"
+          ],
+          [
+            "Sitting",
+            "14",
+            "1.5"
+          ],
+          [
+            "Walking",
+            "2",
+            "3.2"
+          ]
+        ],
+        "answer": 2124,
+        "tolerance": 0,
+        "unit": "kcal",
+        "solution": "The basal rate is 1,440 ÷ 24 = 60 kcal per hour. Weighting by time gives 8 × 1 + 14 × 1.5 + 2 × 3.2 = 35.4 equivalent hours at the basal rate. The total is 35.4 × 60 = 2,124 kcal."
+      },
+      {
+        "chapter": "components",
+        "prompt": "A record assigns 1,680 kcal to 24 hours of rest. One of those hours was replaced by cycling at a gross cost of 350 kcal. Processing food adds 160 kcal, excluded from both rates. Everything else stays the same. Calculate the day’s expenditure. What would be counted twice by simply adding all three numbers?",
+        "solution": "An hour of rest costs 1,680 ÷ 24 = 70 kcal. The 350 kcal covers the whole cycling hour apart from food processing, so remove the resting hour it replaced. The total is 1,680 − 70 + 350 + 160 = 2,120 kcal.",
+        "rubric": [
+          "I calculate the resting cost of one hour.",
+          "I explain why the gross value replaces one hour of rest.",
+          "I calculate the daily total counting food processing once."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Use a calculator and explain your assumptions, calculations and conclusions in open responses. All experimental and study data in this test are fictional.",
+    "tasks": [
+      {
+        "chapter": "integral",
+        "prompt": "The sensor records just three readings. Assume power varies linearly between successive points. How much energy was used over the entire measurement window? Note the unequal time intervals.",
+        "table": [
+          [
+            "Minute",
+            "Power"
+          ],
+          [
+            "0",
+            "80 W"
+          ],
+          [
+            "2",
+            "240 W"
+          ],
+          [
+            "5",
+            "120 W"
+          ]
+        ],
+        "answer": 51.6,
+        "tolerance": 0.001,
+        "unit": "kJ",
+        "solution": "The first 120 s average (80 + 240) ÷ 2 = 160 W and the next 180 s average (240 + 120) ÷ 2 = 180 W. The two areas give 19,200 J + 32,400 J = 51.6 kJ. A simple mean of the three readings would weight the intervals incorrectly."
+      },
+      {
+        "chapter": "coupling",
+        "prompt": "In a sample of isolated mitochondria the rate of ATP production stays constant while O₂ uptake rises. The substrate is unchanged. Which change could explain this observation?",
+        "options": [
+          "ATP yield per unit of O₂ taken up increases.",
+          "More protons flow back into the matrix bypassing ATP synthase.",
+          "Fewer protons need to pass through the synthase per ATP, with coupling otherwise unchanged.",
+          "The respiratory chain stops transferring electrons altogether."
+        ],
+        "correct": 1,
+        "solution": "The same ATP output with more O₂ means less ATP per unit of O₂. A leak lets some protons return without making ATP. Faster respiratory chain activity can compensate. The data fit this mechanism but cannot establish which route the protons took."
+      },
+      {
+        "chapter": "weir",
+        "prompt": "At steady state a resting person takes up a total of 7.0 L of O₂ and releases 5.6 L of CO₂ over 20 minutes. Both volumes refer to dry gas at the same standard conditions. Calculate mean metabolic power using the abbreviated Weir equation. Round only the final result to two decimal places.",
+        "answer": 117.78,
+        "tolerance": 0.005,
+        "unit": "W",
+        "solution": "For the whole interval, 3.941 × 7.0 + 1.106 × 5.6 = 33.7806 kcal. With 4,184 J/kcal and 1,200 s, this gives 33.7806 × 4,184 ÷ 1,200 ≈ 117.78 W. The inputs were total volumes, so another conversion for minutes would count time twice."
+      },
+      {
+        "chapter": "field",
+        "prompt": "Doubly labelled water gives mean CO₂ production of 315 L per day over twelve days. Team A assumes a mean RQ of 0.75 and team B uses 0.90 for the same data. Derive oxygen consumption and daily expenditure for each using the abbreviated Weir equation. What causes the difference? Can the measurement resolve which assumption to use?",
+        "solution": "RQ = CO₂ ÷ O₂ gives 315 ÷ 0.75 = 420 and 315 ÷ 0.90 = 350 L O₂ per day. Using 3.941 × O₂ + 1.106 × 315 gives 2,003.61 kcal per day for A and 1,727.74 for B. At fixed CO₂ the lower RQ implies more O₂, raising the estimate by 275.87 kcal per day. The isotope data provide no independent oxygen volume here. Choosing between assumptions would require further evidence on fuel use.",
+        "rubric": [
+          "I derive both oxygen volumes from the quotient.",
+          "I calculate both daily expenditures with appropriate units.",
+          "I explain the direction of the difference at fixed CO₂.",
+          "I identify the missing independent evidence."
+        ]
+      },
+      {
+        "chapter": "cycling",
+        "prompt": "The table gives steady averages from an ergometer test. Calculate gross and net efficiency at stage B and delta efficiency from A to B. Which measure tests the claim that every additional watt at the crank in this interval costs four extra watts of metabolic power?",
+        "table": [
+          [
+            "Stage",
+            "Crank",
+            "Metabolic"
+          ],
+          [
+            "Rest",
+            "0 W",
+            "80 W"
+          ],
+          [
+            "A",
+            "70 W",
+            "400 W"
+          ],
+          [
+            "B",
+            "140 W",
+            "680 W"
+          ]
+        ],
+        "solution": "Gross efficiency is 140 ÷ 680 ≈ 20.6%. Subtract resting power for net efficiency, 140 ÷ (680 − 80) ≈ 23.3%. The change from A to B gives (140 − 70) ÷ (680 − 400) = 70 ÷ 280 = 25%. The reciprocal of this delta efficiency is four. This supports the claim on average between the two stages. There are no readings within that interval.",
+        "rubric": [
+          "I calculate gross efficiency at B.",
+          "I account for rest in the net value.",
+          "I use both changes in power to calculate delta efficiency.",
+          "I test the claim using the relevant measure."
+        ]
+      },
+      {
+        "chapter": "heat",
+        "prompt": "During a ride the body uses 600 W of metabolic power and delivers 120 W to the crank. Total heat loss is 420 W for the first eight minutes and then rises to 520 W. All other rates stay constant. How much thermal energy does the body initially gain? How long after the change does it take to return to the initial level?",
+        "solution": "Heat production after external work is 600 − 120 = 480 W. Storage starts at 480 − 420 = +60 W, adding 60 × 480 = 28,800 J over eight minutes. Storage then falls to 480 − 520 = −40 W. Losing 28,800 J takes 28,800 ÷ 40 = 720 s, or twelve more minutes.",
+        "rubric": [
+          "I find the initial signed storage rate.",
+          "I convert that rate into stored energy.",
+          "I use the second rate to find the time to recovery."
+        ]
+      },
+      {
+        "chapter": "replacement",
+        "prompt": "In a 24-hour schedule with a basal rate of 1,680 kcal per day, a group replaces 45 minutes of sitting with walking. On the same day the group also spends 30 minutes sitting instead of doing housework. Everything else stays the same. Calculate both changes, their combined effect on daily expenditure and the change in PAL. Why is the gross cost of walking insufficient to assess the effect?",
+        "table": [
+          [
+            "Activity",
+            "PAR"
+          ],
+          [
+            "Sitting",
+            "1.5"
+          ],
+          [
+            "Walking",
+            "3.2"
+          ],
+          [
+            "Housework",
+            "2.8"
+          ]
+        ],
+        "solution": "The basal rate is 1,680 ÷ 24 = 70 kcal/h. The first swap gives 70 × 0.75 × (3.2 − 1.5) = +89.25 kcal. The second gives 70 × 0.5 × (1.5 − 2.8) = −45.5 kcal. Daily expenditure rises by 43.75 kcal. The gross walking cost of 168 kcal ignores the original cost of sitting and the loss of housework. PAL rises by 43.75 ÷ 1,680 ≈ 0.026.",
+        "rubric": [
+          "I calculate the increase from the first substitution.",
+          "I calculate the decrease from the second substitution.",
+          "I find the net daily change and account for displaced activities.",
+          "I calculate the change in PAL."
+        ]
+      },
+      {
+        "chapter": "adaptation",
+        "prompt": "A model starts with E = 0 kcal of extra stored energy. Each week E(new) = E(old) + 600 kcal − 0.20 × E(old). Find the amount after two weeks and the equilibrium value. Use the gap from equilibrium to show whether the model returns towards it if E is reset once to 3,500 kcal.",
+        "solution": "Week one gives 600 kcal and week two gives 600 + 600 − 120 = 1,080 kcal. Solving 600 − 0.20 × E = 0 gives E = 3,000 kcal. Subtracting 3,000 from both sides of the update gives E(new) − 3,000 = 0.8 × (E(old) − 3,000). The initial gap of 500 kcal falls to 400, then 320 kcal. The model approaches equilibrium again from above.",
+        "rubric": [
+          "I evaluate two successive steps.",
+          "I set the weekly change to zero at equilibrium.",
+          "I derive the factor for the remaining gap.",
+          "I use a numerical example to explain the response to the disturbance."
+        ]
+      },
+      {
+        "chapter": "uncertainty",
+        "prompt": "Intake is reported as 2,300 ± 80 kcal and expenditure as 2,180 ± 60 kcal for the same day. Treat the margins first as hard error bounds and then as independent standard uncertainties. What does each interpretation imply for the balance and its sign? Separately, consider both instruments reading exactly 50 kcal too high.",
+        "solution": "The estimate is +120 kcal. Hard limits give 2,220 − 2,240 = −20 and 2,380 − 2,120 = +260 kcal. Both signs are possible. Independent standard uncertainties give √(80² + 60²) = 100 kcal. One standard uncertainty around the estimate spans +20 to +220 kcal, but this is no hard limit. A negative value remains possible. An identical additive error cancels because 2,250 − 2,130 also gives +120 kcal.",
+        "rubric": [
+          "I determine both extreme balances.",
+          "I combine the independent standard uncertainties.",
+          "I explain what each result establishes about the sign.",
+          "I explain the effect of the shared error."
+        ]
+      },
+      {
+        "chapter": "reference",
+        "prompt": "Over 14 days doubly labelled water gives a mean of 2,200 kcal per day. A team compares this with just the first office day in the table and claims the logs underestimate every day by 200 kcal. Test that claim using all the data. Could errors on the two types of day cancel even if the means agree? Construct a numerical example and propose an independent check for individual days. Give one limitation of your proposed check.",
+        "table": [
+          [
+            "Type",
+            "Days",
+            "Logged per day"
+          ],
+          [
+            "Office",
+            "10",
+            "2,000 kcal"
+          ],
+          [
+            "Outing",
+            "4",
+            "2,700 kcal"
+          ]
+        ],
+        "solution": "The logs give (10 × 2,000 + 4 × 2,700) ÷ 14 = 2,200 kcal per day. The isotope mean cannot isolate the first office day. Actual values of 2,100 and 2,450 kcal would also give this mean. Ten underestimates of 100 kcal cancel four overestimates of 250 kcal. One could repeat each routine several times in a metabolic chamber and measure gas exchange over each 24-hour period. The chamber may restrict how people move.",
+        "rubric": [
+          "I weight the logs by the number of days.",
+          "I explain the time resolution of the isotope measurement.",
+          "I construct opposing errors with zero weighted sum.",
+          "I propose an independent measurement covering the relevant period and identify a limitation."
+        ]
+      }
+    ]
+  }
+]

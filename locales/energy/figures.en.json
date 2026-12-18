@@ -1,0 +1,134 @@
+{
+  "energy": [
+    "Chemical energy",
+    "Body",
+    "Work",
+    "Heat",
+    "Stores",
+    "The arrows show possible routes for energy from food. The body can store some and use it later for work or heat production."
+  ],
+  "units": [
+    "Heating water",
+    "kg",
+    "Twice the mass of water needs about twice the energy for the same temperature rise. Values for water are approximate."
+  ],
+  "integral": [
+    "Time in minutes"
+  ],
+  "fuels": [
+    "Tracing carbon",
+    "6 C before and after",
+    "Gold marks the six carbon atoms of glucose, blue the oxygen in carbon dioxide. The drawing follows only carbon to its final product."
+  ],
+  "atp": [
+    "Hydrolysis with water",
+    "Coupled step +30 kJ/mol",
+    "One ATP is hydrolysed per coupled reaction. The two free energy changes add up. Pᵢ denotes inorganic phosphate."
+  ],
+  "coupling": [
+    "Outside · many protons",
+    "Pump",
+    "Synthase",
+    "Leak",
+    "Heat",
+    "Inside · matrix",
+    "Cross section of the inner mitochondrial membrane. The respiratory chain pumps H⁺ out of the matrix. Return through ATP synthase can produce ATP. A leak bypasses the synthase."
+  ],
+  "basal": [
+    "One day in 32 intervals",
+    "Only the gold time interval was measured. The blue intervals repeat its rate for the extrapolation."
+  ],
+  "ratio": [
+    "Glucose",
+    "Palmitic acid",
+    "Each dot represents one molecule of gas. Above, six O₂ consumed correspond to six CO₂ released. Below the numbers are 23 and 16."
+  ],
+  "muscle": [
+    "Holding",
+    "Lifting",
+    "Mint marks the force of the hands, gold the displacement of the crate. While holding it still, displacement is zero. Muscles require ATP in both cases."
+  ],
+  "components": [
+    "Example day · 2,000 kcal",
+    "Rest",
+    "Activity",
+    "Food processing",
+    "The amounts are illustrative. Activity includes only the extra cost above rest."
+  ],
+  "factors": [
+    "Activity ratio over 24 h",
+    "1",
+    "1.5",
+    "3",
+    "Width represents hours and height the PAR for that period. Each rectangle contributes to the daily mean."
+  ],
+  "stores": [
+    "Illustrative example",
+    "Glycogen",
+    "Water",
+    "Assuming three grams of water per gram of glycogen, only one quarter of their combined mass is the energy carrier."
+  ],
+  "adaptation": [
+    "Time in weeks"
+  ],
+  "reference": [
+    "100 watts in two settings",
+    "Crank · 30 min",
+    "Body · 24 h",
+    "8.64 MJ",
+    "The value on the left describes external mechanical work, the one on the right total daily energy expenditure."
+  ],
+  "lift": [
+    "Weight",
+    "Read the crate’s height at its bottom edge. The length of the mint line shows the gravitational force on the crate."
+  ],
+  "calorimeter": [
+    "Water bath",
+    "Sample + O₂",
+    "The temperature change on the right refers to the whole instrument including its water bath. The sealed steel vessel has a fixed volume."
+  ],
+  "usable": [
+    "Gross energy",
+    "After faecal losses",
+    "After urinary losses",
+    "All bars use the same scale. The example assumes zero gas losses."
+  ],
+  "breathing": [
+    "Oxygen breathed in",
+    "Oxygen breathed out and taken up",
+    "The top bar represents all inspired oxygen. The gold fraction is exhaled again. The mint difference is taken up by the body."
+  ],
+  "weir": [
+    "O₂ term",
+    "CO₂ term",
+    "Sum in kcal/min",
+    "The colours show the two terms in the Weir equation. Both refer to the same metabolism."
+  ],
+  "field": [
+    "0.7",
+    "0.8",
+    "0.9",
+    "1.0",
+    "With CO₂ output held constant, a lower RQ implies higher oxygen consumption. The curve shows how this changes the expenditure estimate."
+  ],
+  "heat": [
+    "Crank and heat production",
+    "Crank and heat loss",
+    "Gold indicates crank power. Mint above shows heat production and blue below shows heat loss. The white mark is at 500 W."
+  ],
+  "evaporation": [
+    "Evaporated",
+    "Dripped off",
+    "Each drop represents 15 g of sweat. Only the mint drops contribute to evaporative cooling."
+  ],
+  "replacement": [
+    "Before",
+    "After · walking",
+    "The bars show total energy over the same time interval. Only their difference changes the day’s total."
+  ],
+  "uncertainty": [
+    "Absolute bounds",
+    "One standard uncertainty each way",
+    "The dots mark the estimated balance. The vertical line marks zero. Only the upper bar represents absolute bounds."
+  ]
+}

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "fuels",
+    "short": "Fuels",
+    "title": "How does a muscle get energy from glucose?",
+    "lead": "When you lift the crate, your muscle cells can use a sugar called glucose. During its complete breakdown, glucose reacts with oxygen from the air you breathe. The products are carbon dioxide and water.",
+    "body": "Burning glucose completely gives the same end products. In muscle, the process involves many individual reactions. For now we can leave out the intermediate steps and count the particles present at the start and at the end.",
+    "steps": [
+      [
+        "Reading the small numbers",
+        "The formula C₆H₁₂O₆ describes one molecule of glucose. A molecule is a group of atoms joined together. The small numbers written below the line tell you how many atoms of each kind are present. Here there are six carbon atoms (C), twelve hydrogen atoms (H) and six oxygen atoms (O). A symbol with no number stands for one atom."
+      ],
+      [
+        "Where the extra oxygen comes from",
+        "All six C atoms must end up in six molecules of carbon dioxide (6 CO₂). The twelve H atoms give six molecules of water (6 H₂O). Count the O atoms on this side. You need 6 × 2 + 6 × 1 = 18. Glucose supplies six of them. The other twelve come from six oxygen molecules (6 O₂)."
+      ],
+      [
+        "Why the reaction releases energy",
+        "A chemical bond holds atoms together. Separating bonded atoms takes energy. Forming bonds releases energy. When glucose burns in oxygen, forming the new bonds releases more energy overall than it takes to break the old ones."
+      ],
+      [
+        "What happens inside muscle",
+        "Electrons are particles with a negative charge. During the reaction, electrons pass from glucose through a series of other substances to oxygen. Losing electrons is called oxidation and gaining them is called reduction. Specialised molecules called enzymes speed up individual steps. This sequence allows the cell to use some of the energy released to do work."
+      ]
+    ],
+    "example": [
+      "Balancing the equation",
+      "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. The large 6 in front of water multiplies the whole molecule. It gives you twelve H and six O atoms. Each side now has 6 C, 12 H and 18 O atoms."
+    ],
+    "check": [
+      "Does the equation prove that every O atom in the CO₂ you breathe out came directly from an O₂ molecule you breathed in?",
+      "No. You know how many atoms are involved in total. The equation leaves open the path each O atom takes through the intermediate steps."
+    ],
+    "related": [
+      [
+        "Isotope chemistry",
+        "Atoms of the same element can have different masses. Using heavy oxygen (¹⁸O) lets you trace which products contain the labelled atoms."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · How cells obtain energy from food",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26882/"
+      ],
+      [
+        "OpenStax · Energy in breaking and forming bonds",
+        "https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds"
+      ]
+    ]
+  },
+  {
+    "id": "atp",
+    "short": "ATP and free energy",
+    "title": "How can one reaction drive another?",
+    "lead": "In the first step of glucose breakdown, a muscle cell attaches a phosphate group to the sugar. This group contains one phosphorus atom and several oxygen atoms. Adding it from free phosphate would be energetically unfavourable under conditions in the cell.",
+    "body": "The cell takes another route. An enzyme called hexokinase binds both glucose and a second molecule that transfers the phosphate group directly to glucose. This second partner is adenosine triphosphate, or ATP.",
+    "steps": [
+      [
+        "Three phosphate groups on one molecule",
+        "A chain of three phosphate groups is attached to a part of the molecule called adenosine. Splitting off the last group with water leaves adenosine diphosphate (ADP) with two groups and free inorganic phosphate (Pᵢ). Splitting a molecule with water is called hydrolysis. A simplified equation is ATP + H₂O → ADP + Pᵢ."
+      ],
+      [
+        "How to tell which way a reaction tends to go",
+        "How much energy can a reaction supply at most for work such as lifting the crate? At constant temperature and pressure the limit is the decrease in a quantity called Gibbs free energy. Its change is written ΔG. Subtract the initial value from the final value. If ΔG < 0, the forward reaction is favoured. If ΔG > 0, the reverse reaction is favoured. At ΔG = 0 the reaction is at equilibrium. The sign tells you neither the rate nor the amount of heat released."
+      ],
+      [
+        "Adding two equations for one process",
+        "Alongside ATP hydrolysis write the second reaction, glucose + Pᵢ → glucose phosphate + H₂O. Adding the two cancels water and free phosphate. You are left with ATP + glucose → ADP + glucose phosphate. Hexokinase couples the two processes by transferring the group directly. Two reactions proceeding independently would lack this coupling."
+      ]
+    ],
+    "example": [
+      "Calculating the effect of coupling",
+      "A mole (mol) represents about 6.022 × 10²³ particles. Suppose ATP hydrolysis contributes −50 kJ/mol and the step it drives requires +30 kJ/mol. With one ATP per reaction, ΔG = −50 + 30 = −20 kJ/mol. These values are illustrative. In the cell the values also depend on the concentrations of the substances involved."
+    ],
+    "check": [
+      "What changes if ATP hydrolysis contributes only −25 kJ/mol while the coupled step still requires +30 kJ/mol?",
+      "The sum is +5 kJ/mol. The reverse reaction is favoured under these conditions. Adding more of the same enzyme cannot change the sign."
+    ],
+    "related": [
+      [
+        "Thermodynamics",
+        "The Gibbs equation ΔG = ΔH − TΔS relates the change in enthalpy H to the change in entropy S at constant absolute temperature T. The entropy term explains why heat transfer alone cannot determine the direction."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Structure and function of ATP",
+        "https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate"
+      ],
+      [
+        "Alberts et al. · Mitochondria and the free energy of ATP hydrolysis",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26894/"
+      ],
+      [
+        "OpenStax · First steps in glucose breakdown",
+        "https://openstax.org/books/microbiology/pages/c-metabolic-pathways"
+      ]
+    ]
+  },
+  {
+    "id": "coupling",
+    "short": "Regenerating ATP",
+    "title": "How does ADP become ATP again?",
+    "lead": "Splitting ATP leaves ADP behind. Reversing this process requires a driving force. In muscle cells one source of that force is the mitochondria, small structures enclosed by two layers called membranes.",
+    "body": "The inner membrane separates the innermost compartment, the matrix, from the space between the membranes. The cell uses the breakdown of glucose to create different conditions on either side of this boundary.",
+    "steps": [
+      [
+        "Where the electrons go",
+        "As glucose breaks down in stages, a carrier molecule called NAD⁺ picks up two electrons and a positively charged hydrogen nucleus. This nucleus is a proton, written H⁺. The loaded carrier, NADH, gives the electrons to a series of large molecules called proteins in the inner membrane. This respiratory chain passes them on to oxygen. There they combine with oxygen and protons to form water."
+      ],
+      [
+        "How the respiratory chain builds a gradient",
+        "Some proteins in the chain use the energy released to pump protons out of the matrix. On the outside the number of protons per unit volume rises. The inside becomes more negative electrically. Both the concentration difference and the voltage favour a return of protons to the matrix. Together they form the electrochemical gradient."
+      ],
+      [
+        "Two ways back",
+        "Protons can barely cross the membrane on their own. When they flow through a protein called ATP synthase, part of it rotates. This makes other parts change shape, bind ADP and phosphate, form ATP and release it. In brown fat, a protein called UCP1 can let protons bypass the synthase. Energy from the gradient is then released as heat. This separation of oxidation from ATP production is called uncoupling."
+      ]
+    ],
+    "example": [
+      "A steady supply despite rapid turnover",
+      "A tissue sample initially contains 2 mmol of ATP. A millimole is one thousandth of a mole. In this example 3 mmol are split and 3 mmol are regenerated every minute. After four minutes 4 × 3 = 12 mmol have turned over. The amount present is still 2 + 12 − 12 = 2 mmol."
+    ],
+    "check": [
+      "Two samples use the same amount of oxygen and pump the same number of protons. In one, a larger fraction returns through a leak. Does the synthase produce as much ATP?",
+      "It produces less ATP if the number of protons needed per ATP stays the same. A smaller fraction of the returning protons drives the synthase. Oxygen consumption alone cannot tell you the split."
+    ],
+    "related": [
+      [
+        "Electrical engineering",
+        "A membrane can hold separated charges like a capacitor. The relationship between charge, voltage and work lets you calculate the electrical contribution to proton transport."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · Mitochondria and the free energy of ATP hydrolysis",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26894/"
+      ],
+      [
+        "Alberts et al. · Electron transport and proton pumps",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26904/"
+      ],
+      [
+        "Azzu and Brand · How uncoupling proteins work",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3640847/"
+      ]
+    ]
+  },
+  {
+    "id": "calorimeter",
+    "short": "Calorimetry",
+    "title": "How can you measure the energy a sample releases when it burns?",
+    "lead": "In a muscle cell some of the energy from glucose can first be transferred to ATP. To measure the total energy released by combustion, you burn the sample completely in oxygen. The energy released warms up the measuring device.",
+    "body": "An instrument that measures heat is called a calorimeter. In a bomb calorimeter, a closed vessel with strong walls and a fixed volume holds the sample. This vessel is the bomb. The vessel and the surrounding water bath absorb the heat together.",
+    "steps": [
+      [
+        "Calibrating the instrument",
+        "How much energy does it take to warm the whole instrument, including the water, by one kelvin (K)? This quantity is the heat capacity C. A difference of 1 K is the same as a difference of 1 °C. For calibration, burn a substance that releases a known amount of energy. If the instrument absorbs 16 kJ and warms by 2 K, then C = 16 kJ / 2 K = 8 kJ/K."
+      ],
+      [
+        "From temperature to energy",
+        "The temperature change ΔT is the final temperature minus the initial temperature. The instrument absorbs heat Q = C × ΔT. For a rise of 2.5 K this gives 8 kJ/K × 2.5 K = 20 kJ. In an ideally insulated setup, the instrument gains 20 kJ. The reacting mixture of sample and oxygen loses 20 kJ of internal energy. The fixed volume prevents it from doing work by expanding. We neglect the energy used for ignition here."
+      ],
+      [
+        "What you can measure in a person",
+        "A room calorimeter measures the heat a person releases to the surroundings, including heat lost through evaporation of water. This is called direct calorimetry. As the body warms up, some of the heat it produces stays inside for a time. To infer total energy expenditure, you must also account for this change and any external work the person does."
+      ]
+    ],
+    "example": [
+      "Energy per gram",
+      "If the measured 20 kJ came from 1.25 g of sample, the energy released per gram is 20 kJ / 1.25 g = 16 kJ/g. A 2.5 g sample of the same composition would transfer 40 kJ to the instrument."
+    ],
+    "check": [
+      "In one hour a body releases 280 kJ of heat and does 40 kJ of external work. Its thermal energy increases by 15 kJ. What was its energy expenditure if its elevation and speed stayed the same?",
+      "Energy expenditure was 280 + 40 + 15 = 335 kJ. You add the 15 kJ because they have yet to appear in the measured heat loss."
+    ],
+    "related": [
+      [
+        "Measurement science",
+        "A blank run without a sample reveals the contribution of ignition to the temperature rise. You can subtract this contribution when analysing the data."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Heat capacity and calorimetry",
+        "https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry"
+      ],
+      [
+        "Physiological Reviews · Human heat balance",
+        "https://journals.physiology.org/doi/10.1152/physrev.00047.2021"
+      ],
+      [
+        "Whole-body calorimetry · Measuring heat loss during exercise",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5902215/"
+      ]
+    ]
+  },
+  {
+    "id": "usable",
+    "short": "Metabolisable energy",
+    "title": "Why is the energy value on the label different?",
+    "lead": "Some substances that leave the body can still burn in a calorimeter. For nutrition, what matters is how much of the food’s total energy of combustion remains after these losses.",
+    "body": "Draw the system boundary around the body. Food brings in gross energy. Some of the chemical energy leaves in faeces, urine and combustible gases such as methane.",
+    "steps": [
+      [
+        "Two deductions with different meanings",
+        "First subtract the energy in faeces from gross energy. This gives digestible energy. The measurement is approximate because faeces also contain bacteria and material from the body itself. Now subtract the energy in urine and combustible gases. What remains is called metabolisable energy."
+      ],
+      [
+        "Why urine matters",
+        "Proteins consist of building blocks containing nitrogen. When the body breaks them down, the liver converts some of the nitrogen into urea. The kidneys pass this urea into the urine. Urea can still be oxidised further. Once excreted, the energy this would release is beyond the body’s reach."
+      ],
+      [
+        "Estimating energy from grams",
+        "The general Atwater factors estimate metabolisable energy per gram. For carbohydrate, protein and fat they are 4, 4 and 9 kcal/g respectively. The EU uses these values for carbohydrate excluding sugar alcohols, for protein and for fat. In kJ/g it specifies 17, 17 and 37. Other components have their own factors, such as 8 kJ/g and 2 kcal/g for dietary fibre."
+      ]
+    ],
+    "example": [
+      "One serving in two units",
+      "A serving contains 10 g of starch, 5 g of protein and 20 g of fat as its only energy sources. You get (10 + 5) × 4 + 20 × 9 = 240 kcal and (10 + 5) × 17 + 20 × 37 = 995 kJ. Direct conversion gives 240 × 4.184 = 1,004.16 kJ. The difference arises from the rounded factors. For just 1 g of fat, converting 9 kcal gives 37.656 kJ."
+    ],
+    "check": [
+      "Of 700 kcal of gross energy, 70 kcal leave in faeces and 30 kcal in urine. Ignore combustible gases. A separate calculation with Atwater factors gives 600 kcal for the same food. Do the two results agree?",
+      "Yes. Digestible energy is 700 − 70 = 630 kcal and metabolisable energy is 630 − 30 = 600 kcal. Atwater factors already account for such losses. Subtracting the 100 kcal again would count the same losses twice. In practice, estimates and measurements rarely agree exactly."
+    ],
+    "related": [
+      [
+        "Analytical chemistry",
+        "A nitrogen balance lets you investigate how much of the nitrogen taken in remains in the body. You need to record intake and excretion over the same period."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO · From gross energy to Atwater factors",
+        "https://www.fao.org/4/y5022e/y5022e04.htm"
+      ],
+      [
+        "EU Regulation 1169/2011 · Conversion factors in Annex XIV",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02011R1169-20250401#page=59"
+      ]
+    ]
+  },
+  {
+    "id": "food",
+    "short": "Digestion and heat",
+    "title": "Why does energy expenditure rise after a meal?",
+    "lead": "The 600 kcal of metabolisable energy from the previous example count towards intake. The body also has to move food through the gut, produce digestive juices, absorb building blocks and store reserves. These processes take energy.",
+    "body": "The additional expenditure after eating is called diet-induced thermogenesis. You may also see the term thermic effect of food, or TEF. How can you separate it from the energy the body would have spent anyway?",
+    "steps": [
+      [
+        "Measuring the change over time",
+        "Measure power at rest before the meal. Then follow it under comparable conditions until it returns to the starting level. In each interval, take the difference from the power you would expect without the meal. The area between the two curves gives the extra energy. Ending the measurement early misses part of this area."
+      ],
+      [
+        "Why it depends on the nutrient",
+        "Cells can reassemble the components of dietary fat into stored fat at a relatively low cost. Building proteins from their components involves many reactions that use ATP. Making urea when those components are broken down also takes energy. The cost of processing can therefore differ for the same energy intake."
+      ],
+      [
+        "How the model calculates a range",
+        "Multiply the mass of a nutrient in grams by its energy per gram, e, to get its energy contribution. We use a fraction f of that energy for processing. We assume 5 to 10% for carbohydrate, 20 to 30% for protein and 0 to 3% for fat. Add the lower estimates together, then the upper ones. This range describes the model assumptions. It tells you nothing about the probability of a particular measurement."
+      ],
+      [
+        "Where this fits in the daily balance",
+        "Physical activity level (PAL) expresses total daily expenditure as a multiple of basal expenditure, the energy spent under standardised resting conditions. Total expenditure already includes food processing. Adding TEF separately would count it twice."
+      ]
+    ],
+    "example": [
+      "The contribution of 25 g of protein",
+      "25 g × 4 kcal/g gives an intake of 100 kcal. The lower estimate for processing is 100 kcal × 0.20 = 20 kcal and the upper estimate is 100 kcal × 0.30 = 30 kcal. Both apply only to the protein in this meal."
+    ],
+    "check": [
+      "A measurement shows an average of 15 W above baseline for two hours. How much extra energy was recorded? What changes in your interpretation if the person climbed stairs during this period?",
+      "15 J/s × 7,200 s = 108,000 J = 108 kJ. Climbing stairs also increases expenditure. Without a suitable comparison you cannot tell how much of the increase was due to the meal."
+    ],
+    "related": [
+      [
+        "Experimental design",
+        "In a crossover study the same person receives both meals on different days. Randomising their order helps separate the effect of order from the effect of composition."
+      ]
+    ],
+    "sources": [
+      [
+        "Westerterp · Diet-induced thermogenesis and its measurement",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC524030/"
+      ],
+      [
+        "Bendtsen et al. · Energy costs of protein processing",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3941822/"
+      ],
+      [
+        "FAO, WHO and UNU · Total energy expenditure and physical activity level",
+        "https://www.fao.org/4/Y5686E/y5686e04.htm"
+      ]
+    ]
+  }
+]

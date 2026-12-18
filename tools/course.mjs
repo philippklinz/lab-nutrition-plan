@@ -4,19 +4,23 @@ import { finalTests } from './assessment.mjs';
 const explain = ([title,paragraph]) => `<div><h3>${title}</h3><p>${paragraph}</p></div>`;
 function article(c,row,i,prefix,display) {
   const {id,steps,example,check,related,sources} = row;
-  const { plate, interactive, introduction = '', stepsBeside = 2 } = display(c,row);
+  const { plate, interactive, introduction = '', stepsBeside = 2, instrument = '', appendix = '' } = display(c,row);
   const remaining = steps.slice(stepsBeside);
   const left = remaining.length ? remaining.map(explain).join('\n        ') : explain(example);
   const right = remaining.length ? explain(example)+'\n        ' : '';
   const links = sources.map(([title,url])=>`<li><a${url.startsWith('https:') ? '' : ' data-local'} href="${url}">${title}</a></li>`);
   const background = related.map(([topic,why])=>`<li><strong>${topic}</strong> · ${why}</li>`);
-  return `${chapterOpening(id,'heading-'+id,i,row)}${introduction}
-    <div class="${prefix}-stage">
+  const reading = steps.slice(0,stepsBeside).map(explain).join('\n        ');
+  // Some instruments need the full page width for controls and a time axis.
+  const stage = instrument ? `<div class="${prefix}-prelude">${reading}</div>${instrument}` :
+    `<div class="${prefix}-stage">
       <figure class="${prefix}-plate" data-theme="dark"${interactive?' data-experiment':''}>
         ${plate}
       </figure>
-      <div class="${prefix}-reading">${steps.slice(0,stepsBeside).map(explain).join('\n        ')}</div>
-    </div>
+      <div class="${prefix}-reading">${reading}</div>
+    </div>`;
+  return `${chapterOpening(id,'heading-'+id,i,row)}${introduction}
+    ${stage}
     <div class="${prefix}-depth">
       <div>${left}</div>
       <div>
@@ -26,7 +30,7 @@ function article(c,row,i,prefix,display) {
           <details><summary>${c.reveal}</summary><p>${check[1]}</p></details>
         </div>
       </div>
-    </div>
+    </div>${appendix}
     <div class="notes">
       <details><summary>${c.related}</summary><ul>${background.join('\n        ')}</ul></details>
       <details><summary>${c.sources}</summary><ul>${links.join('\n        ')}</ul></details>
