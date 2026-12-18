@@ -1,5 +1,9 @@
 import { readFileSync } from 'node:fs';
 
+import { courseFields } from './course.mjs';
+import { digestionPlate, cover } from './digestion-plates.mjs';
+
+const atlasTemplate = readFileSync(new URL('../templates/digestion-atlas.html', import.meta.url), 'utf8');
 const drawing = readFileSync(new URL('../assets/digestion/anatomy.svg', import.meta.url), 'utf8');
 const route = ['mouth', 'pharynx', 'oesophagus', 'stomach', 'small', 'large', 'rectum'];
 const accessory = { salivary: 'mouth', liver: 'small', gallbladder: 'small', pancreas: 'small' };
@@ -132,7 +136,7 @@ function portrait(id, copy) {
   </article>`;
 }
 
-export function digestionFields(copy) {
+function organAtlas(copy) {
   const keys = [...route, ...Object.keys(accessory)];
   function options(group) {
     return group.map(id => `<option value="${id}">${copy.organs[id].name}</option>`).join('\n');
@@ -150,10 +154,30 @@ export function digestionFields(copy) {
       throw new Error(`Unknown return station for ${id}`);
     }
   }
-  return {
+  const fields = {
+    ...copy,
     anatomy: mapMarkup(copy.organs),
     pathOptions: options(route),
     supportOptions: options(Object.keys(accessory)),
     portraits: keys.map(id => portrait(id, copy)).join('\n')
   };
+  return atlasTemplate.replace(/{{(\w+)}}/g, (_, key) => {
+    if (typeof fields[key] !== 'string') throw Error('Missing atlas translation for ' + key);
+    return fields[key];
+  });
+}
+
+export function digestionFields(copy) {
+  const modules = copy.modules.map(rows => rows.map(row => {
+    const sources = [...row.sources];
+    for (const link of copy.connections[row.id] || []) {
+      if (!sources.some(([,url]) => url === link[1])) sources.push(link);
+    }
+    return { ...row, sources };
+  }));
+  function display(c, {id}) {
+    if (id === 'atlas') return { instrument:organAtlas(c) };
+    return digestionPlate(c,id);
+  }
+  return courseFields({...copy,modules},cover(copy.labelling),'digestive',display);
 }

@@ -1,0 +1,490 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Erkläre die Beobachtungen in eigenen Worten. Für die Rechnungen genügen die vier Grundrechenarten. Alle Messwerte und Beobachtungen sind für diesen Test erfunden.",
+    "tasks": [
+      {
+        "chapter": "digestion",
+        "prompt": "Du kaust Brot und schluckst es. Später gelangt Glukose aus dem Dünndarm ins Blut. Was passiert beim Verdauen mit der Stärke im Brot? Welcher weitere Schritt bringt die Glukose ins Blut?",
+        "solution": "Die Zähne zerkleinern das Brot. Enzyme lösen nach und nach die Verbindungen zwischen den Bausteinen der Stärke, bis einzelne Glukosemoleküle frei sind. Jetzt liegen sie noch im Darm. Bei der Aufnahme durchquert die Glukose die Zellschicht an der Darmwand und gelangt in kleine Blutgefäße.",
+        "rubric": [
+          "Ich erkläre, wie aus Stärke einzelne Glukosemoleküle entstehen.",
+          "Ich beschreibe den Weg vom Darminneren durch die Darmwand ins Blut."
+        ]
+      },
+      {
+        "chapter": "atlas",
+        "prompt": "Ein Bissen Brot und der Saft der Bauchspeicheldrüse treffen sich. Wo geschieht das normalerweise zum ersten Mal?",
+        "options": [
+          "In der Bauchspeicheldrüse",
+          "Im Zwölffingerdarm",
+          "Im Magen"
+        ],
+        "correct": 1,
+        "solution": "Der Bissen gelangt vom Magen in den Zwölffingerdarm, den ersten Teil des Dünndarms. Dort mündet ein Gang aus der Bauchspeicheldrüse. Durch ihn kommt der Saft zum Bissen. Das Brot bleibt auf dem Weg durch den Darm."
+      },
+      {
+        "chapter": "layers",
+        "prompt": "Eine winzige farbige Kugel liegt im Hohlraum des Dünndarms. Sie kann weder durch die Zellen der inneren Schicht noch zwischen ihnen hindurch. Was folgt daraus?",
+        "options": [
+          "Die Kugel liegt schon im Blut, weil sie sich im Bauch befindet.",
+          "Die Muskeln der Darmwand können sie direkt in ein Blutgefäß drücken.",
+          "Sie kann im Darm weiterwandern, ohne ins Blut zu gelangen."
+        ],
+        "correct": 2,
+        "solution": "Die innere Zellschicht trennt den Darminhalt vom Gewebe mit den Blutgefäßen. Muskeln bewegen den Inhalt im Hohlraum weiter. Solange die Kugel die Zellschicht nicht überwindet, bleibt sie auf der Seite des Darminhalts."
+      },
+      {
+        "chapter": "chewing",
+        "prompt": "Ein Modell für ein Brotstück ist ein Würfel mit 3 cm Kantenlänge. Du teilst ihn in 27 kleine Würfel mit je 1 cm Kantenlänge und legst sie einzeln hin. Jede kleine Würfelfläche ist 1 cm² groß. Welche Oberfläche hat das zerteilte Stück insgesamt?",
+        "answer": 162,
+        "tolerance": 0,
+        "unit": "cm²",
+        "solution": "Jeder kleine Würfel hat sechs Flächen zu je 1 cm². Alle zusammen haben 27 × 6 = 162 cm² Oberfläche. Vorher waren es nur 6 × 3 × 3 = 54 cm². Beim Zerteilen werden Flächen zugänglich, die vorher im Inneren lagen."
+      },
+      {
+        "chapter": "saliva",
+        "prompt": "Zwei gleich große Brotproben sind gleich fein zerkleinert. Zu A kommt Wasser, zu B dieselbe Menge Wasser mit aktiver Speichelamylase. Nach fünf Minuten findet man nur in B deutlich mehr Maltose als zu Beginn. Wie ist sie entstanden? Ist damit schon die gesamte Stärke in einzelne Glukosemoleküle zerlegt?",
+        "solution": "Amylase spaltet mit Hilfe von Wasser lange Stärkeketten in kürzere Stücke. Eines der Produkte ist Maltose. In ihr hängen noch zwei Glukosebausteine zusammen. Weitere Enzyme im Dünndarm können die letzte Verbindung lösen.",
+        "rubric": [
+          "Ich erkläre, was die Amylase mit der Stärke macht.",
+          "Ich erkläre anhand der Maltose, welche Verbindung noch zu lösen ist."
+        ]
+      },
+      {
+        "chapter": "swallowing",
+        "prompt": "Im Rachen kreuzen sich die Wege von Luft und Nahrung. Welche Bewegungen passen zusammen, während ein Bissen in die Speiseröhre gleitet?",
+        "options": [
+          "Der Kehlkopf hebt sich, die Atemwege sind geschützt und der obere Eingang der Speiseröhre öffnet sich.",
+          "Der Kehlkopf öffnet den Luftweg weit und der Eingang der Speiseröhre bleibt geschlossen.",
+          "Das Gaumensegel öffnet den Weg zur Nase und der Bissen gleitet durch den Kehlkopf."
+        ],
+        "correct": 0,
+        "solution": "Das Gaumensegel sperrt den Weg zur Nase. Der Kehlkopf hebt sich und sein Eingang schließt sich. Gleichzeitig kann der Bissen durch den geöffneten oberen Schließmuskel der Speiseröhre gelangen. Diese Bewegungen müssen zeitlich zusammenpassen."
+      },
+      {
+        "chapter": "waves",
+        "prompt": "Zwei Messstellen an der Speiseröhre liegen 18 cm auseinander. Eine Muskelwelle bewegt sich gleichmäßig mit 3 cm pro Sekunde von der ersten zur zweiten Stelle. Wie viele Sekunden liegen zwischen den beiden Messungen derselben Welle?",
+        "answer": 6,
+        "tolerance": 0,
+        "unit": "s",
+        "solution": "In jeder Sekunde legt die Welle 3 cm zurück. Für 18 cm braucht sie 18 ÷ 3 = 6 Sekunden. Die Messstellen verfolgen die Muskelwelle. Wann ein bestimmter Brotkrümel ankommt, müsstest du eigens beobachten."
+      },
+      {
+        "chapter": "mixing",
+        "prompt": "Eine Magenwelle schiebt den Inhalt zum fast geschlossenen Ausgang des Magens. Was geschieht mit vielen der größeren Brotstücke?",
+        "options": [
+          "Sie wandern durch die Magenwand direkt ins Blut.",
+          "Sie gelangen vor der Flüssigkeit vollständig in den Dünndarm.",
+          "Sie strömen im Magen zurück und werden weiter durchmischt und zerkleinert."
+        ],
+        "correct": 2,
+        "solution": "Der Pförtner lässt bei enger Öffnung vor allem Flüssigkeit und kleine Teilchen durch. Vieles strömt zurück. Durch diese wiederholte Bewegung mischt sich der Inhalt mit Magensaft und größere Stücke werden kleiner."
+      },
+      {
+        "chapter": "pepsin",
+        "prompt": "Eine gefaltete Kette aus bunten Perlen stellt ein Eiweiß dar. Zuerst lockert sich die Faltung, die Kette bleibt ganz. Danach entstehen kürzere Ketten. Welche Veränderung veranschaulicht die Wirkung der Magensäure auf die Form des Eiweißes? Was tut Pepsin?",
+        "solution": "Die Magensäure kann die Faltung des Eiweißes lockern. Die Perlen stehen für Aminosäuren, die dabei noch verbunden sind. Pepsin spaltet einige Verbindungen zwischen den Aminosäuren. So entstehen kürzere Ketten.",
+        "rubric": [
+          "Ich ordne die gelockerte Faltung der Säurewirkung zu.",
+          "Ich erkläre, welche Verbindungen Pepsin spaltet."
+        ]
+      },
+      {
+        "chapter": "microbes",
+        "prompt": "Ein Teil der Stärke erreicht den Dickdarm. Eine Bakterienart kann diese Stärke abbauen und gibt dabei einen Stoff ab. Eine zweite Art kann die Stärke selbst kaum nutzen, wächst aber zusammen mit der ersten gut. Wie könnte die erste Art der zweiten helfen? Wie könnte auch die Darmwand davon profitieren?",
+        "solution": "Die zweite Art könnte den Stoff aufnehmen, den die erste beim Stärkeabbau abgibt. Manche Bakterien bilden aus solchen Zwischenprodukten zum Beispiel Butyrat, eine kurzkettige Fettsäure. Zellen der Dickdarmwand können Butyrat aufnehmen und daraus Energie gewinnen.",
+        "rubric": [
+          "Ich beschreibe, wie ein Produkt der ersten Art der zweiten als Nahrung dienen kann.",
+          "Ich nenne ein Beispiel für ein Produkt, das Zellen der Darmwand nutzen können."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Verbinde die Vorgänge im Magen und Dünndarm mit den Messwerten. Zeige bei offenen Rechnungen den Rechenweg. Die Versuchsdaten sind für diesen Test erfunden.",
+    "tasks": [
+      {
+        "chapter": "acidity",
+        "prompt": "Probe A hat pH 2, Probe B pH 5. Um welchen Faktor ist die Aktivität der Wasserstoffionen in A höher als in B? Gib den Faktor als Zahl an.",
+        "answer": 1000,
+        "tolerance": 0,
+        "unit": "Faktor",
+        "solution": "Von pH 5 bis pH 2 sind es drei Schritte nach unten. Jeder Schritt verzehnfacht die Aktivität der H⁺-Ionen. Damit ergibt sich 10 × 10 × 10 = 1 000. Wie viel Hydrogencarbonat zur Neutralisation der ganzen Probe nötig wäre, lässt sich daraus allein nicht ablesen."
+      },
+      {
+        "chapter": "emptying",
+        "prompt": "Ein gut durchmischter flüssiger Mageninhalt enthält zu Beginn 500 mg eines Markers. Er verlässt den Magen nur mit der Flüssigkeit. Im Modell halbiert sich die jeweils verbleibende Markermenge alle 20 Minuten. Wie viele Milligramm sind nach einer Stunde noch im Magen?",
+        "answer": 62.5,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "In 60 Minuten liegen drei Halbierungszeiten. Aus 500 mg werden nach 20 Minuten 250 mg, nach 40 Minuten 125 mg und nach 60 Minuten 62,5 mg. In jedem Abschnitt geht derselbe Anteil der Restmenge weiter. Die abgegebene Menge in Milligramm wird dabei kleiner."
+      },
+      {
+        "chapter": "signals",
+        "prompt": "Saurer Mageninhalt erreicht den Zwölffingerdarm. Welche Rückmeldung hilft dort besonders dabei, die Säure abzufangen?",
+        "options": [
+          "Gastrin steigert die Säureabgabe im Magen.",
+          "Sekretin aktiviert Pepsin im Magen.",
+          "Sekretin regt die Gangzellen der Bauchspeicheldrüse zur Abgabe von Hydrogencarbonat an.",
+          "Cholecystokinin lässt die Magenwand Hydrogencarbonat in den Gallengang abgeben."
+        ],
+        "correct": 2,
+        "solution": "Säure im Zwölffingerdarm löst die Freisetzung von Sekretin aus. Das Hormon erreicht über das Blut die Bauchspeicheldrüse. Ihre Gangzellen geben mehr Hydrogencarbonat ab, das im Darm H⁺ bindet. So schwächt die Antwort den ursprünglichen Reiz ab."
+      },
+      {
+        "chapter": "neutral",
+        "prompt": "Zwei gleich große Proben haben denselben Anfangs-pH. Die Tabelle zeigt, wie viel Hydrogencarbonat man bis zu demselben Ziel-pH zugeben muss. Jede Probe erhält zunächst 3 mmol. Wie viel fehlt jeweils noch? Erkläre, warum die gleichen Anfangswerte mit unterschiedlichen Ergebnissen vereinbar sind.",
+        "table": [
+          [
+            "Probe",
+            "Bedarf bis zum Ziel"
+          ],
+          [
+            "A",
+            "4 mmol"
+          ],
+          [
+            "B",
+            "9 mmol"
+          ]
+        ],
+        "solution": "Für A fehlen 4 − 3 = 1 mmol, für B noch 9 − 3 = 6 mmol. Der pH erfasst die momentane Aktivität der Wasserstoffionen. Wenn Hydrogencarbonat H⁺ bindet, können andere Stoffe in der Probe weitere H⁺ abgeben. B kann davon mehr enthalten und deshalb bis zum selben Ziel mehr Hydrogencarbonat benötigen.",
+        "rubric": [
+          "Ich bestimme die beiden fehlenden Mengen.",
+          "Ich unterscheide den Anfangs-pH von der beim Neutralisieren nachgelieferten Säure."
+        ]
+      },
+      {
+        "chapter": "activation",
+        "prompt": "In einem Modell des Dünndarms liegen Trypsinogen und weitere inaktive Vorstufen vor. Die Enteropeptidase fehlt, und spontan entsteht kein Trypsin. Was könnte die Aktivierung mehrerer Vorstufen trotzdem in Gang setzen?",
+        "options": [
+          "Mehr inaktives Trypsinogen allein",
+          "Zusätzliche Gallensalze",
+          "Eine höhere Amylasekonzentration",
+          "Eine kleine Menge aktives Trypsin"
+        ],
+        "correct": 3,
+        "solution": "Im Darm aktiviert normalerweise die Enteropeptidase das erste Trypsinogen. Aktives Trypsin kann anschließend weiteres Trypsinogen und andere Vorstufen durch gezielte Spaltungen aktivieren. Mit aktivem Trypsin lässt sich im Modell der fehlende erste Schritt umgehen."
+      },
+      {
+        "chapter": "hydrolysis",
+        "prompt": "Eine Lösung enthält 1,71 g Maltose und anfangs keine freie Glukose. Bis zur Messung sind 80 % der Maltose gespalten. Welche Masse freier Glukose ist entstanden? Nutze die gerundeten molaren Massen in der Tabelle.",
+        "table": [
+          [
+            "Stoff",
+            "g/mol"
+          ],
+          [
+            "Maltose",
+            "342"
+          ],
+          [
+            "Wasser",
+            "18"
+          ],
+          [
+            "Glukose",
+            "180"
+          ]
+        ],
+        "answer": 1.44,
+        "tolerance": 0.0001,
+        "unit": "g",
+        "solution": "1,71 g ÷ 342 g/mol = 0,005 mol, also 5 mmol Maltose. Davon reagieren 4 mmol mit 4 mmol Wasser zu 8 mmol Glukose. Das sind 0,008 mol × 180 g/mol = 1,44 g. Die gespaltene Maltose allein wog 1,368 g. Die fehlenden 0,072 g stammen aus dem Wasser."
+      },
+      {
+        "chapter": "starch",
+        "prompt": "Nach längerer Einwirkung von Pankreasamylase findet ein Team noch verzweigte Stärkereste. Es vermutet einen Enzymfehler. Erkläre den Befund anhand der beiden Bindungstypen, nenne einen passenden nächsten Schritt am Bürstensaum und begründe, warum Cellulose trotz gleicher Glukosebausteine einen anderen Weg nimmt.",
+        "solution": "Auch aktive Amylase spaltet nur innere α(1→4)-Bindungen der Stärke. Die α(1→6)-Bindungen an den Verzweigungen bleiben erhalten. Isomaltase im Saccharase-Isomaltase-Komplex am Bürstensaum kann sie lösen. Die β(1→4)-Bindungen in Cellulose sind räumlich anders angeordnet. Dafür fehlt uns im Dünndarm ein passendes Verdauungsenzym. Cellulose gelangt deshalb weiter in den Dickdarm.",
+        "rubric": [
+          "Ich unterscheide die von Amylase gespaltenen Bindungen von den Verzweigungen.",
+          "Ich nenne das passende Enzym für die Verzweigung und seinen Ort.",
+          "Ich erkläre den anderen Weg der Cellulose mit ihrer Bindungsart."
+        ]
+      },
+      {
+        "chapter": "peptides",
+        "prompt": "Eine ununterbrochene Kette aus elf Aminosäuren wird nach Position 2, 5 und 8 gespalten. Nummeriere vom ursprünglichen Anfang aus. Welche Stücke entstehen? Wie viele Transportvorgänge über PEPT1 genügen im Modell für alle Stücke, wenn jeweils ein Peptid befördert wird? Erkläre, warum auf der Blutseite vor allem freie Aminosäuren erscheinen können.",
+        "solution": "Die Abschnitte 1–2, 3–5, 6–8 und 9–11 enthalten zwei, drei, drei und drei Aminosäuren. PEPT1 kann sowohl das Dipeptid als auch die drei Tripeptide zusammen mit H⁺ aufnehmen. Vier Transporte reichen. In der Zelle zerlegen weitere Enzyme die Peptide in einzelne Aminosäuren. Diese können über andere Transporter auf der Blutseite austreten.",
+        "rubric": [
+          "Ich bestimme alle vier Stücklängen.",
+          "Ich begründe die Zahl der Transporte mit den von PEPT1 aufgenommenen Teilchen.",
+          "Ich beschreibe die weitere Spaltung in der Darmzelle und den Austritt."
+        ]
+      },
+      {
+        "chapter": "emulsion",
+        "prompt": "Ein kugelförmiger Öltropfen wird bei gleichem Gesamtvolumen in gleich große Kugeln mit je einem Drittel des ursprünglichen Radius verteilt. Wie viele Tropfen entstehen? Um welchen Faktor ändert sich die gesamte Oberfläche? Erkläre, welche zusätzliche Aufgabe die Lipase anschließend an dieser Oberfläche erfüllt und welche Produkte dabei entstehen.",
+        "solution": "Das Volumen ist proportional zur dritten Potenz des Radius. Ein neuer Tropfen hat 1/27 des früheren Volumens, also entstehen 27 Tropfen. Jeder hat 1/9 der früheren Fläche. Insgesamt ergibt sich die dreifache Oberfläche. Die Verteilung lässt die Fettmoleküle intakt. An der Grenzfläche kann die Pankreaslipase mit Hilfe der Colipase aus einem Triglycerid zwei Fettsäuren und ein 2-Monoacylglycerin freisetzen.",
+        "rubric": [
+          "Ich bestimme die Tropfenzahl über die Abhängigkeit des Volumens vom Radius.",
+          "Ich berechne den Faktor für die gesamte Grenzfläche.",
+          "Ich unterscheide Verteilung und chemische Spaltung anhand der Produkte."
+        ]
+      },
+      {
+        "chapter": "vitamins",
+        "prompt": "Ein Stoff bindet im Dünndarm an den im Magen gebildeten Intrinsic Factor. Der Komplex wird im letzten Teil des Dünndarms gezielt aufgenommen. Zu welchem Stoff passt dieser Weg?",
+        "options": [
+          "Vitamin A",
+          "Vitamin B₁₂",
+          "Vitamin D",
+          "Vitamin E"
+        ],
+        "correct": 1,
+        "solution": "Vitamin B₁₂ wird zusammen mit dem Intrinsic Factor am Ende des Ileums erkannt. Bei den fettlöslichen Vitaminen A, D und E helfen dagegen gemischte Mizellen, die Moleküle bis zur Oberfläche der Darmzellen zu bringen."
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Verwende einen Taschenrechner und erläutere bei offenen Aufgaben deine Annahmen, Rechnungen und Schlüsse. Alle Versuchs- und Studiendaten in diesem Test sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "area",
+        "prompt": "Auf einer ebenen Membranfläche von 1,00 µm² stehen acht zylinderförmige Mikrovilli mit Radius 0,040 µm und Höhe 0,75 µm. Ihre flachen Spitzen ersetzen jeweils die bedeckte Kreisfläche am Fuß. Wie groß ist die gesamte zum Darmlumen gewandte Oberfläche einschließlich der freien Membran zwischen den Mikrovilli? Runde auf zwei Nachkommastellen.",
+        "answer": 2.51,
+        "tolerance": 0.005,
+        "unit": "µm²",
+        "solution": "Die Spitzen gleichen die weggefallenen Grundflächen genau aus. Hinzu kommt deshalb nur die Mantelfläche jedes Zylinders, also Umfang mal Höhe. Insgesamt ergeben sich 1 + 8 × 2π × 0,040 × 0,75 ≈ 2,51 µm². Würdest du die Spitzen zusätzlich zur vollen Ausgangsfläche zählen, wären ihre Kreisflächen doppelt erfasst."
+      },
+      {
+        "chapter": "diffusion",
+        "prompt": "Zwei Membranen lassen denselben Stoff durch einfache Diffusion passieren. Die Tabelle gibt die Fläche A in cm², die Konzentrationen c₁ und c₂ in µmol/cm³ und die Nettorate von Seite 1 nach 2 in µmol/s an. Bestimme für beide die Durchlässigkeit P. Sind die verschiedenen Raten allein durch die Fläche erklärbar? Vertausche bei B die Konzentrationen und sage die neue Rate mit Vorzeichen voraus. Nenne eine Voraussetzung dieser Vorhersage.",
+        "table": [
+          [
+            "Membran",
+            "A",
+            "c₁",
+            "c₂",
+            "Rate"
+          ],
+          [
+            "A",
+            "8",
+            "9",
+            "4",
+            "0,60"
+          ],
+          [
+            "B",
+            "12",
+            "6",
+            "2",
+            "0,48"
+          ]
+        ],
+        "solution": "Die Rate geteilt durch A × (c₁ − c₂) ergibt P. Bei Membran A sind das 0,60 ÷ (8 × 5) = 0,015 cm/s, bei B 0,48 ÷ (12 × 4) = 0,010 cm/s. B hat die größere Fläche, aber ein kleineres Konzentrationsgefälle und eine geringere Durchlässigkeit. Mit vertauschten Konzentrationen gilt für B 0,010 × 12 × (2 − 6) = −0,48 µmol/s. Netto fließt der Stoff zu Seite 1. Das setzt voraus, dass P in beiden Richtungen gleich bleibt und die Konzentrationen an den Membranflächen den angegebenen Werten entsprechen.",
+        "rubric": [
+          "Ich stelle die Gleichung nach P um und berechne P für A mit Einheit.",
+          "Ich bestimme P für B und beurteile die Erklärung über die Fläche.",
+          "Ich berechne die neue Rate mit Richtung.",
+          "Ich nenne eine passende Voraussetzung für die Umkehr."
+        ]
+      },
+      {
+        "chapter": "sodium",
+        "prompt": "Eine Gruppe von Darmzellen nimmt 27 µmol Glukose und 9 µmol Galaktose ausschließlich über SGLT1 auf. Dazu kommen 15 µmol Fruktose über GLUT5. Wie viel ATP benötigt die Natrium-Kalium-Pumpe im Idealfall, um genau das mit diesen Zuckern eingeströmte Natrium wieder hinauszubefördern? Vernachlässige andere Ionenströme und weitere Kosten.",
+        "answer": 24,
+        "tolerance": 0,
+        "unit": "µmol ATP",
+        "solution": "SGLT1 bringt mit jedem Zucker zwei Na⁺ in die Zelle. Für Glukose und Galaktose sind es zusammen 2 × (27 + 9) = 72 µmol Na⁺. GLUT5 nimmt Fruktose ohne gekoppelten Natriumeinstrom auf. Pro ATP pumpt die Natrium-Kalium-Pumpe drei Na⁺ hinaus. Der zugeordnete Aufwand ist daher 72 ÷ 3 = 24 µmol ATP."
+      },
+      {
+        "chapter": "sugars",
+        "prompt": "Die Aufnahme eines Zuckers folgt im Modell J = Jmax × c ÷ (K + c). Jmax beträgt 16 µmol/min. In beiden Versuchen gibt es gleich viele Transporter mit denselben Eigenschaften. Die Konzentration c bleibt innerhalb jedes Versuchs konstant. Bestimme K aus Versuch A. Berechne die Rate in B und vergleiche die in beiden Zeitfenstern aufgenommenen Mengen. Woran scheitert die Behauptung, bei dreifacher Konzentration gelange dreimal so viel Zucker in die Zellen?",
+        "table": [
+          [
+            "Versuch",
+            "c in mmol/L",
+            "Minuten",
+            "J in µmol/min"
+          ],
+          [
+            "A",
+            "4",
+            "6",
+            "8"
+          ],
+          [
+            "B",
+            "12",
+            "4",
+            "?"
+          ]
+        ],
+        "solution": "Bei 8 µmol/min ist die Hälfte von Jmax erreicht. Deshalb ist K = 4 mmol/L. Für B folgt J = 16 × 12 ÷ (4 + 12) = 12 µmol/min. Das ist die 1,5-fache Rate. A liefert 8 × 6 = 48 µmol und B 12 × 4 = 48 µmol. Mit steigender Konzentration sind mehr Transporter belegt. Die Rate nähert sich 16 µmol/min. In B gleicht die kürzere Dauer den Anstieg der Rate genau aus.",
+        "rubric": [
+          "Ich bestimme K aus der halben Maximalrate.",
+          "Ich berechne die Rate in B.",
+          "Ich bestimme beide Mengen unter Berücksichtigung der Dauer.",
+          "Ich erkläre die Grenzen der proportionalen Hochrechnung mit der Sättigung."
+        ]
+      },
+      {
+        "chapter": "lymph",
+        "prompt": "In einem Modell sind die langen Fettsäureketten einer Mahlzeit markiert. Zu Beginn liegen 100 Einheiten Markierung im Darm vor. Die Tabelle zeigt, wie viel davon bis zur Messung direkt aus dem Darm über zwei getrennte Wege abtransportiert wurde. Keine Einheit wird doppelt gezählt. Welcher Anteil der verabreichten und welcher Anteil der wiedergefundenen Markierung entfällt auf die Lymphe? Erkläre den Weg von der gemischten Mizelle bis zur Lymphe. Ist der fehlende Anteil zwingend unverdaut?",
+        "table": [
+          [
+            "Weg",
+            "Einheiten"
+          ],
+          [
+            "Lymphe",
+            "72"
+          ],
+          [
+            "Pfortader",
+            "8"
+          ]
+        ],
+        "solution": "In der Lymphe finden sich 72 ÷ 100 = 72 % der eingesetzten und 72 ÷ (72 + 8) = 90 % der erfassten Markierung. Gemischte Mizellen bringen unter anderem Fettsäuren und Monoacylglycerine zur Zelloberfläche. Diese Bestandteile gelangen aus den Mizellen in die Darmzellen. Dort entstehen wieder Triglyceride, die in Chylomikronen verpackt in die Lymphe gelangen. Für 20 % der eingesetzten Markierung fehlt der Nachweis in beiden Ausgängen. Ein Teil könnte bereits in Darmzellen aufgenommen worden sein und noch auf den Abtransport warten.",
+        "rubric": [
+          "Ich unterscheide die beiden Bezugsgrößen und berechne die Anteile.",
+          "Ich erkläre, was die Mizelle an die Zelloberfläche bringt.",
+          "Ich beschreibe den erneuten Fettaufbau und den Transport in Chylomikronen.",
+          "Ich berechne den fehlenden Anteil und nenne einen möglichen anderen Aufenthaltsort."
+        ]
+      },
+      {
+        "chapter": "water",
+        "prompt": "Pro Tag gelangen 1,8 L Wasser aus der Nahrung und Getränken sowie 6,7 L aus körpereigenen Säften in den Verdauungstrakt. Von diesen insgesamt zugeführten Mengen nimmt der Dünndarm 7,1 L und der Dickdarm 1,3 L auf. Der Wasserbestand im Verdauungstrakt bleibt gleich. Welche Bilanz stimmt, wenn du auch die Abgabe der Säfte durch den Körper berücksichtigst?",
+        "options": [
+          "Der Körper gewinnt über den Verdauungstrakt netto 1,7 L, 0,1 L verlassen ihn auf diesem Weg.",
+          "Der Körper gewinnt netto 8,4 L, weil beide Darmabschnitte Wasser aufnehmen.",
+          "Der Körper gewinnt netto 1,8 L, weil alle Säfte zurückgewonnen werden.",
+          "Der Körper verliert netto 6,7 L, weil die Säfte den Körper verlassen haben."
+        ],
+        "correct": 0,
+        "solution": "In den Verdauungstrakt gelangen 8,5 L. Die Darmwand nimmt 7,1 + 1,3 = 8,4 L auf, also bleiben 0,1 L für den Abgang. Von den zugeführten 8,5 L kamen 6,7 L aus dem Körper. Für ihn ergibt der Austausch über den Verdauungstrakt netto 8,4 − 6,7 = 1,7 L. Andere Wege wie die Nieren sind hier ausgeklammert."
+      },
+      {
+        "chapter": "passage",
+        "prompt": "Zwölf unverdauliche Marker werden gleichzeitig geschluckt. Die Tabelle zeigt, wie viele seit der jeweils vorigen Kontrolle neu ausgeschieden wurden. Ein Team setzt die Kontrollzeiten als genaue Passagezeiten an. Berechne den so geschätzten Mittelwert. In welche Richtung kann er abweichen? Bestimme auch eine untere Grenze mit den Intervallanfängen. Was weißt du über den ersten Marker?",
+        "table": [
+          [
+            "Kontrolle nach",
+            "Neu erfasst"
+          ],
+          [
+            "18 h",
+            "3"
+          ],
+          [
+            "36 h",
+            "6"
+          ],
+          [
+            "60 h",
+            "3"
+          ]
+        ],
+        "solution": "Mit den Intervallenden erhältst du (3 × 18 + 6 × 36 + 3 × 60) ÷ 12 = 37,5 Stunden. Diese Rechnung verschiebt jeden früheren Durchgang ans Ende seines Intervalls und kann das Mittel deshalb überschätzen. Die Anfänge ergeben die untere Grenze (3 × 0 + 6 × 18 + 3 × 36) ÷ 12 = 18 Stunden. Der erste Marker ist spätestens nach 18 Stunden durch. Sein genauer Zeitpunkt ist unbekannt.",
+        "rubric": [
+          "Ich gewichte die Kontrollzeiten mit den neu erfassten Markern.",
+          "Ich berechne die untere Grenze und erkläre, warum die erste Schätzung eine Obergrenze ist.",
+          "Ich grenze den ersten Durchgang zeitlich ein, ohne ihm den Mittelwert zuzuschreiben."
+        ]
+      },
+      {
+        "chapter": "acids",
+        "prompt": "In zwei stationären Dickdarmmodellen entsteht Butyrat ausschließlich durch mikrobielle Bildung. Die Tabelle enthält alle Abgänge in mmol pro Tag. Ein Team deutet gleiche Restmengen als gleiche Bildung und setzt die gesamte Aufnahme durch die Schleimhaut mit der Abgabe ins Pfortaderblut gleich. Prüfe beide Schlüsse. Berechne auch, welcher Anteil der Bildung jeweils von der Schleimhaut aufgenommen wird.",
+        "table": [
+          [
+            "Abgang",
+            "A",
+            "B"
+          ],
+          [
+            "Aufnahme durch Schleimhaut",
+            "76",
+            "111"
+          ],
+          [
+            "Verbrauch durch Mikroben",
+            "8",
+            "3"
+          ],
+          [
+            "Rest am Ausgang",
+            "6",
+            "6"
+          ]
+        ],
+        "solution": "Bei konstantem Bestand muss die Bildung alle Abgänge ersetzen. In A sind das 76 + 8 + 6 = 90 mmol/Tag, in B 111 + 3 + 6 = 120 mmol/Tag. Die Restmenge ist gleich, obwohl B ein Drittel mehr bildet. Die Schleimhaut nimmt in A 76 ÷ 90 ≈ 84,4 % und in B 111 ÷ 120 = 92,5 % auf. Ihre Zellen können Butyrat selbst zur Energiegewinnung abbauen. Die Menge, die unverändert ins Pfortaderblut gelangt, ist damit noch unbekannt.",
+        "rubric": [
+          "Ich begründe, warum sich die Bildung aus den Abgängen ergibt.",
+          "Ich berechne beide Bildungsraten und prüfe den Schluss aus den Restmengen.",
+          "Ich bestimme beide Aufnahmeanteile mit der richtigen Bezugsgröße.",
+          "Ich erkläre den Unterschied zwischen Aufnahme in die Schleimhaut und Weitergabe ins Blut."
+        ]
+      },
+      {
+        "chapter": "marker",
+        "prompt": "Zwei Mahlzeiten liefern jeweils 60 g Protein und 1,5 g eines unverdaulichen Markers. Die Tabelle zeigt repräsentative Teilproben vom Ende des Dünndarms. Nimm an, dass der gesamte Marker diesen Ort erreicht. Berechne beide Proteinmengen, die den Dünndarm verlassen, und die scheinbare ileale Verdaulichkeit. Eine unabhängige Messung ergibt für den gesamten Abfluss in A 3 g und in B 6 g körpereigenes Protein. Bleibt der Unterschied nach dieser Korrektur bestehen? Nenne eine Voraussetzung für die Hochrechnung.",
+        "table": [
+          [
+            "Probe",
+            "Protein",
+            "Marker"
+          ],
+          [
+            "A",
+            "1,80 g",
+            "0,30 g"
+          ],
+          [
+            "B",
+            "2,40 g",
+            "0,30 g"
+          ]
+        ],
+        "solution": "Der Faktor ist in beiden Fällen 1,5 ÷ 0,30 = 5. Aus A gelangen 1,8 × 5 = 9 g Protein weiter, aus B 2,4 × 5 = 12 g. Scheinbar verdaulich sind (60 − 9) ÷ 60 = 85 % und (60 − 12) ÷ 60 = 80 %. Nach Abzug von 3 bzw. 6 g bleiben jeweils 6 g aus der Mahlzeit. Damit ergeben sich in beiden Fällen 90 %. Der ursprüngliche Abstand verschwindet unter diesen Annahmen. Der Marker muss sich so mit dem Inhalt bewegen, dass die Probe das Verhältnis von Protein zu Marker über den gesamten Messzeitraum abbildet.",
+        "rubric": [
+          "Ich rechne beide Proben mit dem Markerverhältnis auf den gesamten Abfluss hoch.",
+          "Ich bestimme die scheinbare ileale Verdaulichkeit beider Mahlzeiten.",
+          "Ich korrigiere den Abfluss um die körpereigenen Beiträge und vergleiche die Ergebnisse.",
+          "Ich begründe eine Voraussetzung für die Übertragbarkeit des Verhältnisses."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "Nach zwei Brotsorten steigt die Glukosekonzentration in einem Modell in zehn Minuten jeweils von 4,5 auf 5,5 mmol/L. Das Volumen bleibt bei 4 L. Die Tabelle zeigt unabhängig bestimmte mittlere Raten in mmol/min. Der Zufluss aus dem Brot ist der Anteil, der nach Darm und Leber im Körperkreislauf erscheint. Ergänze die beiden fehlenden Werte. Beweist der gleiche Anstieg eine gleich schnelle Stärkespaltung? Schlage eine Messung mit markierter Stärke vor und benenne eine Grenze ihrer Aussage.",
+        "table": [
+          [
+            "Fluss",
+            "A",
+            "B"
+          ],
+          [
+            "Aus Brot",
+            "2,1",
+            "?"
+          ],
+          [
+            "Körpereigener Zufluss",
+            "0,7",
+            "0,5"
+          ],
+          [
+            "Entnahme",
+            "?",
+            "3,2"
+          ]
+        ],
+        "solution": "In beiden Fällen kommen netto 4 × (5,5 − 4,5) = 4 mmol hinzu, also 0,4 mmol/min. Für A beträgt die Entnahme 2,1 + 0,7 − 0,4 = 2,4 mmol/min. Für B beträgt der Zufluss aus Brot 0,4 + 3,2 − 0,5 = 3,1 mmol/min. Bei B gleichen höhere Entnahme und geringere körpereigene Zufuhr den zusätzlichen Zufluss aus Brot aus. Man könnte Stärke mit ¹³C markieren und den zeitlichen Verlauf der markierten Glukose im Blut verfolgen. Das zeigt, wann Kohlenstoff aus dem Brot im Kreislauf erscheint. Magenentleerung, Aufnahme und Verarbeitung in der Leber beeinflussen den Verlauf ebenfalls. Die Geschwindigkeit der Spaltung allein ist damit nicht bestimmt.",
+        "rubric": [
+          "Ich rechne die Konzentrationsänderung in eine mittlere Nettoänderung der Menge pro Minute um.",
+          "Ich bestimme die fehlende Entnahme bei A und den fehlenden Zufluss bei B.",
+          "Ich erkläre, wie unterschiedliche Flüsse denselben Anstieg ergeben.",
+          "Ich beschreibe eine Messung der Herkunft und eine Grenze für die Aussage über die Spaltung."
+        ]
+      }
+    ]
+  }
+]

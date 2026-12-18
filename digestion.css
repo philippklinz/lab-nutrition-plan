@@ -170,3 +170,42 @@
   .pin.selected, .toggle-labels[aria-pressed="true"] { outline: 2px solid Highlight; }
   .plot svg, .inset svg { forced-color-adjust: none; }
 }
+
+/* Course overview and atlas. The large map retains its own coordinate system. */
+.atlas-link {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 700;
+  min-height: 44px;
+  margin-top: .6rem;
+}
+.atlas-guide summary { padding-block: .9rem; color: var(--mo-accent-active); }
+.atlas-guide p { max-width: 72ch; }
+.toggle-labels svg { width: 20px; height: 16px; }
+.digestive-cover text {
+  font-size: 20px;
+  text-anchor: middle;
+  fill: #e4f6fb;
+}
+.digestive-cover .gold { fill: var(--gold); }
+.digestive-views {
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+.digestive-views button { flex: 1 1 auto; }
+.digestive-views [aria-pressed="true"] {
+  color: #0c3031;
+  background: var(--mint);
+  border-color: var(--mint);
+}
+.digestive-plate [data-scene] p { color: #d3e6ee; line-height: 1.55; }
+.digestive-plate [data-scene] svg { margin-bottom: .85rem; }
+.digestive-plate .muted { fill: #a0cee3; }
+@media (max-width: 60rem) {
+  .digestive-cover { max-width: 32rem; margin-inline: auto; }
+  .digestive-cover text { font-size: 24px; }
+}
+@media (max-width: 38rem) {
+  .digestive-cover text { font-size: 26px; }
+}

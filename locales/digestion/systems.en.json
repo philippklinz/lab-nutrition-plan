@@ -1,0 +1,292 @@
+[
+  {
+    "id": "water",
+    "short": "Water in the gut",
+    "title": "Where do the nearly nine litres of water absorbed by the gut come from?",
+    "lead": "In our example, only two litres of water enter the digestive tract with food and drink. Yet the gut absorbs nearly nine litres. The first bite of bread offers a clue to where the extra litres come from.",
+    "body": "In the mouth, saliva adds water to the bread. Gastric juice, bile and fluids from the pancreas and intestinal wall follow. How does this water get back into the tissues?",
+    "steps": [
+      [
+        "Water moves in both directions",
+        "Imagine a barrier that lets water pass but holds back dissolved sugar molecules. One side contains more dissolved sugar per litre. At equal pressure, water molecules cross the barrier in both directions. Overall, more water moves to the side with the higher sugar concentration. This net movement of water through a selectively permeable barrier is called osmosis."
+      ],
+      [
+        "How sodium absorption helps",
+        "In the small intestine, sodium ions enter epithelial cells together with glucose via the transporter SGLT1. On the tissue side, the sodium–potassium pump moves sodium out of the cell. Glucose also leaves on that side. The transport of dissolved particles creates local concentration differences. Water can follow into the tissue both through the cells and between them. From there it enters the blood."
+      ],
+      [
+        "What reaches the large intestine",
+        "For one example day, assume 2 litres of water from outside and 7 litres from digestive fluids. Of the 9 litres in total, the small intestine returns 7.5 litres to the body. The remaining 9 − 7.5 = 1.5 litres reach the large intestine. Its lining also absorbs salt and water. If it absorbs 1.4 litres, 0.1 litres or 100 millilitres leave the body with the remaining gut contents."
+      ]
+    ],
+    "example": [
+      "How much water has the body gained?",
+      "Across the intestinal wall, 7.5 + 1.4 = 8.9 litres move into the tissues. The body itself had supplied 7 litres. The gain through the digestive tract is therefore 8.9 − 7 = 1.9 litres. As a check, accounting for water crossing the outer boundary gives the same answer, 2 − 0.1 = 1.9 litres. Other losses, such as water lost through the skin, belong in a balance for the whole body."
+    ],
+    "check": [
+      "Suppose an extra 0.3 litres reach the large intestine and it absorbs an extra 0.1 litres. How much water is left now?",
+      "The large intestine receives 1.5 + 0.3 = 1.8 litres and absorbs 1.4 + 0.1 = 1.5 litres. This leaves 0.3 litres. The large intestine has compensated for part of the reduction in absorption in the small intestine."
+    ],
+    "related": [
+      [
+        "Physics · Osmotic pressure",
+        "How much extra pressure would the side with the higher sugar concentration need to stop the net flow of water? This pressure difference measures the osmotic effect of the dissolved particles."
+      ]
+    ],
+    "sources": [
+      [
+        "Kiela and Ghishan · Intestinal absorption and secretion",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956471/"
+      ],
+      [
+        "Ion transport and intestinal water balance",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4427515/"
+      ],
+      [
+        "Osmosis and water movement across membranes",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK557609/"
+      ]
+    ]
+  },
+  {
+    "id": "passage",
+    "short": "Transit time",
+    "title": "When has a bite of bread passed through the digestive tract?",
+    "lead": "Much of the starch has already been broken down into glucose and absorbed in this form in the small intestine. Even the remaining solid particles reach the end of the gut at different times. There are several useful ways to describe the duration of the journey.",
+    "body": "The time it takes a particular component to travel between two specified points is called its transit time. Here we follow small, easily identifiable particles from ingestion until they leave the body. We call these particles markers.",
+    "steps": [
+      [
+        "Mixing, storing and moving on",
+        "Short sections of the large intestine contract and mix the contents. Other contractions travel further, moving larger amounts at a time. Between movements, the large intestine can store material. As the final section, the rectum, fills, its wall stretches and triggers a reflex to empty it. An outer ring of muscle called a sphincter allows emptying to be postponed for a while."
+      ],
+      [
+        "What the first marker tells us",
+        "Imagine ten markers swallowed at the same time. They resist digestion and absorption and are intended to travel with the solid residue. The first marker to reappear gives the shortest of the ten measured times. The mean must also account for later markers. Differences in size or density can make a marker travel differently from the food residue being studied."
+      ],
+      [
+        "An exact time or a time window?",
+        "If you count newly recovered markers every 24 hours, you only have a time window for each marker. A marker counted on day two could have left the body just after hour 24 or as late as hour 48. Assigning every marker the end of its time window gives an upper bound on the mean."
+      ]
+    ],
+    "example": [
+      "Two early, five later, three last",
+      "Suppose we know the exact times. Two markers leave the body after 24 hours, five after 48 and three after 72. Each time counts once for every marker in that group. The weighted mean is (2 × 24 + 5 × 48 + 3 × 72) ÷ 10 = 50.4 hours. By 48 hours, 2 + 5 = 7 of the 10 markers have already passed."
+    ],
+    "check": [
+      "Now all you know is that the three daily counts were 2, 5 and 3 new markers. What lower bound do you get from the start of each time window?",
+      "The windows start at 0, 24 and 48 hours. That gives (2 × 0 + 5 × 24 + 3 × 48) ÷ 10 = 26.4 hours. These data cannot locate the actual mean any more precisely within the bounds of 26.4 and 50.4 hours."
+    ],
+    "related": [
+      [
+        "Statistics · Median",
+        "Sort the ten exact times. With an even number of observations the median is the mean of the two middle values. The fifth and sixth times are both 48 hours. The median stays the same if only the final three markers arrive later."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Colonic movements and the defaecation reflex",
+        "https://openstax.org/books/anatomy-and-physiology/pages/23-5-the-small-and-large-intestines"
+      ],
+      [
+        "Cummings et al. · Measuring mean transit time in humans",
+        "https://gut.bmj.com/content/17/3/210"
+      ]
+    ]
+  },
+  {
+    "id": "microbes",
+    "short": "Microbes in the colon",
+    "title": "How do bacteria still obtain energy from what remains of the bread?",
+    "lead": "Some gut bacteria have enzymes that can break down even hard-to-reach components of bread. What one species releases can feed another.",
+    "body": "The community of microorganisms in the intestine is called the gut microbiota. Which substances are produced from a piece of bread depends on what reaches the large intestine and which species can process it.",
+    "steps": [
+      [
+        "What makes it this far",
+        "Dietary fibre in bread includes parts of plant cell walls. Some starch can also escape digestion in the small intestine. This is called resistant starch. In coarse pieces of grain, for example, intact cell walls can limit access by amylase. The word “resistant” describes what happens in the small intestine. It tells us little about the subsequent breakdown by bacteria."
+      ],
+      [
+        "What fermentation means",
+        "Some bacteria split long carbohydrate chains and take up the fragments. Further reactions can release energy for the bacteria without using oxygen. This process is called fermentation. Depending on the species, products include acetate, propionate and butyrate. These are the electrically charged forms of short-chain fatty acids with two, three and four carbon atoms respectively. Some of the carbon also ends up in new bacterial cells."
+      ],
+      [
+        "When one species feeds another",
+        "The bacterium Ruminococcus bromii can attack starch particles that are difficult to break down. This makes smaller chains of sugar units available to other species. Eubacterium rectale can use these fragments and produce butyrate. The use of one microorganism’s products by another is called cross-feeding. A species can therefore promote butyrate formation even if it makes none itself."
+      ]
+    ],
+    "example": [
+      "Ten starch sources in the laboratory",
+      "Teichmann and Cockburn compared ten different starch sources in the laboratory. They used samples of gut microbiota from ten people for fermentation. The amount of butyrate produced depended both on the starch source and on the microbial community. The amount of resistant starch alone is insufficient to predict the result."
+    ],
+    "check": [
+      "A culture with two bacterial species produces more butyrate from resistant starch than a culture of the second species alone. Does this prove the first species makes butyrate?",
+      "The first species might supply the second with smaller chains of sugar units. Test the first species on its own as well. Also check whether the second makes more butyrate when supplied with the breakdown products of the first."
+    ],
+    "related": [
+      [
+        "Microbiology · Pure and mixed cultures",
+        "A pure culture contains just one species. A comparison with a mixed culture can reveal whether the partners together do something that neither does alone. Matching starting amounts and conditions makes the results easier to compare."
+      ]
+    ],
+    "sources": [
+      [
+        "How gut microbes break down complex carbohydrates",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3463488/"
+      ],
+      [
+        "Ze et al. · The role of Ruminococcus bromii in resistant starch breakdown",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3400402/"
+      ],
+      [
+        "Teichmann and Cockburn · Comparing ten starch sources across microbial communities",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117019/"
+      ]
+    ]
+  },
+  {
+    "id": "acids",
+    "short": "Short-chain fatty acids",
+    "title": "How much of what fermentation produces reaches the blood?",
+    "lead": "A molecule of butyrate can form in the colon, enter a cell of the intestinal lining and provide energy for that cell. The body has then used the molecule even if it never appears in a blood sample from the arm.",
+    "body": "Acetate, propionate and butyrate belong to the short-chain fatty acids. To trace their path, distinguish production inside the gut, uptake by the lining and delivery to the rest of the circulation.",
+    "steps": [
+      [
+        "Across the lining",
+        "In the colon, a large proportion of these substances occur as negatively charged particles. The lipid-rich cell membrane forms a barrier to them. Transport proteins can bring them in together with a positively charged particle such as a sodium ion. The uncharged acid form can also cross the membrane by diffusion."
+      ],
+      [
+        "What happens before blood reaches the arm",
+        "The epithelial cells of the colon use butyrate in particular for energy. What they release unchanged into the blood travels through the portal vein to the liver. The liver processes much of the propionate. A larger fraction of acetate reaches the rest of the circulation. The concentration in an arm vein also depends on how quickly other tissues remove the substance from the blood."
+      ],
+      [
+        "What remains in the gut",
+        "Consider one fatty acid over a day. If the total amount inside the gut stays constant, the amount newly formed must leave the gut or be converted into other substances over the same period. This is called a steady state. The lining absorbs some, other microbes use some and the rest leaves the body with the gut contents."
+      ]
+    ],
+    "example": [
+      "A daily balance in millimoles",
+      "In a fictional example, bacteria produce 100 mmol of a fatty acid per day. The lining absorbs 90 mmol. Other microbes convert 5 mmol into other substances. This leaves 100 − 90 − 5 = 5 mmol to leave the body with the gut contents. Absorption accounts for 90 ÷ 100 = 90%. How much of that leaves the liver unchanged remains unknown."
+    ],
+    "check": [
+      "If 5 mmol leave the body each day, does that prove the microbes produced 100 mmol? Find another steady-state balance.",
+      "Production of 80 mmol, absorption of 70 mmol and microbial conversion of 5 mmol also leave 80 − 70 − 5 = 5 mmol. A concentration alone would be even harder to interpret. You would need the corresponding volume to work out the amount excreted."
+    ],
+    "related": [
+      [
+        "Isotope labelling",
+        "Boets and colleagues delivered fatty acids labelled with heavier carbon atoms to the colons of twelve people. They estimated that about 36% of the acetate, 9% of the propionate and 2% of the butyrate became available in the systemic circulation as the respective fatty acid. Each percentage refers to the amount of that substance delivered."
+      ]
+    ],
+    "sources": [
+      [
+        "Transport of short-chain fatty acids across the intestinal lining",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9079705/"
+      ],
+      [
+        "Boets et al. · Tracing fatty acids from the colon to the systemic circulation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233652/"
+      ],
+      [
+        "Interpreting measurements of short-chain fatty acids",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6587520/"
+      ]
+    ]
+  },
+  {
+    "id": "marker",
+    "short": "Ileal digestibility",
+    "title": "How much of a nutrient reaches the end of the small intestine?",
+    "lead": "A sample from the small intestine contains little of the nutrient under investigation. Perhaps much of it has already been absorbed. Or perhaps the sample simply contains a lot of water. How can we account for that dilution?",
+    "body": "The final section of the small intestine is called the ileum. The fraction of a nutrient consumed that has disappeared from the gut contents by the end of this section is called its apparent ileal digestibility. “Ileal” tells you where the measurement is taken. A calculation will show why “apparent” matters.",
+    "steps": [
+      [
+        "A known amount for comparison",
+        "The model meal contains 80 g of a nutrient and 2 g of a marker. The body can neither break down nor absorb this marker. Initially there are 80 ÷ 2 = 40 g of nutrient per gram of marker. Adding water dilutes both substances in the same proportion. Their ratio stays constant."
+      ],
+      [
+        "From the sample to the total",
+        "At the end of the ileum a sample contains 4 g of nutrient per gram of marker. Suppose all the marker reaches this point and the sample represents the ratio over the entire passage. The 2 g of marker therefore pass the sampling point together with 2 × 4 = 8 g of nutrient. A single sample can mislead if the two substances move at different speeds."
+      ],
+      [
+        "Where the remainder can come from",
+        "When measuring the building blocks of protein, some come from the body’s own digestive enzymes or mucus. These contributions are called endogenous. Counting them as undigested food underestimates the digestibility of the protein that was eaten. Further along in the colon, microbes can also consume amino acids or produce new ones. This is why the sampling site matters."
+      ]
+    ],
+    "example": [
+      "From the remainder to the fraction that disappeared",
+      "With an intake of 80 g and a measured outflow of 8 g, the difference is 80 − 8 = 72 g. Apparent digestibility is 72 ÷ 80 = 0.90 or 90%. Suppose 2 g of the 8 g came from the body. That leaves only 6 g from the meal. After this correction the result is (80 − 6) ÷ 80 = 92.5%."
+    ],
+    "check": [
+      "A smaller sample contains 2 g of nutrient and 0.5 g of marker. How does apparent digestibility change for the same meal?",
+      "The ratio is 2 ÷ 0.5 = 4 g of nutrient per gram of marker. Scaling up to the 2 g of marker in the meal again gives 8 g of nutrient. Apparent digestibility remains at 90%."
+    ],
+    "related": [
+      [
+        "Sampling and weighting",
+        "If two samples contain different amounts of marker, add the nutrient amounts and divide by the sum of the marker amounts. This weights each sample’s ratio according to the amount of marker it contains."
+      ]
+    ],
+    "sources": [
+      [
+        "Hodgkinson · Apparent and true digestibility at the end of the small intestine",
+        "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1407604/full"
+      ],
+      [
+        "Distinguishing dietary and endogenous protein using isotopes",
+        "https://pubmed.ncbi.nlm.nih.gov/37207803/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "A bread experiment",
+    "title": "Do identical blood glucose curves prove that two breads are digested at the same rate?",
+    "lead": "Two breads provide the same amount of starch. One uses finely milled wheat, the other contains coarse pieces of grain. Even if blood glucose concentration follows the same course after both meals, the starch may have broken down at different rates.",
+    "body": "A blood glucose curve shows glucose concentration at a series of times. Multiply the concentration in mmol/L by the volume in litres to obtain the amount in mmol. What changes this amount during digestion?",
+    "steps": [
+      [
+        "From the gut to the circulation",
+        "Gastric emptying helps determine when starch reaches the small intestine. There it is broken down to glucose in several steps. The intestinal wall and liver can use or store some of the absorbed glucose on its first passage through them. Only the remainder initially appears as glucose from the meal in the wider circulation."
+      ],
+      [
+        "What changes the concentration",
+        "Imagine a well-mixed compartment with 25 mmol of glucose and a constant volume of fluid. Each minute 2 mmol enter from the bread and 1 mmol from the body’s own sources such as the liver. Tissues take up 3 mmol. The change is 2 + 1 − 3 = 0 mmol/min. If these rates hold for ten minutes, the amount is still 25 + 10 × 0 = 25 mmol. The concentration stays the same."
+      ],
+      [
+        "Recognising glucose from the bread",
+        "Carbon occurs in forms of different masses called isotopes. The heavier, non-radioactive form ¹³C can be used to label starch. The label then shows up in glucose from the bread. Glucose with a different label enters the blood directly at a known rate. By modelling how both labels change over time, researchers can estimate how much glucose enters from the food and from the body and how much leaves the circulation."
+      ],
+      [
+        "What two studies found",
+        "Eelderink and colleagues compared two wheat breads in ten men. In one bread, broken wheat kernels replaced 85% of the flour. Blood glucose curves and estimated glucose flows were similar. A separate comparison of bread and pasta also found similar blood glucose curves. Yet glucose from the pasta appeared in the blood more slowly. Uptake by tissues relative to the glucose concentration was lower too."
+      ]
+    ],
+    "example": [
+      "Two routes to the same reading",
+      "With a second model meal, only 1 mmol from the food reaches the circulation each minute. The body again supplies 1 mmol. If tissues take up 2 mmol, the change is 1 + 1 − 2 = 0 mmol/min. Over ten minutes, a total of 10 instead of 20 mmol has entered from the food. Both cases still leave 25 mmol in the compartment."
+    ],
+    "check": [
+      "The label reveals less glucose from the coarser bread in the blood at first. How could you test whether the stomach is delivering less starch in this period?",
+      "Also measure how fast the solid portion leaves the stomach after each bread in the same people. If gastric emptying is similar, possible explanations include starch breakdown, uptake across the intestinal lining and processing in the liver. What a cell does with the glucose it has taken up is part of metabolism, the subject of Lab 02."
+    ],
+    "related": [
+      [
+        "Experimental design · Crossover study",
+        "Each person receives both breads on separate days in a randomly assigned order. Compare results within each person. Keep starch content, accompanying foods and physical activity as similar as possible."
+      ]
+    ],
+    "sources": [
+      [
+        "Eelderink et al. · Comparing wheat breads with different particle sizes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5346412/"
+      ],
+      [
+        "Eelderink et al. · Comparing glucose from bread and pasta",
+        "https://pubmed.ncbi.nlm.nih.gov/22990033/"
+      ],
+      [
+        "How first-pass uptake affects blood glucose measurements",
+        "https://journals.physiology.org/doi/full/10.1152/ajpendo.2001.281.2.E261"
+      ]
+    ]
+  }
+]

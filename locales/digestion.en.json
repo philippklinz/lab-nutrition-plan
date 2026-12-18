@@ -4,7 +4,7 @@
   "label": "Lab 01 / Digestion",
   "headline": "What happens to a bite of",
   "accent": "bread?",
-  "intro": "Choose an organ in the drawing or follow the bite one step at a time.",
+  "intro": "A bite of bread changes as you chew it and digest it. What breaks down its starch, how does glucose cross the gut wall and how can we measure the process?",
   "map": "Digestive system",
   "mapDescription": "The head is shown in profile and the torso from the front. Select a label to explore an organ.",
   "labels": "Labels",
@@ -17,13 +17,11 @@
   "start": "Start again",
   "return": "Return to",
   "position": "of",
-  "noScript": "All organ descriptions follow the diagram. Select a label to jump to the corresponding section.",
   "footer": "Nutrition / 01 Digestion",
   "read": "Reading the diagram",
   "orientation": "The head is shown in profile and the torso from the front. The right side of the body is on your left. The shapes and positions are simplified to make the organs visible. The intestinal loops represent a much longer passage.",
   "meaning": "Seven stops trace the path through the digestive tract. Four additional organs supply or store digestive juices. The bite itself never enters these organs.",
   "scale": "The close-ups use different scales. The steps show the order of events, not their duration.",
-  "sources": "Sources and further reading",
   "organs": {
     "mouth": {
       "name": "Mouth",
@@ -146,5 +144,107 @@
       "question": "What happens to the remaining starch?",
       "answer": "Pancreatic amylase continues the breakdown of starch in the small intestine. Bicarbonate in pancreatic juice helps neutralise acid from the stomach."
     }
+  },
+  "atlasNote": "All organ descriptions follow the diagram. Select a label to jump to the corresponding section.",
+  "parts": [
+    "From a bite to a swallow",
+    "Oesophagus and stomach",
+    "Digestion in the small intestine",
+    "Absorption into the body",
+    "Large intestine and measurement"
+  ],
+  "path": "32 chapters · 3 final tests",
+  "testTitle": "How well do you understand digestion?",
+  "openAtlas": "Go to the organ atlas",
+  "labelling": [
+    "Bread",
+    "Starch chain",
+    "Glucose",
+    "Gut wall"
+  ],
+  "interpret": "Explain the result",
+  "connections": {
+    "starch": [
+      [
+        "Lab 04 · Sugars and starch",
+        "04_carbohydrates.html#basics"
+      ]
+    ],
+    "peptides": [
+      [
+        "Lab 06 · Proteins",
+        "06_proteins.html#protein"
+      ]
+    ],
+    "lipolysis": [
+      [
+        "Lab 05 · Fats",
+        "05_fats.html"
+      ]
+    ],
+    "marker": [
+      [
+        "Lab 03 · Metabolisable energy",
+        "03_energy.html#usable"
+      ]
+    ],
+    "evidence": [
+      [
+        "Lab 02 · Metabolism",
+        "02_metabolism.html#metabolism"
+      ]
+    ],
+    "lymph": [
+      [
+        "Lab 02 · Transport in the body",
+        "02_metabolism.html#transport"
+      ]
+    ],
+    "atlas": [
+      [
+        "NIDDK · Your Digestive System & How It Works",
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+      ],
+      [
+        "Gesundheitsportal Österreich · Mund und Speiseröhre",
+        "https://www.gesundheit.gv.at/krankheiten/verdauung/info/mund-speiseroehre.html"
+      ],
+      [
+        "IQWiG · Magen",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-der-magen.html"
+      ],
+      [
+        "IQWiG · Darm",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-der-darm.html"
+      ],
+      [
+        "IQWiG · Darmentleerung",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-die-darmentleerung.html"
+      ],
+      [
+        "IQWiG · Leber",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-die-leber.html"
+      ],
+      [
+        "IQWiG · Gallenblase",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-die-gallenblase.html"
+      ],
+      [
+        "IQWiG · Bauchspeicheldrüse",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-die-bauchspeicheldruese.html"
+      ],
+      [
+        "OpenStax · The Mouth, Pharynx, and Esophagus",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+      ],
+      [
+        "OpenStax · Chemical Digestion and Absorption",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "Flint, Louis & Duncan (2024) · Microbial fermentation in the human colon",
+        "https://doi.org/10.3934/microbiol.2024016"
+      ]
+    ]
   }
 }

@@ -1,0 +1,316 @@
+[
+  {
+    "id": "waves",
+    "short": "Peristalsis",
+    "title": "How does a mouthful reach your stomach even when you lie down?",
+    "lead": "Once the bread enters your oesophagus, the muscular wall takes over. Gravity can help when you are upright. Even when you are lying down, the oesophagus can propel a mouthful by its own muscular action.",
+    "body": "Imagine measuring the width of your oesophagus at several points at once. Ahead of the bolus the muscles relax and the wall can expand. Behind it the wall contracts.",
+    "steps": [
+      [
+        "How a wave forms",
+        "Muscles arranged in rings narrow the oesophagus behind the bolus. Pressure rises there. The bolus moves into the relaxed section ahead. As it passes, that section also contracts behind it. This travelling sequence of muscular movements is called peristalsis. The narrowing travels because successive sections of muscle contract in turn."
+      ],
+      [
+        "Opening the way into the stomach",
+        "The sphincter at the upper end of the oesophagus has already closed again after swallowing. At the lower end a second zone of muscle normally keeps the entrance to the stomach largely closed. When you swallow, this lower sphincter relaxes before the bolus arrives. It then tightens again, making it harder for stomach contents to flow back."
+      ],
+      [
+        "What a pressure sensor detects",
+        "A sensor records when the pressure peaks at its location. Two such readings at a known distance apart let you calculate the speed of the pressure wave. The front of the bolus may already have moved ahead. To track the food itself you would need another observation, such as a sequence of images showing its progress."
+      ],
+      [
+        "How mixing differs from propulsion",
+        "Further on in the small intestine, short neighbouring sections can narrow in turn. They divide up the contents and move them back and forth. This movement is called segmentation. It can thoroughly mix food with digestive juices even when the food makes little progress along the intestine."
+      ]
+    ],
+    "example": [
+      "A wave travelling twenty centimetres",
+      "In the model the wave travels 2.5 centimetres per second, written 2.5 cm/s. Divide the distance by the speed. For 20 cm this gives 20 cm / (2.5 cm/s) = 8 s. At this steady speed, the wave travels 10 cm in half the time."
+    ],
+    "check": [
+      "At two points 12 cm apart the pressure peaks 4 s apart. What can you calculate from this information?",
+      "The average speed of the pressure wave over this distance is 12 cm / 4 s = 3 cm/s. When the first piece of bread reached the second point remains unknown."
+    ],
+    "related": [
+      [
+        "Physics · Wave propagation",
+        "On a rope you can follow a single marked spot and the crest of a wave separately. They move in different ways."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · The oesophagus and its sphincters",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+      ],
+      [
+        "OpenStax · Peristalsis, segmentation and nerves of the gut wall",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation"
+      ],
+      [
+        "Mittal et al. · Distension and pressure waves in the oesophagus",
+        "https://pubmed.ncbi.nlm.nih.gov/32755311/"
+      ]
+    ]
+  },
+  {
+    "id": "mixing",
+    "short": "Mixing in the stomach",
+    "title": "Why does bread move back and forth in the stomach?",
+    "lead": "A wave in the oesophagus has brought the bread into the stomach. Waves also travel through the stomach wall towards the exit. Much of the contents often flows back in the opposite direction.",
+    "body": "This return flow helps break bread into smaller pieces and mix them with gastric juice. To achieve this, different parts of the stomach have to contract at different times.",
+    "steps": [
+      [
+        "How the stomach makes room",
+        "When you swallow and as the stomach fills, its upper part relaxes. The dome of the stomach, called the fundus, and the adjoining part of the stomach body can expand. The volume can increase considerably while pressure inside the stomach rises very little at first. This adjustment is called gastric accommodation."
+      ],
+      [
+        "What happens at the exit",
+        "A wide region called the antrum lies just before the exit. A wave progressively narrows it, driving the contents towards the pyloric sphincter, a ring of muscle at the entrance to the duodenum. When the opening is wide enough, a small portion passes through. If the outlet narrows while the antrum keeps contracting, the remaining contents flow back through the moving constriction towards the body of the stomach. This is called retropulsion."
+      ],
+      [
+        "How the pieces break up",
+        "During the return flow, neighbouring layers of liquid move at different speeds. They exert different forces on the two sides of a softened piece of bread. It can change shape and break apart. Gastric juice reaches the newly exposed surfaces. The mixture of broken-up food and digestive juice is called chyme."
+      ],
+      [
+        "Why a sip of water can arrive first",
+        "Liquid and small particles pass through the pyloric sphincter more easily. Larger pieces often stay in the stomach for further mixing. The opening changes continually. What a liquid contains also affects how quickly it passes through."
+      ]
+    ],
+    "example": [
+      "Two movements in one measurement",
+      "In a model, 15 millilitres (ml) move towards the outlet during one wave. Of these, 3 ml enter the intestine. If none stays in this section, 15 − 3 = 12 ml flow back. Only 3 out of 15 ml, one fifth, have left the stomach."
+    ],
+    "check": [
+      "Does a strong wave in the antrum alone show that a large amount of chyme is entering the intestine?",
+      "No. When the pyloric sphincter is almost closed, a strong wave may mainly increase the return flow. You would also need to measure the flow through the outlet."
+    ],
+    "related": [
+      [
+        "Fluid mechanics · Shear",
+        "As neighbouring layers of liquid slide past one another, they exert forces parallel to their shared boundary. These forces can deform soft particles."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · The stomach wall, muscles and gastric juice",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach"
+      ],
+      [
+        "Gastric motility · Accommodation and retropulsion",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7203461/"
+      ],
+      [
+        "Camilleri · Gastric emptying and its hormonal control",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6615897/"
+      ]
+    ]
+  },
+  {
+    "id": "acidity",
+    "short": "Gastric acid and pH",
+    "title": "How can the stomach be acidic inside and still protect its surface?",
+    "lead": "You can measure different levels of acidity in the chyme and at the stomach wall at the same time. Gland cells secrete acid into the stomach. Other cells keep the liquid at their own surface close to neutral.",
+    "body": "To understand both processes we follow hydrogen ions. An ion is a particle with an electric charge. A hydrogen ion has one positive charge. We write it as H⁺. In water it is bound to water molecules.",
+    "steps": [
+      [
+        "How acid gets into the stomach",
+        "Glands in the stomach lining contain parietal cells. A protein in their cell membrane acts as a pump. It uses energy to move H⁺ out of the cell into the gland’s channel in exchange for positively charged potassium ions. Other proteins let negatively charged chloride ions (Cl⁻) enter the channel. H⁺ and Cl⁻ in water form hydrochloric acid. The channel opens into the stomach."
+      ],
+      [
+        "What one pH step means",
+        "The pH tells you how acidic a solution is. The key quantity is how effectively hydrogen ions act in the solution. This is called H⁺ activity. In dilute solutions it is approximately the concentration of H⁺ relative to a fixed reference value. When pH falls by one unit, activity increases tenfold. This kind of scale is called logarithmic."
+      ],
+      [
+        "Why the surface stays less acidic",
+        "Cells at the surface produce a layer of mucus that adheres to the lining. Liquid within it mixes very little with the moving chyme. The cells also release bicarbonate (HCO₃⁻) into the layer. Bicarbonate can bind H⁺, intercepting many of the hydrogen ions that enter. The pH rises as you move from the chyme towards the cell surface."
+      ],
+      [
+        "What the reading leaves open",
+        "Food contains substances that can take up hydrogen ions and release them again. They dampen changes in pH and are called buffers. A single pH reading cannot tell you how much acid the parietal cells have secreted in total. You are also missing the volume of liquid."
+      ]
+    ],
+    "example": [
+      "Two steps from pH 4 to pH 2",
+      "From pH 4 to pH 3 the H⁺ activity increases by a factor of 10. From 3 to 2 there is another factor of 10. At pH 2 the activity is therefore 10 × 10 = 100 times as high as at pH 4."
+    ],
+    "check": [
+      "You divide a well-mixed sample at pH 3 equally between two glasses. What halves and what stays the same?",
+      "Each glass contains half the liquid and half the original amount of acid. The composition per unit volume stays the same. You therefore still measure pH 3 in both glasses."
+    ],
+    "related": [
+      [
+        "Mathematics · Base-ten logarithms",
+        "The base-ten logarithm of a number is the power to which you raise 10 to obtain that number. For example, 0.01 = 10⁻². The pH is the negative base-ten logarithm of H⁺ activity. An activity of 0.01 therefore gives pH 2."
+      ]
+    ],
+    "sources": [
+      [
+        "Engevik et al. · Acid secretion and regulation of parietal cells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327232/"
+      ],
+      [
+        "IUPAC · pH and hydrogen ion activity",
+        "https://old.goldbook.iupac.org/html/P/P04524.html"
+      ],
+      [
+        "Allen and Flemström · Protection by mucus and bicarbonate",
+        "https://pubmed.ncbi.nlm.nih.gov/15591243/"
+      ]
+    ]
+  },
+  {
+    "id": "pepsin",
+    "short": "Protein and pepsin",
+    "title": "What does acid do to the protein in bread?",
+    "lead": "Wheat flour contains protein as well as starch. Both can consist of long chains. The units linked together in starch are sugars. The building blocks of a protein are called amino acids.",
+    "body": "Two neighbouring amino acids are joined by a chemical bond called a peptide bond. A protein may contain one or more folded chains. The shape of a chain and the bonds between its units can change independently of each other.",
+    "steps": [
+      [
+        "What survives unfolding",
+        "Many weak attractions between different parts of a chain help stabilise its folds. When parts of the chain take up H⁺, their electrical charges change. Some contacts break. The protein can then lose its original shape. This is called denaturation. All the peptide bonds can remain intact. Previously hidden sections can become accessible to enzymes."
+      ],
+      [
+        "How an enzyme becomes active in the stomach",
+        "Alongside acid-producing parietal cells, the gastric glands contain chief cells. These release an inactive precursor called pepsinogen. One section of the molecule blocks access to the site where the reaction should take place. In acidic conditions this section loosens and is cleaved off. The result is the active enzyme pepsin. It can activate more pepsinogen molecules."
+      ],
+      [
+        "What pepsin actually splits",
+        "Pepsin helps split certain peptide bonds within the chain using water. A long chain gives rise to shorter pieces called peptides. Which sites are accessible and which amino acids lie there affect cleavage. The pH also influences the activity of the enzyme."
+      ],
+      [
+        "How to test the effect of pH",
+        "Salelles and colleagues compared the effects of pig pepsin on egg white proteins and on casein from milk in a laboratory experiment. After three minutes the effect of pH on cleavage differed between the two samples. After two hours a similar fraction of bonds in the casein sample had been split across the range from pH 1 to 5. The results give no single pH threshold that applies to all foods."
+      ]
+    ],
+    "example": [
+      "A chain of nine units",
+      "An unbranched chain of nine amino acids has eight peptide bonds. It can still have eight after unfolding. If pepsin splits the bond between the fourth and fifth units, one piece has four amino acids and three bonds. The other has five amino acids and four bonds. That leaves 3 + 4 = 7 bonds intact."
+    ],
+    "check": [
+      "The same number of bonds have been split in two samples after two hours. Did the enzyme act at the same rate in both samples during the first few minutes?",
+      "That remains open. One sample could react faster at first while the other catches up later. To work out the initial rate you need measurements from the first few minutes."
+    ],
+    "related": [
+      [
+        "Experimental design · Time series",
+        "Repeated measurements show when two curves diverge or start to converge again. To compare rates you also need to know the duration of each measurement interval."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Peptide bonds, folding and denaturation",
+        "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      ],
+      [
+        "StatPearls · How pepsinogen becomes pepsin",
+        "https://www.ncbi.nlm.nih.gov/books/NBK537005/"
+      ],
+      [
+        "Salelles et al. · Pepsin at different pH values and digestion times",
+        "https://pubmed.ncbi.nlm.nih.gov/34788782/"
+      ]
+    ]
+  },
+  {
+    "id": "emptying",
+    "short": "Gastric emptying",
+    "title": "What does it mean if half is still in the stomach after 30 minutes?",
+    "lead": "Imagine following a sip of water through the stomach. Within a short time it mixes with gastric juice. The total volume of liquid in the stomach now tells you little about how much of the original sip remains.",
+    "body": "One way around this is to add a measurable substance called a marker to a test meal. It must travel with the part of the meal you want to study. To track pieces of bread it would need to stay attached to the solids.",
+    "steps": [
+      [
+        "Measuring the fraction left",
+        "In a method called scintigraphy, the marker emits a small amount of radiation. A camera measures the signal coming from the stomach region. The signal weakens even if the marker stays in one place. Correcting for this radioactive decay and other factors lets you estimate the amount of marker left. Divide this by the initial amount and multiply by 100. The result is percentage retention. Subtract it from 100% to get the percentage that has left the stomach."
+      ],
+      [
+        "What the half-emptying time describes",
+        "The time taken to reach 50% retention is called the half-emptying time. For a liquid containing no nutrients, we use 30 minutes as an illustration. Our model makes a further assumption. In each subsequent 30-minute interval half of the amount remaining at the start of that interval leaves the stomach."
+      ],
+      [
+        "Turning repeated halving into a formula",
+        "Call the elapsed time t and measure it in minutes (min). Write the retention at that time as R(t). The ratio t/(30 min) counts the halving intervals. The expression R(t) = 100 × (1/2)^(t/(30 min)) gives the numerical value as a percentage. The symbol ^ means ‘raised to the power of’. After 60 minutes the exponent is 2. Multiply by 1/2 twice. You can also calculate this exponential decline for fractions of an interval."
+      ],
+      [
+        "Why pieces of bread can give a different curve",
+        "Solid parts often need to be broken down first. An initial period when very little solid food leaves the stomach is called a lag phase. The nutrient content of a liquid also affects emptying. Knowing a single half-emptying time therefore leaves the shape of the curve open."
+      ]
+    ],
+    "example": [
+      "200 ml of a model liquid",
+      "During the first 30 minutes, 100 ml leave the stomach. From minute 30 to 60 another 50 ml leave, then a further 25 ml from minute 60 to 90. That leaves 25 out of 200 ml, or 12.5%. The absolute amounts leaving in each interval get smaller."
+    ],
+    "check": [
+      "A second liquid also has 50% retention after 30 minutes but only 10% after 60 minutes. Which model assumption fails?",
+      "The first halving fits. Of the 50% still present, 10/50 = 1/5 remains after the next interval. The model would predict half, or 25% of the original amount."
+    ],
+    "related": [
+      [
+        "Mathematics · Exponential functions",
+        "With a constant half-emptying time, half an interval gives a factor of √(1/2). The square root is the positive number that gives 1/2 when multiplied by itself. In our example about 70.7% remains after 15 minutes."
+      ]
+    ],
+    "sources": [
+      [
+        "Farrell · Measuring gastric emptying with labelled meals",
+        "https://pubmed.ncbi.nlm.nih.gov/31167827/"
+      ],
+      [
+        "Camilleri · Gastric emptying and its hormonal control",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6615897/"
+      ]
+    ]
+  },
+  {
+    "id": "signals",
+    "short": "Nerves and hormones",
+    "title": "How does the stomach know when to slow down delivery?",
+    "lead": "When a portion of chyme leaves the stomach it reaches the duodenum, the first section of the small intestine. Cells there respond to acid and food components. Their signals influence how soon the next portion follows.",
+    "body": "To understand this control, follow two processes separately. How much acid do the glands secrete? How much chyme do the muscles at the pylorus let through? A signal can affect either or both.",
+    "steps": [
+      [
+        "How nerves respond to stretching",
+        "When food stretches the stomach wall, sensitive nerve endings respond. A network of nerve cells in the wall of the digestive tract, the enteric nervous system, can process signals locally. Other signals travel along the vagus nerve to the brainstem and back. A reflex of this kind helps the upper stomach relax as it fills."
+      ],
+      [
+        "How gastrin stimulates acid secretion",
+        "A hormone is a messenger that travels through the blood to its target cells. When protein fragments reach certain cells in the antrum, these cells release the hormone gastrin. Gastrin stimulates other cells in the stomach lining to release histamine. This local messenger increases acid secretion by the parietal cells."
+      ],
+      [
+        "How acid slows its own production",
+        "As the contents of the antrum become more acidic, nearby cells release more of a messenger called somatostatin. One of its effects is to inhibit gastrin release. The result of a process thus weakens the stimulus that drives it. This is called negative feedback."
+      ],
+      [
+        "Two signals from the small intestine",
+        "When acid reaches the duodenum, cells there release the hormone secretin. It prompts the pancreas to secrete more fluid containing bicarbonate. This helps bind H⁺. Fatty acids and protein fragments stimulate the release of another hormone, cholecystokinin (CCK). It promotes the secretion of digestive enzymes and can slow gastric emptying, in part by tightening the pyloric sphincter."
+      ]
+    ],
+    "example": [
+      "A bite of bread and butter",
+      "When acidic chyme containing fatty acids from the butter enters the duodenum, both signals can increase together. Secretin promotes bicarbonate secretion. CCK helps increase the supply of enzymes and limit further delivery from the stomach. The intestine can respond to acid and nutrients at the same time."
+    ],
+    "check": [
+      "Two portions reach the duodenum at the same pH. One contains more fatty acids with long carbon chains. Would you expect the same gastric emptying rate just because the pH is the same?",
+      "No. Other things being equal, the extra fatty acids can increase CCK release. This may slow gastric emptying. The pH alone tells you nothing about this stimulus."
+    ],
+    "related": [
+      [
+        "Control engineering · Feedback",
+        "To identify a feedback loop, trace the path from the outcome of a process back to its initial stimulus. Negative feedback acts against the original change."
+      ]
+    ],
+    "sources": [
+      [
+        "Engevik et al. · Acid secretion and regulation of parietal cells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327232/"
+      ],
+      [
+        "Camilleri · Gastric emptying and its hormonal control",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6615897/"
+      ],
+      [
+        "OpenStax · How secretin and CCK regulate the pancreas",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      ]
+    ]
+  }
+]

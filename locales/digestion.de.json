@@ -4,7 +4,7 @@
   "label": "Labor 01 / Verdauung",
   "headline": "Was passiert mit einem Bissen",
   "accent": "Brot?",
-  "intro": "Wähle ein Organ in der Zeichnung oder folge dem Bissen Schritt für Schritt.",
+  "intro": "Vom ersten Kauen bis zur Aufnahme ins Blut verändert sich der Bissen. Was zerlegt die Stärke im Brot, wie gelangt Glukose durch die Darmwand und wie lässt sich das messen?",
   "map": "Verdauungssystem",
   "mapDescription": "Kopf im Profil und Rumpf von vorn. Die Beschriftungen führen zu den einzelnen Organen.",
   "labels": "Beschriftung",
@@ -17,13 +17,11 @@
   "start": "Zum Anfang",
   "return": "Zur Station",
   "position": "von",
-  "noScript": "Alle Organe sind unter der Grafik beschrieben. Die Beschriftungen führen direkt zum jeweiligen Abschnitt.",
   "footer": "Ernährung / 01 Verdauung",
   "read": "So liest du die Zeichnung",
   "orientation": "Der Kopf ist im Profil dargestellt, der Rumpf von vorn. Die rechte Körperseite liegt im Bild links. Die Organe sind vereinfacht und zur besseren Sicht teilweise versetzt. Die Darmschlingen stehen beispielhaft für einen viel längeren Weg.",
   "meaning": "Die sieben Stationen zeigen den Weg durch den Verdauungstrakt. Vier weitere Organe liefern oder speichern Verdauungssäfte. Der Bissen selbst gelangt nie in diese Organe.",
   "scale": "Die Ausschnitte sind unterschiedlich stark vergrößert. Die Schritte zeigen eine Reihenfolge, keine Zeitdauer.",
-  "sources": "Quellen und Vertiefung",
   "organs": {
     "mouth": {
       "name": "Mundhöhle",
@@ -146,5 +144,107 @@
       "question": "Was passiert mit der restlichen Stärke?",
       "answer": "Amylase aus der Bauchspeicheldrüse setzt im Dünndarm die Spaltung fort. Hydrogencarbonat im Verdauungssaft hilft, die Säure aus dem Magen zu neutralisieren."
     }
+  },
+  "atlasNote": "Alle Organe sind unter der Grafik beschrieben. Die Beschriftungen führen direkt zum jeweiligen Abschnitt.",
+  "parts": [
+    "Vom Bissen zum Schlucken",
+    "Speiseröhre und Magen",
+    "Verdauung im Dünndarm",
+    "Aufnahme ins Körperinnere",
+    "Dickdarm und Messverfahren"
+  ],
+  "path": "32 Kapitel · 3 Abschlusstests",
+  "testTitle": "Wie gut verstehst du die Verdauung?",
+  "openAtlas": "Direkt zur Organübersicht",
+  "labelling": [
+    "Brot",
+    "Stärkekette",
+    "Glukose",
+    "Darmwand"
+  ],
+  "interpret": "Versuch auflösen",
+  "connections": {
+    "starch": [
+      [
+        "Labor 04 · Zucker und Stärke",
+        "04_kohlenhydrate.html#basics"
+      ]
+    ],
+    "peptides": [
+      [
+        "Labor 06 · Proteine",
+        "06_proteine.html#protein"
+      ]
+    ],
+    "lipolysis": [
+      [
+        "Labor 05 · Fette",
+        "05_fette.html"
+      ]
+    ],
+    "marker": [
+      [
+        "Labor 03 · Verwertbare Energie",
+        "03_energiehaushalt.html#usable"
+      ]
+    ],
+    "evidence": [
+      [
+        "Labor 02 · Stoffwechsel",
+        "02_stoffwechsel.html#metabolism"
+      ]
+    ],
+    "lymph": [
+      [
+        "Labor 02 · Verteilung im Körper",
+        "02_stoffwechsel.html#transport"
+      ]
+    ],
+    "atlas": [
+      [
+        "NIDDK · Your Digestive System & How It Works",
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+      ],
+      [
+        "Gesundheitsportal Österreich · Mund und Speiseröhre",
+        "https://www.gesundheit.gv.at/krankheiten/verdauung/info/mund-speiseroehre.html"
+      ],
+      [
+        "IQWiG · Magen",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-der-magen.html"
+      ],
+      [
+        "IQWiG · Darm",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-der-darm.html"
+      ],
+      [
+        "IQWiG · Darmentleerung",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-die-darmentleerung.html"
+      ],
+      [
+        "IQWiG · Leber",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-die-leber.html"
+      ],
+      [
+        "IQWiG · Gallenblase",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-die-gallenblase.html"
+      ],
+      [
+        "IQWiG · Bauchspeicheldrüse",
+        "https://www.gesundheitsinformation.de/wie-funktioniert-die-bauchspeicheldruese.html"
+      ],
+      [
+        "OpenStax · The Mouth, Pharynx, and Esophagus",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+      ],
+      [
+        "OpenStax · Chemical Digestion and Absorption",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "Flint, Louis & Duncan (2024) · Microbial fermentation in the human colon",
+        "https://doi.org/10.3934/microbiol.2024016"
+      ]
+    ]
   }
 }

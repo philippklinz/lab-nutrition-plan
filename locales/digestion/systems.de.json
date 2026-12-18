@@ -1,0 +1,292 @@
+[
+  {
+    "id": "water",
+    "short": "Wasser im Darm",
+    "title": "Woher kommen die fast neun Liter Wasser, die der Darm aufnimmt?",
+    "lead": "Im Beispiel kommen nur zwei Liter Wasser mit Speisen und Getränken in den Verdauungstrakt. Trotzdem nimmt der Darm fast neun Liter auf. Schon am Bissen Brot lässt sich erklären, woher die zusätzlichen Liter stammen.",
+    "body": "Im Mund kommt Wasser aus dem Speichel dazu. Später folgen Magensaft, Galle und die Flüssigkeit aus Bauchspeicheldrüse und Darmwand. Wie gelangt dieses Wasser zurück ins Gewebe?",
+    "steps": [
+      [
+        "Wasser bewegt sich in beide Richtungen",
+        "Stell dir eine Trennwand vor, die Wasser durchlässt, gelöste Zuckermoleküle aber zurückhält. Auf einer Seite ist mehr Zucker pro Liter gelöst. Bei gleichem Druck bewegen sich Wassermoleküle in beide Richtungen durch die Wand. Insgesamt gelangen mehr zur Seite mit der höheren Zuckerkonzentration. Diese Nettobewegung von Wasser durch eine selektiv durchlässige Wand heißt Osmose."
+      ],
+      [
+        "Wie die Aufnahme von Natrium hilft",
+        "Im Dünndarm gelangen Natriumionen zusammen mit Glukose über den Transporter SGLT1 in die Epithelzellen. Auf der Gewebeseite befördert die Natrium-Kalium-Pumpe Natrium aus der Zelle. Auch Glukose verlässt die Zelle dort. Der Transport gelöster Teilchen erzeugt örtliche Konzentrationsunterschiede. Wasser kann ihnen durch die Zellen und zwischen ihnen hindurch ins Gewebe folgen. Von dort gelangt es ins Blut."
+      ],
+      [
+        "Was am Dickdarm ankommt",
+        "Im Beispiel kommen zu 2 Litern Wasser von außen 7 Liter aus Verdauungssäften. Von insgesamt 9 Litern gehen im Dünndarm 7,5 Liter zurück in den Körper. Die übrigen 9 − 7,5 = 1,5 Liter erreichen den Dickdarm. Auch dort nimmt die Schleimhaut Salz und Wasser auf. Bei einer Wasseraufnahme von 1,4 Litern verbleiben 1,5 − 1,4 = 0,1 Liter, also 100 Milliliter, im ausgeschiedenen Darminhalt."
+      ]
+    ],
+    "example": [
+      "Wie viel Wasser hat der Körper gewonnen?",
+      "Über die Darmwand gelangen 7,5 + 1,4 = 8,9 Liter ins Gewebe. Davon hatte der Körper 7 Liter selbst abgegeben. Sein Gewinn über den Verdauungstrakt beträgt also 8,9 − 7 = 1,9 Liter. Zur Kontrolle ergibt die Rechnung über die äußere Grenze dasselbe Ergebnis, nämlich 2 − 0,1 = 1,9 Liter. Andere Wasserverluste, etwa über die Haut, gehören in eine Bilanz des ganzen Körpers."
+    ],
+    "check": [
+      "Im Modell erreichen 0,3 Liter mehr den Dickdarm. Er nimmt davon zusätzlich 0,1 Liter auf. Wie viel Wasser bleibt jetzt übrig?",
+      "Der Dickdarm erhält 1,5 + 0,3 = 1,8 Liter und nimmt 1,4 + 0,1 = 1,5 Liter auf. Übrig bleiben 0,3 Liter. Der Dickdarm hat also einen Teil der geringeren Aufnahme im Dünndarm ausgeglichen."
+    ],
+    "related": [
+      [
+        "Physik · Osmotischer Druck",
+        "Wie viel zusätzlicher Druck wäre auf der Seite mit der höheren Zuckerkonzentration nötig, um den Nettostrom von Wasser zu stoppen? Diese Druckdifferenz misst die osmotische Wirkung der gelösten Teilchen."
+      ]
+    ],
+    "sources": [
+      [
+        "Kiela und Ghishan · Aufnahme und Abgabe von Flüssigkeit im Darm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956471/"
+      ],
+      [
+        "Salztransport und Wasserbilanz im Darm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4427515/"
+      ],
+      [
+        "Osmose und die Bewegung von Wasser durch Membranen",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK557609/"
+      ]
+    ]
+  },
+  {
+    "id": "passage",
+    "short": "Passagezeit",
+    "title": "Wann hat ein Bissen Brot den Verdauungstrakt durchlaufen?",
+    "lead": "Ein großer Teil der Stärke ist im Dünndarm bereits zu Glukose gespalten und in dieser Form aufgenommen worden. Selbst die verbliebenen festen Bestandteile kommen zu verschiedenen Zeiten am Ende des Darms an. Für die Dauer des Weges gibt es deshalb mehrere sinnvolle Angaben.",
+    "body": "Die Zeit, die ein bestimmter Bestandteil zwischen zwei festgelegten Orten braucht, heißt Passagezeit oder Transitzeit. Wir verfolgen hier kleine, gut erkennbare Teilchen von der Aufnahme bis zur Ausscheidung. Solche Teilchen heißen Marker.",
+    "steps": [
+      [
+        "Mischen, speichern und weiterschieben",
+        "Im Dickdarm ziehen sich kurze Abschnitte zusammen und durchmischen den Inhalt. Andere Kontraktionen breiten sich über längere Strecken aus und bewegen größere Mengen auf einmal. Dazwischen kann der Dickdarm Inhalt speichern. Wenn sich der letzte Abschnitt, der Mastdarm, füllt, löst die Dehnung seiner Wand einen Reflex zur Entleerung aus. Ein äußerer Schließmuskel erlaubt es, die Entleerung eine Zeit lang aufzuschieben."
+      ],
+      [
+        "Was der erste Marker sagt",
+        "Stell dir zehn gleichzeitig geschluckte Marker vor. Sie werden weder zerlegt noch über die Darmwand aufgenommen und sollen sich mit den festen Resten bewegen. Wann der erste Marker wieder erscheint, zeigt die kürzeste der zehn gemessenen Zeiten. Für den Mittelwert musst du auch die späteren Marker berücksichtigen. Unterschiedliche Größe oder Dichte kann dazu führen, dass sich ein Marker anders bewegt als der untersuchte Nahrungsrest."
+      ],
+      [
+        "Zeitpunkt oder Zeitfenster?",
+        "Wer nur alle 24 Stunden die neu ausgeschiedenen Marker zählt, kennt für jeden Marker ein Zeitfenster. Ein am zweiten Tag gezählter Marker kann kurz nach Stunde 24 oder erst in Stunde 48 ausgeschieden worden sein. Setzt du für alle das Ende ihres Zeitfensters ein, erhältst du eine obere Grenze für den Mittelwert."
+      ]
+    ],
+    "example": [
+      "Zwei früh, fünf später, drei zuletzt",
+      "Angenommen, die genauen Zeiten sind bekannt. Zwei Marker verlassen den Körper nach 24 Stunden, fünf nach 48 und drei nach 72 Stunden. Jede Zeit zählt so oft, wie Marker zu ihr gehören. Der gewichtete Mittelwert beträgt (2 × 24 + 5 × 48 + 3 × 72) ÷ 10 = 50,4 Stunden. Nach 48 Stunden sind bereits 2 + 5 = 7 von 10 Markern ausgeschieden."
+    ],
+    "check": [
+      "Jetzt kennst du nur die drei Tagesgruppen mit 2, 5 und 3 neuen Markern. Welche untere Grenze erhältst du mit dem Anfang jedes Zeitfensters?",
+      "Die Zeitfenster beginnen bei 0, 24 und 48 Stunden. Damit ergibt sich (2 × 0 + 5 × 24 + 3 × 48) ÷ 10 = 26,4 Stunden. Zwischen den Grenzen 26,4 und 50,4 Stunden lässt sich der tatsächliche Mittelwert mit diesen Daten nicht genauer festlegen."
+    ],
+    "related": [
+      [
+        "Statistik · Median",
+        "Sortiere die zehn genauen Zeiten. Bei einer geraden Anzahl ist der Median der Mittelwert der beiden mittleren Werte. Die fünfte und sechste Zeit betragen jeweils 48 Stunden. Dieser Median bleibt gleich, wenn nur die letzten drei Marker später eintreffen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Bewegungen des Dickdarms und Entleerungsreflex",
+        "https://openstax.org/books/anatomy-and-physiology/pages/23-5-the-small-and-large-intestines"
+      ],
+      [
+        "Cummings et al. · Messung der mittleren Passagezeit beim Menschen",
+        "https://gut.bmj.com/content/17/3/210"
+      ]
+    ]
+  },
+  {
+    "id": "microbes",
+    "short": "Mikroben im Dickdarm",
+    "title": "Wie gewinnen Bakterien aus den Resten des Brots noch Energie?",
+    "lead": "Manche Darmbakterien besitzen Enzyme, die auch schwer zugängliche Bestandteile des Brots zerlegen. Was eine Art dabei freisetzt, kann einer zweiten Art als Nahrung dienen.",
+    "body": "Die Gemeinschaft der Mikroorganismen im Darm nennt man Darmmikrobiota. Welche Stoffe aus einem Stück Brot entstehen, hängt davon ab, was den Dickdarm erreicht und welche Arten es verarbeiten können.",
+    "steps": [
+      [
+        "Was bis hierher gelangt",
+        "Zu den Ballaststoffen im Brot gehören Bestandteile der pflanzlichen Zellwände. Auch ein Teil der Stärke kann der Verdauung im Dünndarm entgehen. Diese Stärke heißt resistente Stärke. In groben Kornstücken können etwa intakte Zellwände den Zugang der Amylase erschweren. Die Bezeichnung „resistent“ beschreibt hier das Verhalten im Dünndarm. Über den weiteren Abbau durch Bakterien sagt sie noch wenig."
+      ],
+      [
+        "Was Gärung bedeutet",
+        "Manche Bakterien spalten lange Kohlenhydratketten und nehmen die Spaltprodukte auf. Beim weiteren Umbau können sie ohne Sauerstoff Energie gewinnen. Diesen Vorgang nennt man Gärung oder Fermentation. Je nach Art entstehen dabei zum Beispiel Acetat, Propionat und Butyrat. Das sind die elektrisch geladenen Formen kurzer Fettsäuren mit zwei, drei beziehungsweise vier Kohlenstoffatomen. Ein Teil des Kohlenstoffs gelangt auch in neue Bakterienzellen."
+      ],
+      [
+        "Wenn eine Art der anderen Nahrung liefert",
+        "Das Bakterium Ruminococcus bromii kann schwer zugängliche Stärketeilchen angreifen. Dabei werden kleinere Zuckerketten für andere Arten verfügbar. Eubacterium rectale kann solche Spaltprodukte nutzen und Butyrat bilden. Dass ein Mikroorganismus Produkte eines anderen verwertet, heißt Cross-Feeding. So kann eine Art die Bildung von Butyrat fördern, obwohl sie selbst keines herstellt."
+      ]
+    ],
+    "example": [
+      "Zehn Stärkequellen im Labor",
+      "Teichmann und Cockburn verglichen im Labor zehn verschiedene Stärkequellen. Für die Gärung verwendeten sie Proben der Darmmikrobiota von zehn Menschen. Wie viel Butyrat entstand, hing sowohl von der Stärkequelle als auch von der jeweiligen Gemeinschaft ab. Die Menge resistenter Stärke allein reicht also für eine Vorhersage nicht aus."
+    ],
+    "check": [
+      "Eine Kultur mit zwei Bakterienarten bildet aus resistenter Stärke mehr Butyrat als eine Kultur mit der zweiten Art allein. Beweist das, dass die erste Art Butyrat herstellt?",
+      "Die erste Art könnte der zweiten kleinere Zuckerketten liefern. Prüfe deshalb auch die erste Art allein. Untersuche zusätzlich, ob die zweite Art mehr Butyrat bildet, wenn sie die Spaltprodukte der ersten erhält."
+    ],
+    "related": [
+      [
+        "Mikrobiologie · Reinkultur und Mischkultur",
+        "In einer Reinkultur wächst nur eine Art. Ein Vergleich mit einer Mischkultur zeigt, ob die Partner gemeinsam etwas leisten, das bei getrennter Kultur ausbleibt. Gleiche Anfangsmengen und Bedingungen machen die Ergebnisse vergleichbarer."
+      ]
+    ],
+    "sources": [
+      [
+        "Wie Darmbakterien komplexe Kohlenhydrate abbauen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3463488/"
+      ],
+      [
+        "Ze et al. · Die Rolle von Ruminococcus bromii beim Abbau resistenter Stärke",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3400402/"
+      ],
+      [
+        "Teichmann und Cockburn · Zehn Stärkequellen und unterschiedliche Bakteriengemeinschaften im Vergleich",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117019/"
+      ]
+    ]
+  },
+  {
+    "id": "acids",
+    "short": "Kurzkettige Fettsäuren",
+    "title": "Wie viel von den Produkten der Gärung gelangt ins Blut?",
+    "lead": "Ein Butyratmolekül kann im Dickdarm entstehen, von einer Zelle der Darmwand aufgenommen werden und dieser Zelle Energie liefern. Dann hat der Körper den Stoff genutzt, auch wenn dieses Molekül nie in einer Blutprobe am Arm erscheint.",
+    "body": "Acetat, Propionat und Butyrat gehören zu den kurzkettigen Fettsäuren. Um ihren Weg zu verfolgen, unterscheiden wir die Bildung im Darminneren, die Aufnahme durch die Schleimhaut und die Weitergabe an den Körperkreislauf.",
+    "steps": [
+      [
+        "Durch die Schleimhaut",
+        "Im Dickdarm liegt ein großer Teil dieser Stoffe als negativ geladene Teilchen vor. Für sie ist die fetthaltige Zellmembran eine Barriere. Transportproteine können sie zusammen mit einem positiv geladenen Teilchen aufnehmen, etwa einem Natriumion. Die ungeladene Säureform kann die Membran auch durch Diffusion passieren."
+      ],
+      [
+        "Welche Stationen vor dem Arm liegen",
+        "Die Epithelzellen des Dickdarms nutzen besonders Butyrat als Energiequelle. Was sie unverändert ins Blut abgeben, gelangt über die Pfortader zur Leber. Diese verarbeitet unter anderem viel Propionat. Vom Acetat erreicht ein größerer Anteil den übrigen Kreislauf. Die Konzentration in einer Armvene hängt außerdem davon ab, wie schnell andere Gewebe den Stoff aus dem Blut aufnehmen."
+      ],
+      [
+        "Was im Darm übrig bleibt",
+        "Betrachte eine einzelne Fettsäure über einen Tag. Bleibt ihre Menge im Darminneren insgesamt gleich, muss die neu gebildete Menge den Darm im selben Zeitraum wieder verlassen oder dort umgewandelt werden. Ein solcher Zustand heißt stationär. Die Schleimhaut nimmt einen Teil auf, andere Mikroben verarbeiten einen weiteren Teil und der Rest wird ausgeschieden."
+      ]
+    ],
+    "example": [
+      "Eine Tagesbilanz in Millimol",
+      "In einem erfundenen Beispiel bilden Bakterien 100 mmol der Fettsäure pro Tag. Die Schleimhaut nimmt 90 mmol auf. Andere Mikroben wandeln 5 mmol in andere Stoffe um. Mit dem Darminhalt verlassen somit 100 − 90 − 5 = 5 mmol den Körper. Die Aufnahme beträgt 90 ÷ 100 = 90 %. Wie viel davon die Leber unverändert verlässt, bleibt offen."
+    ],
+    "check": [
+      "Beweist eine Ausscheidung von 5 mmol pro Tag, dass die Mikroben 100 mmol gebildet haben? Finde eine zweite stationäre Bilanz.",
+      "Auch 80 mmol Bildung, 70 mmol Aufnahme und 5 mmol mikrobielle Umwandlung lassen 80 − 70 − 5 = 5 mmol übrig. Eine gemessene Konzentration wäre noch schwerer zu deuten. Um daraus die ausgeschiedene Menge zu berechnen, bräuchtest du zusätzlich das zugehörige Volumen."
+    ],
+    "related": [
+      [
+        "Isotopenmarkierung",
+        "Boets und ihr Team brachten bei zwölf Personen Fettsäuren mit schwereren Kohlenstoffatomen als Markierung in den Dickdarm. Sie schätzten, dass rund 36 % des Acetats, 9 % des Propionats und 2 % des Butyrats als jeweilige Fettsäure im Körperkreislauf verfügbar wurden. Die Bezugsgröße war jeweils die zugeführte Menge."
+      ]
+    ],
+    "sources": [
+      [
+        "Transport kurzkettiger Fettsäuren durch die Darmwand",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9079705/"
+      ],
+      [
+        "Boets et al. · Markierte Fettsäuren auf dem Weg vom Dickdarm in den Kreislauf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233652/"
+      ],
+      [
+        "Welche Rückschlüsse Messungen kurzkettiger Fettsäuren erlauben",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6587520/"
+      ]
+    ]
+  },
+  {
+    "id": "marker",
+    "short": "Ileale Verdaulichkeit",
+    "title": "Wie viel eines Nährstoffs erreicht das Ende des Dünndarms?",
+    "lead": "Eine Probe aus dem Dünndarm enthält wenig von einem untersuchten Nährstoff. Vielleicht wurde schon viel davon aufgenommen. Vielleicht enthält die Probe einfach viel Wasser. Wie lässt sich diese Verdünnung herausrechnen?",
+    "body": "Der letzte Abschnitt des Dünndarms heißt Ileum. Den Anteil der zugeführten Nährstoffmenge, der bis zum Ende dieses Abschnitts aus dem Darminhalt verschwunden ist, nennt man hier die scheinbare ileale Verdaulichkeit. „Ileal“ bezeichnet den Messort. Warum „scheinbar“ wichtig ist, zeigt eine Rechnung.",
+    "steps": [
+      [
+        "Eine bekannte Menge zum Vergleich",
+        "Im Modell enthält eine Mahlzeit 80 g eines Nährstoffs und 2 g eines Markers. Diesen Begleitstoff kann der Körper weder abbauen noch aufnehmen. Am Anfang kommen auf 1 g Marker also 80 ÷ 2 = 40 g Nährstoff. Wasser verändert die Konzentrationen beider Stoffe im gleichen Verhältnis. Ihr Verhältnis zueinander bleibt beim Verdünnen gleich."
+      ],
+      [
+        "Von der Probe auf die Gesamtmenge schließen",
+        "In einer Probe vom Ende des Ileums kommen auf 1 g Marker noch 4 g Nährstoff. Wenn der gesamte Marker diesen Ort erreicht und die Probe das Verhältnis über die ganze Passage richtig wiedergibt, passieren zusammen mit 2 g Marker noch 2 × 4 = 8 g Nährstoff die Messstelle. Eine einzelne Probe kann täuschen, wenn sich beide Stoffe verschieden schnell bewegen."
+      ],
+      [
+        "Woher der Rest stammen kann",
+        "Bei der Messung von Eiweißbausteinen stammen manche aus körpereigenen Verdauungsenzymen oder aus Schleim. Solche Beiträge heißen endogen. Zählen wir solche Bausteine zum unverdauten Nahrungsrest, unterschätzen wir die Verdaulichkeit des gegessenen Eiweißes. Weiter hinten im Dickdarm können Mikroben zusätzlich Aminosäuren verbrauchen oder neue bilden. Deshalb ist auch der Messort entscheidend."
+      ]
+    ],
+    "example": [
+      "Vom Rest zum verschwundenen Anteil",
+      "Bei einer Zufuhr von 80 g und einem gemessenen Abfluss von 8 g fehlen 80 − 8 = 72 g. Das ergibt eine scheinbare Verdaulichkeit von 72 ÷ 80 = 0,90 oder 90 %. Nehmen wir an, von den 8 g stammen 2 g aus dem Körper. Dann bleiben nur 6 g aus der Mahlzeit. Nach dieser Korrektur ergeben sich (80 − 6) ÷ 80 = 92,5 %."
+    ],
+    "check": [
+      "In einer kleineren Probe findest du 2 g Nährstoff und 0,5 g Marker. Wie ändert sich die scheinbare Verdaulichkeit bei derselben Mahlzeit?",
+      "Das Verhältnis beträgt 2 ÷ 0,5 = 4 g Nährstoff je Gramm Marker. Auf die 2 g Marker der Mahlzeit hochgerechnet ergeben sich wieder 8 g Nährstoff. Die scheinbare Verdaulichkeit bleibt bei 90 %."
+    ],
+    "related": [
+      [
+        "Stichproben und Gewichtung",
+        "Enthalten zwei Teilproben unterschiedlich viel Marker, addiere die Nährstoffmengen und teile durch die Summe der Markermengen. So zählt das Verhältnis jeder Teilprobe entsprechend ihrer Markermenge."
+      ]
+    ],
+    "sources": [
+      [
+        "Hodgkinson · Scheinbare und wahre Verdaulichkeit am Ende des Dünndarms",
+        "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1407604/full"
+      ],
+      [
+        "Wie man Nahrungsprotein und körpereigenes Protein mit Isotopen unterscheidet",
+        "https://pubmed.ncbi.nlm.nih.gov/37207803/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "Brot im Versuch",
+    "title": "Beweisen gleiche Blutzuckerkurven, dass zwei Brote gleich schnell verdaut werden?",
+    "lead": "Zwei Brote liefern gleich viel Stärke. Im einen ist der Weizen fein vermahlen, im anderen sind grobe Kornstücke enthalten. Selbst wenn die Glukosekonzentration im Blut nach beiden Mahlzeiten gleich verläuft, kann die Stärke unterschiedlich schnell gespalten worden sein.",
+    "body": "Eine Blutzuckerkurve zeigt die Konzentration der Glukose zu mehreren Zeitpunkten. Multiplizierst du die Konzentration in mmol/L mit dem Volumen in Litern, erhältst du die Menge in mmol. Wie verändert sich diese Menge während der Verdauung?",
+    "steps": [
+      [
+        "Vom Darm in den Körperkreislauf",
+        "Die Magenentleerung bestimmt mit, wann die Stärke im Dünndarm ankommt. Dort wird sie in mehreren Schritten bis zur Glukose gespalten. Darmwand und Leber können einen Teil der aufgenommenen Glukose schon beim ersten Durchgang verwerten oder speichern. Nur der übrige Teil erscheint zunächst als Glukose aus der Mahlzeit im Körperkreislauf."
+      ],
+      [
+        "Was die Konzentration verändert",
+        "Stell dir einen gut gemischten Raum mit 25 mmol Glukose und gleichbleibendem Flüssigkeitsvolumen vor. Pro Minute kommen 2 mmol aus dem Brot und 1 mmol aus körpereigenen Quellen wie der Leber hinzu. Gewebe nehmen 3 mmol auf. Die Änderung beträgt 2 + 1 − 3 = 0 mmol/min. Bei gleichbleibenden Raten sind nach zehn Minuten noch 25 + 10 × 0 = 25 mmol vorhanden. Die Konzentration bleibt gleich."
+      ],
+      [
+        "Glukose aus dem Brot erkennen",
+        "Kohlenstoff kommt in unterschiedlich schweren Formen vor, den Isotopen. Mit der schwereren, nicht radioaktiven Form ¹³C kann man Stärke markieren. Diese Markierung lässt sich in der Glukose aus dem Brot wiederfinden. Anders markierte Glukose gelangt mit bekannter Rate direkt ins Blut. Aus dem zeitlichen Verlauf beider Markierungen lässt sich mit einem Modell schätzen, wie viel Glukose aus dem Essen und aus dem Körper hinzukommt und wie viel verschwindet."
+      ],
+      [
+        "Was zwei Versuche zeigten",
+        "Eelderink und ihr Team verglichen bei zehn Männern zwei Weizenbrote. Bei einem ersetzten sie 85 % des Mehls durch gebrochene Weizenkörner. Blutzuckerkurven und geschätzte Glukoseflüsse waren ähnlich. In einer zweiten Studie mit Brot und Nudeln waren die Kurven ebenfalls ähnlich. Glukose aus den Nudeln gelangte jedoch langsamer in den Kreislauf. Auch die Aufnahme ins Gewebe war im Verhältnis zur Glukosekonzentration geringer."
+      ]
+    ],
+    "example": [
+      "Zwei Wege zum selben Messwert",
+      "Eine zweite Modellmahlzeit liefert pro Minute nur 1 mmol Glukose für den Kreislauf. Der Körper steuert wieder 1 mmol bei. Nehmen die Gewebe 2 mmol auf, ergibt sich 1 + 1 − 2 = 0 mmol/min. In zehn Minuten sind aus der Nahrung insgesamt 10 statt 20 mmol hinzugekommen. Trotzdem bleiben in beiden Fällen 25 mmol im betrachteten Raum."
+    ],
+    "check": [
+      "Mit der Markierung findest du nach dem gröberen Brot zunächst weniger Glukose aus der Mahlzeit im Blut. Wie könntest du prüfen, ob schon der Magen weniger Stärke weitergibt?",
+      "Miss bei denselben Personen nach beiden Broten zusätzlich, wie schnell der feste Anteil den Magen verlässt. Bei ähnlicher Magenentleerung bleiben unter anderem Spaltung, Aufnahme durch die Darmwand und Verarbeitung in der Leber als Erklärungen. Was eine Zelle mit der aufgenommenen Glukose macht, gehört zum Stoffwechsel und ist das Thema von Labor 02."
+    ],
+    "related": [
+      [
+        "Versuchsplanung · Überkreuzversuch",
+        "Jede Person erhält beide Brote an getrennten Tagen. Das Los bestimmt die Reihenfolge. Vergleiche die Ergebnisse innerhalb jeder Person. Halte Stärkemenge, weitere Speisen und körperliche Aktivität möglichst gleich."
+      ]
+    ],
+    "sources": [
+      [
+        "Eelderink et al. · Zwei Weizenbrote mit unterschiedlicher Korngröße",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5346412/"
+      ],
+      [
+        "Eelderink et al. · Glukose aus Brot und Nudeln im Vergleich",
+        "https://pubmed.ncbi.nlm.nih.gov/22990033/"
+      ],
+      [
+        "Wie die Aufnahme bei der ersten Leberpassage die Messung im Blut beeinflusst",
+        "https://journals.physiology.org/doi/full/10.1152/ajpendo.2001.281.2.E261"
+      ]
+    ]
+  }
+]

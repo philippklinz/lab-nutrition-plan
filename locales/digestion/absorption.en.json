@@ -1,0 +1,361 @@
+[
+  {
+    "id": "area",
+    "short": "Villi and microvilli",
+    "title": "How does the small intestine make so much space for nutrient absorption?",
+    "lead": "Digestion has released glucose from a piece of bread. As long as that glucose is inside the intestinal lumen, a layer of cells still separates it from the tissue beneath. Absorption begins at the surface of this layer.",
+    "body": "The three sections of the small intestine are the duodenum, jejunum and ileum, in that order. Looking at a piece of the jejunum at three different scales shows how the area available for contact increases.",
+    "steps": [
+      [
+        "From a fold to a villus",
+        "Large folds run across the inner wall of the intestine. Small finger-like projections called villi rise from its lining. Each villus contains tiny blood vessels called capillaries and a lymphatic vessel called a lacteal. Both can carry away absorbed substances. Many cells cover a single villus."
+      ],
+      [
+        "From a cell to the brush border",
+        "A cell that absorbs nutrients here is called an enterocyte. The side facing the lumen is the apical side. Here the cell membrane forms tiny projections called microvilli. Together they look like a brush border under a microscope. The sides and base of the cell together form the basolateral surface. Substances can pass into the tissue of the villus here."
+      ],
+      [
+        "Calculating the extra area",
+        "Picture a microvillus as a cylinder of radius r and height h. Its flat top replaces exactly the circular area it covers at the base. The curved side adds new surface. Unrolling it gives a rectangle as wide as the circumference of the circle, 2 × π × r, and as tall as h. The symbol π, pronounced pi, stands for a number close to 3.14. Each projection therefore adds an area of 2 × π × r × h."
+      ]
+    ],
+    "example": [
+      "Ten projections on a tiny square",
+      "A micrometre (µm) is one thousandth of a millimetre. Start with a square 1 µm on each side, an area of 1 µm². Ten cylinders with r = 0.05 µm and h = 1 µm add 10 × 2 × π × 0.05 × 1 ≈ 3.14 µm². The total is about 4.14 µm². This example describes one small patch."
+    ],
+    "check": [
+      "The ten microvilli are only half as tall at the same radius. Does the total area halve?",
+      "Only the curved sides halve in area. The base including the tops still contributes 1 µm². This gives a total of 1 + 3.14 / 2 ≈ 2.57 µm²."
+    ],
+    "related": [
+      [
+        "Microscopy and scaling up",
+        "Helander and Fändriks combined measurements of gut dimensions with microscope images of tissue samples. They estimated the mean area of the entire inner lining of the adult digestive tract at around 32 m². A single sample captures only part of the regional variation."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Regions and lining of the small intestine",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+      ],
+      [
+        "Structure of the brush border",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4242837/"
+      ],
+      [
+        "Helander and Fändriks · Measuring the inner surface",
+        "https://pubmed.ncbi.nlm.nih.gov/24694282/"
+      ]
+    ]
+  },
+  {
+    "id": "diffusion",
+    "short": "Diffusion",
+    "title": "What determines how much of a substance crosses a membrane?",
+    "lead": "More surface provides more room for exchange. How much actually gets across also depends on the substance and the distribution of its particles on either side.",
+    "body": "Concentration tells you how much of a substance a given volume contains. Distribute 4 millimoles in half a litre and you get 4 mmol / 0.5 L = 8 mmol/L. In a whole litre the same amount gives just 4 mmol/L.",
+    "steps": [
+      [
+        "How random motion produces a direction",
+        "Dissolved particles constantly collide with water molecules and change direction. Over time this random motion spreads them out. This is diffusion. If an uncharged particle can cross a membrane equally easily in either direction, more particles cross from the more concentrated side on average. At equal concentrations particles still cross both ways. The difference between the two flows, the net flow, is then zero."
+      ],
+      [
+        "Through a cell or between cells",
+        "The route through an enterocyte is called transcellular. Oxygen, for instance, can dissolve in the fatty interior of the membrane and diffuse across. Glucose needs a transport protein to cross at an appreciable rate. When a protein allows transport down a concentration gradient, this is called facilitated diffusion. The route between neighbouring cells is called paracellular. Tight junctions between the cells restrict passage according to particle size and charge."
+      ],
+      [
+        "A model of simple diffusion",
+        "Consider a uniform membrane with area A. The letter c stands for concentration. Here the difference Δc, read as delta c, is c on the left minus c on the right. The permeability P describes how easily this substance crosses the membrane. At constant P the net rate from left to right is P × A × Δc. Doubling either the area or the concentration difference doubles the rate."
+      ]
+    ],
+    "example": [
+      "Checking the units",
+      "One millimole is 1,000 micromoles (µmol) and one litre is 1,000 cm³. So 1 mmol/L equals 1 µmol/cm³. For an uncharged model substance with 8 µmol/cm³ on the left and 3 µmol/cm³ on the right, Δc = 5 µmol/cm³. For P = 0.01 cm/s and A = 10 cm², this gives 0.01 × 10 × 5 = 0.5 µmol/s. The centimetres cancel completely."
+    ],
+    "check": [
+      "Now the concentration on the left is 1 µmol/cm³ and on the right it is still 3 µmol/cm³. Area and permeability stay the same. What does the sign of the rate tell you?",
+      "0.01 × 10 × (1 − 3) = −0.2 µmol/s. The minus sign tells you that the net flow is 0.2 µmol per second to the left. Without replenishment the concentration difference would decrease over time."
+    ],
+    "related": [
+      [
+        "Physics · Fick’s law",
+        "For a uniform layer, the distance through the layer matters too. In a steady model of simple diffusion, doubling the thickness halves the permeability if everything else stays the same."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Simple and facilitated diffusion",
+        "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      ],
+      [
+        "MIT · Permeability and diffusion across a membrane",
+        "https://ocw.mit.edu/courses/20-201-mechanisms-of-drug-actions-fall-2013/c3592a216acb700b8d71a46139996985_MIT20_201F13_R1_funda.pdf#page=51"
+      ],
+      [
+        "Permeability and junctions in the intestinal epithelium",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11620928/"
+      ]
+    ]
+  },
+  {
+    "id": "sodium",
+    "short": "Sodium and glucose",
+    "title": "How does glucose enter a cell that already has more glucose per litre?",
+    "lead": "Suppose glucose concentration is 2 mmol/L in the intestinal lumen and 5 mmol/L in the enterocyte. Facilitated diffusion would give a net flow into the lumen. The enterocyte can still take up more glucose.",
+    "body": "A transport protein at the brush border couples the movement of glucose to that of a second type of particle, sodium ions.",
+    "steps": [
+      [
+        "Two reasons for inward movement",
+        "An ion is a particle with an electric charge. The plus in Na⁺ stands for a positive charge. Na⁺ is more concentrated outside the cell than inside. The inside is also electrically negative relative to the outside and attracts positive charges. These two influences together form the electrochemical gradient. For sodium here, both favour movement into the cell."
+      ],
+      [
+        "Three particles in the same direction",
+        "The transport protein SGLT1 binds two Na⁺ and one glucose molecule on the side facing the lumen. It changes shape and releases the particles inside. Moving substances together in the same direction is called symport. If the sodium gradient is large enough, the inward movement of the two ions supplies the energy to take up glucose against its own gradient."
+      ],
+      [
+        "Restoring the driving force",
+        "If all the sodium stayed inside the cell, its gradient would decrease. At the basolateral membrane, the sodium–potassium pump moves three Na⁺ out and two positively charged potassium ions (K⁺) in per cycle. It does this by splitting one molecule of adenosine triphosphate, or ATP. This chemical reaction supplies energy for transport."
+      ],
+      [
+        "Direct and indirect energy use",
+        "Because the pump itself splits ATP, this is primary active transport. SGLT1 uses the gradient maintained by the pump. This is secondary active transport. That is how the two proteins can work together on different sides of the same cell."
+      ]
+    ],
+    "example": [
+      "The ATP cost for three glucose molecules",
+      "Three glucose molecules bring in 3 × 2 = 6 Na⁺. Moving them back out takes 6 / 3 = 2 pump cycles and therefore two ATP. At the same time 2 × 2 = 4 K⁺ enter. The minimum pump cost averages two thirds of an ATP per glucose molecule. The model counts only the extra sodium entering through this route."
+    ],
+    "check": [
+      "While the cell takes up 12 µmol of glucose via SGLT1, another 6 µmol of sodium ions enter by other routes. How much ATP does the pump have to split to move all these ions back out?",
+      "A total of 12 × 2 + 6 = 30 µmol of Na⁺ enters. This requires 30 / 3 = 10 µmol of ATP. The sodium entering through SGLT1 alone would have required 8 µmol of ATP."
+    ],
+    "related": [
+      [
+        "Charge balance",
+        "Each pump cycle moves three positive charges out and two in. The net result is one positive charge leaving the cell. Currents through other proteins also contribute to the voltage across the membrane."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Pumps and coupled transport",
+        "https://openstax.org/books/biology-2e/pages/5-3-active-transport"
+      ],
+      [
+        "Measuring the sodium to glucose ratio for SGLT1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3361952/"
+      ],
+      [
+        "How enterocytes take up glucose",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019254/"
+      ]
+    ]
+  },
+  {
+    "id": "sugars",
+    "short": "Sugar transport",
+    "title": "Why can glucose uptake approach an upper limit?",
+    "lead": "A transport protein binds sugar, changes shape and releases the sugar on the other side of the membrane. Before it can take up another molecule, it has to return to its starting shape. That takes time.",
+    "body": "As more sugar arrives, free transporters spend less time waiting for the next molecule. Once nearly all of them are busy almost all the time, a higher concentration does little to speed up uptake. This is called saturation.",
+    "steps": [
+      [
+        "Different entry routes",
+        "Glucose from bread and galactose, a component of milk sugar, both use SGLT1 at the brush border. They can compete for the same binding sites. Fructose, also called fruit sugar, enters the cell mainly through GLUT5. This protein allows facilitated diffusion without needing sodium."
+      ],
+      [
+        "A shared exit",
+        "At the basolateral membrane, GLUT2 can release all three simple sugars down their concentration gradients into the tissue of the villus. From there they enter blood capillaries. Blood from the intestine goes first to the liver through the portal vein. The enterocyte itself can convert some sugars into other substances. The liver also takes up sugar. How much reaches the rest of the circulation therefore depends on several steps."
+      ],
+      [
+        "Modelling a single transport mechanism",
+        "Consider the initial uptake of one sugar with a fixed number of transporters and a constant sodium gradient. The rate J tells us how many micromoles enter per minute. Its upper limit is called Jmax. We assume that the rate is proportional to the fraction of busy transporters. At concentration K, half are busy."
+      ],
+      [
+        "From occupancy to rate",
+        "In this simple model, the ratio of busy to free transporters is the ratio of concentration c to K. Of c + K parts in total, c are busy. This gives J = Jmax × c / (K + c). At c = K, you get K / (K + K) = 1/2. When c becomes very large compared with K, the fraction approaches one."
+      ]
+    ],
+    "example": [
+      "From 3 to 6 mmol/L",
+      "For a fictional group of transporters, let Jmax = 12 µmol/min and K = 3 mmol/L. At 3 mmol/L the rate is 12 × 3 / (3 + 3) = 6 µmol/min. At 6 mmol/L it is 12 × 6 / (3 + 6) = 8 µmol/min. Concentration doubles while the rate rises by just one third."
+    ],
+    "check": [
+      "The concentration stays at 9 mmol/L for four minutes. How much enters in the model? What else would you need to calculate uptake for a whole meal?",
+      "The rate is 12 × 9 / (3 + 9) = 9 µmol/min. In four minutes 36 µmol enter. For a whole meal you would need to know how the rate changes over time, for instance as delivery from the stomach slows."
+    ],
+    "related": [
+      [
+        "Mathematics · Limits",
+        "For positive c, divide the top and bottom of the fraction by c to get 1 / (1 + K/c). As c grows, K/c shrinks. This shows the upper limit without having to substitute large numbers."
+      ]
+    ],
+    "sources": [
+      [
+        "Glucose and fructose transport in the intestine",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019254/"
+      ],
+      [
+        "Glucose and galactose at SGLT1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4124338/"
+      ],
+      [
+        "University of California, Irvine · Saturation in membrane transport",
+        "https://www.physics.uci.edu/~tritz/BP06/Membrane-Transport.pdf#page=9"
+      ]
+    ]
+  },
+  {
+    "id": "nitrogen",
+    "short": "Peptide uptake",
+    "title": "When is the protein in bread completely broken down into amino acids?",
+    "lead": "Alongside individual amino acids, short chains remain in the small intestine. Two linked units form a dipeptide and three form a tripeptide. Both can enter intestinal cells as short chains.",
+    "body": "Where the last peptide bond is split therefore depends on the route across the brush border. Follow twelve amino acid units from a protein in bread.",
+    "steps": [
+      [
+        "Crossing the membrane one at a time",
+        "Individual amino acids differ in size and electric charge, among other properties. The brush border has several transport proteins for different groups of amino acids. Some take up sodium ions together with an amino acid. As in glucose transport, the Na⁺ gradient supplies the driving force."
+      ],
+      [
+        "Two or three units together",
+        "The transport protein PEPT1 takes up many different dipeptides and tripeptides. Positively charged hydrogen ions (H⁺) enter the cell with them. The concentration of these ions is higher immediately next to the brush border than inside the cell. Together with the electrically negative interior, this favours inward movement. PEPT1 couples peptide uptake to this movement."
+      ],
+      [
+        "How the two gradients are linked",
+        "Another membrane protein exchanges sodium ions for hydrogen ions. One Na⁺ flows in and one H⁺ goes back out. The sodium gradient therefore helps maintain the H⁺ gradient. In this way the sodium–potassium pump on the other side of the cell indirectly supports peptide uptake too."
+      ],
+      [
+        "The final cut inside the cell",
+        "In the fluid inside the cell, enzymes use water to split most of the absorbed peptides into individual amino acids. The cell uses some of them itself. Others reach the tissue through transport proteins in the basolateral membrane and travel to the liver in portal blood. One amino acid in the blood no longer tells you which route it took into the cell."
+      ]
+    ],
+    "example": [
+      "Twelve units, two routes",
+      "As individual amino acids, twelve particles cross the brush border. As four tripeptides, four particles carry the same twelve units. Each tripeptide has two peptide bonds. Complete breakdown in the cell therefore takes 4 × 2 = 8 water molecules. The peptide count alone cannot tell you the ATP cost."
+    ],
+    "check": [
+      "Four individual amino acids, one dipeptide and two tripeptides enter. How many particles from food cross the membrane? How many free amino acids are there after complete breakdown?",
+      "There are 4 + 1 + 2 = 7 particles from the protein. After breakdown there are 4 + 2 + 2 × 3 = 12 amino acids. The ions transported alongside them do not count as parts of the protein."
+    ],
+    "related": [
+      [
+        "Networks · Counting chains",
+        "Cutting an unbranched chain turns one particle into two. Going from seven particles to twelve individual units therefore takes five cuts. That matches one bond in the dipeptide and two in each tripeptide."
+      ]
+    ],
+    "sources": [
+      [
+        "Uptake of amino acids and small peptides",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7176170/"
+      ],
+      [
+        "PEPT1 and exchange of sodium and hydrogen ions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956471/"
+      ]
+    ]
+  },
+  {
+    "id": "lymph",
+    "short": "Fats and lymph",
+    "title": "Why does some of the butter travel a different route from glucose?",
+    "lead": "Blood capillaries and a tiny lymphatic vessel lie close together in an intestinal villus. Glucose mainly enters the blood capillaries. Many long-chain fatty acids from butter leave the intestine in larger particles through the lymph.",
+    "body": "The crucial difference in size arises inside the intestinal cell. Here the products of fat digestion are joined together again and packaged for transport in a watery fluid.",
+    "steps": [
+      [
+        "What can cross the membrane",
+        "Why split a triglyceride if the cell is about to rebuild it? An intact triglyceride has difficulty reaching the cell from a fat droplet through the watery layer. Its breakdown products can travel through this layer in mixed micelles. At the brush border, fatty acids and 2-monoacylglycerols leave the micelle and enter individually. The bile salts initially stay in the intestine."
+      ],
+      [
+        "Restoring the bonds",
+        "One fatty acid is still attached to the glycerol in a monoacylglycerol. Enzymes in the cell use energy to prepare two further long-chain fatty acids for attachment. They join these to the glycerol one after the other. Each link is called an ester bond. Rebuilding a triglyceride this way is therefore called re-esterification. The three fatty acids may originally have come from different molecules."
+      ],
+      [
+        "A new transport particle",
+        "Many triglycerides together with other fats form the core of a chylomicron. Its coating of proteins and specialised fat molecules presents water-friendly parts to the outside. This allows the particle to travel through watery fluids. The enterocyte releases it into the tissue on its basolateral side."
+      ],
+      [
+        "Through the lymph into blood",
+        "Large chylomicrons enter the permeable lymphatic vessel of the villus more easily than they enter blood capillaries. Larger lymphatic vessels collect the lymph. A large vessel in the chest, the thoracic duct, carries it into venous blood near the left collarbone. The particles therefore reach the general circulation before their first passage through the liver. Short-chain and many medium-chain fatty acids can go straight to the liver through the portal vein."
+      ]
+    ],
+    "example": [
+      "How many triglycerides can form?",
+      "A cell in the model has five monoacylglycerols and eight additional long-chain fatty acids. Each monoacylglycerol needs two of those fatty acids. The cell can therefore form 8 / 2 = 4 triglycerides. One monoacylglycerol remains."
+    ],
+    "check": [
+      "Two more fatty acids arrive from the intestine. How many additional triglycerides and how many additional chylomicrons can the cell now make?",
+      "The two fatty acids are just enough for the remaining monoacylglycerol. One more triglyceride can form. The number of transport particles remains open. A chylomicron can contain varying numbers of triglycerides."
+    ],
+    "related": [
+      [
+        "Surface chemistry",
+        "A water-friendly surface can stabilise a water-repelling core in a watery environment. Both micelles and chylomicrons use this principle, although they form in different places and serve different purposes."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Nutrient pathways into blood and lymph",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "Chylomicrons and intestinal lymphatic vessels",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7000543/"
+      ],
+      [
+        "Assembly and composition of chylomicrons",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10830840/"
+      ]
+    ]
+  },
+  {
+    "id": "vitamins",
+    "short": "Vitamin absorption",
+    "title": "Why does the last part of the small intestine need a protein from the stomach?",
+    "lead": "A slice of cheese on your bread supplies vitamin B₁₂ among other nutrients. Vitamins are substances that the body needs in small amounts for specific tasks. Together with minerals they are known as micronutrients.",
+    "body": "Vitamin B₁₂ helps enzymes carry out chemical reactions in cells. It is water-soluble. Even so, absorbing it from a meal involves several binding proteins that come into play in different places.",
+    "steps": [
+      [
+        "Release and binding in the stomach",
+        "In cheese, B₁₂ is bound to proteins. Acid and the enzyme pepsin help release the vitamin in the stomach. There it first binds to a protein from saliva called haptocorrin. The acid-producing parietal cells of the stomach also release a second protein called intrinsic factor. Its key role comes later."
+      ],
+      [
+        "Changing partners in the duodenum",
+        "Enzymes from the pancreas break down haptocorrin. The released B₁₂ now binds to intrinsic factor. Together they travel through the small intestine. Knowing the vitamin has left its food protein therefore tells you little about whether it reaches the blood."
+      ],
+      [
+        "In the last part of the ileum",
+        "Here the apical membrane of enterocytes contains receptors, proteins that recognise and bind specific molecules. One such receptor recognises B₁₂ bound to intrinsic factor. The membrane folds inwards and takes up the complex in a tiny sac. This is called endocytosis. Inside the cell, intrinsic factor is broken down. In the blood another transport protein called transcobalamin takes over the newly absorbed B₁₂."
+      ],
+      [
+        "How vitamin E differs",
+        "Vitamins A, D, E and K are fat-soluble. Vitamin E, for instance, can join the products of fat digestion in mixed micelles in the intestine. After uptake into the enterocyte, much of it leaves the cell in chylomicrons and reaches the blood via the lymph. This route does not require intrinsic factor."
+      ]
+    ],
+    "example": [
+      "Testing two steps separately",
+      "A tissue sample from the ileum receives B₁₂ already bound to intrinsic factor and takes up the complex. This shows that uptake works under these conditions. The experiment has skipped the earlier step of releasing the vitamin from cheese."
+    ],
+    "check": [
+      "A model produces normal micelles but no intrinsic factor. Which of the two pathways loses a crucial step as a result?",
+      "B₁₂ lacks the binding partner that lets the receptor in the ileum recognise the complex. Micelle formation cannot make up for that. The route described for vitamin E remains possible."
+    ],
+    "related": [
+      [
+        "Experimental design",
+        "Providing a ready-made intermediate lets you investigate the later steps separately. To make a claim about the whole pathway, include a comparison that starts before this intermediate forms."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin B₁₂ in food and its absorption",
+        "https://ods.od.nih.gov/factsheets/Vitaminb12-HealthProfessional/"
+      ],
+      [
+        "B₁₂ from food protein to transcobalamin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6297555/"
+      ],
+      [
+        "EFSA · How the intestine absorbs vitamin E",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11294871/"
+      ]
+    ]
+  }
+]

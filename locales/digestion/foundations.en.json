@@ -1,0 +1,312 @@
+[
+  {
+    "id": "digestion",
+    "short": "What is digestion?",
+    "title": "What must happen to bread before your body can use it?",
+    "lead": "Digestion is the mechanical and chemical breakdown of food. It turns many of the substances in food into small particles that the intestine can absorb. Just how small do the pieces of bread have to be?",
+    "body": "Even the tiniest crumb contains water, protein, a little fat and plenty of starch. Components of food that your body can use are called nutrients. Why can the intestine absorb water directly while starch needs several steps first?",
+    "steps": [
+      [
+        "From a crumb to a molecule",
+        "Substances consist of tiny building blocks called atoms. Several atoms can join together to form a particle called a molecule. The connections are called chemical bonds. A water molecule consists of just three atoms. A starch molecule can contain thousands of linked sugar units. Each of these units is itself made of many atoms."
+      ],
+      [
+        "Two kinds of breakdown",
+        "Your teeth break the bread into crumbs. This is mechanical digestion. The long starch chains are still in the crumbs. During chemical digestion bonds in these chains break and new bonds form. Eventually the individual sugar units are released. This sugar is called glucose, also known as dextrose."
+      ],
+      [
+        "From the intestine into the body",
+        "Moving food from the mouth to the small intestine is transport. The food changes location. When glucose then crosses the intestinal wall into the blood, we call this absorption. Water can also cross the intestinal wall. The water molecule stays intact as it does so."
+      ],
+      [
+        "Where the material goes",
+        "A cell is the smallest living unit in the body. Muscle cells can store glucose or break it down to obtain energy. All the chemical reactions in a living organism together make up its metabolism. Breakdown can produce carbon dioxide, a gas you breathe out. Undigested material left in the gut passes out of the body at the end of the digestive tract."
+      ]
+    ],
+    "example": [
+      "Two routes for one bite",
+      "Starch breaks down to glucose, which blood can carry to the muscles. Other parts of the grain, the dietary fibre, reach the large intestine largely undigested. Bacteria there can still convert some of this fibre into smaller substances the intestine can absorb."
+    ],
+    "check": [
+      "A sample from the small intestine contains individual glucose molecules that used to be part of starch. What does this establish? What do you know about their absorption?",
+      "This glucose has been released from the starch. It is still in the intestine. The sample alone cannot tell you whether other glucose molecules have already crossed the intestinal wall."
+    ],
+    "related": [
+      [
+        "Chemistry · Chemical change",
+        "Crushing sugar crystals leaves the sugar chemically unchanged. In a reaction, bonds between atoms change and different substances can form."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Digestion, propulsion and absorption",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation"
+      ],
+      [
+        "OpenStax · Atoms and molecules",
+        "https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks"
+      ],
+      [
+        "NIDDK · What happens to absorbed nutrients",
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+      ]
+    ]
+  },
+  {
+    "id": "atlas",
+    "short": "Digestive atlas",
+    "title": "Which organs does a bite of food pass through?",
+    "lead": "A continuous channel runs through the body from mouth to anus. It is called the digestive tract. The hollow space through which food travels is called the lumen.",
+    "body": "Imagine a thread running from the mouth through every section of this channel. Nowhere would it have to pass through a wall. Even deep in the abdomen, the lumen connects to the outside world. A sugar in the lumen is therefore still separated from your blood.",
+    "steps": [
+      [
+        "The seven stops on the food route",
+        "You chew the bread in your mouth. The bite passes through the throat, or pharynx, into the oesophagus. This carries it to the stomach. Movements of the stomach wall mix the food with gastric juice. The small intestine absorbs most of the available nutrients. The large intestine recovers more water. Its final section, the rectum, and the anus form the seventh stop in the atlas."
+      ],
+      [
+        "Four helpers along the way",
+        "An organ is a part of the body with specific tasks. A gland consists of cells that produce and release substances. The salivary glands release saliva into the mouth. The pancreas delivers digestive juice to the first section of the small intestine, the duodenum. Bile, a fluid that helps digest fat, also arrives there. The liver makes it and the gallbladder stores some of it."
+      ],
+      [
+        "What the side routes bring",
+        "The release of digestive juice is called secretion. Many digestive juices contain enzymes. These are molecules that speed up specific chemical reactions. For example, enzymes in saliva and pancreatic juice split bonds in starch at different points along the route. Bile has another task. It helps disperse fat into small droplets."
+      ]
+    ],
+    "example": [
+      "Two directions between the liver and the intestine",
+      "A substance from bread can reach the liver even though the bite never passes through it. Glucose crosses the wall of the small intestine. A blood vessel called the portal vein carries it to the liver. In the other direction bile travels from the liver through the bile ducts into the intestinal lumen. The two substances take different routes."
+    ],
+    "check": [
+      "A substance from the pancreas meets a piece of bread in the duodenum. Which of the two has passed through the stomach?",
+      "The bread came through the stomach. The digestive juice reached the duodenum directly through a separate duct. Their paths only join there."
+    ],
+    "related": [
+      [
+        "Anatomy · Left and right",
+        "Anatomical directions refer to the person shown. When you face them, their right side is on your left. That is where most of the liver lies."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · The continuous alimentary canal",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+      ],
+      [
+        "OpenStax · Liver, gallbladder and pancreas",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      ],
+      [
+        "Austrian Health Portal · Stomach and intestines (in German)",
+        "https://www.gesundheit.gv.at/krankheiten/verdauung/info/magen-darm.html"
+      ]
+    ]
+  },
+  {
+    "id": "layers",
+    "short": "The intestinal wall",
+    "title": "How does the intestinal wall let glucose through and keep crumbs out?",
+    "lead": "The wall of the small intestine absorbs substances and moves food along. Glucose only has to cross the innermost layers on its way to the blood. The powerful muscles that move food along lie further out.",
+    "body": "Imagine a cross-section through a loop of small intestine. The lumen is in the middle. Moving outwards you find several layers of tissue. Tissue is made up of cells that work together and the material between them.",
+    "steps": [
+      [
+        "The surface facing the lumen",
+        "A single layer of closely spaced cells lines the small intestine. A lining like this is called an epithelium. Some of its cells release a protective layer of water-rich mucus. Others absorb nutrients. The thin covering of each cell, its membrane, contains special proteins for this purpose. These transporters bind particular molecules and carry them across the membrane."
+      ],
+      [
+        "What can pass between cells",
+        "Near the surface, proteins connect neighbouring cells. These contacts are called tight junctions. They restrict passage through the narrow spaces between cells. Water and certain small dissolved particles can pass this way. A breadcrumb cannot get through. Glucose usually takes the route through the cell."
+      ],
+      [
+        "Where the vessels begin",
+        "Just beneath the epithelium, connective tissue supports the cells. It contains tiny blood vessels called capillaries. This is where glucose enters the blood. Lymphatic vessels also begin here. They collect tissue fluid and take up small packages containing fat. The fluid in them is called lymph. The epithelium, connective tissue and a thin layer of muscle together form the mucosa."
+      ],
+      [
+        "What moves the contents",
+        "Beneath the mucosa lies connective tissue with larger vessels and nerves. Next come two thick muscle layers. The inner circular layer narrows the gut and the outer layer shortens it lengthwise. This smooth muscle works without conscious control. Nerve networks in the wall coordinate the movements. An outer covering helps neighbouring loops slide past each other."
+      ]
+    ],
+    "example": [
+      "One sugar molecule, two membrane crossings",
+      "Glucose crosses the cell membrane on the side facing the lumen. It moves through the cell and leaves again on the side facing the connective tissue. It has crossed one layer of cells but passed through a membrane twice. The blood vessel wall is still ahead."
+    ],
+    "check": [
+      "A sample contains glucose in the connective tissue just under the epithelium. Did it have to cross the thick circular muscle layer to reach this point?",
+      "No. Starting from the lumen, you reach the connective tissue with its tiny blood vessels before the circular muscle. The sugar can already enter the blood there."
+    ],
+    "related": [
+      [
+        "Microscopy · Planes of section",
+        "A cut across a tube shows rings. A cut along its long axis shows the same layers as strips. The viewing direction changes the appearance of the same wall."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Layers of the intestinal wall, Figure 23.3",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+      ],
+      [
+        "OpenStax · Small intestinal lining and vessels",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+      ],
+      [
+        "Cell biology · How tight junctions regulate permeability",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5749156/"
+      ]
+    ]
+  },
+  {
+    "id": "chewing",
+    "short": "Chewing and surface",
+    "title": "Why can saliva reach more of the bread after chewing?",
+    "lead": "Your front teeth cut off a bite. Your tongue moves it between your back teeth, which crush and grind it. Each break exposes a surface that used to be inside the bread.",
+    "body": "Saliva moistens the pieces. Your tongue mixes them into a soft mass that holds together and slides easily. This prepared mouthful is called a bolus. Mixing brings the enzymes in saliva into contact with the newly exposed surfaces.",
+    "steps": [
+      [
+        "The surface area of a cube",
+        "Imagine the bread as a smooth cube with edges two centimetres (cm) long. A square with sides of 1 cm has an area of one square centimetre (cm²). Each face of the cube holds two rows of two such squares. That gives 2 × 2 = 4 cm². All six faces together have a surface area of 6 × 4 = 24 cm²."
+      ],
+      [
+        "What dividing the cube exposes",
+        "Cut the cube in half in each of the three directions and separate the pieces. You get 2 × 2 × 2 = 8 small cubes with edges of 1 cm. Each has six faces of 1 cm². The total surface area is now 8 × 6 = 48 cm². That is twice the original area. Without losing any crumbs, we have the same mass of bread. In this model the space it occupies, its volume, also stays at eight cubic centimetres (cm³)."
+      ],
+      [
+        "Why the effect repeats",
+        "Call the number of equal sections per edge n. Across all three directions this gives n × n × n cubes. A single face now has just 1 ÷ (n × n) of the original area. Two of the three factors of n cancel out. The total area therefore increases by a factor of n."
+      ],
+      [
+        "Where the model has limits",
+        "Real bread has pores. Pieces can stick together. In a study with eight participants, the pieces varied more in size halfway through chewing when people ate bread with crust than when they ate only the soft crumb. The structure of the bread also affects how much surface the saliva can reach."
+      ]
+    ],
+    "example": [
+      "Four sections per edge",
+      "For n = 4 you get 4 × 4 × 4 = 64 cubes with edges of 0.5 cm. Each face has an area of 0.5 × 0.5 = 0.25 cm². The total is 64 × 6 × 0.25 = 96 cm². This agrees with the shorter calculation of 4 × 24 = 96 cm²."
+    ],
+    "check": [
+      "A single cut parallel to one face halves the original cube. What is the combined surface area of the two separate pieces?",
+      "The cut exposes two new squares of 4 cm² each. Add 2 × 4 cm² to the original 24 cm². That gives 32 cm². Only one direction was halved."
+    ],
+    "related": [
+      [
+        "Geometry · Volume",
+        "For a cube, multiply length by width by height. This gives 2 cm × 2 cm × 2 cm = 8 cm³. The eight small cubes of 1 cm³ each fill the same space together."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Mechanical digestion and surface area",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation"
+      ],
+      [
+        "Austrian Health Portal · Chewing and saliva (in German)",
+        "https://www.gesundheit.gv.at/krankheiten/verdauung/info/mund-speiseroehre.html"
+      ],
+      [
+        "Jourdren et al. · Bread with and without crust compared",
+        "https://pubmed.ncbi.nlm.nih.gov/26857555/"
+      ]
+    ]
+  },
+  {
+    "id": "saliva",
+    "short": "Starch and saliva",
+    "title": "What does saliva break down while you chew?",
+    "lead": "The flour in bread comes from cereal grains. The plant stores reserves there by linking many glucose units into starch. Some of these chains have side branches. An individual unit in the chain is still part of a larger molecule.",
+    "body": "An enzyme in saliva reaches the newly exposed starch chains. It is called salivary amylase. To see how it acts, consider a single link in one of these chains.",
+    "steps": [
+      [
+        "Which bonds fit",
+        "A section of starch chain can attach to a region of the enzyme called its active site. Several adjacent units must fit in the right positions for a bond inside the chain to be split. Amylase cannot split the special bond at the start of a side branch. The ability of an enzyme to act only on certain bonds or substances is called specificity."
+      ],
+      [
+        "The role of water",
+        "A molecule of water reacts with the chain at each split. Its atoms become part of the two new ends. This chemical splitting with water is called hydrolysis. The enzyme speeds up the reaction. It can then separate from the products and act again at a suitable site. A straight chain of twelve units starts with eleven links between units. Each cut removes one link and adds one piece to the total."
+      ],
+      [
+        "What you can taste",
+        "A fragment of two linked glucose units is called maltose or malt sugar. Maltotriose contains three units. Longer fragments, some still branched, also remain. These are called dextrins. Maltose tastes sweet. This is how bread can become sweeter as you chew, long before all the starch has broken down to glucose. Other enzymes in the small intestine carry out the final steps."
+      ]
+    ],
+    "example": [
+      "Two cuts in a chain of twelve units",
+      "Number the units from one end. A cut after number 6 produces two pieces of six units each. A second cut after number 3 gives 3 + 3 + 6 = 12 units in three pieces. We have used two water molecules and obtained no free glucose yet. The cut positions were chosen for this calculation."
+    ],
+    "check": [
+      "Now split the link between numbers 9 and 10 as well. How many bonds have been split in total? What pieces do you have?",
+      "Three of the original eleven links have been split. The last piece of six units has now been divided too. There are four pieces of three units each, so four molecules of maltotriose. All twelve units are still linked to others."
+    ],
+    "related": [
+      [
+        "Sensory physiology · Taste",
+        "Several sugars taste sweet. To distinguish glucose from maltose in a saliva sample, you need a method that measures the two substances separately."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Glucose, starch and cellulose",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      [
+        "OpenStax · Digestive enzymes and their products",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "Joubert et al. · Maltose in saliva during bread chewing",
+        "https://pubmed.ncbi.nlm.nih.gov/27966720/"
+      ]
+    ]
+  },
+  {
+    "id": "swallowing",
+    "short": "Swallowing",
+    "title": "How does a bite of food get past the windpipe?",
+    "lead": "The pharynx is the space behind the mouth and nose. Air and food share part of their route here. Lower down, at the front, lies the entrance to the voice box, or larynx, which leads to the windpipe. The oesophagus starts behind it.",
+    "body": "When you swallow, the oesophagus opens as the entrance to the airway closes. We can distinguish three stages. When you eat bread these stages can overlap in time.",
+    "steps": [
+      [
+        "The movement starts in the mouth",
+        "Your tongue presses the prepared bolus against the roof of your mouth, the palate. The area of contact moves from front to back and pushes food towards the pharynx. When you chew solid food, soft portions can already collect there while your back teeth are still breaking down larger pieces."
+      ],
+      [
+        "The airway closes in the pharynx",
+        "The movable back part of the palate, the soft palate, lifts and closes the route to the nose. Breathing pauses briefly. The two vocal folds in the larynx move together. The larynx moves up and forwards. Its entrance narrows and a flap of cartilage called the epiglottis folds over it. Several closures work together."
+      ],
+      [
+        "The entrance to the oesophagus opens",
+        "A band of muscle at the junction of the pharynx and the oesophagus keeps this entrance closed at rest. It is called the upper oesophageal sphincter. It relaxes as you swallow. The forward movement of the larynx helps pull the entrance open. Pressure from the bolus widens it further. Muscles in the pharynx push the bolus through. The entrance then closes and the oesophagus takes over transport."
+      ],
+      [
+        "How the movements fit together",
+        "You can deliberately start a swallow. The brainstem, a part of the brain, then coordinates the rapid events in the pharynx largely automatically. Nerves supply it with information about touch and pressure and carry signals to the muscles involved."
+      ]
+    ],
+    "example": [
+      "What slow motion can show",
+      "In an imagined film the entrance to the larynx is closed from frame 10 to frame 20. The bolus passes the level of the entrance from frame 13 to frame 18. The whole passage therefore falls within the closure. To find the duration in seconds you would also need to know how many frames were recorded each second."
+    ],
+    "check": [
+      "A single frame shows a closed entrance to the larynx and an open oesophagus. Does that establish that the airway was protected throughout the passage?",
+      "The frame shows only one instant. You would also need to know when the first part of the bolus arrived, when the last part went past and how long the closure lasted."
+    ],
+    "related": [
+      [
+        "Neurophysiology · Sensory feedback",
+        "Touch in the pharynx triggers signals to the brainstem. This allows the nervous system to adjust the timing to the properties of the bolus."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Mouth, pharynx and oesophagus",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+      ],
+      [
+        "Matsuo and Palmer · How chewing and swallowing overlap",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2597750/"
+      ],
+      [
+        "Neurophysiology · Timing the muscles of swallowing",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9707372/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,361 @@
+[
+  {
+    "id": "area",
+    "short": "Zotten und Mikrovilli",
+    "title": "Wie entsteht im Dünndarm so viel Platz für die Aufnahme von Nährstoffen?",
+    "lead": "Aus einem Stück Brot ist bei der Verdauung Glukose frei geworden. Solange die Glukose im Innenraum des Darms liegt, trennt sie noch eine Zellschicht vom Gewebe darunter. An deren Oberfläche beginnt die Aufnahme, auch Resorption genannt.",
+    "body": "Auf den Zwölffingerdarm folgen Leerdarm und Krummdarm. Die anatomischen Namen der drei Dünndarmabschnitte sind Duodenum, Jejunum und Ileum. An einem Stück des Jejunums kannst du auf drei Größenskalen sehen, wie die Kontaktfläche wächst.",
+    "steps": [
+      [
+        "Von der Falte zur Zotte",
+        "Die Darmwand bildet quer zum Verlauf des Darms große Falten. Auf der Schleimhaut stehen kleine fingerförmige Ausstülpungen, die Darmzotten. Jede Zotte enthält feine Blutgefäße, die Kapillaren, und ein Lymphgefäß. Beide können aufgenommene Stoffe abtransportieren. Eine einzige Zotte ist von vielen Zellen bedeckt."
+      ],
+      [
+        "Von der Zelle zum Bürstensaum",
+        "Eine Zelle, die hier Nährstoffe aufnimmt, heißt Enterozyt. Ihre dem Darminneren zugewandte Seite nennt man apikal. Hier bildet die Zellmembran winzige Fortsätze. Ein einzelner heißt Mikrovillus, mehrere heißen Mikrovilli. Zusammen sehen sie unter dem Mikroskop wie ein Bürstensaum aus. Die seitlichen und unteren Membranflächen heißen zusammen basolateral. Hier können Stoffe ins Gewebe der Zotte gelangen."
+      ],
+      [
+        "Die zusätzliche Fläche ausrechnen",
+        "Stell dir einen Mikrovillus als Zylinder mit Radius r und Höhe h vor. Sein flacher Deckel ersetzt genau die Kreisfläche, die er unten verdeckt. Hinzu kommt die Seitenfläche. Rollst du sie ab, entsteht ein Rechteck. Es ist so breit wie der Kreisumfang 2 × π × r und so hoch wie h. Dabei ist π, gesprochen Pi, ungefähr 3,14. Jeder Fortsatz fügt also 2 × π × r × h an Fläche hinzu."
+      ]
+    ],
+    "example": [
+      "Zehn Fortsätze auf einem kleinen Quadrat",
+      "Ein Mikrometer (µm) ist ein Tausendstel Millimeter. Beginne mit einem Quadrat von 1 µm Seitenlänge, also 1 µm² Fläche. Zehn Zylinder mit r = 0,05 µm und h = 1 µm ergänzen 10 × 2 × π × 0,05 × 1 ≈ 3,14 µm². Insgesamt sind es rund 4,14 µm². Diese Beispielgeometrie beschreibt einen kleinen Ausschnitt."
+    ],
+    "check": [
+      "Die zehn Mikrovilli sind bei gleichem Radius nur noch halb so hoch. Halbiert sich die gesamte Fläche?",
+      "Nur die Seitenflächen halbieren sich. Die Grundfläche einschließlich der Deckel bleibt bei 1 µm². Insgesamt sind es 1 + 3,14 / 2 ≈ 2,57 µm²."
+    ],
+    "related": [
+      [
+        "Mikroskopie und Hochrechnung",
+        "Helander und Fändriks kombinierten Messungen der Darmgröße mit Mikroskopaufnahmen von Gewebeproben. Sie schätzten die gesamte innere Schleimhautfläche des Verdauungstrakts bei Erwachsenen im Mittel auf rund 32 m². Eine einzelne Probe zeigt nur einen Ausschnitt der regionalen Unterschiede."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Abschnitte und Schleimhaut des Dünndarms",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+      ],
+      [
+        "Aufbau des Bürstensaums",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4242837/"
+      ],
+      [
+        "Helander und Fändriks · Messung der inneren Oberfläche",
+        "https://pubmed.ncbi.nlm.nih.gov/24694282/"
+      ]
+    ]
+  },
+  {
+    "id": "diffusion",
+    "short": "Diffusion",
+    "title": "Was bestimmt, wie viel von einem Stoff durch eine Membran gelangt?",
+    "lead": "Mehr Oberfläche bietet mehr Platz für den Austausch. Wie viel tatsächlich hindurchgeht, hängt auch vom Stoff und von der Verteilung seiner Teilchen auf beiden Seiten ab.",
+    "body": "Die Konzentration gibt an, welche Stoffmenge in einem bestimmten Volumen steckt. Verteilst du 4 Millimol auf einen halben Liter, erhältst du 4 mmol / 0,5 L = 8 mmol/L. Im ganzen Liter wären es bei gleicher Stoffmenge nur 4 mmol/L.",
+    "steps": [
+      [
+        "Warum trotz Zufallsbewegung eine Richtung entsteht",
+        "Gelöste Teilchen stoßen ständig mit Wassermolekülen zusammen und ändern dabei ihre Richtung. Diese zufällige Bewegung verteilt sie mit der Zeit im Raum. Das nennt man Diffusion. Kann ein ungeladenes Teilchen eine Membran in beide Richtungen gleich gut passieren, gelangen von der stärker konzentrierten Seite im Mittel mehr Teilchen hindurch. Bei gleichen Konzentrationen wechseln weiterhin Teilchen die Seite. Die Differenz der beiden Ströme, der Nettostrom, ist dann null."
+      ],
+      [
+        "Durch die Zelle oder zwischen den Zellen",
+        "Der Weg durch einen Enterozyten heißt transzellulär. Sauerstoff etwa kann sich in der fettartigen Membran lösen und durch sie diffundieren. Glukose braucht für einen nennenswerten Durchtritt ein Transportprotein. Ermöglicht es den Transport entlang des Konzentrationsgefälles, spricht man von erleichterter Diffusion. Der Weg zwischen Nachbarzellen heißt parazellulär. Die Zellkontakte, die du als Tight Junctions kennengelernt hast, begrenzen den Durchtritt je nach Größe und Ladung der Teilchen."
+      ],
+      [
+        "Ein Modell für einfache Diffusion",
+        "Betrachte eine gleichmäßige Membran der Fläche A. Der Buchstabe c steht für Konzentration. Die Differenz Δc, gelesen Delta c, ist hier c links minus c rechts. Der Durchlässigkeitswert P beschreibt, wie leicht dieser Stoff die Membran durchquert. Für konstantes P ergibt sich die Nettorate von links nach rechts als P × A × Δc. Doppelte Fläche oder doppelte Differenz verdoppelt jeweils die Rate."
+      ]
+    ],
+    "example": [
+      "Die Einheiten prüfen",
+      "Ein Millimol sind 1 000 Mikromol (µmol), ein Liter sind 1 000 cm³. Daher ist 1 mmol/L gleich 1 µmol/cm³. Für einen ungeladenen Modellstoff mit 8 µmol/cm³ links und 3 µmol/cm³ rechts gilt Δc = 5 µmol/cm³. Für P = 0,01 cm/s und A = 10 cm² ergibt sich 0,01 × 10 × 5 = 0,5 µmol/s. Die Zentimeter kürzen sich vollständig heraus."
+    ],
+    "check": [
+      "Nun liegen links 1 µmol/cm³ und rechts weiter 3 µmol/cm³ vor. Fläche und Durchlässigkeit bleiben gleich. Was sagt dir das Vorzeichen der Rate?",
+      "0,01 × 10 × (1 − 3) = −0,2 µmol/s. Das Minuszeichen zeigt, dass netto 0,2 µmol pro Sekunde nach links gelangen. Ohne Nachschub würde sich die Konzentrationsdifferenz mit der Zeit verkleinern."
+    ],
+    "related": [
+      [
+        "Physik · Ficksches Gesetz",
+        "Bei einer gleichartigen Schicht ist auch der Weg durch die Schicht wichtig. Verdoppelt sich ihre Dicke, halbiert sich bei sonst gleichen Bedingungen die Durchlässigkeit für einfache Diffusion im stationären Modell."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Einfache und erleichterte Diffusion",
+        "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      ],
+      [
+        "MIT · Durchlässigkeit und Diffusion durch eine Membran",
+        "https://ocw.mit.edu/courses/20-201-mechanisms-of-drug-actions-fall-2013/c3592a216acb700b8d71a46139996985_MIT20_201F13_R1_funda.pdf#page=51"
+      ],
+      [
+        "Durchlässigkeit und Verbindungen im Darmepithel",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11620928/"
+      ]
+    ]
+  },
+  {
+    "id": "sodium",
+    "short": "Natrium und Glukose",
+    "title": "Wie gelangt Glukose in eine Zelle, in der schon mehr Glukose pro Liter ist?",
+    "lead": "Nehmen wir an, im Darminneren liegen 2 mmol/L Glukose vor, im Enterozyten 5 mmol/L. Bei erleichterter Diffusion würde Glukose netto zum Darm strömen. Der Enterozyt kann trotzdem weitere Glukose aufnehmen.",
+    "body": "Dazu koppelt ein Transportprotein am Bürstensaum die Bewegung der Glukose an die Bewegung einer zweiten Teilchensorte, der Natriumionen.",
+    "steps": [
+      [
+        "Zwei Gründe für den Einstrom",
+        "Ein Ion ist ein elektrisch geladenes Teilchen. Das Plus in Na⁺ steht für eine positive Ladung. Na⁺ ist außerhalb der Zelle stärker konzentriert als innen. Außerdem ist das Zellinnere gegenüber außen elektrisch negativ und zieht positive Ladungen an. Beide Einflüsse zusammen heißen elektrochemisches Gefälle. Für Natrium begünstigen sie hier den Weg in die Zelle."
+      ],
+      [
+        "Drei Teilchen in dieselbe Richtung",
+        "Das Transportprotein SGLT1 bindet auf der Darmseite zwei Na⁺ und ein Glukosemolekül. Es ändert seine Form und gibt die Teilchen auf der Innenseite frei. Einen gemeinsamen Transport in dieselbe Richtung nennt man Symport. Wenn das Natriumgefälle groß genug ist, liefert der Einstrom der beiden Ionen die Energie, um Glukose gegen ihr eigenes Gefälle aufzunehmen."
+      ],
+      [
+        "Die treibende Kraft erneuern",
+        "Bliebe alles Natrium in der Zelle, würde sein Gefälle abnehmen. An der basolateralen Membran befördert die Natrium-Kalium-Pumpe pro Durchgang drei Na⁺ hinaus und zwei positiv geladene Kaliumionen (K⁺) hinein. Dazu spaltet sie ein Molekül Adenosintriphosphat, kurz ATP. Diese chemische Reaktion liefert Energie für den Transport."
+      ],
+      [
+        "Direkter und indirekter Energieeinsatz",
+        "Weil die Pumpe selbst ATP spaltet, arbeitet sie primär aktiv. SGLT1 nutzt das von der Pumpe aufrechterhaltene Gefälle. Das nennt man sekundär aktiven Transport. Deshalb können die beiden Proteine an verschiedenen Seiten derselben Zelle zusammenarbeiten."
+      ]
+    ],
+    "example": [
+      "Wie viel ATP auf drei Glukosemoleküle entfällt",
+      "Mit drei Glukosemolekülen gelangen 3 × 2 = 6 Na⁺ hinein. Für ihren Rücktransport braucht die Pumpe 6 / 3 = 2 Durchgänge und damit zwei ATP. Dabei gelangen 2 × 2 = 4 K⁺ hinein. Die rechnerische Untergrenze für den Pumpenaufwand beträgt im Mittel zwei Drittel ATP pro Glukose. Das Modell zählt nur die zusätzlichen Natriumionen aus diesem Transportweg."
+    ],
+    "check": [
+      "Bei der Aufnahme von 12 µmol Glukose über SGLT1 gelangen außerdem über andere Wege 6 µmol Natriumionen hinein. Wie viel ATP muss die Pumpe für den Rücktransport aller dieser Ionen spalten?",
+      "Insgesamt gelangen 12 × 2 + 6 = 30 µmol Na⁺ hinein. Dafür sind 30 / 3 = 10 µmol ATP nötig. Allein für den Natriumeinstrom über SGLT1 wären es 8 µmol ATP."
+    ],
+    "related": [
+      [
+        "Ladungsbilanz",
+        "Die Pumpe befördert pro Durchgang drei positive Ladungen hinaus und zwei hinein. Netto verlässt also eine positive Ladung die Zelle. Für die Spannung an der Membran zählen zusätzlich die Ströme durch andere Proteine."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Pumpen und gekoppelter Transport",
+        "https://openstax.org/books/biology-2e/pages/5-3-active-transport"
+      ],
+      [
+        "Messungen zum Verhältnis von Natrium und Glukose bei SGLT1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3361952/"
+      ],
+      [
+        "Wie Enterozyten Glukose aufnehmen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019254/"
+      ]
+    ]
+  },
+  {
+    "id": "sugars",
+    "short": "Zuckertransport",
+    "title": "Warum kann sich die Glukoseaufnahme einer Obergrenze nähern?",
+    "lead": "Ein Transportprotein bindet Zucker, wechselt seine Form und gibt den Zucker auf der anderen Seite der Membran frei. Bevor es ein weiteres Molekül aufnehmen kann, muss es in die Ausgangsform zurückkehren. Das braucht Zeit.",
+    "body": "Je mehr Zucker ankommt, desto kürzer warten freie Transporter auf das nächste Molekül. Sind fast alle ständig beschäftigt, kann eine höhere Konzentration die Aufnahme nur noch wenig beschleunigen. Das nennt man Sättigung.",
+    "steps": [
+      [
+        "Verschiedene Eingänge",
+        "Glukose aus dem Brot und Galaktose, ein Baustein des Milchzuckers, nutzen am Bürstensaum beide SGLT1. Sie können um dieselben Bindungsstellen konkurrieren. Fruktose, auch Fruchtzucker genannt, gelangt hauptsächlich durch GLUT5 in die Zelle. Dieses Protein ermöglicht erleichterte Diffusion und benötigt dafür kein Natrium."
+      ],
+      [
+        "Ein gemeinsamer Ausgang",
+        "An der basolateralen Membran kann GLUT2 alle drei Einfachzucker entlang ihres Konzentrationsgefälles ins Gewebe der Zotte abgeben. Von dort gelangen sie in die Blutkapillaren. Das Blut aus dem Darm fließt durch die Pfortader zuerst zur Leber. Bereits der Enterozyt kann einen Teil der Zucker umwandeln. Auch die Leber nimmt Zucker auf. Wie viel im übrigen Kreislauf erscheint, hängt also von mehreren Schritten ab."
+      ],
+      [
+        "Eine einzelne Transportart modellieren",
+        "Betrachte die anfängliche Aufnahme einer Zuckerart bei gleichbleibender Zahl von Transportern und konstantem Natriumgefälle. Die Rate J gibt an, wie viele Mikromol pro Minute eintreten. Ihre Obergrenze heißt Jmax. Wir nehmen an, dass die Rate proportional zum Anteil beschäftigter Transporter ist. Bei der Konzentration K ist die Hälfte beschäftigt."
+      ],
+      [
+        "Von der Belegung zur Rate",
+        "Im einfachen Modell verhält sich die Zahl beschäftigter zur Zahl freier Transporter wie die Konzentration c zu K. Von insgesamt c + K Anteilen sind also c beschäftigt. Daraus folgt J = Jmax × c / (K + c). Bei c = K erhältst du K / (K + K) = 1/2. Wird c sehr groß gegenüber K, nähert sich der Bruch der Eins."
+      ]
+    ],
+    "example": [
+      "Von 3 auf 6 mmol/L",
+      "Für eine erfundene Transportergruppe seien Jmax = 12 µmol/min und K = 3 mmol/L. Bei 3 mmol/L beträgt die Rate 12 × 3 / (3 + 3) = 6 µmol/min. Bei 6 mmol/L sind es 12 × 6 / (3 + 6) = 8 µmol/min. Die Konzentration verdoppelt sich, die Rate steigt nur um ein Drittel."
+    ],
+    "check": [
+      "Die Konzentration bleibt vier Minuten lang bei 9 mmol/L. Welche Menge tritt im Modell ein? Was fehlt für eine Rechnung über die ganze Mahlzeit?",
+      "Die Rate beträgt 12 × 9 / (3 + 9) = 9 µmol/min. In vier Minuten treten 36 µmol ein. Für die gesamte Mahlzeit bräuchtest du den weiteren zeitlichen Verlauf der Rate, etwa wenn der Nachschub aus dem Magen abnimmt."
+    ],
+    "related": [
+      [
+        "Mathematik · Grenzwert",
+        "Teilst du für positives c Zähler und Nenner durch c, erhältst du 1 / (1 + K/c). Je größer c wird, desto kleiner wird K/c. So erkennst du die Obergrenze ohne große Zahlen einzusetzen."
+      ]
+    ],
+    "sources": [
+      [
+        "Transport von Glukose und Fruktose im Darm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019254/"
+      ],
+      [
+        "Glukose und Galaktose an SGLT1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4124338/"
+      ],
+      [
+        "University of California, Irvine · Sättigung beim Membrantransport",
+        "https://www.physics.uci.edu/~tritz/BP06/Membrane-Transport.pdf#page=9"
+      ]
+    ]
+  },
+  {
+    "id": "nitrogen",
+    "short": "Peptidaufnahme",
+    "title": "Wann ist das Protein aus dem Brot vollständig in Aminosäuren zerlegt?",
+    "lead": "Im Dünndarm liegen neben einzelnen Aminosäuren noch kurze Ketten vor. Zwei verbundene Bausteine bilden ein Dipeptid, drei ein Tripeptid. Beide können schon als kleine Ketten in die Darmzelle gelangen.",
+    "body": "Wo die letzte Peptidbindung gespalten wird, hängt also vom Weg durch den Bürstensaum ab. Verfolge zwölf Aminosäurebausteine aus einem Brotprotein.",
+    "steps": [
+      [
+        "Einzeln durch die Membran",
+        "Einzelne Aminosäuren unterscheiden sich unter anderem in Größe und elektrischer Ladung. Am Bürstensaum gibt es mehrere Transportproteine für unterschiedliche Gruppen von Aminosäuren. Einige nehmen zusammen mit einer Aminosäure Natriumionen auf. Hier liefert wie beim Glukosetransport das Gefälle für Na⁺ den Antrieb."
+      ],
+      [
+        "Mit zwei oder drei Bausteinen zugleich",
+        "Das Transportprotein PEPT1 nimmt viele verschiedene Di- und Tripeptide auf. Dabei gelangen auch positiv geladene Wasserstoffionen (H⁺) in die Zelle. Direkt am Bürstensaum ist die Konzentration dieser Ionen höher als im Zellinneren. Zusammen mit der elektrisch negativen Innenseite begünstigt das den Einstrom. PEPT1 koppelt daran die Aufnahme des Peptids."
+      ],
+      [
+        "Wie die beiden Gefälle zusammenhängen",
+        "Ein weiteres Membranprotein tauscht Natriumionen gegen Wasserstoffionen aus. Ein Na⁺ strömt hinein, dafür gelangt ein H⁺ wieder nach außen. So hilft das Natriumgefälle, das Gefälle für H⁺ zu erhalten. Die Natrium-Kalium-Pumpe auf der anderen Zellseite trägt dadurch indirekt auch zur Peptidaufnahme bei."
+      ],
+      [
+        "Der letzte Schnitt in der Zelle",
+        "Im flüssigen Zellinneren spalten Enzyme die meisten aufgenommenen Peptide mit Wasser in einzelne Aminosäuren. Ein Teil der Aminosäuren wird in der Zelle selbst genutzt. Andere gelangen über Transportproteine der basolateralen Membran ins Gewebe und mit dem Pfortaderblut zur Leber. An einer einzelnen Aminosäure im Blut erkennst du ihren Eintrittsweg nicht mehr."
+      ]
+    ],
+    "example": [
+      "Zwölf Bausteine, zwei Wege",
+      "Als einzelne Aminosäuren passieren zwölf Teilchen den Bürstensaum. Als vier Tripeptide sind es vier Teilchen mit denselben zwölf Bausteinen. Jedes Tripeptid hat zwei Peptidbindungen. Für die vollständige Spaltung in der Zelle braucht es daher 4 × 2 = 8 Wassermoleküle. Die Zahl der Peptide allein verrät noch keine ATP-Kosten."
+    ],
+    "check": [
+      "Vier einzelne Aminosäuren, ein Dipeptid und zwei Tripeptide treten ein. Wie viele Nahrungsteilchen passieren die Membran? Wie viele freie Aminosäuren liegen nach vollständiger Spaltung vor?",
+      "Es sind 4 + 1 + 2 = 7 Teilchen aus dem Protein. Nach der Spaltung liegen 4 + 2 + 2 × 3 = 12 Aminosäuren vor. Die mittransportierten Ionen zählen bei dieser Frage nicht als Teile des Proteins."
+    ],
+    "related": [
+      [
+        "Netzwerke · Ketten zählen",
+        "Spaltest du eine unverzweigte Kette, werden aus einem Teilchen zwei. Von sieben Teilchen bis zu zwölf Einzelbausteinen brauchst du also fünf Schnitte. Das passt zu einer Bindung im Dipeptid und je zwei in den Tripeptiden."
+      ]
+    ],
+    "sources": [
+      [
+        "Aufnahme von Aminosäuren und kleinen Peptiden",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7176170/"
+      ],
+      [
+        "PEPT1 und der Austausch von Natrium und Wasserstoffionen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956471/"
+      ]
+    ]
+  },
+  {
+    "id": "lymph",
+    "short": "Fette und Lymphe",
+    "title": "Warum nimmt ein Teil der Butter einen anderen Weg als die Glukose?",
+    "lead": "In einer Darmzotte liegen Blutkapillaren und ein kleines Lymphgefäß dicht nebeneinander. Glukose gelangt vor allem in die Blutkapillaren. Viele langkettige Fettsäuren aus der Butter verlassen den Darm dagegen in größeren Teilchen über die Lymphe.",
+    "body": "Der entscheidende Größenunterschied entsteht erst in der Darmzelle. Dort werden die Spaltprodukte aus der Fettverdauung erneut verbunden und für den Transport in wässriger Flüssigkeit verpackt.",
+    "steps": [
+      [
+        "Was durch die Membran passt",
+        "Warum spaltet der Darm ein Triglycerid, wenn die Zelle es gleich wieder aufbaut? Ein intaktes Triglycerid gelangt vom Fetttropfen kaum durch die wässrige Schicht bis in die Zelle. Seine Spaltprodukte können diesen Weg mithilfe gemischter Mizellen zurücklegen. Am Bürstensaum lösen sich Fettsäuren und 2-Monoacylglycerine aus der Mizelle und treten einzeln ein. Die Gallensalze bleiben zunächst im Darm."
+      ],
+      [
+        "Die Bindungen wiederherstellen",
+        "In der Zelle ist am Glycerin des Monoacylglycerins noch eine Fettsäure gebunden. Enzyme bereiten zwei weitere langkettige Fettsäuren unter Energieaufwand auf die Bindung vor. Sie verbinden diese nacheinander mit dem Glycerin. Jede dieser Bindungen heißt Esterbindung. Dieser Wiederaufbau eines Triglycerids heißt deshalb auch Rückveresterung. Die drei Fettsäuren können ursprünglich aus verschiedenen Molekülen stammen."
+      ],
+      [
+        "Ein neues Transportteilchen",
+        "Viele Triglyceride bilden zusammen mit anderen Fetten den Kern eines Chylomikrons. Eine Hülle aus Proteinen und speziellen Fettmolekülen zeigt ihre wasserfreundlichen Teile nach außen. Dadurch kann das Teilchen in wässriger Flüssigkeit transportiert werden. Der Enterozyt gibt es an der basolateralen Seite ins Gewebe ab."
+      ],
+      [
+        "Über die Lymphe ins Blut",
+        "Die großen Chylomikronen gelangen leichter in das durchlässige Lymphgefäß der Zotte als in die Blutkapillaren. Größere Lymphbahnen sammeln die Lymphe. Über ein großes Lymphgefäß im Brustkorb, den Ductus thoracicus, gelangt sie nahe dem linken Schlüsselbein ins venöse Blut. Damit erreichen die Teilchen den Kreislauf vor der ersten Leberpassage. Kurze und viele mittellange Fettsäuren können dagegen direkt über die Pfortader zur Leber gelangen."
+      ]
+    ],
+    "example": [
+      "Wie viele Triglyceride lassen sich bilden?",
+      "Einer Zelle stehen im Modell fünf Monoacylglycerine und acht weitere langkettige Fettsäuren zur Verfügung. Jedes Monoacylglycerin braucht zwei davon. Es können also 8 / 2 = 4 Triglyceride entstehen. Ein Monoacylglycerin bleibt übrig."
+    ],
+    "check": [
+      "Aus dem Darm kommen zwei weitere Fettsäuren hinzu. Wie viele zusätzliche Triglyceride und wie viele zusätzliche Chylomikronen sind damit möglich?",
+      "Für das verbleibende Monoacylglycerin reichen die beiden Fettsäuren genau. Ein weiteres Triglycerid kann entstehen. Wie viele Transportteilchen die Zelle bildet, bleibt offen. Ein Chylomikron kann unterschiedlich viele Triglyceride enthalten."
+    ],
+    "related": [
+      [
+        "Grenzflächenchemie",
+        "Eine wasserfreundliche Oberfläche kann ein wasserabweisendes Inneres in einer wässrigen Umgebung stabilisieren. Dieses Prinzip begegnet dir bei Mizellen und Chylomikronen, obwohl sie an verschiedenen Orten entstehen und unterschiedliche Aufgaben haben."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Wege der Nährstoffe in Blut und Lymphe",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "Chylomikronen und die Lymphgefäße des Darms",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7000543/"
+      ],
+      [
+        "Aufbau und Zusammensetzung von Chylomikronen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10830840/"
+      ]
+    ]
+  },
+  {
+    "id": "vitamins",
+    "short": "Vitaminaufnahme",
+    "title": "Wozu braucht der letzte Abschnitt des Dünndarms ein Protein aus dem Magen?",
+    "lead": "Ein Stück Käse auf dem Brot liefert unter anderem Vitamin B₁₂. Vitamine sind Stoffe, die der Körper für bestimmte Aufgaben in kleinen Mengen braucht. Zusammen mit den Mineralstoffen zählen sie zu den Mikronährstoffen.",
+    "body": "Vitamin B₁₂ hilft Enzymen bei chemischen Reaktionen in den Zellen. Es ist wasserlöslich. Trotzdem braucht der Körper für die Aufnahme aus einer Mahlzeit mehrere Bindungsproteine, die an verschiedenen Orten zum Einsatz kommen.",
+    "steps": [
+      [
+        "Im Magen lösen und binden",
+        "Im Käse ist B₁₂ an Proteine gebunden. Säure und das Enzym Pepsin helfen, das Vitamin im Magen freizusetzen. Dort bindet es zunächst an ein Protein aus dem Speichel, das Haptocorrin. Die säurebildenden Belegzellen des Magens geben außerdem ein zweites Protein ab, den Intrinsic Factor. Dessen entscheidender Einsatz kommt erst später."
+      ],
+      [
+        "Im Zwölffingerdarm den Partner wechseln",
+        "Enzyme der Bauchspeicheldrüse spalten das Haptocorrin. Das freigewordene B₁₂ bindet nun an den Intrinsic Factor. Zusammen wandern beide durch den Dünndarm. Dass das Vitamin schon aus dem Lebensmittel gelöst wurde, sagt also noch wenig darüber aus, ob es ins Blut gelangt."
+      ],
+      [
+        "Im letzten Teil des Ileums",
+        "An der apikalen Membran von Enterozyten sitzen hier Rezeptoren, also Proteine, die bestimmte Moleküle erkennen und binden. Ein solcher Rezeptor erkennt die Verbindung von B₁₂ und Intrinsic Factor. Die Membran stülpt sich ein und nimmt den Komplex in einem Bläschen auf. Das heißt Endozytose. In der Zelle wird der Intrinsic Factor abgebaut. Im Blut übernimmt ein anderes Transportprotein, das Transcobalamin, das neu aufgenommene B₁₂."
+      ],
+      [
+        "Was bei Vitamin E anders läuft",
+        "Die Vitamine A, D, E und K sind fettlöslich. Vitamin E etwa kann im Darm mit den Spaltprodukten der Fette in gemischte Mizellen gelangen. Nach der Aufnahme in den Enterozyten verlässt ein großer Teil die Zelle mit Chylomikronen und gelangt über die Lymphe ins Blut. Für diesen Weg benötigt die Zelle keinen Intrinsic Factor."
+      ]
+    ],
+    "example": [
+      "Zwei Schritte getrennt untersuchen",
+      "Eine Gewebeprobe aus dem Ileum erhält bereits an den Intrinsic Factor gebundenes B₁₂ und nimmt den Komplex auf. Damit ist gezeigt, dass die Aufnahme unter diesen Bedingungen funktioniert. Ob das Vitamin zuvor aus dem Käse gelöst werden kann, wurde in diesem Versuch übersprungen."
+    ],
+    "check": [
+      "Ein Modell bildet normale Mizellen, aber keinen Intrinsic Factor. Welcher der beiden beschriebenen Wege verliert dadurch einen entscheidenden Schritt?",
+      "Bei B₁₂ fehlt der Bindungspartner, an dem der Rezeptor im Ileum den Komplex erkennt. Die Bildung von Mizellen kann das nicht ausgleichen. Der beschriebene Weg für Vitamin E bleibt möglich."
+    ],
+    "related": [
+      [
+        "Versuchsplanung",
+        "Gibst du einem Versuch ein fertiges Zwischenprodukt vor, kannst du die nachfolgenden Schritte getrennt untersuchen. Für eine Aussage über den gesamten Weg brauchst du zusätzlich einen Vergleich, der vor diesem Zwischenprodukt beginnt."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin B₁₂ in Lebensmitteln und seine Aufnahme",
+        "https://ods.od.nih.gov/factsheets/Vitaminb12-HealthProfessional/"
+      ],
+      [
+        "B₁₂ vom Nahrungsprotein bis zum Transcobalamin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6297555/"
+      ],
+      [
+        "EFSA · Wie der Darm Vitamin E aufnimmt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11294871/"
+      ]
+    ]
+  }
+]

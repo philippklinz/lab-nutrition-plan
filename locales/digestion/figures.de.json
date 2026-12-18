@@ -1,0 +1,280 @@
+{
+  "digestion": [
+    "Stärke im Brot",
+    "Einzelne Zuckerbausteine",
+    "Aufnahme durch die Darmwand",
+    "Jedes Sechseck steht für einen Glukosebaustein. Den Weg vom Kettenstück zur freien Glukose fasst der erste Pfeil zusammen. Erst der zweite Pfeil steht für den Übertritt in den Körper."
+  ],
+  "layers": [
+    "Folge dem Weg vom Darminneren nach außen. Jede Ansicht hebt eine andere Schicht hervor.",
+    [
+      "Epithel",
+      "Gefäße",
+      "Muskulatur"
+    ],
+    [
+      "Epithel",
+      "Oben liegt das Darminnere. Die helle Linie zeigt die Schleimschicht. Die Zellen darunter bilden die Grenze zum Gewebe. Ihre kleinen Fortsätze ragen nach innen."
+    ],
+    [
+      "Gefäße",
+      "Unter den Epithelzellen liegen Blut- und Lymphgefäße. Sie transportieren aufgenommene Stoffe weiter. Die Punkte stehen für verschiedene Transportgüter."
+    ],
+    [
+      "Muskulatur",
+      "Die beiden Bänder stehen für Ring- und Längsmuskeln. Sie bewegen den Inhalt. Weitere Schichten der Darmwand sind für diese Ansicht weggelassen."
+    ]
+  ],
+  "chewing": [
+    "Ein Würfel",
+    "Nach dem Teilen",
+    "Dieselbe Menge Brot",
+    "Die Zwischenräume machen die Schnittflächen sichtbar. Erst wenn die Stücke getrennt sind, kann die Flüssigkeit auch die neuen Flächen erreichen."
+  ],
+  "saliva": [
+    "Zwölf verbundene Glukosebausteine",
+    "Kettenstücke nach der Spaltung",
+    "Die violetten Striche markieren ausgewählte innere Bindungen. Unten sind die entstandenen Stücke versetzt. Die Reihenfolge dient zum Zählen. Sie sagt keine bevorzugten Schnittstellen der Amylase voraus."
+  ],
+  "swallowing": [
+    "Verfolge den gelben Bissen durch den Rachen. Die Gabelung stellt die beiden möglichen Wege stark vereinfacht dar.",
+    [
+      "Mund",
+      "Atemweg",
+      "Speiseröhre",
+      "Rachen"
+    ],
+    [
+      "Im Mund",
+      "Die Zunge befördert den Bissen nach hinten. Vor dem Schlucken kann Luft durch den Rachen strömen."
+    ],
+    [
+      "Im Rachen",
+      "Der Zugang zum Kehlkopf schließt sich vorübergehend. Der violette Balken fasst mehrere Schutzbewegungen zusammen."
+    ],
+    [
+      "Am Übergang",
+      "Der Bissen passiert den geöffneten Eingang der Speiseröhre. Der Zugang zum Atemweg bleibt geschützt, bis der Bissen den Rachen verlassen hat."
+    ]
+  ],
+  "waves": [
+    "Wandernde Engstelle",
+    "Strecke in cm",
+    "Der gelbe Punkt markiert die stärkste Verengung der Wand. Die Strecke reicht von 0 bis 20 cm. Gemessen wird die Position der Welle. Ein Bissen kann sich relativ zu ihr verschieben."
+  ],
+  "mixing": [
+    "Pförtner",
+    "Speicher",
+    "Rückstrom",
+    "Die dunkle Linie folgt der Bewegung zum Magenausgang. Gelb zeigt den Rückstrom bei fast geschlossenem Pförtner. Die Pfeile geben Richtungen an, keine Mengen."
+  ],
+  "acidity": [
+    "pH",
+    "Vergleich mit pH 4",
+    "Ein Schritt entspricht einem Faktor 10",
+    "Der gelbe Punkt zeigt den gewählten pH-Wert. Der Pfeil beginnt am Bezugswert 4. Nach links nimmt die Aktivität der Wasserstoffionen zu, nach rechts nimmt sie ab."
+  ],
+  "pepsin": [
+    "Gefaltete Kette",
+    "Entfaltet · Kette noch ganz",
+    "Nach einem Schnitt durch Pepsin",
+    "Neun Kreise stehen für neun Aminosäurereste. Die Entfaltung verändert die räumliche Anordnung. Erst der Schnitt an der gelben Markierung erzeugt zwei getrennte Ketten."
+  ],
+  "emptying": [
+    "Im Magen verblieben in %",
+    "Zeit in Minuten",
+    "Der Punkt markiert den Rest einer flüssigen Testportion bei einer angenommenen Halbwertszeit von 30 Minuten. Die Kurve gilt für dieses Rechenbeispiel. Bei festen Brotstücken kann die Entleerung anders verlaufen."
+  ],
+  "signals": [
+    "Vergleiche bei jedem Hormon den auslösenden Reiz, den Bildungsort und die Wirkung. Die Pfeile stehen für Signale.",
+    [
+      [
+        "Eiweißstücke im Magen",
+        "Gastrin aus G-Zellen",
+        "Säurebildende Zellen",
+        "Mehr Magensäure"
+      ],
+      [
+        "Säure im Zwölffingerdarm",
+        "Sekretin aus S-Zellen",
+        "Gänge der Bauchspeicheldrüse",
+        "Mehr Hydrogencarbonat"
+      ],
+      [
+        "Fettsäuren und Peptide im Darm",
+        "CCK aus I-Zellen",
+        "Gallenblase und Bauchspeicheldrüse",
+        "Mehr Galle und Enzyme im Darm"
+      ]
+    ],
+    [
+      "Gastrin",
+      "G-Zellen des Magens geben Gastrin ins Blut ab. Ein großer Teil der Wirkung auf die säurebildenden Zellen wird über Histamin vermittelt."
+    ],
+    [
+      "Sekretin",
+      "S-Zellen der Dünndarmschleimhaut reagieren auf sauren Inhalt. Hydrogencarbonat neutralisiert Säure und schwächt damit den auslösenden Reiz."
+    ],
+    [
+      "CCK",
+      "I-Zellen des Dünndarms setzen Cholecystokinin frei. Das Signal fördert die Abgabe von Galle und Enzymen und verlangsamt die Magenentleerung."
+    ]
+  ],
+  "neutral": [
+    "Säure · 6 mmol H⁺",
+    "Zugabe von HCO₃⁻",
+    "Gebildetes CO₂",
+    "Ein Punkt steht für 1 mmol. Je ein gelber und ein türkiser Punkt reagieren miteinander. Violette Säure oder hellblaues Hydrogencarbonat bleiben im Überschuss. Die Bilanz beschreibt die Mengen, nicht den endgültigen pH-Wert."
+  ],
+  "activation": [
+    "Trypsinogen",
+    "Enteropeptidase",
+    "Trypsin",
+    "Weitere aktive Verdauungsenzyme",
+    "Die Enteropeptidase schneidet die Vorstufe an einer bestimmten Stelle. Das aktive Trypsin kann weitere Vorstufen aktivieren. Der Pfeil links zeigt, wie dabei zusätzliches Trypsin entsteht."
+  ],
+  "hydrolysis": [
+    "Ausgangsmenge · 10 mmol Maltose",
+    "Produkte und verbliebene Maltose",
+    "Ein gelbes Paar steht für 1 mmol Maltose. Bei jeder Spaltung entstehen aus dem Paar zwei freie Glukosemoleküle, hier türkis. In die Massenbilanz geht auch das Wasser ein."
+  ],
+  "starch": [
+    "Ein verzweigtes Stück Amylopektin",
+    "Fünf Kettenbindungen · eine Verzweigung",
+    "Die waagrechten Bindungen verbinden C1 mit C4, die senkrechte verbindet C1 mit C6. Die Zahlen beziehen sich auf Positionen innerhalb der jeweiligen Glukosebausteine."
+  ],
+  "peptides": [
+    "Zehn Aminosäurereste",
+    "Kettenstücke und einzelne Aminosäuren",
+    "Violett zeigt die Schnittstellen. Die ersten beiden Schnitte trennen innere Bindungen, die nächsten lösen je einen Rest vom Anfang und vom Ende der ursprünglichen Kette."
+  ],
+  "emulsion": [
+    "Gleiches Ölvolumen",
+    "Kleinere Tropfen · größere Gesamtfläche",
+    "Alle Kugeln sind im gleichen Maßstab gezeichnet. Die Anordnung dient nur zum Zählen. Die Rechnung verwendet die Oberflächen von Kugeln im Raum."
+  ],
+  "lipolysis": [
+    "Intakt",
+    "Gespalten",
+    "Türkis · Glyceringerüst",
+    "Gelb · Fettsäurereste und Fettsäuren",
+    "Von jedem gespaltenen Triglycerid bleiben das Glyceringerüst und der mittlere Fettsäurerest verbunden. Die beiden äußeren Fettsäuren werden frei. Jeder Platz steht für eines der sechs ursprünglichen Moleküle."
+  ],
+  "area": [
+    "Mikrovilli auf 1 µm² Grundfläche",
+    "Zylinder mit 0,05 µm Radius",
+    "Die Fortsätze sind nebeneinander angeordnet, damit du sie zählen kannst. In der Zelle liegen sie auf einer Fläche verteilt. Die Deckfläche jedes Zylinders ersetzt seine Grundfläche. Hinzu kommt die Mantelfläche."
+  ],
+  "diffusion": [
+    "Links",
+    "Rechts · 3",
+    "Nettotransport",
+    "Die Felder stehen für gleich große Volumina. Ein Punkt entspricht 1 µmol/cm³. Die Pfeilspitze gibt die Richtung der Nettobewegung an. Bei Gleichstand wechseln weiterhin Teilchen in beide Richtungen."
+  ],
+  "sodium": [
+    "Aufgenommene Glukosemoleküle",
+    "Mittransportierte Natriumionen",
+    "ATP für den Rücktransport von Na⁺",
+    "Ein farbiges Feld steht für ein Teilchen",
+    "Die obere und mittlere Reihe gehören zum gekoppelten Eintritt. Die untere zeigt die Arbeit der Natrium-Kalium-Pumpe auf der anderen Seite der Zelle. Andere Natriumflüsse sind ausgeblendet."
+  ],
+  "sugars": [
+    "Aufnahmerate in µmol/min",
+    "Konzentration in mmol/L",
+    "Der Punkt zeigt die Aufnahmerate bei der gewählten Konzentration. Die Hilfslinien markieren die halbe Maximalrate von 6 µmol/min bei 3 mmol/L. Das Modell beschreibt eine einzige Transportergruppe."
+  ],
+  "nitrogen": [
+    "Vor der Aufnahme",
+    "Nach vollständiger Spaltung",
+    "Türkis verbundene Dreiergruppen stehen für Tripeptide, gelbe Kreise für freie Aminosäuren. Der Pfeil fasst mehrere Transportwege und die anschließende Spaltung zusammen."
+  ],
+  "lymph": [
+    "Vergleiche die ersten Stationen nach der Aufnahme durch die Darmzelle.",
+    [
+      [
+        "Glukose",
+        "Blutkapillare",
+        "Pfortader",
+        "Leber"
+      ],
+      [
+        "Chylomikron",
+        "Lymphkapillare",
+        "Brustlymphgang",
+        "Venöses Blut"
+      ]
+    ],
+    [
+      "Glukose",
+      "Die Glukose gelangt mit dem Blut aus dem Darm zur Leber. Dort kann sie aufgenommen werden oder weiter in den Körperkreislauf fließen."
+    ],
+    [
+      "Nahrungsfett",
+      "Die Darmzelle verpackt vor allem langkettige Fette in Chylomikronen. Diese gelangen über die Lymphe und den großen Lymphgang im Brustraum zunächst ins venöse Blut."
+    ]
+  ],
+  "vitamins": [
+    "Vergleiche, welche Partner die beiden Vitamine auf ihrem Weg benötigen.",
+    [
+      [
+        "Magen · Bindung an Haptocorrin",
+        "Dünndarm · Wechsel des Partners",
+        "B₁₂ am Intrinsic Factor",
+        "Aufnahme im letzten Teil des Ileums"
+      ],
+      [
+        "Vitamin E im Nahrungsfett",
+        "Gemischte Mizelle",
+        "Aufnahme in die Darmzelle",
+        "Chylomikron in der Lymphe"
+      ]
+    ],
+    [
+      "Vitamin B₁₂",
+      "Enzyme aus der Bauchspeicheldrüse bauen das erste Trägerprotein Haptocorrin ab. Erst dann kann freigesetztes B₁₂ an den Intrinsic Factor binden."
+    ],
+    [
+      "Vitamin E",
+      "Die Mizelle bringt Vitamin E durch die Wasserschicht bis zur Oberfläche der Darmzelle. Für den Weitertransport bildet die Zelle neue Partikel."
+    ]
+  ],
+  "water": [
+    "Trinken, Nahrung und Verdauungssäfte",
+    "Nach dem Dünndarm",
+    "Nach dem Dickdarm",
+    "Jede Reihe reicht von 0 bis 9 Litern",
+    "Oben sind 2 Liter von außen gelb und 7 Liter körpereigene Flüssigkeit hellblau. Darunter zeigt jeweils der helle rechte Teil, wie viel Flüssigkeit im Darm bleibt."
+  ],
+  "passage": [
+    "Zehn Marker in drei Zeitgruppen",
+    "Jeder Punkt bezeichnet einen Marker. Bei bekannten Einzelzeiten sind die Beschriftungen genaue Zeiten. Bei täglicher Zählung geben sie nur das Ende des jeweiligen Zeitfensters an."
+  ],
+  "microbes": [
+    "Resistente Stärke",
+    "R. bromii",
+    "Kürzere Zuckerketten",
+    "E. rectale",
+    "Butyrat",
+    "Ein möglicher Weg",
+    "Zwei Bakterienarten übernehmen unterschiedliche Arbeitsschritte. Die abgekürzten Namen stehen für Ruminococcus bromii und Eubacterium rectale. Weitere Arten können an diesem Austausch beteiligt sein."
+  ],
+  "acids": [
+    "100 mmol pro Tag",
+    "Türkis · Aufnahme durch die Schleimhaut",
+    "Violett · Mikroben",
+    "Gelb · Abfluss",
+    "Jedes Feld entspricht 1 mmol gebildeter Fettsäuren pro Tag. Der Bestand im Darm bleibt gleich. Was die Darmwand und die Mikroben nicht aufnehmen, verlässt diesen Abschnitt mit dem Inhalt."
+  ],
+  "marker": [
+    "Nährstoff in der Mahlzeit",
+    "Nährstoff in der Probe",
+    "Hochgerechneter Abfluss",
+    "Jede Reihe reicht von 0 bis 80 g",
+    "Die Mahlzeit enthält 2 g Marker. Die Probe enthält 1 g Marker. Der untere Balken rechnet die gemessene Nährstoffmenge in der Probe auf die gesamte Markermenge hoch."
+  ],
+  "evidence": [
+    "Glukosebestand in mmol",
+    "Zeit in Minuten",
+    "Die violette Linie zeigt einen konstanten Bestand von 25 mmol. Türkis zeigt den berechneten Verlauf bei festem Volumen und konstanten Raten. Bei ausgeglichener Bilanz liegen beide Linien aufeinander."
+  ]
+}

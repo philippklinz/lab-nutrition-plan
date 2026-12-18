@@ -1,0 +1,161 @@
+{
+  "chewing": {
+    "n": "Pieces per edge",
+    "pieces": "Cubes",
+    "edge": "Edge per piece",
+    "surface": "Total surface area",
+    "volume": "Total volume",
+    "task": "Split each edge into two, then four. Which quantity reaches four times the original value?",
+    "solution": "The count goes from 8 to 64 pieces. Surface area rises from the original 24 to 48 and then 96 cm². Together the pieces still occupy 8 cm³."
+  },
+  "saliva": {
+    "cuts": "Cuts",
+    "fragments": "Fragments",
+    "links": "Bonds left",
+    "singles": "Free glucose molecules",
+    "task": "Before the third cut, predict whether it will release a single unit. Then count the bonds.",
+    "solution": "Each of four triplets has two bonds. Eight of the original eleven remain. None of these three cuts releases a single unit."
+  },
+  "waves": {
+    "seconds": "Elapsed time",
+    "speed": "Wave speed",
+    "distance": "Position in segment",
+    "travel": "Time for 20 cm",
+    "task": "Set 4 cm/s. Where is the constriction after three seconds? When does it reach the limit of the view?",
+    "solution": "In 3 s the wave travels 12 cm. After 5 s it reaches the end of the 20 cm segment. The display stops at this boundary."
+  },
+  "acidity": {
+    "ph": "pH value",
+    "ratio": "H⁺ activity relative to pH 4",
+    "task": "Go from pH 2 to pH 5. By what factor does hydrogen ion activity change?",
+    "solution": "At pH 2 it is 100 times the reference value and at pH 5 it is one tenth. Across three steps it falls to one thousandth of its starting value."
+  },
+  "emptying": {
+    "minutes": "Time",
+    "remaining": "Still in stomach",
+    "delivered": "Delivered",
+    "task": "Half has left by 30 minutes. How much more leaves in the next 30 minutes?",
+    "solution": "The second halving applies to the remaining 50 %. Another 25 % of the starting amount leaves the stomach, bringing the total to 75 % after 60 minutes."
+  },
+  "neutral": {
+    "base": "Bicarbonate added",
+    "reacted": "CO₂ produced",
+    "acidLeft": "Acid left as H⁺",
+    "baseLeft": "HCO₃⁻ left",
+    "task": "Increase the addition from 4 to 8 mmol. When does the calculation stop producing more CO₂?",
+    "solution": "6 mmol of H⁺ can react with at most 6 mmol of HCO₃⁻. Adding 8 mmol leaves 2 mmol of HCO₃⁻. Predicting pH would also require the volume and information on other buffers."
+  },
+  "hydrolysis": {
+    "converted": "Maltose split",
+    "glucose": "Glucose formed",
+    "maltoseMass": "Maltose consumed",
+    "waterMass": "Water consumed",
+    "glucoseMass": "Mass of glucose",
+    "task": "Split 2 mmol of maltose. How can the glucose produced weigh more than the maltose used?",
+    "solution": "Cleavage incorporates 36 mg of water into the products from 684 mg of maltose. The 4 mmol of glucose weigh 720 mg in total. The other 8 mmol of maltose remain unchanged."
+  },
+  "peptides": {
+    "cuts": "Cuts",
+    "fragments": "Pieces including single units",
+    "links": "Bonds left",
+    "singles": "Free amino acids",
+    "task": "Compare the second and third cuts. What changes apart from the number of pieces?",
+    "solution": "Two internal cuts yield three peptides. The third cut releases one amino acid from an end. There are now four pieces and six bonds left."
+  },
+  "emulsion": {
+    "halvings": "Halvings of the radius",
+    "radius": "Radius",
+    "droplets": "Droplets",
+    "relative": "Area relative to start",
+    "task": "Halve the radius twice. How many drops hold the same oil volume?",
+    "solution": "At a radius of 20 µm each drop has one sixty-fourth of the original volume and one sixteenth of the surface area. Together 64 drops offer four times the area."
+  },
+  "lipolysis": {
+    "split": "Triglycerides split",
+    "intact": "Intact triglycerides",
+    "mono": "Monoacylglycerols",
+    "fatty": "Free fatty acids",
+    "water": "Water molecules used",
+    "task": "Leave one triglyceride intact. How many of the original 18 fatty acid residues remain bound?",
+    "solution": "Cleaving five molecules at two sites each releases ten fatty acids. Five residues remain individually bound and three on the intact triglyceride. Eight remain bound in all."
+  },
+  "area": {
+    "count": "Number of microvilli",
+    "height": "Height",
+    "extra": "Added area",
+    "total": "Total area",
+    "task": "Set eight projections and increase their height from 0.5 to 1 µm. Does total area double?",
+    "solution": "The curved surface doubles from about 1.26 to 2.51 µm². The original area stays at 1 µm². Total area rises from 2.26 to about 3.51 µm²."
+  },
+  "diffusion": {
+    "left": "Concentration on left",
+    "difference": "Left minus right",
+    "net": "Net rate to the right",
+    "task": "Decrease the left concentration from 5 through 3 to 1 µmol/cm³. What does the change of sign mean?",
+    "solution": "The rate goes from +0.2 through 0 to −0.2 µmol/s. The minus sign means net movement from right to left."
+  },
+  "sodium": {
+    "glucose": "Glucose molecules",
+    "imported": "Sodium ions entering",
+    "potassium": "K⁺ into the cell",
+    "cost": "Pump cost",
+    "task": "For nine glucose molecules, how many cycles must the pump complete to return the accompanying sodium?",
+    "solution": "Nine times two gives 18 Na⁺. For each ATP, three Na⁺ leave and two K⁺ enter. Six cycles consume six ATP and bring twelve K⁺ in."
+  },
+  "sugars": {
+    "concentration": "Concentration",
+    "rate": "Uptake rate",
+    "fraction": "Fraction of maximum",
+    "task": "Double the concentration from 3 to 6 mmol/L. How close do you get to the maximum?",
+    "solution": "The rate rises from 6 to 8 µmol/min, two thirds of the maximum of 12 µmol/min. As the carriers approach saturation, each further increase has less effect."
+  },
+  "nitrogen": {
+    "triples": "Tripeptides",
+    "single": "Free amino acids before entry",
+    "particles": "Particles before entry",
+    "released": "Amino acids after cleavage",
+    "task": "Group nine of the twelve amino acids into tripeptides. How many particles must cross the first membrane?",
+    "solution": "Three tripeptides and three free amino acids make six particles. Complete cleavage gives twelve amino acids again. A particle count alone cannot tell you the transport rate."
+  },
+  "water": {
+    "small": "Small intestinal uptake",
+    "large": "Colonic uptake",
+    "toColon": "Flow into the colon",
+    "total": "Total absorbed",
+    "left": "Left in gut contents",
+    "task": "Reduce small intestinal uptake from 7.5 to 7 L. Hold colonic uptake at 1.4 L. How much does the remainder change?",
+    "solution": "Of 9 L, first 0.1 L and then 0.6 L remains. A half-litre change gives a sixfold increase in this small remainder. In the body the second uptake may also change."
+  },
+  "passage": {
+    "early": "Markers at 24 h",
+    "late": "Markers at 72 h",
+    "mean": "Mean of listed times",
+    "lower": "Lower bound for daily counts",
+    "task": "Five markers stay at 48 h. Move one of the others from 72 to 24 h. How much does the mean change?",
+    "solution": "For ten markers the mean falls by (72 − 24) / 10 = 4.8 h. With three early and two late markers it is 45.6 h. With daily counts the true mean exceeds 21.6 h and is at most 45.6 h."
+  },
+  "acids": {
+    "absorbed": "Uptake by gut wall",
+    "out": "Outflow",
+    "percentage": "Share of production absorbed",
+    "task": "Microbes use 5 mmol per day. Lower uptake by the gut wall from 90 to 80 mmol per day. What happens to outflow?",
+    "solution": "Of 100 mmol per day, first 5 and then 15 mmol per day remain for outflow. It triples while production stays constant."
+  },
+  "marker": {
+    "sample": "Nutrient in sample",
+    "outflow": "Estimated outflow",
+    "disappearance": "Apparent disappearance",
+    "apparent": "Apparent digestibility",
+    "task": "Set 8 g. Why would subtracting this amount directly from the 80 g meal intake be misleading?",
+    "solution": "The sample contains half the marker. With uniform mixing, 8 g in the sample represents 16 g leaving. The difference of 64 g corresponds to 80 % of intake."
+  },
+  "evidence": {
+    "gut": "Inflow from gut",
+    "removal": "Removal",
+    "inflow": "Total inflow including liver",
+    "change": "Rate of change",
+    "final": "Amount after 10 min",
+    "task": "The liver supplies 1 mmol/min. Find two different gut inflows for which you can keep the pool constant by adjusting removal.",
+    "solution": "With 1 mmol/min from the gut, removal of 2 mmol/min balances inflow. With 3 it takes 4 mmol/min. Both leave 25 mmol. The curve alone cannot identify gut inflow."
+  }
+}

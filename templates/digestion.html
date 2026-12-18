@@ -1,67 +1,20 @@
-  <main id="main" class="digestion" tabindex="-1">
-    <div class="wrap">
-      <div class="lab-intro">
-        <p class="label">{{label}}</p>
-        <h1>{{headline}} <em>{{accent}}</em></h1>
-        <p>{{intro}}</p>
-      </div>
-      <noscript><p>{{noScript}}</p></noscript>
-      <div class="explorer">
-        <section class="atlas" data-theme="dark" aria-labelledby="map-title">
-          <div class="map-bar">
-            <h2 id="map-title">{{map}}</h2>
-            <button type="button" class="mo-btn toggle-labels" aria-pressed="true" hidden>
-              <svg width="20" height="16" viewBox="0 0 20 16" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true">
-                <path d="M1 8Q10 -4 19 8Q10 20 1 8Z"/><circle cx="10" cy="8" r="3"/>
-              </svg>
-              {{labels}}
-            </button>
-            <label class="picker" hidden>
-              <span class="mo-sr-only">{{choose}}</span>
-              <select aria-label="{{choose}}">
-                <optgroup label="{{route}}">{{pathOptions}}</optgroup>
-                <optgroup label="{{support}}">{{supportOptions}}</optgroup>
-              </select>
-            </label>
-          </div>
-          <p class="mo-sr-only">{{mapDescription}}</p>
-          <div class="plot">
-            <div class="map-frame">
-              {{anatomy}}
-            </div>
-          </div>
-          <div class="legend">
-            <span>{{route}}</span>
-            <span>{{support}}</span>
-          </div>
-        </section>
-        <div class="portraits">
-          {{portraits}}
+  <main id="main" class="digestion course" tabindex="-1">
+    <div class="lab-cover" data-theme="dark">
+      <div class="wrap cover-layout">
+        <div class="lab-intro">
+          <p class="label">{{label}}</p>
+          <h1>{{headline}} <em>{{accent}}</em></h1>
+          <p>{{intro}}</p>
+          <span class="course-length">{{path}}</span>
+          <a class="atlas-link" href="#atlas">{{openAtlas}} ↘</a>
         </div>
+        <figure class="digestive-cover">
+          {{cover}}
+        </figure>
       </div>
-      <div class="notes">
-        <details>
-          <summary>{{read}}</summary>
-          <p>{{orientation}}</p>
-          <p>{{meaning}}</p>
-          <p>{{scale}}</p>
-        </details>
-        <details>
-          <summary>{{sources}}</summary>
-          <ul>
-            <li><a href="https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works" lang="en">NIDDK · Your Digestive System &amp; How It Works</a></li>
-            <li><a href="https://www.gesundheit.gv.at/krankheiten/verdauung/info/mund-speiseroehre.html" lang="de">Gesundheitsportal Österreich · Mund und Speiseröhre</a></li>
-            <li><a href="https://www.gesundheitsinformation.de/wie-funktioniert-der-magen.html" lang="de">IQWiG · Magen</a>,
-                <a href="https://www.gesundheitsinformation.de/wie-funktioniert-der-darm.html" lang="de">Darm</a>,
-                <a href="https://www.gesundheitsinformation.de/wie-funktioniert-die-darmentleerung.html" lang="de">Darmentleerung</a></li>
-            <li><a href="https://www.gesundheitsinformation.de/wie-funktioniert-die-leber.html" lang="de">IQWiG · Leber</a>,
-                <a href="https://www.gesundheitsinformation.de/wie-funktioniert-die-gallenblase.html" lang="de">Gallenblase</a>,
-                <a href="https://www.gesundheitsinformation.de/wie-funktioniert-die-bauchspeicheldruese.html" lang="de">Bauchspeicheldrüse</a></li>
-            <li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus" lang="en">OpenStax · The Mouth, Pharynx, and Esophagus</a></li>
-            <li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look" lang="en">OpenStax · Chemical Digestion and Absorption</a></li>
-            <li><a href="https://doi.org/10.3934/microbiol.2024016" lang="en">Flint, Louis &amp; Duncan (2024) · Microbial fermentation in the human colon</a></li>
-          </ul>
-        </details>
-      </div>
+    </div>
+    <div class="wrap chapters">
+      <noscript><p>{{noScript}}</p></noscript>
+      {{articles}}
     </div>
   </main>

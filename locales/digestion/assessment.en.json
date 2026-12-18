@@ -1,0 +1,490 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "Explain the observations in your own words. All calculations use basic arithmetic. All measurements and observations were invented for this test.",
+    "tasks": [
+      {
+        "chapter": "digestion",
+        "prompt": "You chew and swallow bread. Later, glucose from the small intestine reaches the blood. What happens to the starch in the bread during digestion? What further step brings glucose into the blood?",
+        "solution": "Teeth break the bread into pieces. Enzymes gradually split the links between starch units until individual glucose molecules are free. They are still inside the gut. During absorption, glucose crosses the layer of cells lining the gut and enters small blood vessels.",
+        "rubric": [
+          "I explain how starch yields individual glucose molecules.",
+          "I describe how glucose gets from the gut through its lining into the blood."
+        ]
+      },
+      {
+        "chapter": "atlas",
+        "prompt": "A bite of bread meets juice from the pancreas. Where do they normally meet for the first time?",
+        "options": [
+          "In the pancreas",
+          "In the duodenum",
+          "In the stomach"
+        ],
+        "correct": 1,
+        "solution": "The bite moves from the stomach to the duodenum, the first part of the small intestine. A duct from the pancreas opens there. Juice travels through it to meet the bread, which stays in the gut."
+      },
+      {
+        "chapter": "layers",
+        "prompt": "A tiny coloured bead lies in the hollow centre of the small intestine. It cannot pass through the lining cells or between them. What follows?",
+        "options": [
+          "The bead is already in the blood because it is inside the abdomen.",
+          "Muscles in the gut wall can push it directly into a blood vessel.",
+          "It can travel along the gut without entering the blood."
+        ],
+        "correct": 2,
+        "solution": "The lining separates the gut contents from the tissue containing blood vessels. Muscles move the contents along the hollow space. As long as the bead cannot cross the lining, it stays on the side facing the gut contents."
+      },
+      {
+        "chapter": "chewing",
+        "prompt": "A cube with sides 3 cm long represents a piece of bread. You divide it into 27 smaller cubes, each with sides 1 cm long, and separate them. Each face of a small cube measures 1 cm². What is the total surface area of the pieces?",
+        "answer": 162,
+        "tolerance": 0,
+        "unit": "cm²",
+        "solution": "Each small cube has six faces of 1 cm² each. Together they have 27 × 6 = 162 cm² of surface area. The original cube had just 6 × 3 × 3 = 54 cm². Cutting exposes surfaces that used to be inside."
+      },
+      {
+        "chapter": "saliva",
+        "prompt": "Two equal samples of bread are crushed equally finely. A receives water and B the same amount of water with active salivary amylase. After five minutes only B has much more maltose than at the start. How did it form? Has all the starch now been broken down into individual glucose molecules?",
+        "solution": "Amylase uses water to split long starch chains into shorter pieces. One product is maltose. Its two glucose units are still joined together. Other enzymes in the small intestine can split this last link.",
+        "rubric": [
+          "I explain what amylase does to starch.",
+          "I use maltose to explain what still needs to be split."
+        ]
+      },
+      {
+        "chapter": "swallowing",
+        "prompt": "The routes for air and food cross in the throat. Which movements go together as a bite passes into the oesophagus?",
+        "options": [
+          "The larynx rises, the airway is protected and the upper entrance to the oesophagus opens.",
+          "The larynx opens the airway wide and the entrance to the oesophagus stays closed.",
+          "The soft palate opens the way to the nose and the bite passes through the larynx."
+        ],
+        "correct": 0,
+        "solution": "The soft palate closes the route to the nose. The larynx rises and its entrance closes. At the same time the bite can pass through the open upper oesophageal sphincter. These movements need to be coordinated."
+      },
+      {
+        "chapter": "waves",
+        "prompt": "Two sensors on the oesophagus are 18 cm apart. A wave of muscle contraction travels steadily from the first to the second at 3 cm per second. How many seconds separate the two readings of this wave?",
+        "answer": 6,
+        "tolerance": 0,
+        "unit": "s",
+        "solution": "The wave travels 3 cm each second. It needs 18 ÷ 3 = 6 seconds to travel 18 cm. The sensors track the muscle wave. Finding out when a particular crumb arrives would require a separate observation."
+      },
+      {
+        "chapter": "mixing",
+        "prompt": "A wave in the stomach pushes its contents towards the nearly closed outlet. What happens to many of the larger pieces of bread?",
+        "options": [
+          "They pass through the stomach wall directly into the blood.",
+          "They all enter the small intestine ahead of the liquid.",
+          "They move back into the stomach and undergo further mixing and grinding."
+        ],
+        "correct": 2,
+        "solution": "When the pylorus is nearly closed, mainly liquid and small particles can pass. Much of the material flows back. This repeated movement mixes it with gastric juice and breaks down larger pieces."
+      },
+      {
+        "chapter": "pepsin",
+        "prompt": "A folded string of coloured beads represents a protein. First the folds loosen while the string stays intact. Shorter strings then appear. Which change illustrates the effect of stomach acid on protein shape? What does pepsin do?",
+        "solution": "Stomach acid can loosen the folds of a protein. The beads represent amino acids that are still linked. Pepsin splits some of the links between the amino acids, producing shorter chains.",
+        "rubric": [
+          "I link the loosening of the folds to acid.",
+          "I explain which links pepsin breaks."
+        ]
+      },
+      {
+        "chapter": "microbes",
+        "prompt": "Some starch reaches the large intestine. One type of bacterium can break it down and releases a substance as it does so. A second type can barely use the starch itself but grows well with the first. How could the first help the second? How might the gut lining also benefit?",
+        "solution": "The second type could use the substance the first releases as it breaks down starch. Some bacteria turn such intermediate products into butyrate, a short-chain fatty acid. Cells lining the large intestine can take up butyrate and use it for energy.",
+        "rubric": [
+          "I describe how a product of the first type can feed the second.",
+          "I give an example of a product that cells of the gut lining can use."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Relate the measurements to what happens in the stomach and small intestine. Show your working in open calculations. All experimental data were invented for this test.",
+    "tasks": [
+      {
+        "chapter": "acidity",
+        "prompt": "Sample A has pH 2 and sample B has pH 5. By what factor is hydrogen ion activity higher in A than in B? Give the factor as a number.",
+        "answer": 1000,
+        "tolerance": 0,
+        "unit": "factor",
+        "solution": "Going from pH 5 down to pH 2 takes three steps. Each multiplies H⁺ activity by ten, giving 10 × 10 × 10 = 1,000. This alone cannot tell you how much bicarbonate would be needed to neutralise the entire sample."
+      },
+      {
+        "chapter": "emptying",
+        "prompt": "The well-mixed liquid contents of a stomach initially contain 500 mg of a marker. It leaves the stomach only with the liquid. In this model the amount of marker remaining halves every 20 minutes. How many milligrams remain in the stomach after an hour?",
+        "answer": 62.5,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "There are three half-times in 60 minutes. The initial 500 mg falls to 250 mg at 20 minutes, 125 mg at 40 minutes and 62.5 mg at 60 minutes. The same fraction of what remains leaves each time. The amount leaving in milligrams gets smaller."
+      },
+      {
+        "chapter": "signals",
+        "prompt": "Acidic stomach contents enter the duodenum. Which feedback response specifically helps neutralise the acid there?",
+        "options": [
+          "Gastrin increases acid secretion in the stomach.",
+          "Secretin activates pepsin in the stomach.",
+          "Secretin stimulates pancreatic duct cells to secrete bicarbonate.",
+          "Cholecystokinin makes the stomach wall release bicarbonate into the bile duct."
+        ],
+        "correct": 2,
+        "solution": "Acid in the duodenum triggers secretin release. This hormone reaches the pancreas through the blood. Duct cells secrete more bicarbonate, which binds H⁺ in the gut. The response therefore weakens the original stimulus."
+      },
+      {
+        "chapter": "neutral",
+        "prompt": "Two samples of equal volume start at the same pH. The table shows the bicarbonate needed to reach the same target pH. Both initially receive 3 mmol. How much more does each need? Explain how identical starting readings can lead to different results.",
+        "table": [
+          [
+            "Sample",
+            "Total to reach target"
+          ],
+          [
+            "A",
+            "4 mmol"
+          ],
+          [
+            "B",
+            "9 mmol"
+          ]
+        ],
+        "solution": "A still needs 4 − 3 = 1 mmol and B needs 9 − 3 = 6 mmol. The pH reports the current activity of hydrogen ions. As bicarbonate binds H⁺, other substances in the sample can release further H⁺. B may contain more of these substances and therefore need more bicarbonate to reach the same target.",
+        "rubric": [
+          "I calculate both amounts still required.",
+          "I distinguish starting pH from acid released during neutralisation."
+        ]
+      },
+      {
+        "chapter": "activation",
+        "prompt": "A small intestine model contains trypsinogen and several other inactive precursors. Enteropeptidase is absent and no trypsin forms spontaneously. What could still start the activation of several precursors?",
+        "options": [
+          "More inactive trypsinogen alone",
+          "Additional bile salts",
+          "A higher amylase concentration",
+          "A small amount of active trypsin"
+        ],
+        "correct": 3,
+        "solution": "Enteropeptidase normally activates the first trypsinogen in the intestine. Active trypsin can then activate more trypsinogen and other precursors by specific cleavages. Adding active trypsin bypasses the missing first step in this model."
+      },
+      {
+        "chapter": "hydrolysis",
+        "prompt": "A solution contains 1.71 g of maltose and initially no free glucose. By the time of measurement, 80% of the maltose has been hydrolysed. What mass of free glucose has formed? Use the rounded molar masses in the table.",
+        "table": [
+          [
+            "Substance",
+            "g/mol"
+          ],
+          [
+            "Maltose",
+            "342"
+          ],
+          [
+            "Water",
+            "18"
+          ],
+          [
+            "Glucose",
+            "180"
+          ]
+        ],
+        "answer": 1.44,
+        "tolerance": 0.0001,
+        "unit": "g",
+        "solution": "1.71 g ÷ 342 g/mol = 0.005 mol, or 5 mmol of maltose. Of these, 4 mmol react with 4 mmol of water to give 8 mmol of glucose. This is 0.008 mol × 180 g/mol = 1.44 g. The maltose split weighed just 1.368 g. The other 0.072 g comes from water."
+      },
+      {
+        "chapter": "starch",
+        "prompt": "After prolonged exposure to pancreatic amylase, a team still finds branched starch fragments. They suspect a faulty enzyme. Explain the finding using the two bond types, identify a suitable next step at the brush border and explain why cellulose takes a different route despite containing the same glucose units.",
+        "solution": "Even active amylase splits only internal α(1→4) bonds in starch. The α(1→6) links at branches remain. Isomaltase in the sucrase–isomaltase complex on the brush border can split them. The β(1→4) links in cellulose have a different spatial arrangement. We lack a matching digestive enzyme in the small intestine, so cellulose continues to the colon.",
+        "rubric": [
+          "I distinguish the bonds split by amylase from those at branches.",
+          "I identify the enzyme for the branch and its location.",
+          "I use the bond type in cellulose to explain its different fate."
+        ]
+      },
+      {
+        "chapter": "peptides",
+        "prompt": "An unbranched chain of eleven amino acids is cut after positions 2, 5 and 8, counting from the original start. Which fragments form? How many PEPT1 transport events suffice for all fragments if each carries one peptide? Explain why mainly free amino acids can appear on the blood side.",
+        "solution": "Positions 1–2, 3–5, 6–8 and 9–11 give fragments of two, three, three and three amino acids. PEPT1 can take up the dipeptide and all three tripeptides along with H⁺. Four transport events suffice. Inside the cell, further enzymes split the peptides into individual amino acids. These can leave on the blood side through other transporters.",
+        "rubric": [
+          "I find all four fragment lengths.",
+          "I justify the number of transport events using the substrates of PEPT1.",
+          "I describe further cleavage inside the intestinal cell and subsequent exit."
+        ]
+      },
+      {
+        "chapter": "emulsion",
+        "prompt": "A spherical oil droplet is dispersed at constant total volume into equal spheres, each with a third of the original radius. How many droplets form? By what factor does total surface area change? Explain the additional task lipase performs at this surface and which products form.",
+        "solution": "Volume scales with the cube of the radius. Each new droplet has 1/27 of the original volume, so 27 droplets form. Each has 1/9 of the original area, giving three times the total surface. Dispersion leaves the fat molecules intact. At the interface, pancreatic lipase with colipase can release two fatty acids and one 2-monoacylglycerol from a triglyceride.",
+        "rubric": [
+          "I find the droplet count from how volume depends on radius.",
+          "I calculate the factor for total interfacial area.",
+          "I use the products to distinguish dispersion from chemical cleavage."
+        ]
+      },
+      {
+        "chapter": "vitamins",
+        "prompt": "A substance binds in the small intestine to intrinsic factor made in the stomach. The complex is taken up selectively in the last part of the small intestine. Which substance follows this route?",
+        "options": [
+          "Vitamin A",
+          "Vitamin B₁₂",
+          "Vitamin D",
+          "Vitamin E"
+        ],
+        "correct": 1,
+        "solution": "Vitamin B₁₂ bound to intrinsic factor is recognised in the terminal ileum. For the fat-soluble vitamins A, D and E, mixed micelles help deliver molecules to the intestinal cell surface."
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Use a calculator and explain your assumptions, calculations and conclusions in open responses. All experimental and study data in this test are fictional.",
+    "tasks": [
+      {
+        "chapter": "area",
+        "prompt": "Eight cylindrical microvilli of radius 0.040 µm and height 0.75 µm stand on a flat membrane patch of 1.00 µm². Each flat tip replaces the circular area covered at its base. What is the total surface area facing the lumen, including the exposed membrane between the microvilli? Round to two decimal places.",
+        "answer": 2.51,
+        "tolerance": 0.005,
+        "unit": "µm²",
+        "solution": "The tips exactly replace the areas covered at the bases. Only the curved surface of each cylinder is added, equal to circumference times height. The total is 1 + 8 × 2π × 0.040 × 0.75 ≈ 2.51 µm². Adding the tips to the full starting area as well would double-count the circles."
+      },
+      {
+        "chapter": "diffusion",
+        "prompt": "Two membranes allow the same substance to pass by simple diffusion. The table gives area A in cm², concentrations c₁ and c₂ in µmol/cm³ and net transfer from side 1 to 2 in µmol/s. Determine permeability P for each membrane. Can area alone explain the different rates? Swap the concentrations for B and predict the new signed rate. State an assumption behind your prediction.",
+        "table": [
+          [
+            "Membrane",
+            "A",
+            "c₁",
+            "c₂",
+            "Rate"
+          ],
+          [
+            "A",
+            "8",
+            "9",
+            "4",
+            "0.60"
+          ],
+          [
+            "B",
+            "12",
+            "6",
+            "2",
+            "0.48"
+          ]
+        ],
+        "solution": "Divide the rate by A × (c₁ − c₂) to find P. For membrane A this gives 0.60 ÷ (8 × 5) = 0.015 cm/s and for B, 0.48 ÷ (12 × 4) = 0.010 cm/s. B has more area but a smaller concentration difference and lower permeability. Swapping the concentrations for B gives 0.010 × 12 × (2 − 6) = −0.48 µmol/s. Net transfer is towards side 1. This assumes P is the same in both directions and concentrations at the membrane surfaces have the stated values.",
+        "rubric": [
+          "I rearrange the equation for P and calculate P for A with units.",
+          "I calculate P for B and assess the explanation based on area.",
+          "I calculate the new rate including direction.",
+          "I state a relevant assumption for the reversal."
+        ]
+      },
+      {
+        "chapter": "sodium",
+        "prompt": "A group of intestinal cells takes up 27 µmol of glucose and 9 µmol of galactose exclusively via SGLT1. Another 15 µmol of fructose enters via GLUT5. Ideally, how much ATP does the sodium–potassium pump need to remove exactly the sodium that entered with these sugars? Ignore other ion flows and costs.",
+        "answer": 24,
+        "tolerance": 0,
+        "unit": "µmol ATP",
+        "solution": "SGLT1 brings in two Na⁺ per sugar, so glucose and galactose together bring in 2 × (27 + 9) = 72 µmol of Na⁺. GLUT5 carries fructose without coupled sodium entry. The sodium–potassium pump moves three Na⁺ out per ATP. The cost assigned to this flux is 72 ÷ 3 = 24 µmol of ATP."
+      },
+      {
+        "chapter": "sugars",
+        "prompt": "Sugar uptake follows the model J = Jmax × c ÷ (K + c), with Jmax = 16 µmol/min. Transporter numbers and properties are the same in both runs. Concentration c stays constant within each run. Find K from run A. Calculate the rate in B and compare the amounts taken up during the two windows. Why does the claim that tripling concentration delivers three times as much sugar to the cells fail?",
+        "table": [
+          [
+            "Run",
+            "c in mmol/L",
+            "Minutes",
+            "J in µmol/min"
+          ],
+          [
+            "A",
+            "4",
+            "6",
+            "8"
+          ],
+          [
+            "B",
+            "12",
+            "4",
+            "?"
+          ]
+        ],
+        "solution": "A rate of 8 µmol/min is half of Jmax, so K = 4 mmol/L. For B, J = 16 × 12 ÷ (4 + 12) = 12 µmol/min, a 1.5-fold increase. A delivers 8 × 6 = 48 µmol and B delivers 12 × 4 = 48 µmol. As concentration rises, more transporters are occupied and the rate approaches 16 µmol/min. The shorter time in B exactly offsets its higher rate.",
+        "rubric": [
+          "I determine K from half the maximum rate.",
+          "I calculate the rate in B.",
+          "I use both durations to determine the amounts.",
+          "I use saturation to explain why proportional scaling fails."
+        ]
+      },
+      {
+        "chapter": "lymph",
+        "prompt": "In a model, the long fatty acid chains in a meal are labelled. Initially the gut contains 100 units of label. The table shows how much has been exported directly from the intestine by two separate routes up to the measurement time. No unit is counted twice. What fraction of the administered label and what fraction of the recovered label went via lymph? Explain the route from mixed micelle to lymph. Must the missing fraction be undigested?",
+        "table": [
+          [
+            "Route",
+            "Units"
+          ],
+          [
+            "Lymph",
+            "72"
+          ],
+          [
+            "Portal vein",
+            "8"
+          ]
+        ],
+        "solution": "Lymph accounts for 72 ÷ 100 = 72% of the administered label and 72 ÷ (72 + 8) = 90% of the recovered label. Mixed micelles bring fatty acids and monoacylglycerols to the cell surface. These components leave the micelles and enter intestinal cells. The cells rebuild triglycerides and package them in chylomicrons for export into lymph. The two outlets leave 20% of the administered label unaccounted for. Some could already be inside intestinal cells awaiting export.",
+        "rubric": [
+          "I distinguish the two denominators and calculate both fractions.",
+          "I explain what the micelle delivers to the cell surface.",
+          "I explain how fat is rebuilt and transported in chylomicrons.",
+          "I calculate the missing fraction and give another possible location for it."
+        ]
+      },
+      {
+        "chapter": "water",
+        "prompt": "Each day 1.8 L of water from food and drink and 6.7 L from the body’s own secretions enter the digestive tract. Of these inputs the small intestine absorbs 7.1 L and the colon 1.3 L. The water pool in the tract stays constant. Which balance accounts for the water the body secretes as well?",
+        "options": [
+          "The body gains a net 1.7 L through the digestive tract and 0.1 L leaves by this route.",
+          "The body gains a net 8.4 L because both intestinal regions absorb water.",
+          "The body gains a net 1.8 L because all secretions are recovered.",
+          "The body loses a net 6.7 L because the secretions have left it."
+        ],
+        "correct": 0,
+        "solution": "The digestive tract receives 8.5 L. Absorption totals 7.1 + 1.3 = 8.4 L, leaving 0.1 L to pass out. Of the total input, 6.7 L came from the body. Net gain through this route is therefore 8.4 − 6.7 = 1.7 L. Other routes such as the kidneys are outside this calculation."
+      },
+      {
+        "chapter": "passage",
+        "prompt": "Twelve indigestible markers are swallowed together. The table shows how many newly passed since the previous check. A team uses the check times as exact transit times. Calculate the resulting mean and identify the possible direction of error. Also find a lower bound using the interval starts. What can you tell about the first marker?",
+        "table": [
+          [
+            "Check at",
+            "Newly recorded"
+          ],
+          [
+            "18 h",
+            "3"
+          ],
+          [
+            "36 h",
+            "6"
+          ],
+          [
+            "60 h",
+            "3"
+          ]
+        ],
+        "solution": "Using interval ends gives (3 × 18 + 6 × 36 + 3 × 60) ÷ 12 = 37.5 hours. This shifts each earlier passage to the end of its interval and can overestimate the mean. The starts give a lower bound of (3 × 0 + 6 × 18 + 3 × 36) ÷ 12 = 18 hours. The first marker passed within 18 hours. Its exact time is unknown.",
+        "rubric": [
+          "I weight each check time by the number of new markers.",
+          "I calculate the lower bound and explain why the first estimate is an upper bound.",
+          "I bound the first passage time separately from the mean."
+        ]
+      },
+      {
+        "chapter": "acids",
+        "prompt": "Two steady-state colon models receive butyrate solely from microbial production. The table lists every removal route in mmol per day. A team interprets equal residual outputs as equal production and equates all uptake by the lining with release into portal blood. Assess both conclusions. Calculate the fraction of production taken up by the lining in each case.",
+        "table": [
+          [
+            "Removal route",
+            "A",
+            "B"
+          ],
+          [
+            "Uptake by lining",
+            "76",
+            "111"
+          ],
+          [
+            "Microbial use",
+            "8",
+            "3"
+          ],
+          [
+            "Residual output",
+            "6",
+            "6"
+          ]
+        ],
+        "solution": "At constant pool size, production replaces all losses. A produces 76 + 8 + 6 = 90 mmol/day and B produces 111 + 3 + 6 = 120 mmol/day. Residual outputs match even though B produces a third more. The lining takes up 76 ÷ 90 ≈ 84.4% in A and 111 ÷ 120 = 92.5% in B. Cells of the lining can oxidise butyrate for energy themselves. The amount reaching portal blood unchanged remains unknown.",
+        "rubric": [
+          "I explain why production equals total removal here.",
+          "I calculate both production rates and assess the inference from residual outputs.",
+          "I calculate both uptake fractions using the correct denominator.",
+          "I explain the difference between uptake by the lining and transfer to blood."
+        ]
+      },
+      {
+        "chapter": "marker",
+        "prompt": "Two meals each supply 60 g of protein and 1.5 g of an indigestible marker. The table shows representative subsamples from the end of the small intestine. Assume the entire marker dose reaches this site. Calculate the protein leaving the small intestine and apparent ileal digestibility for both meals. An independent measurement finds 3 g of endogenous protein in the total outflow for A and 6 g for B. Does the difference remain after this correction? State one condition needed for the scaling.",
+        "table": [
+          [
+            "Sample",
+            "Protein",
+            "Marker"
+          ],
+          [
+            "A",
+            "1.80 g",
+            "0.30 g"
+          ],
+          [
+            "B",
+            "2.40 g",
+            "0.30 g"
+          ]
+        ],
+        "solution": "The scaling factor is 1.5 ÷ 0.30 = 5 in each case. Protein outflow is 1.8 × 5 = 9 g for A and 2.4 × 5 = 12 g for B. Apparent digestibilities are (60 − 9) ÷ 60 = 85% and (60 − 12) ÷ 60 = 80%. Subtracting 3 and 6 g respectively leaves 6 g from each meal, giving 90% in both. The original gap disappears under these assumptions. The marker must move with the contents so that the sample reflects the protein-to-marker ratio throughout the measurement period.",
+        "rubric": [
+          "I scale both subsamples to total outflow using the marker ratio.",
+          "I find apparent ileal digestibility for both meals.",
+          "I correct outflow for endogenous contributions and compare the results.",
+          "I explain one requirement for applying the sample ratio to total outflow."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "After two types of bread, glucose concentration in a model rises from 4.5 to 5.5 mmol/L in ten minutes in both cases. Volume stays at 4 L. The table gives independently determined mean rates in mmol/min. Bread-derived input is the rate reaching systemic blood after the gut and liver. Find both missing values. Does the identical rise prove equal rates of starch breakdown? Propose a measurement using labelled starch and state one limitation.",
+        "table": [
+          [
+            "Flow",
+            "A",
+            "B"
+          ],
+          [
+            "From bread",
+            "2.1",
+            "?"
+          ],
+          [
+            "Endogenous input",
+            "0.7",
+            "0.5"
+          ],
+          [
+            "Removal",
+            "?",
+            "3.2"
+          ]
+        ],
+        "solution": "Both pools gain 4 × (5.5 − 4.5) = 4 mmol, or 0.4 mmol/min. Removal for A is 2.1 + 0.7 − 0.4 = 2.4 mmol/min. Bread-derived input for B is 0.4 + 3.2 − 0.5 = 3.1 mmol/min. Greater removal and lower endogenous input offset the extra bread-derived input in B. One could label starch with ¹³C and follow labelled blood glucose over time. This shows when carbon from bread reaches the circulation. Gastric emptying, absorption and processing in the liver also affect the time course. The rate of starch cleavage alone remains unresolved.",
+        "rubric": [
+          "I convert the concentration change to the mean net change in amount per minute.",
+          "I calculate the missing removal for A and missing input for B.",
+          "I explain how different flows can produce the same rise.",
+          "I describe a measurement of origin and a limit on inferring breakdown."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,373 @@
+[
+  {
+    "id": "neutral",
+    "short": "Säure neutralisieren",
+    "title": "Wie viel Hydrogencarbonat braucht der saure Speisebrei?",
+    "lead": "Eine Portion des Brotbreis verlässt den Magen. Die Säure, die dort dem Pepsin beim Eiweißabbau geholfen hat, würde viele Enzyme des Dünndarms bei ihrer Arbeit stören. Im Zwölffingerdarm trifft der Brei auf eine Flüssigkeit, die Säure abfangen kann.",
+    "body": "Das Hormon Sekretin veranlasst die Zellen in den Ausführungsgängen der Bauchspeicheldrüse, mehr Wasser und Hydrogencarbonat abzugeben. Um herauszufinden, wie viel Säure der Verdauungssaft damit neutralisieren kann, müssen wir die beteiligten Teilchen zählen.",
+    "steps": [
+      [
+        "Was ein Hydrogencarbonatteilchen aufnimmt",
+        "Wie in der Schleimschicht des Magens kann ein negativ geladenes Hydrogencarbonation (HCO₃⁻) ein positiv geladenes Wasserstoffion (H⁺) aufnehmen. Es entsteht Kohlensäure (H₂CO₃), die in Kohlendioxid (CO₂) und Wasser (H₂O) zerfallen kann. Zusammengefasst gilt H⁺ + HCO₃⁻ → CO₂ + H₂O. Für jedes gebundene H⁺ brauchen wir in dieser Rechnung ein HCO₃⁻."
+      ],
+      [
+        "Wie wir viele Teilchen zählen",
+        "Mit der Stoffmenge geben wir an, wie viele Teilchen einer bestimmten Art vorliegen. Ihre Einheit ist das Mol (mol). Ein Mol enthält rund 6,022 × 10²³ Teilchen. Dabei steht 10²³ für eine Eins mit 23 Nullen. Ein Millimol (mmol) ist ein Tausendstel Mol. Weil jeweils ein Teilchen des einen Stoffes mit einem des anderen reagiert, kann 1 mmol Hydrogencarbonat 1 mmol H⁺ binden."
+      ],
+      [
+        "Was der pH-Wert offenlässt",
+        "Der pH-Wert beschreibt, wie stark die Wasserstoffionen in einer Lösung gerade wirken. Während H⁺ gebunden wird, können andere Stoffe im Brei weiteres H⁺ abgeben. Um die gesamte Wirkung bis zu einem bestimmten pH-Wert zu erfassen, gibt man zu einer Probe schrittweise eine Base, also einen Stoff, der H⁺ aufnimmt. Die bis zum Zielwert benötigte Menge ist ein Maß für die titrierbare Säure."
+      ],
+      [
+        "Eine Bilanz mit vereinfachten Annahmen",
+        "Im Modell stehen 6 mmol Säureäquivalente für eine Säuremenge, die insgesamt 6 mmol H⁺ abgeben kann. Wir rechnen mit vollständiger Umsetzung, bis einer der beiden Stoffe aufgebraucht ist. Im Darm kommen laufend Flüssigkeit und Säure hinzu. Auch die Darmwand gibt Hydrogencarbonat ab. Der tatsächliche pH-Wert folgt daher nicht aus unserer Differenz."
+      ]
+    ],
+    "example": [
+      "Sechs Millimol Säureäquivalente, vier Millimol Hydrogencarbonat",
+      "Die 4 mmol Hydrogencarbonat binden 4 mmol H⁺. Dabei entstehen im Modell 4 mmol CO₂. Es bleiben 6 − 4 = 2 mmol Säureäquivalente zu neutralisieren. Das ist die fehlende Menge an Bindungskapazität. Wie viel H⁺ gerade frei vorliegt, wissen wir damit noch nicht."
+    ],
+    "check": [
+      "Statt 4 mmol stehen jetzt 8 mmol Hydrogencarbonat bereit. Wie viel CO₂ kann im Modell entstehen? Muss der pH-Wert am Ende genau 7 sein?",
+      "Die Säure liefert nur 6 mmol H⁺. Es entstehen also 6 mmol CO₂ und 2 mmol Hydrogencarbonat bleiben übrig. Für den pH-Wert fehlen uns unter anderem das Flüssigkeitsvolumen und die übrigen Stoffe, die H⁺ binden oder abgeben können."
+    ],
+    "related": [
+      [
+        "Säure-Basen-Chemie · Puffer",
+        "Ein Gemisch, das H⁺ aufnehmen und wieder abgeben kann, dämpft Änderungen des pH-Werts. Zwei gleich große Proben mit demselben pH-Wert können deshalb für dieselbe pH-Änderung verschieden viel Base brauchen."
+      ]
+    ],
+    "sources": [
+      [
+        "Pandol · Wasser und Hydrogencarbonat aus den Pankreasgängen",
+        "https://www.ncbi.nlm.nih.gov/books/NBK54130/"
+      ],
+      [
+        "Wie der Zwölffingerdarm auf Säure und CO₂ reagiert",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2974018/"
+      ],
+      [
+        "Internationales Büro für Maß und Gewicht · Definition des Mols",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ]
+    ]
+  },
+  {
+    "id": "activation",
+    "short": "Enzyme aktivieren",
+    "title": "Warum wird Trypsin erst im Darm aktiv?",
+    "lead": "Die Bauchspeicheldrüse stellt Enzyme her, die Eiweißketten spalten. Solche Enzyme heißen Proteasen. Die Drüsenzellen bestehen selbst zum Teil aus Eiweiß. Wie kann eine Zelle eine Protease herstellen und transportieren, ohne ihre eigenen Proteine damit zu spalten?",
+    "body": "Beim Enzym Trypsin liegen Herstellung und Aktivierung an verschiedenen Orten. Die Bauchspeicheldrüse liefert eine zunächst inaktive Vorstufe, das Trypsinogen. Eine solche Enzymvorstufe heißt Zymogen.",
+    "steps": [
+      [
+        "Zwei Zelltypen, ein Verdauungssaft",
+        "An den feinen Enden des Gangsystems sitzen Drüsenzellen in kleinen Gruppen um einen Hohlraum. Diese Azinuszellen verpacken Enzyme und Vorstufen in membranumhüllte Bläschen. Wenn die Bläschen mit der Zellmembran verschmelzen, gelangt der Inhalt in den Hohlraum. Er fließt mit der Flüssigkeit aus den Gangzellen in den Zwölffingerdarm. Die stärkeabbauende Amylase ist bei der Abgabe schon aktiv."
+      ],
+      [
+        "Ein kurzer Abschnitt wird abgetrennt",
+        "An der Oberfläche der Darmzellen sitzt das Enzym Enteropeptidase. Es spaltet bei den häufigsten menschlichen Trypsinogenformen am Anfang der Kette ein Stück aus acht Aminosäuren ab. Das neue Kettenende nimmt eine andere Lage im Protein ein. Das verändert die Form der Stelle, an der die Reaktion abläuft. Diese Stelle heißt aktives Zentrum. Nun kann Trypsin dort passende Eiweißketten spalten."
+      ],
+      [
+        "Wie sich die Aktivierung verstärkt",
+        "Trypsin kann auch weiteres Trypsinogen aktivieren. Außerdem startet es die Aktivierung anderer Vorstufen, etwa von Chymotrypsinogen zu Chymotrypsin. Eine solche Folge, bei der ein aktives Enzym weitere Enzyme aktiviert, heißt Aktivierungskaskade. In der Drüse schützt zusätzlich ein kleines Protein, der Trypsinhemmer SPINK1. Es bindet eine begrenzte Menge vorzeitig entstandenen Trypsins und blockiert dessen aktives Zentrum."
+      ]
+    ],
+    "example": [
+      "Eine Spaltung mit zwei verschiedenen Folgen",
+      "Im ersten Fall spaltet Trypsin eine Bindung in einem Stück Broteiweiß. Es entstehen zwei kürzere Ketten. Im zweiten Fall trifft es die passende Bindung im Trypsinogen. Auch hier entstehen zwei Stücke. Eines davon kann jetzt selbst weitere Bindungen spalten. Das erste Trypsin bleibt dabei aktiv."
+    ],
+    "check": [
+      "In einer vereinfachten Probe sind anfangs zwei Trypsinmoleküle aktiv. Jedes aktiviert in einer Runde genau ein weiteres. Genügend Vorstufen sind vorhanden und alle aktiven Enzyme bleiben erhalten. Wie viele sind nach zwei Runden aktiv?",
+      "Aus zwei werden nach der ersten Runde vier. Diese vier aktivieren zusammen vier weitere. Nach zwei Runden sind acht aktiv. Sechs Vorstufen wurden umgesetzt. Die Runden zeigen nur die mögliche Verstärkung. Sie sagen nichts über die tatsächliche Geschwindigkeit im Darm."
+    ],
+    "related": [
+      [
+        "Proteinstruktur",
+        "Eine Änderung an einem Kettenende kann die räumliche Anordnung von Aminosäuren an anderer Stelle verändern. Die Form des aktiven Zentrums entscheidet mit darüber, welches Molekül dort umgesetzt wird."
+      ]
+    ],
+    "sources": [
+      [
+        "Schutzmechanismen der Azinuszellen und Speicherung von Enzymen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3902846/"
+      ],
+      [
+        "Menschliches Trypsinogen · Aktivierung und Hemmung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11551668/"
+      ],
+      [
+        "Welche Verdauungsenzyme als Vorstufen abgegeben werden",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4087673/"
+      ]
+    ]
+  },
+  {
+    "id": "hydrolysis",
+    "short": "Spaltung mit Wasser",
+    "title": "Wie werden aus 342 Milligramm Maltose 360 Milligramm Glukose?",
+    "lead": "Beim Kauen des Brots sind aus Stärke unter anderem Moleküle des Zweifachzuckers Maltose entstanden. Jedes enthält zwei miteinander verbundene Glukosebausteine. Ein Enzym an der Dünndarmwand kann diese Verbindung mit Wasser spalten.",
+    "body": "Bei dieser Hydrolyse werden die Atome des Wassers Teil der Produkte. Deshalb wiegt die freigesetzte Glukose zusammen mehr als die eingesetzte Maltose. Verfolge erst die Atome und dann ihre Masse.",
+    "steps": [
+      [
+        "Zwei Glukosemoleküle zählen",
+        "Eine Summenformel nennt die Zahl der Atome im Molekül. C steht für Kohlenstoff, H für Wasserstoff und O für Sauerstoff. Die kleine Zahl rechts unten gehört jeweils zum Zeichen davor. Glukose hat die Formel C₆H₁₂O₆. Eine große 2 davor zählt zwei ganze Moleküle. Zusammen enthalten sie 12 C, 24 H und 12 O."
+      ],
+      [
+        "Die fehlenden Atome finden",
+        "Maltose hat die Formel C₁₂H₂₂O₁₁. Für zwei Glukosemoleküle fehlen also zwei H und ein O. Genau diese bringt H₂O mit. Fehlt die kleine Zahl wie beim O, ist ein Atom gemeint. Ein Baustein erhält eine Gruppe aus Sauerstoff und Wasserstoff (OH), der andere ein H. Die Bilanz lautet C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆. Das Enzym beschleunigt die Spaltung und bleibt für die nächste verfügbar."
+      ],
+      [
+        "Von Atomen zu Gramm",
+        "Die Masse eines Mols eines Stoffes heißt molare Masse. Gerundet wiegt ein Mol C-Atome 12 Gramm, ein Mol H-Atome 1 Gramm und ein Mol O-Atome 16 Gramm. Für Maltose ergibt das 12 × 12 + 22 × 1 + 11 × 16 = 342 Gramm pro Mol (g/mol). Für Wasser sind es 2 × 1 + 16 = 18 g/mol und für Glukose 6 × 12 + 12 × 1 + 6 × 16 = 180 g/mol."
+      ],
+      [
+        "Vom Mol zum Millimol",
+        "Ein Millimol enthält ein Tausendstel der Teilchen eines Mols. Ein Milligramm (mg) ist ein Tausendstel Gramm. Deshalb hat 1 mmol Maltose eine Masse von 342 mg. Bei vollständiger Spaltung kommen 18 mg Wasser hinzu. Du erhältst 2 mmol Glukose mit zusammen 2 × 180 = 360 mg."
+      ]
+    ],
+    "example": [
+      "Wenn nur ein Teil gespalten wird",
+      "Von 5 mmol Maltose werden 3 mmol gespalten. Dafür braucht die Reaktion 3 mmol Wasser, also 54 mg. Die 3 × 342 = 1 026 mg umgesetzte Maltose liefern mit dem Wasser 1 080 mg Glukose. Das entspricht 6 mmol. Die übrigen 2 mmol Maltose sind unverändert."
+    ],
+    "check": [
+      "Eine Probe enthält nach vollständiger Hydrolyse 720 mg Glukose. Alle Glukose stammt aus Maltose. Wie viel Maltose war zu Beginn vorhanden?",
+      "720 mg geteilt durch 180 mg je mmol ergibt 4 mmol Glukose. Dafür brauchst du 2 mmol Maltose, also 684 mg. Die Differenz von 36 mg entspricht 2 mmol Wasser."
+    ],
+    "related": [
+      [
+        "Massenerhaltung",
+        "Wähle die Grenze der Rechnung so, dass auch das verbrauchte Wasser dazugehört. In einem geschlossenen Gefäß bleibt die Gesamtmasse vor und nach der Reaktion gleich."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Bindung zwischen den Glukosebausteinen der Maltose",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ],
+      [
+        "OpenStax · Von der Summenformel zur molaren Masse",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ],
+      [
+        "City Tech · Atombilanz bei der Spaltung von Maltose",
+        "https://openlab.citytech.cuny.edu/rahimbio1101spring2018/files/2018/03/03_lecture_animation_ppt-Copy.pdf#page=10"
+      ]
+    ]
+  },
+  {
+    "id": "starch",
+    "short": "Stärke und Cellulose",
+    "title": "Warum spaltet Amylase Stärke, aber keine Cellulose?",
+    "lead": "Im Getreidekorn hat Glukose als Baustein zwei ganz unterschiedliche Aufgaben. Als Stärke dient sie der Pflanze als Vorrat. Zu Cellulose verknüpft gibt sie der Zellwand Halt. Beide Stoffe gelangen mit dem Brot in den Darm.",
+    "body": "Für ein Enzym ist wichtig, wie die Bausteine verbunden sind. Es muss ein Stück der Kette so in seinem aktiven Zentrum aufnehmen, dass genau die zu spaltende Bindung an der richtigen Stelle liegt.",
+    "steps": [
+      [
+        "Welche Atome sind verbunden?",
+        "In einer Stärkekette bildet jeder Glukosebaustein einen Ring aus fünf Kohlenstoffatomen und einem Sauerstoffatom. Die beiden Nachbarn des Ringsauerstoffs heißen C1 und C5. An C5 hängt außerhalb des Rings noch C6. Zwischen C1 und C5 folgen auf dem Weg über die Kohlenstoffatome C2, C3 und C4. Ein Sauerstoffatom verbindet C1 eines Bausteins mit C4 des nächsten. Dafür schreiben wir 1→4. Bei einer Verzweigung ist C1 eines Bausteins am Seitenast über ein Sauerstoffatom mit C6 eines Bausteins der Hauptkette verbunden. Das heißt 1→6."
+      ],
+      [
+        "Auf welcher Seite des Rings?",
+        "Stell dir den Glukosering als flaches Sechseck vor. Vergleiche die Brücke an C1 mit der Bindung von C5 zu C6. Zeigen sie auf entgegengesetzte Seiten des Rings, nennen wir die Verknüpfung alpha (α). Zeigen sie auf dieselbe Seite, heißt sie beta (β). Stärke enthält α(1→4)-Bindungen und an den Ästen α(1→6)-Bindungen. Cellulose hat β(1→4)-Bindungen. Für diese fehlen uns eigene Verdauungsenzyme."
+      ],
+      [
+        "Die Arbeit der Amylase fortsetzen",
+        "Im Dünndarm spaltet die α-Amylase der Bauchspeicheldrüse zugängliche α(1→4)-Bindungen im Inneren der Stärkeketten. Dabei entstehen unter anderem Maltose mit zwei und Maltotriose mit drei Bausteinen. Die α(1→6)-Bindung kann die Amylase nicht lösen. Auch nahe am Astansatz passt die Kette schlecht ins Enzym. Die kurzen verzweigten Reststücke heißen α-Grenzdextrine."
+      ],
+      [
+        "Die letzten Bindungen lösen",
+        "Winzige Fortsätze der Darmzellen bilden zusammen den Bürstensaum. Hier sitzen zwei Gruppen von Enzymen, Maltase-Glukoamylase und Saccharase-Isomaltase. Beide können von Kettenenden her α(1→4)-Bindungen spalten und einzelne Glukosemoleküle freisetzen. Der Isomaltase-Teil spaltet auch freigelegte α(1→6)-Bindungen."
+      ]
+    ],
+    "example": [
+      "Ein Ast aus zwei Bausteinen",
+      "Eine Hauptkette mit fünf Bausteinen enthält vier Bindungen. Zwei weitere Bausteine bilden den Seitenast mit einer eigenen Bindung. Hinzu kommt die Verbindung zur Hauptkette. Insgesamt sind es fünf α(1→4)-Bindungen und eine α(1→6)-Bindung. Bei vollständiger Hydrolyse entstehen mit sechs Wassermolekülen sieben Glukosemoleküle."
+    ],
+    "check": [
+      "Eine unverzweigte Cellulosekette hat ebenfalls sieben Bausteine und sechs Bindungen. Genügen dieselben Enzyme zur vollständigen Hydrolyse?",
+      "Die Zahl der nötigen Spaltungen ist gleich. Die Brücken an C1 zeigen aber in die andere Richtung. Die Enzyme für die Stärkeverdauung können diese β(1→4)-Bindungen nicht spalten."
+    ],
+    "related": [
+      [
+        "Stereochemie",
+        "Ein Ring lässt sich als flache Figur mit zwei Seiten zeichnen. Drehst du die ganze Zeichnung im Raum um, bleibt die Lage der beiden Gruppen zueinander erhalten. Darum ist der Vergleich ihrer Seiten verlässlicher als ein isoliertes „oben“ oder „unten“."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Die Verknüpfungen in Stärke und Cellulose",
+        "https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis"
+      ],
+      [
+        "Amylase und die Produkte des Stärkeabbaus",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3882486/"
+      ],
+      [
+        "Wie Enzyme des Bürstensaums Glukose aus Stärke freisetzen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3481294/"
+      ]
+    ]
+  },
+  {
+    "id": "peptides",
+    "short": "Eiweißketten spalten",
+    "title": "Was entscheidet darüber, wie groß die Eiweißstücke bleiben?",
+    "lead": "Pepsin hat im Magen bereits einige Ketten des Broteiweißes gekürzt. Im Dünndarm verteilen sich die nächsten Spaltungen auf mehrere Enzyme. Manche greifen mitten in einer Kette an, andere brauchen ein freies Ende.",
+    "body": "Eine Kette aus verbundenen Aminosäuren heißt Peptid. Jede eingebaute Aminosäure nennen wir einen Aminosäurerest. Die Verbindung zweier benachbarter Reste ist eine Peptidbindung. Für ihre Hydrolyse braucht es jeweils ein Wassermolekül.",
+    "steps": [
+      [
+        "Anfang und Ende unterscheiden",
+        "An einem Ende einer einfachen Peptidkette liegt eine freie stickstoffhaltige Gruppe, die Aminogruppe. Stickstoff hat das Zeichen N, daher heißt dieses Ende N-Ende. Am anderen Ende liegt eine freie Carboxylgruppe mit einem Kohlenstoffatom und zwei Sauerstoffatomen. Das ist das C-Ende. Vom N-Ende aus nummerieren wir die Reste."
+      ],
+      [
+        "Die Kette im Inneren teilen",
+        "Enzyme, die innere Peptidbindungen spalten, heißen Endopeptidasen. Trypsin gehört dazu. Es spaltet bevorzugt direkt nach Lysin oder Arginin, zwei bestimmten Aminosäuren. Dabei ist „nach“ in Richtung des C-Endes gemeint. Welche Stellen tatsächlich zugänglich sind, hängt auch von der Faltung und den benachbarten Resten ab. Jeder innere Schnitt erzeugt ein neues N-Ende und ein neues C-Ende."
+      ],
+      [
+        "Die neuen Enden nutzen",
+        "Exopeptidasen lösen Bausteine von den Enden her. Carboxypeptidasen aus der Bauchspeicheldrüse können am C-Ende einzelne Aminosäuren freisetzen. Aminopeptidasen am Bürstensaum setzen am N-Ende an. Die Schnitte im Inneren schaffen also zusätzliche Stellen, an denen diese Enzyme arbeiten können."
+      ],
+      [
+        "Was bis zur Aufnahme übrig bleibt",
+        "Die Darmwand kann freie Aminosäuren und auch kurze Ketten aus zwei oder drei Resten aufnehmen. Solche Ketten heißen Dipeptide und Tripeptide. Ein Teil der letzten Peptidbindungen wird erst innerhalb der Darmzelle gespalten."
+      ]
+    ],
+    "example": [
+      "Zwei Schnitte in einer Zehnerkette",
+      "Wir nehmen an, dass Trypsin in einer unverzweigten Kette nach Rest 3 und nach Rest 7 schneiden kann. Es entstehen die Abschnitte 1 bis 3, 4 bis 7 und 8 bis 10. Das sind 3, 4 und 3 Reste. Die drei Stücke enthalten zusammen 2 + 3 + 2 = 7 der anfangs neun Bindungen. Noch keine Aminosäure liegt einzeln vor."
+    ],
+    "check": [
+      "Wo könnte ein anderes Enzym im Viererstück ansetzen, damit nach einem einzigen weiteren Schnitt nur Di- und Tripeptide vorliegen?",
+      "Teile das mittlere Viererstück zwischen den ursprünglichen Resten 5 und 6. So entstehen zwei Zweierstücke. Zusammen mit den beiden Dreierstücken erhältst du vier Peptide mit insgesamt zehn Resten. Die drei Spaltungen haben drei Wassermoleküle verbraucht."
+    ],
+    "related": [
+      [
+        "Kombinatorik",
+        "Eine unverzweigte Kette mit zehn Resten hat neun mögliche Schnittstellen. Jeder Schnitt erhöht die Zahl der Stücke um eins. Aus der Zahl der Stücke allein kannst du ihre Längen nicht ablesen."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Enzyme der Proteinverdauung",
+        "https://www.ncbi.nlm.nih.gov/books/NBK556047/"
+      ],
+      [
+        "Aminopeptidasen und Carboxypeptidasen an unterschiedlichen Kettenenden",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7123371/"
+      ],
+      [
+        "StatPearls · Aufnahme von Aminosäuren, Di- und Tripeptiden",
+        "https://www.ncbi.nlm.nih.gov/books/NBK554545/"
+      ]
+    ]
+  },
+  {
+    "id": "emulsion",
+    "short": "Fett verteilen",
+    "title": "Was gewinnt der Darm, wenn er einen Fetttropfen in acht teilt?",
+    "lead": "Stell dir den Bissen Brot jetzt mit etwas Butter vor. Ihr Fett löst sich kaum im wässrigen Speisebrei. Die fettspaltenden Enzyme erreichen die Fettmoleküle vor allem dort, wo Fett und Wasser aufeinandertreffen. Diese Kontaktfläche heißt Grenzfläche.",
+    "body": "Schon die Bewegungen des Magens verteilen Fett als kleine Tropfen im Brei. Eine solche Verteilung einer Flüssigkeit in einer anderen, mit der sie sich kaum mischt, heißt Emulsion. Ohne Hilfe können die Tropfen wieder zusammenfließen.",
+    "steps": [
+      [
+        "Woher die Galle kommt",
+        "Die Leber bildet Galle. Ein Teil fließt direkt in den Dünndarm. Die Gallenblase speichert einen anderen Teil und entzieht ihm Wasser. Treffen Abbauprodukte von Fett im Dünndarm ein, setzt die Darmwand unter anderem das Hormon Cholecystokinin (CCK) frei. Die Gallenblase zieht sich zusammen und gibt Galle in den Gallengang ab."
+      ],
+      [
+        "Was einen Tropfen stabilisiert",
+        "Die Leber stellt aus Cholesterin Gallensäuren her. Im Dünndarm liegen sie überwiegend in geladener Form als Gallensalze vor. An einem solchen Molekül kann eine Seite gut mit Wasser in Kontakt treten, die andere mit Fett. Diese Eigenschaft heißt amphiphil. Die Moleküle lagern sich an der Grenzfläche an und erschweren das Zusammenfließen der Tropfen. Dabei bleiben die Bindungen im Fettmolekül erhalten."
+      ],
+      [
+        "Wie die Größe in die Rechnung eingeht",
+        "Im Modell ist ein Tropfen eine Kugel. Der Radius r ist der Abstand vom Mittelpunkt zur Oberfläche. Für die Oberfläche gilt 4 × π × r² und für das Volumen 4 × π × r³ ÷ 3. Die Kreiszahl π ist ungefähr 3,14. Dabei bedeutet r² das Produkt r × r und r³ das Produkt r × r × r."
+      ],
+      [
+        "Gleich viel Fett, mehr Kontakt mit Wasser",
+        "Bei halbem Radius hat jeder neue Tropfen nur ½ × ½ × ½ = ⅛ des ursprünglichen Volumens. Für dasselbe Fettvolumen brauchst du acht Tropfen. Jeder hat ½ × ½ = ¼ der ursprünglichen Fläche. Insgesamt ergibt sich der Faktor 8 × ¼ = 2. Die Kontaktfläche hat sich verdoppelt."
+      ]
+    ],
+    "example": [
+      "Ein zweites Mal halbieren",
+      "Nimm einen Ausgangsradius von 80 Mikrometern (µm) an. Ein Mikrometer ist ein Tausendstel Millimeter. Bei der ersten Halbierung entstehen acht Tropfen mit 40 µm Radius. Bei der zweiten sind es 8 × 8 = 64 Tropfen mit 20 µm Radius. Jeder hat ein Sechzehntel der ursprünglichen Fläche. Insgesamt erhältst du das 64 ÷ 16 = 4-Fache der Ausgangsfläche."
+    ],
+    "check": [
+      "Der Radius sinkt auf ein Drittel des ursprünglichen Werts. Wie viele gleich große Tropfen ergeben dasselbe Fettvolumen? Wie ändert sich die Fläche?",
+      "Jeder Tropfen hat ⅓ × ⅓ × ⅓ = 1/27 des Volumens und ⅓ × ⅓ = 1/9 der Fläche. Du brauchst 27 Tropfen mit insgesamt dreifacher Fläche. Ob das Fett dreimal so schnell gespalten wird, hängt unter anderem von der verfügbaren Enzymmenge ab."
+    ],
+    "related": [
+      [
+        "Geometrie · Oberfläche pro Volumen",
+        "Teilst du die Oberfläche der Kugel durch ihr Volumen, kürzen sich 4, π und zwei Faktoren r heraus. Übrig bleibt 3 ÷ r. Je kleiner die gleich großen Tropfen, desto größer die Kontaktfläche je Einheit Fettvolumen."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Bildung, Speicherung und Abgabe der Galle",
+        "https://www.ncbi.nlm.nih.gov/books/NBK470209/"
+      ],
+      [
+        "Emulgierung und Fettverdauung in Magen und Dünndarm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2692399/"
+      ],
+      [
+        "OpenStax · Oberfläche und Volumen einer Kugel",
+        "https://openstax.org/books/prealgebra/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+      ]
+    ]
+  },
+  {
+    "id": "lipolysis",
+    "short": "Fett spalten",
+    "title": "Wie kommen die Bestandteile der Butter bis an die Darmzelle?",
+    "lead": "Viele kleine Fetttropfen bieten reichlich Oberfläche. Für die Aufnahme fehlen aber noch zwei Schritte. Die großen Fettmoleküle müssen in kleinere Teile zerlegt werden. Diese müssen dann durch eine dünne Wasserschicht bis zur Oberfläche der Darmzellen gelangen.",
+    "body": "Den größten Teil des Butterfetts bilden Triglyceride. In einem solchen Molekül trägt ein Grundgerüst aus Glycerin drei Fettsäurereste. Eine Fettsäure besitzt eine Kette aus Kohlenstoffatomen und an einem Ende eine Säuregruppe. Über diese Gruppe ist sie mit dem Glycerin verbunden. Eine solche Verbindung heißt Esterbindung.",
+    "steps": [
+      [
+        "Zwei von drei Bindungen spalten",
+        "Enzyme, die Fette spalten, heißen Lipasen. Eine Lipase im Magen beginnt bereits mit dem Abbau. Im Dünndarm übernimmt die Lipase aus der Bauchspeicheldrüse einen großen Teil der Arbeit. Nummeriere die drei C-Atome des Glycerins von 1 bis 3. Die Lipase spaltet bevorzugt die Esterbindungen an den äußeren Positionen 1 und 3. Für beide Schnitte braucht sie zusammen zwei Wassermoleküle."
+      ],
+      [
+        "Was am Glycerin bleibt",
+        "Aus einem zuvor intakten Triglycerid entstehen auf diesem Weg zwei freie Fettsäuren. Die dritte bleibt an Position 2 mit Glycerin verbunden. Dieses Produkt heißt 2-Monoacylglycerin. Die 2 bezeichnet die Position. Mono bedeutet, dass nur noch ein Fettsäurerest gebunden ist."
+      ],
+      [
+        "Wie die Lipase an den Tropfen gelangt",
+        "Die Gallensalze an der Grenzfläche stabilisieren kleine Tropfen. Zugleich erschweren sie der Lipase den direkten Kontakt mit dem Fett. Ein kleines Hilfsprotein aus der Bauchspeicheldrüse, die Colipase, kann sich sowohl an die Tropfenoberfläche als auch an die Lipase binden. So kann das Enzym dort seine Arbeit verrichten."
+      ],
+      [
+        "Der Weg durch die Wasserschicht",
+        "Gallensalze bilden mit den Spaltprodukten und weiteren Fettstoffen kleine, bewegliche Verbände, die gemischten Mizellen. Ihre wasserverträgliche Außenseite erleichtert den Weg durch die kaum durchmischte Flüssigkeit vor dem Bürstensaum. Einzelne Spaltprodukte lösen sich aus der Mizelle und gelangen in die Zelle. Die Mizelle wird dabei nicht als Ganzes aufgenommen. Die meisten Gallensalze gelangen erst im letzten Abschnitt des Dünndarms ins Blut und über die Pfortader zur Leber zurück."
+      ]
+    ],
+    "example": [
+      "Vier von sechs Triglyceriden spalten",
+      "Sechs intakte Triglyceride tragen 18 Fettsäurereste. Die Lipase setzt vier dieser Moleküle an beiden äußeren Positionen um. Mit acht Wassermolekülen entstehen acht freie Fettsäuren und vier Moleküle 2-Monoacylglycerin. Zwei Triglyceride bleiben intakt. Zählst du die acht freien Fettsäuren, die vier noch am Glycerin gebundenen Reste der Spaltprodukte und die sechs Reste der intakten Triglyceride zusammen, erhältst du wieder 18."
+    ],
+    "check": [
+      "Eine Probe enthält nach kräftigem Mischen mehr und kleinere Fetttropfen. Beweist das, dass Esterbindungen gespalten wurden?",
+      "Das Mischen allein kann die Tropfengröße ändern. Für den Nachweis der Spaltung könntest du die Menge freier Fettsäuren vor und nach dem Mischen vergleichen und eine zweite Probe ohne aktive Lipase mitführen."
+    ],
+    "related": [
+      [
+        "Physikalische Chemie · Diffusion",
+        "Auch in einer ruhenden Flüssigkeit bewegen sich Teilchen durch ihre Wärmebewegung. Die Mizellen erhöhen die Menge an Fettspaltprodukten, die sich in der wässrigen Schicht verteilen kann."
+      ],
+      [
+        "Anatomie · Enterohepatischer Kreislauf",
+        "Der Weg von der Leber über die Galle zum Darm und mit dem Blut zurück verbindet zwei Organe. Ein Gallensalzmolekül kann diesen Weg mehrfach durchlaufen."
+      ]
+    ],
+    "sources": [
+      [
+        "Fettspaltung · Lipase, Colipase und die Positionen 1 und 3",
+        "https://www.ncbi.nlm.nih.gov/books/NBK6420/"
+      ],
+      [
+        "Gemischte Mizellen und die Wasserschicht vor der Darmwand",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8953976/"
+      ],
+      [
+        "Rücktransport der Gallensalze zur Leber",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5954621/"
+      ]
+    ]
+  }
+]
