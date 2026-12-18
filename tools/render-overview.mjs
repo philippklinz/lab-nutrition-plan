@@ -14,6 +14,7 @@ const labs = { digestion: digestionFields, metabolism: metabolismFields, energy:
 // Preserve the reading order of each course independently of its subject names.
 const modules = (third, fourth) => ['foundations','structure',third,fourth,'nutrition'];
 const courses = {
+  digestion: ['foundations','gastric','intestinal','absorption','systems'],
   metabolism: ['foundations','mechanisms','respiration','fuels','systems'],
   energy: modules('measurement','activity'),
   carbohydrates: modules('digestion','energy'),
@@ -65,7 +66,7 @@ function render(edition, page) {
   fields.extras = lab ? `
   <link rel="stylesheet" href="lab.css">${course ? `\n  <link rel="stylesheet" href="course.css">\n  <script defer src="assessment.js"></script>` : ''}
   <link rel="stylesheet" href="${page}.css">${course ? `\n  <script defer src="${page}-model.js"></script>` : ''}
-  ${['energy','metabolism'].includes(page) ? `<script defer src="${page}-charts.js"></script>\n  ` : ''}<script defer src="${page}.js"></script>` : '';
+  ${['energy','metabolism','digestion'].includes(page) ? `<script defer src="${page}-charts.js"></script>\n  ` : ''}<script defer src="${page}.js"></script>` : '';
   if (page === 'metabolism') fields.extras += `
   <link rel="stylesheet" href="metabolism-chapters.css">
   <script defer src="metabolism-chapters.js"></script>`;

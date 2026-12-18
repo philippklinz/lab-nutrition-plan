@@ -1,0 +1,161 @@
+{
+  "chewing": {
+    "n": "Teile je Kante",
+    "pieces": "Würfel",
+    "edge": "Kantenlänge je Stück",
+    "surface": "Gesamtfläche",
+    "volume": "Gesamtvolumen",
+    "task": "Teile jede Kante erst in zwei, dann in vier Teile. Welche Größe vervierfacht sich gegenüber dem ganzen Würfel?",
+    "solution": "Aus 8 werden 64 Stücke. Die Gesamtfläche wächst von ursprünglich 24 über 48 auf 96 cm². Alle Stücke zusammen füllen weiterhin 8 cm³."
+  },
+  "saliva": {
+    "cuts": "Schnitte",
+    "fragments": "Kettenstücke",
+    "links": "Verbliebene Bindungen",
+    "singles": "Freie Glukosemoleküle",
+    "task": "Sage vor dem dritten Schnitt voraus, ob schon ein einzelner Baustein frei wird. Zähle danach die Bindungen.",
+    "solution": "Vier Dreierstücke haben je zwei Bindungen. Von elf bleiben acht übrig. Keiner der drei gewählten Schnitte setzt einen einzelnen Baustein frei."
+  },
+  "waves": {
+    "seconds": "Vergangene Zeit",
+    "speed": "Wellengeschwindigkeit",
+    "distance": "Position im Abschnitt",
+    "travel": "Zeit für 20 cm",
+    "task": "Stelle 4 cm/s ein. Wo liegt die Engstelle nach drei Sekunden? Ab wann kannst du sie in diesem Abschnitt nicht mehr weiterverfolgen?",
+    "solution": "In 3 s wandert die Welle 12 cm. Nach 5 s erreicht sie das Ende der gezeigten 20 cm. Die Anzeige endet an dieser Grenze."
+  },
+  "acidity": {
+    "ph": "pH-Wert",
+    "ratio": "H⁺-Aktivität relativ zu pH 4",
+    "task": "Wechsle von pH 2 zu pH 5. Um welchen Faktor ändert sich die Aktivität der Wasserstoffionen?",
+    "solution": "Bei pH 2 beträgt sie das 100-Fache des Bezugswertes, bei pH 5 ein Zehntel. Über die drei Schritte sinkt sie auf ein Tausendstel."
+  },
+  "emptying": {
+    "minutes": "Zeit",
+    "remaining": "Noch im Magen",
+    "delivered": "Weitergegeben",
+    "task": "Nach 30 Minuten ist die Hälfte weitergegeben. Wie viel kommt in den nächsten 30 Minuten hinzu?",
+    "solution": "Die zweite Halbierung betrifft die verbliebenen 50 %. Weitere 25 % der Ausgangsmenge verlassen den Magen. Nach 60 Minuten sind es insgesamt 75 %."
+  },
+  "neutral": {
+    "base": "Zugabe von Hydrogencarbonat",
+    "reacted": "Gebildetes CO₂",
+    "acidLeft": "Übrige Säure als H⁺",
+    "baseLeft": "Übriges HCO₃⁻",
+    "task": "Erhöhe die Zugabe von 4 auf 8 mmol. Ab wann entsteht in der Rechnung kein weiteres CO₂?",
+    "solution": "6 mmol H⁺ setzen höchstens 6 mmol HCO₃⁻ um. Bei 8 mmol Zugabe bleiben 2 mmol HCO₃⁻ übrig. Für eine pH-Vorhersage fehlen unter anderem Volumen und weitere Puffer."
+  },
+  "hydrolysis": {
+    "converted": "Gespaltene Maltose",
+    "glucose": "Gebildete Glukose",
+    "maltoseMass": "Verbrauchte Maltose",
+    "waterMass": "Verbrauchtes Wasser",
+    "glucoseMass": "Masse der Glukose",
+    "task": "Spalte 2 mmol Maltose. Wie kann die gebildete Glukose schwerer sein als die eingesetzte Maltose?",
+    "solution": "684 mg Maltose nehmen bei der Spaltung 36 mg Wasser auf. Die 4 mmol Glukose wiegen zusammen 720 mg. Die übrigen 8 mmol Maltose bleiben unverändert."
+  },
+  "peptides": {
+    "cuts": "Schnitte",
+    "fragments": "Stücke einschließlich Einzelresten",
+    "links": "Verbliebene Bindungen",
+    "singles": "Freie Aminosäuren",
+    "task": "Vergleiche den zweiten mit dem dritten Schnitt. Was ändert sich außer der Stückzahl?",
+    "solution": "Nach zwei inneren Schnitten liegen drei Peptide vor. Der dritte Schnitt löst am Ende eine einzelne Aminosäure. Nun gibt es vier Stücke und noch sechs Bindungen."
+  },
+  "emulsion": {
+    "halvings": "Halbierungen des Radius",
+    "radius": "Radius",
+    "droplets": "Tropfen",
+    "relative": "Fläche relativ zum Anfang",
+    "task": "Halbiere den Radius zweimal. Wie viele Tropfen sind für dasselbe Ölvolumen nötig?",
+    "solution": "Bei 20 µm Radius hat jeder Tropfen ein Vierundsechzigstel des Ausgangsvolumens und ein Sechzehntel der Fläche. 64 Tropfen bieten zusammen die vierfache Oberfläche."
+  },
+  "lipolysis": {
+    "split": "Gespaltene Triglyceride",
+    "intact": "Intakte Triglyceride",
+    "mono": "Monoacylglycerine",
+    "fatty": "Freie Fettsäuren",
+    "water": "Verbrauchte Wassermoleküle",
+    "task": "Lass ein Triglycerid intakt. Wie viele der ursprünglich 18 Fettsäurereste sind noch gebunden?",
+    "solution": "Fünf Spaltungen an jeweils zwei Stellen setzen zehn Fettsäuren frei. Fünf Reste bleiben einzeln gebunden, drei am intakten Triglycerid. Das ergibt acht gebundene Reste."
+  },
+  "area": {
+    "count": "Anzahl der Mikrovilli",
+    "height": "Höhe",
+    "extra": "Zusätzliche Fläche",
+    "total": "Gesamtfläche",
+    "task": "Stelle acht Fortsätze ein und erhöhe ihre Höhe von 0,5 auf 1 µm. Verdoppelt sich die Gesamtfläche?",
+    "solution": "Die Mantelfläche verdoppelt sich von rund 1,26 auf 2,51 µm². Die ursprüngliche Fläche bleibt 1 µm² groß. Insgesamt werden aus 2,26 etwa 3,51 µm²."
+  },
+  "diffusion": {
+    "left": "Konzentration links",
+    "difference": "Differenz links minus rechts",
+    "net": "Nettorate nach rechts",
+    "task": "Senke die Konzentration links von 5 über 3 auf 1 µmol/cm³. Was bedeutet der Vorzeichenwechsel?",
+    "solution": "Die Rate fällt von +0,2 über 0 auf −0,2 µmol/s. Das Minuszeichen bedeutet, dass netto Teilchen von rechts nach links wandern."
+  },
+  "sodium": {
+    "glucose": "Glukosemoleküle",
+    "imported": "Eingetretene Natriumionen",
+    "potassium": "K⁺ in die Zelle",
+    "cost": "Verbrauch der Pumpe",
+    "task": "Rechne für neun Glukosemoleküle. Wie oft muss die Pumpe arbeiten, um das mitgebrachte Natrium wieder hinauszubefördern?",
+    "solution": "Neunmal zwei ergibt 18 Na⁺. Pro ATP verlassen drei Na⁺ die Zelle und zwei K⁺ gelangen hinein. Sechs Pumpzyklen verbrauchen sechs ATP und bringen zwölf K⁺ hinein."
+  },
+  "sugars": {
+    "concentration": "Konzentration",
+    "rate": "Aufnahmerate",
+    "fraction": "Anteil der Maximalrate",
+    "task": "Verdopple die Konzentration von 3 auf 6 mmol/L. Wie nah kommst du an die Maximalrate?",
+    "solution": "Die Rate steigt von 6 auf 8 µmol/min. Das sind zwei Drittel der Maximalrate von 12 µmol/min. Je stärker die Transporter ausgelastet sind, desto weniger bringt die nächste Erhöhung."
+  },
+  "nitrogen": {
+    "triples": "Tripeptide",
+    "single": "Freie Aminosäuren vor Eintritt",
+    "particles": "Teilchen vor Eintritt",
+    "released": "Aminosäuren nach Spaltung",
+    "task": "Bündle neun der zwölf Aminosäuren in Tripeptiden. Wie viele Teilchen müssen die erste Membran passieren?",
+    "solution": "Drei Tripeptide und drei freie Aminosäuren ergeben sechs Teilchen. Nach vollständiger Spaltung sind es wieder zwölf Aminosäuren. Die Zahl der Teilchen allein verrät noch keine Transportrate."
+  },
+  "water": {
+    "small": "Aufnahme im Dünndarm",
+    "large": "Aufnahme im Dickdarm",
+    "toColon": "Zufluss zum Dickdarm",
+    "total": "Insgesamt aufgenommen",
+    "left": "Im Darminhalt verblieben",
+    "task": "Senke die Aufnahme im Dünndarm von 7,5 auf 7 L. Lass die Aufnahme im Dickdarm bei 1,4 L. Wie stark verändert sich der Rest?",
+    "solution": "Von 9 L bleiben zuerst 0,1 L und dann 0,6 L übrig. Eine Änderung um einen halben Liter versechsfacht hier den kleinen Rest. Im Körper kann sich auch die zweite Aufnahme ändern."
+  },
+  "passage": {
+    "early": "Marker bei 24 h",
+    "late": "Marker bei 72 h",
+    "mean": "Mittel der Zeitangaben",
+    "lower": "Untere Grenze bei Tageszählung",
+    "task": "Fünf Marker bleiben bei 48 h. Verschiebe einen der übrigen von 72 auf 24 h. Wie stark ändert sich das Mittel?",
+    "solution": "Bei zehn Markern sinkt das Mittel um (72 − 24) / 10 = 4,8 h. Für drei frühe und zwei späte Marker beträgt es 45,6 h. Bei Tageszählung liegt das wahre Mittel über 21,6 h und höchstens bei 45,6 h."
+  },
+  "acids": {
+    "absorbed": "Aufnahme durch die Darmwand",
+    "out": "Abfluss",
+    "percentage": "Anteil der Aufnahme an der Bildung",
+    "task": "Die Mikroben verbrauchen 5 mmol pro Tag. Senke die Aufnahme der Darmwand von 90 auf 80 mmol pro Tag. Was passiert mit dem Abfluss?",
+    "solution": "Von 100 mmol pro Tag bleiben zuerst 5, dann 15 mmol pro Tag für den Abfluss. Er verdreifacht sich bei unveränderter Bildung."
+  },
+  "marker": {
+    "sample": "Nährstoff in der Probe",
+    "outflow": "Geschätzter Abfluss",
+    "disappearance": "Scheinbar verschwunden",
+    "apparent": "Scheinbare Verdaulichkeit",
+    "task": "Stelle 8 g ein. Warum darfst du diese Menge nicht direkt von den 80 g in der Mahlzeit abziehen?",
+    "solution": "Die Probe enthält die Hälfte des Markers. Bei gleichmäßiger Verteilung entsprechen 8 g in der Probe einem Abfluss von 16 g. Die Differenz von 64 g entspricht 80 % der Zufuhr."
+  },
+  "evidence": {
+    "gut": "Zufluss aus dem Darm",
+    "removal": "Entnahme",
+    "inflow": "Gesamter Zufluss mit Leber",
+    "change": "Änderungsrate",
+    "final": "Bestand nach 10 min",
+    "task": "Die Leber liefert 1 mmol/min. Finde zwei verschiedene Darmzuflüsse, bei denen der Bestand durch passende Entnahme gleich bleibt.",
+    "solution": "Bei 1 mmol/min aus dem Darm gleicht eine Entnahme von 2 mmol/min den Zufluss aus. Bei 3 sind es 4 mmol/min. Beide Male bleiben 25 mmol. Aus dem Verlauf allein lässt sich der Darmzufluss nicht bestimmen."
+  }
+}

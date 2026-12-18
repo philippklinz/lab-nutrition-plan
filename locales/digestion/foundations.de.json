@@ -1,0 +1,312 @@
+[
+  {
+    "id": "digestion",
+    "short": "Was ist Verdauung?",
+    "title": "Was muss aus Brot werden, bevor der Körper es nutzen kann?",
+    "lead": "Verdauung ist das mechanische Zerkleinern und chemische Zerlegen der Nahrung. Dadurch entstehen aus vielen ihrer Bestandteile kleine Teilchen, die der Darm aufnehmen kann. Wie klein müssen die Stücke eines Brotes dafür werden?",
+    "body": "Selbst der feinste Brotkrümel enthält Wasser, Eiweiß, etwas Fett und viel Stärke. Bestandteile der Nahrung, die dein Körper nutzen kann, heißen Nährstoffe. Warum kann der Darm Wasser direkt aufnehmen, während er für die Stärke mehrere Schritte braucht?",
+    "steps": [
+      [
+        "Vom Krümel zum Molekül",
+        "Stoffe bestehen aus winzigen Bausteinen, den Atomen. Mehrere Atome können sich zu einem Teilchen verbinden, einem Molekül. Die Verbindungen heißen chemische Bindungen. Ein Wassermolekül besteht aus nur drei Atomen. Ein Stärkemolekül kann Tausende miteinander verbundene Zuckerbausteine enthalten. Jeder dieser Bausteine besteht selbst aus vielen Atomen."
+      ],
+      [
+        "Zwei Arten des Zerkleinerns",
+        "Die Zähne zerteilen das Brot in Krümel. Das ist mechanische Verdauung. Die langen Stärkeketten stecken noch in den Krümeln. Bei der chemischen Verdauung werden Bindungen in diesen Ketten gelöst und neue geknüpft. Schließlich liegen die Zuckerbausteine einzeln vor. Diesen Zucker nennt man Glukose oder Traubenzucker."
+      ],
+      [
+        "Vom Darm in den Körper",
+        "Der Weg vom Mund zum Dünndarm ist ein Transport. Die Nahrung wechselt den Ort. Gelangt die Glukose dann durch die Darmwand ins Blut, sprechen wir von Aufnahme oder Resorption. Auch Wasser kann die Darmwand passieren. Dabei bleibt das Wassermolekül ganz."
+      ],
+      [
+        "Wohin das Material gelangt",
+        "Eine Zelle ist die kleinste lebende Einheit des Körpers. Muskelzellen können Glukose speichern oder zur Energiegewinnung abbauen. Alle chemischen Umwandlungen in einem Lebewesen zusammen heißen Stoffwechsel. Aus dem Abbau kann Kohlendioxid entstehen, ein Gas, das du ausatmest. Unverdaute Reste, die im Darm bleiben, scheidet der Körper am Ende des Verdauungswegs aus."
+      ]
+    ],
+    "example": [
+      "Zwei Wege für einen Bissen",
+      "Aus Stärke entsteht Glukose, die das Blut zu den Muskeln bringen kann. Andere Teile des Getreides, die Ballaststoffe, erreichen weitgehend unverdaut den Dickdarm. Dort können Bakterien manche von ihnen noch in kleinere Stoffe umwandeln, die der Darm aufnehmen kann."
+    ],
+    "check": [
+      "In einer Probe aus dem Dünndarm findest du einzelne Glukosemoleküle, die vorher zur Stärke gehörten. Was ist damit belegt? Was weißt du über ihre Aufnahme?",
+      "Diese Glukose wurde aus der Stärke freigesetzt. Sie befindet sich noch im Darm. Ob andere Glukosemoleküle schon durch die Darmwand gelangt sind, zeigt die Probe allein nicht."
+    ],
+    "related": [
+      [
+        "Chemie · Stoffumwandlung",
+        "Beim Zerkleinern von Zuckerkristallen bleibt Zucker chemisch derselbe Stoff. Bei einer Reaktion ändern sich Bindungen zwischen Atomen, sodass andere Stoffe entstehen können."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Verdauung, Transport und Aufnahme",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation"
+      ],
+      [
+        "OpenStax · Atome und Moleküle",
+        "https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks"
+      ],
+      [
+        "NIDDK · Was mit den aufgenommenen Nährstoffen geschieht",
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+      ]
+    ]
+  },
+  {
+    "id": "atlas",
+    "short": "Verdauungsatlas",
+    "title": "Durch welche Organe wandert der Bissen?",
+    "lead": "Vom Mund bis zum After zieht sich ein zusammenhängender Kanal durch den Körper. Er heißt Verdauungstrakt. Den Hohlraum, durch den die Nahrung wandert, nennt man Lumen.",
+    "body": "Stell dir einen Faden vor, der vom Mund durch alle Abschnitte des Kanals reicht. Du müsstest ihn an keiner Stelle durch eine Wand führen. Selbst tief im Bauch steht das Lumen so mit der Außenwelt in Verbindung. Ein Zucker im Lumen ist deshalb noch von deinem Blut getrennt.",
+    "steps": [
+      [
+        "Die sieben Stationen des Nahrungswegs",
+        "In der Mundhöhle wird das Brot zerkaut. Über den Rachen gelangt der Bissen in die Speiseröhre. Sie befördert ihn in den Magen. Die Magenwand bewegt sich und mischt den Bissen mit Magensaft. Im Dünndarm wird der größte Teil der verwertbaren Nährstoffe aufgenommen. Der Dickdarm gewinnt weiteres Wasser zurück. Sein letzter Abschnitt, der Mastdarm, und der After bilden die siebte Station im Atlas."
+      ],
+      [
+        "Vier Helfer am Weg",
+        "Ein Organ ist ein Körperteil mit bestimmten Aufgaben. Eine Drüse besteht aus Zellen, die Stoffe bilden und abgeben. Die Speicheldrüsen geben Speichel in den Mund ab. Die Bauchspeicheldrüse leitet ihren Verdauungssaft in den ersten Abschnitt des Dünndarms, den Zwölffingerdarm. Dorthin gelangt auch die Galle, eine Flüssigkeit, die bei der Fettverdauung hilft. Die Leber bildet sie. Die Gallenblase speichert einen Teil davon."
+      ],
+      [
+        "Was aus den Seitenwegen kommt",
+        "Die Abgabe von Verdauungssaft heißt Sekretion. Viele Verdauungssäfte enthalten Enzyme. Das sind Moleküle, die bestimmte chemische Reaktionen beschleunigen. So spalten Enzyme aus Speichel und Bauchspeicheldrüse an verschiedenen Orten Bindungen in der Stärke. Die Galle hat eine andere Aufgabe. Sie hilft, Fett in kleine Tröpfchen zu verteilen."
+      ]
+    ],
+    "example": [
+      "Zwei Richtungen zwischen Leber und Darm",
+      "Ein Stoff aus dem Brot erreicht die Leber, obwohl der Bissen sie nie durchquert. Die Glukose passiert die Dünndarmwand. Ein Blutgefäß namens Pfortader bringt sie zur Leber. In der Gegenrichtung gelangt Galle aus der Leber durch die Gallenwege ins Darmlumen. Die beiden Stoffe nehmen verschiedene Wege."
+    ],
+    "check": [
+      "Ein Stoff aus der Bauchspeicheldrüse trifft im Zwölffingerdarm auf ein Stück Brot. Welcher der beiden ist zuvor durch den Magen gekommen?",
+      "Der Bissen kam über den Magen. Der Verdauungssaft gelangte über einen eigenen Gang direkt zum Zwölffingerdarm. Erst dort verlaufen die Wege gemeinsam."
+    ],
+    "related": [
+      [
+        "Anatomie · Rechts und links",
+        "Anatomische Richtungen beziehen sich auf die dargestellte Person. Schaust du ihr von vorn entgegen, liegt ihre rechte Körperseite aus deiner Sicht links. Dort liegt der größte Teil der Leber."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Der durchgehende Verdauungskanal",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+      ],
+      [
+        "OpenStax · Leber, Gallenblase und Bauchspeicheldrüse",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      ],
+      [
+        "Gesundheitsportal Österreich · Magen und Darm",
+        "https://www.gesundheit.gv.at/krankheiten/verdauung/info/magen-darm.html"
+      ]
+    ]
+  },
+  {
+    "id": "layers",
+    "short": "Die Darmwand",
+    "title": "Wie lässt die Darmwand Glukose durch und hält Krümel zurück?",
+    "lead": "Die Dünndarmwand nimmt Stoffe auf und bewegt den Speisebrei weiter. Auf dem Weg ins Blut muss die Glukose nur die innersten Schichten durchqueren. Die kräftigen Muskeln für den Weitertransport liegen weiter außen.",
+    "body": "Stell dir einen Querschnitt durch eine Dünndarmschlinge vor. In der Mitte liegt das Lumen. Darum liegen mehrere Gewebeschichten. Ein Gewebe besteht aus zusammenarbeitenden Zellen und dem Material zwischen ihnen.",
+    "steps": [
+      [
+        "Die Oberfläche zum Lumen",
+        "Eine einzelne Lage dicht benachbarter Zellen kleidet den Dünndarm aus. Ein solches Deckgewebe heißt Epithel. Manche seiner Zellen geben Schleim ab. Der wasserreiche Schleim schützt die Oberfläche. Andere Epithelzellen nehmen Nährstoffe auf. Ihre dünne Hülle, die Zellmembran, enthält dafür besondere Eiweiße. Diese Transporter binden bestimmte Moleküle und befördern sie durch die Membran."
+      ],
+      [
+        "Was zwischen den Zellen hindurchpasst",
+        "Nahe der Oberfläche verbinden Eiweiße benachbarte Zellen miteinander. Diese Kontakte heißen Tight Junctions. Sie begrenzen den Durchtritt durch die schmalen Zwischenräume. Wasser und bestimmte kleine gelöste Teilchen können hier passieren. Für einen Brotkrümel ist dieser Weg versperrt. Glukose nimmt gewöhnlich den Weg durch die Zelle."
+      ],
+      [
+        "Wo die Gefäße beginnen",
+        "Direkt unter dem Epithel stützt Bindegewebe die Zellen. In ihm liegen feinste Blutgefäße, die Kapillaren. Hier gelangt Glukose ins Blut. Daneben beginnen Lymphgefäße. Sie sammeln Gewebsflüssigkeit und nehmen kleine Transportpakete mit Fett auf. Die Flüssigkeit in ihnen heißt Lymphe. Epithel, Bindegewebe und eine dünne Muskelschicht bilden zusammen die Schleimhaut."
+      ],
+      [
+        "Wer den Inhalt bewegt",
+        "Unter der Schleimhaut liegt Bindegewebe mit größeren Gefäßen und Nerven. Dann folgen zwei kräftige Muskelschichten. Die innere verengt den Darm ringförmig, die äußere verkürzt ihn der Länge nach. Diese glatte Muskulatur arbeitet ohne bewusste Steuerung. Nervennetze in der Wand stimmen ihre Bewegungen aufeinander ab. Eine äußere Hülle erleichtert das Gleiten benachbarter Darmschlingen."
+      ]
+    ],
+    "example": [
+      "Ein Zuckermolekül, zwei Membranübertritte",
+      "Glukose tritt auf der Seite zum Lumen durch die Zellmembran ein. Sie durchquert das Zellinnere und tritt auf der Seite zum Bindegewebe wieder aus. Damit hat sie eine Zelllage, aber zweimal eine Membran passiert. Die Wand des Blutgefäßes liegt noch vor ihr."
+    ],
+    "check": [
+      "Eine Probe enthält Glukose im Bindegewebe direkt unter dem Epithel. Muss sie dafür die kräftige Ringmuskulatur durchquert haben?",
+      "Nein. Vom Lumen aus liegt das Bindegewebe mit den feinen Blutgefäßen vor der Ringmuskulatur. Der Zucker kann schon dort ins Blut gelangen."
+    ],
+    "related": [
+      [
+        "Mikroskopie · Schnittebenen",
+        "Ein Schnitt quer durch einen Schlauch zeigt Ringe. Ein Schnitt entlang seiner Längsachse zeigt die gleichen Schichten als Streifen. Die Blickrichtung verändert das Bild derselben Wand."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Schichten der Darmwand, Abb. 23.3",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+      ],
+      [
+        "OpenStax · Schleimhaut und Gefäße des Dünndarms",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+      ],
+      [
+        "Zellbiologie · Wie Zellkontakte die Durchlässigkeit regeln",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5749156/"
+      ]
+    ]
+  },
+  {
+    "id": "chewing",
+    "short": "Kauen und Oberfläche",
+    "title": "Warum erreicht der Speichel nach dem Kauen mehr vom Brot?",
+    "lead": "Die Schneidezähne trennen einen Bissen ab. Die Zunge schiebt ihn zwischen die Backenzähne, die ihn zerdrücken und zermahlen. An jeder Bruchstelle kommt eine Fläche zum Vorschein, die vorher im Inneren des Brotes lag.",
+    "body": "Speichel befeuchtet die Stücke. Die Zunge mischt sie und formt daraus einen zusammenhängenden, gleitfähigen Bissen. Dieser vorbereitete Bissen heißt Bolus. Beim Mischen gelangen die Enzyme aus dem Speichel an die neu freigelegten Flächen.",
+    "steps": [
+      [
+        "Wie viel Fläche ein Würfel hat",
+        "Stell dir das Brot als glatten Würfel mit einer Kantenlänge von zwei Zentimetern (cm) vor. Ein Quadrat mit 1 cm Seitenlänge hat eine Fläche von einem Quadratzentimeter (cm²). Auf eine Würfelseite passen zwei Reihen mit je zwei solchen Quadraten. Das sind 2 × 2 = 4 cm². Alle sechs Seiten zusammen haben 6 × 4 = 24 cm² Oberfläche."
+      ],
+      [
+        "Was beim Teilen neu entsteht",
+        "Halbiere den Würfel in jeder der drei Raumrichtungen und trenne die Stücke. Du erhältst 2 × 2 × 2 = 8 kleine Würfel mit je 1 cm Kantenlänge. Jeder hat sechs Seiten mit jeweils 1 cm². Die gesamte Oberfläche beträgt jetzt 8 × 6 = 48 cm². Das ist doppelt so viel wie vorher. Ohne Krümelverlust bleibt die Brotmasse gleich. Auch der Rauminhalt, das Volumen, bleibt im Modell bei acht Kubikzentimetern (cm³)."
+      ],
+      [
+        "Warum sich der Effekt wiederholt",
+        "Die Zahl der Abschnitte pro Kante nennen wir n. Für alle drei Richtungen zusammen ergeben sich n × n × n Würfel. Jede einzelne Seitenfläche hat nur noch den Anteil 1 ÷ (n × n) der ursprünglichen Fläche. Zwei der drei Faktoren n kürzen sich weg. Die Gesamtfläche wächst also um den Faktor n."
+      ],
+      [
+        "Wo das Modell an Grenzen stößt",
+        "Echtes Brot hat Poren. Stücke können aneinanderhaften. Bei acht Versuchspersonen unterschieden sich die Stücke nach der halben Kauzeit stärker in ihrer Größe, wenn sie Brot mit Kruste statt nur die weiche Krume kauten. Wie viel Fläche der Speichel erreicht, hängt auch von der Struktur des Brotes ab."
+      ]
+    ],
+    "example": [
+      "Vier Abschnitte pro Kante",
+      "Für n = 4 entstehen 4 × 4 × 4 = 64 Würfel mit je 0,5 cm Kantenlänge. Eine Seite hat 0,5 × 0,5 = 0,25 cm². Zusammen ergeben sich 64 × 6 × 0,25 = 96 cm². Das stimmt mit der Kurzrechnung 4 × 24 = 96 cm² überein."
+    ],
+    "check": [
+      "Ein einziger Schnitt parallel zu einer Seitenfläche halbiert den ursprünglichen Würfel. Wie groß ist die Oberfläche der getrennten Stücke zusammen?",
+      "Der Schnitt legt zwei neue Quadrate mit je 4 cm² frei. Zu den ursprünglichen 24 cm² kommen 2 × 4 cm² hinzu. Das ergibt 32 cm². Nur eine Richtung wurde halbiert."
+    ],
+    "related": [
+      [
+        "Geometrie · Volumen",
+        "Für einen Würfel multiplizierst du Länge, Breite und Höhe. Das ergibt 2 cm × 2 cm × 2 cm = 8 cm³. Die acht kleinen Würfel mit je 1 cm³ füllen zusammen genauso viel Raum."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Mechanische Verdauung und Oberfläche",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation"
+      ],
+      [
+        "Gesundheitsportal Österreich · Kauen und Speichel",
+        "https://www.gesundheit.gv.at/krankheiten/verdauung/info/mund-speiseroehre.html"
+      ],
+      [
+        "Jourdren et al. · Brot mit und ohne Kruste im Vergleich",
+        "https://pubmed.ncbi.nlm.nih.gov/26857555/"
+      ]
+    ]
+  },
+  {
+    "id": "saliva",
+    "short": "Stärke im Speichel",
+    "title": "Was spaltet der Speichel, während du kaust?",
+    "lead": "Das Mehl im Brot stammt aus Getreidekörnern. Die Pflanze legt dort einen Vorrat an, indem sie viele Glukosebausteine zu Stärke verbindet. Manche dieser Ketten haben Seitenäste. Ein einzelner Baustein in der Kette ist noch kein freies Glukosemolekül.",
+    "body": "Im Speichel erreicht ein Enzym die neu freigelegten Stärkeketten. Es heißt Speichelamylase. Seine Wirkung kannst du verstehen, wenn du eine einzige Verbindung in einer solchen Kette betrachtest.",
+    "steps": [
+      [
+        "Welche Verbindungen passen",
+        "An einer Stelle des Enzyms, dem aktiven Zentrum, kann sich ein Stück der Stärkekette anlagern. Mehrere benachbarte Bausteine müssen räumlich so hineinpassen, dass eine Bindung im Inneren der Kette gespalten werden kann. Die besondere Bindung am Ansatz eines Seitenastes kann die Amylase nicht spalten. Dass ein Enzym nur bestimmte Verbindungen umsetzt, heißt Spezifität."
+      ],
+      [
+        "Welche Rolle Wasser spielt",
+        "Bei jeder Spaltung reagiert ein Wassermolekül mit der Kette. Seine Atome verteilen sich auf die beiden neu entstehenden Enden. Diese chemische Spaltung unter Beteiligung von Wasser heißt Hydrolyse. Das Enzym beschleunigt die Reaktion. Es kann sich danach von den Produkten lösen und erneut an einer passenden Stelle wirken. Bei einer geraden Kette aus zwölf Bausteinen gibt es anfangs elf Bindungen zwischen den Bausteinen. Jeder Schnitt entfernt eine davon und erhöht die Zahl der Stücke um eins."
+      ],
+      [
+        "Was du schmecken kannst",
+        "Ein Stück aus zwei verbundenen Glukosebausteinen heißt Maltose oder Malzzucker. Aus drei Bausteinen besteht Maltotriose. Auch längere, teils verzweigte Bruchstücke bleiben übrig. Solche Bruchstücke heißen Dextrine. Maltose schmeckt süß. So kann Brot beim Kauen süßlicher werden, lange bevor die Stärke vollständig zu Glukose abgebaut ist. Die letzten Spaltungen übernehmen andere Enzyme im Dünndarm."
+      ]
+    ],
+    "example": [
+      "Zwei Schnitte in einer Kette aus zwölf Bausteinen",
+      "Nummeriere die Bausteine von einem Ende her. Ein Schnitt nach Nummer 6 ergibt zwei Stücke aus je sechs Bausteinen. Ein weiterer Schnitt nach Nummer 3 ergibt 3 + 3 + 6 = 12 Bausteine in drei Stücken. Wir haben zwei Wassermoleküle eingesetzt und noch keine freie Glukose erhalten. Die Schnitte sind für die Rechnung gewählt."
+    ],
+    "check": [
+      "Du trennst zusätzlich die Verbindung zwischen Nummer 9 und 10. Wie viele Bindungen sind jetzt insgesamt gespalten? Welche Stücke liegen vor?",
+      "Drei von ursprünglich elf Bindungen sind gespalten. Das letzte Sechserstück ist nun ebenfalls geteilt. Vier Stücke aus je drei Bausteinen liegen vor, also vier Moleküle Maltotriose. Alle zwölf Bausteine sind noch gebunden."
+    ],
+    "related": [
+      [
+        "Sinnesphysiologie · Geschmackswahrnehmung",
+        "Mehrere Zucker schmecken süß. Um Glukose und Maltose in einer Speichelprobe auseinanderzuhalten, brauchst du ein Messverfahren, das die beiden Stoffe getrennt erfasst."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Glukose, Stärke und Cellulose",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      [
+        "OpenStax · Verdauungsenzyme und ihre Spaltprodukte",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "Joubert et al. · Maltose im Speichel beim Kauen von Brot",
+        "https://pubmed.ncbi.nlm.nih.gov/27966720/"
+      ]
+    ]
+  },
+  {
+    "id": "swallowing",
+    "short": "Schlucken",
+    "title": "Wie gelangt der Bissen an der Luftröhre vorbei?",
+    "lead": "Der Rachen ist der Raum hinter Mund und Nase. Hier nehmen Luft und Nahrung ein Stück weit denselben Weg. Weiter unten liegt vorn der Eingang zum Kehlkopf und damit zur Luftröhre. Dahinter beginnt die Speiseröhre.",
+    "body": "Beim Schlucken öffnet sich die Speiseröhre, während sich der Eingang zum Atemweg schließt. Drei Abschnitte lassen sich unterscheiden. Beim Essen von Brot können sie sich zeitlich überlappen.",
+    "steps": [
+      [
+        "Im Mund beginnt die Bewegung",
+        "Die Zunge drückt den vorbereiteten Bissen gegen das Dach des Mundes, den Gaumen. Die Kontaktfläche wandert von vorn nach hinten und schiebt die Nahrung zum Rachen. Beim Kauen fester Nahrung können dort schon weiche Teile zusammenkommen, während die Backenzähne noch größere Stücke zerkleinern."
+      ],
+      [
+        "Im Rachen schließt sich der Atemweg",
+        "Der bewegliche hintere Teil des Gaumens, das Gaumensegel, hebt sich und verschließt den Weg zur Nase. Die Atmung setzt kurz aus. Im Kehlkopf rücken die beiden Stimmlippen zusammen. Der Kehlkopf bewegt sich nach oben und vorn. Sein Eingang verengt sich und eine bewegliche Knorpelplatte, der Kehldeckel, legt sich darüber. Mehrere Verschlüsse wirken also zusammen."
+      ],
+      [
+        "Der Eingang zur Speiseröhre öffnet sich",
+        "Eine Muskelzone am Übergang vom Rachen zur Speiseröhre hält diesen Eingang in Ruhe geschlossen. Sie heißt oberer Speiseröhrenschließmuskel. Beim Schlucken entspannt sie sich. Die Vorwärtsbewegung des Kehlkopfs hilft, den Eingang aufzuziehen. Der Druck des Bissens weitet ihn zusätzlich. Rachenmuskeln drücken den Bissen hindurch. Dann schließt sich der Eingang wieder. Die Speiseröhre übernimmt den Weitertransport."
+      ],
+      [
+        "Wie die Bewegungen zusammenpassen",
+        "Du kannst einen Schluck bewusst einleiten. Den schnellen Ablauf im Rachen koordiniert dann weitgehend automatisch der Hirnstamm, ein Teil des Gehirns. Er erhält über Nerven Informationen über Berührung und Druck und sendet Signale an die beteiligten Muskeln."
+      ]
+    ],
+    "example": [
+      "Was eine Zeitlupe zeigen kann",
+      "In einem fiktiven Film ist der Kehlkopfeingang von Bild 10 bis Bild 20 geschlossen. Von Bild 13 bis Bild 18 passiert der Bissen die Höhe des Eingangs. Die gesamte Passage liegt also innerhalb des Verschlusses. Für die Dauer in Sekunden müsstest du zusätzlich wissen, wie viele Bilder pro Sekunde aufgenommen wurden."
+    ],
+    "check": [
+      "Ein einzelnes Bild zeigt einen geschlossenen Kehlkopfeingang und eine offene Speiseröhre. Belegt das schon, dass der Atemweg während der gesamten Passage geschützt war?",
+      "Das Bild zeigt nur einen Zeitpunkt. Dazu müsstest du auch wissen, wann der erste Teil des Bissens ankam, wann der letzte vorbeiging und wie lange der Verschluss bestand."
+    ],
+    "related": [
+      [
+        "Neurophysiologie · Sensorische Rückmeldung",
+        "Berührung im Rachen löst Signale zum Hirnstamm aus. So kann das Nervensystem den zeitlichen Ablauf an die Eigenschaften des Bissens anpassen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Mund, Rachen und Speiseröhre",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+      ],
+      [
+        "Matsuo und Palmer · Wie sich Kauen und Schlucken überlappen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2597750/"
+      ],
+      [
+        "Neurophysiologie · Zeitliche Steuerung der Schluckmuskeln",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9707372/"
+      ]
+    ]
+  }
+]

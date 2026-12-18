@@ -22,7 +22,7 @@ The five remaining science topics, food explorer and meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 The nutrition mark returns to the current lab’s entry in the overview.
-Labs 02 through 06 share a chapter menu in the masthead. The menu follows the
+Labs 01 through 06 share a chapter menu in the masthead. The menu follows the
 current chapter while scrolling and shows the full list on demand. The
 content keeps the full page width. On smaller screens the button keeps
 the chapter number and the menu still lists every title.
@@ -32,15 +32,41 @@ method and the intended depth, using Lab 06 as a worked example.
 
 ## Lab 01 · Digestion
 
-Follow a bite of bread through seven stations or select any organ in the drawing.
-Four supporting organs link back to the point where their secretions enter the
-food pathway. Each detail view includes an annotated enlargement, an explanation
-and a question about the bread. Reading notes and scientific sources follow the
-diagram. The drawing shows relative positions and sequence at simplified scales.
+Follow one bite of bread from the mouth to the point where a glucose
+molecule reaches the circulation. Each of the 32 chapters includes a
+worked example, a self-check with its reasoning, related knowledge and
+sources. The illustrations include 20 adjustable models, five sets of
+views, six fixed diagrams and the original organ atlas.
 
-The selected organ has a linkable URL fragment, e.g. [the stomach](01_digestion.html#stomach).
-On narrow screens a grouped selector replaces the labels around the drawing.
-With JavaScript disabled, the labels link to all eleven sections in a single document.
+- [Chapters 01–06](01_digestion.html#digestion) distinguish breaking food
+  apart, splitting chemical bonds, transport and absorption. Compare the
+  [surface of cut bread](01_digestion.html#chewing) with the number of
+  [free sugar molecules](01_digestion.html#saliva).
+- [Chapters 07–12](01_digestion.html#waves) follow the muscular wave,
+  mixing, gastric acid and enzymes. Estimate [how much of a liquid meal
+  remains](01_digestion.html#emptying) and examine feedback from the intestine.
+- [Chapters 13–19](01_digestion.html#neutral) trace pancreatic and biliary
+  secretions. Account for water in [hydrolysis](01_digestion.html#hydrolysis)
+  and compare emulsification with cleavage of a fat molecule.
+- [Chapters 20–26](01_digestion.html#area) explain surface area, diffusion,
+  sodium gradients and carrier saturation. Compare [routes through blood
+  and lymph](01_digestion.html#lymph) and trace two vitamins.
+- [Chapters 27–32](01_digestion.html#water) account for fluid, transit time,
+  microbial products and the limits of marker studies. The [final case](01_digestion.html#evidence)
+  asks whether the same glucose curve can result from different flows.
+  This leads into [metabolism](02_metabolism.html#metabolism).
+
+The [atlas in chapter 02](01_digestion.html#atlas) preserves seven route
+stations, four supporting organs and every original fragment link, including
+[the stomach](01_digestion.html#stomach). On narrow screens a grouped selector
+replaces map labels. Without JavaScript, all eleven annotated views and the
+initial model results remain readable.
+
+The [three final tests](01_digestion.html#assessment) have ten tasks each.
+Numerical answers and choices are marked automatically. Readers score their
+own explanations against explicit criteria and can revisit the relevant
+chapters. The illustrative calculations use no personal data. Answers stay
+on the page and are not saved.
 
 ## Lab 02 · Metabolism
 
@@ -402,6 +428,14 @@ breaks down, find the earliest missing step and improve the teaching there.
 - Overview illustrations follow the symbol order in [assets/topics.svg](assets/topics.svg).
   All organ views reuse the paths in [anatomy.svg](assets/digestion/anatomy.svg).
   Edit their positions, annotations and route in [tools/digestion.mjs](tools/digestion.mjs).
+- Edit digestion chapters, diagrams, exercises and tests in
+  [locales/digestion](locales/digestion/). The [organ atlas](templates/digestion-atlas.html)
+  and [other illustrations](tools/digestion-plates.mjs) use the same course layout.
+  [Calculations](digestion-model.js) and [chart geometry](digestion-charts.js)
+  are shared between the renderer and [browser](digestion.js).
+  Labs 01 and 02 share the [numeric exercise renderer](tools/experiment.mjs).
+  Run `node --test tests/digestion.test.mjs` to check the atlas, lessons,
+  model settings, conservation rules and assessment keys.
 - Edit metabolism lessons, figures, tasks and tests in [locales/metabolism](locales/metabolism/).
   [tools/metabolism-chapters.mjs](tools/metabolism-chapters.mjs) combines
   the [original illustrations](tools/metabolism-figures.mjs), [muscle model](tools/metabolism.mjs)
@@ -430,7 +464,7 @@ breaks down, find the earliest missing step and improve the teaching there.
   [tools/fat-figures.mjs](tools/fat-figures.mjs) draws the illustrations.
   Both language editions use [fats-model.js](fats-model.js).
   Run `node --test tests/fats.test.cjs` to check the models and assessment keys.
-- Labs 02–06 share the [course layout](tools/course.mjs),
+- Labs 01–06 share the [course layout](tools/course.mjs),
   [styles](course.css), [test renderer](tools/assessment.mjs) and
   [browser scoring](assessment.js). Each lab has its own chapters and tasks.
 - Protein chapter texts, figure labels and tests are in [locales/proteins](locales/proteins/).

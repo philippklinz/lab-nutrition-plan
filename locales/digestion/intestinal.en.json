@@ -1,0 +1,373 @@
+[
+  {
+    "id": "neutral",
+    "short": "Neutralising acid",
+    "title": "How much bicarbonate does the acidic mixture need?",
+    "lead": "A portion of partly digested bread leaves the stomach. The acid that helped pepsin break down protein there would interfere with many enzymes in the small intestine. In the duodenum the mixture meets a fluid that can take up acid.",
+    "body": "The hormone secretin prompts the cells lining the ducts of the pancreas to release more water and bicarbonate. To work out how much acid the digestive fluid can neutralise, we need to count the particles involved.",
+    "steps": [
+      [
+        "What a bicarbonate ion takes up",
+        "Just as in the mucus lining the stomach, each negatively charged bicarbonate ion (HCO₃⁻) can take up one positively charged hydrogen ion (H⁺). This forms carbonic acid (H₂CO₃), which can break down into carbon dioxide (CO₂) and water (H₂O). The overall reaction is H⁺ + HCO₃⁻ → CO₂ + H₂O. In this calculation each H⁺ bound requires one HCO₃⁻."
+      ],
+      [
+        "Counting large numbers of particles",
+        "The amount of substance tells us how many particles of a particular kind are present. Its unit is the mole (mol). One mole contains about 6.022 × 10²³ particles. Here 10²³ means a one followed by 23 zeros. One millimole (mmol) is one thousandth of a mole. The ions react in pairs, so 1 mmol of bicarbonate can bind 1 mmol of H⁺."
+      ],
+      [
+        "What pH leaves open",
+        "The pH describes the current activity of hydrogen ions in a solution. As H⁺ is bound, other substances in the mixture can release more H⁺. To measure this effect up to a chosen pH, we gradually add a base to a sample. A base is a substance that takes up H⁺. The amount needed to reach the chosen pH is a measure of titratable acidity."
+      ],
+      [
+        "A simplified balance",
+        "In the model, 6 mmol of acid equivalents represents enough acid to supply a total of 6 mmol of H⁺. We assume the reaction continues until one of the two reactants runs out. In the gut, fluid and acid keep arriving. The gut wall also releases bicarbonate. We cannot deduce the actual pH from our difference alone."
+      ]
+    ],
+    "example": [
+      "Six millimoles of acid equivalents, four millimoles of bicarbonate",
+      "The 4 mmol of bicarbonate bind 4 mmol of H⁺, producing 4 mmol of CO₂ in the model. This leaves 6 − 4 = 2 mmol of acid equivalents to neutralise. This is the shortfall in binding capacity. It does not tell us how much H⁺ is currently free."
+    ],
+    "check": [
+      "Now 8 mmol of bicarbonate are available instead of 4 mmol. How much CO₂ can form in the model? Must the final pH be exactly 7?",
+      "The acid supplies only 6 mmol of H⁺. This produces 6 mmol of CO₂ and leaves 2 mmol of bicarbonate. To work out the pH we would also need to know the volume of fluid and what other substances can bind or release H⁺."
+    ],
+    "related": [
+      [
+        "Acid–base chemistry · Buffers",
+        "A mixture that can take up and release H⁺ limits changes in pH. Two samples of equal volume at the same pH may therefore need different amounts of base to produce the same change in pH."
+      ]
+    ],
+    "sources": [
+      [
+        "Pandol · Water and bicarbonate from the pancreatic ducts",
+        "https://www.ncbi.nlm.nih.gov/books/NBK54130/"
+      ],
+      [
+        "How the duodenum responds to acid and CO₂",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2974018/"
+      ],
+      [
+        "International Bureau of Weights and Measures · Definition of the mole",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ]
+    ]
+  },
+  {
+    "id": "activation",
+    "short": "Enzyme activation",
+    "title": "Why does trypsin become active only in the intestine?",
+    "lead": "The pancreas makes enzymes that split protein chains. Such enzymes are called proteases. The gland cells themselves are partly made of protein. How can a cell make and transport a protease without breaking down its own proteins?",
+    "body": "For the enzyme trypsin, production and activation occur in different places. The pancreas supplies an inactive precursor called trypsinogen. The name for an enzyme precursor of this kind is a zymogen.",
+    "steps": [
+      [
+        "Two cell types, one digestive fluid",
+        "At the fine ends of the duct system, gland cells form small clusters around a cavity. These acinar cells package enzymes and their precursors in membrane-bound sacs. When the sacs fuse with the cell membrane, their contents enter the cavity. Fluid from the duct cells carries the contents into the duodenum. Amylase, which breaks down starch, is already active when released."
+      ],
+      [
+        "Removing a short segment",
+        "An enzyme called enteropeptidase sits on the surface of intestinal cells. In the most common forms of human trypsinogen, it removes a segment of eight amino acids from the start of the chain. The new end takes up a different position in the protein. This changes the shape of the site where the reaction takes place. We call this the active site. Trypsin can now split suitable protein chains there."
+      ],
+      [
+        "How activation spreads",
+        "Trypsin can activate more trypsinogen. It also starts the activation of other precursors, such as the conversion of chymotrypsinogen to chymotrypsin. A sequence in which an active enzyme activates others is called an activation cascade. A small protein in the pancreas, the trypsin inhibitor SPINK1, offers further protection. It binds a limited amount of prematurely activated trypsin and blocks its active site."
+      ]
+    ],
+    "example": [
+      "One cut with two different effects",
+      "In the first case, trypsin splits a bond in a piece of bread protein. Two shorter chains form. In the second case, it finds the right bond in trypsinogen. Again, two pieces form. This time one of them can itself split more bonds. The original trypsin remains active."
+    ],
+    "check": [
+      "A simplified sample starts with two active trypsin molecules. Each activates exactly one more per round. Precursors are plentiful and all active enzymes remain active. How many are active after two rounds?",
+      "The first round takes the number from two to four. These four activate another four. After two rounds eight are active. Six precursors have been converted. The rounds illustrate possible amplification. They tell us nothing about the actual rate in the gut."
+    ],
+    "related": [
+      [
+        "Protein structure",
+        "A change at one end of a chain can alter the arrangement of amino acids elsewhere. The shape of the active site helps determine which molecule can react there."
+      ]
+    ],
+    "sources": [
+      [
+        "Protection of acinar cells and enzyme storage",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3902846/"
+      ],
+      [
+        "Human trypsinogen · Activation and inhibition",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11551668/"
+      ],
+      [
+        "Which digestive enzymes are released as precursors",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4087673/"
+      ]
+    ]
+  },
+  {
+    "id": "hydrolysis",
+    "short": "Hydrolysis",
+    "title": "How can 342 milligrams of maltose yield 360 milligrams of glucose?",
+    "lead": "While you chewed the bread, some of the starch was converted to maltose, a double sugar. Each molecule contains two glucose units joined together. An enzyme on the wall of the small intestine can split this link using water.",
+    "body": "During this hydrolysis the atoms of water become part of the products. This is why the glucose released weighs more in total than the maltose used. Follow the atoms first and then their mass.",
+    "steps": [
+      [
+        "Counting two glucose molecules",
+        "A molecular formula tells us how many atoms of each kind are in a molecule. C stands for carbon, H for hydrogen and O for oxygen. Each small number below the line belongs to the preceding symbol. Glucose has the formula C₆H₁₂O₆. A large 2 in front counts two whole molecules. Together they contain 12 C, 24 H and 12 O."
+      ],
+      [
+        "Finding the missing atoms",
+        "Maltose has the formula C₁₂H₂₂O₁₁. Two H and one O are missing for two glucose molecules. H₂O supplies exactly these atoms. Where there is no small number, as for O here, count one atom. One unit gains a group consisting of oxygen and hydrogen (OH), the other gains an H. The balance is C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆. The enzyme speeds up the reaction and remains available for the next one."
+      ],
+      [
+        "From atoms to grams",
+        "The mass of one mole of a substance is its molar mass. In round numbers, a mole of carbon atoms weighs 12 grams, a mole of hydrogen atoms 1 gram and a mole of oxygen atoms 16 grams. For maltose this gives 12 × 12 + 22 × 1 + 11 × 16 = 342 grams per mole (g/mol). For water we get 2 × 1 + 16 = 18 g/mol and for glucose 6 × 12 + 12 × 1 + 6 × 16 = 180 g/mol."
+      ],
+      [
+        "From moles to millimoles",
+        "A millimole contains one thousandth of the particles in a mole. One milligram (mg) is one thousandth of a gram. So 1 mmol of maltose has a mass of 342 mg. Complete hydrolysis adds 18 mg of water. You obtain 2 mmol of glucose with a total mass of 2 × 180 = 360 mg."
+      ]
+    ],
+    "example": [
+      "When only part of the maltose is split",
+      "Of 5 mmol of maltose, 3 mmol are split. This takes 3 mmol of water, or 54 mg. The 3 × 342 = 1,026 mg of maltose used yield 1,080 mg of glucose with the water. This corresponds to 6 mmol. The remaining 2 mmol of maltose are unchanged."
+    ],
+    "check": [
+      "After complete hydrolysis a sample contains 720 mg of glucose. All the glucose came from maltose. How much maltose was present at the start?",
+      "Dividing 720 mg by 180 mg per mmol gives 4 mmol of glucose. This requires 2 mmol of maltose, or 684 mg. The difference of 36 mg corresponds to 2 mmol of water."
+    ],
+    "related": [
+      [
+        "Conservation of mass",
+        "Choose a boundary for your calculation that includes the water consumed. In a closed vessel the total mass stays the same before and after the reaction."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · The link between glucose units in maltose",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ],
+      [
+        "OpenStax · From molecular formula to molar mass",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ],
+      [
+        "City Tech · Balancing atoms in maltose hydrolysis",
+        "https://openlab.citytech.cuny.edu/rahimbio1101spring2018/files/2018/03/03_lecture_animation_ppt-Copy.pdf#page=10"
+      ]
+    ]
+  },
+  {
+    "id": "starch",
+    "short": "Starch and cellulose",
+    "title": "Why can amylase split starch but not cellulose?",
+    "lead": "In a grain of cereal, glucose serves as a building block for two very different purposes. As starch it provides a reserve for the plant. Linked into cellulose it gives the cell wall strength. Both substances reach the intestine in the bread.",
+    "body": "The way the units are linked matters to an enzyme. It needs to accommodate a section of chain in its active site so that the bond to be split is in exactly the right place.",
+    "steps": [
+      [
+        "Which atoms are connected?",
+        "Each glucose unit in a starch chain forms a ring of five carbon atoms and one oxygen atom. The two neighbours of the ring oxygen are C1 and C5. C6 sits outside the ring, attached to C5. Following the carbon chain from C1 to C5 takes you through C2, C3 and C4. An oxygen atom links C1 of one unit to C4 of the next. We write this as 1→4. At a branch, an oxygen atom links C1 of a unit on the side chain to C6 of a unit in the main chain. This is a 1→6 link."
+      ],
+      [
+        "Which side of the ring?",
+        "Picture the glucose ring as a flat hexagon. Compare the bridge at C1 with the bond from C5 to C6. When they point to opposite sides of the ring, we call the link alpha (α). When they point to the same side, it is beta (β). Starch contains α(1→4) bonds and α(1→6) bonds at branches. Cellulose has β(1→4) bonds. We lack digestive enzymes of our own for these bonds."
+      ],
+      [
+        "Continuing the work of amylase",
+        "In the small intestine, pancreatic α-amylase splits accessible α(1→4) bonds inside starch chains. Its products include maltose with two units and maltotriose with three. Amylase cannot break the α(1→6) bond. The chain also fits poorly into the enzyme near the branch point. The short branched fragments left over are called α-limit dextrins."
+      ],
+      [
+        "Splitting the last bonds",
+        "Tiny projections on intestinal cells form the brush border. Two groups of enzymes sit here, maltase-glucoamylase and sucrase-isomaltase. Both can work from chain ends to split α(1→4) bonds and release individual glucose molecules. The isomaltase part can also split exposed α(1→6) bonds."
+      ]
+    ],
+    "example": [
+      "A branch of two units",
+      "A main chain of five units contains four bonds. Two further units form a branch with a bond of its own. Add the link to the main chain. In total there are five α(1→4) bonds and one α(1→6) bond. Complete hydrolysis uses six water molecules to produce seven glucose molecules."
+    ],
+    "check": [
+      "An unbranched cellulose chain also has seven units and six bonds. Can the same enzymes hydrolyse it completely?",
+      "The number of cuts required is the same. However, the bridges at C1 point in the other direction. The enzymes that digest starch cannot split these β(1→4) bonds."
+    ],
+    "related": [
+      [
+        "Stereochemistry",
+        "You can draw a ring as a flat shape with two faces. Turning the whole drawing over in space preserves the relative positions of the two groups. That makes comparing their faces more reliable than calling one group ‘up’ or ‘down’ in isolation."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Linkages in starch and cellulose",
+        "https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis"
+      ],
+      [
+        "Amylase and the products of starch digestion",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3882486/"
+      ],
+      [
+        "How brush border enzymes release glucose from starch",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3481294/"
+      ]
+    ]
+  },
+  {
+    "id": "peptides",
+    "short": "Splitting proteins",
+    "title": "What determines the size of the protein fragments?",
+    "lead": "Pepsin has already shortened some of the protein chains from the bread in the stomach. Several enzymes share the next cuts in the small intestine. Some act inside a chain, others need a free end.",
+    "body": "A chain of linked amino acids is called a peptide. Each amino acid incorporated into the chain is called an amino acid residue. The link between two neighbouring residues is a peptide bond. Hydrolysing each bond uses one water molecule.",
+    "steps": [
+      [
+        "Distinguishing the two ends",
+        "At one end of a simple peptide chain there is a free group containing nitrogen, the amino group. Nitrogen has the symbol N, so we call this the N-terminus. At the other end is a free carboxyl group with one carbon atom and two oxygen atoms. This is the C-terminus. We number residues from the N-terminus."
+      ],
+      [
+        "Splitting the chain internally",
+        "Enzymes that split internal peptide bonds are called endopeptidases. Trypsin is one. It prefers to cut just after two particular amino acids, lysine and arginine. Here ‘after’ means towards the C-terminus. Which sites are actually accessible also depends on folding and the neighbouring residues. Each internal cut produces a new N-terminus and a new C-terminus."
+      ],
+      [
+        "Using the new ends",
+        "Exopeptidases remove units from the ends. Carboxypeptidases from the pancreas can release individual amino acids at the C-terminus. Aminopeptidases on the brush border start at the N-terminus. Internal cuts therefore create extra sites where these enzymes can work."
+      ],
+      [
+        "What remains at absorption",
+        "The gut wall can absorb free amino acids as well as short chains of two or three residues. These chains are called dipeptides and tripeptides. Some of the last peptide bonds are only split once inside the intestinal cell."
+      ]
+    ],
+    "example": [
+      "Two cuts in a chain of ten",
+      "Suppose trypsin can cut an unbranched chain after residue 3 and after residue 7. The fragments span residues 1 to 3, 4 to 7 and 8 to 10. Their lengths are 3, 4 and 3 residues. Together they still contain 2 + 3 + 2 = 7 of the original nine bonds. No individual amino acid has yet been released."
+    ],
+    "check": [
+      "Where could another enzyme cut the four-residue fragment so that one more cut leaves only dipeptides and tripeptides?",
+      "Split the middle fragment between the original residues 5 and 6. This gives two fragments of length two. Together with the two fragments of length three, that gives four peptides containing ten residues in all. The three cuts have used three water molecules."
+    ],
+    "related": [
+      [
+        "Combinatorics",
+        "An unbranched chain of ten residues has nine possible sites for cutting. Each cut increases the number of fragments by one. The number of fragments alone cannot tell you their lengths."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Enzymes of protein digestion",
+        "https://www.ncbi.nlm.nih.gov/books/NBK556047/"
+      ],
+      [
+        "Aminopeptidases and carboxypeptidases at opposite chain ends",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7123371/"
+      ],
+      [
+        "StatPearls · Absorption of amino acids, dipeptides and tripeptides",
+        "https://www.ncbi.nlm.nih.gov/books/NBK554545/"
+      ]
+    ]
+  },
+  {
+    "id": "emulsion",
+    "short": "Dispersing fat",
+    "title": "What does the intestine gain by dividing a fat droplet into eight?",
+    "lead": "Imagine the bite of bread with a little butter now. Its fat hardly dissolves in the watery mixture. Fat-digesting enzymes mainly reach the fat molecules where fat and water meet. This area of contact is called the interface.",
+    "body": "The movements of the stomach already disperse fat into small droplets in the mixture. A liquid dispersed like this in a second liquid with which it mixes poorly is called an emulsion. Without help the droplets can merge again.",
+    "steps": [
+      [
+        "Where bile comes from",
+        "The liver produces bile. Some flows straight into the small intestine. The gallbladder stores another portion and removes water from it. When fat breakdown products reach the small intestine, its wall releases the hormone cholecystokinin (CCK) among other signals. The gallbladder contracts and releases bile into the bile duct."
+      ],
+      [
+        "What stabilises a droplet",
+        "The liver makes bile acids from cholesterol. In the small intestine these are mainly present in charged form as bile salts. One face of such a molecule interacts readily with water and the other with fat. Molecules with this property are called amphiphilic. They collect at the interface and make it harder for droplets to merge. The bonds in the fat molecules stay intact."
+      ],
+      [
+        "How size enters the calculation",
+        "We model a droplet as a sphere. The radius r is the distance from the centre to the surface. The surface area is 4 × π × r² and the volume is 4 × π × r³ ÷ 3. The number π, pronounced pi, is approximately 3.14. Here r² means r × r, and r³ means r × r × r."
+      ],
+      [
+        "The same amount of fat, more contact with water",
+        "At half the radius each new droplet has only ½ × ½ × ½ = ⅛ of the original volume. For the same volume of fat you need eight droplets. Each has ½ × ½ = ¼ of the original area. The overall factor is 8 × ¼ = 2. The area of contact has doubled."
+      ]
+    ],
+    "example": [
+      "Halving the radius again",
+      "Assume a starting radius of 80 micrometres (µm). A micrometre is one thousandth of a millimetre. The first halving produces eight droplets with a radius of 40 µm. The second gives 8 × 8 = 64 droplets with a radius of 20 µm. Each has one sixteenth of the original area. Together they give 64 ÷ 16 = 4 times the original area."
+    ],
+    "check": [
+      "The radius falls to one third of its original value. How many equal droplets give the same volume of fat? How does the area change?",
+      "Each droplet has ⅓ × ⅓ × ⅓ = 1/27 of the volume and ⅓ × ⅓ = 1/9 of the area. You need 27 droplets with three times the area in all. Whether the fat is digested three times as fast depends in part on how much enzyme is available."
+    ],
+    "related": [
+      [
+        "Geometry · Surface area per unit volume",
+        "Divide the surface area of the sphere by its volume. The 4, π and two factors of r cancel out, leaving 3 ÷ r. The smaller the equal-sized droplets, the greater the area of contact per unit volume of fat."
+      ]
+    ],
+    "sources": [
+      [
+        "StatPearls · Bile production, storage and release",
+        "https://www.ncbi.nlm.nih.gov/books/NBK470209/"
+      ],
+      [
+        "Emulsification and fat digestion in the stomach and small intestine",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2692399/"
+      ],
+      [
+        "OpenStax · Surface area and volume of a sphere",
+        "https://openstax.org/books/prealgebra/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+      ]
+    ]
+  },
+  {
+    "id": "lipolysis",
+    "short": "Breaking down fat",
+    "title": "How do the components of butter reach an intestinal cell?",
+    "lead": "Many small fat droplets offer plenty of surface area. Two steps still separate them from absorption. The large fat molecules need to be broken into smaller parts. These must then cross a thin layer of water to reach the surface of the intestinal cells.",
+    "body": "Triglycerides make up most of the fat in butter. In a triglyceride a backbone of glycerol carries three fatty acid residues. A fatty acid has a chain of carbon atoms with an acid group at one end. This group links it to glycerol. The resulting link is called an ester bond.",
+    "steps": [
+      [
+        "Splitting two out of three bonds",
+        "Enzymes that split fats are called lipases. A lipase in the stomach begins the breakdown. In the small intestine a lipase from the pancreas does much of the work. Number the three carbon atoms in glycerol from 1 to 3. Pancreatic lipase preferentially splits the ester bonds at the outer positions, 1 and 3. The two cuts together use two water molecules."
+      ],
+      [
+        "What stays on the glycerol",
+        "This process releases two free fatty acids from a previously intact triglyceride. The third stays attached to glycerol at position 2. This product is called 2-monoacylglycerol. The 2 indicates the position. Mono means only one fatty acid residue is still attached."
+      ],
+      [
+        "How lipase reaches the droplet",
+        "Bile salts at the interface stabilise small droplets. They also make direct contact with the fat more difficult for lipase. A small helper protein from the pancreas called colipase can bind both to the droplet surface and to lipase. This lets the enzyme work there."
+      ],
+      [
+        "Crossing the layer of water",
+        "Bile salts form small mobile groups with the breakdown products and other lipids. These groups are called mixed micelles. Their water-friendly outer surface helps them cross the poorly mixed layer of fluid next to the brush border. Individual breakdown products leave the micelle and enter the cell. The micelle itself stays outside. Most bile salts only enter the blood in the last part of the small intestine and return to the liver through the portal vein."
+      ]
+    ],
+    "example": [
+      "Splitting four out of six triglycerides",
+      "Six intact triglycerides carry 18 fatty acid residues. Lipase acts at both outer positions of four of these molecules. With eight water molecules the reaction yields eight free fatty acids and four molecules of 2-monoacylglycerol. Two triglycerides remain intact. Add the eight free fatty acids, the four residues still attached to glycerol in the products and the six residues on the intact triglycerides. That gives 18 again."
+    ],
+    "check": [
+      "After vigorous mixing a sample contains more and smaller fat droplets. Does this prove that ester bonds have been split?",
+      "Mixing alone can change droplet size. To test for bond cleavage, you could compare the amount of free fatty acids before and after mixing and include a second sample without active lipase."
+    ],
+    "related": [
+      [
+        "Physical chemistry · Diffusion",
+        "Thermal motion keeps particles moving even in still liquid. Micelles increase the amount of fat breakdown products that can disperse in the watery layer."
+      ],
+      [
+        "Anatomy · Enterohepatic circulation",
+        "The route from the liver to the intestine in bile and back in the blood connects two organs. A bile salt molecule can make this journey repeatedly."
+      ]
+    ],
+    "sources": [
+      [
+        "Fat digestion · Lipase, colipase and positions 1 and 3",
+        "https://www.ncbi.nlm.nih.gov/books/NBK6420/"
+      ],
+      [
+        "Mixed micelles and the layer of water next to the gut wall",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8953976/"
+      ],
+      [
+        "Return of bile salts to the liver",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5954621/"
+      ]
+    ]
+  }
+]

@@ -1,3 +1,4 @@
+import { experiment } from './experiment.mjs';
 import model from '../metabolism-model.js';
 import charts from '../metabolism-charts.js';
 
@@ -99,31 +100,7 @@ function diagram(id,labels,format,dynamic='') {
 export function metabolicPlate(c,id) {
   const format = model.formatter(c.lang);
   const labels = c.figures[id];
-  const controls = model.controls[id];
-  if (!controls) return {plate:diagram(id,labels,format)};
-  const copy = c.exercises[id];
-  const values = model.initial(id);
-  const results = model.calculate[id](values);
-  const plot = diagram(id,labels,format,charts[id](values,results));
-  const rows = Object.entries(results).map(([key,value]) =>
-    `<div><dt>${copy[key]}</dt><dd><span data-reading="${key}">${format(value)}</span> ${model.units[id][key]}</dd></div>`);
-  const inputs = controls.map(({key,min,max,value,step,unit})=>{
-    const ref = `control-${id}-${key}`;
-    return `<div class="metabolic-dial">
-      <label for="${ref}">${copy[key]}</label><output for="${ref}">${format(value)} ${unit}</output>
-      <input id="${ref}" type="range" min="${min}" max="${max}" step="${step}" value="${value}" data-key="${key}" data-unit="${unit}" autocomplete="off"></div>`;
-  });
-  const fallback = controls.map(({key,value,unit})=>copy[key]+' '+format(value)+' '+unit).join(' · ');
-  return {
-    interactive:true, stepsBeside:3,
-    plate:`${plot}
-      <noscript>${fallback}</noscript>
-      <dl class="metabolic-results" aria-live="polite">${rows.join('')}</dl>
-      <div data-adjust="${id}" hidden>
-        <p><strong>${c.tryIt}</strong> ${copy.task}</p>
-        ${inputs.join('\n        ')}
-        <button type="button" class="mo-btn" data-initial>${c.reset}</button>
-      </div>
-      <details class="metabolic-solution"><summary>${c.interpret}</summary><p>${copy.solution}</p></details>`
-  };
+  if (!model.controls[id]) return {plate:diagram(id,labels,format)};
+  return experiment(c,id,'metabolic',model,(values,results) =>
+    diagram(id,labels,format,charts[id](values,results)));
 }

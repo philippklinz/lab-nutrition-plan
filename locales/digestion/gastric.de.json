@@ -1,0 +1,316 @@
+[
+  {
+    "id": "waves",
+    "short": "Peristaltik",
+    "title": "Wie kommt der Bissen auch im Liegen zum Magen?",
+    "lead": "Sobald das Brot die Speiseröhre erreicht, übernimmt deren Muskelwand den Transport. Aufrecht kann die Schwerkraft helfen. Auch im Liegen kann die Speiseröhre den Bissen aus eigener Kraft weiterbefördern.",
+    "body": "Stell dir vor, du könntest an mehreren Stellen gleichzeitig den Durchmesser der Speiseröhre messen. Vor dem Bissen lässt die Spannung der Muskeln nach und die Wand kann sich weiten. Hinter ihm zieht sie sich zusammen.",
+    "steps": [
+      [
+        "Wie eine Welle entsteht",
+        "Die ringförmig angeordneten Muskeln verengen die Speiseröhre hinter dem Bissen. Dort steigt der Druck. Der Bissen bewegt sich in den noch entspannten Abschnitt vor ihm. Jetzt zieht sich auch dieser Abschnitt hinter dem Bissen zusammen. Eine solche fortschreitende Folge von Muskelbewegungen heißt Peristaltik. Die Verengung wandert, weil sich nacheinander verschiedene Muskelabschnitte anspannen."
+      ],
+      [
+        "Wie sich der Weg in den Magen öffnet",
+        "Am oberen Ende der Speiseröhre hat sich der Schließmuskel nach dem Schlucken bereits wieder geschlossen. Am unteren Ende hält eine zweite Muskelzone den Übergang zum Magen in Ruhe weitgehend verschlossen. Beim Schlucken entspannt sich dieser untere Schließmuskel schon vor der Ankunft des Bissens. Anschließend nimmt seine Spannung wieder zu. Das erschwert den Rückfluss von Mageninhalt."
+      ],
+      [
+        "Was ein Drucksensor erfasst",
+        "Ein Sensor erfasst, wann der Druck an seiner Position am höchsten ist. Aus zwei solchen Zeitpunkten kannst du die Geschwindigkeit der Druckwelle bestimmen. Die Spitze des Bissens kann bereits vorausgeeilt sein. Für die Bewegung der Nahrung bräuchtest du eine zweite Beobachtung, etwa eine Bildfolge, in der sich der Bissen verfolgen lässt."
+      ],
+      [
+        "Wie sich Mischen vom Vorschieben unterscheidet",
+        "Später im Dünndarm verengen sich auch abwechselnd kurze, benachbarte Abschnitte. Sie teilen den Inhalt auf und schieben ihn hin und her. Diese Bewegung heißt Segmentierung. So kann sich Nahrung gründlich mit Verdauungssäften vermischen, obwohl sie dabei nur wenig vorankommt."
+      ]
+    ],
+    "example": [
+      "Eine Welle über zwanzig Zentimeter",
+      "Im Modell wandert die Welle pro Sekunde 2,5 Zentimeter, kurz 2,5 cm/s. Teile die Strecke durch die Geschwindigkeit. Für 20 cm erhältst du 20 cm / (2,5 cm/s) = 8 s. Nach der Hälfte der Zeit hat die gleichförmige Welle 10 cm zurückgelegt."
+    ],
+    "check": [
+      "An zwei Messstellen im Abstand von 12 cm erreicht der Druck im Abstand von 4 s sein Maximum. Was kannst du daraus berechnen?",
+      "Die Druckwelle bewegt sich auf dieser Strecke im Mittel mit 12 cm / 4 s = 3 cm/s. Wann das erste Stück Brot an der zweiten Stelle ankam, bleibt offen."
+    ],
+    "related": [
+      [
+        "Physik · Wellenausbreitung",
+        "Bei einer Welle auf einem Seil kannst du eine einzelne markierte Stelle und den höchsten Punkt der Welle getrennt verfolgen. Beide bewegen sich auf unterschiedliche Weise."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Speiseröhre und Schließmuskeln",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+      ],
+      [
+        "OpenStax · Peristaltik, Segmentierung und Nerven der Darmwand",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation"
+      ],
+      [
+        "Mittal et al. · Dehnung und Druckwellen in der Speiseröhre",
+        "https://pubmed.ncbi.nlm.nih.gov/32755311/"
+      ]
+    ]
+  },
+  {
+    "id": "mixing",
+    "short": "Mischen im Magen",
+    "title": "Warum strömt das Brot im Magen vor und zurück?",
+    "lead": "Die Welle in der Speiseröhre hat das Brot zum Magen befördert. Auch durch die Magenwand laufen Wellen in Richtung Ausgang. Häufig strömt ein großer Teil des Inhalts dabei wieder zurück.",
+    "body": "Der Rückstrom hilft, die Brotstücke zu zerkleinern und mit Magensaft zu vermischen. Damit das gelingt, müssen die verschiedenen Abschnitte des Magens ihre Muskeln zu unterschiedlichen Zeiten anspannen.",
+    "steps": [
+      [
+        "Wie der Magen Platz schafft",
+        "Beim Schlucken und während der Füllung entspannt sich der obere Teil des Magens. Das Magengewölbe, auch Fundus genannt, und der angrenzende Teil des Magenkörpers können sich ausdehnen. Dadurch kann das Volumen deutlich zunehmen, während der Druck im Magen zunächst wenig steigt. Diese Anpassung heißt gastrale Akkommodation."
+      ],
+      [
+        "Was am Ausgang geschieht",
+        "Vor dem Ausgang liegt ein weiter Abschnitt, das Antrum. Eine Welle verengt ihn zunehmend und treibt den Inhalt zum Pförtner, dem ringförmigen Muskel am Übergang in den Zwölffingerdarm. Ist die Öffnung weit genug, gelangt eine kleine Portion hindurch. Wird der Ausgang eng, während sich das Antrum weiter zusammenzieht, weicht der übrige Inhalt durch die wandernde Engstelle zurück in Richtung Magenkörper. Das ist die Retropulsion."
+      ],
+      [
+        "Wie daraus ein Brei entsteht",
+        "Beim Rückstrom bewegen sich benachbarte Flüssigkeitsschichten unterschiedlich schnell. Dadurch wirken auf verschiedene Seiten eines aufgeweichten Brotstücks unterschiedliche Kräfte. Das Stück kann sich verformen und zerfallen. Magensaft erreicht die neuen Oberflächen. Die Mischung aus zerkleinerter Nahrung und Verdauungssaft heißt Speisebrei oder Chymus."
+      ],
+      [
+        "Warum ein Schluck Wasser früher ankommen kann",
+        "Flüssigkeit und kleine Teilchen gelangen leichter durch den Pförtner. Gröbere Stücke bleiben oft für weitere Mischbewegungen im Magen. Die Öffnung verändert sich dabei laufend. Auch die Zusammensetzung einer Flüssigkeit beeinflusst, wie rasch sie weitergelangt."
+      ]
+    ],
+    "example": [
+      "Zwei Bewegungen in einer Messung",
+      "In einem Modell strömen bei einer Welle 15 Milliliter (ml) zum Ausgang. Davon gelangen 3 ml in den Darm. Wenn in diesem Abschnitt nichts zurückbleibt, fließen 15 − 3 = 12 ml zurück. Nur 3 von 15 ml, also ein Fünftel, haben den Magen verlassen."
+    ],
+    "check": [
+      "Lässt sich aus einer kräftigen Welle im Antrum allein schließen, dass gerade viel Speisebrei in den Darm gelangt?",
+      "Nein. Bei fast geschlossenem Pförtner kann eine kräftige Welle vor allem den Rückstrom verstärken. Du müsstest zusätzlich den Durchfluss am Ausgang erfassen."
+    ],
+    "related": [
+      [
+        "Strömungsmechanik · Scherung",
+        "Wenn benachbarte Schichten einer Flüssigkeit aneinander vorbeigleiten, übertragen sie Kräfte parallel zu ihrer gemeinsamen Grenzfläche. Diese Kräfte können weiche Teilchen verformen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Magenwand, Muskulatur und Magensaft",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach"
+      ],
+      [
+        "Magenbewegungen · Entspannung bei der Füllung und Rückstrom im Magen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7203461/"
+      ],
+      [
+        "Camilleri · Magenentleerung und ihre hormonelle Steuerung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6615897/"
+      ]
+    ]
+  },
+  {
+    "id": "acidity",
+    "short": "Magensäure und pH",
+    "title": "Wie kann der Magen innen sauer sein und seine Oberfläche schützen?",
+    "lead": "Im Speisebrei und direkt an der Magenwand kannst du zur selben Zeit unterschiedliche Säurewerte messen. Drüsenzellen geben Säure in den Magen ab. Andere Zellen halten die Flüssigkeit an ihrer eigenen Oberfläche fast neutral.",
+    "body": "Für beide Vorgänge verfolgen wir Wasserstoffionen. Ein Ion ist ein elektrisch geladenes Teilchen. Ein Wasserstoffion trägt eine positive Ladung. Dafür schreiben wir H⁺. In Wasser ist es an Wassermoleküle gebunden.",
+    "steps": [
+      [
+        "Wie die Säure ins Innere kommt",
+        "In den Drüsen der Magenschleimhaut sitzen Belegzellen. In ihrer Zellmembran arbeitet ein Protein als Pumpe. Unter Energieaufwand befördert es H⁺ aus der Zelle in den Drüsengang und nimmt dafür positiv geladene Kaliumionen auf. Durch andere Proteine gelangen negativ geladene Chloridionen (Cl⁻) in den Gang. H⁺ und Cl⁻ in Wasser ergeben Salzsäure. Der Drüsengang mündet ins Mageninnere."
+      ],
+      [
+        "Was ein pH-Schritt bedeutet",
+        "Der pH-Wert beschreibt, wie sauer eine Lösung ist. Entscheidend ist, wie wirksam die Wasserstoffionen in der Lösung sind. Diese Größe heißt H⁺-Aktivität. In verdünnten Lösungen entspricht sie näherungsweise der Konzentration von H⁺ bezogen auf einen festen Vergleichswert. Sinkt der pH-Wert um eins, steigt die Aktivität auf das Zehnfache. Eine solche Skala heißt logarithmisch."
+      ],
+      [
+        "Warum die Oberfläche weniger sauer bleibt",
+        "Zellen an der Oberfläche bilden eine anhaftende Schleimschicht. Darin mischt sich die Flüssigkeit kaum mit dem bewegten Speisebrei. Die Zellen geben außerdem Hydrogencarbonat (HCO₃⁻) in die Schicht ab. Es kann H⁺ binden. So werden viele eindringende Wasserstoffionen abgefangen. Vom Speisebrei zur Zelloberfläche steigt der pH-Wert."
+      ],
+      [
+        "Was der Messwert offenlässt",
+        "Die Nahrung enthält Stoffe, die Wasserstoffionen aufnehmen und wieder abgeben können. Sie dämpfen Änderungen des pH-Werts und heißen deshalb Puffer. Wie viel Säure die Belegzellen insgesamt abgegeben haben, kannst du aus einem einzelnen pH-Wert nicht ablesen. Auch das Volumen der Flüssigkeit fehlt dir."
+      ]
+    ],
+    "example": [
+      "Zwei Schritte von pH 4 zu pH 2",
+      "Von pH 4 zu pH 3 wächst die H⁺-Aktivität um den Faktor 10. Von 3 zu 2 kommt ein weiterer Faktor 10 dazu. Bei pH 2 ist die Aktivität also 10 × 10 = 100 Mal so hoch wie bei pH 4."
+    ],
+    "check": [
+      "Du teilst eine gut gemischte Probe mit pH 3 gleichmäßig auf zwei Gläser auf. Was halbiert sich und was bleibt gleich?",
+      "Jedes Glas enthält die Hälfte der Flüssigkeit und die Hälfte der ursprünglichen Säuremenge. Die Zusammensetzung pro Volumen bleibt gleich. Deshalb misst du in beiden Gläsern weiterhin pH 3."
+    ],
+    "related": [
+      [
+        "Mathematik · Zehnerlogarithmus",
+        "Der Zehnerlogarithmus einer Zahl ist der Exponent, mit dem du 10 potenzierst, um diese Zahl zu erhalten. So ist 0,01 = 10⁻². Der pH-Wert ist der negative Zehnerlogarithmus der H⁺-Aktivität. Bei einer Aktivität von 0,01 ergibt das pH 2."
+      ]
+    ],
+    "sources": [
+      [
+        "Engevik et al. · Säurebildung und Regulation der Belegzellen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327232/"
+      ],
+      [
+        "IUPAC · pH-Wert und Aktivität der Wasserstoffionen",
+        "https://old.goldbook.iupac.org/html/P/P04524.html"
+      ],
+      [
+        "Allen und Flemström · Schutz durch Schleim und Hydrogencarbonat",
+        "https://pubmed.ncbi.nlm.nih.gov/15591243/"
+      ]
+    ]
+  },
+  {
+    "id": "pepsin",
+    "short": "Protein und Pepsin",
+    "title": "Was macht die Säure mit dem Eiweiß im Brot?",
+    "lead": "Im Weizenmehl stecken außer Stärke auch Eiweiße, die Proteine. Beide können aus langen Ketten bestehen. Während die Stärke aus miteinander verbundenen Zuckerbausteinen aufgebaut ist, heißen die Bausteine eines Proteins Aminosäuren.",
+    "body": "Zwei benachbarte Aminosäuren hängen über eine chemische Bindung zusammen, die Peptidbindung. Ein Protein kann aus einer oder mehreren gefalteten Ketten bestehen. Die Form einer Kette und die Verbindungen zwischen ihren Bausteinen können sich unabhängig voneinander ändern.",
+    "steps": [
+      [
+        "Was beim Entfalten erhalten bleibt",
+        "Viele schwache Anziehungskräfte zwischen verschiedenen Abschnitten einer Kette helfen, ihre Faltung zu stabilisieren. Wenn Teile der Kette H⁺ aufnehmen, ändern sich dort elektrische Ladungen. Manche Kontakte lösen sich. Dadurch kann das Protein seine ursprüngliche Form verlieren. Das nennt man Denaturierung. Alle Peptidbindungen können dabei erhalten bleiben. Manche zuvor verborgenen Abschnitte werden für Enzyme zugänglich."
+      ],
+      [
+        "Wie ein Enzym erst im Magen aktiv wird",
+        "Neben den säurebildenden Belegzellen gibt es in den Magendrüsen Hauptzellen. Sie geben eine zunächst inaktive Vorstufe ab, das Pepsinogen. Ein Abschnitt des Moleküls versperrt den Zugang zu der Stelle, an der die Reaktion ablaufen soll. In saurer Umgebung lockert sich dieser Abschnitt und wird abgespalten. So entsteht das aktive Enzym Pepsin. Es kann weitere Pepsinogenmoleküle aktivieren."
+      ],
+      [
+        "Was Pepsin tatsächlich spaltet",
+        "Pepsin hilft dabei, mit Wasser bestimmte Peptidbindungen im Inneren der Kette zu lösen. Aus einer langen Kette entstehen kürzere Stücke, die Peptide. Welche Stellen gut zugänglich sind und welche Aminosäuren dort liegen, beeinflusst die Spaltung. Auch der pH-Wert beeinflusst die Aktivität des Enzyms."
+      ],
+      [
+        "Wie man den Einfluss des pH-Werts prüft",
+        "Salelles und ihr Team verglichen im Labor die Wirkung von Schweinepepsin auf Proteine aus Eiklar und auf Kasein aus Milch. Nach drei Minuten hing die Spaltung bei den beiden Proben unterschiedlich vom pH-Wert ab. Nach zwei Stunden war beim untersuchten Kasein zwischen pH 1 und 5 ein ähnlicher Anteil gespalten. Eine feste pH-Grenze für jede Nahrung lässt sich daraus nicht ableiten."
+      ]
+    ],
+    "example": [
+      "Eine Kette aus neun Bausteinen",
+      "Eine unverzweigte Kette mit neun Aminosäuren hat acht Peptidbindungen. Nach dem Entfalten können es immer noch acht sein. Spaltet Pepsin die Bindung zwischen dem vierten und dem fünften Baustein, hat das eine Stück vier Aminosäuren und drei Bindungen, das andere fünf Aminosäuren und vier Bindungen. Zusammen bleiben 3 + 4 = 7 Bindungen erhalten."
+    ],
+    "check": [
+      "Bei zwei Proben sind nach zwei Stunden gleich viele Bindungen gespalten. War das Enzym in den ersten Minuten in beiden Proben gleich schnell?",
+      "Das bleibt offen. Eine Probe kann anfangs schneller reagieren, während die andere später aufholt. Für die Anfangsgeschwindigkeit brauchst du Messwerte aus den ersten Minuten."
+    ],
+    "related": [
+      [
+        "Versuchsplanung · Zeitreihen",
+        "Wiederholte Messungen zeigen, zu welchem Zeitpunkt zwei Verläufe auseinandergehen oder sich wieder annähern. Für einen Vergleich der Geschwindigkeiten muss auch die Dauer des jeweiligen Messabschnitts bekannt sein."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Peptidbindung, Faltung und Denaturierung",
+        "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      ],
+      [
+        "StatPearls · Wie aus Pepsinogen Pepsin entsteht",
+        "https://www.ncbi.nlm.nih.gov/books/NBK537005/"
+      ],
+      [
+        "Salelles et al. · Pepsin bei verschiedenen pH-Werten und Reaktionszeiten",
+        "https://pubmed.ncbi.nlm.nih.gov/34788782/"
+      ]
+    ]
+  },
+  {
+    "id": "emptying",
+    "short": "Magenentleerung",
+    "title": "Was bedeutet es, wenn nach 30 Minuten noch die Hälfte im Magen ist?",
+    "lead": "Stell dir vor, du möchtest einen Schluck Wasser auf seinem Weg durch den Magen verfolgen. Schon nach kurzer Zeit hat er sich mit Magensaft vermischt. Aus dem gesamten Flüssigkeitsvolumen im Magen erkennst du jetzt kaum, wie viel vom ursprünglichen Schluck noch da ist.",
+    "body": "Darum kann man einer Testmahlzeit einen messbaren Stoff beimischen, einen Marker. Er muss sich mit dem untersuchten Anteil der Mahlzeit bewegen. Für die Frage nach den Brotstücken müsste er also an den festen Bestandteilen bleiben.",
+    "steps": [
+      [
+        "Den verbleibenden Anteil messen",
+        "Bei einem Verfahren namens Szintigrafie sendet der Marker schwache Strahlung aus. Eine Kamera erfasst, wie viel Signal aus der Magenregion kommt. Die Strahlung wird auch dann schwächer, wenn der Marker am selben Ort bleibt. Berücksichtigt man diesen radioaktiven Zerfall und weitere Einflüsse, lässt sich die verbleibende Markermenge schätzen. Teile sie durch die Anfangsmenge und multipliziere mit 100. Das Ergebnis heißt Retention in Prozent. Ziehst du es von 100 % ab, erhältst du den Anteil, der den Magen bereits verlassen hat."
+      ],
+      [
+        "Was die Halbentleerungszeit beschreibt",
+        "Die Zeit bis zu einer Retention von 50 % heißt Halbentleerungszeit. Für eine nährstofffreie Flüssigkeit nehmen wir beispielhaft 30 Minuten an. Unser Modell macht eine zusätzliche Annahme. In jedem weiteren Abschnitt von 30 Minuten verlässt wieder die Hälfte der jeweils verbliebenen Menge den Magen."
+      ],
+      [
+        "Aus wiederholtem Halbieren wird eine Formel",
+        "Die verstrichene Zeit nennen wir t und messen sie in Minuten (min). Die Retention zu diesem Zeitpunkt schreiben wir als R(t). Der Quotient t/(30 min) zählt die Halbierungsintervalle. Die Schreibweise R(t) = 100 × (1/2)^(t/(30 min)) gibt den Zahlenwert in Prozent an. Das Zeichen ^ bedeutet „hoch“. Nach 60 Minuten ist der Exponent 2. Du multiplizierst zweimal mit 1/2. Diese exponentielle Abnahme lässt sich auch für Bruchteile eines Intervalls berechnen."
+      ],
+      [
+        "Warum die Brotstücke eine andere Kurve ergeben können",
+        "Feste Bestandteile müssen oft zunächst zerkleinert werden. Eine Anfangszeit, in der kaum feste Nahrung den Magen verlässt, heißt Verzögerungsphase. Auch der Nährstoffgehalt einer Flüssigkeit beeinflusst die Entleerung. Aus einer einzigen Halbentleerungszeit folgt deshalb kein bestimmter Verlauf."
+      ]
+    ],
+    "example": [
+      "200 ml einer Modellflüssigkeit",
+      "Von Anfang bis Minute 30 verlassen 100 ml den Magen. Von Minute 30 bis 60 kommen 50 ml hinzu, von Minute 60 bis 90 weitere 25 ml. Übrig bleiben 25 von 200 ml, also 12,5 %. Die absoluten Mengen pro Zeitabschnitt werden kleiner."
+    ],
+    "check": [
+      "Eine zweite Flüssigkeit hat nach 30 Minuten ebenfalls 50 % Retention, nach 60 Minuten aber nur 10 %. Welche Annahme des Modells passt nicht?",
+      "Die erste Halbierung passt. Von den noch vorhandenen 50 % bleiben im nächsten Intervall 10/50 = 1/5 übrig. Das Modell hätte die Hälfte erwartet, also 25 % der Anfangsmenge."
+    ],
+    "related": [
+      [
+        "Mathematik · Exponentialfunktion",
+        "Bei konstanter Halbierungszeit ergibt ein halbes Zeitintervall den Faktor √(1/2). Die Quadratwurzel ist die positive Zahl, die mit sich selbst multipliziert 1/2 ergibt. Im Beispiel bleiben nach 15 Minuten etwa 70,7 % übrig."
+      ]
+    ],
+    "sources": [
+      [
+        "Farrell · Messung der Magenentleerung mit markierten Mahlzeiten",
+        "https://pubmed.ncbi.nlm.nih.gov/31167827/"
+      ],
+      [
+        "Camilleri · Magenentleerung und ihre hormonelle Steuerung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6615897/"
+      ]
+    ]
+  },
+  {
+    "id": "signals",
+    "short": "Nerven und Hormone",
+    "title": "Woher weiß der Magen, wann er langsamer nachliefern soll?",
+    "lead": "Wenn eine Portion Speisebrei den Magen verlässt, erreicht sie den Zwölffingerdarm, den ersten Abschnitt des Dünndarms. Dort reagieren Zellen auf Säure und auf Bestandteile der Nahrung. Ihre Signale beeinflussen, wie rasch die nächste Portion folgt.",
+    "body": "Um die Regelung zu verstehen, verfolge zwei Vorgänge getrennt. Wie viel Säure geben die Drüsen ab? Wie viel Speisebrei lassen die Muskeln am Pförtner passieren? Ein Signal kann einen oder beide Vorgänge beeinflussen.",
+    "steps": [
+      [
+        "Wie Nerven auf Dehnung reagieren",
+        "Dehnt der Bissen die Magenwand, reagieren empfindliche Nervenendigungen. Ein Netz aus Nervenzellen in der Wand des Verdauungstrakts, das enterische Nervensystem, kann Signale direkt vor Ort verarbeiten. Andere Signale laufen über den Vagusnerv zum Hirnstamm und von dort zurück. Ein solcher Reflex hilft dem oberen Magen, sich bei der Füllung zu entspannen."
+      ],
+      [
+        "Wie Gastrin die Säurebildung fördert",
+        "Ein Hormon ist ein Botenstoff, der über das Blut zu seinen Zielzellen gelangt. Treffen Bruchstücke von Proteinen im Antrum auf bestimmte Zellen, geben diese das Hormon Gastrin ab. Gastrin regt andere Zellen der Magenschleimhaut dazu an, Histamin freizusetzen. Dieser örtliche Botenstoff verstärkt die Arbeit der säurebildenden Belegzellen."
+      ],
+      [
+        "Wie die Säure ihre eigene Bildung bremst",
+        "Wird der Inhalt im Antrum stärker sauer, setzen benachbarte Zellen vermehrt den Botenstoff Somatostatin frei. Er hemmt unter anderem die Freisetzung von Gastrin. Die Wirkung einer Reaktion schwächt damit den Antrieb genau dieser Reaktion ab. Das nennt man negative Rückkopplung."
+      ],
+      [
+        "Zwei Rückmeldungen aus dem Dünndarm",
+        "Kommt Säure im Zwölffingerdarm an, setzen dort Zellen das Hormon Sekretin frei. Es veranlasst die Bauchspeicheldrüse, mehr Flüssigkeit mit Hydrogencarbonat abzugeben. Das hilft, H⁺ zu binden. Fettsäuren und Bruchstücke von Proteinen fördern die Freisetzung eines weiteren Hormons, Cholecystokinin (CCK). Es fördert die Abgabe von Verdauungsenzymen und kann die Magenentleerung bremsen, unter anderem indem sich der Pförtner stärker anspannt."
+      ]
+    ],
+    "example": [
+      "Ein Bissen Brot mit Butter",
+      "Gelangt saurer Speisebrei mit Fettsäuren aus der Butter in den Zwölffingerdarm, können beide Signale zugleich zunehmen. Sekretin fördert die Abgabe von Hydrogencarbonat. CCK hilft, die Enzymzufuhr zu erhöhen und den weiteren Zustrom aus dem Magen zu begrenzen. Der Darm kann also auf Säure und Nährstoffe gleichzeitig reagieren."
+    ],
+    "check": [
+      "Zwei Portionen kommen mit gleichem pH-Wert im Zwölffingerdarm an. Eine enthält mehr Fettsäuren mit langen Kohlenstoffketten. Erwartest du allein wegen des gleichen pH-Werts auch die gleiche Magenentleerung?",
+      "Nein. Bei sonst gleichen Bedingungen können die zusätzlichen Fettsäuren die Freisetzung von CCK verstärken. Dadurch kann sich der Magen langsamer entleeren. Aus dem pH-Wert allein erfährst du nichts über diesen Reiz."
+    ],
+    "related": [
+      [
+        "Regelungstechnik · Rückkopplung",
+        "Um eine Rückkopplung zu erkennen, verfolge den Weg vom Ausgang einer Reaktion zurück zum auslösenden Signal. Negative Rückkopplung wirkt der ursprünglichen Änderung entgegen."
+      ]
+    ],
+    "sources": [
+      [
+        "Engevik et al. · Säurebildung und Regulation der Belegzellen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327232/"
+      ],
+      [
+        "Camilleri · Magenentleerung und ihre hormonelle Steuerung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6615897/"
+      ],
+      [
+        "OpenStax · Wie Sekretin und CCK die Bauchspeicheldrüse steuern",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      ]
+    ]
+  }
+]

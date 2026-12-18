@@ -19,16 +19,16 @@ for (const edition of pages) {
       assert.match(header, /class="brand"/);
       assert.ok(header.includes(`href="${home}"`));
       assert.ok(header.includes('class="language"') && header.includes('class="mo-btn theme"'));
-      assert.equal(header.includes('class="chapter-menu"'), lab > 1);
+      assert.equal(header.includes('class="chapter-menu"'), lab > 0);
       assert.doesNotMatch(main, /class="(?:lab-nav|chapter-nav|chapter-menu|contents|bridge)"/);
       if (lab) assert.match(main, /<p class="label">[^<]+<\/p>\s*<h1>/);
     });
 
-    if (lab < 2) continue;
+    if (lab < 1) continue;
     test(`${file} · menu and text share every chapter in reading order`, () => {
       const chapters = [...main.matchAll(/<section class="chapter" id="([^"]+)"[^>]*>\s*<div class="chapter-text">\s*<p class="label">(\d+) \/ ([^<]+)<\/p>/g)];
       const entries = [...header.matchAll(/<a href="#([^"]+)"><b>(\d+)<\/b> <span>([^<]+)<\/span>/g)];
-      assert.equal(chapters.length, ({ metabolism: 33, energy: 33, carbohydrates: 33, fats: 31, protein: 33 })[topics[lab]]);
+      assert.equal(chapters.length, ({ digestion: 33, metabolism: 33, energy: 33, carbohydrates: 33, fats: 31, protein: 33 })[topics[lab]]);
       assert.deepEqual(entries.map(row => row.slice(1)), chapters.map(row => row.slice(1)));
       // In-page shortcuts can skip ahead or go back, but must not duplicate the next heading.
       for (const [i, chapter] of chapters.entries()) {

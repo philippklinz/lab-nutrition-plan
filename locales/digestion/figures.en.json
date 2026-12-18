@@ -1,0 +1,280 @@
+{
+  "digestion": [
+    "Starch in bread",
+    "Individual sugar units",
+    "Uptake across the gut wall",
+    "Each hexagon represents a glucose unit. The first arrow summarises the steps from a chain fragment to free glucose. The second arrow marks entry into the body."
+  ],
+  "layers": [
+    "Follow the path from the gut lumen outwards. Each view highlights a different layer.",
+    [
+      "Epithelium",
+      "Vessels",
+      "Muscle"
+    ],
+    [
+      "Epithelium",
+      "The gut lumen is at the top. The light line indicates mucus. The cells below it form the boundary with the tissue. Their tiny projections point into the lumen."
+    ],
+    [
+      "Vessels",
+      "Blood and lymph vessels beneath the epithelium carry absorbed substances onwards. The dots represent different substances in transit."
+    ],
+    [
+      "Muscle",
+      "The two bands represent circular and longitudinal muscle. They move the contents along. Other layers of the gut wall are omitted here."
+    ]
+  ],
+  "chewing": [
+    "One cube",
+    "After cutting",
+    "Same amount of bread",
+    "The spaces reveal the cut surfaces. Fluid can reach the new surfaces once the pieces separate."
+  ],
+  "saliva": [
+    "Twelve linked glucose units",
+    "Fragments after cleavage",
+    "Purple marks show selected internal bonds. Below, the resulting fragments are offset. The order makes them easy to count. It does not predict where amylase is most likely to cut."
+  ],
+  "swallowing": [
+    "Follow the yellow mouthful through the throat. The fork simplifies the two possible routes.",
+    [
+      "Mouth",
+      "Airway",
+      "Oesophagus",
+      "Pharynx"
+    ],
+    [
+      "In the mouth",
+      "The tongue moves the mouthful back. Before swallowing, air can pass through the throat."
+    ],
+    [
+      "In the throat",
+      "The entrance to the larynx closes briefly. The purple bar combines several protective movements."
+    ],
+    [
+      "At the junction",
+      "The mouthful passes through the open entrance to the oesophagus. The airway stays protected until the mouthful has cleared the throat."
+    ]
+  ],
+  "waves": [
+    "Moving constriction",
+    "Distance in cm",
+    "The yellow dot marks the greatest narrowing of the wall along a 20 cm segment. The measurement follows the wave. The mouthful can move relative to it."
+  ],
+  "mixing": [
+    "Pylorus",
+    "Reservoir",
+    "Backflow",
+    "The dark line follows movement towards the stomach outlet. Yellow shows backflow when the pylorus is almost closed. The arrows show directions only."
+  ],
+  "acidity": [
+    "pH",
+    "Relative to pH 4",
+    "Each step represents a factor of 10",
+    "The yellow dot shows the selected pH. The arrow starts at the reference value of 4. Hydrogen ion activity increases to the left and decreases to the right."
+  ],
+  "pepsin": [
+    "Folded chain",
+    "Unfolded · chain still intact",
+    "After one cut by pepsin",
+    "Nine circles represent nine amino acid residues. Unfolding changes their spatial arrangement. Only the cut at the yellow mark produces two separate chains."
+  ],
+  "emptying": [
+    "Remaining in stomach (%)",
+    "Time in minutes",
+    "The dot represents the remaining fraction of a liquid test meal for an assumed half-time of 30 minutes. This curve describes the example. Pieces of solid bread may leave at a different rate."
+  ],
+  "signals": [
+    "For each hormone compare the stimulus, site of release and response. Arrows represent signals.",
+    [
+      [
+        "Protein fragments in stomach",
+        "Gastrin from G cells",
+        "Acid-producing cells",
+        "More gastric acid"
+      ],
+      [
+        "Acid in duodenum",
+        "Secretin from S cells",
+        "Pancreatic ducts",
+        "More bicarbonate"
+      ],
+      [
+        "Fatty acids and peptides in gut",
+        "CCK from I cells",
+        "Gallbladder and pancreas",
+        "More bile and enzymes in gut"
+      ]
+    ],
+    [
+      "Gastrin",
+      "G cells in the stomach release gastrin into the blood. Histamine mediates much of its effect on acid-producing cells."
+    ],
+    [
+      "Secretin",
+      "S cells in the small intestinal lining respond to acidic contents. Bicarbonate neutralises acid, reducing the original stimulus."
+    ],
+    [
+      "CCK",
+      "I cells in the small intestine release cholecystokinin. It promotes delivery of bile and enzymes and slows gastric emptying."
+    ]
+  ],
+  "neutral": [
+    "Acid · 6 mmol H⁺",
+    "Added HCO₃⁻",
+    "CO₂ produced",
+    "Each dot represents 1 mmol. One yellow and one turquoise dot react together. Purple shows excess acid, light blue excess bicarbonate. The balance accounts for amounts. It cannot give the final pH."
+  ],
+  "activation": [
+    "Trypsinogen",
+    "Enteropeptidase",
+    "Trypsin",
+    "Other active digestive enzymes",
+    "Enteropeptidase cuts the precursor at a specific site. Active trypsin can then activate other precursors. The arrow on the left shows how this generates more trypsin."
+  ],
+  "hydrolysis": [
+    "Starting amount · 10 mmol maltose",
+    "Products and remaining maltose",
+    "One yellow pair represents 1 mmol of maltose. Each cleavage releases two glucose molecules, shown in turquoise. Water also contributes to the mass balance."
+  ],
+  "starch": [
+    "A branched fragment of amylopectin",
+    "Five chain links · one branch",
+    "Horizontal bonds link C1 to C4. The vertical bond links C1 to C6. The numbers refer to positions within the respective glucose units."
+  ],
+  "peptides": [
+    "Ten amino acid residues",
+    "Fragments and free amino acids",
+    "Purple marks the cuts. The first two split internal bonds. The next two each release one residue, first from the start and then from the end of the original chain."
+  ],
+  "emulsion": [
+    "Same volume of oil",
+    "Smaller drops · larger total area",
+    "All spheres are drawn to the same scale. Their arrangement makes them easy to count. The calculation uses the surface areas of three-dimensional spheres."
+  ],
+  "lipolysis": [
+    "Intact",
+    "Split",
+    "Turquoise · glycerol backbone",
+    "Yellow · fatty acid residues and free acids",
+    "In each split triglyceride the glycerol backbone and middle fatty acid residue stay together. The two outer fatty acids are released. Each position represents one of the six original molecules."
+  ],
+  "area": [
+    "Microvilli on a 1 µm² patch",
+    "Cylinders of radius 0.05 µm",
+    "The projections are shown side by side for counting. On a cell they are spread over a surface. Each cylinder top replaces its base. Its curved side adds new surface."
+  ],
+  "diffusion": [
+    "Left",
+    "Right · 3",
+    "Net transport",
+    "The boxes represent equal volumes. One dot stands for 1 µmol/cm³. The arrowhead shows the direction of net movement. At equilibrium particles still cross both ways."
+  ],
+  "sodium": [
+    "Glucose molecules taken up",
+    "Sodium ions entering with glucose",
+    "ATP to pump Na⁺ back out",
+    "One coloured square per particle",
+    "The first two rows show coupled entry. The bottom row shows the work of the sodium–potassium pump on the opposite side of the cell. Other sodium flows are omitted."
+  ],
+  "sugars": [
+    "Uptake rate in µmol/min",
+    "Concentration in mmol/L",
+    "The dot shows uptake at the selected concentration. The guide lines mark half the maximum rate, 6 µmol/min at 3 mmol/L. The model describes a single group of carriers."
+  ],
+  "nitrogen": [
+    "Before absorption",
+    "After complete cleavage",
+    "Turquoise triplets represent tripeptides, yellow circles free amino acids. The arrow combines several uptake pathways and subsequent cleavage."
+  ],
+  "lymph": [
+    "Compare the first stops as substances leave the intestinal cell.",
+    [
+      [
+        "Glucose",
+        "Blood capillary",
+        "Portal vein",
+        "Liver"
+      ],
+      [
+        "Chylomicron",
+        "Lymph capillary",
+        "Thoracic duct",
+        "Venous blood"
+      ]
+    ],
+    [
+      "Glucose",
+      "Glucose travels in blood from the gut to the liver. The liver may take it up or let it pass into the general circulation."
+    ],
+    [
+      "Dietary fat",
+      "The intestinal cell packages mainly long-chain fats into chylomicrons. These travel through lymph and the thoracic duct to reach venous blood first."
+    ]
+  ],
+  "vitamins": [
+    "Compare the partners each vitamin needs along its route.",
+    [
+      [
+        "Stomach · bound to haptocorrin",
+        "Small intestine · new partner",
+        "B₁₂ bound to intrinsic factor",
+        "Uptake in the terminal ileum"
+      ],
+      [
+        "Vitamin E in dietary fat",
+        "Mixed micelle",
+        "Entry into the intestinal cell",
+        "Chylomicron in lymph"
+      ]
+    ],
+    [
+      "Vitamin B₁₂",
+      "Pancreatic enzymes break down the first carrier protein, haptocorrin. Released B₁₂ can then bind to intrinsic factor."
+    ],
+    [
+      "Vitamin E",
+      "A micelle carries vitamin E through the watery layer to the surface of the intestinal cell. The cell makes new particles for onward transport."
+    ]
+  ],
+  "water": [
+    "Drinks, food and digestive juices",
+    "After the small intestine",
+    "After the colon",
+    "Each row runs from 0 to 9 litres",
+    "The top bar shows 2 litres from outside in yellow and 7 litres of body fluids in light blue. Below, the light segment on the right shows the fluid left in the gut."
+  ],
+  "passage": [
+    "Ten markers in three time groups",
+    "Each dot represents one marker. When individual times are known, the labels give exact times. With daily counts, they show only the end of each time window."
+  ],
+  "microbes": [
+    "Resistant starch",
+    "R. bromii",
+    "Shorter sugar chains",
+    "E. rectale",
+    "Butyrate",
+    "One possible route",
+    "Two bacterial species perform different steps. Their full names are Ruminococcus bromii and Eubacterium rectale. Other species may also participate in this exchange."
+  ],
+  "acids": [
+    "100 mmol per day",
+    "Turquoise · uptake by the gut lining",
+    "Purple · microbes",
+    "Yellow · outflow",
+    "Each square stands for 1 mmol of fatty acids formed per day. The amount in the gut stays constant. Whatever the lining and microbes do not take up leaves this segment with its contents."
+  ],
+  "marker": [
+    "Nutrient in the meal",
+    "Nutrient in the sample",
+    "Estimated outflow",
+    "Each row runs from 0 to 80 g",
+    "The meal contains 2 g of marker. The sample contains 1 g. The bottom bar scales the measured nutrient amount in the sample to the total marker amount."
+  ],
+  "evidence": [
+    "Glucose pool in mmol",
+    "Time in minutes",
+    "The purple line shows a constant pool of 25 mmol. Turquoise shows the calculated course with fixed volume and constant rates. When the flows balance, the two lines coincide."
+  ]
+}

@@ -136,56 +136,6 @@
   .illustration, .carbon-trail { forced-color-adjust: none; }
 }
 
-/* Align the full-width instruments with the text above and below them. */
-.metabolic-prelude {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem clamp(2rem,4vw,4.125rem);
-  font-size: 1.0625rem;
-  line-height: 1.62;
-  margin-bottom: 1.8rem;
-}
 .muscle-guide summary { padding-block: .9rem; color: var(--mo-accent-active); }
 .muscle-guide p { max-width: 72ch; }
 .motion svg { width: 1rem; height: 1rem; }
-.metabolic-plate text { fill: #e2f5fa; text-anchor: middle; font-size: 18px; }
-.metabolic-plate .tick { font: 700 15px var(--mo-mono); }
-.metabolic-plate .mint, .metabolic-plate strong { color: var(--mint); fill: var(--mint); }
-.metabolic-plate .gold { fill: var(--gold); }
-.metabolic-results { margin: 0; }
-.metabolic-results > div {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .3rem .6rem;
-  padding: .62rem 0;
-  align-items: baseline;
-}
-.metabolic-results > div + div { border-top: 1px solid #37555c; }
-.metabolic-results dd, .metabolic-dial output {
-  color: var(--mint);
-  font: 700 1rem/1.5 var(--mo-mono), var(--math), sans-serif;
-  margin-left: auto;
-}
-.metabolic-dial {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  column-gap: .5rem;
-  margin-bottom: .85rem;
-}
-.metabolic-dial input {
-  margin: 0;
-  grid-column: 1 / -1;
-  width: 100%;
-  min-width: 0;
-  min-height: 44px;
-  cursor: pointer;
-  accent-color: var(--mint);
-}
-.metabolic-plate [data-adjust] strong { margin-right: .35rem; }
-@media (max-width: 60rem) {
-  .metabolic-prelude { grid-template-columns: minmax(0,1fr); }
-}
-
-.metabolic-solution summary { color: var(--mint); min-height: 44px; padding-block: .6rem; }
-.metabolic-solution p { color: #e4f6fb; }
