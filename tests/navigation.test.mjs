@@ -10,6 +10,18 @@ const pages = [
 const topics = ['', 'digestion', 'metabolism', 'energy', 'carbohydrates', 'fats', 'protein'];
 
 for (const edition of pages) {
+  test(`${edition[0]} · the overview and all six labs share the Learning Labs footer`, () => {
+    const footer = file => read(file).match(/<footer\b[\s\S]*?<\/footer>/g);
+    const expected = footer(edition[0]);
+    assert.equal(expected.length, 1);
+    const labs = 'https://philipp-klinz.net/learning-labs/' + (edition[0] === 'en.html' ? 'en.html' : '');
+    assert.deepEqual([...expected[0].matchAll(/href="([^"]+)"/g)].map(match => match[1]), [
+      labs, 'https://github.com/philippklinz/lab-nutrition-plan',
+      'https://philipp-klinz.net/modern-objectivity-style/', 'LICENSE'
+    ]);
+    for (const file of edition.slice(1)) assert.deepEqual(footer(file), expected, file);
+  });
+
   for (const [lab, file] of edition.entries()) {
     const html = read(file);
     const header = html.match(/<header\b[\s\S]+?<\/header>/)[0];

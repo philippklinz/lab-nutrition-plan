@@ -475,6 +475,13 @@ breaks down, find the earliest missing step and improve the teaching there.
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 
+## License
+
+The project's original code, learning materials and illustrations are licensed
+under the [GNU General Public License, version 2 only](LICENSE) (`GPL-2.0-only`).
+Third-party materials retain their own licenses. The design system and fonts
+are listed below.
+
 ## Design and assets
 
 The header, title area and catalogue follow the [Early Earth overview](https://github.com/philippklinz/lab-early-earth/tree/b1b4b4453e737dbf6c6df02ff9d4c127978aae46).
