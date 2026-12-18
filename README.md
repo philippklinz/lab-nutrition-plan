@@ -23,9 +23,10 @@ work without JavaScript.
 | 10 | [Wasser und Elektrolyte](10_wasser.html) | [Water and electrolytes](10_water.html) |
 | 11 | [Nährstoffbedarf](11_naehrstoffbedarf.html) | [Nutrient requirements](11_requirements.html) |
 | 12 | [Lebensmittel-Explorer](12_lebensmittel.html) | [Food explorer](12_foods.html) |
+| 13 | [Nahrungsplanung](13_nahrungsplanung.html) | [Food planning](13_planning.html) |
 
-All eleven science labs and the food explorer are available. Lab 13 will cover meal planning.
-The site uses no analytics, accounts, browser storage or personal profiles.
+All eleven science labs and both tools are available. The site uses no analytics,
+accounts or persistent browser storage. Plans stay in the tab until you export a file.
 
 The nutrition mark returns to the current lab’s entry in the overview.
 Labs 01 through 11 share a chapter menu in the masthead. The menu follows the
@@ -428,7 +429,7 @@ weights. The selected nutrient links back to a related course chapter.
 - The [browser code](explorer.js) keeps filters, selection and serving weights
   in the URL fragment so a link reopens the same choices in either language.
   Anyone with that link can read the choices. Reset clears them. There are
-  no remote API calls. Only Lab 12 loads the data scripts. Search requires
+  no remote API calls. Only Labs 12 and 13 load the data scripts. Search requires
   JavaScript and a browser supporting `DecompressionStream('gzip')`.
   The worked example and data attribution remain readable without scripts.
 
@@ -463,6 +464,67 @@ python3 tools/import-bls.py /path/to/bls-4.0
 python3 tools/import-bls.py /path/to/bls-4.0 --check
 node --test tests/explorer.test.mjs
 ```
+
+## Lab 13 · Food planning
+
+[Food planning](13_planning.html) compares a basket for one person over 1–365
+days with the population references discussed in [Lab 11](11_requirements.html).
+It uses the same [BLS 4.0 data and licence](#lab-12--food-explorer) as Lab 12.
+The initial profile and optional five-food basket are examples. The basket is
+deliberately incomplete so that changes to the balance are easy to see.
+
+1. Choose a duration and reference profile. The automatic energy estimate is
+   the EFSA group mean for age, sex and activity. A manual kcal value overrides it.
+   Weight sets the protein reference. Estimated phytate intake selects a zinc
+   scenario. These comparisons cover healthy adults aged 18–79 outside pregnancy
+   and lactation.
+2. Search by food name or BLS code. Enter edible grams for the **whole period**
+   in the preparation state shown. Two entries for the same code add together.
+   Changing the number of days leaves the basket intact.
+3. Switch between totals and daily averages. For example, 200 g of cooked
+   lentils (`H730132`) supply 2 × 9.083 g of protein. In a seven-day basket,
+   that contributes about 2.60 g to the daily average.
+4. Open a nutrient to inspect each food's contribution. For a calculable gap,
+   compare additions by density, extra energy or contribution to other open
+   targets. The default pool is the explorer's 87 everyday foods. The basket
+   filter uses the current items, and the plant filter uses a curated subset
+   of everyday foods. The full-gap calculation rounds up to whole grams for
+   the period. Review the amount and its effect before adding it. A calculated
+   quantity is not a serving recommendation.
+5. The printable list uses the planned weights. Add a note for packs, drained
+   weights or raw equivalents. Ticking items off leaves the calculation unchanged.
+
+### Reading a balance
+
+The [calculation model](planning-model.js) uses the [EFSA summary tables](https://www.efsa.europa.eu/sites/default/files/assets/DRV_Summary_tables_jan_17.pdf),
+[chloride opinion](https://pmc.ncbi.nlm.nih.gov/articles/PMC7009052/),
+[upper and safe intake levels](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf)
+and [WHO guidance](https://www.who.int/news-room/fact-sheets/detail/healthy-diet).
+It compares planned amounts with a daily reference multiplied by the number
+of days. It converts energy shares using planned kcal and the energy factors
+for carbohydrate and fat. Percentages use the lower end of a range or the
+ceiling for a limit. Limits do not count as targets to fill. Total sugars
+cannot establish free sugars. Salt and sodium are related measurements.
+
+A trace, a measurement threshold or an absent value leaves the exact sum
+unknown. The known subtotal may already exceed a limit. Selenium and choline
+have references only. The comparison cannot diagnose a deficiency or verify
+adequacy, account for supplements or detect individual high-intake days.
+
+### Portable plans
+
+The [browser interface](planning.js) holds the plan in memory. Export before
+closing the tab, reloading or switching languages. The unencrypted JSON file
+contains the name, duration, profile, options, shopping notes, check marks,
+BLS codes and grams. It also identifies the file format, BLS release and
+reference model. The daily reference snapshot is for human inspection.
+Import checks the versions, valid settings, unique food codes, quantities
+and size (2 MiB maximum) before replacing anything. Both language editions
+recalculate all values from the local data and profile. An invalid file
+leaves the current plan intact. Share a file only if you intend to share its
+profile and notes too.
+
+Run `node --test tests/planning.test.mjs` to check the model against the actual BLS data.
 
 ## How we build a learning lab
 
@@ -647,8 +709,9 @@ breaks down, find the earliest missing step and improve the teaching there.
   [metabolism](templates/metabolism.html), [energy](templates/energy.html),
   [carbohydrates](templates/carbohydrates.html), [fats](templates/fats.html),
   [proteins](templates/protein.html), [vitamins](templates/vitamins.html),
-  [minerals](templates/minerals.html), [fibre](templates/fibre.html), [water](templates/water.html)
-  [nutrient requirements](templates/requirements.html) and [food explorer](templates/explorer.html)
+  [minerals](templates/minerals.html), [fibre](templates/fibre.html), [water](templates/water.html),
+  [nutrient requirements](templates/requirements.html), [food explorer](templates/explorer.html)
+  and [food planning](templates/planning.html)
   templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
@@ -733,7 +796,7 @@ breaks down, find the earliest missing step and improve the teaching there.
   [requirements-charts.js](requirements-charts.js) draws the variable parts of the diagrams.
   Run `node --test tests/requirements.test.mjs` to check the reference values,
   distributions, model settings, cross-references and assessment keys.
-- Run `node tools/render-overview.mjs` to refresh all twenty-six HTML files and
+- Run `node tools/render-overview.mjs` to refresh all twenty-eight HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 

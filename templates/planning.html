@@ -1,0 +1,181 @@
+  <main id="main" class="wrap planning" tabindex="-1">
+    <div class="plan-head">
+      <div class="lab-intro">
+        <p class="label">{{label}}</p>
+        <h1>{{headline}}</h1>
+        <p>{{intro}}</p>
+      </div>
+      <div class="file-actions" id="files" hidden>
+        <input id="file" type="file" accept=".json,application/json" hidden aria-label="{{importPlan}}">
+        <button id="import" class="mo-btn">{{importPlan}}</button>
+        <button id="export" class="mo-btn mo-btn-primary">{{exportPlan}}</button>
+      </div>
+    </div>
+    <noscript><p>{{noScript}}</p></noscript>
+    <p id="status" role="status" hidden>{{loading}}</p>
+    <div id="planner" hidden>
+      <button class="mo-btn" type="button" id="toggle-setup" aria-expanded="false" aria-controls="setup">
+        <span>{{planSettings}}</span><span id="setup-summary"></span>
+      </button>
+      <section id="setup" class="setup" aria-label="{{settings}}">
+        <label>{{planName}}<input class="mo-input" type="text" id="plan-name" maxlength="80" placeholder="{{placeholder}}" autocomplete="off"></label>
+        <label>{{days}}<input class="mo-input" type="number" inputmode="numeric" id="days" required min="1" max="365"></label>
+        <div class="basis">
+          <span>{{basis}}</span>
+          <button type="button" class="mo-btn" id="settings"><span id="basis-summary"></span><span>{{edit}} →</span></button>
+        </div>
+        <button class="mo-btn" id="new">{{newPlan}}</button>
+      </section>
+      <p class="local-note">{{local}}</p>
+      <div class="nav-plan" aria-label="{{headline}}" role="group">
+        <button aria-pressed="true" data-view="basket" aria-controls="basket">{{basket}}</button>
+        <button aria-pressed="false" data-view="balance" aria-controls="balance">{{balance}}</button>
+        <button aria-pressed="false" data-view="shopping" aria-controls="shopping">{{shopping}}</button>
+      </div>
+      <div id="workspace" data-view="basket">
+        <section id="basket" aria-labelledby="basket-title">
+          <div class="section-head">
+            <h2 id="basket-title">{{basket}} <span id="item-count"></span></h2>
+            <button type="button" class="mo-btn" id="list-button">{{shopping}} →</button>
+          </div>
+          <p class="help" id="mass-note">{{massNote}}</p>
+          <div class="search-panel" role="search" aria-label="{{find}}">
+            <label>{{find}}<input id="food-query" type="search" class="mo-input" placeholder="{{findExample}}" maxlength="100" autocomplete="off"></label>
+            <button type="button" class="mo-btn" id="browse" aria-controls="food-results" aria-expanded="false">{{browse}}</button>
+          </div>
+          <div id="food-results" hidden>
+            <div class="line"><small id="found" role="status"></small><button class="plain" id="hide-results">{{close}} ×</button></div>
+            <div id="matches"></div>
+            <button id="more" class="mo-btn">{{more}}</button>
+          </div>
+          <div id="basket-items"></div>
+          <div id="empty-basket">
+            <p>{{start}}</p>
+            <div id="starters"></div>
+            <button id="example" class="plain">{{example}} →</button>
+          </div>
+          <p class="help" id="basket-help" hidden>{{editNote}}</p>
+          <p class="notice" role="status" id="basket-status"></p>
+          <button id="jump" class="mo-btn mo-btn-primary"></button>
+        </section>
+        <section id="balance" aria-labelledby="balance-title">
+          <div class="summary" data-theme="dark">
+            <div class="section-head">
+              <h2 id="balance-title">{{balance}}</h2>
+              <div id="period" role="group" aria-label="{{period}}">
+                <button data-daily="false">{{whole}}</button>
+                <button data-daily="true">{{daily}}</button>
+              </div>
+            </div>
+            <p id="summary-period"></p>
+            <div id="energy"></div>
+            <div id="summary-counts"></div>
+          </div>
+          <div class="balance-filters">
+            <label>{{nutrient}}<input class="mo-input" type="search" id="nutrient-query" maxlength="60" placeholder="{{nutrientExample}}"></label>
+            <label>{{show}}
+              <select id="group" class="mo-select">
+                <option value="all">{{all}}</option>
+                <option value="open">{{open}}</option>
+                <option value="attention">{{attention}}</option>
+                <option value="main">{{mainGroup}}</option>
+                <option value="vitamins">{{vitamins}}</option>
+                <option value="minerals">{{minerals}}</option>
+                <option value="limits">{{limits}}</option>
+                <option value="unavailable">{{missing}}</option>
+              </select>
+            </label>
+          </div>
+          <p class="help">{{clickHint}}</p>
+          <div id="totals"></div>
+        </section>
+      </div>
+      <section id="shopping" hidden aria-labelledby="shop-title">
+        <div class="section-head">
+          <h2 id="shop-title">{{shopping}}</h2>
+          <div class="line">
+            <button class="mo-btn" id="return">{{returnPlan}}</button>
+            <button class="mo-btn mo-btn-primary" id="print">{{print}}</button>
+          </div>
+        </div>
+        <p id="shop-name"></p>
+        <p class="help">{{shopHelp}}</p>
+        <p class="label" id="shop-count" role="status"></p>
+        <div id="shop-items"></div>
+      </section>
+    </div>
+
+    <dialog id="profile-dialog" aria-labelledby="profile-title">
+      <form id="profile-form">
+        <div class="section-head"><h2 id="profile-title">{{settings}}</h2><button class="mo-btn" type="button" data-close>{{cancel}}</button></div>
+        <p class="help">{{population}}</p>
+        <div class="profile-fields">
+          <label>{{sex}}
+            <select id="person" class="mo-select">
+              <option value="men">{{men}}</option>
+              <option value="pre">{{pre}}</option>
+              <option value="post">{{post}}</option>
+            </select>
+          </label>
+          <label>{{age}}
+            <select id="age" class="mo-select">
+              <option value="18">18–24</option><option value="25">25–29</option>
+              <option value="30">30–39</option><option value="40">40–49</option>
+              <option value="50">50–59</option><option value="60">60–69</option>
+              <option value="70">70–79</option>
+            </select>
+          </label>
+          <label>{{weight}}<input class="mo-input" id="kg" type="number" min="1" max="500" step="any" inputmode="decimal" required></label>
+          <label>{{phytate}}
+            <select class="mo-select" id="phytate">
+              <option>300</option><option>600</option><option>900</option><option>1200</option>
+            </select>
+          </label>
+          <label>{{activity}}
+            <select class="mo-select" id="pal">
+              <option value="1.4">{{low}}</option><option value="1.6">{{medium}}</option>
+              <option value="1.8">{{active}}</option><option value="2">{{high}}</option>
+            </select>
+          </label>
+          <label>{{custom}}<input id="kcal" class="mo-input" type="number" inputmode="numeric" min="1" max="20000" placeholder="{{auto}}"></label>
+        </div>
+        <p class="help">{{basisNote}}</p>
+        <p class="help">{{phytateNote}}</p>
+        <div class="line"><strong id="preview-energy"></strong><button type="submit" class="mo-btn mo-btn-primary">{{apply}}</button></div>
+      </form>
+    </dialog>
+    <dialog id="detail" aria-labelledby="nutrient-title">
+      <div class="section-head"><h2 id="nutrient-title"></h2><button type="button" class="mo-btn" data-close>{{close}} ×</button></div>
+      <div id="detail-body"></div>
+    </dialog>
+    <dialog id="confirm" aria-labelledby="confirm-title">
+      <h2 id="confirm-title">{{replace}}</h2><p id="confirm-copy"></p>
+      <div class="line"><button class="mo-btn" type="button" data-close autofocus>{{cancel}}</button><button type="button" class="mo-btn mo-btn-primary" id="accept">{{replaceButton}}</button></div>
+    </dialog>
+    <div class="method">
+      <details>
+        <summary>{{guide}}</summary>
+        <h3>{{reading}}</h3>
+        <p>{{meaning}}</p><p>{{uncertainty}}</p>
+        <h3>{{calculation}}</h3>
+        <p>{{formula}}</p><p>{{howMuch}}</p>
+        <h3>{{filesTitle}}</h3>
+        <p>{{filesNote}}</p>
+        <a href="{{requirementsPage}}#planning" data-local target="_blank" rel="noopener">{{lab11}} ↗</a>
+        <a href="{{explorerPage}}" data-local target="_blank" rel="noopener">{{lab12}} ↗</a>
+      </details>
+      <details>
+        <summary>{{sources}}</summary>
+        <p lang="de">Max Rubner-Institut (2025): <a href="https://doi.org/10.25826/Data20251217-134202-0" target="_blank" rel="noopener">Bundeslebensmittelschlüssel (BLS), Version 4.0 — Deutsche Nährstoffdatenbank</a>. Karlsruhe. DOI: 10.25826/Data20251217-134202-0 · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener">CC BY 4.0</a></p>
+        <p>{{dataNote}}</p>
+        <p>{{referenceNote}}</p>
+        <ul>
+          <li><a href="https://www.efsa.europa.eu/sites/default/files/assets/DRV_Summary_tables_jan_17.pdf" target="_blank" rel="noopener">{{efsa}}</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7009052/" target="_blank" rel="noopener">{{chloride}}</a></li>
+          <li><a href="https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf" target="_blank" rel="noopener">{{upper}}</a></li>
+          <li><a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener">{{who}}</a></li>
+        </ul>
+      </details>
+    </div>
+    <script type="application/json" id="plan-copy">{{planningCopy}}</script>
+  </main>

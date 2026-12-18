@@ -33,7 +33,7 @@
   "status": "Planned",
   "partTwo": "02 / Application",
   "tools": "From food to a meal plan",
-  "toolsNote": "Compare nutrients across 7,140 foods. Meal planning and shopping lists will follow in Lab 13.",
+  "toolsNote": "Compare 7,140 foods and put together a basket. See which nutrients it provides and how much remains to reach your plan targets.",
   "footerLinks": "Further links",
   "allLabs": "All Learning Labs",
   "allLabsUrl": "https://philipp-klinz.net/learning-labs/en.html",
@@ -87,8 +87,8 @@
       "Which pulses provide the most protein? How do the rankings change when we compare them per 100 grams, per serving or per 100 kilocalories?"
     ],
     [
-      "Meal planning",
-      "How can different dishes meet energy and nutrient needs over several days? What ingredients and quantities go on the shopping list for that period?"
+      "Food planning",
+      "What does your basket provide over a day or a week? Which foods could close the gaps and what goes on your shopping list?"
     ]
   ],
   "available": "Interactive",

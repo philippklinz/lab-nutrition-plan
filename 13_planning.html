@@ -1,0 +1,247 @@
+<!doctype html>
+<!-- Generated from templates/ and locales/. Edit the sources, then run node tools/render-overview.mjs. -->
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build a basket and see how much it contributes to your daily targets.">
+  <meta name="theme-color" content="#0b1d23">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Food planning – Lab 13 – Nutrition</title>
+  <link rel="alternate" hreflang="de" href="13_nahrungsplanung.html">
+  <link rel="alternate" hreflang="en" href="13_planning.html">
+  <link rel="icon" type="image/svg+xml" href="assets/nutrition-mark.svg">
+  <script src="overview.js"></script>
+  <link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="planning.css">
+  <script defer src="data/bls/catalog.js"></script>
+  <script defer src="data/bls/bcde.js"></script>
+  <script defer src="data/bls/fgh.js"></script>
+  <script defer src="data/bls/kmnp.js"></script>
+  <script defer src="data/bls/qrst.js"></script>
+  <script defer src="data/bls/uvw.js"></script>
+  <script defer src="data/bls/x.js"></script>
+  <script defer src="data/bls/y.js"></script>
+  <script defer src="explorer-model.js"></script>
+  <script defer src="planning-model.js"></script>
+  <script defer src="planning.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap toolbar">
+      <a class="brand" data-theme="dark" href="en.html#planning" data-local aria-label="Nutrition · Back to overview">
+        <img src="assets/nutrition-mark.svg" width="44" height="44" alt="">
+        <strong>Nutrition</strong>
+      </a>
+      <details class="language" name="masthead" data-theme="dark">
+        <summary class="mo-btn"><span class="mo-sr-only">Choose language</span><span class="language-name">English</span><span class="language-code">en</span></summary>
+        <nav aria-label="Choose language">
+          <a href="13_nahrungsplanung.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="13_planning.html" lang="en" hreflang="en" aria-current="page">English</a>
+        </nav>
+      </details>
+      <button class="mo-btn theme" data-theme="dark" type="button" aria-label="Dark mode" title="Dark mode" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="wrap planning" tabindex="-1">
+    <div class="plan-head">
+      <div class="lab-intro">
+        <p class="label">Lab 13 / Application</p>
+        <h1>Food planning</h1>
+        <p>Build a basket and see how much it contributes to your daily targets.</p>
+      </div>
+      <div class="file-actions" id="files" hidden>
+        <input id="file" type="file" accept=".json,application/json" hidden aria-label="Import JSON">
+        <button id="import" class="mo-btn">Import JSON</button>
+        <button id="export" class="mo-btn mo-btn-primary">Export JSON</button>
+      </div>
+    </div>
+    <noscript><p>Calculations require JavaScript. The method and sources are available below.</p></noscript>
+    <p id="status" role="status" hidden>Opening BLS 4.0 …</p>
+    <div id="planner" hidden>
+      <button class="mo-btn" type="button" id="toggle-setup" aria-expanded="false" aria-controls="setup">
+        <span>Edit plan</span><span id="setup-summary"></span>
+      </button>
+      <section id="setup" class="setup" aria-label="Edit reference profile">
+        <label>Plan name<input class="mo-input" type="text" id="plan-name" maxlength="80" placeholder="My weekly plan" autocomplete="off"></label>
+        <label>Days (1–365)<input class="mo-input" type="number" inputmode="numeric" id="days" required min="1" max="365"></label>
+        <div class="basis">
+          <span>Reference profile · 1 person</span>
+          <button type="button" class="mo-btn" id="settings"><span id="basis-summary"></span><span>Edit →</span></button>
+        </div>
+        <button class="mo-btn" id="new">New plan</button>
+      </section>
+      <p class="local-note">This tab only. Export JSON to save before closing or switching languages.</p>
+      <div class="nav-plan" aria-label="Food planning" role="group">
+        <button aria-pressed="true" data-view="basket" aria-controls="basket">Basket</button>
+        <button aria-pressed="false" data-view="balance" aria-controls="balance">Balance</button>
+        <button aria-pressed="false" data-view="shopping" aria-controls="shopping">Shopping list</button>
+      </div>
+      <div id="workspace" data-view="basket">
+        <section id="basket" aria-labelledby="basket-title">
+          <div class="section-head">
+            <h2 id="basket-title">Basket <span id="item-count"></span></h2>
+            <button type="button" class="mo-btn" id="list-button">Shopping list →</button>
+          </div>
+          <p class="help" id="mass-note">Enter the edible weight in grams for the whole period. Check whether a food is raw, cooked or drained.</p>
+          <div class="search-panel" role="search" aria-label="Search foods">
+            <label>Search foods<input id="food-query" type="search" class="mo-input" placeholder="Potatoes, lentils, tofu …" maxlength="100" autocomplete="off"></label>
+            <button type="button" class="mo-btn" id="browse" aria-controls="food-results" aria-expanded="false">Browse</button>
+          </div>
+          <div id="food-results" hidden>
+            <div class="line"><small id="found" role="status"></small><button class="plain" id="hide-results">Close ×</button></div>
+            <div id="matches"></div>
+            <button id="more" class="mo-btn">Show more</button>
+          </div>
+          <div id="basket-items"></div>
+          <div id="empty-basket">
+            <p>Pick a food to get started.</p>
+            <div id="starters"></div>
+            <button id="example" class="plain">Load a five-food example →</button>
+          </div>
+          <p class="help" id="basket-help" hidden>Edit grams directly in the basket. Adding the same entry again increases its quantity.</p>
+          <p class="notice" role="status" id="basket-status"></p>
+          <button id="jump" class="mo-btn mo-btn-primary"></button>
+        </section>
+        <section id="balance" aria-labelledby="balance-title">
+          <div class="summary" data-theme="dark">
+            <div class="section-head">
+              <h2 id="balance-title">Balance</h2>
+              <div id="period" role="group" aria-label="Display period">
+                <button data-daily="false">Total</button>
+                <button data-daily="true">Daily mean</button>
+              </div>
+            </div>
+            <p id="summary-period"></p>
+            <div id="energy"></div>
+            <div id="summary-counts"></div>
+          </div>
+          <div class="balance-filters">
+            <label>Find a nutrient<input class="mo-input" type="search" id="nutrient-query" maxlength="60" placeholder="e.g. B1, calcium"></label>
+            <label>Show
+              <select id="group" class="mo-select">
+                <option value="all">All values</option>
+                <option value="open">Open targets</option>
+                <option value="attention">Values to review</option>
+                <option value="main">Energy and nutrients</option>
+                <option value="vitamins">Vitamins</option>
+                <option value="minerals">Minerals</option>
+                <option value="limits">Limits and other values</option>
+                <option value="unavailable">No BLS data</option>
+              </select>
+            </label>
+          </div>
+          <p class="help">Select a value to see its sources in the basket and possible additions.</p>
+          <div id="totals"></div>
+        </section>
+      </div>
+      <section id="shopping" hidden aria-labelledby="shop-title">
+        <div class="section-head">
+          <h2 id="shop-title">Shopping list</h2>
+          <div class="line">
+            <button class="mo-btn" id="return">Back to plan</button>
+            <button class="mo-btn mo-btn-primary" id="print">Print</button>
+          </div>
+        </div>
+        <p id="shop-name"></p>
+        <p class="help">Weights refer to the preparation in the plan. Add a shopping quantity such as “2 cans” if needed. Checking items off leaves the nutrient totals unchanged.</p>
+        <p class="label" id="shop-count" role="status"></p>
+        <div id="shop-items"></div>
+      </section>
+    </div>
+
+    <dialog id="profile-dialog" aria-labelledby="profile-title">
+      <form id="profile-form">
+        <div class="section-head"><h2 id="profile-title">Edit reference profile</h2><button class="mo-btn" type="button" data-close>Cancel</button></div>
+        <p class="help">The preset is an example for a healthy adult. These EFSA group values cover ages 18 to 79, excluding pregnancy and lactation.</p>
+        <div class="profile-fields">
+          <label>Reference group
+            <select id="person" class="mo-select">
+              <option value="men">Men</option>
+              <option value="pre">Women before menopause</option>
+              <option value="post">Women after menopause</option>
+            </select>
+          </label>
+          <label>Age (years)
+            <select id="age" class="mo-select">
+              <option value="18">18–24</option><option value="25">25–29</option>
+              <option value="30">30–39</option><option value="40">40–49</option>
+              <option value="50">50–59</option><option value="60">60–69</option>
+              <option value="70">70–79</option>
+            </select>
+          </label>
+          <label>Reference weight for protein (kg)<input class="mo-input" id="kg" type="number" min="1" max="500" step="any" inputmode="decimal" required></label>
+          <label>Phytate for zinc (mg/day)
+            <select class="mo-select" id="phytate">
+              <option>300</option><option>600</option><option>900</option><option>1200</option>
+            </select>
+          </label>
+          <label>Activity (PAL)
+            <select class="mo-select" id="pal">
+              <option value="1.4">1.4 · low activity</option><option value="1.6">1.6 · moderately active</option>
+              <option value="1.8">1.8 · active</option><option value="2">2.0 · very active</option>
+            </select>
+          </label>
+          <label>Custom energy (kcal/day)<input id="kcal" class="mo-input" type="number" inputmode="numeric" min="1" max="20000" placeholder="Automatic"></label>
+        </div>
+        <p class="help">The energy table uses age, group and activity. A custom value overrides this estimate. Weight affects protein only.</p>
+        <p class="help">Phytate in whole grains, legumes and seeds can reduce zinc absorption. Compare the four EFSA scenarios. The BLS does not report phytate intake.</p>
+        <div class="line"><strong id="preview-energy"></strong><button type="submit" class="mo-btn mo-btn-primary">Apply</button></div>
+      </form>
+    </dialog>
+    <dialog id="detail" aria-labelledby="nutrient-title">
+      <div class="section-head"><h2 id="nutrient-title"></h2><button type="button" class="mo-btn" data-close>Close ×</button></div>
+      <div id="detail-body"></div>
+    </dialog>
+    <dialog id="confirm" aria-labelledby="confirm-title">
+      <h2 id="confirm-title">Replace the current plan?</h2><p id="confirm-copy"></p>
+      <div class="line"><button class="mo-btn" type="button" data-close autofocus>Cancel</button><button type="button" class="mo-btn mo-btn-primary" id="accept">Replace</button></div>
+    </dialog>
+    <div class="method">
+      <details>
+        <summary>How do I read the balance?</summary>
+        <h3>What does 100% mean?</h3>
+        <p>The plan compares food intake with a group reference. 100% means the plan reaches the reference. This alone cannot establish your nutritional status. For a range, the percentage refers to its lower end. For a limit, the bar shows how much of that limit is used.</p><p>“≥” marks a known subtotal. Traces, measurement limits and missing data leave the exact amount unknown. Daily averages can hide individual peaks. Supplements are excluded. An upper level is not a goal. Some nutrients have no applicable upper level for foods.</p>
+        <h3>How are amounts calculated?</h3>
+        <p>Values per 100 g are multiplied by edible grams and divided by 100. The plan sums contributions across all days. For example, 200 g of cooked lentils at 9.083 g of protein per 100 g contribute 18.166 g. Over seven days this averages about 2.60 g of protein per day.</p><p>Fat and carbohydrate planning amounts use target energy. The shopping list carries the foods and weights from the basket. Conversions to raw weight, packages or millilitres depend on the product. Suggested quantities are arithmetic comparisons for the whole period. You can split a gap across several foods.</p>
+        <h3>What does the JSON file store?</h3>
+        <p>The file includes the plan name, duration, profile, daily references, calculation model, preferences, BLS codes, quantities, notes and check marks. Import recalculates the references and balance from the inputs. The file stays with you. Anyone who receives it can read the profile.</p>
+        <a href="11_requirements.html#planning" data-local target="_blank" rel="noopener">Lab 11 · Nutrient requirements ↗</a>
+        <a href="12_foods.html" data-local target="_blank" rel="noopener">Lab 12 · Food explorer ↗</a>
+      </details>
+      <details>
+        <summary>Sources and calculations</summary>
+        <p lang="de">Max Rubner-Institut (2025): <a href="https://doi.org/10.25826/Data20251217-134202-0" target="_blank" rel="noopener">Bundeslebensmittelschlüssel (BLS), Version 4.0 — Deutsche Nährstoffdatenbank</a>. Karlsruhe. DOI: 10.25826/Data20251217-134202-0 · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener">CC BY 4.0</a></p>
+        <p>BLS tables are compressed for local search. Selection, aliases, conversions and totals are local adaptations. Iodine uses the BLS iodide entry. The vitamin K comparison uses K1. BLS 4.0 lacks selenium and choline.</p>
+        <p>EFSA tables provide average requirements, reference ranges, population reference intakes and adequate intakes. WHO guidance covers salt, sodium and saturated fats. The plan checks selected long-term intake limits. Individual medical needs are outside its scope.</p>
+        <ul>
+          <li><a href="https://www.efsa.europa.eu/sites/default/files/assets/DRV_Summary_tables_jan_17.pdf" target="_blank" rel="noopener">EFSA · Dietary reference values, tables 1–3, 5, 7, 9 and 11 (2017)</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7009052/" target="_blank" rel="noopener">EFSA · Chloride (2019)</a></li>
+          <li><a href="https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf" target="_blank" rel="noopener">EFSA · Upper levels and safe levels of intake (2025)</a></li>
+          <li><a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener">WHO · Healthy diet</a></li>
+        </ul>
+      </details>
+    </div>
+    <script type="application/json" id="plan-copy">{"error":"Could not load the data. Open the complete page in a current browser.","preset":"Example","day":"day","days":"days","kcalDay":"kcal/day","grams":"Amount (g)","add":"Add","remove":"Remove","addSuccess":"Added","showing":"Showing","of":"of","none":"No matches","note":"Shopping note","noteExample":"e.g. 2 cans","checked":"checked","empty":"The basket is empty.","saved":"JSON file created. Keep it for the next import.","ask":"Unsaved entries will be lost. Export your current plan first if needed.","loaded":"Plan imported and recalculated.","invalid":"Check the marked fields.","sampleNote":"Starting quantities for illustration. Add more foods for the period.","period":"Total for","average":"Daily mean over","left":"remaining","unknown":"incomplete","alerts":"review","perDay":"per day","details":"Contributions","suggest":"Compare additions","gapNote":"Extra amount calculated for the whole gap. You can add just a part. Amounts are not serving recommendations.","unknownNote":"At least one amount is missing or unquantified. An exact gap cannot be calculated.","unavailableNote":"BLS 4.0 has no values for this nutrient. Coverage cannot be calculated from this database.","plant":"Plant selection","basket":"In this basket only","sort":"Sort by","density":"Most per 100 g","energy":"Fewest extra kcal","several":"Several targets","scope":"Suggestions start with 87 everyday foods. The plant filter uses an editorial subset. “Several targets” counts other open values for which 100 g provides at least 10% of one daily target.","noMatch":"No additions match these filters. Change filters or search directly in the basket.","fullGap":"For the full gap","portion":"Add from this food (g)","also":"Other targets","overEnergy":"Over energy target","check":"Review limits","remaining":"Remaining","atMax":"No further quantity possible.","known":"Known","missingValue":"Amount unavailable","trace":"Traces","ul":"UL · Tolerable upper intake","safe":"Safe level of intake (no UL)","threshold":"Limits are compared with the daily mean. Single days and other sources may differ.","errors":{"format":"Invalid plan JSON. Your current plan is unchanged.","version":"Incompatible file version, reference model or BLS release.","settings":"Invalid plan settings. Your current plan is unchanged.","items":"Unknown or duplicate food, invalid quantity or shopping note.","size":"The JSON file must be at most 2 MB.","quantity":"The total must be between 1 and 1,000,000 whole grams."},"groups":{"main":"Energy and nutrients","vitamins":"Vitamins","minerals":"Minerals","limits":"Limits and other values","unavailable":"No BLS data"},"status":{"open":"Remaining","met":"Reached","surplus":"Above plan","unknown":"Incomplete","ul":"Above UL","safe":"Above safe level","aboveLimit":"Review limit","aboveRange":"Above range","within":"Within limit","info":"No target"},"types":{"energy":"Planned energy","ai":"Adequate intake (AI)","pri":"Population reference intake (PRI)","range":"Reference intake range","limit":"Guidance limit","adequate":"Safe and adequate intake","info":"For information only"},"names":{"ENERCC":"Energy","PROT625":"Protein","FAT":"Fat","CHO":"Carbohydrate","FIBT":"Dietary fibre","WATER":"Total water","F18:2CN6":"Linoleic acid","F18:3CN3":"α-Linolenic acid","EPA_DHA":"EPA + DHA","VITA":"Vitamin A · RE","THIA":"B1 · Thiamine","RIBF":"B2 · Riboflavin","NIAEQ":"B3 · Niacin equivalents","PANTAC":"B5 · Pantothenic acid","VITB6":"Vitamin B6","BIOT":"B7 · Biotin","FOL":"B9 · Folate equivalents","VITB12":"Vitamin B12","VITC":"Vitamin C","VITD":"Vitamin D","VITE":"Vitamin E","VITK1":"Vitamin K1","CA":"Calcium","FE":"Iron","MG":"Magnesium","K":"Potassium","P":"Phosphorus","ZN":"Zinc","ID":"Iodine · iodide","CU":"Copper","MN":"Manganese","MO":"Molybdenum","CLD":"Chloride","NACL":"Salt","NA":"Sodium","FASAT":"Saturated fat","RETOL":"Retinol","FD":"Fluoride","SUGAR":"Total sugars","ALC":"Alcohol","SELENIUM":"Selenium","CHOLINE":"Choline"},"notes":{"ENERCC":"EFSA group average for age, group and PAL or your own target. Energy values are estimates.","PROT625":"0.83 g per kg reference weight per day. BLS calculates protein from nitrogen.","CHO":"45–60% of target energy at 4 kcal/g. Available carbohydrate excludes fibre.","FAT":"20–35% of target energy at 9 kcal/g.","WATER":"Includes water from food and drinks. 1,000 g of water is roughly one litre.","F18:2CN6":"4% of planned energy at 9 kcal/g.","F18:3CN3":"0.5% of planned energy at 9 kcal/g.","EPA_DHA":"Sum of eicosapentaenoic and docosahexaenoic acids. Plant α-linolenic acid is counted separately.","THIA":"0.1 mg per megajoule of planned energy.","NIAEQ":"1.6 mg niacin equivalents per megajoule of planned energy.","VITD":"The estimate assumes minimal vitamin D production in the skin.","VITA":"Retinol equivalents include provitamin A. The upper limit applies to preformed vitamin A. See retinol.","VITK1":"EFSA bases this value on phylloquinone (K1).","ZN":"This reference depends on the selected phytate intake.","CLD":"Salt provides chloride. Avoid adding salt solely on the basis of this figure.","NACL":"WHO recommends less than 5 g of salt per day. Salt and sodium show the same contribution in different units.","NA":"WHO recommends less than 2,000 mg sodium per day. BLS derives salt equivalents from sodium.","FASAT":"At most 10% of energy. The display uses planned energy and 9 kcal/g.","FD":"The safe intake covers all sources, including swallowed dental care products.","SUGAR":"BLS reports total sugars. This cannot reliably quantify free sugars.","ALC":"This is the quantity of ethanol. There is no intake goal."},"useAmount":"Use this amount"}</script>
+  </main>
+  <footer data-theme="dark">
+    <div class="wrap footer-inner">
+      <p class="footer-signature" lang="en">STATIC BY DESIGN · OPEN ACCESS · OPEN SOURCE<br>NO ACCOUNTS · NO TRACKING</p>
+      <nav class="footer-links" aria-label="Further links">
+        <a href="https://philipp-klinz.net/learning-labs/en.html">All Learning Labs <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/philippklinz/lab-nutrition-plan" lang="en">Source <span aria-hidden="true">↗</span></a>
+        <a href="https://philipp-klinz.net/modern-objectivity-style/" lang="en">Modern Objectivity <span aria-hidden="true">↗</span></a>
+        <a href="LICENSE" rel="license">GPL v2.0</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
