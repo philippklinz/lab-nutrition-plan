@@ -82,10 +82,12 @@ intake or weight prediction. Chapter 09 lists the sources and model limits.
 
 ## Lab 04 · Carbohydrates
 
-Nine chapters compare a raw apple with a boiled potato. Start in plant cells,
-compare open-chain and ring structures, then follow sugars and starch through
-cooking, digestion and absorption. The diagrams use simplified projections
-and symbols. All explanations and worked examples are available offline.
+Ten chapters compare a raw apple with a boiled potato. Start with
+[sugars and starch](04_carbohydrates.html#basics) and follow eight glucose
+units through digestion. Chapter 02 locates sugars and starch in
+[plant cells](04_carbohydrates.html#stores). Later chapters connect molecular
+structure to cooking, digestion and absorption. The diagrams use simplified
+projections and symbols. All explanations and worked examples are available offline.
 
 - [Enzymes](04_carbohydrates.html#pairs) tests three substrates against three
   intestinal enzymes. Two of these enzymes can split maltose.

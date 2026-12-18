@@ -22,7 +22,7 @@
 .specimens .specimen-left { text-anchor: end; }
 .specimens .specimen-right { text-anchor: start; }
 
-.carb-stage, .plant-overview {
+.carb-stage, .plant-overview, .carb-examples {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   border: 1px solid var(--mo-border-strong);
@@ -66,17 +66,29 @@
 .carbohydrates .notes details:only-child { grid-column: 1 / -1; }
 .carbohydrates .notes p { max-width: 78ch; }
 
-/* Chapter 01. Keep the labelled section visible above the storage comparison. */
+/* Keep each example beside its explanation, or directly above it on mobile. */
+.carb-examples { gap: 1px 0; background: var(--mo-border); }
+.carb-examples .carb-reading {
+  align-self: stretch;
+  display: grid;
+  align-content: center;
+  background: var(--mo-surface);
+}
+.carb-examples p { margin: 0; font-size: 1.0625rem; }
+.carb-examples .carb-plate { padding-block: 1.25rem; }
+.carb-examples svg { max-width: 29rem; }
+.carb-examples text, :is(#basics, #stores) .carb-plate text { font-size: 20px; }
+
+/* Keep the labelled cell visible above the storage comparison. */
 .plant-overview figure { border: 0; width: auto; max-width: none; margin: 0; }
 .plant-overview svg { max-width: 32rem; }
 .plant-overview figcaption { color: #b7cfd5; font-size: .9375rem; max-width: 48ch; text-align: center; }
 .plant-overview dl, .plant-overview dd { margin: 0; }
 .plant-overview dl div { border-top: 1px solid var(--mo-border); margin-top: .75rem; padding-top: .75rem; }
 .plant-overview dt { color: var(--mo-accent-active); font-weight: 700; }
-.plant-comparison { margin: 2rem 0 1.15rem; font-size: clamp(1.45rem, 2.2vw, 2rem); line-height: 1.25; text-wrap: balance; }
-#stores .carb-plate text { font-size: 20px; }
-#stores .carb-stage .carb-reading { align-self: start; }
-#stores .carb-buttons { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+.carb-comparison { margin: 2rem 0 1.15rem; font-size: clamp(1.45rem, 2.2vw, 2rem); line-height: 1.25; text-wrap: balance; }
+:is(#basics, #stores) .carb-stage .carb-reading { align-self: start; }
+:is(#basics, #stores) .carb-buttons { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
 
 /* The gap before a glucose unit opens when its bond is hydrolysed. */
 .split-chain { isolation: isolate; display: flex; width: 100%; justify-content: center; gap: 2%; margin-block: 1rem; }
@@ -124,21 +136,21 @@
 .food-chart p { margin: 1.25rem 0 0; font-size: .94rem; color: #bfd9de; }
 
 @media (max-width: 60rem) {
-  .carb-stage, .plant-overview { grid-template-columns: minmax(0, 1fr); }
+  .carb-stage, .plant-overview, .carb-examples { grid-template-columns: minmax(0, 1fr); }
   .sugar-comparison { display: block; margin: .75rem 0 0; }
   .carb-plate [data-picture] { max-width: 24rem; }
-  .plant-overview svg { max-width: 26rem; }
-  #stores .carb-stage .carb-reading { display: contents; }
-  #stores .assignment { grid-row: 1; margin: 0; padding: var(--inset); }
-  #stores .carb-buttons { padding: var(--inset) var(--inset) 0; }
-  #stores [data-copy] { margin: 0; padding: var(--inset); }
+  .plant-overview svg, .carb-examples svg { max-width: 26rem; }
+  :is(#basics, #stores) .carb-stage .carb-reading { display: contents; }
+  :is(#basics, #stores) .assignment { grid-row: 1; margin: 0; padding: var(--inset); }
+  :is(#basics, #stores) .carb-buttons { padding: var(--inset) var(--inset) 0; }
+  :is(#basics, #stores) [data-copy] { margin: 0; padding: var(--inset); }
 }
 @media (max-width: 38rem) {
   .carb-plate { padding: .85rem; gap: .75rem; }
   .carb-buttons .mo-btn { padding-inline: .6rem; }
-  #stores .carb-plate { padding-inline: .5rem; }
-  #stores .carb-buttons { gap: .3rem; padding-inline: .55rem; }
-  #stores .carb-buttons .mo-btn { padding-inline: .15rem; }
+  :is(#basics, #stores) .carb-plate { padding-inline: .5rem; }
+  :is(#basics, #stores) .carb-buttons { gap: .3rem; padding-inline: .55rem; }
+  :is(#basics, #stores) .carb-buttons .mo-btn { padding-inline: .15rem; }
   .unit-key { gap: .4rem .8rem; font-size: .875rem; }
   .specimens text { font-size: 22px; }
   .carb-plate dl div { font-size: .94rem; }
