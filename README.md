@@ -27,6 +27,9 @@ current chapter while scrolling and shows the full list on demand. The
 content keeps the full page width. On smaller screens the button keeps
 the chapter number and the menu still lists every title.
 
+[How we build a learning lab](#how-we-build-a-learning-lab) explains the teaching
+method and the intended depth, using Lab 06 as a worked example.
+
 ## Lab 01 · Digestion
 
 Follow a bite of bread through seven stations or select any organ in the drawing.
@@ -135,6 +138,183 @@ levels. The page marks choices and numerical answers locally. Readers assess
 written explanations with criteria and worked solutions. Separate scores show
 both contributions. No answers or marks are stored by the lab. Static examples,
 questions and solutions remain readable when JavaScript is disabled.
+
+## How we build a learning lab
+
+Two foods each provide 8 g of protein. Do they contain the same proteins?
+
+A reader can answer that question by the end of [the first chapter](06_proteins.html#protein).
+A food label gives the total mass of a family of molecules. It leaves out which
+amino acids are present and how they are arranged. A few chapters later, the
+reader can build two different chains with the same mass and explain exactly
+why weighing them cannot settle the question.
+
+That progression is the design goal. **Start where a reader with no background
+in the subject can enter. Finish where they can reason independently about
+an unfamiliar problem at undergraduate level.** For a given topic, that means
+being able to explain a mechanism in ordinary language, work through its
+mathematics, predict an outcome and defend a conclusion against alternatives.
+Lab 06 is the worked example for future labs. The earlier labs vary in scope.
+
+### Plan backwards from what the reader should be able to do
+
+Before choosing a striking illustration, write down a problem the reader should
+eventually be able to solve. For example, a measurement shows less of a
+particular protein inside a cell. Has the cell broken it down? What else could
+explain the result? What would you measure next?
+
+Work backwards through the reasoning. The reader needs to distinguish an
+amount from a rate, understand how a cell makes and exports proteins, and
+know how to follow a group of molecules over time. Each of those ideas has
+prerequisites of its own. Write them down until the starting point is familiar.
+Then teach the ideas in the opposite order.
+
+Here is how the 32 chapters of Lab 06 fit together.
+
+| Chapters | Question | What the reader can do afterwards |
+| --- | --- | --- |
+| [01–06](06_proteins.html#protein) | What is a protein made of? | Read a structural formula, identify a side chain, count bonds and calculate the molar mass of a short chain. |
+| [07–12](06_proteins.html#backbone) | How can a chain acquire a shape? | Explain which bonds can turn, reason about folding stability and distinguish unfolding from breaking the chain. |
+| [13–18](06_proteins.html#binding) | How does shape affect function? | Predict binding and reaction rates, compare inhibition models and explain how a change at one position can affect a whole cell. |
+| [19–24](06_proteins.html#information) | Who specifies the sequence, and where does the protein go? | Read a short genetic message, follow a protein through the cell and interpret a time series. |
+| [25–32](06_proteins.html#digestion) | What becomes of dietary protein? | Follow the building blocks into the body, compare protein sources and judge what a nutrition study supports. |
+
+The chapter count follows the explanation. If a reader has to accept three
+unfamiliar ideas to understand one sentence, make room to teach those ideas.
+If two chapters answer the same question with the same reasoning, combine
+them. A useful way to check the order is to ask what becomes possible in the
+next chapter because of what the reader has just learned.
+
+### Build a chapter around one step in the reasoning
+
+1. **Start with a question the reader can understand.** A lentil and a tendon
+   give us a reason to ask what a protein is. Answer that first question early.
+   The rest of the chapter can then explain how the answer works.
+2. **Introduce the objects and the notation.** Explain what an atom is, what
+   a line between two atoms represents and which part of an amino acid can
+   vary. When a familiar symbol takes on a new meaning, say so at the point of
+   use. The letter G in a peptide sequence stands for glycine. In a genetic
+   message it stands for guanine.
+3. **Explain the mechanism.** Follow what changes, what stays the same and
+   why. In [heat and hydrolysis](06_proteins.html#heat), trace the connections
+   between the same coloured units through all three drawings. A reader can
+   see where the chain changes shape and where a bond actually breaks.
+4. **Work through a complete example.** State the assumptions, show the
+   intermediate steps and keep the units visible. Give the reader a way to
+   check the result, such as reversing a calculation or testing a limiting case.
+5. **Change one condition.** Ask for a prediction or explanation before
+   revealing the reasoning. A wrong prediction should help the reader locate
+   the particular step they need to revisit.
+
+A familiar phenomenon can open a chapter or help the reader test an idea.
+For example, the observation that an egg sets when heated becomes useful once
+the reader can explain which molecular connections survive the change.
+
+### Make the mathematics earn its place
+
+Consider the [peptide builder](06_proteins.html#sequence). Glycine (G),
+alanine (A) and serine (S) have rounded molar masses of 75, 89 and 105 g/mol
+in the example. Together the free amino acids account for 269 g/mol.
+
+To join three units in an open chain takes two links. Compared with the free
+amino acids, the linked product contains fewer atoms by the equivalent of one
+water molecule per link. Water contributes about 18 g/mol. The chain GAS
+therefore has a molar mass of 269 − 2 × 18 = **233 g/mol**. Adding the two
+water equivalents back recovers 269 g/mol. This calculation accounts for the
+atoms. The cell's mechanism for assembling the chain is a separate question.
+
+Now reverse GAS to SAG. What molar mass do you predict? The order changes, while
+the inventory of atoms stays the same. This gives a concrete reason why a
+mass measurement alone cannot recover the sequence. A reader who can explain
+that result can also derive the general rule for an open chain of *n* units
+with unmodified ends. Each unit after the first adds one link, giving *n* − 1
+links in total.
+
+At greater depth, the same care applies to equations. In
+[enzyme kinetics](06_proteins.html#kinetics), first identify the processes
+that create and remove the enzyme–substrate complex. Explain when their rates
+approximately balance. Only then derive the rate equation and ask what the
+curve predicts at very low and very high substrate concentrations. The
+assumptions tell the reader when the equation is useful.
+
+### Give each visual a job
+
+A diagram should make a specific relationship easy to inspect. Label the
+parts used in the explanation, account for colours and symbols, and say
+which dimensions or shapes are schematic. Keep the same visual identity for
+the same object across successive views. A reader should be able to point to
+the feature that supports the explanation.
+
+Use **view** or **compare** when a control changes the illustration. Reserve
+**try it** for a model in which the reader can vary an input, predict a result
+and inspect what happened. In [protein quality](06_proteins.html#quality),
+the reader varies the share of protein from each source. The two curves show
+why the limiting amino acid group can change. Explain why the control refers
+to grams of protein, how the two ratios are calculated and which other amino
+acids would be needed to assess a real food fully.
+
+### Separate background knowledge from evidence
+
+Each chapter ends with two expandable lists, side by side where space permits.
+
+- **Related knowledge (Querwissen)** names a topic from another discipline
+  and explains what it helps the reader do here. “Exponential functions” gives
+  the reader a search term. Connecting it to the fraction of labelled protein
+  remaining after equal time intervals gives them a reason to look it up.
+- **Sources and further reading** gives the reader a way to check a claim,
+  inspect the
+  original measurements or pursue a more detailed treatment. Distinguish
+  published measurements from invented teaching values in the explanation
+  itself.
+
+Keep the reasoning needed for the current chapter on the page. For example,
+the [half-life chapter](06_proteins.html#tracing) shows how a logarithm lets
+us solve for time. Its background list can point to the wider mathematics of
+exponential functions. A reader should know exactly what to look up if that
+step is still unfamiliar.
+
+### Test understanding at three levels
+
+Short chapter questions give immediate feedback. The [final tests](06_proteins.html#assessment)
+occupy a separate section after the full course. Their difficulty increases
+through the kind of reasoning required.
+
+| Level | What a good answer demonstrates |
+| --- | --- |
+| Grade 5 | Explain a familiar example in your own words, distinguish two everyday observations or count the links in a simple chain. |
+| Matura / Abitur | Connect several concepts, interpret a representation or carry out a calculation with a new sequence and the correct units. |
+| Bachelor’s level | Choose and justify a model, analyse unfamiliar data, consider alternative explanations and propose a measurement that could distinguish them. |
+
+Return to the problem of protein loss inside a cell. The reader now has time
+series for intact labelled protein inside cells and in the surrounding fluid.
+The task asks for two estimates of half-life, an explanation of their
+difference and a control for a possible measurement error. A correct number
+earns only part of the credit. The reader must also explain what was measured
+and which conclusions depend on the model.
+
+Write the marking criteria alongside the task. Give separate credit for the
+calculation, the interpretation and the proposed check where appropriate.
+The browser can mark numerical answers and choices. For written reasoning,
+provide a worked solution, explicit criteria and a link back to the relevant
+chapter. Show the two contributions to the score separately. These are
+self-assessments of the material covered. They do not certify a degree.
+
+### Review the whole path
+
+When several authors divide the work, agree on the chapter order, shared
+examples, symbols and final tasks before writing individual sections. Read
+across the joins afterwards. Check where each term first appears and whether
+a later task quietly assumes a step that nobody explained.
+
+In both languages, check that the text, diagram, initial values and interactive
+results agree. Lab 06 uses the same [calculation code](protein-model.js) for
+static examples and live controls. Verify the numbers independently as well.
+Then read the chapter on a narrow screen and with scripts disabled.
+
+The last editorial check is simple. Pick an unfamiliar case, close the worked
+solution and ask the reader to explain what they expect to happen, why they
+expect it and what evidence would change their mind. If the explanation
+breaks down, find the earliest missing step and improve the teaching there.
 
 ## Editing
 
