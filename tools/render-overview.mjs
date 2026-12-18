@@ -136,6 +136,8 @@ function overviewFields(edition, fields, topics) {
           </article>`;
   });
   return {
+    tools: fields.tools.replace('\n', ' <br>'),
+    guidePortrait: read('assets/elsie-widdowson.svg').trimEnd(),
     topics: entries.slice(0, 11).join('\n          '),
     applications: entries.slice(11).join('\n          ')
   };

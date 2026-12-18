@@ -52,10 +52,27 @@
         </div>
       </div>
     </section>
-    <section class="band application" id="anwendung" aria-labelledby="tools">
+    <section class="band application" id="anwendung" data-theme="dark" aria-labelledby="tools">
       <div class="wrap">
-        <p class="label">{{partTwo}}</p>
-        <h2 id="tools">{{tools}}<span>.</span></h2>
+        <div class="application-head">
+          <div>
+            <p class="label">{{partTwo}}</p>
+            <h2 id="tools">{{tools}}<span>.</span></h2>
+          </div>
+          <figure class="guide">
+            <details class="guide-dialogue">
+              <summary aria-labelledby="guide-name guide-role" aria-describedby="guide-action guide-greeting">
+                <span class="mo-sr-only" id="guide-action">{{guideAction}}</span>
+                {{guidePortrait}}
+              </summary>
+              <p class="guide-speech" id="guide-greeting">{{guideGreeting}}</p>
+            </details>
+            <figcaption>
+              <strong id="guide-name">Elsie Widdowson</strong>
+              <span id="guide-role">{{guideRole}}</span>
+            </figcaption>
+          </figure>
+        </div>
         <p class="description">{{toolsNote}}</p>
         <div class="catalog">
           {{applications}}

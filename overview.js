@@ -11,6 +11,37 @@
   const getTheme = () => theme || (device.matches ? 'dark' : 'light');
   page.dataset.theme = getTheme();
 
+  // Keep the native disclosure for touch and for readers without JavaScript.
+  function setupGuide(dialogue) {
+    const section = dialogue.closest('.application');
+    let hovered = matchMedia('(hover: hover)').matches && section.matches(':hover');
+    if (hovered) dialogue.open = true;
+    section.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'touch') return;
+      hovered = true;
+      dialogue.open = true;
+    });
+    function leaveSection(event) {
+      if (event.pointerType === 'touch') return;
+      hovered = false;
+      if (!section.querySelector(':focus-visible')) dialogue.open = false;
+    }
+    section.addEventListener('pointerleave', leaveSection);
+    section.addEventListener('pointercancel', leaveSection);
+    section.addEventListener('focusin', event => {
+      if (event.target.matches(':focus-visible')) dialogue.open = true;
+    });
+    section.addEventListener('focusout', event => {
+      if (!hovered && !section.contains(event.relatedTarget)) dialogue.open = false;
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') dialogue.open = false;
+    });
+    document.addEventListener('pointerdown', event => {
+      if (event.pointerType === 'touch' && !dialogue.contains(event.target)) dialogue.open = false;
+    });
+  }
+
   // Keep the address of the last explicit jump intact while the reader scrolls.
   function trackChapter(masthead, menu) {
     const links = [...menu.querySelectorAll('nav a')];
@@ -51,6 +82,8 @@
     const toggle = document.querySelector('.theme');
     const layouts = document.querySelector('.switch');
     const catalog = document.querySelector('.learning .catalog');
+    const dialogue = document.querySelector('.guide-dialogue');
+    if (dialogue) setupGuide(dialogue);
 
     function updateLinks() {
       for (const link of document.querySelectorAll('.language a, a[data-local]')) {
