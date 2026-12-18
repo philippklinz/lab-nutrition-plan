@@ -35,11 +35,17 @@ function render(edition, page) {
   }
   const lab = Object.hasOwn(labs, page);
   const extra = lab ? JSON.parse(read(`locales/${page}.${edition.lang}.json`)) : {};
-  if (page === 'protein') {
-    const part = name => JSON.parse(read(`locales/proteins/${name}.${edition.lang}.json`));
-    extra.modules = ['foundations','structure','function','synthesis','nutrition'].map(part);
+  const course = page === 'protein' || page === 'fats';
+  if (course) {
+    const folder = page === 'protein' ? 'proteins' : 'fats';
+    const blocks = page === 'protein' ? ['function','synthesis'] : ['transport','energy'];
+    const part = name => JSON.parse(read(`locales/${folder}/${name}.${edition.lang}.json`));
+    const common = JSON.parse(read(`locales/course.${edition.lang}.json`));
+    Object.assign(extra,common,{exam:{ ...common.exam, title: extra.testTitle }});
+    extra.modules = ['foundations','structure',...blocks,'nutrition'].map(part);
     extra.tests = part('assessment');
     extra.figures = part('figures');
+    if (page === 'fats') extra.exercises = part('experiments');
   }
   const fields = escape({ ...copy, ...extra });
   fields.description = lab ? fields.intro : fields.note + ' ' + fields.toolsNote;
@@ -49,7 +55,7 @@ function render(edition, page) {
   fields.dePage = editions[0][page];
   fields.enPage = editions[1][page];
   fields.extras = lab ? `
-  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="lab.css">${course ? `\n  <link rel="stylesheet" href="course.css">\n  <script defer src="assessment.js"></script>` : ''}
   <link rel="stylesheet" href="${page}.css">${['energy', 'carbohydrates', 'fats', 'protein'].includes(page) ? `\n  <script defer src="${page}-model.js"></script>` : ''}
   <script defer src="${page}.js"></script>` : '';
   if (page === 'metabolism') fields.extras += `

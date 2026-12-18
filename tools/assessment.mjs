@@ -1,4 +1,4 @@
-import { chapterNumber, chapterOpening } from '../chapters.mjs';
+import { chapterNumber, chapterOpening } from './chapters.mjs';
 
 function dataTable(rows) {
   const [headers,...body] = rows;

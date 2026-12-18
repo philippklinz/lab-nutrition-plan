@@ -1,58 +1,22 @@
-/* Lab 05. The shared masthead, cover layout and chapters come from lab.css. */
-@font-face {
-  font-family: "Liberation Serif Web";
-  src: url("vendor/modern-objectivity-overview/fonts/liberation/LiberationSerifWeb-Regular.math.woff2") format("woff2");
-  font-display: swap;
-  unicode-range: U+2100-214F, U+2200-22FF;
-}
-.fats {
-  --gold: #ffcd72;
-  --mint: #79efda;
-  --inset: clamp(1.1rem, 2.45vw, 2.1rem);
-  overflow-wrap: anywhere;
-}
-.fats .chapter { font-family: "Liberation Sans Web", "Liberation Serif Web", var(--mo-font); }
-.fats svg { display: block; width: 100%; }
-.fats text { font-family: var(--mo-font); font-weight: 700; }
-.fat-cover { margin: 0; border: 0; }
-.fat-stage {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-  border: 1px solid var(--mo-border-strong);
-  background: var(--mo-surface);
-}
-.fat-plate {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  place-content: center;
-  justify-items: center;
-  gap: 1.25rem;
-  padding: var(--inset);
-  color: #e2f5fa;
-  background-color: #0e2028;
-  background-image: linear-gradient(#84bdb911 1px, transparent 1px), linear-gradient(90deg, #84bdb911 1px, transparent 1px);
-  background-size: 24px 24px;
-  background-position: center;
-}
-.fat-plate [data-plate] { width: min(100%, 31rem); }
-.fat-reading { min-width: 0; align-self: center; padding: var(--inset); }
-.fat-task { color: var(--mo-muted); margin: 0 0 1.35rem; }
-.fat-task strong { color: var(--mo-accent-active); margin-right: .25rem; }
-.fat-buttons { display: flex; gap: .45rem; flex-wrap: wrap; }
-.fat-buttons .mo-btn { flex: 1 1 auto; min-width: 0; white-space: normal; padding-inline: .75rem; }
-.fat-stage [aria-pressed="true"] { border-color: var(--mo-accent); background: var(--mo-accent-light); color: var(--mo-accent-active); }
-.fat-reading [data-caption] { margin-top: 1.4rem; }
-.fat-reading [data-caption] p, .fat-insight p { margin: 0; font-size: 1.0625rem; }
-.fat-reading h3, .fat-insight h3 { font-size: 1.3rem; line-height: 1.3; }
-.fat-insight { margin: 1.8rem 0 1.5rem; max-width: 85ch; }
-.fats .notes { margin-bottom: 0; }
-.fats .notes details:only-child { grid-column: 1 / -1; }
-.fats .notes p { max-width: 78ch; }
-.fat-range { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .4rem; align-items: center; font-weight: 700; margin-bottom: 1rem; }
-.fat-range input { grid-column: 1 / -1; width: 100%; min-height: 44px; margin: 0; cursor: pointer; accent-color: var(--mo-accent); }
-.fat-range output { font: 700 1.35rem var(--mo-mono); color: var(--mo-accent-active); }
-.fat-response { margin: 1rem 0; padding: .8rem 1rem; border-left: 3px solid var(--mo-accent); background: var(--mo-surface-2); font-weight: 700; }
-.fat-response::first-letter { text-transform: uppercase; }
+/* Lab 05. Course layout and the three assessments are shared with Lab 06. */
+.fat-task, .fat-plate [data-caption] { font-size:1rem; line-height:1.55; margin:0; }
+.fat-task strong { color:var(--mint); margin-right:.25rem; }
+.fat-plate [data-caption] strong { display:block; margin-bottom:.35rem; font-size:1.15rem; color:var(--mint); }
+.fat-plate [data-plate]:not([hidden]) + [data-plate]:not([hidden]) { margin-top:1.35rem; }
+.fat-plate [data-plate] svg { margin:0 auto 1.15rem; max-width:27rem; }
+.fat-buttons { display:flex; gap:.45rem; flex-wrap:wrap; }
+.fat-buttons .mo-btn { flex:1 1 auto; min-width:0; white-space:normal; padding-inline:.75rem; }
+.fat-stage [aria-pressed="true"] { border-color:var(--mint); background:#183f43; color:var(--mint); }
+.fat-numbers .fat-tally { padding-block:.55rem; }
+.fat-numbers .fat-tally + .fat-tally { border-top:1px solid #37555c; }
+.fat-numbers .fat-tally > span { min-width:0; flex:1 1 10rem; }
+.fat-numbers .fat-tally b { font-size:1rem; margin-left:auto; }
+.fat-range { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.4rem; align-items:center; font-weight:700; margin-bottom:.7rem; }
+.fat-range input { grid-column:1 / -1; width:100%; min-height:44px; margin:0; cursor:pointer; accent-color:var(--mint); }
+.fat-range output { font:700 1rem/1.5 var(--mo-mono); color:var(--mint); }
+.fat-response { margin:1rem 0; padding:.8rem 1rem; border-left:3px solid var(--mint); background:var(--mo-surface-2); font-weight:700; }
+.fat-response::first-letter { text-transform:uppercase; }
+.fat-plate [data-controls] .fat-task { margin-bottom:1.25rem; }
 
 /* Measurements and atom counts */
 .fat-metrics, .fat-comparison, .fat-samples { width: 100%; }
@@ -126,17 +90,6 @@
 .fat-bar[data-nutrient="fat"] [aria-hidden] span { background: var(--mint); }
 .fat-comparison p { margin: 1rem 0; font-size: .94rem; color: #bfd9de; }
 
-@media (max-width: 60rem) {
-  .fat-stage { grid-template-columns: minmax(0, 1fr); }
-  .fat-plate [data-plate] { max-width: 25rem; }
-  /* Keep the display and its controls together on narrow screens. */
-  .fat-reading { display: contents; }
-  .fat-task { grid-row: 1; padding: var(--inset); margin: 0; }
-  .fat-reading > [data-controls] { padding: var(--inset); }
-  .fat-reading > [aria-live] { padding: 0 var(--inset) var(--inset); }
-  .fat-reading [data-caption]:not([hidden]) { margin-top: 0; }
-  .fat-reading [data-caption]:not([hidden]) + [data-caption]:not([hidden]) { margin-top: 1.4rem; }
-}
 @media (max-width: 38rem) {
   .fat-plate { padding: .85rem; gap: .75rem; }
   .fat-buttons .mo-btn { padding-inline: .6rem; }

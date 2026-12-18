@@ -28,7 +28,7 @@ for (const edition of pages) {
     test(`${file} · menu and text share every chapter in reading order`, () => {
       const chapters = [...main.matchAll(/<section class="chapter" id="([^"]+)"[^>]*>\s*<div class="chapter-text">\s*<p class="label">(\d+) \/ ([^<]+)<\/p>/g)];
       const entries = [...header.matchAll(/<a href="#([^"]+)"><b>(\d+)<\/b> <span>([^<]+)<\/span>/g)];
-      assert.equal(chapters.length, ({ carbohydrates: 10, protein: 33 })[topics[lab]] ?? 9);
+      assert.equal(chapters.length, ({ carbohydrates: 10, fats: 31, protein: 33 })[topics[lab]] ?? 9);
       assert.deepEqual(entries.map(row => row.slice(1)), chapters.map(row => row.slice(1)));
       // In-page shortcuts can skip ahead or go back, but must not duplicate the next heading.
       for (const [i, chapter] of chapters.entries()) {

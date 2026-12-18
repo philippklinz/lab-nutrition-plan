@@ -63,6 +63,34 @@
     return result;
   }
 
+  function exercise(stage,values) {
+    const id = stage.closest('.chapter').id;
+    const output = Fats.exercises[id](values);
+    if (id === 'acid') {
+      const x = 52+85*(values.ph-2.8);
+      const y = 179-1.42*output.ionised;
+      stage.querySelector('[data-ph]').setAttribute('transform',`translate(${x} ${y})`);
+    }
+    if (id === 'delivery') {
+      stage.querySelector('[data-tracer]').setAttribute('points',Fats.tracer(values.clearance).join(' '));
+    }
+    if (id === 'evidence') {
+      const {expected,lower,upper} = output;
+      stage.querySelector('[data-baseline]').setAttribute('width',values.baseline);
+      stage.querySelector('[data-interval]').setAttribute('d',`M${lower} 97v18m0 -9H${upper}m0 -9v18`);
+      stage.querySelector('[data-estimate]').setAttribute('cx',expected);
+    }
+    if (id === 'emulsion') {
+      for (const layer of stage.querySelectorAll('[data-division]')) {
+        layer.setAttribute('opacity',Number(layer.dataset.division) === values.division ? 1 : 0);
+      }
+    }
+    if (id === 'conclusion') {
+      stage.querySelector('[data-time]').setAttribute('transform',`translate(${74+72*values.hour} 0)`);
+    }
+    return Object.fromEntries(Object.entries(output).map(([key,value])=>[key,display.format(value)]));
+  }
+
   function experiment(stage, calculate) {
     const inputs = stage.querySelectorAll('input');
     const presets = stage.querySelectorAll('[data-set]');
@@ -113,9 +141,12 @@
 
   const models = { saturation, melting, oxidation, portion };
   for (const stage of document.querySelectorAll('.fat-stage')) {
-    const calculate = models[stage.closest('.chapter').id];
+    const controls = stage.querySelector('[data-controls]');
+    if (!controls) continue;
+    const id = stage.closest('.chapter').id;
+    const calculate = Fats.exercises[id] ? exercise : models[id];
     if (calculate) experiment(stage,calculate);
     else views(stage);
-    stage.querySelector('[data-controls]').hidden = false;
+    controls.hidden = false;
   }
 })();

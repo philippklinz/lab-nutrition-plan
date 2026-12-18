@@ -1,0 +1,316 @@
+[
+  {
+    "id": "essential",
+    "short": "Essential fatty acids",
+    "title": "If your body can make fat, why do you need fatty acids from food?",
+    "lead": "Your cells can make palmitate and extend its chain. Some of the functions of fatty acids also depend on the exact positions of their double bonds.",
+    "body": "Fatty acids that your body needs and must obtain from food are called essential fatty acids. They include linoleic acid (LA) from the omega-6 family and α-linolenic acid (ALA) from the omega-3 family.",
+    "steps": [
+      [
+        "Two missing enzymes",
+        "An enzyme that introduces a double bond into a fatty acid chain is called a desaturase. Human Δ9 desaturase can turn a stearic acid chain into an oleic acid chain. Counting from the carboxyl end, the new double bond lies between C9 and C10. Making linoleic acid would require another bond at Δ12 and making α-linolenic acid would require a further one at Δ15. We lack the desaturases for those two steps."
+      ],
+      [
+        "Staying in the same omega family",
+        "Your cells can modify a chain supplied by food. They can add two carbon atoms at the carboxyl end and introduce further double bonds on that side of the existing ones. The distance from the methyl end to the first double bond stays the same. In this way, linoleic acid can give rise to a longer omega-6 fatty acid called arachidonic acid."
+      ],
+      [
+        "From precursor to membrane component",
+        "A series of reactions converts ALA into eicosapentaenoic acid (EPA, 20:5 n−3) and then into docosahexaenoic acid (DHA, 22:6 n−3). Only a small fraction of ALA undergoes this conversion. The phospholipids in the retina of the eye are particularly rich in DHA. Several different molecules can therefore share the label “omega-3”."
+      ]
+    ],
+    "example": [
+      "Which omega-3 fatty acid does rapeseed oil supply?",
+      "The Norwegian food composition table Matvaretabellen lists 7.7 g of ALA, 0 g of EPA and 0 g of DHA per 100 g of rapeseed oil. So 10 g of this oil supplies 7.7 g × 0.10 = 0.77 g of ALA. The table alone cannot tell you how much DHA any one person will make from it."
+    ],
+    "check": [
+      "Counting from the carboxyl end, an 18-carbon chain has its last double bond at Δ12. Where will that bond be after the chain gains two carbons at the carboxyl end? Which family will the chain belong to?",
+      "The bond moves to Δ14 in the new numbering. The distance from the methyl end stays the same because 20 − 14 = 18 − 12 = 6. The chain still belongs to the omega-6 family."
+    ],
+    "related": [
+      [
+        "Plant physiology",
+        "Plants have Δ12 and Δ15 desaturases. These enzymes explain how both essential fatty acids form in the seeds of oilseed rape."
+      ],
+      [
+        "Sensory physiology",
+        "The light-sensitive cells of the retina contain closely stacked membranes. Studying these membranes helps explain the role of DHA in vision."
+      ]
+    ],
+    "sources": [
+      [
+        "Sidorkiewicz (2024) · Interconversion of polyunsaturated fatty acids, section 2",
+        "https://www.mdpi.com/2072-6643/16/22/3937"
+      ],
+      [
+        "NIH Office of Dietary Supplements · Omega-3 Fatty Acids",
+        "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
+      ],
+      [
+        "Matvaretabellen · Fatty acids in rapeseed oil",
+        "https://www.matvaretabellen.no/en/oil-rapeseed/"
+      ]
+    ]
+  },
+  {
+    "id": "labels",
+    "short": "Nutrition labels",
+    "title": "How can butter be 82% fat yet get 99% of its energy from fat?",
+    "lead": "Matvaretabellen lists 82 g of fat in 100 g of butter. That makes fat 82% of the mass. The water in butter adds weight too, but supplies no energy.",
+    "body": "To calculate a percentage, divide the part by the whole and multiply by 100. What counts as the whole depends on your question.",
+    "steps": [
+      [
+        "Reading “of which”",
+        "In the EU, nutrition labels normally give values per 100 g or 100 ml of food. Under “fat” you will see “of which saturates”. In our butter, that means 52 g of saturated fatty acids per 100 g. The 82 g of fat already includes them. Adding the two figures would count the saturated fatty acids twice."
+      ],
+      [
+        "Finding the saturated share of fatty acids",
+        "The detailed table lists four groups separately. Saturated, monounsaturated, polyunsaturated and trans fatty acids add up to 52 + 19.8 + 1.8 + 2.4 = 76 g. Of these, 52 ÷ 76 × 100 ≈ 68.4% are saturated by mass. Why is this less than the 82 g of total fat? A triglyceride also contains a glycerol backbone."
+      ],
+      [
+        "Calculating energy from fat",
+        "Kilojoules (kJ) and kilocalories (kcal) are two units of energy. EU labelling rules use 37 kJ or 9 kcal per gram of fat. The factors are rounded, so calculate each value directly from the amount of fat. The energy total for the whole food includes contributions from other nutrients too."
+      ]
+    ],
+    "example": [
+      "The share of energy from fat in butter",
+      "The 82 g of fat provides 82 × 37 = 3,034 kJ or 82 × 9 = 738 kcal. The table gives a total of 744 kcal per 100 g of butter. The percentage of energy from fat is therefore 738 ÷ 744 × 100 ≈ 99.2%."
+    ],
+    "check": [
+      "Per 100 g, a soup provides 90 kcal and contains 4 g of fat, of which 1 g is saturated. What percentage of its energy comes from fat?",
+      "The 4 g of fat supplies 4 × 9 = 36 kcal. That is 36 ÷ 90 × 100 = 40% of the energy. The 4 g already includes the saturated fatty acids."
+    ],
+    "related": [
+      [
+        "Percentages",
+        "The denominator of a fraction gives the reference quantity. Writing down its unit helps you see whether you are dividing mass by mass or energy by energy."
+      ]
+    ],
+    "sources": [
+      [
+        "Regulation (EU) No 1169/2011 · Articles 30 to 32 and Annexes XIV and XV",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ],
+      [
+        "Matvaretabellen · Butter",
+        "https://www.matvaretabellen.no/en/butter/"
+      ],
+      [
+        "FAO · Food Composition Data, Appendix 5 on fat and fatty acid mass",
+        "https://www.fao.org/4/y4705e/y4705e22.htm"
+      ]
+    ]
+  },
+  {
+    "id": "portion",
+    "short": "Fat in a portion",
+    "title": "How much fat is in a blend of butter and rapeseed oil?",
+    "lead": "For a recipe you weigh out a total of 20 g of butter and rapeseed oil. The amount of fat in that portion depends on the proportions of the two ingredients.",
+    "body": "We will use two entries from Matvaretabellen, the Norwegian food composition table. Per 100 g, the butter contains 82 g of fat and the rapeseed oil 99 g. Values for individual products can vary.",
+    "steps": [
+      [
+        "Scaling down from 100 g to 20 g",
+        "20 g is one fifth of 100 g. For 20 g of butter, take one fifth of each figure in the table. That gives you 82 ÷ 5 = 16.4 g of fat. The table lists 52 g of saturated fatty acids per 100 g, so the portion contains 52 ÷ 5 = 10.4 g."
+      ],
+      [
+        "Weighing out the same amount of rapeseed oil",
+        "In 100 g of oil there are 99 g of fat, including just 7.3 g of saturated fatty acids. A 20 g portion therefore contains 19.8 g of fat and 1.46 g of saturated fatty acids. At the same portion weight, total fat rises by 3.4 g while saturated fatty acids fall by 8.94 g."
+      ],
+      [
+        "Combining both ingredients",
+        "Use each ingredient’s own weight in the calculation. If rapeseed oil accounts for 25% of the 20 g, use 5 g for the oil and the remaining 15 g for the butter. Multiply each table entry by the mass of that ingredient divided by 100 g. Add the contributions for the same nutrient and round only at the end."
+      ]
+    ],
+    "example": [
+      "10 g each of butter and rapeseed oil",
+      "Each ingredient contributes a tenth of its value per 100 g. The blend contains 8.2 + 9.9 = 18.1 g of fat and 5.2 + 0.73 = 5.93 g of saturated fatty acids. Fat supplies about 670 kJ or 163 kcal. Because the two ingredients weigh the same, each result lies halfway between the unrounded values for butter alone and oil alone."
+    ],
+    "check": [
+      "A 30 g blend of butter and rapeseed oil is one third oil by weight. How much fat does it contain in total?",
+      "There are 20 g of butter and 10 g of rapeseed oil. The butter supplies 20 × 0.82 = 16.4 g of fat and the oil supplies 10 × 0.99 = 9.9 g. Together they supply 26.3 g of fat."
+    ],
+    "related": [
+      [
+        "Weighted mean",
+        "The fat content per 100 g of a blend is a weighted mean of the fat contents of its ingredients. Each ingredient’s share of the total mass determines its weight in the calculation."
+      ]
+    ],
+    "sources": [
+      [
+        "Matvaretabellen · Butter",
+        "https://www.matvaretabellen.no/en/butter/"
+      ],
+      [
+        "Matvaretabellen · Rapeseed oil",
+        "https://www.matvaretabellen.no/en/oil-rapeseed/"
+      ],
+      [
+        "Regulation (EU) No 1169/2011 · Annex XIV on calculating energy",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ]
+    ]
+  },
+  {
+    "id": "exchange",
+    "short": "Matching energy",
+    "title": "How much rapeseed oil supplies the same energy as 20 g of butter?",
+    "lead": "Replacing 20 g of butter with 20 g of rapeseed oil raises the fat content from 16.4 to 19.8 g. The extra 3.4 g of fat contributes 30.6 kcal.",
+    "body": "Whether that matters depends on the question. Weight may be crucial to a recipe. In a nutrition study, researchers often want to hold energy intake constant. A swap that keeps energy intake the same is called an isoenergetic substitution.",
+    "steps": [
+      [
+        "Matching energy from fat",
+        "Both ingredients supply 9 kcal per gram of fat. To obtain 16.4 × 9 = 147.6 kcal from fat in both cases, you need 16.4 g of fat in each portion. According to the table, every gram of rapeseed oil contains 0.99 g of fat. Divide the target fat mass by 0.99 to get about 16.57 g of rapeseed oil."
+      ],
+      [
+        "Comparing fatty acids",
+        "The butter supplies 10.4 g of saturated fatty acids. The adjusted portion of oil supplies 16.57 × 0.073 ≈ 1.21 g. The amounts of monounsaturated and polyunsaturated fatty acids change too. Comparing the two foods captures all these changes together. The contribution of any one fatty acid to a measured effect remains an open question."
+      ],
+      [
+        "Matching total energy",
+        "Protein and carbohydrate contribute energy too. That is why matching total energy gives a slightly different answer. The table lists 744 kcal per 100 g of butter and 892 kcal per 100 g of rapeseed oil. To match total kilocalories, use these two figures."
+      ]
+    ],
+    "example": [
+      "The same number of kilocalories from each ingredient",
+      "20 g of butter supplies 0.20 × 744 = 148.8 kcal. One gram of oil supplies 892 ÷ 100 = 8.92 kcal. With the rest of the recipe unchanged, you need 148.8 ÷ 8.92 ≈ 16.68 g of oil. The small difference from 16.57 g arises because you are holding a different quantity constant."
+    ],
+    "check": [
+      "In a model, you replace 8 g of pure fat with digestible starch supplying 4 kcal per gram. How much starch would supply the same number of kilocalories?",
+      "8 g of fat supplies 8 × 9 = 72 kcal. Matching that energy requires 72 ÷ 4 = 18 g of starch. A gram-for-gram swap would supply only 32 kcal."
+    ],
+    "related": [
+      [
+        "Experimental design",
+        "A controlled variable is a quantity you keep constant across a comparison. Holding energy constant lets you investigate what changes when the source of that energy changes."
+      ],
+      [
+        "Simultaneous linear equations",
+        "Let x and y be the grams of butter and oil respectively. The blend contains 0.82x + 0.99y grams of fat and 0.52x + 0.073y grams of saturated fatty acids. Given targets for both amounts, solve one equation for y and substitute that expression into the other."
+      ]
+    ],
+    "sources": [
+      [
+        "Matvaretabellen · Energy and fatty acids in butter",
+        "https://www.matvaretabellen.no/en/butter/"
+      ],
+      [
+        "Matvaretabellen · Energy and fatty acids in rapeseed oil",
+        "https://www.matvaretabellen.no/en/oil-rapeseed/"
+      ],
+      [
+        "Regulation (EU) No 1169/2011 · Annex XIV on fat and carbohydrate",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "Comparing risks",
+    "title": "What does a 17% lower risk mean?",
+    "lead": "How many people have a heart attack, a stroke or another cardiovascular event over a period of several years? The proportion of a group who experience such an event over that period is what we mean by risk here.",
+    "body": "A systematic review searches for studies using criteria specified in advance. In 2020, Lee Hooper and colleagues published a Cochrane review of what happens when people eat less saturated fat for at least two years.",
+    "steps": [
+      [
+        "What the trials compared",
+        "Chance determined which group participants joined. This randomisation helps balance other influences across groups on average. The comparison group ate their usual diet or consumed more saturated fat. Replacements varied across trials and included polyunsaturated fats and carbohydrates. The review cannot isolate the effect of replacing butter with rapeseed oil."
+      ],
+      [
+        "What the researchers counted",
+        "The researchers counted whether each person experienced at least one of the specified cardiovascular events. This is called a combined outcome. Twelve trials involving 53,758 adults supplied data on it. Dividing the risk in the group eating less saturated fat by the risk in the comparison group gives the risk ratio (RR). Equal risks would give RR = 1."
+      ],
+      [
+        "How precise the estimate is",
+        "The pooled estimate of the RR was 0.83. Relative to the comparison group, that is a reduction of 1 − 0.83 = 0.17, or 17%. The 95% confidence interval of 0.70 to 0.98 shows the range of values compatible with the data under the statistical assumptions. The entire interval lies below 1. For deaths from all causes combined, the review found no clear difference (RR 0.96, interval 0.90 to 1.03)."
+      ]
+    ],
+    "example": [
+      "A hypothetical comparison group",
+      "Suppose the comparison group has a four-year risk of 100 in 1,000. Assuming the same RR applies here gives 100 × 0.83 = 83 in 1,000. Holding that baseline risk fixed, the interval limits give 70 to 98 in 1,000. The estimate represents a fall from 10% to 8.3%, an absolute reduction of 1.7 percentage points. These counts are illustrative."
+    ],
+    "check": [
+      "What would the absolute difference be if 200 in 1,000 people in the comparison group experienced an event and the RR remained 0.83?",
+      "200 × 0.83 = 166. That gives 34 fewer people affected per 1,000, a difference of 3.4 percentage points. Doubling the baseline risk here doubles the absolute difference."
+    ],
+    "related": [
+      [
+        "Statistical inference",
+        "If the investigation were repeated many times under the same model assumptions, about 95% of the confidence intervals calculated this way would contain the true value."
+      ],
+      [
+        "Meta-analysis",
+        "Combining estimates from several studies involves weighting them partly by their precision. The pooled estimate can conceal differences between individual study results."
+      ]
+    ],
+    "sources": [
+      [
+        "Hooper et al. (2020) · Cochrane review of saturated fat and cardiovascular disease",
+        "https://www.cochrane.org/evidence/CD011737_effect-cutting-down-saturated-fat-we-eat-our-risk-heart-disease"
+      ],
+      [
+        "Cochrane Handbook · Chapter 6 on measures of effect",
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06"
+      ],
+      [
+        "Cochrane Handbook · Chapter 15 on interpreting results",
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15"
+      ]
+    ]
+  },
+  {
+    "id": "conclusion",
+    "short": "Two breakfasts",
+    "title": "What can a blood test two hours after breakfast tell you?",
+    "lead": "Two breakfasts differ in one ingredient. The same bread comes with 20 g of butter (A) or about 16.57 g of rapeseed oil (B). Both toppings supply 16.4 g of fat, but very different amounts of saturated fatty acids.",
+    "body": "Imagine an experiment to see how the concentration of triglycerides in blood plasma changes after each meal. The following measurements are fictional.",
+    "steps": [
+      [
+        "Each person serves as their own control",
+        "Each participant has both breakfasts on separate days, in random order. This is called a randomised crossover trial. Leave enough time between visits for the effect of the first breakfast to wear off. Keep the previous evening’s meal, the length of the fast and physical activity as similar as possible before each visit."
+      ],
+      [
+        "Following the fatty acids",
+        "In the small intestine, a lipase breaks ester bonds. Intestinal cells take up the products and rebuild triglycerides. Chylomicrons carry them through the lymph into the blood. The liver also supplies triglycerides in VLDL. Meanwhile, lipoprotein lipase breaks down triglycerides in both types of particle. A lower reading could therefore reflect slower delivery or faster breakdown."
+      ],
+      [
+        "Checking the time",
+        "You measure the concentration before eating and two and four hours later. The unit mmol/L means millimoles per litre. A millimole is one thousandth of a mole. In time order, one person’s readings are 1.0, 1.6 and 1.4 mmol/L for A and 1.0, 1.4 and 1.6 mmol/L for B. A is higher at two hours and B at four hours."
+      ],
+      [
+        "Comparing the full time period",
+        "Decide in advance to compare the area between each curve and its starting level over four hours. First subtract the starting value from each reading. If you assume a straight line between two readings, its average height is the mean of the heights at the two ends. Multiply this height by the time interval and add the areas. This is the trapezoidal rule."
+      ]
+    ],
+    "example": [
+      "Four hours after breakfast A",
+      "The readings are 0, 0.6 and 0.4 mmol/L above the starting level. The area in the first two hours is (0 + 0.6) ÷ 2 × 2 = 0.6. The next interval adds (0.6 + 0.4) ÷ 2 × 2 = 1.0. The total is 1.6 mmol·h/L. A brief peak between readings could have gone undetected."
+    ],
+    "check": [
+      "What area do you get for B with readings of 1.0, 1.4 and 1.6 mmol/L two hours apart? What does the comparison tell you about heart attacks?",
+      "The heights above baseline are 0, 0.4 and 0.6 mmol/L. The two areas add up to 0.4 + 1.0 = 1.4 mmol·h/L. That is the smaller estimated area for this person. To draw conclusions about heart attacks, a study would need to follow many people for longer and record actual events."
+    ],
+    "related": [
+      [
+        "Numerical integration",
+        "The trapezoidal rule estimates an area from a few measurements. Taking extra readings when the quantity changes quickly can improve the estimate."
+      ],
+      [
+        "Paired data",
+        "Calculate the difference between the two areas for each person. These differences let you estimate the average change for the group and its uncertainty."
+      ]
+    ],
+    "sources": [
+      [
+        "Bozzetto et al. (2020) · Dietary Impact on Postprandial Lipemia",
+        "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2020.00337/full"
+      ],
+      [
+        "Svensson et al. (2011) · Real crossover trial with different meals and sampling times",
+        "https://link.springer.com/article/10.1186/1476-511X-10-106"
+      ],
+      [
+        "Hooper et al. (2020) · Long-term trials reporting cardiovascular events",
+        "https://www.cochrane.org/evidence/CD011737_effect-cutting-down-saturated-fat-we-eat-our-risk-heart-disease"
+      ]
+    ]
+  }
+]

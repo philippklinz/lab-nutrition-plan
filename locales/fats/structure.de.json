@@ -1,0 +1,304 @@
+[
+  {
+    "id": "saturation",
+    "short": "Sättigung",
+    "title": "Warum trägt eine Kette pro C=C-Bindung zwei H-Atome weniger?",
+    "lead": "Zwei Fettsäuren können gleich viele Kohlenstoffatome haben und trotzdem unterschiedlich viel Wasserstoff tragen. Entscheidend ist, wie viele der vier Bindungen jedes C-Atoms schon für seine Nachbarn in der Kette gebraucht werden.",
+    "body": "Betrachte eine freie, ungeladene Fettsäure. An der Carboxylgruppe hängt eine offene, unverzweigte Kette aus C und H mit einer Methylgruppe am Ende. Zwischen den C-Atomen lassen wir Einfachbindungen und Doppelbindungen zu. Keine zwei Doppelbindungen teilen sich ein C-Atom.",
+    "steps": [
+      [
+        "Was gesättigt bedeutet",
+        "Sind alle C-Atome über Einfachbindungen miteinander verbunden, trägt die Kette so viel Wasserstoff wie möglich. Sie ist gesättigt. Eine C=C-Bindung macht sie einfach ungesättigt, zwei oder mehr machen sie mehrfach ungesättigt. Die Doppelbindung C=O in –COOH kommt in allen drei Fällen vor und zählt hier nicht mit."
+      ],
+      [
+        "Die Enden mitzählen",
+        "Die Anzahl aller C-Atome nennen wir n. Dazu gehören das C der Carboxylgruppe –COOH und das C der Methylgruppe –CH₃. Die beiden Enden liefern zusammen 1 + 3 = 4 H-Atome. In der gesättigten Kette bindet jedes der n − 2 inneren C-Atome zwei Nachbarn und zwei H. Das ergibt insgesamt 4 + 2 × (n − 2) = 2n H-Atome."
+      ],
+      [
+        "Von CH₂ zu CH",
+        "Vergleiche –CH₂–CH₂– mit –CH=CH–. Für den zweiten Bindungsstrich zwischen den beiden C-Atomen braucht jedes eine weitere seiner vier Bindungen. Damit trägt jedes ein H weniger. Nennen wir die Anzahl der C=C-Bindungen d, lautet die Summenformel CₙHₓO₂ mit x = 2n − 2d. Im Kürzel n:d steht die Kettenlänge vor dem Doppelpunkt, die Zahl der C=C-Bindungen dahinter."
+      ]
+    ],
+    "example": [
+      "Vier Arten von Gruppen bei 18:2",
+      "18 C-Atome und zwei C=C-Bindungen ergeben 2 × 18 − 2 × 2 = 32 H-Atome. Zur Kontrolle zählst du die Gruppen. Zwischen –COOH und –CH₃ liegen vier CH und zwölf CH₂. Das ergibt 1 + 3 + 4 + 24 = 32 H, also C₁₈H₃₂O₂."
+    ],
+    "check": [
+      "Eine freie Fettsäure hat in diesem Modell die Formel C₁₆H₃₀O₂. Wie lautet ihr Kürzel?",
+      "16:1. Die gesättigte Säure hätte 2 × 16 = 32 H-Atome. Die Differenz von zwei H entspricht genau einer C=C-Bindung. Ihre Position bleibt offen."
+    ],
+    "related": [
+      [
+        "Algebra",
+        "Durch Umstellen von x = 2n − 2d erhältst du d = (2n − x) / 2. Damit kannst du aus der Atombilanz auf die Bindungen schließen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 27.1 Waxes, Fats, and Oils",
+        "https://openstax.org/books/organic-chemistry/pages/27-1-waxes-fats-and-oils"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 7.2 Calculating the Degree of Unsaturation",
+        "https://openstax.org/books/organic-chemistry/pages/7-2-calculating-the-degree-of-unsaturation"
+      ],
+      [
+        "FAO · Composition of Dietary Fat",
+        "https://www.fao.org/4/v4700e/V4700E07.htm"
+      ]
+    ]
+  },
+  {
+    "id": "geometry",
+    "short": "Cis und trans",
+    "title": "Warum lässt sich der Knick in Ölsäure nicht einfach wegdrehen?",
+    "lead": "Ölsäure und Elaidinsäure haben beide die Summenformel C₁₈H₃₄O₂. Selbst die Doppelbindung sitzt an derselben Stelle.",
+    "body": "Nummeriere die Kette vom C-Atom der Carboxylgruppe aus. Es heißt C1. In beiden Säuren findest du an C9 und C10 den Abschnitt –CH=CH–. Hier entscheidet die räumliche Anordnung darüber, welche Säure du vor dir hast.",
+    "steps": [
+      [
+        "Was sich drehen kann",
+        "Entlang einer C–C-Einfachbindung liegen die beiden Atomkerne auf einer Achse. Die Elektronen des gemeinsamen Paars verteilen sich näherungsweise symmetrisch um diese Achse. Drehst du einen Kettenteil um die Achse, bleibt die Bindung erhalten. So kann dieselbe Kette viele Formen annehmen. Manche sind ungünstig, weil sich dabei Atome zu nahe kommen."
+      ],
+      [
+        "Was die Doppelbindung festlegt",
+        "Stell dir den Bereich, in dem du ein Elektron am ehesten findest, als Wolke vor. Bei einer C=C-Bindung teilen sich die C-Atome ein zweites Elektronenpaar. Überlappen sich die beiden zugehörigen Wolken seitlich, entsteht die π-Bindung, gesprochen Pi-Bindung. Bei einer Vierteldrehung eines Endes ginge diese Überlappung verloren. Das kostet so viel Energie, dass die Kettenteile bei Raumtemperatur nicht frei gegeneinander rotieren."
+      ],
+      [
+        "Die Nachbarn in einer Ebene",
+        "Die beiden C-Atome und ihre vier direkten Nachbarn liegen annähernd in einer Ebene. Denk dir eine Gerade durch C9 und C10. Bei Ölsäure liegen die beiden H auf einer Seite der Geraden. Das heißt cis und führt zu einem Knick. Bei Elaidinsäure liegt auf jeder Seite ein H. Diese Anordnung heißt trans und lässt die Kette gestreckter verlaufen. Diese beiden Säuren sind Stereoisomere. Ihre Atome sind gleich verknüpft und räumlich unterschiedlich angeordnet."
+      ]
+    ],
+    "example": [
+      "Von Ölsäure zu Stearinsäure",
+      "Füge in der Formel der Ölsäure an C9 und C10 je ein H hinzu. Jetzt bleibt an beiden C-Atomen nur Platz für eine Einfachbindung zum jeweils anderen. Es entsteht Stearinsäure, C₁₈H₃₆O₂. An dieser Stelle ist nun eine Drehung möglich. Auch aus Elaidinsäure würdest du durch Anlagerung der beiden H dieselbe Stearinsäure erhalten."
+    ],
+    "check": [
+      "Ein Teil der Ölsäure dreht sich um die Einfachbindung C10–C11. Kann daraus Elaidinsäure werden?",
+      "Nein. Die Drehung bewegt den weiteren Kettenverlauf. Die beiden H an C9 und C10 bleiben auf derselben Seite der C=C-Bindung."
+    ],
+    "related": [
+      [
+        "Quantenchemie",
+        "Ein Orbital beschreibt den räumlichen Zustand eines Elektrons. Die hantelförmigen p-Orbitale der beiden C-Atome müssen für die π-Bindung parallel stehen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 7.4 Cis–Trans Isomerism in Alkenes",
+        "https://openstax.org/books/organic-chemistry/pages/7-4-cis-trans-isomerism-in-alkenes"
+      ],
+      [
+        "William Reusch · Fatty Acids, Chemistry LibreTexts",
+        "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_%28Organic_Chemistry%29/Lipids/Properties_and_Classification_of_Lipids/Fatty_Acids"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 1.8 sp² Hybrid Orbitals and the Structure of Ethylene",
+        "https://openstax.org/books/organic-chemistry/pages/1-8-sp2-hybrid-orbitals-and-the-structure-of-ethylene"
+      ]
+    ]
+  },
+  {
+    "id": "omega",
+    "short": "Delta und Omega",
+    "title": "Wie kann eine Fettsäure mit drei Doppelbindungen zu Omega-6 gehören?",
+    "lead": "Die Zahl in Omega-6 gibt eine Stelle in der Kette an. Um sie zu finden, musst du wissen, von welchem Ende aus du zählst.",
+    "body": "Ölsäure, Linolsäure und α-Linolensäure (gesprochen Alpha-Linolensäure) kommen als Fettsäurereste in Rapsöl vor. Alle drei haben 18 C-Atome und ausschließlich cis-Doppelbindungen zwischen C-Atomen. Die erste davon liegt vom Carboxylende aus immer an derselben Stelle.",
+    "steps": [
+      [
+        "Jede Doppelbindung benennen",
+        "Das griechische Zeichen Δ, gesprochen Delta, kündigt hier eine Position an. Die Zählung beginnt wie zuvor mit C1 in –COOH. Von den beiden C-Atomen jeder Doppelbindung nennst du das mit der kleineren Nummer. Δ9 steht also für C9=C10. Bei Ölsäure ist das die einzige C=C-Bindung. Bei Linolsäure kommt Δ12 hinzu, bei α-Linolensäure, kurz ALA, zusätzlich Δ15. Für ALA ergibt das 18:3 Δ9,12,15."
+      ],
+      [
+        "Die Richtung umkehren",
+        "Für die Omega-Familie beginnst du mit der Methylgruppe als Nummer eins. Du zählst bis zum ersten C-Atom, das an einer Doppelbindung beteiligt ist. Bei ALA gehst du über C18 und C17 zu C16. Dort beginnt aus dieser Richtung C16=C15. Du erreichst die Bindung am dritten C-Atom. Omega-3 schreibt man auch n−3."
+      ],
+      [
+        "Warum die größte Delta-Zahl zählt",
+        "Je größer die Delta-Zahl, desto näher liegt die Bindung am Methylende. Bei Linolsäure liegen hinter C12 noch die sechs C-Atome C13 bis C18. Von hinten gezählt ist C13 also das sechste. So erhältst du die Omega-Zahl aus der Kettenlänge minus der größten Delta-Zahl. Das ergibt 18 − 12 = 6 für Linolsäure und 18 − 9 = 9 für Ölsäure."
+      ]
+    ],
+    "example": [
+      "Zwei verschiedene Säuren mit dem Kürzel 18:3",
+      "Bei γ-Linolensäure, gesprochen Gamma-Linolensäure, liegen die Bindungen bei Δ6, Δ9 und Δ12. Mit 18 − 12 = 6 gehört sie zu Omega-6. ALA gehört mit 18 − 15 = 3 zu Omega-3. Beide haben die Summenformel C₁₈H₃₀O₂."
+    ],
+    "check": [
+      "Eine Fettsäure hat das Kürzel 20:4 und Doppelbindungen bei Δ5, Δ8, Δ11 und Δ14. Welche Omega-Familie ergibt sich?",
+      "Omega-6. Vom Methylende aus triffst du zuerst auf C15=C14. Von C20 bis einschließlich C15 zählst du 20 − 14 = 6 C-Atome."
+    ],
+    "related": [
+      [
+        "Koordinatensysteme",
+        "Bei einer Reihe mit 18 Plätzen ergänzen sich die beiden Platznummern desselben Atoms zu 19. Bei einer Bindung wechselst du beim Umkehren zusätzlich zum anderen beteiligten Atom."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO · Composition of Dietary Fat, Table 2.1",
+        "https://www.fao.org/4/v4700e/V4700E07.htm"
+      ],
+      [
+        "Oregon State University · Essential Fatty Acids",
+        "https://lpi.oregonstate.edu/mic/other-nutrients/essential-fatty-acids"
+      ],
+      [
+        "Matvaretabellen · Oil, rapeseed",
+        "https://www.matvaretabellen.no/en/oil-rapeseed/"
+      ]
+    ]
+  },
+  {
+    "id": "packing",
+    "short": "Ketten im Kristall",
+    "title": "Was hält zwei unpolare Ketten nebeneinander?",
+    "lead": "Auch ohne Wasser ziehen sich Fettsäureketten an. Zwischen den fast unpolaren Abschnitten können sich dabei keine gewöhnlichen Wasserstoffbrücken bilden. Woher kommt dann die Anziehung?",
+    "body": "Unpolar beschreibt die mittlere Ladungsverteilung. Für einen kurzen Moment können sich auf einer Seite eines Kettenabschnitts mehr Elektronen aufhalten als auf der anderen. Dann ist eine Seite etwas negativer, die andere etwas positiver.",
+    "steps": [
+      [
+        "Wie der Nachbar reagiert",
+        "Zwei räumlich getrennte Ladungspole bilden einen Dipol. Zeigt der negative Pol eines solchen momentanen Dipols zur Nachbarkette, drängt er deren Elektronen etwas weg. Die zugewandte Seite wird dadurch leicht positiv. Die entgegengesetzten Pole ziehen sich an. Diese Anziehung heißt London-Dispersionskraft und gehört zu den Van-der-Waals-Kräften."
+      ],
+      [
+        "Viele schwache Kontakte",
+        "Mit wachsendem Abstand lässt die Anziehung rasch nach. Liegen zwei gestreckte Ketten parallel nebeneinander, kommen sich viele Abschnitte gleichzeitig nahe. Ihre Beiträge addieren sich. Längere Ketten bieten dafür mehr Möglichkeiten. Die günstigste Anordnung hat einen bestimmten Abstand, denn bei noch stärkerer Annäherung überwiegt die Abstoßung."
+      ],
+      [
+        "Aus Nachbarn wird ein Kristall",
+        "Ein Kristall ist ein Festkörper, in dem sich eine räumliche Anordnung regelmäßig wiederholt. Die Moleküle schwingen um ihre Plätze. Gestreckte, gesättigte Ketten passen gut in parallele Reihen. Auch Ketten mit einer trans-Doppelbindung können sich oft eng aneinanderlegen. Ein cis-Knick erschwert diese Packung, weil sich die Abschnitte hinter dem Knick von gerade verlaufenden Nachbarn entfernen. Auch geknickte Moleküle können Kristalle bilden, wenn sie sich passend anordnen."
+      ]
+    ],
+    "example": [
+      "Zwei zusätzliche CH₂-Gruppen",
+      "Palmitinsäure ist 16:0, Stearinsäure 18:0. Bei gleicher Sättigung kommen zwei CH₂-Gruppen hinzu. Reine Palmitinsäure schmilzt bei etwa 63 °C, reine Stearinsäure erst bei etwa 69 °C. Das passt zu den zusätzlichen Kontakten entlang der längeren Kette."
+    ],
+    "check": [
+      "Wäre ein Vergleich von Palmitinsäure 16:0 mit Ölsäure 18:1 cis genauso geeignet, den Einfluss der Länge zu prüfen?",
+      "Nein. Neben der Länge ändert sich durch die cis-Doppelbindung auch die Form. Der Knick kann die regelmäßige Packung trotz der längeren Kette erschweren."
+    ],
+    "related": [
+      [
+        "Elektrostatik",
+        "Die Verschiebbarkeit der Elektronenverteilung in einem elektrischen Feld heißt Polarisierbarkeit. Sie beeinflusst die Stärke der Dispersionskräfte."
+      ],
+      [
+        "Kristallographie",
+        "An der Beugung von Röntgenstrahlen lässt sich messen, in welchen Abständen sich die Anordnung der Moleküle wiederholt."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Chemistry 2e, 10.1 Intermolecular Forces",
+        "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 27.1 Waxes, Fats, and Oils",
+        "https://openstax.org/books/organic-chemistry/pages/27-1-waxes-fats-and-oils"
+      ],
+      [
+        "OpenStax · University Physics, 15.2 Energy in Simple Harmonic Motion",
+        "https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion"
+      ]
+    ]
+  },
+  {
+    "id": "melting",
+    "short": "Schmelzpunkte",
+    "title": "Wann ist die Flüssigkeit stabiler als der Kristall?",
+    "lead": "Beim Schmelzen verlieren die Moleküle ihre festen Plätze und wechseln ihre Nachbarn. Die kovalenten Bindungen innerhalb jeder Fettsäure bleiben erhalten.",
+    "body": "Kristall und Flüssigkeit sind zwei Phasen, also Bereiche mit jeweils einheitlichen Eigenschaften. Wir betrachten eine reine, freie Fettsäure bei normalem Luftdruck. Am Schmelzpunkt können beide Phasen im Gleichgewicht nebeneinander bestehen.",
+    "steps": [
+      [
+        "Was Wärme und Beweglichkeit beitragen",
+        "Das Zeichen Δ steht jetzt für eine Änderung beim Schmelzen. Um die günstigen Kontakte im Kristall teilweise zu lösen, muss die Probe Wärme aufnehmen. Bei konstantem Druck entspricht diese Wärme hier der Zunahme der Enthalpie, kurz ΔH. In der Flüssigkeit gibt es mehr Möglichkeiten, die Moleküle anzuordnen und die Energie zu verteilen. Ein Maß für die Vielfalt dieser Möglichkeiten ist die Entropie. Auch ihre Änderung ΔS ist positiv."
+      ],
+      [
+        "Wie die Temperatur entscheidet",
+        "Für die gleiche Stoffmenge bei festem Druck und gleicher Temperatur ist die Phase mit der kleineren freien Enthalpie G stabiler. Beim Schmelzen gilt ΔG = ΔH − T × ΔS. T ist die absolute Temperatur in Kelvin (K). Dafür addierst du 273,15 zum Celsiuswert. Mit steigender Temperatur wiegt der Gewinn an Entropie stärker."
+      ],
+      [
+        "Die Grenze berechnen",
+        "Am Schmelzpunkt sind beide Phasen gleich stabil. Setzt du ΔG = 0, erhältst du ΔH = T × ΔS und damit T = ΔH / ΔS mit den Werten am Schmelzpunkt. Darunter ist ΔG für das Schmelzen positiv und der Kristall stabiler. Darüber ist ΔG negativ und die Flüssigkeit stabiler."
+      ],
+      [
+        "Zwei Kristallformen der Ölsäure",
+        "Für eine Kristallform der Ölsäure nennt das NIST Chemistry WebBook ΔH = 39,6 Kilojoule pro Mol und ΔS = 138,4 Joule pro Mol und Kelvin. Ein Kilojoule (kJ) entspricht 1 000 Joule (J). Damit ergibt sich T = 39 600 / 138,4 ≈ 286 K, also rund 13 °C. Eine andere Kristallform schmilzt bei rund 16 °C. Das Modell berücksichtigt pro Säure eine Kristallform. Wie schnell die Probe schmilzt, lässt es offen."
+      ]
+    ],
+    "example": [
+      "Drei reine Säuren bei 20 °C",
+      "Das Modell verwendet 69 °C für Stearinsäure, 45 °C für Elaidinsäure und 13 °C für Ölsäure. Bei 20 °C ist nur Ölsäure flüssig. Die Differenz von 45 − 13 = 32 °C zwischen der trans- und der cis-Form zeigt, wie stark die Geometrie bei gleicher Summenformel wirken kann."
+    ],
+    "check": [
+      "Ist bei genau 45 °C im gerundeten Modell die Hälfte der Elaidinsäure flüssig?",
+      "Der Anteil bleibt offen. Bei ΔG = 0 können Kristall und Flüssigkeit in verschiedenen Mengen nebeneinander bestehen. Weitere Wärmezufuhr kann bei gleicher Temperatur mehr Kristall schmelzen."
+    ],
+    "related": [
+      [
+        "Einheitenrechnung",
+        "Teilst du die Schmelzenthalpie in Joule pro Mol durch die Entropieänderung in Joule pro Mol und Kelvin, bleibt als Einheit Kelvin übrig."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Chemistry 2e, 16.4 Free Energy",
+        "https://openstax.org/books/chemistry-2e/pages/16-4-free-energy"
+      ],
+      [
+        "NIST Chemistry WebBook · Oleic Acid, Phase Change Data",
+        "https://webbook.nist.gov/cgi/cbook.cgi?ID=C112801&Mask=4"
+      ],
+      [
+        "William Reusch · Fatty Acids, Chemistry LibreTexts",
+        "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_%28Organic_Chemistry%29/Lipids/Properties_and_Classification_of_Lipids/Fatty_Acids"
+      ]
+    ]
+  },
+  {
+    "id": "samples",
+    "short": "Butter und Rapsöl",
+    "title": "Wie hält Butter ihre Form, obwohl ein Teil des Fetts flüssig ist?",
+    "lead": "Auf einem schrägen Teller fließt Rapsöl bei 20 °C sofort nach unten. Ein Stück Butter kann bei derselben Temperatur eine scharfe Schnittkante behalten. Dabei enthält die Butter sogar weniger Fett pro Gramm.",
+    "body": "In beiden Lebensmitteln steckt ein Gemisch vieler Triglyceride. Ein einziges Molekül kann zum Beispiel zwei gesättigte Ketten und einen geknickten Ölsäurerest tragen. Diese drei Ketten müssen gemeinsam in einen Kristall passen.",
+    "steps": [
+      [
+        "Welche Moleküle zuerst kristallisieren",
+        "Im Butterfett sind gesättigte Ketten besonders häufig. Beim Abkühlen bilden gut zusammenpassende Triglyceride kleine Kristalle. Andere bleiben zunächst in der Flüssigkeit, deren Zusammensetzung sich dadurch ändert. Beim Erwärmen schmilzt das Gemisch über einen Temperaturbereich. Ein Mittelwert der Schmelzpunkte freier Fettsäuren würde weder ihre Verknüpfung noch die Mischung berücksichtigen."
+      ],
+      [
+        "Wie die Butter Gewicht trägt",
+        "Die Kristalle berühren sich an vielen Stellen. Sind sie durch das ganze Stück hindurch verbunden, übertragen sie Kräfte von einem Kristall zum nächsten. Dieses Netz trägt das Gewicht der Butter. Flüssiges Fett füllt die Zwischenräume. In der zusammenhängenden Fettphase liegen außerdem feine Wassertröpfchen. Eine solche Verteilung von Wasser in Fett nennt man Wasser-in-Öl-Emulsion."
+      ],
+      [
+        "Was dem Rapsöl fehlt",
+        "Im Rapsöl überwiegen cis-ungesättigte Ketten, besonders die der Ölsäure. Bei 20 °C bildet gewöhnliches Rapsöl kein durchgehendes Kristallnetz. Einzelne gesättigte Ketten, die ebenfalls vorkommen, garantieren noch keinen festen Anteil. Entscheidend ist, in welchen Triglyceriden sie stecken und wie diese sich im Gemisch anordnen."
+      ]
+    ],
+    "example": [
+      "Was zwei Tage Kühlung ändern",
+      "Rønholt und ihr Team stellten Butter aus langsam gekühlter Sahne her. Eine Portion Sahne reifte vor dem Buttern zusätzlich 48 Stunden bei 5 °C. Das Team verformte die Butter wiederholt ein wenig und maß, wie stark sie dabei in ihre Ausgangsform zurückstrebte. Das Maß für diese elastische Reaktion heißt Speichermodul. Er lag mit Reifung bei 0,38 statt 0,30 Megapascal. Das sind (0,38 − 0,30) / 0,30 ≈ 27 % mehr, obwohl sich der Anteil an festem Fett nicht nachweisbar unterschied."
+    ],
+    "check": [
+      "Zwei Proben enthalten gleich viel festes Fett. In einer bilden die Kristalle getrennte Gruppen, in der anderen ein durchgehendes Netz. Welche hält bei sonst gleichen Bedingungen eher ihre Form?",
+      "Die Probe mit dem Netz. Die verbundenen Kristalle können Kräfte durch die ganze Probe übertragen. Getrennte Gruppen können sich gegeneinander verschieben."
+    ],
+    "related": [
+      [
+        "Mechanik",
+        "Ein Pascal entspricht einer Kraft von einem Newton auf einen Quadratmeter. Ein Megapascal sind eine Million Pascal. Bei gleicher Verformung bedeutet ein größerer Speichermodul eine stärkere elastische Gegenkraft pro Fläche."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Wisconsin–Madison · Butter Science 101",
+        "https://cdr.wisc.edu/butter-science-101"
+      ],
+      [
+        "Matvaretabellen · Oil, rapeseed",
+        "https://www.matvaretabellen.no/en/oil-rapeseed/"
+      ],
+      [
+        "Rønholt et al. · Polymorphism, Microstructure and Rheology of Butter, 2012",
+        "https://www.nbi.dk/~kell/publ/2012_FoodChem_Butter_Stine.pdf"
+      ]
+    ]
+  }
+]

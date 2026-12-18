@@ -1,0 +1,86 @@
+{
+  "fat": [
+    "Ein Triglycerid",
+    "Glyceringerüst",
+    "Drei Fettsäurereste",
+    "Der kurze türkise Balken steht für das Gerüst. Jede goldene Linie stellt eine ganze Kette dar. Das Bild zeigt nur, welche Teile zusammengehören."
+  ],
+  "atoms": [
+    "Einfachbindung",
+    "Doppelbindung",
+    "Die Striche verbinden Atome. Zähle bei jedem C vier Bindungsstriche. Im rechten Molekül liegen zwei davon zwischen denselben C-Atomen."
+  ],
+  "water": [
+    "Sauerstoff",
+    "Wasserstoff",
+    "Wasserstoffbrücke",
+    "Das O-Atom eines Wassermoleküls zieht ein H-Atom des anderen an. Die gestrichelte Linie zeigt diesen schwächeren Kontakt. δ+ und δ− bedeuten kleine Teilladungen."
+  ],
+  "alcohol": [
+    "Drei OH-Gruppen",
+    "Glycerin",
+    "Die türkisen OH-Gruppen gehören zu drei verschiedenen C-Atomen. Zähle auch die H-Atome an den beiden Enden und unter dem Gerüst mit."
+  ],
+  "packing": [
+    "Gestreckte Ketten",
+    "Ketten mit cis-Knick",
+    "Die gestrichelten Linien markieren enge Kontakte. Das stark vereinfachte Bild zeigt mögliche Nachbarschaften im Kristall. Die Striche zählen keine Bindungen."
+  ],
+  "membrane": [
+    "Mizelle",
+    "Doppelschicht",
+    "Polares Ende",
+    "Unpolare Kette",
+    "Beide Querschnitte zeigen, welche Teile mit dem Wasser in Kontakt stehen. In der Doppelschicht weisen die Köpfe auf beiden Seiten nach außen."
+  ],
+  "uptake": [
+    "Darmzelle",
+    "Kurze Route",
+    "Pfortader",
+    "Leber",
+    "Lange Route",
+    "Lymphe",
+    "Blutkreislauf",
+    "Zwei typische Wege nach der Aufnahme. Die meisten langkettigen Reste verlassen die Darmzelle als Teil neu aufgebauter Triglyceride in Chylomikronen."
+  ],
+  "particles": [
+    "Hülle",
+    "Kern",
+    "Protein",
+    "Wasser",
+    "Die Köpfe der Phospholipide zeigen zum Blutplasma. Im Inneren liegen vor allem Triglyceride und mit Fettsäuren verbundenes Cholesterin. Der Ausschnitt zeigt ein Teilchen im Querschnitt."
+  ],
+  "storage": [
+    "Vom Triglycerid zu freien Fettsäuren",
+    "Glycerin",
+    "Fettsäureketten",
+    "Jede Spaltung löst eine Kette vom Glyceringerüst. Am Ende sind alle drei frei. Jede Stufe verbraucht ein Wassermolekül."
+  ],
+  "activation": [
+    "Außen",
+    "Innere Membran",
+    "Matrix",
+    "Acyl-CoA",
+    "Acylcarnitin",
+    "Carnitin",
+    "Die goldene Acylgruppe wechselt zweimal den Träger. Freies Carnitin kehrt im Austausch zurück. Das Schema hebt den Transport durch die innere Membran hervor."
+  ],
+  "cycle": [
+    "Acetylgruppe",
+    "Citrat",
+    "Oxalacetat",
+    "Die Zahlen zählen C-Atome im jeweiligen Rest. Pro Runde werden zwei CO₂ frei. Die gerade eingetretenen C-Atome verlassen den Zyklus erst später."
+  ],
+  "synthesis": [
+    "Start",
+    "Verlängerung",
+    "Palmitat",
+    "Jedes Paar steht für zwei C-Atome. Von jedem der sieben Malonylreste bleibt ein Paar in der Kette. Je ein weiteres C verlässt die Reaktion als CO₂."
+  ],
+  "essential": [
+    "Linolsäure",
+    "Arachidonsäure",
+    "α-Linolensäure",
+    "Zwei getrennte Familien. Die Pfeile fassen mehrere Reaktionen zusammen. Nur ein kleiner Anteil der aufgenommenen α-Linolensäure wird bis zu DHA umgewandelt."
+  ]
+}

@@ -1,0 +1,438 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Erkläre deine Beobachtungen in eigenen Worten. Für die Rechnungen genügen die vier Grundrechenarten. Die Messwerte und Etiketten in diesem Test sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "fat",
+        "prompt": "Lina wiegt 100 g Butter ab und liest auf der Packung „82 g Fett je 100 g“. Sie wundert sich über die übrigen 18 g. Was könnte darin stecken? Wozu kann der Körper das Fett nutzen?",
+        "solution": "Butter ist ein Lebensmittel aus mehreren Bestandteilen. Ein großer Teil der übrigen 18 g ist Wasser. Der Körper kann Fett als Vorrat speichern und später aus seinen Bausteinen Energie gewinnen.",
+        "rubric": [
+          "Ich nenne mindestens einen weiteren Bestandteil von Butter, etwa Wasser.",
+          "Ich beschreibe eine Aufgabe von Fett im Körper."
+        ]
+      },
+      {
+        "chapter": "atoms",
+        "prompt": "Ein Modell zeigt zwei Moleküle Glycerin. Für ein Molekül gilt die Formel C₃H₈O₃. Jede Kugel steht für ein Atom. Wie viele Kugeln brauchst du insgesamt?",
+        "answer": 28,
+        "tolerance": 0,
+        "unit": "Kugeln",
+        "solution": "Ein Molekül enthält 3 Kohlenstoffatome, 8 Wasserstoffatome und 3 Sauerstoffatome. Das sind 3 + 8 + 3 = 14 Kugeln. Für zwei Moleküle brauchst du 2 × 14 = 28 Kugeln."
+      },
+      {
+        "chapter": "water",
+        "prompt": "Du schüttelst Rapsöl mit Wasser in einem geschlossenen Glas. Zuerst siehst du viele kleine Öltröpfchen. Später sammeln sie sich wieder zu einer Schicht. Welche Erklärung passt?",
+        "options": [
+          "Das Öl hat sich beim Schütteln in Wasser verwandelt.",
+          "Wenn die Tropfen zusammenfließen, berührt weniger Öloberfläche das Wasser.",
+          "Beim Stehen bilden die Wassermoleküle neues Öl."
+        ],
+        "correct": 1,
+        "solution": "Durch Schütteln verteilst du das Öl in vielen Tropfen. Die langen unpolaren Teile der Fettmoleküle mischen sich kaum mit Wasser. Fließen die Tropfen zusammen, wird die gemeinsame Grenze zwischen Öl und Wasser kleiner. Die Ölmenge bleibt gleich."
+      },
+      {
+        "chapter": "alcohol",
+        "prompt": "Für ein Fettmolekül willst du an einem Glycerinmodell drei Fettsäuren befestigen. Welche drei Stellen am Glycerin brauchst du dafür?",
+        "options": [
+          "Die drei OH-Gruppen.",
+          "Drei Verbindungen zwischen Kohlenstoffatomen.",
+          "Drei Säuregruppen."
+        ],
+        "correct": 0,
+        "solution": "Jedes der drei Kohlenstoffatome im Glycerin trägt eine OH-Gruppe. An jeder dieser Gruppen kann eine Verbindung zu einer Fettsäure entstehen. Zwischen den drei Kohlenstoffatomen selbst gibt es nur zwei Verbindungen."
+      },
+      {
+        "chapter": "samples",
+        "prompt": "Ein kaltes Stück Butter liegt einige Zeit auf einem Teller. Bald kannst du es leichter verstreichen, obwohl es noch seine Form hält. Was verändert sich im Inneren und was hält das Stück noch zusammen?",
+        "solution": "Beim Erwärmen schmilzt ein Teil der Fettkristalle. Mehr Fett ist jetzt flüssig und das Stück wird weicher. Die übrigen Kristalle bilden noch ein Netz, das dem Stück Halt gibt.",
+        "rubric": [
+          "Ich erkläre, warum beim Erwärmen mehr Fett flüssig wird.",
+          "Ich erkläre, wie die übrigen Fettkristalle dem Stück Halt geben."
+        ]
+      },
+      {
+        "chapter": "digestion",
+        "prompt": "Ein Tropfen Öl kommt in den Dünndarm. Erkläre, wie Gallensalze und das Enzym Lipase dort zusammenarbeiten. Was gelangt schließlich in die Zellen der Darmwand?",
+        "solution": "Gallensalze helfen, das Fett in kleinen Tropfen verteilt zu halten. Dadurch gibt es viel Oberfläche für die Lipase. Dieses Enzym spaltet Fettmoleküle in kleinere Teile. Die Darmzellen nehmen zum Beispiel freigesetzte Fettsäuren und den Rest aus Glycerin mit einer daran gebundenen Fettsäure auf.",
+        "rubric": [
+          "Ich beschreibe, wie Gallensalze die Verteilung in kleinen Tropfen unterstützen.",
+          "Ich erkläre, dass die Lipase Fettmoleküle spaltet.",
+          "Ich nenne mindestens einen Baustein, den die Darmzellen aufnehmen."
+        ]
+      },
+      {
+        "chapter": "storage",
+        "prompt": "Im Modell liegen in einer Fettzelle 70 Fettmoleküle auf Vorrat. Die Zelle baut 16 weitere zusammen und zerlegt im selben Zeitraum 9 vollständig. Wie viele Fettmoleküle bleiben im Vorrat, wenn sich sonst nichts ändert?",
+        "answer": 77,
+        "tolerance": 0,
+        "unit": "Fettmoleküle",
+        "solution": "Zum Anfangsbestand kommen 16 Moleküle hinzu. Die 9 zerlegten Moleküle ziehst du ab. Damit erhältst du 70 + 16 − 9 = 77. Der Vorrat wächst, obwohl die Zelle auch Fett abbaut."
+      },
+      {
+        "chapter": "essential",
+        "prompt": "Der Körper kann selbst Fettsäuren herstellen. Warum muss trotzdem Linolsäure in der Nahrung vorkommen?",
+        "options": [
+          "Linolsäure kann nur in festem Fett vorkommen.",
+          "Der Körper kann Linolsäure nur in Wasser speichern.",
+          "Dem Körper fehlt ein Schritt, um Linolsäure selbst aufzubauen."
+        ],
+        "correct": 2,
+        "solution": "Für den Aufbau der Linolsäure müsste der Körper eine Doppelbindung an einer bestimmten Stelle einsetzen. Dazu fehlt ihm das passende Enzym. Er braucht Linolsäure aus der Nahrung. Solche Fettsäuren heißen essenziell."
+      },
+      {
+        "chapter": "labels",
+        "prompt": "Ein Aufstrich trägt dieses Etikett. Welche Aussage zu 100 g Aufstrich stimmt?",
+        "table": [
+          [
+            "Nährstoff",
+            "Je 100 g"
+          ],
+          [
+            "Fett",
+            "24 g"
+          ],
+          [
+            "davon gesättigte Fettsäuren",
+            "6 g"
+          ]
+        ],
+        "options": [
+          "Der Aufstrich enthält insgesamt 30 g Fett.",
+          "Die 6 g gesättigten Fettsäuren sind in den 24 g Fett enthalten.",
+          "Der Aufstrich enthält insgesamt 18 g Fett."
+        ],
+        "correct": 1,
+        "solution": "Das Wort „davon“ zeigt dir, dass die zweite Zeile einen Teil der ersten beschreibt. Für die gesamte Fettmenge gilt die erste Zeile mit 24 g."
+      },
+      {
+        "chapter": "portion",
+        "prompt": "In 100 g Soße stecken 12 g Fett. Ihr verteilt 400 g der gut verrührten Soße gleichmäßig auf acht Teller. Wie viel Fett aus der Soße kommt auf jeden Teller?",
+        "answer": 6,
+        "tolerance": 0,
+        "unit": "g",
+        "solution": "Die ganze Soße enthält 4 × 12 g = 48 g Fett. Auf acht Teller verteilt ergibt das 48 g ÷ 8 = 6 g Fett pro Teller."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Nutze die Struktur der Moleküle, um Eigenschaften und Transportwege zu erklären. Zeige bei offenen Rechnungen auch den Rechenweg. Die Versuche sind für diesen Test konstruiert.",
+    "tasks": [
+      {
+        "chapter": "acid",
+        "prompt": "Eine Probe enthält freie Buttersäure mit pKₐ = 4,8. In der verdünnten Lösung erhöhst du den pH-Wert von 4,8 auf 6,8. Berechne jeweils das Verhältnis der Teilchen mit –COO⁻ zu denen mit –COOH. Was geschieht dabei mit der Säuregruppe?",
+        "solution": "Bei pH = pKₐ sind beide Formen gleich häufig. Das Verhältnis beträgt 1. Mit jeder pH-Stufe nach oben verzehnfacht sich das Verhältnis. Bei pH 6,8 beträgt es daher 10² = 100. Auf eine Gruppe mit –COOH kommen jetzt ungefähr 100 mit –COO⁻. Die Säuregruppe gibt ein Proton ab, sodass der Anteil der negativ geladenen Form zunimmt.",
+        "rubric": [
+          "Ich berechne in der gefragten Reihenfolge die Verhältnisse 1 und 100.",
+          "Ich verknüpfe die Abgabe eines Protons mit der zunehmenden Häufigkeit von –COO⁻."
+        ]
+      },
+      {
+        "chapter": "glycerol",
+        "prompt": "Bei vollständiger Hydrolyse eines reinen Triglycerids erhältst du pro Molekül Glycerin je ein Molekül Palmitinsäure, Ölsäure und Linolsäure. Berechne die molare Masse des ursprünglichen Triglycerids. Verwende für Glycerin 92, für die drei freien Säuren der Reihe nach 256, 282 und 280 sowie für Wasser 18, jeweils in g/mol.",
+        "answer": 856,
+        "tolerance": 0,
+        "unit": "g/mol",
+        "solution": "Die Produkte ergeben zusammen 92 + 256 + 282 + 280 = 910 g/mol. Zum Spalten der drei Esterbindungen ist jeweils ein Wassermolekül hinzugekommen. Für das ursprüngliche Triglycerid ziehst du diese Masse ab und erhältst 910 − 3 × 18 = 856 g/mol."
+      },
+      {
+        "chapter": "saturation",
+        "prompt": "Eine freie, unverzweigte Fettsäure mit der Formel C₂₀H₃₄O₂ hat außer der Carboxylgruppe nur C–C-, C=C- und C–H-Bindungen und keinen Ring. Welche Aussage folgt daraus?",
+        "options": [
+          "Sie hat zwei C=C-Bindungen und eine C=O-Bindung.",
+          "Sie hat drei C=C-Bindungen, die alle cis sein müssen.",
+          "Sie hat drei C=C-Bindungen. Deren räumliche Anordnung bleibt offen.",
+          "Sie hat vier C=C-Bindungen, weil die Carboxylgruppe eine Doppelbindung enthält."
+        ],
+        "correct": 2,
+        "solution": "Die gesättigte Säure mit 20 C-Atomen hätte 40 H-Atome. Jede zusätzliche C=C-Bindung ersetzt zwei C–H-Bindungen. Aus (40 − 34)/2 folgen drei C=C-Bindungen. Die C=O-Bindung gehört bereits zur Carboxylgruppe der gesättigten Säure. Die Summenformel legt die Geometrie der Kette nicht fest."
+      },
+      {
+        "chapter": "geometry",
+        "prompt": "Zwei Fettsäuren haben je eine C=C-Bindung an derselben Stelle. Bei A liegen die beiden Kettenstücke auf derselben Seite dieser Bindung, bei B auf gegenüberliegenden Seiten. Ordne cis und trans zu. Könntest du A allein durch Drehen an beliebigen C–C-Einfachbindungen in B überführen? Begründe.",
+        "solution": "A ist cis und B ist trans. Das Drehen um Einfachbindungen kann die gesamte Kette anders ausrichten. Die relative Lage der Kettenstücke direkt an der C=C-Bindung bleibt dabei erhalten. Eine Drehung um diese Doppelbindung würde die seitliche Überlappung der Elektronenwolken in der π-Bindung aufheben und erfordert Energie.",
+        "rubric": [
+          "Ich ordne A der cis-Form und B der trans-Form zu.",
+          "Ich erkläre, warum die π-Bindung die Drehung an der entscheidenden Stelle einschränkt und das Drehen um Einfachbindungen die Zuordnung erhält."
+        ]
+      },
+      {
+        "chapter": "omega",
+        "prompt": "Auf einem Probenetikett steht 22:5 n−3. Zwischen zwei benachbarten C=C-Bindungen liegt jeweils genau eine CH₂-Gruppe. Welche Positionen gehören auf das Etikett?",
+        "options": [
+          "Δ7,10,13,16,19",
+          "Δ3,6,9,12,15",
+          "Δ4,7,10,13,16",
+          "Δ11,13,15,17,19"
+        ],
+        "correct": 0,
+        "solution": "Von der Methylgruppe aus erreichst du die erste Doppelbindung am dritten C-Atom. Die größte Δ-Zahl ist also 22 − 3 = 19. Zwei C-Atome gehören zur Doppelbindung, dann folgt eine CH₂-Gruppe. Die Startpositionen liegen daher jeweils drei Plätze auseinander. Zähle von 19 viermal drei zurück und du erhältst 16, 13, 10 und 7."
+      },
+      {
+        "chapter": "melting",
+        "prompt": "Drei reine Fettsäuren erreichen bei 20 °C und anschließend bei 50 °C jeweils das Gleichgewicht. Welche Proben sind bei jeder Temperatur flüssig? Kannst du aus den gerundeten Modellwerten auch berechnen, wie viel Fett einer Butterprobe bei 20 °C fest ist? Begründe.",
+        "table": [
+          [
+            "Reine Fettsäure",
+            "Schmelzpunkt"
+          ],
+          [
+            "Stearinsäure",
+            "69 °C"
+          ],
+          [
+            "Elaidinsäure",
+            "45 °C"
+          ],
+          [
+            "Ölsäure",
+            "13 °C"
+          ]
+        ],
+        "solution": "Bei 20 °C ist nur Ölsäure flüssig. Bei 50 °C ist auch Elaidinsäure geschmolzen. Stearinsäure bleibt bei beiden Temperaturen fest. In Butter sind viele verschiedene Fettsäurereste in Triglyceriden gebunden. Wie viel davon kristallisiert, hängt von den Triglyceriden und ihrem Verhalten im Gemisch ab. Die Schmelzpunkte der freien Säuren reichen dafür nicht aus.",
+        "rubric": [
+          "Ich identifiziere bei beiden Temperaturen alle flüssigen Reinstoffe.",
+          "Ich erkläre die Grenze der Vorhersage mit der Bindung in Triglyceriden und der Zusammensetzung des Gemischs."
+        ]
+      },
+      {
+        "chapter": "membrane",
+        "prompt": "Ein geschlossenes Bläschen aus einer Phospholipid-Doppelschicht enthält Wasser und schwimmt in Wasser. Wo erwartest du die polaren Kopfgruppen?",
+        "options": [
+          "Alle in der Mitte der Doppelschicht.",
+          "Nur auf der Seite zum umgebenden Wasser.",
+          "Nur auf der Seite zum eingeschlossenen Wasser.",
+          "An beiden Oberflächen, jeweils zum angrenzenden Wasser hin."
+        ],
+        "correct": 3,
+        "solution": "Die polaren Köpfe können auf beiden Seiten mit Wasser wechselwirken. Die unpolaren Ketten beider Schichten treffen im Inneren der Membran aufeinander. So kann das Bläschen einen wässrigen Innenraum umschließen."
+      },
+      {
+        "chapter": "uptake",
+        "prompt": "Eine Markierung sitzt auf einer langkettigen Fettsäure im Nahrungsfett. Nach der Spaltung im Dünndarm erscheint sie in einer freien Fettsäure in einer gemischten Mizelle. Später findest du sie in einem Triglycerid im Blut. Erkläre den Weg über die Darmzelle und benenne die Transportform auf jeder Seite der Zelle.",
+        "solution": "Die gemischte Mizelle bringt die markierte Fettsäure durch die wässrige Schicht zur Darmzelle. Die Fettsäure löst sich aus der Mizelle und gelangt in die Zelle. Dort wird sie aktiviert und wieder über eine Esterbindung in ein Triglycerid eingebaut. Die Darmzelle verpackt Triglyceride in Chylomikronen. Diese gelangen über die Lymphe ins Blut.",
+        "rubric": [
+          "Ich unterscheide die Anlieferung durch die Mizelle von der Aufnahme der Fettsäure.",
+          "Ich erkläre, wie in der Darmzelle wieder ein Triglycerid entsteht.",
+          "Ich beschreibe den Transport in Chylomikronen über die Lymphe ins Blut."
+        ]
+      },
+      {
+        "chapter": "particles",
+        "prompt": "Zwei frisch ausgeschüttete, triglyceridreiche Teilchen tragen unterschiedliche Proteine. Teilchen A aus dem Darm trägt ApoB-48, Teilchen B aus der Leber ApoB-100. Benenne beide Teilchen. Was geschieht mit ihrer Fracht an Muskelkapillaren? Warum reicht ApoB-100 allein bei einer späteren Blutprobe zur eindeutigen Zuordnung nicht aus?",
+        "solution": "A ist ein Chylomikron, B ein VLDL-Teilchen. Die Lipoproteinlipase an den Kapillaren spaltet Triglyceride in beiden Teilchen. Muskelzellen können freigesetzte Fettsäuren aufnehmen und oxidieren. Beim weiteren Umbau von VLDL kann LDL entstehen. Auch LDL trägt ApoB-100. Zur Unterscheidung helfen etwa Dichte oder Zusammensetzung.",
+        "rubric": [
+          "Ich erkenne das Chylomikron und das VLDL-Teilchen anhand ihrer Herkunft.",
+          "Ich nenne die Lipoproteinlipase und verfolge die freigesetzten Fettsäuren bis in den Muskel.",
+          "Ich nenne LDL als weiteres Teilchen mit ApoB-100 und erkläre die Mehrdeutigkeit."
+        ]
+      },
+      {
+        "chapter": "oxidation",
+        "prompt": "Wie viel molekularer Sauerstoff wird bei der vollständigen Oxidation von 2 mmol der freien Fettsäure C₁₄H₂₈O₂ zu CO₂ und H₂O verbraucht? Gib die Menge in mmol O₂ an.",
+        "answer": 40,
+        "tolerance": 0,
+        "unit": "mmol O₂",
+        "solution": "Pro Molekül entstehen 14 CO₂ und 14 H₂O. Dafür brauchst du insgesamt 28 + 14 = 42 O-Atome. Die Säure bringt zwei mit. Die übrigen 40 kommen aus 20 O₂. Für 2 mmol Säure brauchst du daher 2 × 20 = 40 mmol O₂. Die Bilanz schließt die Atmungskette ein."
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Nutze einen Taschenrechner und begründe bei offenen Aufgaben deine Annahmen, Rechnungen und Schlüsse. Alle Versuchs- und Studiendaten in diesem Test sind konstruiert. Die Lebensmittelwerte sind gerundete Tabellenwerte aus dem Labor. Ein µmol ist ein Millionstel Mol, ein nmol ein Milliardstel Mol.",
+    "tasks": [
+      {
+        "chapter": "packing",
+        "prompt": "Von zwei reinen Fettsäuren gleicher Kettenlänge und Doppelbindungsposition ist eine cis, die andere trans. Für das Schmelzen von A gelten ΔH = 31,8 kJ/mol und ΔS = 100 J/(mol·K), für B 25,74 kJ/mol und 90 J/(mol·K). Behandle beide Größen als temperaturunabhängig. Bestimme beide Schmelztemperaturen und bei 300 K jeweils ΔG und die begünstigte Phase. Welche Zuordnung legt die Kettenpackung nahe und wie sicher ist sie?",
+        "solution": "In kJ/(mol·K) sind die Entropieänderungen 0,100 und 0,090. Am Schmelzpunkt gilt ΔG = ΔH − TΔS = 0. Damit folgen für A 31,8/0,100 = 318 K und für B 25,74/0,090 = 286 K. Bei 300 K kostet das Schmelzen von A 31,8 − 30 = 1,8 kJ/mol, die feste Phase ist begünstigt. Für B ergeben sich 25,74 − 27 = −1,26 kJ/mol, die flüssige Phase ist begünstigt. Die gestrecktere trans-Kette kann oft dichter packen und mehr günstige Kontakte bilden. Daher ist A vermutlich trans. Schmelzdaten allein belegen die räumliche Anordnung nicht. Auch die Kristallform beeinflusst die Werte.",
+        "rubric": [
+          "Ich vereinheitliche die Energieeinheiten und leite für A 318 K und für B 286 K her.",
+          "Ich berechne beide ΔG-Werte und ordne ihnen die jeweils begünstigte Phase zu.",
+          "Ich begründe die Vermutung A = trans mit Kettenform und zwischenmolekularen Kontakten.",
+          "Ich benenne eine Grenze der Strukturzuordnung aus Schmelzdaten."
+        ]
+      },
+      {
+        "chapter": "emulsion",
+        "prompt": "Eine Emulsion enthält 1,20 ml Öl in getrennten kugelförmigen Tropfen. Ein Viertel des Ölvolumens entfällt auf Tropfen mit Radius 1 µm, der Rest auf Tropfen mit Radius 5 µm. Wie groß ist die gesamte Öl-Wasser-Grenzfläche in m²? Nutze 1 ml = 10⁻⁶ m³ und 1 µm = 10⁻⁶ m. Runde auf zwei Nachkommastellen.",
+        "answer": 1.44,
+        "tolerance": 0.005,
+        "unit": "m²",
+        "solution": "Für jede Größenklasse gilt A = 3V/r. Die kleinen Tropfen enthalten 0,30 ml, die großen 0,90 ml. Die Faktoren 10⁻⁶ für Volumen und Radius kürzen sich. Die Flächen ergeben 3 × 0,30/1 = 0,90 m² und 3 × 0,90/5 = 0,54 m². Zusammen sind es 1,44 m². Ein mittlerer Radius, den du direkt nach den Volumenanteilen gewichtest, würde die große Fläche der kleinen Tropfen unterschätzen."
+      },
+      {
+        "chapter": "delivery",
+        "prompt": "In zwei stationären Zuständen misst du die gesamte Masse M an Triglyceriden in VLDL. Eine winzige markierte Dosis mischt sich sofort mit dem jeweiligen Bestand. Der verbleibende markierte Anteil f nach der Zeit t folgt f = exp(−kt), wobei k die relative Abflussrate ist. Die Taste ln für den natürlichen Logarithmus kehrt die Exponentialfunktion exp um. Bestimme k und den Zufluss I für beide Zustände. Prüfe die Vermutung, der größere Bestand beruhe auf höherem Zufluss. Welche Annahme über die Markierung ist entscheidend und wie könntest du sie prüfen?",
+        "table": [
+          [
+            "Zustand",
+            "M in mg",
+            "f nach 1 h",
+            "f nach 2 h"
+          ],
+          [
+            "A",
+            "300",
+            "0,50",
+            "0,25"
+          ],
+          [
+            "B",
+            "450",
+            "0,75",
+            "0,5625"
+          ]
+        ],
+        "solution": "Aus k = −ln(f)/t folgt für A 0,693 h⁻¹ und für B 0,288 h⁻¹. Nach zwei Stunden ist jeweils das Quadrat des ersten Anteils übrig, passend zum Modell. Im stationären Zustand ist I = kM. Mit ungerundeten Werten ergeben sich 208 mg/h für A und 129,5 mg/h für B. In B sinkt der Zufluss, doch die relative Abflussrate sinkt noch stärker. Dadurch steigt M = I/k. Die Markierung darf im Messfenster nicht in neu gebildete VLDL zurückkehren. Sonst erscheint k zu klein. Prüfe deshalb, ob neu ausgeschüttete Teilchen bereits wieder markierte Fettsäuren enthalten.",
+        "rubric": [
+          "Ich leite die beiden k-Werte mit Zeiteinheit aus dem exponentiellen Abfall ab.",
+          "Ich berechne beide Zuflüsse aus der stationären Bilanz.",
+          "Ich erkläre den größeren Bestand trotz geringeren Zuflusses mit der Änderung von k.",
+          "Ich formuliere eine Annahme zum Verhalten der Markierung und schlage eine passende Prüfung vor."
+        ]
+      },
+      {
+        "chapter": "activation",
+        "prompt": "Isolierte Mitochondrien erhalten ausreichend ADP, Sauerstoff, Malat und weitere benötigte Stoffe. Ein Zusatz senkt die Atmung mit Palmitoyl-CoA plus Carnitin stark. Mit Palmitoylcarnitin bleibt sie unverändert. Dieses Substrat ist bereits das Produkt von CPT1. Welcher einzelne Ausfall erklärt das Muster am besten?",
+        "options": [
+          "Die Aktivierung von freiem Palmitat zu Palmitoyl-CoA ist blockiert.",
+          "CPT1 überträgt die Acylgruppe nicht mehr auf Carnitin.",
+          "CPT2 kann in der Matrix kein Palmitoyl-CoA mehr bilden.",
+          "Die Atmungskette kann keine Elektronen mehr auf Sauerstoff übertragen."
+        ],
+        "correct": 1,
+        "solution": "Beide Ansätze umgehen die Aktivierung der freien Fettsäure. Nur der erste benötigt CPT1. Bereits gebildetes Palmitoylcarnitin kann über den Transporter und CPT2 weiterhin zur β-Oxidation gelangen. Eine Blockade von CPT2 oder der Atmungskette würde beide Ansätze treffen. Ob der Zusatz direkt an CPT1 bindet, müsste ein eigener Versuch zeigen."
+      },
+      {
+        "chapter": "cycle",
+        "prompt": "Gleiche Mengen isolierter Mitochondrien oxidieren Palmitoylcarnitin mit Malat bei ausreichendem ADP. Gemessen werden O₂-Verbrauch und ATP-Bildung durch die ATP-Synthase in nmol/min. Ein Blocker hemmt die ATP-Synthase vollständig. Berechne ATP pro O₂ ohne Blocker mit und ohne Stoff X. Erkläre anhand aller vier Ansätze, ob X eher die ATP-Synthase hemmt oder Protonen an ihr vorbei zurückfließen lässt. Nenne eine zusätzliche Messung mit Vorhersage.",
+        "table": [
+          [
+            "Zusatz",
+            "O₂-Verbrauch",
+            "ATP-Bildung"
+          ],
+          [
+            "Keiner",
+            "20",
+            "80"
+          ],
+          [
+            "X",
+            "40",
+            "40"
+          ],
+          [
+            "Blocker",
+            "4",
+            "0"
+          ],
+          [
+            "Blocker und X",
+            "32",
+            "0"
+          ]
+        ],
+        "solution": "Ohne Zusatz ergeben sich 80/20 = 4 ATP pro O₂, mit X 40/40 = 1. Der Blocker allein stoppt die ATP-Synthase. Der Protonengradient bremst dann den weiteren Protonentransport, und der O₂-Verbrauch fällt auf 4. Mit X steigt er trotz Blockade auf 32. Ein zusätzlicher Rückweg für Protonen baut den Gradienten ab. Die Atmungskette kann schneller arbeiten, während weniger ATP pro O₂ entsteht. Eine reine Hemmung derselben Synthase erklärt die Zunahme bei vollständiger Blockade nicht. Miss zum Beispiel das elektrische Potenzial über der inneren Membran. Mit Blocker und X sollte sein Betrag kleiner sein als mit Blocker allein.",
+        "rubric": [
+          "Ich erhalte 4 und 1 ATP je O₂-Molekül.",
+          "Ich verknüpfe die Wirkung des Blockers mit dem Protonengradienten und dem sinkenden O₂-Verbrauch.",
+          "Ich nutze den Vergleich 4 gegen 32, um den zusätzlichen Protonenrückfluss gegenüber einer reinen Hemmung zu begründen.",
+          "Ich schlage eine unabhängige Messung vor und sage die Richtung der Änderung voraus."
+        ]
+      },
+      {
+        "chapter": "yield",
+        "prompt": "In einem Modell liefert ein NADH im Mittel 2,2 ATP, ein FADH₂-Äquivalent 1,3 ATP und ein GTP zählt als ein ATP. Berechne die Nettoausbeute der vollständigen Oxidation eines Moleküls freier gesättigter Stearinsäure mit 18 C-Atomen einschließlich Aktivierung. Gib den Erwartungswert auf eine Nachkommastelle an.",
+        "answer": 106.1,
+        "tolerance": 0.05,
+        "unit": "ATP-Äquivalente",
+        "solution": "Acht Runden β-Oxidation liefern acht NADH, acht FADH₂-Äquivalente und neun Acetyl-CoA. Der Citratzyklus ergänzt 27 NADH, neun FADH₂-Äquivalente und neun GTP. Die Aktivierung zu Stearoyl-CoA kostet zwei ATP-Äquivalente. Netto bleiben 35 × 2,2 + 17 × 1,3 + 9 − 2 = 106,1 ATP-Äquivalente. Die Nachkommastelle entsteht durch die angenommenen mittleren Ausbeuten."
+      },
+      {
+        "chapter": "synthesis",
+        "prompt": "Für die Palmitatsynthese stehen im Cytosol 48 µmol Acetyl-CoA, 49 µmol ATP und 70 µmol NADPH zur Verfügung. Alle übrigen Stoffe sind im Überschuss vorhanden. Es gibt keine Nachlieferung und keine Nebenreaktionen. Bestimme die maximale Produktmenge und berechne sie erneut für zusätzlich 14 µmol NADPH. Welche Kohlenstoffatome des Palmitats wären markiert, wenn nur das bei der Malonyl-CoA-Bildung zugesetzte Hydrogencarbonat markiert wäre? Schließe eine Wiederverwertung der Markierung aus.",
+        "solution": "Pro Palmitat braucht es ein Acetyl-CoA als Start und sieben weitere für sieben Malonyl-CoA. Dafür werden sieben ATP benötigt. Die sieben Verlängerungen verbrauchen jeweils zwei NADPH. Die Obergrenzen in µmol Palmitat sind 48/8 = 6, 49/7 = 7 und 70/14 = 5. Zunächst begrenzt NADPH die Synthese auf 5 µmol. Mit 84 µmol NADPH reichen Acetyl-CoA und NADPH gemeinsam für genau 6 µmol. Das jeweils zusätzlich eingeführte C-Atom wird bei der Verlängerung als CO₂ abgespalten. Alle 16 C-Atome des Palmitats stammen aus Acetyl-CoA und bleiben unmarkiert.",
+        "rubric": [
+          "Ich leite den Bedarf an acht Acetyl-CoA, sieben ATP und 14 NADPH pro Palmitat her.",
+          "Ich vergleiche alle drei Obergrenzen und finde zunächst 5 µmol Palmitat.",
+          "Ich erkenne nach der Zugabe die gemeinsame Grenze von 6 µmol durch Acetyl-CoA und NADPH.",
+          "Ich erkläre über die CO₂-Abspaltung, warum keine Markierung im Palmitat bleibt."
+        ]
+      },
+      {
+        "chapter": "exchange",
+        "prompt": "Ersetze 30 g Butter durch eine Mischung aus Butter und Rapsöl mit gleicher Energie aus Fett und halb so viel gesättigten Fettsäuren. Pro 100 g liefert Butter 82 g Fett und 52 g gesättigte Fettsäuren, Rapsöl 99 g und 7,3 g. Berechne die beiden Massen auf 0,1 g genau. Welche Aussage zur Gesamtenergie der Portion ist damit möglich?",
+        "solution": "Die Ausgangsportion enthält 24,6 g Fett und 15,6 g gesättigte Fettsäuren. Bei 9 kcal pro Gramm Fett soll die Mischung also 221,4 kcal aus Fett liefern. Für x Gramm Butter und y Gramm Öl gelten 0,82x + 0,99y = 24,6 und 0,52x + 0,073y = 7,8. Setze y = (24,6 − 0,82x)/0,99 in die zweite Gleichung ein. Das ergibt x ≈ 13,026 und y ≈ 14,059, also 13,0 g Butter und 14,1 g Öl. Für die gesamte Energie fehlen die Beiträge weiterer Nährstoffe, etwa von Protein und Kohlenhydraten.",
+        "rubric": [
+          "Ich formuliere beide Gleichungen mit den Zielmengen 24,6 g und 7,8 g.",
+          "Ich löse das Gleichungssystem und erhalte 13,0 g Butter und 14,1 g Öl.",
+          "Ich erkläre, welche Angaben für einen Vergleich der Gesamtenergie fehlen."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "In einer fiktiven randomisierten Studie ersetzt Gruppe A einen Teil der gesättigten Fettsäuren durch die gleiche Energie aus mehrfach ungesättigten Fettsäuren. B bleibt bei der Vergleichskost. Erfasst wird, wer innerhalb von vier Jahren mindestens ein Herz-Kreislauf-Ereignis erlebt. Für alle liegen vollständige Daten vor. Berechne das Risikoverhältnis A zu B und den absoluten Unterschied. Das 95-%-Konfidenzintervall des Verhältnisses reicht von 0,48 bis 1,17. Wie deutest du es? Übertrage Schätzwert und Intervall unter einer klaren Annahme auf ein Ausgangsrisiko von 12 %.",
+        "table": [
+          [
+            "Gruppe",
+            "Personen",
+            "Mit Ereignis"
+          ],
+          [
+            "A",
+            "800",
+            "30"
+          ],
+          [
+            "B",
+            "1 000",
+            "50"
+          ]
+        ],
+        "solution": "Die Risiken betragen 30/800 = 3,75 % und 50/1 000 = 5 %. Ihr Verhältnis ist 0,75, das beobachtete Risiko liegt in A um 1,25 Prozentpunkte niedriger. Das Intervall enthält 1. Die Daten sind sowohl mit einer Senkung als auch mit unverändertem oder erhöhtem Risiko vereinbar. Wenn dasselbe relative Risiko für denselben Austausch und Zeitraum gilt, ergibt sich bei fest angenommenen 12 % ein Risiko von 12 % × 0,75 = 9 %, also 3 Prozentpunkte weniger. Die Intervallgrenzen ergeben 5,76 % und 14,04 %. Unsicherheit über die Übertragbarkeit selbst ist darin nicht erfasst.",
+        "rubric": [
+          "Ich berechne aus beiden Gruppenrisiken das Risikoverhältnis 0,75.",
+          "Ich beziffere den absoluten Unterschied mit Richtung und Einheit.",
+          "Ich erkläre die Bedeutung der im Intervall enthaltenen 1.",
+          "Ich nenne die Annahme für die Übertragung und berechne 9 % sowie die Grenzen 5,76 % und 14,04 %."
+        ]
+      },
+      {
+        "chapter": "conclusion",
+        "prompt": "Zwei Emulsionen enthalten je 2 ml flüssiges Fett in gleich großen Kugeltropfen pro Ansatz. Die Tabelle zeigt den Radius und die anfängliche Freisetzung von Fettsäuren mit und ohne Lipase in µmol/min. Ziehe jeweils den Wert ohne Lipase ab. Vergleiche die Raten pro Ansatz und pro m² Grenzfläche. Nutze 1 ml = 10⁻⁶ m³ und 1 µm = 10⁻⁶ m. Wie würdest du Fettquelle und Tropfengröße getrennt prüfen? Erkläre, warum die Messung allein den Triglyceridwert im Blut nach einer Mahlzeit nicht vorhersagen kann.",
+        "table": [
+          [
+            "Fettquelle",
+            "Radius",
+            "Mit Lipase",
+            "Ohne Lipase"
+          ],
+          [
+            "Butterfett",
+            "4 µm",
+            "66",
+            "6"
+          ],
+          [
+            "Rapsöl",
+            "2 µm",
+            "99",
+            "9"
+          ]
+        ],
+        "solution": "Nach Abzug bleiben für Butterfett 60 und für Rapsöl 90 µmol/min. Aus A = 3V/r folgen 1,5 und 3 m². Pro m² ergibt das 60/1,5 = 40 gegenüber 90/3 = 30 µmol/(min·m²). Die Rangfolge kehrt sich um. Wie viel Lipase pro Fläche bindet, kann sich dabei ändern. Prüfe deshalb beide Fettquellen bei beiden Radien in unabhängigen Wiederholungen. Halte Fettvolumen, Lipasemenge, Colipasemenge, Emulgator, pH und Temperatur konstant und führe jeweils eine Kontrolle ohne Lipase mit. Für den Triglyceridverlauf im Blut zählen zusätzlich die Aufnahme im Darm, die Abgabe in Chylomikronen und die Entfernung aus dem Blut.",
+        "rubric": [
+          "Ich ziehe die passenden Kontrollwerte ab und vergleiche 60 mit 90 µmol/min.",
+          "Ich berechne beide Flächen und erkläre die umgekehrte Rangfolge pro m².",
+          "Ich plane alle vier Kombinationen aus Fettquelle und Radius mit vergleichbaren Bedingungen und Kontrollen.",
+          "Ich ordne die Spaltung als einen Teilschritt ein und nenne weitere Prozesse, die den Blutwert bestimmen."
+        ]
+      }
+    ]
+  }
+]

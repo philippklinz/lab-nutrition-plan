@@ -1,0 +1,438 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "Explain what you observe in your own words. All calculations use basic arithmetic. The measurements and labels in this test are made up.",
+    "tasks": [
+      {
+        "chapter": "fat",
+        "prompt": "Lina weighs out 100 g of butter. The packet says “82 g of fat per 100 g”. She wonders about the other 18 g. What might they include? What can the body use the fat for?",
+        "solution": "Butter is a food with several ingredients. Much of the other 18 g is water. The body can store fat and later release energy by breaking down its building blocks.",
+        "rubric": [
+          "I name at least one other component of butter, such as water.",
+          "I describe one job that fat does in the body."
+        ]
+      },
+      {
+        "chapter": "atoms",
+        "prompt": "A model shows two molecules of glycerol. The formula for one molecule is C₃H₈O₃. Each ball represents one atom. How many balls do you need altogether?",
+        "answer": 28,
+        "tolerance": 0,
+        "unit": "balls",
+        "solution": "One molecule has 3 carbon atoms, 8 hydrogen atoms and 3 oxygen atoms. That adds up to 3 + 8 + 3 = 14 balls. For two molecules you need 2 × 14 = 28 balls."
+      },
+      {
+        "chapter": "water",
+        "prompt": "You shake rapeseed oil and water in a closed jar. At first you see lots of tiny oil droplets. Later the oil gathers into a layer again. Which explanation fits?",
+        "options": [
+          "Shaking turned the oil into water.",
+          "As the droplets join up, less of the oil’s surface touches the water.",
+          "The water molecules make new oil as the jar stands."
+        ],
+        "correct": 1,
+        "solution": "Shaking spreads the oil out into many droplets. The long, nonpolar parts of fat molecules mix poorly with water. As the droplets join up, the area where oil and water meet gets smaller. The amount of oil stays the same."
+      },
+      {
+        "chapter": "alcohol",
+        "prompt": "You want to model a fat molecule by attaching three fatty acids to a model of glycerol. Which three sites on glycerol do you need?",
+        "options": [
+          "The three OH groups.",
+          "Three links between carbon atoms.",
+          "Three acid groups."
+        ],
+        "correct": 0,
+        "solution": "Each of the three carbon atoms in glycerol carries an OH group. Each group can form a link to a fatty acid. There are only two links between the three carbon atoms themselves."
+      },
+      {
+        "chapter": "samples",
+        "prompt": "A cold pat of butter sits on a plate for a while. It soon spreads more easily, yet it still holds its shape. What changes inside the butter and what still holds it together?",
+        "solution": "As the butter warms up, some of the fat crystals melt. More of the fat is now liquid, making the butter softer. The remaining crystals still form a network that helps the butter hold its shape.",
+        "rubric": [
+          "I explain why more of the fat becomes liquid as the butter warms up.",
+          "I explain how the remaining fat crystals help the butter hold its shape."
+        ]
+      },
+      {
+        "chapter": "digestion",
+        "prompt": "A drop of oil reaches the small intestine. Explain how bile salts and the enzyme lipase work together there. What eventually enters the cells lining the intestine?",
+        "solution": "Bile salts help keep fat spread out in small droplets. This gives lipase plenty of surface to work on. The enzyme splits fat molecules into smaller parts. The cells lining the intestine take up the released fatty acids. They also take up glycerol molecules that still have one fatty acid attached.",
+        "rubric": [
+          "I describe how bile salts help keep fat in small droplets.",
+          "I explain that lipase splits fat molecules.",
+          "I name at least one building block that the cells lining the intestine take up."
+        ]
+      },
+      {
+        "chapter": "storage",
+        "prompt": "In a model, a fat cell has 70 fat molecules in storage. Over the same period it makes 16 more and breaks down 9 completely. How many fat molecules remain in storage if nothing else changes?",
+        "answer": 77,
+        "tolerance": 0,
+        "unit": "fat molecules",
+        "solution": "Add the 16 new molecules to the starting amount and take away the 9 that were broken down. That gives 70 + 16 − 9 = 77. The store grows even while the cell breaks down some fat."
+      },
+      {
+        "chapter": "essential",
+        "prompt": "The body can make fatty acids. Why does it still need linoleic acid from food?",
+        "options": [
+          "Linoleic acid can only occur in solid fats.",
+          "The body can only store linoleic acid in water.",
+          "The body cannot carry out one of the steps needed to make linoleic acid."
+        ],
+        "correct": 2,
+        "solution": "To make linoleic acid, the body would have to put a double bond in a particular position. It lacks the enzyme for that step, so it needs linoleic acid from food. Fatty acids like this are called essential."
+      },
+      {
+        "chapter": "labels",
+        "prompt": "A spread carries this label. Which statement about 100 g of the spread is correct?",
+        "table": [
+          [
+            "Nutrient",
+            "Per 100 g"
+          ],
+          [
+            "Fat",
+            "24 g"
+          ],
+          [
+            "of which saturates",
+            "6 g"
+          ]
+        ],
+        "options": [
+          "The spread contains 30 g of fat in total.",
+          "The 6 g of saturated fatty acids are included in the 24 g of fat.",
+          "The spread contains 18 g of fat in total."
+        ],
+        "correct": 1,
+        "solution": "The words “of which” tell you that the second line describes part of the amount in the first. The first line gives the total of 24 g of fat."
+      },
+      {
+        "chapter": "portion",
+        "prompt": "There are 12 g of fat in 100 g of sauce. You share 400 g of the well-stirred sauce equally among eight plates. How much fat from the sauce goes on each plate?",
+        "answer": 6,
+        "tolerance": 0,
+        "unit": "g",
+        "solution": "All the sauce together contains 4 × 12 g = 48 g of fat. Dividing this among eight plates gives 48 g ÷ 8 = 6 g of fat per plate."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Use molecular structure to explain properties and transport routes. Show your working in open calculations. The experiments were devised for this test.",
+    "tasks": [
+      {
+        "chapter": "acid",
+        "prompt": "A sample contains free butyric acid with a pKₐ of 4.8. You raise the pH of the dilute solution from 4.8 to 6.8. For each pH, calculate the ratio of particles with –COO⁻ to those with –COOH. What happens to the acid group?",
+        "solution": "At pH = pKₐ both forms are equally abundant. The ratio is 1. Each increase of one pH unit multiplies the ratio by ten. At pH 6.8 the ratio is therefore 10² = 100. There are now about 100 –COO⁻ groups for each –COOH group. The acid group gives up a proton, increasing the fraction in the negatively charged form.",
+        "rubric": [
+          "I calculate the ratios 1 and 100 in the requested order.",
+          "I link loss of a proton to the increasing fraction of –COO⁻ groups."
+        ]
+      },
+      {
+        "chapter": "glycerol",
+        "prompt": "Complete hydrolysis of a pure triglyceride gives one molecule each of palmitic, oleic and linoleic acid per molecule of glycerol. Calculate the molar mass of the original triglyceride. Use 92 for glycerol, 256, 282 and 280 respectively for the three free acids and 18 for water, all in g/mol.",
+        "answer": 856,
+        "tolerance": 0,
+        "unit": "g/mol",
+        "solution": "The products add up to 92 + 256 + 282 + 280 = 910 g/mol. Breaking each of the three ester bonds added one molecule of water. Subtract this mass to recover the molar mass of the original triglyceride, giving 910 − 3 × 18 = 856 g/mol."
+      },
+      {
+        "chapter": "saturation",
+        "prompt": "An unbranched free fatty acid has the formula C₂₀H₃₄O₂. It has no rings and contains only C–C, C=C and C–H bonds outside its carboxyl group. Which statement follows?",
+        "options": [
+          "It has two C=C bonds and one C=O bond.",
+          "It has three C=C bonds, all of which must be cis.",
+          "It has three C=C bonds. Their geometry remains unknown.",
+          "It has four C=C bonds because the carboxyl group contains a double bond."
+        ],
+        "correct": 2,
+        "solution": "The saturated acid with 20 carbon atoms would have 40 hydrogen atoms. Each additional C=C bond replaces two C–H bonds. The difference gives (40 − 34)/2 = 3 C=C bonds. The C=O bond is already present in the carboxyl group of the saturated acid. The molecular formula leaves the geometry of the chain open."
+      },
+      {
+        "chapter": "geometry",
+        "prompt": "Two fatty acids each have one C=C bond in the same position. In A the two chain segments lie on the same side of this bond and in B on opposite sides. Identify the cis and trans forms. Could you convert A into B simply by rotating around any number of C–C single bonds? Explain.",
+        "solution": "A is cis and B is trans. Rotation around single bonds can change the overall shape of the chain. The relative positions of the chain segments directly attached to the C=C bond stay the same. Rotating about this double bond would disrupt the sideways overlap of electron clouds that forms the π bond and would require energy.",
+        "rubric": [
+          "I identify A as cis and B as trans.",
+          "I explain why the π bond restricts rotation at the critical position and why rotating around single bonds preserves the configuration."
+        ]
+      },
+      {
+        "chapter": "omega",
+        "prompt": "A sample is labelled 22:5 n−3. Exactly one CH₂ group separates each pair of neighbouring C=C bonds. Which positions belong on the label?",
+        "options": [
+          "Δ7,10,13,16,19",
+          "Δ3,6,9,12,15",
+          "Δ4,7,10,13,16",
+          "Δ11,13,15,17,19"
+        ],
+        "correct": 0,
+        "solution": "Counting from the methyl group, you reach the first double bond at the third carbon. The largest Δ number is therefore 22 − 3 = 19. Each double bond involves two carbon atoms, followed by one CH₂ group. The starting positions are three places apart. Count back from 19 in four steps of three to obtain 16, 13, 10 and 7."
+      },
+      {
+        "chapter": "melting",
+        "prompt": "Three pure fatty acids reach equilibrium at 20 °C and then at 50 °C. Which samples are liquid at each temperature? Could you also use the rounded model values to calculate how much of the fat in a sample of butter is solid at 20 °C? Explain.",
+        "table": [
+          [
+            "Pure fatty acid",
+            "Melting point"
+          ],
+          [
+            "Stearic acid",
+            "69 °C"
+          ],
+          [
+            "Elaidic acid",
+            "45 °C"
+          ],
+          [
+            "Oleic acid",
+            "13 °C"
+          ]
+        ],
+        "solution": "Only oleic acid is liquid at 20 °C. At 50 °C elaidic acid has melted too. Stearic acid stays solid at both temperatures. In butter many different fatty acid residues are bound in triglycerides. How much crystallises depends on which triglycerides are present and how they behave in the mixture. The melting points of the free acids alone cannot tell us this.",
+        "rubric": [
+          "I identify all the liquid pure substances at both temperatures.",
+          "I explain the limit of the prediction in terms of fatty acids bound in triglycerides and the composition of the mixture."
+        ]
+      },
+      {
+        "chapter": "membrane",
+        "prompt": "A closed vesicle made of a phospholipid bilayer contains water and floats in water. Where would you expect to find the polar head groups?",
+        "options": [
+          "All in the middle of the bilayer.",
+          "Only on the side facing the surrounding water.",
+          "Only on the side facing the enclosed water.",
+          "On both surfaces, each facing the adjacent water."
+        ],
+        "correct": 3,
+        "solution": "Polar heads can interact with water on both sides. The nonpolar tails of the two layers meet inside the membrane. This arrangement allows the vesicle to enclose a watery space."
+      },
+      {
+        "chapter": "uptake",
+        "prompt": "A long-chain fatty acid in dietary fat carries a label. After digestion in the small intestine the label appears in a free fatty acid in a mixed micelle. Later you find it in a triglyceride in the blood. Explain the route through the intestinal cell and identify the form of transport on each side of the cell.",
+        "solution": "The mixed micelle brings the labelled fatty acid across the watery layer to the intestinal cell. The fatty acid leaves the micelle and enters the cell. The cell activates it and incorporates it back into a triglyceride through an ester bond. It packages triglycerides into chylomicrons, which enter the blood via the lymph.",
+        "rubric": [
+          "I distinguish delivery by the micelle from uptake of the fatty acid.",
+          "I explain how a triglyceride forms again in the intestinal cell.",
+          "I describe transport in chylomicrons via the lymph into the blood."
+        ]
+      },
+      {
+        "chapter": "particles",
+        "prompt": "Two newly secreted particles rich in triglycerides carry different proteins. Particle A from the intestine carries apoB-48 and particle B from the liver carries apoB-100. Name both particles. What happens to their cargo at muscle capillaries? Why would apoB-100 alone be insufficient to identify the particle in a later blood sample?",
+        "solution": "A is a chylomicron and B is a VLDL particle. Lipoprotein lipase at the capillaries hydrolyses triglycerides in both particles. Muscle cells can take up the released fatty acids and oxidise them. Further processing of VLDL can produce LDL, which also carries apoB-100. Density or composition can help distinguish them.",
+        "rubric": [
+          "I identify the chylomicron and the VLDL particle from their origins.",
+          "I name lipoprotein lipase and trace the released fatty acids into muscle.",
+          "I identify LDL as another particle carrying apoB-100 and explain the ambiguity."
+        ]
+      },
+      {
+        "chapter": "oxidation",
+        "prompt": "How much molecular oxygen is consumed in the complete oxidation of 2 mmol of the free fatty acid C₁₄H₂₈O₂ to CO₂ and H₂O? Give your answer in mmol of O₂.",
+        "answer": 40,
+        "tolerance": 0,
+        "unit": "mmol O₂",
+        "solution": "Each molecule yields 14 CO₂ and 14 H₂O. That requires 28 + 14 = 42 oxygen atoms. The acid contributes two. The remaining 40 come from 20 O₂ molecules. For 2 mmol of acid you therefore need 2 × 20 = 40 mmol of O₂. This balance includes the respiratory chain."
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Use a calculator and explain your assumptions, calculations and conclusions in open responses. All experimental and study data in this test are simulated. The food composition values are rounded figures from the tables in this lab. One µmol is a millionth of a mole and one nmol is a billionth of a mole.",
+    "tasks": [
+      {
+        "chapter": "packing",
+        "prompt": "Two pure fatty acids have the same chain length and double bond position. One is cis and the other trans. For melting, A has ΔH = 31.8 kJ/mol and ΔS = 100 J/(mol·K). For B the values are 25.74 kJ/mol and 90 J/(mol·K). Treat both quantities as independent of temperature. Find each melting point, then calculate ΔG and identify the favoured phase at 300 K for each acid. Which assignment does chain packing suggest and how certain is it?",
+        "solution": "In kJ/(mol·K) the entropy changes are 0.100 and 0.090. At the melting point ΔG = ΔH − TΔS = 0. This gives 31.8/0.100 = 318 K for A and 25.74/0.090 = 286 K for B. At 300 K melting A costs 31.8 − 30 = 1.8 kJ/mol, favouring the solid. For B the result is 25.74 − 27 = −1.26 kJ/mol, favouring the liquid. The straighter trans chain can often pack more tightly and make more favourable contacts. A is therefore probably trans. Melting data alone cannot establish geometry. Crystal form can also affect the values.",
+        "rubric": [
+          "I use consistent energy units and derive 318 K for A and 286 K for B.",
+          "I calculate both ΔG values and identify the favoured phase in each case.",
+          "I use chain shape and intermolecular contacts to justify the tentative assignment of A as trans.",
+          "I identify a limitation of assigning structure from melting data."
+        ]
+      },
+      {
+        "chapter": "emulsion",
+        "prompt": "An emulsion contains 1.20 ml of oil in separate spherical droplets. A quarter of the oil volume is in droplets of radius 1 µm and the rest in droplets of radius 5 µm. What is the total area of the oil–water interface in m²? Use 1 ml = 10⁻⁶ m³ and 1 µm = 10⁻⁶ m. Round to two decimal places.",
+        "answer": 1.44,
+        "tolerance": 0.005,
+        "unit": "m²",
+        "solution": "For each size class A = 3V/r. The small droplets contain 0.30 ml and the large ones 0.90 ml. The factors of 10⁻⁶ for volume and radius cancel. The areas are 3 × 0.30/1 = 0.90 m² and 3 × 0.90/5 = 0.54 m². Together they give 1.44 m². Using an arithmetic mean radius weighted by the volume fractions would underestimate the large area contributed by the small droplets."
+      },
+      {
+        "chapter": "delivery",
+        "prompt": "You measure the total mass M of triglycerides in VLDL in two steady states. A tiny labelled dose mixes instantly with each pool. The fraction f of the label remaining after time t follows f = exp(−kt), where k is the fractional removal rate. The natural logarithm key ln reverses the exponential function exp. Find k and the input rate I in both states. Test the idea that a higher input rate accounts for the larger pool. What assumption about the label is critical and how could you check it?",
+        "table": [
+          [
+            "State",
+            "M in mg",
+            "f after 1 h",
+            "f after 2 h"
+          ],
+          [
+            "A",
+            "300",
+            "0.50",
+            "0.25"
+          ],
+          [
+            "B",
+            "450",
+            "0.75",
+            "0.5625"
+          ]
+        ],
+        "solution": "Using k = −ln(f)/t gives 0.693 h⁻¹ for A and 0.288 h⁻¹ for B. At two hours the fraction remaining is the square of the one-hour value in each case, consistent with the model. At steady state I = kM. Using unrounded values gives 208 mg/h for A and 129.5 mg/h for B. In B the input rate falls, but the fractional removal rate falls by a larger proportion. This increases M = I/k. The label must not return in newly formed VLDL during the experiment. Such recycling would make k appear too small. Check whether newly secreted particles already contain labelled fatty acids.",
+        "rubric": [
+          "I derive both k values from exponential decay and give the units.",
+          "I calculate both input rates from the steady-state balance.",
+          "I explain how the change in k leads to a larger pool despite a lower input rate.",
+          "I state an assumption about the behaviour of the label and propose a way to check it."
+        ]
+      },
+      {
+        "chapter": "activation",
+        "prompt": "Isolated mitochondria receive sufficient ADP, oxygen, malate and other required substances. An additive sharply reduces respiration with palmitoyl-CoA plus carnitine. Respiration with palmitoylcarnitine, the product of CPT1, is unchanged. Which single defect best explains this pattern?",
+        "options": [
+          "Activation of free palmitate to palmitoyl-CoA is blocked.",
+          "CPT1 can no longer transfer the acyl group to carnitine.",
+          "CPT2 can no longer produce palmitoyl-CoA in the matrix.",
+          "The respiratory chain can no longer transfer electrons to oxygen."
+        ],
+        "correct": 1,
+        "solution": "Both preparations bypass activation of the free fatty acid. Only the first requires CPT1. Preformed palmitoylcarnitine can still supply β-oxidation through the transporter and CPT2. Blocking CPT2 or the respiratory chain would affect both preparations. A separate experiment would be needed to test whether the additive binds directly to CPT1."
+      },
+      {
+        "chapter": "cycle",
+        "prompt": "Equal amounts of isolated mitochondria oxidise palmitoylcarnitine with malate and sufficient ADP. The table gives O₂ consumption and ATP production by ATP synthase in nmol/min. A blocker completely inhibits ATP synthase. Calculate ATP per O₂ without the blocker, both with and without compound X. Use all four conditions to decide whether X is more likely to inhibit ATP synthase or to let protons return by another route. Propose an additional measurement and predict the result.",
+        "table": [
+          [
+            "Addition",
+            "O₂ consumption",
+            "ATP production"
+          ],
+          [
+            "None",
+            "20",
+            "80"
+          ],
+          [
+            "X",
+            "40",
+            "40"
+          ],
+          [
+            "Blocker",
+            "4",
+            "0"
+          ],
+          [
+            "Blocker and X",
+            "32",
+            "0"
+          ]
+        ],
+        "solution": "With no addition the ratio is 80/20 = 4 ATP per O₂. With X it is 40/40 = 1. The blocker alone stops ATP synthase. The proton gradient then resists further pumping and O₂ consumption falls to 4. With X it rises to 32 despite the block. An extra return path for protons dissipates the gradient. The respiratory chain can run faster while less ATP is made per O₂. Inhibition of the same synthase alone cannot explain the rise when it is already fully blocked. For example, measure the electrical potential across the inner membrane. Its magnitude should be lower with the blocker and X than with the blocker alone.",
+        "rubric": [
+          "I obtain 4 and 1 ATP per O₂ molecule.",
+          "I link the effect of the blocker to the proton gradient and the fall in O₂ consumption.",
+          "I use the comparison of 4 with 32 to support an extra proton return route over simple inhibition.",
+          "I propose an independent measurement and predict the direction of change."
+        ]
+      },
+      {
+        "chapter": "yield",
+        "prompt": "In a model each NADH yields an average of 2.2 ATP, each FADH₂ equivalent yields 1.3 ATP and one GTP counts as one ATP. Calculate the net yield from complete oxidation of one molecule of free stearic acid, a saturated fatty acid with 18 carbon atoms. Include activation and give the expected value to one decimal place.",
+        "answer": 106.1,
+        "tolerance": 0.05,
+        "unit": "ATP equivalents",
+        "solution": "Eight rounds of β-oxidation give eight NADH, eight FADH₂ equivalents and nine acetyl-CoA. The citric acid cycle adds 27 NADH, nine FADH₂ equivalents and nine GTP. Activation to stearoyl-CoA costs two ATP equivalents. The net yield is 35 × 2.2 + 17 × 1.3 + 9 − 2 = 106.1 ATP equivalents. The decimal arises from the assumed average yields."
+      },
+      {
+        "chapter": "synthesis",
+        "prompt": "The cytosol contains 48 µmol of acetyl-CoA, 49 µmol of ATP and 70 µmol of NADPH for palmitate synthesis. All other requirements are in excess. There is no replenishment and there are no side reactions. Find the maximum product amount and repeat the calculation with an extra 14 µmol of NADPH. Which carbon atoms in palmitate would be labelled if only the bicarbonate used to form malonyl-CoA carried a carbon label? Exclude recycling of the label.",
+        "solution": "One palmitate requires one acetyl-CoA to start and seven more to make seven malonyl-CoA, using seven ATP. Each of the seven extensions consumes two NADPH. The upper limits in µmol of palmitate are 48/8 = 6, 49/7 = 7 and 70/14 = 5. Initially NADPH limits synthesis to 5 µmol. With 84 µmol of NADPH, acetyl-CoA and NADPH both allow exactly 6 µmol. The extra carbon introduced each time is released as CO₂ during chain extension. All 16 carbons of palmitate come from acetyl-CoA and remain unlabelled.",
+        "rubric": [
+          "I derive the requirement of eight acetyl-CoA, seven ATP and 14 NADPH per palmitate.",
+          "I compare all three limits and obtain 5 µmol of palmitate initially.",
+          "I identify acetyl-CoA and NADPH as jointly limiting production to 6 µmol after the addition.",
+          "I use CO₂ release to explain why no label remains in palmitate."
+        ]
+      },
+      {
+        "chapter": "exchange",
+        "prompt": "Replace 30 g of butter with a blend of butter and rapeseed oil providing the same energy from fat and half as much saturated fat. Per 100 g, butter supplies 82 g of fat and 52 g of saturated fatty acids. Rapeseed oil supplies 99 g and 7.3 g respectively. Calculate both masses to the nearest 0.1 g. What can you conclude about total energy per portion?",
+        "solution": "The original portion contains 24.6 g of fat and 15.6 g of saturated fatty acids. At 9 kcal per gram of fat, the target is 221.4 kcal from fat. For x grams of butter and y grams of oil the equations are 0.82x + 0.99y = 24.6 and 0.52x + 0.073y = 7.8. Substitute y = (24.6 − 0.82x)/0.99 into the second equation. This gives x ≈ 13.026 and y ≈ 14.059, or 13.0 g of butter and 14.1 g of oil. Comparing total energy requires the contributions of other nutrients such as protein and carbohydrate.",
+        "rubric": [
+          "I set up both equations with targets of 24.6 g and 7.8 g.",
+          "I solve the simultaneous equations and obtain 13.0 g of butter and 14.1 g of oil.",
+          "I explain what information is missing for a comparison of total energy."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "In a fictional randomised trial, group A replaces some saturated fatty acids with the same energy from polyunsaturated fatty acids. B continues the comparison diet. The outcome is at least one cardiovascular event in four years. Follow-up is complete for everyone. Calculate the risk ratio for A versus B and the absolute difference. The 95% confidence interval for the ratio runs from 0.48 to 1.17. How do you interpret it? Apply the estimate and interval to a baseline risk of 12% and state your assumption.",
+        "table": [
+          [
+            "Group",
+            "Participants",
+            "With an event"
+          ],
+          [
+            "A",
+            "800",
+            "30"
+          ],
+          [
+            "B",
+            "1,000",
+            "50"
+          ]
+        ],
+        "solution": "The risks are 30/800 = 3.75% and 50/1,000 = 5%. Their ratio is 0.75 and the observed risk is 1.25 percentage points lower in A. The interval includes 1. The data are compatible with a decrease, no change or an increase in risk. Assuming the same relative risk applies for the same replacement and time period, a fixed baseline risk of 12% gives 12% × 0.75 = 9%, a fall of 3 percentage points. The interval limits give 5.76% and 14.04%. They do not capture uncertainty about whether the result transfers to the new setting.",
+        "rubric": [
+          "I use the two group risks to calculate a risk ratio of 0.75.",
+          "I quantify the absolute difference and give the direction and unit.",
+          "I explain the meaning of the interval including 1.",
+          "I state the assumption for applying the estimate and obtain 9% with limits of 5.76% and 14.04%."
+        ]
+      },
+      {
+        "chapter": "conclusion",
+        "prompt": "Two emulsions each contain 2 ml of liquid fat in spherical droplets of uniform size within each sample. The table gives the radius and initial rates of fatty acid release with and without lipase in µmol/min. Subtract the corresponding rate without lipase. Compare rates per sample and per m² of interface. Use 1 ml = 10⁻⁶ m³ and 1 µm = 10⁻⁶ m. How would you test fat source and droplet size separately? Explain why the assay alone cannot predict a blood triglyceride level after a meal.",
+        "table": [
+          [
+            "Fat source",
+            "Radius",
+            "With lipase",
+            "Without lipase"
+          ],
+          [
+            "Butterfat",
+            "4 µm",
+            "66",
+            "6"
+          ],
+          [
+            "Rapeseed oil",
+            "2 µm",
+            "99",
+            "9"
+          ]
+        ],
+        "solution": "After subtraction the rates are 60 µmol/min for butterfat and 90 µmol/min for rapeseed oil. Using A = 3V/r gives 1.5 and 3 m². Per m² the rates are 60/1.5 = 40 and 90/3 = 30 µmol/(min·m²). The ranking reverses. The amount of lipase bound per unit area may also change. Test both fat sources at both radii with independent replicates. Keep fat volume, amounts of lipase and colipase, emulsifier, pH and temperature constant and include a control without lipase for each condition. Blood triglyceride levels also depend on intestinal uptake, secretion in chylomicrons and removal from the blood.",
+        "rubric": [
+          "I subtract the matching control values and compare 60 with 90 µmol/min.",
+          "I calculate both areas and explain the reversed ranking per m².",
+          "I plan all four combinations of fat source and radius with comparable conditions and controls.",
+          "I identify hydrolysis as one step and name other processes that determine blood triglyceride levels."
+        ]
+      }
+    ]
+  }
+]

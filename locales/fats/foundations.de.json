@@ -1,0 +1,328 @@
+[
+  {
+    "id": "fat",
+    "short": "Was ist Fett?",
+    "title": "Was haben ein Stück Butter und ein Tropfen Rapsöl gemeinsam?",
+    "lead": "Fett ist ein Nährstoff, der dem Körper Energie und Bausteine für seine Zellen liefert. Butter und Rapsöl enthalten beide viel Fett. Wie kann es einmal streichfähig und einmal flüssig sein?",
+    "body": "Wenn du 50 g Butter abwiegst, wie viel davon ist tatsächlich Fett? „Fett“ auf der Packung fasst viele verschiedene Stoffe zusammen. Um ihre Gemeinsamkeit zu verstehen, schauen wir uns zuerst ein einzelnes Fettmolekül an.",
+    "steps": [
+      [
+        "Vom Lebensmittel zum Molekül",
+        "Stoffe bestehen aus winzigen Bausteinen, den Atomen. Kohlenstoff ist eine von vielen Atomsorten. Mehrere Atome können durch chemische Bindungen zu einem Teilchen verbunden sein. Ein solches Teilchen heißt Molekül. In der Butter findest du unter anderem Wassermoleküle und viel größere Fettmoleküle. Rapsöl besteht fast vollständig aus Fett."
+      ],
+      [
+        "Ein Gerüst und drei Ketten",
+        "Die häufigsten Fettmoleküle in beiden Lebensmitteln heißen Triglyceride. Ein kleiner Baustein namens Glycerin bildet das Gerüst jedes Triglycerids. Daran hängen drei Ketten. Jede stammt von einer Fettsäure, einem Molekül mit einer Kette aus Kohlenstoffatomen und einem Ende, das als Säure reagieren kann. Der eingebaute Teil heißt Fettsäurerest. Die drei Reste können von verschiedenen Fettsäuren stammen."
+      ],
+      [
+        "Wie dein Körper Energie speichert",
+        "Zellen sind die kleinsten lebenden Einheiten deines Körpers. Fettzellen speichern Triglyceride in Tröpfchen. Zwischen Mahlzeiten können sie Fettsäuren daraus freisetzen. Muskelzellen können diese mit Sauerstoff abbauen und einen Teil der frei werdenden Energie für Bewegung nutzen."
+      ],
+      [
+        "Was alles zu den Lipiden zählt",
+        "Lipide sind eine große Gruppe von Stoffen, die sich meist schlecht in Wasser lösen. Dazu gehören Triglyceride und Fettsäuren, aber auch Cholesterin. Dieses Lipid ist unter anderem ein Baustein der Zellmembran, der dünnen Hülle einer Zelle."
+      ]
+    ],
+    "example": [
+      "Was in 50 g Butter steckt",
+      "Die norwegische Lebensmitteltabelle gibt für 100 g Butter rund 82 g Fett und 17 g Wasser an. Schneidest du davon 50 g ab, enthält das Stück etwa 41 g Fett und 8,5 g Wasser. Die Waage erfasst beides und alle weiteren Bestandteile zusammen."
+    ],
+    "check": [
+      "Du zerlegst vier Triglyceride vollständig in ihre Bausteine. Wie viele Fettsäuremoleküle erhältst du? Müssen sie alle verschieden sein?",
+      "Aus jedem Triglycerid werden drei Fettsäuren frei, zusammen also 4 × 3 = 12. Dieselbe Fettsäure kann mehrfach vorkommen, sogar dreimal im selben Triglycerid."
+    ],
+    "related": [
+      [
+        "Mikroskopie",
+        "Mit speziellen Farbstoffen lassen sich Fetttröpfchen in einer Zelle sichtbar machen. Ein solches Tröpfchen enthält viele Moleküle."
+      ],
+      [
+        "Massenanteil",
+        "Teilst du die Masse des Fetts durch die Masse des ganzen Lebensmittels, erhältst du den Fettanteil. Beim Halbieren des Stücks bleibt dieser Anteil gleich."
+      ]
+    ],
+    "sources": [
+      [
+        "Cooper · The Molecular Composition of Cells",
+        "https://www.ncbi.nlm.nih.gov/books/NBK9879/"
+      ],
+      [
+        "OpenStax · Biology 2e, 3.3 Lipids",
+        "https://openstax.org/books/biology-2e/pages/3-3-lipids"
+      ],
+      [
+        "Matvaretabellen · Butter",
+        "https://www.matvaretabellen.no/en/butter/"
+      ]
+    ]
+  },
+  {
+    "id": "atoms",
+    "short": "Atome und Bindungen",
+    "title": "Wie liest du die Striche und Zahlen in einer Formel?",
+    "lead": "Für die Fettmoleküle in Butter und Rapsöl reichen uns zunächst drei Atomsorten. Die chemischen Symbole dafür sind C für Kohlenstoff, H für Wasserstoff und O für Sauerstoff.",
+    "body": "Eine Summenformel zählt die Atome eines Moleküls. Die kleine Zahl rechts unten gehört zum Symbol unmittelbar davor. Eine Eins lässt man weg. In H₂O stecken also zwei H-Atome und ein O-Atom. Die Strukturformel H–O–H zeigt zusätzlich, wer mit wem verbunden ist.",
+    "steps": [
+      [
+        "Was zwei Atome zusammenhält",
+        "Ein Atom enthält einen positiv geladenen Kern und negativ geladene Teilchen, die Elektronen. Entgegengesetzte elektrische Ladungen ziehen sich an. Teilen sich zwei Atome ein Elektronenpaar, ziehen beide Kerne dieses Paar an. Das hält die Atome zusammen. Eine Bindung durch gemeinsame Elektronenpaare heißt kovalent."
+      ],
+      [
+        "Ein Strich pro Elektronenpaar",
+        "Eine Einfachbindung wie O–H steht für ein gemeinsames Paar. Bei einer Doppelbindung wie C=O teilen sich die Atome zwei Paare. Zählst du die Bindungsstriche an einem Atom, erhältst du seine Wertigkeit. In den einfachen ungeladenen Strukturen, die wir betrachten, hat H einen Strich, O zwei und C vier. In O=C=O hat das mittlere C also vier Striche, obwohl es nur zwei Nachbarn hat."
+      ],
+      [
+        "Die unsichtbaren Striche zu H",
+        "In kurzen Schreibweisen wie CH₃–CH₃ lassen wir die Striche zu H weg. Jedes C hat eine Bindung zum anderen C und drei zu H. In der Mitte einer längeren Kette mit lauter Einfachbindungen sind schon zwei Striche für die Nachbarn vergeben. Dort bleibt Platz für zwei H. So entsteht der Abschnitt –CH₂–. Eine Kette, die nur aus C und H besteht, heißt Kohlenwasserstoffkette."
+      ]
+    ],
+    "example": [
+      "Zwei Kohlenstoffatome mit Doppelbindung",
+      "Bei C=C zählen an jedem C schon zwei Striche. Ergänze die übrigen Bindungen mit H. Jedes C trägt dann zwei H. Die Strukturformel lautet CH₂=CH₂, die Summenformel C₂H₄."
+    ],
+    "check": [
+      "Das Gerüst C–C=C soll nur mit H ergänzt werden. Wie viele H trägt das mittlere C und wie lautet die Summenformel?",
+      "Links zählt für das mittlere C ein Strich, rechts zwei. Der vierte führt zu einem H. Mit den beiden Enden ergibt sich CH₃–CH=CH₂, also C₃H₆."
+    ],
+    "related": [
+      [
+        "Atomphysik",
+        "Das Schalenmodell ordnet Elektronen nach ihrer Energie. Die Elektronen der äußersten Schale erklären, warum C, H und O unterschiedlich viele Bindungen bilden."
+      ],
+      [
+        "Räumliche Geometrie",
+        "Vier Einfachbindungen an einem C weisen ungefähr zu den Ecken eines Tetraeders. Die flache Strukturformel zeigt vor allem die Verknüpfungen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Chemistry 2e, 2.4 Chemical Formulas",
+        "https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 1.4 Development of Chemical Bonding Theory",
+        "https://openstax.org/books/organic-chemistry/pages/1-4-development-of-chemical-bonding-theory"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 1.12 Drawing Chemical Structures",
+        "https://openstax.org/books/organic-chemistry/pages/1-12-drawing-chemical-structures"
+      ]
+    ]
+  },
+  {
+    "id": "water",
+    "short": "Öl und Wasser",
+    "title": "Warum trennen sich Rapsöl und Wasser nach dem Schütteln?",
+    "lead": "Schüttelst du Rapsöl und Wasser in einem Glas, wird die Mischung trüb. Für kurze Zeit schweben viele kleine Öltröpfchen im Wasser. In jedem davon liegen noch immer sehr viele Ölmoleküle beieinander.",
+    "body": "Für eine Lösung müssten sich einzelne Ölmoleküle zwischen den Wassermolekülen verteilen. Welche Kontakte dabei möglich sind, hängt von den Bindungen im Wasser und in den langen Ketten des Öls ab.",
+    "steps": [
+      [
+        "Ein Molekül mit zwei Polen",
+        "In der O–H-Bindung zieht O das gemeinsame Elektronenpaar stärker an als H. So trägt O eine kleine negative Teilladung und H eine positive. Diese ungleiche Ladungsverteilung heißt polar. Das Wassermolekül ist gewinkelt. Beide H liegen auf derselben Seite. So hat das Molekül eine positive und eine negative Seite, obwohl es insgesamt elektrisch neutral ist."
+      ],
+      [
+        "Kontakte zwischen Wassermolekülen",
+        "Das teilweise positive H eines Wassermoleküls zieht das teilweise negative O eines Nachbarmoleküls an. Dieser gerichtete Kontakt heißt Wasserstoffbrücke. Er ist schwächer als die kovalente O–H-Bindung im Molekül. Im flüssigen Wasser lösen und bilden sich solche Brücken ständig neu."
+      ],
+      [
+        "Warum sich Tropfen vereinigen",
+        "Bei C–C ziehen beide Atome gleich stark am Elektronenpaar. Diese Bindung ist unpolar. Auch C–H ist fast unpolar. An den langen Ketten der Triglyceride findet Wasser deshalb kaum Partner für Wasserstoffbrücken. Um untereinander Brücken zu bilden, können sich die Wassermoleküle dort nur eingeschränkt ausrichten. Vereinigen sich zwei Tropfen, wird die Kontaktfläche mit Wasser kleiner. Weniger Wassermoleküle unterliegen dieser Einschränkung. Die Tendenz unpolarer Flächen, sich im Wasser zusammenzulagern, heißt hydrophober Effekt."
+      ]
+    ],
+    "example": [
+      "Warum das Öl oben schwimmt",
+      "Die Dichte gibt die Masse pro Volumen an. Miss im selben Messbecher zuerst 100 Milliliter Wasser ab und dann 100 Milliliter Rapsöl. Auf der Waage ist die Ölportion leichter. Das Öl hat also die geringere Dichte. Deshalb steigt es im Wasser nach oben. Dass sich überhaupt zwei Schichten bilden, liegt an der geringen Mischbarkeit."
+    ],
+    "check": [
+      "Mit bloßem Auge erkennst du keine Ölschicht mehr. Unter dem Mikroskop findest du aber noch winzige Öltröpfchen im Wasser. Hat sich das gesamte Öl gelöst?",
+      "Die Tröpfchen zeigen, dass noch viele Ölmoleküle zusammenliegen. Beim Schütteln hat sich das Öl fein verteilt. In einer echten Lösung wären die Moleküle einzeln zwischen den Wassermolekülen verteilt."
+    ],
+    "related": [
+      [
+        "Optik",
+        "Lichtstreuung an vielen kleinen Tröpfchen erklärt die Trübung. Auch Milch streut Licht an fein verteilten Teilchen."
+      ],
+      [
+        "Thermodynamik",
+        "Die Entropie hängt davon ab, wie viele mikroskopische Anordnungen möglich sind. Beim Mischen musst du auch die Anordnungen der Wassermoleküle berücksichtigen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Biology for AP Courses 2e, 2.2 Water",
+        "https://openstax.org/books/biology-ap-courses-2e/pages/2-2-water"
+      ],
+      [
+        "Georgia Tech · Molecular Interactions, H4 The Hydrophobic Effect",
+        "https://williams.chemistry.gatech.edu/structure/molecular_interactions/mol_int.html"
+      ],
+      [
+        "University of Virginia · Lehmann Lab, The Hydrophobic Effect",
+        "https://lehmannlab.faculty.virginia.edu/bad-chemistry"
+      ]
+    ]
+  },
+  {
+    "id": "acid",
+    "short": "Fettsäuren und pH",
+    "title": "Was macht eine Fettsäure zur Säure?",
+    "lead": "Aus dem Fett der Butter kann eine besonders kurze Fettsäure frei werden. Sie heißt Buttersäure und hat in ihrer ungeladenen Form die Struktur CH₃–CH₂–CH₂–COOH.",
+    "body": "Links sitzt die Methylgruppe –CH₃. Das rechte Ende –COOH heißt Carboxylgruppe. Ihr C zählt zur Kette mit. Die Buttersäure hat damit vier C-Atome. An welchem dieser beiden Enden kann sich die elektrische Ladung ändern?",
+    "steps": [
+      [
+        "Zwei Sauerstoffatome am selben C",
+        "Schreibe –COOH ausführlicher als –C(=O)–OH. Die Klammer zeigt einen Zweig am vorhergehenden Atom. Das C ist doppelt an ein O und einfach an das O der OH-Gruppe gebunden. Der vierte Bindungsstrich führt zum Rest der Kette."
+      ],
+      [
+        "Wie eine Ladung entsteht",
+        "Eine Säure kann ein positiv geladenes Wasserstoffteilchen abgeben. Man nennt es Proton und schreibt H⁺. Bei der freien Fettsäure stammt es aus der O–H-Bindung der Carboxylgruppe. Das Elektronenpaar bleibt zurück. So entsteht die negativ geladene Carboxylatgruppe –COO⁻. Ein geladenes Teilchen heißt Ion, seine Bildung Ionisierung. Nimmt Wasser das H⁺ auf, entsteht H₃O⁺. Beide Ladungen zusammen ergeben wieder null."
+      ],
+      [
+        "Welche Form überwiegt?",
+        "Der pH-Wert beschreibt, wie sauer eine Lösung ist. Je niedriger er liegt, desto mehr H₃O⁺ ist in verdünnter Lösung vorhanden und desto leichter nimmt –COO⁻ wieder H⁺ auf. Geben pro Sekunde genauso viele Gruppen H⁺ ab, wie andere es aufnehmen, bleiben die Anteile gleich. Das ist ein chemisches Gleichgewicht."
+      ],
+      [
+        "Vom pH zum Verhältnis",
+        "Den pH-Wert, bei dem im Gleichgewicht gleich viele Gruppen geladen und ungeladen sind, nennt man pKₐ. Jede pH-Stufe nach oben verzehnfacht das Verhältnis von –COO⁻ zu –COOH. Das Zeichen ^ bedeutet „hoch“. Damit lässt sich das Verhältnis näherungsweise als 10^(pH − pKₐ) schreiben. Die Umgebung kann den pKₐ verschieben."
+      ]
+    ],
+    "example": [
+      "Freie Buttersäure in verdünnter Lösung",
+      "Der pKₐ beträgt rund 4,8. Bei pH 5,8 ergibt sich 10^(5,8 − 4,8) = 10. Auf eine ungeladene Gruppe kommen etwa zehn geladene. Zusammen sind das elf Gruppen. Der geladene Anteil beträgt also 10 / 11 oder rund 91 %. Diese Rechnung gilt für die freie Säure. Im Triglycerid ist das Säureende mit Glycerin verbunden."
+    ],
+    "check": [
+      "Welcher Anteil der freien Buttersäure liegt bei pH 3,8 als –COO⁻ vor, wenn du mit pKₐ = 4,8 rechnest?",
+      "Das Verhältnis ist 10^(3,8 − 4,8) = 10⁻¹ = 0,1. Auf zehn ungeladene Gruppen kommt eine geladene. Ihr Anteil beträgt 1 / 11 oder rund 9 %."
+    ],
+    "related": [
+      [
+        "Logarithmen",
+        "Auf einer logarithmischen Skala zur Basis zehn bedeutet ein Schritt einen Faktor zehn. Beim pH entspricht ein Schritt nach oben in verdünnter Lösung einem Zehntel der bisherigen H₃O⁺-Konzentration."
+      ],
+      [
+        "Lebensmittelchemie",
+        "Bei der Spaltung von Milchfett kann freie Buttersäure entstehen. Schon kleine Mengen tragen zum Geruch ranziger Butter bei."
+      ]
+    ],
+    "sources": [
+      [
+        "Spektrum · Lexikon der Biochemie, n-Buttersäure",
+        "https://www.spektrum.de/lexikon/biochemie/n-buttersaeure/917"
+      ],
+      [
+        "Schönfeld und Wojtczak · Short- and medium-chain fatty acids in energy metabolism, Tabelle 1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4878196/"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 20.3 Biological Acids and the Henderson–Hasselbalch Equation",
+        "https://openstax.org/books/organic-chemistry/pages/20-3-biological-acids-and-the-henderson-hasselbalch-equation"
+      ]
+    ]
+  },
+  {
+    "id": "alcohol",
+    "short": "Glycerin als Alkohol",
+    "title": "Warum passen gerade drei Fettsäuren an Glycerin?",
+    "lead": "Bei der Buttersäure reagiert ein Ende der Kette. Glycerin, auch Glycerol genannt, kann an drei Stellen je ein solches Säureende binden.",
+    "body": "Den Unterschied erkennst du an der Umgebung der Gruppe –OH. Diese Gruppe aus einem Sauerstoffatom und einem daran gebundenen Wasserstoffatom heißt Hydroxygruppe, häufig auch Hydroxylgruppe.",
+    "steps": [
+      [
+        "An welchem C sitzt das OH?",
+        "In der Carboxylgruppe trägt das C neben der OH-Gruppe einen doppelt gebundenen Sauerstoff. Sitzt eine OH-Gruppe dagegen an einem C mit vier Einfachbindungen, ist sie eine alkoholische OH-Gruppe. Stoffe mit solchen Gruppen heißen Alkohole. Der Trinkalkohol Ethanol, CH₃–CH₂–OH, ist ein Vertreter dieser Stoffklasse."
+      ],
+      [
+        "Drei Stellen am selben Gerüst",
+        "Die Struktur von Glycerin lautet HO–CH₂–CH(OH)–CH₂–OH. Lies die drei C-Atome von links nach rechts. Links steht HO, weil das O zum ersten C zeigt. In der Mitte sitzt das OH in der Klammer am zweiten C. Rechts folgt das dritte OH am letzten C. Glycerin ist damit ein dreiwertiger Alkohol. Sein Gerüst aus drei verbundenen C-Atomen bleibt beim Aufbau eines Triglycerids erhalten."
+      ],
+      [
+        "Warum sich Glycerin gut in Wasser löst",
+        "Jede OH-Gruppe kann mit Wasser Wasserstoffbrücken bilden. Ihr O zieht ein teilweise positives H aus dem Wasser an. Ihr eigenes H kann mit einem O des Wassers eine Brücke bilden. Beim freien Glycerin verteilen sich diese Kontaktstellen über die gesamte kurze Kette. Im Triglycerid sind alle drei OH-Gruppen umgewandelt und die langen unpolaren Ketten nehmen viel Platz ein."
+      ]
+    ],
+    "example": [
+      "Wo stecken die acht H-Atome?",
+      "In HO–CH₂–CH(OH)–CH₂–OH tragen die beiden äußeren C je zwei H und das mittlere C eines. Das ergibt fünf H direkt an C. Drei weitere H sitzen an O. Die Summenformel von Glycerin ist also C₃H₈O₃."
+    ],
+    "check": [
+      "Das Molekül HO–CH₂–CH₂–COOH enthält drei O-Atome. Wie viele alkoholische OH-Gruppen hat es?",
+      "Eine. Links ist das O der HO-Gruppe an ein C mit vier Einfachbindungen gebunden. Die beiden O rechts gehören zusammen zur Carboxylgruppe. Allein an der Zahl der O-Atome erkennst du die Zahl der alkoholischen OH-Gruppen also nicht."
+    ],
+    "related": [
+      [
+        "Chemische Nomenklatur",
+        "Im Namen Propan-1,2,3-triol bezeichnet Propan das Gerüst aus drei C-Atomen. Die Zahlen geben die Positionen der drei OH-Gruppen an."
+      ],
+      [
+        "Lebensmitteltechnologie",
+        "Die Fähigkeit eines Stoffes, Wasser aus der Umgebung aufzunehmen, heißt Hygroskopie. Sie erklärt den Einsatz von Glycerin als Feuchthaltemittel."
+      ]
+    ],
+    "sources": [
+      [
+        "IUPAC Gold Book · Alcohols",
+        "https://goldbook.iupac.org/terms/view/A00204"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 17.2 Properties of Alcohols and Phenols",
+        "https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols"
+      ],
+      [
+        "Roberts und Caserio · Polyhydric Alcohols",
+        "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Basic_Principles_of_Organic_Chemistry_%28Roberts_and_Caserio%29/15%3A_Alcohols_and_Ethers/15.08%3A_Polyhydric_Alcohols"
+      ]
+    ]
+  },
+  {
+    "id": "glycerol",
+    "short": "Esterbindungen",
+    "title": "Warum wiegt ein Fettmolekül weniger als seine freien Bausteine zusammen?",
+    "lead": "Wenn du die Massen von Glycerin und drei freien Fettsäuren addierst, erhältst du für das fertige Fettmolekül einen zu hohen Wert. Die Differenz kannst du an jeder der drei Verbindungsstellen ablesen.",
+    "body": "Betrachte zuerst nur eine Stelle. Der Kohlenstoff der Carboxylgruppe einer Fettsäure verbindet sich mit dem Sauerstoff einer alkoholischen OH-Gruppe des Glycerins. So entsteht eine Estergruppe. Du erkennst sie am Muster –C(=O)–O–C–. Die neu gebildete C–O-Einfachbindung direkt neben der Doppelbindung heißt Esterbindung.",
+    "steps": [
+      [
+        "Welche Atome fehlen im Fettmolekül?",
+        "Vergleiche die ungeladenen Formeln vor und nach der Verbindung. Am Säureende fällt rechnerisch ein OH weg, am Glycerin ein H. Zusammen ergeben sie ein H₂O. Eine Verknüpfung unter Abspaltung eines kleinen Moleküls heißt Kondensation. Für das Triglycerid, auch Triacylglycerol genannt, ziehst du also drei H₂O ab. In Zellen werden die Fettsäurereste zuerst an Trägermoleküle gebunden und von dort übertragen."
+      ],
+      [
+        "Die Bindung mit Wasser spalten",
+        "Eine Spaltung unter Verbrauch von Wasser nennt man Hydrolyse. Dabei erhält das Säureende rechnerisch wieder ein OH und das O am Glycerin ein H. Die vollständige Hydrolyse eines Triglycerids verbraucht drei Wassermoleküle und liefert ein Glycerinmolekül und drei freie Fettsäuren."
+      ],
+      [
+        "Von Molekülen zu Gramm",
+        "Ein Mol, kurz mol, steht für eine feste Anzahl von Teilchen, rund 6,022 × 10²³. 10²³ ist eine Eins mit 23 Nullen. Die molare Masse gibt die Masse pro Mol an, hier in Gramm pro Mol, kurz g/mol. Wir runden auf ganze Zahlen und setzen für C 12 g/mol, für H 1 g/mol und für O 16 g/mol ein. Wasser hat damit 2 × 1 + 16 = 18 g/mol und Glycerin C₃H₈O₃ hat 3 × 12 + 8 + 3 × 16 = 92 g/mol."
+      ]
+    ],
+    "example": [
+      "Tripalmitin aus drei gleichen Fettsäuren",
+      "Die freie Palmitinsäure C₁₆H₃₂O₂ hat in dieser Rechnung 16 × 12 + 32 + 2 × 16 = 256 g/mol. Trägt Glycerin drei Reste dieser Säure, heißt das Triglycerid Tripalmitin. Seine molare Masse beträgt 92 + 3 × 256 − 3 × 18 = 806 g/mol. Mit genaueren Atommassen ergeben sich rund 807,3 g/mol."
+    ],
+    "check": [
+      "Wie viele O-Atome enthält ein Tripalmitinmolekül? Gehe von Glycerin C₃H₈O₃ und drei Molekülen Palmitinsäure C₁₆H₃₂O₂ aus.",
+      "Die Bausteine liefern 3 + 3 × 2 = 9 O-Atome. Mit den drei Wassermolekülen ziehst du drei O ab. Es bleiben sechs, je zwei pro Estergruppe."
+    ],
+    "related": [
+      [
+        "Massenerhaltung",
+        "Bei vollständiger Hydrolyse von einem Mol Tripalmitin kommen im gerundeten Modell 54 g Wasser zu 806 g Fett. Die Produkte wiegen zusammen 860 g."
+      ],
+      [
+        "Isotope und Atommassen",
+        "Atome eines Elements können verschieden schwer sein. Tabellenwerte berücksichtigen die natürlichen Häufigkeiten dieser Varianten. Beim frühen Runden summieren sich kleine Abweichungen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 27.1 Waxes, Fats, and Oils",
+        "https://openstax.org/books/organic-chemistry/pages/27-1-waxes-fats-and-oils"
+      ],
+      [
+        "OpenStax · Chemistry 2e, 3.1 Formula Mass and the Mole Concept",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ],
+      [
+        "PubChem · Tripalmitin",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/tripalmitin"
+      ]
+    ]
+  }
+]

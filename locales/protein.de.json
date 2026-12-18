@@ -8,7 +8,6 @@
   "intro": "Ein Protein besteht aus einer oder mehreren Ketten von Aminosäuren. Das Band im Bild zeigt, wie sich so eine Kette falten kann. Wie entsteht daraus ein Stoff, der Sauerstoff transportiert, eine Sehne zusammenhält oder Nahrung zerlegt?",
   "descriptionArt": "Ein gefaltetes Protein als Bändermodell. Das Band folgt einer Kette durch mehrere spiralförmige Abschnitte. Schematische Darstellung.",
   "path": "32 Kapitel · 3 Abschlusstests",
-  "noScript": "Alle Erklärungen, Beispielwerte und Tests mit Musterlösungen sind lesbar. Für veränderbare Modelle und die Auswertung brauchst du JavaScript.",
   "parts": [
     "Bausteine und Bindungen",
     "Räumlicher Aufbau",
@@ -16,42 +15,6 @@
     "Aufbau und Abbau in der Zelle",
     "Proteine in der Ernährung"
   ],
-  "sources": "Quellen und Vertiefung",
-  "related": "Querwissen",
-  "reveal": "Antwort und Herleitung",
-  "check": "Verständnisfrage",
-  "reset": "Zurücksetzen",
-  "exam": {
-    "short": "Abschlusstests",
-    "title": "Wie gut verstehst du Proteine?",
-    "lead": "Wähle eine Stufe und löse die Aufgaben ohne Nachschlagen. Vergleiche anschließend deine Antworten mit den Lösungswegen. Bei jeder Lösung findest du das passende Kapitel zum Wiederholen.",
-    "body": "Mit JavaScript prüft das Labor Auswahlantworten und Zahlen. Bei offenen Antworten vergibst du selbst einen Punkt je erfülltem Kriterium. Die Tests dienen zur Selbsteinschätzung. Beim Neuladen gehen die Eingaben verloren.",
-    "tasks": "Aufgaben",
-    "item": "Aufgabe",
-    "answer": "Deine Antwort",
-    "decimal": "Komma oder Punkt als Dezimalzeichen",
-    "mark": "Test auswerten",
-    "restart": "Neu beginnen",
-    "clear": "Antworten löschen",
-    "cancel": "Abbrechen",
-    "result": "Auswertung",
-    "sol": "Musterlösung",
-    "flag": "Bewerte deine Antwort",
-    "empty": "Unbeantwortet",
-    "correct": "Richtig",
-    "incorrect": "Noch nicht richtig",
-    "invalid": "Gib eine Zahl ohne Einheit ein.",
-    "retry": "Antworten bearbeiten",
-    "auto": "Automatisch",
-    "self": "Selbst bewertet",
-    "total": "Gesamt",
-    "hint": "Vergleiche deine Antworten mit den Lösungen. Markiere nur Kriterien, die deine eigene Antwort bereits erfüllt hat. Leere Antworten zählen als null Punkte.",
-    "progress": "Beantwortet",
-    "points": "Punkte",
-    "goBack": "Zur Auswertung",
-    "unanswered": "Leere Antworten zählen als null Punkte.",
-    "review": "Wiederholen"
-  },
   "labs": {
     "sub": "Letzten Baustein entfernen",
     "bonds": "Peptidbindungen",
@@ -120,5 +83,6 @@
       "Verschiebe den Proteinanteil vom Hülsenfruchtprotein zum Getreideprotein. Finde die Mischung mit dem höchsten Wert für die jeweils knappere Gruppe. Die zwei Gruppen sind ein Rechenbeispiel.",
       "Methionin + Cystein"
     ]
-  }
+  },
+  "testTitle": "Wie gut verstehst du Proteine?"
 }

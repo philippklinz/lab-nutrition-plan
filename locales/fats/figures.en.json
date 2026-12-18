@@ -1,0 +1,86 @@
+{
+  "fat": [
+    "One triglyceride",
+    "Glycerol backbone",
+    "Three fatty acyl groups",
+    "The short turquoise bar represents the backbone. Each gold line stands for a whole chain. This diagram only shows which parts belong together."
+  ],
+  "atoms": [
+    "Single bond",
+    "Double bond",
+    "Lines connect atoms. Count four bond lines at each C. In the molecule on the right, two lines connect the same pair of carbon atoms."
+  ],
+  "water": [
+    "Oxygen",
+    "Hydrogen",
+    "Hydrogen bond",
+    "The O atom of one water molecule attracts an H atom of the other. The dashed line marks this weaker contact. The symbols δ+ and δ− indicate small partial charges."
+  ],
+  "alcohol": [
+    "Three OH groups",
+    "Glycerol",
+    "Each turquoise OH group belongs to a different carbon atom. Count the H atoms at the ends and below the backbone too."
+  ],
+  "packing": [
+    "Extended chains",
+    "Chains with a cis bend",
+    "Dashed lines mark close contacts. This simplified sketch shows possible neighbours in a crystal. The lines do not count chemical bonds."
+  ],
+  "membrane": [
+    "Micelle",
+    "Bilayer",
+    "Polar head",
+    "Nonpolar tail",
+    "Both cross sections show which parts touch the water. In a bilayer the heads face outwards on both sides."
+  ],
+  "uptake": [
+    "Intestinal cell",
+    "Shorter route",
+    "Portal vein",
+    "Liver",
+    "Longer route",
+    "Lymph",
+    "Circulation",
+    "Two typical routes after uptake. Most long-chain residues leave the cell in newly formed triglycerides carried in chylomicrons."
+  ],
+  "particles": [
+    "Surface",
+    "Core",
+    "Protein",
+    "Water",
+    "The phospholipid heads face the blood plasma. The core contains mainly triglycerides and cholesterol linked to fatty acids. This is a cross section of one particle."
+  ],
+  "storage": [
+    "From a triglyceride to free fatty acids",
+    "Glycerol",
+    "Fatty acid chains",
+    "Each cut releases one chain from the backbone. All three are free at the end. Each step uses one water molecule."
+  ],
+  "activation": [
+    "Outside",
+    "Inner membrane",
+    "Matrix",
+    "Acyl-CoA",
+    "Acylcarnitine",
+    "Carnitine",
+    "The gold acyl group changes carriers twice. Free carnitine returns in exchange. The diagram focuses on passage across the inner membrane."
+  ],
+  "cycle": [
+    "Acetyl group",
+    "Citrate",
+    "Oxaloacetate",
+    "Numbers count carbon atoms in each group. Each turn releases two CO₂ molecules. The newly arrived carbons leave the cycle only in later turns."
+  ],
+  "synthesis": [
+    "Starter",
+    "Extension",
+    "Palmitate",
+    "Each pair stands for two carbons. Each of seven malonyl groups contributes one pair to the chain. One more carbon per group leaves as CO₂."
+  ],
+  "essential": [
+    "Linoleic acid",
+    "Arachidonic acid",
+    "α-Linolenic acid",
+    "Two distinct families. Arrows group several reactions together. Only a small fraction of dietary α-linolenic acid is converted all the way to DHA."
+  ]
+}
