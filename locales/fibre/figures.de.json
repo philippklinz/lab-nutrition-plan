@@ -1,0 +1,339 @@
+{
+  "fibre": [
+    "Glukose im Zellsaft",
+    "Glukose in Cellulose",
+    "Dünndarm",
+    "Dickdarm",
+    "Jeder Punkt steht für einen Glukosebaustein. Einzelne Glukose kann schon im Dünndarm ins Blut gelangen. Die Kette erreicht den Dickdarm."
+  ],
+  "wall": [
+    "Suche die Zellwand und sieh dir danach ihren Aufbau an.",
+    [
+      "Zellwand",
+      "Zellsaft",
+      "Cellulose",
+      "Pektin",
+      "Hemicellulose"
+    ],
+    [
+      "Zelle",
+      "Zellsaft füllt den großen Innenraum. Die feste Wand umgibt die Zelle von außen."
+    ],
+    [
+      "Wand",
+      "Der Ausschnitt zeigt gebündelte Cellulose, dazwischen Pektin und angelagerte Hemicellulose. Wasser füllt Zwischenräume."
+    ]
+  ],
+  "chains": [
+    "12 Bausteine vor der Spaltung",
+    "Stücke nach der Spaltung",
+    "Je 12 Bausteine",
+    "Schrägstriche markieren gespaltene Bindungen. Die Positionen sind für dieses Beispiel vorgegeben."
+  ],
+  "geometry": [
+    "Vergleiche am linken Ring die Seite von C6 mit der Seite des goldenen Brückensauerstoffs.",
+    [
+      "Gegenüberliegende Seiten",
+      "Dieselbe Seite"
+    ],
+    [
+      "Stärke · α",
+      "Die Brücke beginnt hier unterhalb der Ringebene. Wir zeigen nur die für den Vergleich wichtigen Gruppen."
+    ],
+    [
+      "Cellulose · β",
+      "Die Brücke beginnt oberhalb der Ringebene. Der rechte Ring ist hier umgedreht. Die Verbindung führt wieder von C1 nach C4. Die Skizze zeigt keine Bindungswinkel."
+    ]
+  ],
+  "definition": [
+    "Wo kommt welche Faser vor? Wähle eine Stoffgruppe, um ihren Aufbau nachzulesen.",
+    "Bestandteile der Zellwand",
+    "Speicherstoffe"
+  ],
+  "cellulose": [
+    "Parallele Ketten",
+    "12 Bausteine je Kette",
+    "Die Querabstände stehen für die Nachbarschaft der Ketten. Gezählt werden nur Bindungen entlang der Ketten."
+  ],
+  "pectin": [
+    "Gold · verestert",
+    "Türkis · unverestert",
+    "Zwei Ausschnitte mit je zehn Bausteinen. Die Verteilung ist nur eine von vielen möglichen Anordnungen."
+  ],
+  "diversity": [
+    "Vergleiche die Art der Bausteine, die Verzweigungen und den Verlauf der Kette.",
+    [
+      "Xylose",
+      "Arabinose",
+      "Glukose",
+      "Fruktose",
+      "Weizen · Arabinoxylan",
+      "Hafer · β-Glucan",
+      "Zwiebel · Inulin"
+    ],
+    [
+      "Weizen",
+      "An zwölf Xylosebausteinen sitzen hier vier einzelne Arabinosezweige."
+    ],
+    [
+      "Hafer",
+      "Die Kette besteht aus Glukose. β(1→3) zwischen β(1→4)-Abschnitten ändert ihren Verlauf, ohne einen Zweig zu bilden."
+    ],
+    [
+      "Zwiebel",
+      "Hier beginnt die Kette mit Glukose. Dann folgen über β(2→1) verbundene Fruktosebausteine."
+    ]
+  ],
+  "starch": [
+    "Gold · verdaut",
+    "Türkis · resistent",
+    "Jeder Punkt steht für 1 g der ursprünglichen 40 g Stärke. Die Farben unterscheiden die Wege bis zum Ende des Dünndarms."
+  ],
+  "matrix": [
+    "Mit dem Rückstand abgetrennt",
+    "Im Produkt verblieben",
+    "Jeweils 0 bis 5 g",
+    "Beide Balken beziehen sich auf dieselben 5 g Ballaststoffe vor dem Verarbeiten. Hier wird nur getrennt, nichts abgebaut."
+  ],
+  "solution": [
+    "Kleinste Überschneidung",
+    "Größte Überschneidung",
+    "6 Spalten zu je 1 g",
+    "Gold zeigt lösliche, Türkis fermentierte Anteile. Violette Punkte markieren Gramm, die beides sind. Oben und unten bleiben die Mengen gleich."
+  ],
+  "hydration": [
+    "Wasser über der Trockenmasse",
+    "Gold · je 1 g Trockenmasse",
+    "Jede blaue Säule zeigt das Wasser, das ein Gramm Trockenmasse im Modell hält. Die Höhe hängt von der Wasserbindung ab."
+  ],
+  "viscosity": [
+    "B · fest bei 0,05 Pa·s",
+    "A · aus deinen Messwerten",
+    "Skala von 0 bis 0,8 Pa·s",
+    "Der Vergleichswert B stammt aus einer Messung bei 10 s⁻¹. Vergleiche die Proben bei derselben Scherrate."
+  ],
+  "diffusion": [
+    "Konzentration entlang des Weges",
+    "Transportrate · 0 bis 100 %",
+    "Die Höhe der goldenen Linie steht für die Konzentration. Die blaue Schicht wird breiter, wenn L wächst. Der türkise Balken zeigt die Rate bei festgehaltenen Randkonzentrationen."
+  ],
+  "transit": [
+    "Nach 12 Stunden",
+    "Nach 24 Stunden",
+    "Nach 48 Stunden",
+    "10 Marker insgesamt",
+    "Ein heller Punkt ist ein ausgeschiedener Marker. Jeder zählt nur in der Zeile seiner eigenen Passagezeit."
+  ],
+  "arrival": [
+    "Volumenstrom · 0 bis 5 L/d",
+    "Reststoff · 0 bis 50 g/d",
+    "100 Markereinheiten pro Tag",
+    "E bezeichnet eine Markereinheit. Beide Balken zeigen Ströme am Ende des Dünndarms mit jeweils eigener Skala."
+  ],
+  "habitat": [
+    "Wechsle vom Nahrungsrest zur Sauerstoffverteilung am selben Ort.",
+    [
+      "Darminhalt",
+      "Schleim",
+      "Darmwand",
+      "Apfelrest",
+      "Mikroben",
+      "Wenig O₂",
+      "Mehr O₂"
+    ],
+    [
+      "Lebensräume",
+      "Am Apfelrest und im äußeren Schleim können Mikroben jeweils andere Zuckerketten erreichen."
+    ],
+    [
+      "Sauerstoff",
+      "Die Punkte zeigen schematisch, wie Sauerstoff von der durchbluteten Wand zum Darminhalt hin abnimmt."
+    ]
+  ],
+  "functions": [
+    "Verfolge den Weg von der Bauanleitung bis zum gespaltenen Substrat.",
+    [
+      "Gen in der DNA",
+      "RNA-Kopie",
+      "Enzym",
+      "Pektinkette",
+      "Bruchstücke"
+    ],
+    [
+      "Bauanleitung",
+      "Ein Gen kann im Erbgut vorhanden sein, auch wenn gerade kein passendes Enzym hergestellt wird."
+    ],
+    [
+      "Genexpression",
+      "Über eine Arbeitskopie kann die Zelle das Enzym herstellen."
+    ],
+    [
+      "Reaktion",
+      "Erst hier ist das Substrat gespalten. Der Nachweis der Bauanleitung allein zeigt diese Reaktion noch nicht."
+    ]
+  ],
+  "partnership": [
+    "Von A abgegeben",
+    "Von B genutzt · Rest in Gold",
+    "Eine Stunde im Modell",
+    "Jeder Punkt steht für eine Mengeneinheit Laktat. Türkis markiert, was B aufnimmt. Weitere Quellen und Verluste sind ausgeschlossen."
+  ],
+  "competition": [
+    "A nimmt zuerst auf",
+    "B nimmt aus dem Rest auf",
+    "Verbleibender Kohlenstoff",
+    "Jeweils 0 bis 100 C-Einheiten",
+    "Die drei Beträge verteilen denselben Vorrat. Die Reihenfolge ist eine Modellannahme. Wie viel daraus zu Zellmasse wird, ist offen."
+  ],
+  "abundance": [
+    "Zellzahl · 0 bis 200",
+    "Anteil · 0 bis 100 %",
+    "A in Türkis · B in Gold",
+    "In beiden Reihen steht dieselbe Probe. Oben hat eine Zelle immer dieselbe Breite. Unten bestimmt die Gesamtzahl den Maßstab."
+  ],
+  "richness": [
+    "Wahrscheinlichkeit für ≥ 1 Treffer in %",
+    "Anzahl unabhängiger Ziehungen",
+    "Für jede Ziehung gilt dieselbe Trefferchance von 1 %. Der Punkt markiert die gewählte Stichprobengröße."
+  ],
+  "entropy": [
+    "Anteile von A, B, C und D",
+    "Effektive Zahl · 0 bis 4",
+    "B, C und D sind gleich häufig",
+    "A beginnt links in Türkis. Der untere Balken zeigt, wie viele gleich häufige Gruppen dieselbe Shannon-Vielfalt ergäben."
+  ],
+  "distance": [
+    "Probe A · 60, 30, 10",
+    "Probe B · umverteilt",
+    "Je 100 Beobachtungen",
+    "Von links nach rechts siehst du die Gruppen 1 bis 3. Die Abnahme in Gruppe 1 verteilt sich gleichmäßig auf die beiden anderen."
+  ],
+  "fermentation": [
+    "Glukose · je 6 C",
+    "Laktat · je 3 C",
+    "Nur die Kohlenstoffbilanz",
+    "Jede Gruppe steht für die C-Atome eines Teilchens. Die Verbindungslinien gruppieren die Punkte, die räumliche Struktur bleibt offen."
+  ],
+  "acids": [
+    "Acetat · C₂",
+    "Propionat · C₃",
+    "Butyrat · C₄",
+    "Ein heller Punkt entspricht 1 mmol C",
+    "Jede Gruppe steht für 1 mmol eines Anions. Vergleiche die Zahl der Gruppen mit der Zahl aller Punkte."
+  ],
+  "carbon": [
+    "Kohlenstoff im Ausgangsstoff",
+    "Zuordnung nach der Fermentation",
+    "Je 100 mmol C",
+    "Von links nach rechts stehen die Farben für Fettsäuren, Gase (15), Biomasse (20) und die offene Menge in mmol C."
+  ],
+  "gases": [
+    "Wasserstoff H₂",
+    "Kohlendioxid CO₂",
+    "Methan CH₄",
+    "4 H₂ + CO₂ → CH₄ + 2 H₂O",
+    "Jede Spalte mit vier H₂ und einem CO₂ reicht für ein Methan. Das ebenfalls entstehende Wasser steht in der Bilanz."
+  ],
+  "acidity": [
+    "Anteil als Acetat in %",
+    "pH · Modell mit pKₐ = 4,8",
+    "Der goldene Punkt markiert die Verteilung beim gewählten pH. Bei pH = pKₐ liegen beide Formen zu gleichen Teilen vor."
+  ],
+  "uptake": [
+    "Nutzung in Darmzellen",
+    "Weitertransport",
+    "Im Darminhalt verblieben",
+    "Jeweils 0 bis 100 Einheiten",
+    "Alle drei Wege zusammen ergeben die ursprünglichen 100 Einheiten. Die lokale Nutzung ist durch den Eintritt und die eingestellte Kapazität begrenzt."
+  ],
+  "barrier": [
+    "Darminhalt",
+    "Schleim",
+    "Butyrat",
+    "Dichter Kontakt",
+    "Blut liefert O₂",
+    "Die Darmzelle kann Butyrat aus dem Darminhalt und Sauerstoff aus dem Blut für ihren Stoffwechsel nutzen. Die goldenen Kontakte dichten den Weg zwischen den Zellen ab."
+  ],
+  "circulation": [
+    "Acetat",
+    "Propionat",
+    "Butyrat",
+    "Systemisch verfügbar · 0 bis 100 %",
+    "Boets und Kollegen, gerundete Mittelwerte. Für jede Säure ist die im Dickdarm freigesetzte Menge die eigene Bezugsgröße. Du darfst die drei Prozentsätze nicht addieren."
+  ],
+  "sample": [
+    "12 mmol Acetat in der Tagesprobe",
+    "Füllhöhe · 0 bis 0,5 kg",
+    "Die Füllhöhe steht für die Frischmasse. Verändert wird nur die Wassermenge. Die zwölf Punkte bleiben erhalten."
+  ],
+  "measurement": [
+    "Probe 1 · 100 von 1 000",
+    "Probe 2 · 100 von allen Reads",
+    "Markeranteil · 0 bis 20 %",
+    "In beiden Proben passen 100 gelesene DNA-Abschnitte zum Marker. Der Balken zeigt nur ihren Anteil an allen gelesenen Abschnitten."
+  ],
+  "label": [
+    "Masse · 0 bis 12 g",
+    "Energie · 0 bis 96 kJ",
+    "Energie · 0 bis 24 kcal",
+    "8 g Ballaststoffe je 100 g",
+    "Die Skalen sind so gewählt, dass dieselbe Portion alle Balken gleich weit füllt. Die unteren beiden zeigen denselben Beitrag in zwei Einheiten nach den EU-Faktoren."
+  ],
+  "prebiotic": [
+    "Unterscheide drei Arten von Belegen.",
+    [
+      "Selektive Nutzung",
+      "Nutzen für den Wirt",
+      "Verbindung belegt",
+      "Offen",
+      "Ja"
+    ],
+    [
+      "Mikroben",
+      "Bestimmte Mikroben nutzen den Stoff bevorzugt. Die Wirkung beim Menschen wurde nicht geprüft."
+    ],
+    [
+      "Mensch",
+      "In einem anderen Beispiel hilft der Stoff durch Wasserbindung. Die mikrobielle Nutzung wurde nicht geprüft."
+    ],
+    [
+      "Zusammenhang",
+      "Erst das dritte Beispiel belegt einen Nutzen durch selektive mikrobielle Nutzung. Alle drei Fälle sind erfunden."
+    ]
+  ],
+  "causality": [
+    "Beobachtet · 14 % und 26 %",
+    "Gleicher Anteil Aktiver",
+    "Beschwerden · 0 bis 30 %",
+    "Türkis steht für mehr, Gold für weniger Ballaststoffe. Oben siehst du die fiktiven Rohdaten, unten die auf dieselbe Aktivitätsverteilung umgerechneten Werte."
+  ],
+  "oats": [
+    "LDL · Hafer minus Weizen in mmol/L",
+    "Menge · kDa",
+    "95-%-Konfidenzintervalle",
+    "Wolever und Kollegen. Ein Punkt markiert die Schätzung für eine Hafergruppe. Der unterste Bereich schließt die senkrechte Nulllinie ein."
+  ],
+  "intervention": [
+    "Vergleiche, was die beiden Gruppen tatsächlich änderten.",
+    [
+      "Ausgangswert",
+      "Woche 10",
+      "Ballaststoffe in g pro Tag",
+      "Fermentiertes in Portionen pro Tag"
+    ],
+    [
+      "Mehr Ballaststoffe",
+      "Wastyk und Kollegen. Die mittlere Zufuhr stieg. Die durchschnittliche Vielfalt veränderte sich kaum, wohl aber der Anteil bestimmter Gene."
+    ],
+    [
+      "Mehr Fermentiertes",
+      "In dieser Gruppe stiegen der Verzehr fermentierter Lebensmittel und die Vielfalt. Die Balken messen jeweils die Zufuhr."
+    ]
+  ],
+  "apple": [
+    "100 C-Einheiten aus der Zellwand",
+    "Nur der Anteil in Fettsäuren",
+    "Aufgenommen · im Darm verblieben",
+    "Oben von links nach rechts siehst du Fettsäuren, Gas (10), Mikroben (20) und Rest. Unten zerfällt nur der erste Abschnitt in aufgenommenes C und den dunkleren Anteil im Darm. Grau liegt außerhalb dieser Teilbilanz."
+  ]
+}

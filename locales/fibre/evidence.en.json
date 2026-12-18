@@ -1,0 +1,398 @@
+[
+  {
+    "id": "sample",
+    "short": "What remains",
+    "title": "Can a stool sample tell us how much acetate the colon produced?",
+    "lead": "Gut microbes can make acetate from the pectin in an apple. Finding little acetate in a stool sample later could mean that production was low. The same observation would also be consistent with particularly efficient uptake across the gut wall.",
+    "body": "To draw up a balance, take the inside of the colon as our boundary and follow what happens over 24 hours. We count millimoles (mmol) of acetate. For simplicity, assume that no acetate arrives from the small intestine and that the colon contains the same amount at the start and end.",
+    "steps": [
+      [
+        "Three routes out",
+        "Acetate produced during this time can follow three routes. Other microbes may use it to make a substance such as butyrate. The gut wall can absorb it. The rest leaves the body in the stool. Only that last fraction appears in the amount excreted."
+      ],
+      [
+        "From production to excretion",
+        "In a worked example, microbes produce 100 mmol of acetate. Microbes use 8 mmol and the gut wall absorbs 80 mmol. That leaves 100 − 8 − 80 = 12 mmol for excretion. If an extra 3 mmol accumulated in the colon instead, only 9 mmol could leave in the stool."
+      ],
+      [
+        "What a concentration measures",
+        "Suppose the 12 mmol is distributed over 0.2 kg of fresh stool. The average concentration is 12 mmol ÷ 0.2 kg = 60 mmol/kg. If the stool contained more water and weighed 0.4 kg, the concentration would be only 30 mmol/kg. The amount excreted would be identical. A single sample can also differ from the daily average."
+      ]
+    ],
+    "example": [
+      "Two different production rates",
+      "A daily production of 120 mmol, microbial use of 8 mmol and uptake of 100 mmol would also leave 12 mmol per day. Even if we know the daily output, we still need information about the other routes."
+    ],
+    "check": [
+      "Concentration falls from 60 to 40 mmol/kg while daily fresh stool mass rises from 0.2 to 0.3 kg. What can you tell about production?",
+      "Excretion was 12 mmol on both days. To tell whether production changed, we would also need to know about uptake, microbial use and any change in the amount held in the colon."
+    ],
+    "related": [
+      [
+        "Physics · Balance equations",
+        "The change in the amount inside a boundary equals all inputs and production minus outputs and consumption."
+      ]
+    ],
+    "sources": [
+      [
+        "Sakata · Limits of concentration measurements in the gut",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6587520/"
+      ],
+      [
+        "Vogt and Wolever · Faecal acetate and uptake across the gut wall",
+        "https://pubmed.ncbi.nlm.nih.gov/14519799/"
+      ],
+      [
+        "Boets et al. · Conversion of labelled fatty acids in the human colon",
+        "https://pubmed.ncbi.nlm.nih.gov/27510655/"
+      ]
+    ]
+  },
+  {
+    "id": "measurement",
+    "short": "Genes and activity",
+    "title": "Can genes tell us how quickly pectin is broken down?",
+    "lead": "A gut sample contains genes for enzymes that could break down pectin. Several steps lie between a gene and the actual splitting of a bond in the apple. Each leaves a different measurable trace.",
+    "body": "A gene is a section of DNA, the material that stores genetic information. Reading DNA usually produces many short sequences of its building blocks. Each sequence obtained this way is a read. The questions these reads can answer depend on the sections sampled.",
+    "steps": [
+      [
+        "Who might be there?",
+        "The gene for 16S RNA encodes part of the ribosome, where the cell builds proteins. Some sections vary between groups of bacteria and archaea. These serve as distinguishing features called markers. A match can suggest that a group is present. It tells us little about the pectin-degrading enzymes its members in this sample possess."
+      ],
+      [
+        "What might they be capable of?",
+        "The collective genetic material of the microbes in a sample is its metagenome. Comparing it with known genes may reveal possible pectin-degrading enzymes. To make such an enzyme, the cell first copies the gene into an RNA molecule. This copy is a transcript. Its abundance depends both on how rapidly it is made and on how rapidly it is broken down."
+      ],
+      [
+        "What is actually happening?",
+        "The cell can then make an enzyme using the transcript. Equal numbers of transcripts can yield different amounts of active enzyme. Even a detectable protein still needs access to pectin. A metabolic product like acetate can also come from many sources. To establish a rate we need an amount converted per unit time and a way to attribute it to pectin."
+      ]
+    ],
+    "example": [
+      "A share falls by half",
+      "In a fictional sample, 100 of 1,000 reads match a marker. In a second sample, 100 of 2,000 match. The share falls from 10% to 5%, or 0.5 times the initial value. The total number of reads depends on the extent of the measurement. The ratio alone gives no cell count per gram."
+    ],
+    "check": [
+      "You find the enzyme gene in the DNA but no matching RNA. Does this prove that the microbes never use the gene?",
+      "No. The transcript might be below the detection limit or might have been made earlier and broken down already. Enzyme made previously could still be present."
+    ],
+    "related": [
+      [
+        "Molecular biology · Transcription and translation",
+        "These terms distinguish copying a gene into RNA from building a protein using that copy."
+      ]
+    ],
+    "sources": [
+      [
+        "Franzosa et al. · Comparing DNA and RNA in the human gut",
+        "https://pubmed.ncbi.nlm.nih.gov/24843156/"
+      ],
+      [
+        "Gloor et al. · Relative proportions in microbiome data",
+        "https://pubmed.ncbi.nlm.nih.gov/27143475/"
+      ],
+      [
+        "Measurement methods · Following several types of data over time",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13539529/"
+      ]
+    ]
+  },
+  {
+    "id": "label",
+    "short": "Fibre on labels",
+    "title": "Why does a food label list fibre separately from carbohydrate?",
+    "lead": "An oat product contains starch and β-glucan. Both consist of glucose units. Yet the EU nutrition declaration counts the starch humans digest and the β-glucan in different rows.",
+    "body": "The carbohydrate entry covers carbohydrates metabolised by humans themselves. Fibre may appear in its own row. You therefore have no need to subtract the fibre value again from the carbohydrate figure on the label.",
+    "steps": [
+      [
+        "Calculate a portion",
+        "A fictional oat product provides 8 g of fibre and a total of 400 kilocalories (kcal) per 100 g. A 50 g portion represents 50 ÷ 100 = 0.5 of the reference amount. This gives 4 g of fibre and a total of 200 kcal."
+      ],
+      [
+        "Why fibre contributes energy",
+        "Fermentation produces short-chain fatty acids from which human cells can obtain energy. EU rules use two rounded factors for the energy calculation, 8 kilojoules (kJ) or 2 kcal per gram of fibre. The 4 g in the portion therefore contribute 32 kJ or 8 kcal. The total already includes this contribution. The energy actually available depends in part on the extent to which microbes break down the fibre."
+      ],
+      [
+        "Two ways to meet a claim",
+        "The EU requires at least 3 g per 100 g or 1.5 g per 100 kcal for the claim “source of fibre”. For “high fibre” the figures are at least 6 g per 100 g or 3 g per 100 kcal. Meeting either threshold within a claim is sufficient for its quantity requirement. This tells us little about the type of fibre or its effects."
+      ]
+    ],
+    "example": [
+      "One pack, two reference quantities",
+      "The 8 g per 100 g meets the higher threshold by mass. Each 100 kcal provides only 8 g ÷ 4 = 2 g. That figure alone would fall short of the higher threshold. A smaller portion changes neither ratio."
+    ],
+    "check": [
+      "A soup contains 2 g of fibre and 50 kcal per 100 g. Does it meet the quantity requirement for “high fibre”?",
+      "Yes. A 100 kcal serving weighs 200 g and contains 4 g of fibre. The value per 100 kcal qualifies even though the soup falls below 6 g per 100 g."
+    ],
+    "related": [
+      [
+        "Mathematics · Ratios",
+        "Switching the denominator from grams of food to kilocalories can reverse the order of two foods in a comparison."
+      ]
+    ],
+    "sources": [
+      [
+        "EU Regulation 1169/2011 · Definitions, nutrition declaration and energy factors",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ],
+      [
+        "EC Regulation 1924/2006 · Annex on conditions for nutrition claims",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02006R1924-20141213"
+      ],
+      [
+        "Nordic Nutrition Recommendations · Available energy and conversion factors",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710868/"
+      ]
+    ]
+  },
+  {
+    "id": "prebiotic",
+    "short": "Prebiotics",
+    "title": "What evidence does a fibre need to qualify as a prebiotic?",
+    "lead": "Some gut bacteria can use pectin from an apple. An increase in one bacterial group would tell us something about the microbes. Calling a substance a prebiotic also requires evidence of a benefit to the person.",
+    "body": "A substance that microorganisms use is called a substrate. The scientific association ISAPP defines a prebiotic as a substrate that certain microorganisms in the host use preferentially, benefiting the host’s health through that process. The host in this example is a human being.",
+    "steps": [
+      [
+        "What selective use means",
+        "Different microbes possess different enzymes. Some can therefore access a particular substrate more easily than others. This preferential use is called selective. Several groups can take part if one uses the products of another. The fibre content on a label tells you little about this."
+      ],
+      [
+        "What link is still missing?",
+        "Fibre can hold water and change the consistency of the gut contents. Even a demonstrated benefit from this physical effect alone would leave the prebiotic effect unproven. That requires evidence linking the benefit to selective use by microorganisms. The definition also allows substrates outside the category of fibre."
+      ],
+      [
+        "What makes a probiotic different?",
+        "Probiotics are live microorganisms that provide a demonstrated health benefit when consumed in adequate amounts. “Fermented” describes a way of making food through the desired growth of microorganisms and the action of enzymes. Microbes have transformed the dough in sourdough bread. Whether enough live microorganisms with a proven effect remain after baking is a separate question."
+      ]
+    ],
+    "example": [
+      "An imaginary comparison",
+      "A study shows that certain microbes preferentially use a particular component of apple fibre. Researchers also measure more acetate. They record no information about changes in the participants’ health. This establishes selective use and a change in a metabolic measurement. Evidence of a health benefit is still missing."
+    ],
+    "check": [
+      "A second study finds that discomfort improves but only investigates the fibre’s ability to hold water. Does it fill the gap?",
+      "The improvement would matter to the participants. Whether it resulted from microbial use remains open. Water retention offers another explanation."
+    ],
+    "related": [
+      [
+        "Causal inference · Mediators",
+        "A mediator lies on the path from a cause to an effect. Identifying one requires examining other potential pathways as well."
+      ]
+    ],
+    "sources": [
+      [
+        "Gibson et al. · Consensus definition of prebiotics",
+        "https://pubmed.ncbi.nlm.nih.gov/28611480/"
+      ],
+      [
+        "Hill et al. · Consensus definition of probiotics",
+        "https://pubmed.ncbi.nlm.nih.gov/24912386/"
+      ],
+      [
+        "Marco et al. · Consensus on fermented foods",
+        "https://pubmed.ncbi.nlm.nih.gov/33398112/"
+      ]
+    ]
+  },
+  {
+    "id": "causality",
+    "short": "Cause and effect",
+    "title": "How can a difference disappear when we compare the groups more closely?",
+    "lead": "In a fictional survey, 14 out of 100 people with a higher fibre intake report discomfort after a meal. Among those with a lower intake, 26 out of 100 do. Did fibre prevent discomfort in 12 out of every 100 people?",
+    "body": "The difference of 12 percentage points describes an association. Respondents chose their own diets. Suppose their physical activity influenced both their food choices and their likelihood of experiencing discomfort. A common cause like this can distort the comparison. This is called confounding.",
+    "steps": [
+      [
+        "Who is in each group?",
+        "In the higher-fibre group, 80 people are regularly active and 20 do little physical activity. The proportions are reversed in the lower-fibre group. To compare people under more similar conditions, we divide the data by activity level. Splitting data into groups called strata in this way is known as stratification."
+      ],
+      [
+        "Look at each stratum separately",
+        "Among regularly active people, 8 of 80 with higher fibre intake and 2 of 20 with lower intake report discomfort. Both figures are 10%. Among less active people the figures are 6 of 20 and 24 of 80, both 30%. Here the entire difference in the pooled data comes from the different proportions of the two strata."
+      ],
+      [
+        "Which way does the association run?",
+        "In a real survey, some people might already avoid certain foods because of discomfort. Stratifying by activity cannot rule out this reverse causation. In an experiment, researchers can randomly assign diets before observing the outcome. Random assignment also helps distribute other influences evenly on average."
+      ]
+    ],
+    "example": [
+      "Give both groups the same weights",
+      "Imagine 50 regularly active and 50 less active people in each diet group. Applying the observed proportions gives 50 × 0.10 + 50 × 0.30 = 20 people with discomfort per 100. This is a calculation comparing groups with the same composition. No new observations went into it."
+    ],
+    "check": [
+      "What would we get with 70 regularly active and 30 less active people in each group? Would that prove that exercise prevents discomfort?",
+      "Both groups would reach 7 + 9 = 16%. People also chose their activity levels. Other differences between more and less active people could account for the association."
+    ],
+    "related": [
+      [
+        "Epidemiology · Direct standardisation",
+        "Giving the strata the same weights in all groups allows you to compare proportions despite differences in the composition of the groups."
+      ]
+    ],
+    "sources": [
+      [
+        "Epidemiology · Examining confounding through comparisons within strata",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC557157/"
+      ],
+      [
+        "Nutrition research · Timing and reverse causation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6054238/"
+      ],
+      [
+        "Nutritional epidemiology · From observations to causal questions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4288279/"
+      ]
+    ]
+  },
+  {
+    "id": "oats",
+    "short": "Oats and LDL",
+    "title": "Why does the length of oat β-glucan chains matter?",
+    "lead": "The same mass of β-glucan can consist of a few long chains or many short ones. The viscosity of the gut contents depends partly on chain length and on how much β-glucan dissolves.",
+    "body": "One possible consequence involves bile acids. The intestine normally reabsorbs a large share of them. A thicker fluid can hinder their return to the intestinal wall. If the liver has to replace more bile acids, it needs cholesterol to make them. This suggests a testable idea about cholesterol transport in blood.",
+    "steps": [
+      [
+        "What the study measured",
+        "Certain transport particles in blood are called low-density lipoproteins (LDL). LDL cholesterol is the cholesterol these particles carry. Wolever and colleagues measured its concentration in millimoles per litre of blood serum (mmol/L). They randomly assigned 367 people to five groups. Of these, 345 completed the four-week study. One group received breakfast cereal with wheat fibre, the others different oat products."
+      ],
+      [
+        "Which properties differed?",
+        "For similar chains, a higher average molecular mass generally means longer chains. One unit for this mass is the kilodalton (kDa). The oat groups received either 3 g of β-glucan per day at 2,210 or 530 kDa, or 4 g at 850 or 210 kDa. Both quantity and molecular mass varied."
+      ],
+      [
+        "How to read the comparison",
+        "Subtract the LDL value in the wheat comparison group from that of each oat group. For 3 g at 2,210 kDa the estimated difference was −0.21 mmol/L. The 95% confidence interval ran from −0.30 to −0.11. If we repeated such trials many times, about 95% of intervals calculated in this way would contain the true difference under the model assumptions."
+      ],
+      [
+        "Where the evidence ends",
+        "For 4 g at 210 kDa the estimate was −0.10 mmol/L. The interval from −0.20 to +0.02 also includes zero. Both a decrease and a small increase are compatible with these data. Measuring LDL alone cannot establish the exact role of bile acids or the incidence of disease later on."
+      ]
+    ],
+    "example": [
+      "The two intermediate molecular masses",
+      "Compared with wheat, the difference was −0.26 mmol/L for 4 g at 850 kDa and −0.19 mmol/L for 3 g at 530 kDa. Subtracting gives −0.26 − (−0.19) = −0.07 mmol/L. We cannot attribute this to a single property because both changed."
+    ],
+    "check": [
+      "One interval excludes zero and the other includes zero. Does this prove a difference between the two oat products?",
+      "No. Both intervals compare an oat product with wheat. The question about the oat products requires a direct comparison between those two groups with its own estimate of uncertainty."
+    ],
+    "related": [
+      [
+        "Statistics · Contrasts",
+        "A contrast specifies which group means to subtract. Its uncertainty depends on which groups the estimates share."
+      ]
+    ],
+    "sources": [
+      [
+        "Wolever et al. · Randomised trial of oat β-glucan and LDL, 2010",
+        "https://pubmed.ncbi.nlm.nih.gov/20660224/"
+      ],
+      [
+        "Review · Bile acids and possible mechanisms of β-glucan action",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6892284/"
+      ],
+      [
+        "Statistics · Pitfalls in comparisons between study groups",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4817356/"
+      ]
+    ]
+  },
+  {
+    "id": "intervention",
+    "short": "Two diets",
+    "title": "Can a community’s capacity to break down fibre change while its diversity stays the same?",
+    "lead": "How many different microbes can we detect? What tasks can they perform? A dietary study by Wastyk and colleagues lets us examine these two questions in the same people.",
+    "body": "The researchers followed healthy adults for 17 weeks. One group ate more high-fibre foods and the other more fermented foods. Both groups increased their intake over four weeks and then maintained the higher level for six weeks. The remaining time covered observation before and afterwards.",
+    "steps": [
+      [
+        "The question chosen in advance",
+        "The main measure chosen before a study is called the primary outcome. Here it summarised how strongly immune cells respond to signalling molecules called cytokines. Neither group showed a statistically clear change in this measure, the Cytokine Response Score, from baseline to week ten."
+      ],
+      [
+        "Why the participant count matters",
+        "The overall analysis included 18 people in each group. Two people had specifically requested the high-fibre diet and received it without random assignment. The researchers only included randomly assigned participants in the primary analysis. The total sample size therefore need not be the number behind each result."
+      ],
+      [
+        "What other measurements showed",
+        "In the fibre group, diversity within samples remained broadly stable on average over time. At the same time, the relative abundance of genes for eleven groups of carbohydrate-processing enzymes increased. This suggests a change in the capacity to break down carbohydrates. How fast particular fibres were broken down remains open. In the group eating more fermented foods, diversity increased over time."
+      ],
+      [
+        "What emerged during exploration",
+        "A closer look at the fibre group revealed three patterns of immune responses. One subgroup with declining inflammatory signals had higher initial diversity than the subgroup with increasing signals. For the other subgroup with declining signals, this difference was statistically unclear. Such comparisons between small subgroups identified after the fact suggest hypotheses for new studies."
+      ]
+    ],
+    "example": [
+      "How food intake changed",
+      "In the fibre group, mean intake rose from 21.5 to 45.1 g per day, an increase of 23.6 g. The other group increased its consumption of fermented foods from 0.4 to 6.3 servings per day. The two increases have different units."
+    ],
+    "check": [
+      "Does the increase in diversity in the second group show that fewer people developed an illness?",
+      "That would require a study to record illnesses and compare them between groups. Diversity describes the community. Even the primary outcome measured a response in immune cells."
+    ],
+    "related": [
+      [
+        "Statistics · Multiple comparisons",
+        "The more subgroups and measurements we search, the easier it becomes to find striking differences by chance. An independent test helps to identify robust patterns."
+      ]
+    ],
+    "sources": [
+      [
+        "Wastyk et al. · Study design, Figures 3 to 5 and primary outcome analysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020749/"
+      ],
+      [
+        "Wastyk et al. · Summary of the study in Cell, 2021",
+        "https://pubmed.ncbi.nlm.nih.gov/34256014/"
+      ]
+    ]
+  },
+  {
+    "id": "apple",
+    "short": "Back to the apple",
+    "title": "Where does the carbon in apple fibre go?",
+    "lead": "In the flesh of the apple, sugars were dissolved in cell sap. Pectin and cellulose belonged to the cell wall. We now follow only the carbon from cell wall fibres that reach the colon.",
+    "body": "Imagine apple fibres enriched in the stable carbon isotope ¹³C. An individual ¹³C atom carries no sign of its origin. We therefore compare the proportion of ¹³C with its natural baseline. The excess helps us trace carbon from the fibres into new compounds. All the figures here are fictional.",
+    "steps": [
+      [
+        "What we count",
+        "Initially, 100 units of labelled carbon enter the colon. Each unit represents the same number of labelled carbon atoms. A fully labelled butyrate molecule carries four such atoms, a fully labelled acetate molecule two. Counting molecules alone would therefore be insufficient."
+      ],
+      [
+        "Taking stock",
+        "At the chosen time, 20 units remain in unchanged fibres. A further 20 are in microbial biomass, 10 in gases such as carbon dioxide and 50 in short-chain fatty acids. Gases already released are included. Each labelled carbon atom counts exactly once. In this simplified model 20 + 20 + 10 + 50 takes us back to 100."
+      ],
+      [
+        "Separate location from chemical form",
+        "Of the 50 units in fatty acids, 40 have entered the body and in this model are still part of those acids. The other 10 remain in the gut contents. Transport creates no new carbon. If a gut cell later oxidised butyrate completely to carbon dioxide, we would move the relevant atoms from fatty acids to gases in the next balance."
+      ]
+    ],
+    "example": [
+      "Five missing units",
+      "A second analysis finds only 5 units in gas and the same amounts as before elsewhere. That leaves 5 of the original 100 unaccounted for. Some gas might have escaped. The atoms could also be in another substance left out of the analysis, such as lactate."
+    ],
+    "check": [
+      "What observation would support the idea that lactate accounts for the entire gap?",
+      "We should find all five missing units in lactate above its natural background. If only gas escaped, we would expect no extra label there. Finding just two units would leave three unexplained. A single acetate concentration could not settle this question."
+    ],
+    "related": [
+      [
+        "Chemistry · Conservation of atoms",
+        "Chemical reactions change bonds. A balance of labelled atoms can therefore connect molecules that look different before and after the reaction."
+      ]
+    ],
+    "sources": [
+      [
+        "Background · Natural isotopic abundance and enrichment",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2758620/"
+      ],
+      [
+        "Boets et al. · Human production of short-chain fatty acids from inulin",
+        "https://pubmed.ncbi.nlm.nih.gov/26516911/"
+      ],
+      [
+        "Boets et al. · Fate of labelled fatty acids from the colon",
+        "https://pubmed.ncbi.nlm.nih.gov/27510655/"
+      ]
+    ]
+  }
+]

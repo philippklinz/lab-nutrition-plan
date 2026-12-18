@@ -1,0 +1,382 @@
+[
+  {
+    "id": "habitat",
+    "short": "Lebensraum Dickdarm",
+    "title": "Wem begegnet ein Stück Apfel im Dickdarm?",
+    "lead": "Ein Rest der pflanzlichen Zellwand gelangt aus dem Dünndarm in den Dickdarm. Schon an seiner Oberfläche können andere Bedingungen herrschen als an der Darmwand wenige Millimeter weiter. Das beeinflusst, welche Lebewesen dort Nahrung finden.",
+    "body": "Mikroorganismen oder Mikroben sind Lebewesen, die wir einzeln meist nur unter dem Mikroskop erkennen. Die Gemeinschaft der Mikroorganismen an einem Ort heißt Mikrobiota. Wo genau dieser Ort liegt, spielt für jede Aussage über die Darmmikrobiota eine Rolle.",
+    "steps": [
+      [
+        "Wer dort lebt",
+        "Bakterien und Archaeen sind zwei eigenständige Gruppen einzelliger Lebewesen. Beide besitzen keinen Zellkern, also keinen eigenen, von einer Hülle umschlossenen Raum für ihr Erbgut. Im Darm kommen auch Pilze vor, etwa einzellige Hefen mit Zellkern. Zum Ökosystem gehören außerdem Viren. Viren haben keinen eigenen Zellaufbau und brauchen zur Vermehrung Wirtszellen. Viren, die Bakterien befallen, heißen Bakteriophagen."
+      ],
+      [
+        "Von der Darmmitte zur Wand",
+        "Den Innenraum des Darms nennt man Lumen. Die Zellen der Darmwand bilden eine schützende Schleimschicht. In deren äußerem Teil finden manche Mikroben andere Nährstoffe als auf dem Apfelrest im Lumen. Dazu gehören Zuckerketten, die an Proteinen im Schleim sitzen."
+      ],
+      [
+        "Warum der Sauerstoff knapp wird",
+        "Das Blut liefert der Darmwand Sauerstoff. Ihre Zellen verbrauchen selbst einen großen Teil davon. Auch Mikroben können Sauerstoff verbrauchen. So sinkt die Sauerstoffkonzentration von der Wand zum Lumen. Im Dickdarminhalt bleibt oft fast kein Sauerstoff übrig. Viele dort lebende Bakterien gewinnen ihre Energie anaerob, also ohne Sauerstoff."
+      ]
+    ],
+    "example": [
+      "Zwei Orte auf derselben Reise",
+      "Im oberen Dünndarm bewegt sich der Inhalt vergleichsweise rasch. Im Dickdarm bleibt mehr Zeit für den Abbau pflanzlicher Reste. Ein Stück Apfel trifft dort gewöhnlich auch auf wesentlich mehr Bakterienzellen pro Gramm Inhalt."
+    ],
+    "check": [
+      "In einer Stuhlprobe ist eine Gruppe kaum vertreten. Was weißt du damit über ihre Häufigkeit im Schleim des Dünndarms?",
+      "Sehr wenig. Stuhl enthält vor allem Material aus dem Lumen des unteren Verdauungstrakts. Die Probe erfasst einen anderen Darmabschnitt und einen anderen Lebensraum innerhalb dieses Abschnitts."
+    ],
+    "related": [
+      [
+        "Ökologie · Mikrohabitate",
+        "Schon auf kurzen Strecken können sich Nährstoffangebot und Sauerstoffkonzentration ändern. Solche Unterschiede helfen, räumliche Verteilungsmuster zu erklären."
+      ]
+    ],
+    "sources": [
+      [
+        "Darmmikrobiom · Bakterien, Archaeen, Pilze und Viren",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6391518/"
+      ],
+      [
+        "Biogeografie · Darmabschnitte, Schleim und Lumen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4837114/"
+      ],
+      [
+        "Darmschleimhaut · Sauerstoffverbrauch und räumliche Verteilung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11482044/"
+      ]
+    ]
+  },
+  {
+    "id": "functions",
+    "short": "Gene und Enzyme",
+    "title": "Was braucht eine Bakterienzelle, um Apfelpektin zu nutzen?",
+    "lead": "Ein langes Pektinmolekül passt nicht als Ganzes durch die üblichen Transportproteine für Zucker. Manche Bakterien können die Kette bereits außerhalb ihrer Zelle zerteilen. Andere kommen erst an die kleineren Stücke heran.",
+    "body": "Eine einzelne Bakterienzelle ist ein Lebewesen. Viele nah verwandte Zellen mit ähnlichem Erbgut fasst man zu einer Art zusammen. Zellen derselben Art können sich trotzdem darin unterscheiden, welche Zuckerketten sie zerlegen können.",
+    "steps": [
+      [
+        "Die erste Spaltung",
+        "Ein Enzym beschleunigt eine chemische Reaktion. Der Stoff, den es umsetzt, heißt Substrat. Ein Abschnitt der Pektinkette muss so am Enzym anliegen, dass die zu spaltende Bindung genau die Stelle erreicht, an der die Reaktion stattfindet. Diese Stelle heißt aktives Zentrum. Ein Enzym, das dort eine bestimmte Bindung der Hauptkette löst, kann deshalb für einen Seitenzweig ungeeignet sein."
+      ],
+      [
+        "Vom Bruchstück in die Zelle",
+        "Manche dieser Enzyme sitzen außen an der Bakterienzelle. Sie zerlegen die lange Kette in kürzere Stücke. Passende Transportproteine bringen kurze Bruchstücke in die Zelle. Dort können weitere Enzyme sie zerlegen. Was draußen bleibt, ist unter Umständen auch für andere Mikroben zugänglich."
+      ],
+      [
+        "Was das Erbgut verrät",
+        "Die DNA ist das Molekül, in dem die Erbinformation steckt. Ein Gen ist ein Abschnitt davon. Enthält er die Bauanleitung für ein Enzym, kann die Zelle davon eine Arbeitskopie aus RNA herstellen und danach das Protein aufbauen. Das Nutzen der Erbinformation heißt Genexpression. Der Nachweis eines Gens allein lässt offen, wie viel aktives Enzym gerade vorhanden ist."
+      ]
+    ],
+    "example": [
+      "Zwei Arten mit derselben Fähigkeit",
+      "In einem Gedankenmodell können zwei Arten dieselbe Pektinbindung spalten. Fällt eine weg, bleibt diese Fähigkeit in der Gemeinschaft erhalten. Das nennt man funktionelle Redundanz. Ob die verbleibende Art in derselben Zeit genauso viele Bindungen spaltet, ist eine eigene Frage."
+    ],
+    "check": [
+      "Eine Zelle nutzt kurze Pektinstücke. Beweist das, dass sie auch den ersten Schnitt in der langen Kette ausführen kann?",
+      "Nein. Die Zelle könnte passende Transportproteine und Enzyme im Inneren besitzen, während eine andere Art die ersten Stücke freisetzt."
+    ],
+    "related": [
+      [
+        "Molekularbiologie · Genexpression",
+        "Zwischen einem DNA-Abschnitt und einer messbaren Reaktion liegen die Bildung von RNA und Protein sowie die Aktivität des fertigen Enzyms."
+      ]
+    ],
+    "sources": [
+      [
+        "Ernährung von Darmmikroben · Zugang zu komplexen Kohlenhydraten",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11178278/"
+      ],
+      [
+        "Menschlicher Darm · Vergleich von DNA und RNA der Gemeinschaft",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4050606/"
+      ],
+      [
+        "Mikrobielle Ökologie · Funktionelle Redundanz",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9323970/"
+      ]
+    ]
+  },
+  {
+    "id": "partnership",
+    "short": "Stoffaustausch",
+    "title": "Wie kann eine zweite Art vom Abbau der Apfelfasern leben?",
+    "lead": "Ein Bakterium gibt beim Zerlegen einer Zuckerkette kurze Stücke in die Umgebung ab. Ein anderes nimmt einige davon auf. Wenn ein Mikroorganismus einen Stoff nutzt, den ein anderer bereitstellt, spricht man von Cross-Feeding.",
+    "body": "Zwei verschiedene Wege können dazu führen. Ein Stoff wird wie das Pektinstück schon außerhalb der ersten Zelle frei. Oder er entsteht erst durch chemische Reaktionen in der ersten Zelle und gelangt anschließend nach außen.",
+    "steps": [
+      [
+        "Ein Produkt wird zum Substrat",
+        "Beim Verwerten von Zucker geben manche Darmbakterien kleine organische Moleküle ab. Dazu gehören Laktat und Acetat, die negativ geladenen Formen von Milchsäure und Essigsäure. Bestimmte andere Bakterien können Laktat zusammen mit Acetat nutzen und dabei Butyrat bilden, die negativ geladene Form der Buttersäure."
+      ],
+      [
+        "Warum wir von einem Zwischenprodukt sprechen",
+        "Für die erste Zelle kann Laktat das Endprodukt ihrer Zuckerverwertung sein. Betrachtet man beide Zellen zusammen, wird dasselbe Laktat weiterverarbeitet. Auf dieser Ebene ist es ein Zwischenprodukt. Aus dem Stofffluss allein folgt noch kein Vorteil für die erste Zelle."
+      ],
+      [
+        "Was am Ende übrig bleibt",
+        "Wir zählen nur Laktat außerhalb der Zellen. Die Anfangsmenge plus die abgegebene Menge minus die wieder aufgenommene Menge ergibt die Endmenge. Im Modell entfallen alle weiteren Zu- und Abflüsse. Insbesondere verlassen während der betrachteten Zeit keine Stoffe mit dem Darminhalt diesen Abschnitt."
+      ]
+    ],
+    "example": [
+      "Viel Umsatz bei kleinem Rest",
+      "Zu Beginn ist kein Laktat vorhanden. Innerhalb einer Stunde gibt Gruppe A zwölf erfundene Mengeneinheiten ab. Gruppe B nimmt neun davon auf. Übrig bleiben 0 + 12 − 9 = 3 Einheiten. Wie viel Butyrat entsteht, lässt sich daraus allein nicht berechnen. Dafür müssten wir auch die weiteren Reaktionspartner und die Mengenverhältnisse der Reaktionen kennen."
+    ],
+    "check": [
+      "Könnten nach einer Stunde dieselben drei Einheiten übrig sein, wenn Gruppe B gar kein Laktat genutzt hätte?",
+      "Ja. Bei gleicher Anfangsmenge hätte A dafür nur drei Einheiten abgeben müssen. Eine einzelne Messung am Ende unterscheidet die beiden Abläufe nicht."
+    ],
+    "related": [
+      [
+        "Systemwissenschaft · Bestand und Fluss",
+        "Eine Menge zu einem Zeitpunkt und eine Menge pro Stunde beantworten unterschiedliche Fragen. Auch bei unverändertem Bestand können große Flüsse auftreten."
+      ]
+    ],
+    "sources": [
+      [
+        "Darmökologie · Stoffaustausch zwischen Mikroorganismen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10125260/"
+      ],
+      [
+        "Stoffwechsel · Laktat, Acetat und die Bildung von Butyrat",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4756104/"
+      ]
+    ]
+  },
+  {
+    "id": "competition",
+    "short": "Konkurrenz",
+    "title": "Wer bekommt die freigesetzten Zuckerstücke?",
+    "lead": "Zwei Gruppen von Darmbakterien können dieselben kurzen Zuckerstücke aufnehmen. Ein Stück, das in einer Zelle landet, steht der anderen zunächst nicht mehr zur Verfügung. Ist die Menge knapp, können beide Gruppen um diese Nahrung konkurrieren.",
+    "body": "Die Gesamtheit der Bedingungen und Ressourcen, unter denen eine Gruppe dauerhaft bestehen kann, nennt man ihre ökologische Nische. Dazu gehören beispielsweise das verfügbare Zuckerangebot und die örtliche Sauerstoffkonzentration.",
+    "steps": [
+      [
+        "Wann sich Nischen überlappen",
+        "Nutzen beide Gruppen dieselben knappen Bruchstücke am selben Ort zur selben Zeit, überlappen sich ihre Nischen in diesem Punkt. Nutzt eine Gruppe vor allem Stücke der Pektinhauptkette und die andere die Seitenzweige, ergänzen sich ihre Fähigkeiten. Sie könnten trotzdem um eine weitere knappe Ressource konkurrieren."
+      ],
+      [
+        "Kohlenstoff als gemeinsame Zähleinheit",
+        "Kurze und lange Bruchstücke enthalten unterschiedlich viele Kohlenstoffatome. Deshalb vergleichen wir die darin enthaltene Kohlenstoffmenge. Das chemische Zeichen für Kohlenstoff ist C. Jede C-Einheit im Modell steht für dieselbe Zahl von Kohlenstoffatomen. Wir verfolgen nur die erste Aufnahme der freigesetzten Stücke und zählen jedes Atom höchstens einmal."
+      ],
+      [
+        "Aufnahme und Wachstum trennen",
+        "Ein Teil des aufgenommenen Kohlenstoffs kann in neue Zellbestandteile gelangen. Einen anderen Teil kann die Zelle in Form kleiner Moleküle wieder abgeben. Wie viel neues Zellmaterial entsteht, hängt also auch davon ab, welchen Anteil die Zelle einbaut. Um daraus die Zahl neuer Zellen zu berechnen, müsste man außerdem wissen, wie viel Kohlenstoff eine neue Zelle enthält."
+      ]
+    ],
+    "example": [
+      "Die Hälfte wovon?",
+      "Im Modell stehen 100 C-Einheiten bereit. Wir lassen A zuerst 60 aufnehmen. B bekommt die Hälfte der verbleibenden 40, also 20. Weitere 20 bleiben außerhalb. Die Summe 60 + 20 + 20 ergibt wieder 100. Die Reihenfolge ist eine Annahme der Rechnung. Im Darm können beide Gruppen gleichzeitig Stoffe aufnehmen."
+    ],
+    "check": [
+      "A nimmt jetzt nur 40 C-Einheiten auf. B erhält wieder die Hälfte des Rests. Um wie viel ändert sich die Aufnahme von B?",
+      "B erhält (100 − 40) ÷ 2 = 30 C-Einheiten. Das sind zehn mehr als zuvor, obwohl sich der Anteil von B am jeweils verfügbaren Rest nicht geändert hat."
+    ],
+    "related": [
+      [
+        "Ökologie · Ressourcenteilung",
+        "Unterschiede in Ort, Zeit oder Art der Nutzung können die Konkurrenz um eine gemeinsame Ressource verringern."
+      ]
+    ],
+    "sources": [
+      [
+        "Darmökologie · Nischen und Konkurrenz um Nährstoffe",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4253298/"
+      ],
+      [
+        "Ernährung von Darmmikroben · Verschiedene Wege der Nährstoffaufnahme",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11178278/"
+      ]
+    ]
+  },
+  {
+    "id": "abundance",
+    "short": "Zahl und Anteil",
+    "title": "Kann der Anteil einer Gruppe sinken, obwohl alle ihre Zellen noch da sind?",
+    "lead": "Angenommen, du möchtest wissen, wie häufig Bakterien vorkommen, die Apfelpektin zerlegen können. Du vergleichst zwei gleich große Proben. In beiden findest du gleich viele Zellen dieser Gruppe. Trotzdem kann ihr Anteil in der zweiten Probe kleiner sein.",
+    "body": "Um die Rechnung von der Messung zu trennen, beginnen wir mit erfundenen Daten. Jede Zelle gehört genau einer von zwei Gruppen an. A kann im Modell die lange Pektinkette spalten. B umfasst alle übrigen Zellen.",
+    "steps": [
+      [
+        "Die Zahl braucht einen Bezug",
+        "Die absolute Häufigkeit von A ist die Zahl der A-Zellen in der betrachteten Probe. Bei verschieden großen Proben hilft eine gemeinsame Bezugsgröße, etwa Zellen pro Gramm. Vergleicht man feuchtes Material, kann auch der Wassergehalt diesen Wert beeinflussen."
+      ],
+      [
+        "Der Anteil hängt von allen ab",
+        "Für die relative Häufigkeit teilen wir die Zahl der A-Zellen durch die Gesamtzahl der Zellen. Mit 100 multipliziert ergibt der Anteil den Prozentwert. Alle Anteile zusammen ergeben immer 100 %. Der Anteil einer Gruppe hängt also auch davon ab, was mit den übrigen Gruppen geschieht."
+      ],
+      [
+        "Wenn die Zählung DNA erfasst",
+        "Viele Studien lesen kurze DNA-Abschnitte, die bei der Zuordnung zu Bakteriengruppen helfen. Häufig stammen sie aus dem 16S-rRNA-Gen. Es enthält die Anleitung für einen Teil der Ribosomen, an denen Zellen Proteine herstellen. Ein gelesener Abschnitt heißt Read. Manche Bakterien haben mehr Kopien dieses Gens als andere. Schon deshalb können sich die Anteile der Reads von den Zellanteilen unterscheiden."
+      ]
+    ],
+    "example": [
+      "Gleich viele A-Zellen, halber Anteil",
+      "In der ersten Probe finden wir 20 A-Zellen und 80 B-Zellen. A stellt 20 ÷ 100 = 20 %. In der zweiten sind es 20 A-Zellen und 180 B-Zellen. Die Gesamtzahl hat sich verdoppelt. A stellt nur noch 20 ÷ 200 = 10 %."
+    ],
+    "check": [
+      "Könnte der Anteil von A sogar dann auf 10 % fallen, wenn die Zahl der A-Zellen von 20 auf 30 steigt?",
+      "Ja. Bei 300 Zellen insgesamt wären 30 A-Zellen genau 10 %. Dafür müssten 270 Zellen zu B gehören. Aus dem Anteil allein lässt sich die Richtung der absoluten Änderung nicht ablesen."
+    ],
+    "related": [
+      [
+        "Statistik · Kompositionsdaten",
+        "Wenn sich alle Anteile zu eins addieren, ist ihre Veränderung mathematisch gekoppelt. Eine gegenläufige Bewegung zweier Anteile allein belegt daher keine Konkurrenz."
+      ]
+    ],
+    "sources": [
+      [
+        "Ernährungsforschung · Mengen und Anteile im Darmmikrobiom",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255073/"
+      ],
+      [
+        "Datenauswertung · Abhängigkeiten zwischen Anteilen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146706/"
+      ],
+      [
+        "Messgrenzen · Unterschiede in der Kopienzahl des 16S-rRNA-Gens",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5861821/"
+      ]
+    ]
+  },
+  {
+    "id": "richness",
+    "short": "Seltene Gruppen",
+    "title": "Wie leicht übersieht man eine seltene Gruppe?",
+    "lead": "In zwei Proben sehen wir jeweils vier Bakteriengruppen. In der einen sind alle vier gleich häufig. In der anderen entfällt fast alles auf eine einzige Gruppe. In welchem Fall würden wir bei einer kleineren Stichprobe eher eine Gruppe übersehen?",
+    "body": "Die Zahl verschiedener beobachteter Gruppen heißt in der Ökologie Richness, bei Arten auch Artenreichtum. Wie gleichmäßig sich die Beobachtungen auf diese Gruppen verteilen, beschreibt die Evenness. Das sind zwei verschiedene Eigenschaften derselben Verteilung.",
+    "steps": [
+      [
+        "Was eine Stichprobe erfasst",
+        "Stell dir eine sehr große Gemeinschaft vor, in der eine bestimmte Gruppe 1 % aller Zellen stellt. Wir ziehen im Gedankenmodell zufällig eine Zelle und legen sie wieder zurück. Jede Zelle hat die gleiche Chance. Bei jeder Ziehung beträgt die Trefferwahrscheinlichkeit für die gesuchte Gruppe p = 0,01."
+      ],
+      [
+        "Kein einziger Treffer",
+        "Die Wahrscheinlichkeit, die Gruppe zu verfehlen, ist 1 − p = 0,99. Das Ergebnis einer Ziehung ändert die nächste Wahrscheinlichkeit nicht. Bei solchen unabhängigen Ziehungen multipliziert man die Wahrscheinlichkeiten für eine Folge von Ereignissen. Für zwei Fehlschläge sind es 0,99 × 0,99 = 0,9801. Für n Fehlschläge ist es (1 − p)ⁿ. Der hochgestellte Buchstabe n gibt an, wie oft der Faktor vorkommt."
+      ],
+      [
+        "Was das Modell voraussetzt",
+        "Im Darm können Zellen in Gruppen auf demselben Apfelrest sitzen. Damit können sie gemeinsam in die Probe gelangen. Auch DNA-Reads bilden die Zellen nicht unbedingt mit gleicher Wahrscheinlichkeit ab. Für unabhängige Reads müsste p den Anteil unter den möglichen Reads beschreiben."
+      ]
+    ],
+    "example": [
+      "Hundert Gelegenheiten für eine seltene Gruppe",
+      "Bei 100 unabhängigen Ziehungen beträgt die Wahrscheinlichkeit für null Treffer 0,99¹⁰⁰ ≈ 0,366. In rund 37 von 100 solchen Stichproben bliebe die Gruppe also unentdeckt. Für mindestens einen Treffer gilt die Gegenwahrscheinlichkeit 1 − 0,366 = 0,634, also etwa 63 %."
+    ],
+    "check": [
+      "Wie wahrscheinlich ist es, die Gruppe bei zwei unabhängigen Stichproben zu je 100 Ziehungen beide Male zu übersehen?",
+      "Dazu müssen beide Stichproben die Gruppe verfehlen. Die Wahrscheinlichkeit beträgt etwa 0,366 × 0,366 ≈ 0,134 oder 13,4 %. Auch zwei leere Befunde schließen das Vorkommen nicht aus."
+    ],
+    "related": [
+      [
+        "Wahrscheinlichkeitsrechnung · Binomialverteilung",
+        "Sie beschreibt, wie viele Treffer bei einer festen Zahl unabhängiger Versuche mit gleicher Trefferwahrscheinlichkeit zu erwarten sind."
+      ]
+    ],
+    "sources": [
+      [
+        "Darmmikrobiota · Stichprobenwahrscheinlichkeit und seltene Gruppen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4331571/"
+      ],
+      [
+        "Mikrobielle Vielfalt · Artenreichtum und Gleichverteilung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11698868/"
+      ]
+    ]
+  },
+  {
+    "id": "entropy",
+    "short": "Shannon-Index",
+    "title": "Wie lässt sich Vielfalt als Zahl gleich häufiger Gruppen ausdrücken?",
+    "lead": "Bei vier gleich häufigen Gruppen ist die nächste zufällig gezogene Zelle schwerer vorherzusagen als in einer Probe, in der fast alle Zellen zu einer Gruppe gehören. Der Shannon-Index H misst diese Ungewissheit.",
+    "body": "Wir verwenden die relativen Häufigkeiten als Wahrscheinlichkeiten. Jede Gruppe erhält eine Nummer i. Ihr Anteil pᵢ ist die Wahrscheinlichkeit, dass die nächste Zelle zu ihr gehört. Die Anteile schreiben wir hier als Zahlen zwischen 0 und 1.",
+    "steps": [
+      [
+        "Wie überraschend ist ein Treffer?",
+        "Für einen Treffer mit Wahrscheinlichkeit p messen wir die Überraschung mit −ln(p). Der natürliche Logarithmus ln(p) beantwortet die Frage, mit welcher Zahl man die Zahl e ≈ 2,718 potenzieren muss, um p zu erhalten. So gilt ln(1) = 0. Ein sicheres Ergebnis überrascht nicht. Für kleinere Wahrscheinlichkeiten wird ln(p) negativer und damit die Überraschung größer."
+      ],
+      [
+        "Von der einzelnen Gruppe zum Mittelwert",
+        "Wir gewichten jede Überraschung mit der Wahrscheinlichkeit, sie zu erleben. Über alle Gruppen addiert ergibt das H = −Σ pᵢ × ln(pᵢ). Das Zeichen Σ bedeutet, dass wir die Beiträge der Gruppen zusammenzählen. Für pᵢ = 0 setzen wir den Beitrag auf null. Der Logarithmus von null ist undefiniert, aber das Produkt geht bei immer kleineren positiven Anteilen gegen null."
+      ],
+      [
+        "Zurück zur Gruppenzahl",
+        "Bei k gleich häufigen Gruppen hat jede den Anteil pᵢ = 1/k. Weil ln(1/k) = −ln(k) ist, heben sich die beiden Minuszeichen auf. Damit ist H = −k × (1/k) × ln(1/k) = ln(k). Die Umkehrfunktion des Logarithmus liefert k = exp(H), also e hoch H. Auch bei ungleichen Anteilen gibt exp(H) an, wie viele gleich häufige Gruppen dieselbe Vielfalt ergäben. Das ist die effektive Gruppenzahl."
+      ]
+    ],
+    "example": [
+      "Vier beobachtete Gruppen, zwei Verteilungen",
+      "Bei je 25 von 100 Zellen ist H = ln(4) ≈ 1,386 und exp(H) = 4. Bei 70, 10, 10 und 10 Zellen ergibt sich H = −(0,7 × ln(0,7) + 3 × 0,1 × ln(0,1)) ≈ 0,940. Das entspricht rund 2,56 gleich häufigen Gruppen. Welche Aufgaben diese erfüllen, bleibt offen."
+    ],
+    "check": [
+      "Alle 100 Zellen gehören zu einer Gruppe. Wie groß sind H und die effektive Gruppenzahl?",
+      "Es gilt H = −1 × ln(1) = 0 und exp(0) = 1. Null Ungewissheit entspricht genau einer Gruppe. Aus dem Wert lässt sich kein Gesundheitsurteil ableiten."
+    ],
+    "related": [
+      [
+        "Informationstheorie · Selbstinformation",
+        "Der Logarithmus macht aus dem Produkt unabhängiger Wahrscheinlichkeiten eine Summe. So lässt sich die Überraschung mehrerer unabhängiger Treffer addieren."
+      ]
+    ],
+    "sources": [
+      [
+        "scikit-bio · Shannon-Index und effektive Artenzahl",
+        "https://scikit.bio/docs/latest/generated/skbio.diversity.alpha.shannon.html"
+      ],
+      [
+        "Mikrobielle Vielfalt · Bedeutung der verschiedenen Maße",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11698868/"
+      ],
+      [
+        "Darmökologie · Grenzen der gesundheitlichen Interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7017827/"
+      ]
+    ]
+  },
+  {
+    "id": "distance",
+    "short": "Bray-Curtis-Maß",
+    "title": "Können zwei gleich vielfältige Proben ganz verschiedene Gruppen enthalten?",
+    "lead": "Zwei Proben mit je vier gleich häufigen Gruppen haben beide die effektive Gruppenzahl vier. Trotzdem könnten in der zweiten Probe alle vier Gruppen andere sein. Für den Vergleich müssen wir die Identität der Gruppen mitverfolgen.",
+    "body": "Vielfalt innerhalb einer Probe heißt Alpha-Diversität. Unterschiede in der Zusammensetzung zwischen Proben gehören zur Beta-Diversität. Für den Vergleich zweier Proben berechnen wir hier die Bray-Curtis-Unähnlichkeit.",
+    "steps": [
+      [
+        "Gleiche Gruppen nebeneinanderstellen",
+        "Wir ordnen in beiden Proben die Gruppen in derselben Reihenfolge an. Fehlt eine Gruppe in einer Probe, erhält sie dort den Wert null. Zu jeder Gruppe bilden wir die Differenz der beiden Häufigkeiten. Wir verwenden ihren Betrag, also die Größe des Unterschieds ohne Vorzeichen. Sonst könnten Zunahmen und Abnahmen einander aufheben."
+      ],
+      [
+        "Den Unterschied auf die Gesamtmenge beziehen",
+        "Wir addieren alle Beträge und teilen durch die Summe der Häufigkeiten beider Proben zusammen. Für identische Zahlenfolgen ergibt sich null. Gibt es keine gemeinsame Gruppe, zählt jede Beobachtung als Unterschied. Zähler und Nenner sind dann gleich und das Ergebnis ist eins. Für zwei leere Proben wäre der Nenner null und das Maß undefiniert."
+      ],
+      [
+        "Worauf sich der Vergleich bezieht",
+        "Hier vergleichen wir je 100 Beobachtungen. Bei unterschiedlichen Gesamtzahlen kann man die Häufigkeiten zuerst in Anteile umrechnen. Das vergleicht die Zusammensetzung unabhängig von der Gesamtzahl. Ob eine Gruppe absolut zugenommen hat, bleibt dabei offen. Auch Unterschiede zwischen Personen können einen Vergleich von Ernährungsgruppen prägen."
+      ]
+    ],
+    "example": [
+      "Drei Gruppen in zwei Proben",
+      "Probe A enthält 60, 30 und 10 Beobachtungen, Probe B enthält 20, 50 und 30. Die Beträge der Differenzen sind 40, 20 und 20. Das Bray-Curtis-Maß beträgt (40 + 20 + 20) ÷ (100 + 100) = 0,4. Den 40 fehlenden Beobachtungen in der ersten Gruppe entsprechen zusammen 40 zusätzliche in den anderen beiden."
+    ],
+    "check": [
+      "Eine dritte Probe C enthält 120, 60 und 20 Beobachtungen. Wie unterscheidet sie sich von A, wenn du erst die Zählwerte und dann die Anteile vergleichst?",
+      "Die Zählwerte ergeben (60 + 30 + 10) ÷ 300 = 1/3. Die Anteile sind in beiden Proben 0,6, 0,3 und 0,1. Damit ergibt sich null. Über den tatsächlichen Abbau der Apfelfasern verrät beides allein noch nichts."
+    ],
+    "related": [
+      [
+        "Mathematik · Betrag und Normierung",
+        "Der Betrag verhindert, dass sich entgegengesetzte Abweichungen aufheben. Die Wahl der Bezugsgröße entscheidet, ob die Größe einer Probe in das Ergebnis eingeht."
+      ]
+    ],
+    "sources": [
+      [
+        "Mikrobiomforschung · Alpha- und Beta-Diversität",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8928147/"
+      ],
+      [
+        "SciPy · Berechnung des Bray-Curtis-Maßes",
+        "https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.braycurtis.html"
+      ],
+      [
+        "Ernährung und Mikrobiom · Auswertung von Anteilen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146706/"
+      ]
+    ]
+  }
+]

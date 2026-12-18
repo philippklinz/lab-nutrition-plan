@@ -1,0 +1,406 @@
+[
+  {
+    "id": "fermentation",
+    "short": "Fermentation",
+    "title": "How does a gut bacterium obtain energy from a piece of apple?",
+    "lead": "Our digestive enzymes cannot break down the cellulose in an apple. Some microbes can split parts of it into smaller sugars. Once a bacterial cell has taken up one of these sugars, it faces a second challenge. How can it obtain energy from the sugar when little oxygen is available?",
+    "body": "During fermentation, a cell gains energy by breaking down a substance and transferring electrons to an organic compound, a substance built around a carbon framework. In our example the sugar itself supplies the molecule that accepts these electrons.",
+    "steps": [
+      [
+        "What happens to six carbon atoms?",
+        "One building block that can come from cellulose is glucose. It contains six carbon atoms, abbreviated C. A series of reactions splits one glucose into two molecules of pyruvate with three carbon atoms each. This sequence is called glycolysis. The cell initially invests two molecules of an energy carrier called ATP (adenosine triphosphate) and later produces four. This leaves 4 − 2 = 2 ATP for other tasks."
+      ],
+      [
+        "Why the process could stop",
+        "During glycolysis a helper molecule called nicotinamide adenine dinucleotide (NAD⁺ for short) accepts two electrons and a hydrogen nucleus. This loaded form is called NADH. For every glucose, two NAD⁺ become two NADH. Unless the cell recycles the carriers, all of them will eventually be loaded. Glycolysis would then stop even with plenty of glucose left."
+      ],
+      [
+        "How the carriers become available again",
+        "In lactic acid fermentation, each pyruvate accepts the electrons from one NADH and becomes lactate. The two NAD⁺ are available for the next glucose. All six carbon atoms now reside in two lactate ions. This final step yields no extra ATP itself. It allows the next round of glycolysis to take place."
+      ],
+      [
+        "Where the calculation ends",
+        "Other microbes can take up lactate and use it to produce butyrate, among other compounds. Carbon then moves into another compound and another cell. The route described here is one of many. The building blocks of apple pectin also differ from those of cellulose."
+      ]
+    ],
+    "example": [
+      "Three glucose molecules",
+      "If the cell follows this route alone, it produces six lactate ions and a net six ATP. Carriers are loaded six times and unloaded six times. The same two carriers could handle all six transfers in three successive rounds."
+    ],
+    "check": [
+      "Four NAD⁺ are available. Recycling stops and there is no other way of converting NADH back to NAD⁺. How many complete rounds of glycolysis can this supply support?",
+      "Two. Each round requires two available NAD⁺. After two rounds all four are present as NADH. The number of available carriers is now the limiting factor."
+    ],
+    "related": [
+      [
+        "Chemistry · Redox reactions",
+        "One substance releases electrons and another accepts them. This balance explains why even a pathway that runs without oxygen needs an electron acceptor."
+      ]
+    ],
+    "sources": [
+      [
+        "Biochemistry · Glycolysis and regeneration of NAD⁺",
+        "https://www.ncbi.nlm.nih.gov/books/NBK546695/"
+      ],
+      [
+        "Dietary fibre · How microbes break down carbohydrate chains",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9787832/"
+      ],
+      [
+        "Colon · Lactate as an intermediate",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4756104/"
+      ]
+    ]
+  },
+  {
+    "id": "acids",
+    "short": "Short-chain fatty acids",
+    "title": "How do acetate, propionate and butyrate differ?",
+    "lead": "After fermentation, some of the carbon from an apple cell wall ends up in small acids. Three are particularly common in the colon. They are acetic acid, propionic acid and butyric acid.",
+    "body": "They belong to a group called short-chain fatty acids, usually abbreviated SCFAs. All three have the same group of atoms at one end. The carbon chains differ in length.",
+    "steps": [
+      [
+        "Which end makes it an acid?",
+        "In the formulas below, C stands for carbon, O for oxygen and H for hydrogen. The notation –COOH represents a carboxyl group. Its carbon atom is connected to two oxygen atoms. One of these carries a hydrogen atom. The group can give up a positively charged hydrogen nucleus (H⁺). This leaves –COO⁻. The minus sign indicates a negative charge. A negatively charged particle of this kind is called an anion."
+      ],
+      [
+        "Three pairs of names",
+        "When acetic acid (CH₃–COOH) releases H⁺, it becomes acetate (C₂H₃O₂⁻). Propionic acid (CH₃–CH₂–COOH) becomes propionate (C₃H₅O₂⁻) and butyric acid (CH₃–CH₂–CH₂–COOH) becomes butyrate (C₄H₇O₂⁻). Subscripts count atoms. The carbon in the carboxyl group is part of the chain. Releasing H⁺ leaves the chain length unchanged."
+      ],
+      [
+        "Why three carbons alone do not identify propionate",
+        "Lactate also has three carbon atoms. Its middle carbon carries an extra OH group. Its formula is C₃H₅O₃⁻. This extra OH group places lactic acid among the hydroxy acids. Lactate is its anion. It is usually recorded separately from the three main SCFAs."
+      ]
+    ],
+    "example": [
+      "Ten parts, but how much carbon?",
+      "One millimole (mmol) represents about 6.022 × 10²⁰ particles. One mmol of acetate contains two mmol of carbon atoms. An imaginary mixture of 6 mmol of acetate, 2 mmol of propionate and 2 mmol of butyrate therefore contains 6 × 2 + 2 × 3 + 2 × 4 = 26 mmol C. The mixture is a numerical example. Proportions can vary with diet and the microbial community."
+    ],
+    "check": [
+      "You replace 2 mmol of acetate with 2 mmol of butyrate. What happens to the number of particles and the amount of carbon?",
+      "There are still 10 mmol of acid anions. Each replacement ion carries two extra carbon atoms. The amount of carbon increases by 2 × 2 = 4 mmol C to 30 mmol C."
+    ],
+    "related": [
+      [
+        "Organic chemistry · Functional groups",
+        "Recurring groups of atoms help predict chemical properties. Look for the carboxyl group and the additional OH group in lactate."
+      ]
+    ],
+    "sources": [
+      [
+        "Structural formulas · Table 1 in the review of short-chain fatty acids",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10609902/"
+      ],
+      [
+        "Colon · The three main products and the role of lactate",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4756104/"
+      ]
+    ]
+  },
+  {
+    "id": "carbon",
+    "short": "Carbon balance",
+    "title": "Where does the rest of the carbon from the apple go?",
+    "lead": "When a fragment of apple cell wall disappears, its carbon atoms are still there. Some end up in short-chain fatty acids. Others may have become part of a bacterial cell or moved on as gas.",
+    "body": "To compare the different routes, we count the same quantity in every compound, namely the amount of carbon atoms in mmol C. A carbon balance must account for each atom we track exactly once on the output side.",
+    "steps": [
+      [
+        "What the balance includes",
+        "In this thought experiment we follow only the carbon in one portion of fibre, from its arrival in the colon to a chosen point in time. We must include atoms that have already left the gut. Other foods and mucus also supply carbon. We leave that carbon out of our calculation."
+      ],
+      [
+        "How carbon becomes part of a cell",
+        "Bacteria use some of the building blocks they take up to make parts of their own cells, such as membranes and proteins. The mass of the microbes is called microbial biomass. For this calculation we count only the carbon it contains from the portion we are tracking. Water and nitrogen in the cells contribute nothing to that number."
+      ],
+      [
+        "Which products can you add together?",
+        "When a lactate ion undergoes further reactions, its three carbon atoms may end up in other products. Counting both the earlier lactate and these final products would count the same atoms twice. A snapshot avoids this problem. Assign each atom to its location at the end of the chosen period."
+      ]
+    ],
+    "example": [
+      "A portion containing 100 mmol C",
+      "In the model, 100 mmol C enter the system. Short-chain fatty acids account for 50, gases for 15 and microbial biomass for 20. That adds up to 50 + 15 + 20 = 85 mmol C, or 85% of the input. The remaining 15 mmol C are in the unused fibre residue. Here we assume there are no other routes. If the only acid present were acetate, the 50 mmol C in acids would correspond to 25 mmol of acetate."
+    ],
+    "check": [
+      "With the same input you find 50 mmol C in acids, 15 mmol C in gases and 15 mmol C in the residue. Does the difference prove that the microbes incorporated 20 mmol C into their cells?",
+      "Only if you can rule out all other explanations. So far, 100 − 50 − 15 − 15 = 20 mmol C are unaccounted for. An overlooked intermediate or a measurement error could also explain part of the gap."
+    ],
+    "related": [
+      [
+        "Physics · System boundaries",
+        "A balance links the initial amount, inflows, outflows and final amount. The boundary determines whether a transfer counts as an outflow or as redistribution within the system."
+      ]
+    ],
+    "sources": [
+      [
+        "Colon · Modelling water flow, substrates and microbial growth",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5488924/"
+      ],
+      [
+        "Mass balances · A model of microbial biomass and fermentation products",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8318292/"
+      ],
+      [
+        "Nutrition · Dietary fibre and microbial metabolites",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698720/"
+      ]
+    ]
+  },
+  {
+    "id": "gases",
+    "short": "Gases in the colon",
+    "title": "How can microbes consume gas and produce another gas?",
+    "lead": "Some fermentation pathways produce carbon dioxide (CO₂) and hydrogen (H₂). Both can leave a cell. Other microbes use these gases as starting materials.",
+    "body": "Certain archaea illustrate this division of labour. They are single-celled organisms with their own evolutionary history. Some can make methane (CH₄) from CO₂ and H₂. These microbes are called methanogens.",
+    "steps": [
+      [
+        "What the two gases contribute",
+        "The carbon atom in methane comes from CO₂. Hydrogen supplies the electrons for the conversion. Both oxygen atoms of CO₂ end up in two water molecules. One CH₄ and two H₂O together require eight hydrogen atoms. That amounts to four H₂."
+      ],
+      [
+        "How the numbers fit together",
+        "The overall equation for this route is 4 H₂ + CO₂ → CH₄ + 2 H₂O. Five molecules of the starting gases disappear for each new molecule of methane. Counting water as liquid, the number of gas molecules drops by four per reaction. How much gas actually forms a bubble also depends on how much dissolves in the liquid."
+      ],
+      [
+        "Why the calculation cannot predict discomfort",
+        "Other microbes can use H₂ for other reactions. Some gas can move across the gut wall into the blood or travel further along the gut. Swallowed air also contributes. How strongly someone perceives stretching depends in part on the sensitivity of the gut. The amount of methane produced alone cannot predict that sensation."
+      ]
+    ],
+    "example": [
+      "Fourteen H₂ and four CO₂",
+      "In the particle model, 14 H₂ make only three complete groups of four. Four CO₂ would allow four reactions. Hydrogen therefore limits the process. Three reactions yield three CH₄ and six H₂O. Two H₂ and one CO₂ remain. The four carbon atoms are now distributed between three CH₄ and one CO₂."
+    ],
+    "check": [
+      "What changes if you add two H₂ to the initial 14 H₂ and four CO₂? How many gas molecules remain in the model altogether?",
+      "Four complete reactions are now possible. All 16 H₂ and four CO₂ react. Four CH₄ remain as gas and eight H₂O as liquid. Starting with more gas has left two fewer gas molecules at the end than before."
+    ],
+    "related": [
+      [
+        "Chemistry · Limiting reactants",
+        "Divide the number of particles of each starting material by its coefficient in the equation. The smaller quotient limits the number of reactions."
+      ]
+    ],
+    "sources": [
+      [
+        "Hydrogen in the gut · Use by archaea and bacteria",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6546324/"
+      ],
+      [
+        "NIDDK · Production, passage and perception of gut gases",
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes"
+      ],
+      [
+        "European consensus · Routes of gas through the digestive tract",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12606050/"
+      ]
+    ]
+  },
+  {
+    "id": "acidity",
+    "short": "Acids and pH",
+    "title": "How much acetic acid is present as acetate in the colon?",
+    "lead": "An acetic acid molecule can become an acetate ion simply by releasing a hydrogen nucleus (H⁺). An acetate ion can also take up H⁺ again. Which way does the balance shift as the surroundings become more acidic?",
+    "body": "We write HA for the uncharged acid and A⁻ for its anion, the deprotonated form. The double arrow in HA ⇌ H⁺ + A⁻ shows both directions. When more H⁺ is available, more HA can form. The number of carbon atoms stays the same.",
+    "steps": [
+      [
+        "What one pH unit means",
+        "The pH describes the effective activity of H⁺ in a solution. In a dilute solution, the concentration of H⁺ gives a useful approximation. A drop of one pH unit then means a tenfold increase in the H⁺ concentration. At pH 5 there are about a hundred times as many H⁺ per litre as at pH 7."
+      ],
+      [
+        "When both forms are equally common",
+        "Each acid has a characteristic value called its pKₐ. At pH = pKₐ, the simplified model gives equal amounts of HA and A⁻. We use pKₐ = 4.8 as an approximation for acetic acid. One pH unit higher there is ten times as much A⁻ as HA. One unit lower there is only one tenth as much."
+      ],
+      [
+        "From ratio to fraction",
+        "Square brackets stand for concentrations. The Henderson–Hasselbalch equation gives the approximate relationship R = [A⁻] ÷ [HA] = 10^(pH − pKₐ). The symbol ^ means ‘raised to the power of’. Each part HA corresponds to R parts A⁻, making 1 + R parts in total. The fraction in the charged form is therefore R ÷ (1 + R)."
+      ],
+      [
+        "Why the amount of acid alone cannot determine pH",
+        "A buffer can take up or release H⁺ and so reduce changes in pH. Bicarbonate in the gut can also bind H⁺. How far the pH falls therefore depends in part on the amount of buffer available."
+      ]
+    ],
+    "example": [
+      "At pH 5.8",
+      "The difference 5.8 − 4.8 is 1. The ratio is 10¹ = 10. Of a total of 11 mmol, 10 mmol are therefore present as acetate and 1 mmol as acetic acid. The fraction present as acetate is 10 ÷ 11 ≈ 90.9%."
+    ],
+    "check": [
+      "How much acetate remains at pH 3.8 in a model containing the same 11 mmol in total?",
+      "Now R = 10⁻¹ = 0.1. For every ten parts HA there is one part A⁻. Of the 11 mmol, 1 mmol is present as acetate."
+    ],
+    "related": [
+      [
+        "Mathematics · Base-ten logarithms",
+        "The base-ten logarithm gives the exponent of a power of ten. This is why a factor of ten in concentration corresponds to one step on the pH scale."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Buffers and the Henderson–Hasselbalch equation",
+        "https://openstax.org/books/chemistry-2e/pages/14-6-buffers"
+      ],
+      [
+        "Short-chain fatty acids · pKₐ and charge in the colon",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8281717/"
+      ],
+      [
+        "Colon · Interactions between acid, buffers and absorption",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5488924/"
+      ]
+    ]
+  },
+  {
+    "id": "uptake",
+    "short": "Cellular uptake",
+    "title": "How does butyrate get from the gut into a human cell?",
+    "lead": "So far we have followed the products of fermentation in the gut contents. Between the butyrate there and the blood lies a layer of closely spaced cells. The absorptive cells of the colon are called colonocytes.",
+    "body": "The cell membrane separates the inside of a cell from the gut contents. The core of the membrane consists of the water-repelling parts of lipid molecules. This poses a barrier to a charged particle. At the pH values found in the colon, most butyric acid is present as charged butyrate.",
+    "steps": [
+      [
+        "A route for the uncharged form",
+        "A small fraction is present as uncharged butyric acid. This form can diffuse through the membrane. If there is a higher concentration of free butyric acid on the gut side than inside the cell, more molecules enter than leave by this route. As the amount outside falls, butyrate and H⁺ can form more butyric acid."
+      ],
+      [
+        "Transport with a partner",
+        "Certain proteins in the membrane can carry anions with a single carboxyl group. One such monocarboxylate transporter, MCT1 for short, carries H⁺ along with butyrate during uptake. Another transporter, SMCT1, couples uptake to the entry of sodium ions (Na⁺). An energy-consuming pump keeps the sodium concentration inside the cell low."
+      ],
+      [
+        "Two boundaries and two different amounts",
+        "A colonocyte can break down the butyrate it has absorbed. Another portion can leave the opposite side of the cell and enter the blood. Most blood from the colon flows to the liver through the portal vein. For a given uptake, the more butyrate the cells use, the less remains for the portal vein."
+      ]
+    ],
+    "example": [
+      "From 100 units to the portal vein",
+      "In one example, 100 units of butyrate arrive over an hour. Of these, 90 enter cells and 10 remain in the gut. The cells use 60 of the 90. If they store none, 90 − 60 = 30 units reach the portal vein. Uptake is 90 units per hour. This flow measures an amount per unit time. Concentration measures an amount per unit volume."
+    ],
+    "check": [
+      "In a second hour, 90 units again enter the cells but only 20 reach the portal vein. How many units do the cells use if they store none and there is no other route?",
+      "The cells use 90 − 20 = 70 units. The smaller transfer to blood can be explained entirely by higher local use."
+    ],
+    "related": [
+      [
+        "Biophysics · Coupled transport",
+        "When two particles move together through a protein, the concentration gradient of one can drive the transport of the other. For ions, the electrical potential difference also matters."
+      ]
+    ],
+    "sources": [
+      [
+        "Gut transport · Diffusion, MCT1 and SMCT1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9079705/"
+      ],
+      [
+        "Metabolism · Short-chain fatty acids on the way to blood",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8281717/"
+      ],
+      [
+        "Cummings and colleagues · Comparing the colon, portal vein and hepatic vein",
+        "https://pubmed.ncbi.nlm.nih.gov/3678950/"
+      ]
+    ]
+  },
+  {
+    "id": "barrier",
+    "short": "The gut barrier",
+    "title": "How does the breakdown of butyrate relate to the gut barrier?",
+    "lead": "A colonocyte can use butyrate as fuel. In the process it consumes oxygen. This affects the surrounding tissue because the oxygen used by the cell can no longer move towards the gut contents.",
+    "body": "The gut barrier regulates what passes from the gut contents into tissue. It allows nutrients to pass while limiting contact between microbes and the tissue. Several structures contribute to this function.",
+    "steps": [
+      [
+        "Above and between cells",
+        "Specialised cells called goblet cells secrete materials that form a water-rich mucus layer. In a healthy colon the inner layer keeps many microbes at a distance. Below it, cells form a continuous sheet called the epithelium. Proteins at their sides form close contacts called tight junctions. These regulate which particles can pass between adjacent cells."
+      ],
+      [
+        "Where oxygen comes in",
+        "Blood supplies the epithelium with oxygen from the tissue side. Many mature colonocytes break down butyrate in their mitochondria. These are parts of the cell where electrons from fuel breakdown are ultimately transferred to oxygen as the cell produces ATP. If supply stays constant, higher consumption can steepen the oxygen gradient towards the gut contents."
+      ],
+      [
+        "How a cell responds",
+        "Low oxygen slows the breakdown of a regulatory protein called hypoxia-inducible factor (HIF). It influences which genes the cell reads, including genes that contribute to barrier function. Kelly and colleagues investigated the relationship between butyrate, oxygen consumption and HIF in cell models and mice."
+      ],
+      [
+        "How butyrate can also send a signal",
+        "A receptor is a protein that passes on a signal when a suitable molecule binds to it. Butyrate can bind to a receptor called GPR109A on intestinal cells, for example. The cell need not first break down the bound molecule. Several routes could therefore explain an observed effect of butyrate."
+      ]
+    ],
+    "example": [
+      "Two possible explanations",
+      "In a thought experiment, a receptor responds to butyrate while oxygen consumption stays the same. This is consistent with direct signalling. An explanation based on increased oxygen consumption would be missing its key intermediate step."
+    ],
+    "check": [
+      "A study shows more HIF in a cell model. Does this establish that eating an apple improves the gut barrier in humans?",
+      "No. Among other things, we would need to know how barrier function actually changes in people after eating the apple. The amount of one regulatory protein in a cell model cannot answer that question by itself."
+    ],
+    "related": [
+      [
+        "Physiology · Oxygen gradients",
+        "The spatial gradient depends on the rates at which oxygen is supplied, distributed through the tissue and consumed by cells."
+      ]
+    ],
+    "sources": [
+      [
+        "Gut barrier · Mucus, epithelium and cell junctions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9246825/"
+      ],
+      [
+        "Kelly and colleagues · Butyrate, oxygen and HIF in model systems",
+        "https://pubmed.ncbi.nlm.nih.gov/25865369/"
+      ],
+      [
+        "Receptors · Butyrate binding to GPR109A in the colon",
+        "https://pubmed.ncbi.nlm.nih.gov/19276343/"
+      ]
+    ]
+  },
+  {
+    "id": "circulation",
+    "short": "Portal vein and liver",
+    "title": "How much of an acid released in the colon reaches the general circulation?",
+    "lead": "A butyrate ion has crossed the gut wall and reached the portal vein. On its way to the heart it first passes through the liver. Cells here can also take it up and convert it into other compounds.",
+    "body": "What fraction of the amount released in the colon reaches the general circulation as the same compound? We call this fraction systemic availability. If half reaches the portal vein in a model and half of that passes through the liver unchanged, ½ × ½ = ¼ of the original amount remains.",
+    "steps": [
+      [
+        "Recognising the carbon again",
+        "Carbon atoms have six protons in the nucleus. The number of electrically neutral neutrons can vary. Such variants of the same element are called isotopes. Carbon-12 (¹²C) has six neutrons and carbon-13 (¹³C) has seven. Both are stable. The heavier carbon can be distinguished from the more common light form and therefore serves as a label."
+      ],
+      [
+        "What the study tracked",
+        "Boets and colleagues studied twelve healthy adults. Known amounts of ¹³C-labelled acetate, propionate and butyrate were released in the colon. The researchers tracked each labelled compound in blood over time. Even a compound that leaves the blood quickly may have reached it in substantial amounts. The analysis therefore also accounted for how fast the body removes each acid from blood."
+      ],
+      [
+        "Three figures with three denominators",
+        "On average, about 36% of the acetate, 9% of the propionate and 2% of the butyrate reached the general circulation as the original compound. Each percentage refers to the amount of that particular acid released. Values varied between participants. The study did not measure how much the microbes produce from an apple."
+      ],
+      [
+        "What happens to the rest of the label?",
+        "Microbes can turn one acid into another. The gut wall and liver can also use these compounds. Some of the labelled carbon appeared as ¹³CO₂ in exhaled air, for example. The low figure for butyrate therefore cannot tell us how much remained in the gut."
+      ]
+    ],
+    "example": [
+      "Equal starting amounts for illustration",
+      "Applying the rounded averages to 10 mmol of each acid gives about 3.6 mmol of acetate, 0.9 mmol of propionate and 0.2 mmol of butyrate. The equal amounts are illustrative. These values alone cannot tell us how much was converted before reaching the liver or in the liver itself."
+    ],
+    "check": [
+      "Can more propionate than acetate reach the circulation despite the smaller percentage? Compare 10 mmol of propionate with 2 mmol of acetate using the rounded averages.",
+      "Yes. The amounts are 10 × 0.09 = 0.9 mmol of propionate and 2 × 0.36 = 0.72 mmol of acetate. To calculate an absolute amount you need both the fraction and the quantity it refers to."
+    ],
+    "related": [
+      [
+        "Pharmacokinetics · Area under the concentration curve",
+        "The area summarises concentration over time. Multiplying it by clearance, a measure of removal from blood in units of volume per time, gives an amount of substance under the appropriate model."
+      ]
+    ],
+    "sources": [
+      [
+        "Boets and colleagues · Original study, results and variation in Figure 2",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233652/"
+      ],
+      [
+        "Boets and colleagues · Abstract with rounded estimates",
+        "https://pubmed.ncbi.nlm.nih.gov/27510655/"
+      ],
+      [
+        "Cummings and colleagues · Measurements before and after the liver",
+        "https://pubmed.ncbi.nlm.nih.gov/3678950/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,339 @@
+{
+  "fibre": [
+    "Glucose in cell sap",
+    "Glucose in cellulose",
+    "Small intestine",
+    "Colon",
+    "Each dot represents one glucose unit. Free glucose can enter the blood in the small intestine. The chain reaches the colon."
+  ],
+  "wall": [
+    "Locate the cell wall, then look inside it.",
+    [
+      "Cell wall",
+      "Cell sap",
+      "Cellulose",
+      "Pectin",
+      "Hemicellulose"
+    ],
+    [
+      "Cell",
+      "Cell sap fills the large inner compartment. A firm wall surrounds the cell."
+    ],
+    [
+      "Wall",
+      "The detail shows bundles of cellulose, pectin between them and associated hemicellulose. Water fills gaps."
+    ]
+  ],
+  "chains": [
+    "12 units before cleavage",
+    "Pieces after cleavage",
+    "12 units in each row",
+    "Slashes mark broken bonds. The cut positions are fixed for this example."
+  ],
+  "geometry": [
+    "Compare the side bearing C6 on the left ring with the side bearing the gold bridging oxygen.",
+    [
+      "Opposite sides",
+      "Same side"
+    ],
+    [
+      "Starch · α",
+      "The bridge starts below the ring plane. Only the groups needed for comparison are shown."
+    ],
+    [
+      "Cellulose · β",
+      "The bridge starts above the ring plane. The right ring is flipped here. The link still runs from C1 to C4. Bond angles are schematic."
+    ]
+  ],
+  "definition": [
+    "Where do different fibres occur? Choose a type to explore its structure.",
+    "Cell wall components",
+    "Storage compounds"
+  ],
+  "cellulose": [
+    "Parallel chains",
+    "12 units per chain",
+    "The spacing indicates adjacent chains. Only bonds along each chain are counted."
+  ],
+  "pectin": [
+    "Gold · esterified",
+    "Teal · unesterified",
+    "Two segments with ten units each. This is just one possible arrangement of the groups."
+  ],
+  "diversity": [
+    "Compare the units, branches and path of each chain.",
+    [
+      "Xylose",
+      "Arabinose",
+      "Glucose",
+      "Fructose",
+      "Wheat · arabinoxylan",
+      "Oats · β-glucan",
+      "Onion · inulin"
+    ],
+    [
+      "Wheat",
+      "Here twelve xylose units carry four single arabinose branches."
+    ],
+    [
+      "Oats",
+      "The chain consists of glucose. β(1→3) links between β(1→4) stretches change its direction without creating branches."
+    ],
+    [
+      "Onion",
+      "This chain begins with glucose followed by fructose units joined by β(2→1) links."
+    ]
+  ],
+  "starch": [
+    "Gold · digested",
+    "Teal · resistant",
+    "Each dot stands for 1 g of the original 40 g of starch. Colour distinguishes the two fates by the end of the small intestine."
+  ],
+  "matrix": [
+    "Separated with pulp",
+    "Left in product",
+    "Each scale spans 0 to 5 g",
+    "Both bars refer to the original 5 g of fibre. This example separates material without breaking it down."
+  ],
+  "solution": [
+    "Smallest overlap",
+    "Largest overlap",
+    "6 columns of 1 g each",
+    "Gold shows soluble and teal fermented material. Purple dots mark grams in both sets. Both arrangements keep the same totals."
+  ],
+  "hydration": [
+    "Water above the dry matter",
+    "Gold · 1 g dry matter each",
+    "Each blue column shows the water held by one gram of dry matter in the model. Its height depends on retention."
+  ],
+  "viscosity": [
+    "B · fixed at 0.05 Pa·s",
+    "A · from your measurements",
+    "Scale from 0 to 0.8 Pa·s",
+    "The reference B was measured at 10 s⁻¹. Compare the samples at the same shear rate."
+  ],
+  "diffusion": [
+    "Concentration along the path",
+    "Transport rate · 0 to 100%",
+    "The height of the gold line represents concentration. The blue layer widens as L increases. The teal bar shows the rate at fixed boundary concentrations."
+  ],
+  "transit": [
+    "At 12 hours",
+    "At 24 hours",
+    "At 48 hours",
+    "10 markers in total",
+    "A bright dot is one excreted marker. Each counts only in the row for its own transit time."
+  ],
+  "arrival": [
+    "Volume flow · 0 to 5 L/d",
+    "Residue · 0 to 50 g/d",
+    "100 marker units per day",
+    "E stands for one marker unit. The bars use separate scales for the two flows at the end of the small intestine."
+  ],
+  "habitat": [
+    "Switch from food residue to oxygen distribution at the same site.",
+    [
+      "Lumen",
+      "Mucus",
+      "Gut wall",
+      "Apple fragment",
+      "Microbes",
+      "Little O₂",
+      "More O₂"
+    ],
+    [
+      "Habitats",
+      "Microbes can access different sugar chains on the apple fragment and in outer mucus."
+    ],
+    [
+      "Oxygen",
+      "Dots illustrate how oxygen decreases from the wall supplied by blood towards the lumen."
+    ]
+  ],
+  "functions": [
+    "Trace the path from instructions to a split substrate.",
+    [
+      "Gene in DNA",
+      "RNA copy",
+      "Enzyme",
+      "Pectin chain",
+      "Fragments"
+    ],
+    [
+      "Instructions",
+      "A gene may be present even when no corresponding enzyme is being made."
+    ],
+    [
+      "Expression",
+      "A working copy lets the cell produce the enzyme."
+    ],
+    [
+      "Reaction",
+      "Only here has the substrate been split. Finding the instructions alone does not demonstrate this reaction."
+    ]
+  ],
+  "partnership": [
+    "Released by A",
+    "Used by B · remainder in gold",
+    "One model hour",
+    "Each dot represents one unit of lactate. Teal marks what B takes up. No other sources or losses are included."
+  ],
+  "competition": [
+    "A takes up first",
+    "B takes from the remainder",
+    "Carbon left over",
+    "Each scale spans 0–100 C units",
+    "All three amounts draw on one pool. The order is an assumption. How much becomes cell mass remains unknown."
+  ],
+  "abundance": [
+    "Cell count · 0 to 200",
+    "Proportion · 0 to 100%",
+    "A in teal · B in gold",
+    "Both rows show the same sample. Each cell has a fixed width above. Below, the total sets the scale."
+  ],
+  "richness": [
+    "Chance of at least one hit in %",
+    "Number of independent draws",
+    "Each draw has a 1% chance of a hit. The point marks the chosen sample size."
+  ],
+  "entropy": [
+    "Shares of A, B, C and D",
+    "Effective number · 0 to 4",
+    "B, C and D are equally common",
+    "A starts on the left in teal. The lower bar shows how many equally common groups would give the same Shannon diversity."
+  ],
+  "distance": [
+    "Sample A · 60, 30, 10",
+    "Sample B · redistributed",
+    "100 observations each",
+    "Groups 1 to 3 run from left to right. The decrease in group 1 splits equally between the other two."
+  ],
+  "fermentation": [
+    "Glucose · 6 C each",
+    "Lactate · 3 C each",
+    "Carbon accounting only",
+    "Each set shows the carbon atoms of one particle. Lines group the dots without showing molecular geometry."
+  ],
+  "acids": [
+    "Acetate · C₂",
+    "Propionate · C₃",
+    "Butyrate · C₄",
+    "One bright dot represents 1 mmol C",
+    "Each cluster stands for 1 mmol of one anion. Compare the number of clusters with the total number of dots."
+  ],
+  "carbon": [
+    "Carbon in the starting material",
+    "Allocation after fermentation",
+    "100 mmol C in each row",
+    "From left to right the colours represent fatty acids, gases (15), biomass (20) and unassigned carbon in mmol C."
+  ],
+  "gases": [
+    "Hydrogen H₂",
+    "Carbon dioxide CO₂",
+    "Methane CH₄",
+    "4 H₂ + CO₂ → CH₄ + 2 H₂O",
+    "Each column with four H₂ and one CO₂ can yield one methane. The water produced is included in the balance."
+  ],
+  "acidity": [
+    "Proportion as acetate in %",
+    "pH · model with pKₐ = 4.8",
+    "The gold point marks the distribution at the chosen pH. Both forms have equal shares when pH = pKₐ."
+  ],
+  "uptake": [
+    "Use in gut cells",
+    "Onward transport",
+    "Left in the lumen",
+    "Each scale spans 0–100 units",
+    "All three destinations sum to the original 100 units. Local use is limited by entry and the selected capacity."
+  ],
+  "barrier": [
+    "Lumen",
+    "Mucus",
+    "Butyrate",
+    "Tight junction",
+    "Blood supplies O₂",
+    "The gut cell can use butyrate from the lumen and oxygen from blood in its metabolism. Gold junctions seal the route between cells."
+  ],
+  "circulation": [
+    "Acetate",
+    "Propionate",
+    "Butyrate",
+    "Systemically available · 0 to 100%",
+    "Boets and colleagues, rounded means. Each acid has its own dose released in the colon as a reference. Adding these percentages has no meaning."
+  ],
+  "sample": [
+    "12 mmol acetate in a daily sample",
+    "Fill level · 0 to 0.5 kg",
+    "The fill level represents wet mass. Only water changes. All twelve dots remain."
+  ],
+  "measurement": [
+    "Sample 1 · 100 of 1,000",
+    "Sample 2 · 100 of all reads",
+    "Marker share · 0 to 20%",
+    "In each sample 100 DNA reads match the marker. The bar shows only their fraction of all reads."
+  ],
+  "label": [
+    "Mass · 0 to 12 g",
+    "Energy · 0 to 96 kJ",
+    "Energy · 0 to 24 kcal",
+    "8 g fibre per 100 g",
+    "Each scale is chosen so that the same portion fills all bars equally. The lower two show the same contribution in different units using EU factors."
+  ],
+  "prebiotic": [
+    "Distinguish three kinds of evidence.",
+    [
+      "Selective use",
+      "Host benefit",
+      "Link established",
+      "Open",
+      "Yes"
+    ],
+    [
+      "Microbes",
+      "Particular microbes preferentially use a substance. The human outcome has not been tested."
+    ],
+    [
+      "Human",
+      "In a separate example a substance helps through water retention. Microbial use has not been tested."
+    ],
+    [
+      "Link",
+      "Only the third example shows a benefit through selective microbial use. All three cases are fictional."
+    ]
+  ],
+  "causality": [
+    "Observed · 14% and 26%",
+    "Same share of active people",
+    "Discomfort · 0 to 30%",
+    "Teal means more fibre, gold less. The top bars show the fictional raw percentages. Below, both diets have the same activity distribution."
+  ],
+  "oats": [
+    "LDL · oats minus wheat in mmol/L",
+    "Dose · kDa",
+    "95% confidence intervals",
+    "Wolever and colleagues. Each point marks the estimate for an oat group. The bottom interval includes the vertical zero line."
+  ],
+  "intervention": [
+    "Compare what each group actually changed.",
+    [
+      "Baseline",
+      "Week 10",
+      "Fibre in g per day",
+      "Fermented food servings per day"
+    ],
+    [
+      "More fibre",
+      "Wastyk and colleagues. Mean intake increased. Average diversity changed little, while the share of certain genes changed."
+    ],
+    [
+      "More fermented foods",
+      "Fermented food intake and diversity increased in this group. The bars measure intake in both views."
+    ]
+  ],
+  "apple": [
+    "100 carbon units from the cell wall",
+    "Only the carbon in fatty acids",
+    "Taken up · left in the gut",
+    "The top row shows fatty acids, gas (10), microbes (20) and residue from left to right. Below, only the first segment splits into absorbed carbon and the darker portion left in the gut. Grey lies outside this subtotal."
+  ]
+}

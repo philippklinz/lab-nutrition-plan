@@ -1,0 +1,394 @@
+[
+  {
+    "id": "fibre",
+    "short": "Was sind Ballaststoffe?",
+    "title": "Was bleibt von einem Bissen Apfel für die Darmmikroben übrig?",
+    "lead": "Die meisten Ballaststoffe sind Ketten aus Zuckerbausteinen, die wir im Dünndarm weder verdauen noch aufnehmen können. Im Apfel geben solche Ketten den Zellwänden Halt. Beim Essen gelangen sie bis in den Dickdarm.",
+    "body": "Hinter dem Dünndarm beginnt der Dickdarm. Hier leben besonders viele winzige Organismen, darunter Bakterien. Die Gemeinschaft der Mikroorganismen im Darm heißt Darmmikrobiota. Mit Darmmikrobiom meinen wir hier die Gemeinschaft zusammen mit ihrem Lebensraum, ihrem Erbgut und den Stoffen, die sie umsetzt und bildet.",
+    "steps": [
+      [
+        "Zwei Formen desselben Zuckers",
+        "Eine Zelle ist ein winziger lebender Baustein des Apfels. Im Zellsaft ist unter anderem Glukose gelöst, auch Traubenzucker genannt. Die Glukoseteilchen liegen dort einzeln vor. In der Zellwand kommt Glukose in einer anderen Form vor. Viele Glukosebausteine sind dort zu langen Ketten verbunden. Solche Ketten bilden den Ballaststoff Cellulose."
+      ],
+      [
+        "Was die Darmwand passieren kann",
+        "Beim Kauen reißen einige Apfelzellen auf. Die freigesetzte Glukose kann im Dünndarm durch die Zellen der Darmwand ins Blut gelangen. Bestimmte Eiweiße schleusen einzelne Glukoseteilchen in die Zellen. Für eine ganze Cellulosekette ist dieser Weg versperrt. Um an ihre einzelnen Bausteine zu kommen, müsste der Körper die Kette erst spalten."
+      ],
+      [
+        "Warum der Name „Ballast“ täuscht",
+        "Zum Spalten braucht es passende Enzyme. Das sind hier Eiweiße, die bestimmte chemische Reaktionen beschleunigen. Für die Spaltung von Cellulose fehlen uns die nötigen Verdauungsenzyme. Früher hielt man solche unverdauten Reste für unnützen „Ballast“. Daher stammt der Name Ballaststoffe. Für manche Mikroben im Dickdarm ist ein Teil dieses Materials noch Nahrung, denn sie besitzen andere Enzyme."
+      ]
+    ],
+    "example": [
+      "Ein anderer Weg in den Körper",
+      "Pektin ist ein weiterer Ballaststoff aus Apfelzellwänden. Bakterien können Pektin zerlegen und Teile davon in kleine Säuren umwandeln. Eine davon ist Essigsäure. Die Dickdarmwand kann diese Produkte aufnehmen. So kann der Körper aus diesen Produkten Energie gewinnen, obwohl die Pektinkette selbst den Dünndarm passiert hat."
+    ],
+    "check": [
+      "Im letzten Abschnitt des Dünndarms findest du eine bestimmte Menge Pektin. Kannst du vorhersagen, dass dieselbe Menge am Ende des Dickdarms noch da sein wird?",
+      "Nein. Die Mikroben im Dickdarm können einen Teil des Pektins abbauen. Um die verbleibende Menge zu berechnen, müsstest du wissen, wie viel sie umgesetzt haben."
+    ],
+    "related": [
+      [
+        "Ökologie · Lebensgemeinschaft und Lebensraum",
+        "Zur Beschreibung eines Lebensraums gehören auch die Bedingungen vor Ort. Welche Nahrung in einem Darmabschnitt ankommt, entscheidet mit darüber, welche Mikroben dort leben können."
+      ]
+    ],
+    "sources": [
+      [
+        "DGE · Ballaststoffe und ihre Wege im Darm",
+        "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-ballaststoffen/"
+      ],
+      [
+        "Berg und Kollegen · Was die Begriffe Mikrobiota und Mikrobiom umfassen",
+        "https://link.springer.com/article/10.1186/s40168-020-00875-0"
+      ],
+      [
+        "AOK · Woher der Name Ballaststoffe stammt",
+        "https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/einfach-erklaert-was-sind-ballaststoffe/"
+      ]
+    ]
+  },
+  {
+    "id": "wall",
+    "short": "Zellwand des Apfels",
+    "title": "Warum enthält auch ein geschälter Apfel Ballaststoffe?",
+    "lead": "Die Schale umgibt den ganzen Apfel. Eine Zellwand dagegen umgibt jede einzelne Zelle im Fruchtfleisch. Auch mitten im Apfel isst du bei jedem Bissen viele solcher Wände mit.",
+    "body": "Stell dir zwei benachbarte Zellen im Fruchtfleisch vor. Verfolge den Weg vom süßen Saft der einen Zelle bis zum Saft der anderen. Dazwischen liegen mehrere Schichten mit unterschiedlichen Aufgaben.",
+    "steps": [
+      [
+        "Wo der Saft liegt",
+        "Die Vakuole nimmt einen großen Teil der reifen Zelle ein. Eine dünne Schicht umschließt diesen flüssigkeitsgefüllten Raum. Eine solche Schicht heißt Membran. Im Wasser der Vakuole sind unter anderem Glukose und Fruktose, also Fruchtzucker, gelöst. Zwischen Vakuole und äußerer Zellmembran liegt eine schmale Schicht Zellplasma mit weiteren Zellbestandteilen."
+      ],
+      [
+        "Was die Zellwand zusammenhält",
+        "Außen an der Zellmembran liegt die Zellwand. Bündel aus Cellulose halten Zugkräften stand. Weitere Ketten, die Hemicellulosen, liegen zum Teil direkt an den Bündeln an. Dazwischen befinden sich Pektine und Wasser. Auch außerhalb der Zellmembran ist das Gewebe also feucht. Wenn die Zelle Wasser aufnimmt, drückt ihr Inhalt gegen die Wand. Die Wand begrenzt die Ausdehnung."
+      ],
+      [
+        "Wie zwei Zellen aneinander haften",
+        "Zwischen den Wänden benachbarter Zellen liegt die Mittellamelle. Diese pektinreiche Schicht trägt dazu bei, dass die Zellen zusammenhalten. Erst hinter der Mittellamelle folgen die Wand und dann die Membran der zweiten Zelle. Beim Reifen verändern sich unter anderem die Pektine und damit der Zusammenhalt des Gewebes."
+      ]
+    ],
+    "example": [
+      "Wenn das Fruchtfleisch nachgibt",
+      "An einer Stelle lösen sich zwei Zellen voneinander, an einer anderen reißt eine Zelle auf. Nur am Riss kann der eingeschlossene Saft direkt austreten. In beiden Fällen gibt es weiterhin Zellwände oder Teile davon. Ihre Bestandteile gehören auch dann zu den Nahrungsfasern, wenn du keine einzelnen Fäden erkennst."
+    ],
+    "check": [
+      "Zwei Apfelstücke haben gleich viel Cellulose. Müssen sie beim Hineinbeißen gleich fest sein?",
+      "Nein. Der Druck in den Zellen und der Zusammenhalt an den pektinreichen Kontaktflächen können verschieden sein. Die Cellulosemenge allein erfasst beides nicht."
+    ],
+    "related": [
+      [
+        "Mechanik · Zug und Druck",
+        "Das Wasser im Zellinneren drückt nach außen. In der umgebenden Wand entstehen dabei Zugkräfte. So kann eine dünne Wand einer wassergefüllten Zelle Stabilität verleihen."
+      ]
+    ],
+    "sources": [
+      [
+        "Die Vakuole als Speicher für Zucker und Wasser in Früchten",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10509827/"
+      ],
+      [
+        "Messung der Verteilung von Pektin und Cellulose in Apfelzellen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4819746/"
+      ],
+      [
+        "Hemicellulosen in den Zellwänden des Apfels",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5024441/"
+      ]
+    ]
+  },
+  {
+    "id": "chains",
+    "short": "Ketten und Spaltung",
+    "title": "Was muss geschehen, damit aus einer Kette einzelne Zucker werden?",
+    "lead": "Glukose ist ein Einfachzucker. Das bedeutet, dass sich dieses Teilchen nicht weiter in kleinere Zucker spalten lässt. Viele solcher Bausteine können eine lange Kette bilden. Einfachzucker und ihre Ketten gehören zu den Kohlenhydraten.",
+    "body": "Ein einzelnes Glukoseteilchen ist ein Molekül. Es besteht aus kleineren Bausteinen, den Atomen, die durch chemische Bindungen zusammenhalten. In der Glukose kommen drei Atomsorten vor, Kohlenstoff, Wasserstoff und Sauerstoff.",
+    "steps": [
+      [
+        "Eine Brücke aus Sauerstoff",
+        "Zwei Zuckerbausteine können über ein Sauerstoffatom miteinander verbunden sein. Diese Verbindung heißt glykosidische Bindung. Sie macht aus zwei einzelnen Bausteinen ein größeres Molekül. Eine offene Kette aus zwölf Bausteinen hat elf solche Bindungen. Der erste Baustein ist schon da, jeder der elf weiteren braucht eine Verbindung zum vorherigen."
+      ],
+      [
+        "Wo das Wasser bleibt",
+        "Um diese Bindung zu spalten, kann ein Enzym ein Wassermolekül einsetzen. Wasser besteht aus zwei Wasserstoffatomen (H) und einem Sauerstoffatom (O). Man schreibt H₂O. Von dem Wassermolekül gelangt ein H an die eine Trennstelle, die Gruppe OH an die andere. Eine solche Spaltung mit Wasser heißt Hydrolyse."
+      ],
+      [
+        "Vom Kettenstück zur Aufnahme",
+        "Bei der Stärke, dem Vorratsstoff etwa einer Kartoffel, können unsere Enzyme viele dieser Bindungen spalten. Zunächst entstehen kürzere Stücke. Die Zellen der Dünndarmwand tragen winzige Ausstülpungen, die zusammen wie ein Bürstensaum aussehen. Enzyme an diesem Bürstensaum setzen aus den Stücken einzelne Glukosemoleküle frei. Transporteiweiße in der Zellmembran können sie nun aufnehmen."
+      ]
+    ],
+    "example": [
+      "Drei Schnitte in eine offene Kette",
+      "Eine unverzweigte Kette mit zwölf Bausteinen wird nach dem dritten, sechsten und neunten Baustein gespalten. Jeder Schnitt verbraucht ein Wassermolekül und erzeugt ein zusätzliches Stück. Du erhältst vier Dreierstücke. Jedes hat zwei Bindungen. Zusammen bleiben 4 × 2 = 8 der ursprünglich elf Bindungen erhalten."
+    ],
+    "check": [
+      "Wie viele weitere Wassermoleküle werden gebraucht, um die vier Dreierstücke vollständig in Einfachzucker zu spalten?",
+      "Jede der acht übrigen Bindungen braucht ein Wassermolekül. Zusammen mit den ersten drei sind das elf. Am Ende liegen zwölf einzelne Zucker vor."
+    ],
+    "related": [
+      [
+        "Mathematik · Offene Ketten",
+        "Eine offene Reihe aus n Punkten hat n − 1 Verbindungen zwischen Nachbarn. Schließt du sie zum Ring, kommt eine Verbindung hinzu und der erste Schnitt öffnet nur den Ring."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Einfachzucker, Stärke und Cellulose",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      [
+        "OpenStax · Bildung und Spaltung von Ketten",
+        "https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules"
+      ],
+      [
+        "OpenStax · Enzyme am Bürstensaum und Aufnahme von Zucker",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ]
+    ]
+  },
+  {
+    "id": "geometry",
+    "short": "α und β",
+    "title": "Warum spaltet die Amylase Stärke, aber keine Cellulose?",
+    "lead": "Die α-Amylase, gesprochen Alpha-Amylase, ist ein Verdauungsenzym, das Stärke in kleinere Stücke zerlegt. Dabei bestehen sowohl die Stärke einer Kartoffel als auch die Cellulose der Apfelwand aus Glukose. Der Unterschied liegt an der Sauerstoffbrücke zwischen zwei Bausteinen.",
+    "body": "Die sechs Kohlenstoffatome der Glukose tragen zur Orientierung die Nummern 1 bis 6. Man schreibt C1 bis C6, denn C ist das Zeichen für Kohlenstoff. In der hier betrachteten Form bilden C1 bis C5 zusammen mit einem Sauerstoffatom einen Ring. C6 sitzt außerhalb des Rings an C5.",
+    "steps": [
+      [
+        "Was 1→4 bedeutet",
+        "Beginne bei C1 des ersten Glukoserings und folge der Sauerstoffbrücke zu C4 des nächsten. Diese Verbindung heißt 1→4. Die Zahlen geben die beteiligten Stellen an. Wie die Brücke am ersten Ring räumlich ausgerichtet ist, bleibt dabei noch offen."
+      ],
+      [
+        "Auf welcher Seite die Brücke beginnt",
+        "Vergleiche am ersten Ring den Brückensauerstoff an C1 mit der Gruppe, die C6 enthält. Liegen beide auf entgegengesetzten Seiten des Rings, heißt die Bindung hier alpha (α). Liegen sie auf derselben Seite, heißt sie beta (β). Stärke enthält α(1→4)-Bindungen und an Verzweigungen auch α(1→6)-Bindungen. Cellulose hat β(1→4)-Bindungen."
+      ],
+      [
+        "Wie das Enzym unterscheidet",
+        "Die Stelle eines Enzyms, an der die Reaktion stattfindet, heißt aktives Zentrum. Dort halten mehrere Kontaktstellen die Zucker in einer bestimmten Lage. So kann die menschliche α-Amylase eine zugängliche α(1→4)-Bindung im Inneren einer Stärkekette für die Hydrolyse ausrichten. Bei Cellulose passen die Kontakte und die zu spaltende Bindung räumlich nicht gleichzeitig an die nötigen Stellen."
+      ]
+    ],
+    "example": [
+      "Eine β-Bindung im Milchzucker",
+      "Milchzucker heißt Laktose. Hier verbindet eine β(1→4)-Bindung den Einfachzucker Galaktose mit Glukose. Das menschliche Enzym Laktase kann diese Verbindung spalten, sofern der Dünndarm genug davon bildet. Das aktive Zentrum erkennt auch die beteiligten Zucker und die Länge des passenden Stücks."
+    ],
+    "check": [
+      "Du drehst die Zeichnung einer Cellulosekette so, dass der Brückensauerstoff nach unten zeigt. Ist daraus eine α-Bindung geworden?",
+      "Nein. Die Gruppe mit C6 hat sich mitgedreht. Beide bleiben auf derselben Seite ihres Rings. Die räumliche Beziehung entscheidet, wie die Bindung heißt."
+    ],
+    "related": [
+      [
+        "Stereochemie · Anomere",
+        "Beim Ringschluss der Glukose entstehen zwei mögliche Anordnungen an C1. Sie erklären, warum eine Angabe der verknüpften Kohlenstoffatome die Struktur noch nicht vollständig beschreibt."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Einfachzucker, Stärke und Cellulose",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      [
+        "OpenStax · Die Bindungen in Maltose, Cellobiose und Laktose",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ],
+      [
+        "OpenStax · Enzyme am Bürstensaum und Aufnahme von Zucker",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ]
+    ]
+  },
+  {
+    "id": "definition",
+    "short": "Definition der EU",
+    "title": "Wann zählt eine Zuckerkette auf dem Etikett als Ballaststoff?",
+    "lead": "Aus einem kurzen Kettenstück kann im Dünndarm Glukose entstehen. Ein anderes Stück derselben Länge erreicht den Dickdarm. Für die Angabe „Ballaststoffe“ auf einem Lebensmittel in der EU spielen sowohl der Aufbau als auch der Weg durch den Darm eine Rolle.",
+    "body": "Ein einzelner Baustein heißt Monomer. Ein aus vielen Bausteinen zusammengesetztes Molekül heißt Polymer. Die Zahl der Bausteine pro Molekül ist der Polymerisationsgrad. Dafür steht die Abkürzung DP, vom englischen Ausdruck „degree of polymerisation“.",
+    "steps": [
+      [
+        "Wo die EU die Grenze zieht",
+        "Die EU-Verordnung zur Lebensmittelinformation erfasst essbare Kohlenhydratpolymere aus mindestens drei Bausteinen. Diese dürfen im menschlichen Dünndarm weder verdaut noch aufgenommen werden. Eine Kette mit DP 12, die dort vollständig zu Glukose zerfällt, scheidet also aus. Auch Laktose mit DP 2 scheidet aus, selbst wenn eine Person zu wenig Laktase bildet."
+      ],
+      [
+        "Welche Rolle die Herkunft spielt",
+        "Die erste Gruppe umfasst solche Ketten, die im verzehrten Lebensmittel von Natur aus vorkommen, etwa Cellulose im Apfel. Zwei weitere Gruppen betreffen Ketten, die man aus Lebensmittelrohstoffen gewinnt oder synthetisch herstellt. Für beide muss zusätzlich durch allgemein anerkannte wissenschaftliche Nachweise eine günstige Wirkung auf eine Körperfunktion belegt sein."
+      ],
+      [
+        "Warum Lehrbücher auch Lignin nennen",
+        "Lignin ist ein Stoff, der zur Verholzung von Zellwänden beiträgt. Chemisch gehört es zu einer anderen Stoffgruppe als die Kohlenhydrate. Bestimmte Messverfahren erfassen eng mit den pflanzlichen Zuckerketten verbundenes Lignin mit. Der internationale Lebensmittelstandard Codex Alimentarius lässt das zu. Isoliert man Lignin und setzt es einem Lebensmittel wieder zu, gilt diese Ausnahme nicht."
+      ]
+    ],
+    "example": [
+      "Ein natürlich vorkommendes Stück mit DP 6",
+      "Der Codex setzt die allgemeine Grenze bei zehn Bausteinen und überlässt die Einbeziehung von drei bis neun den nationalen Behörden. Eine essbare Sechserkette, die von Natur aus in einem Lebensmittel vorkommt und im Dünndarm weder verdaut noch aufgenommen wird, erfüllt die EU-Kriterien für natürlich vorkommende Ketten. Bei einem Vergleich von Tabellen aus verschiedenen Ländern musst du die verwendete Definition prüfen."
+    ],
+    "check": [
+      "Eine synthetisch hergestellte essbare Kohlenhydratkette mit DP 20 passiert den Dünndarm unverdaut und wird dort nicht aufgenommen. Welche Angabe fehlt für die Einordnung in der EU?",
+      "Für die synthetische Kette fehlt noch der wissenschaftliche Nachweis einer günstigen Wirkung auf eine Körperfunktion. Länge und Verhalten im Dünndarm allein reichen hier nicht aus."
+    ],
+    "related": [
+      [
+        "Lebensmittelrecht · Begriffsbestimmung",
+        "Anhang I Nr. 12 der EU-Verordnung 1169/2011 legt fest, was zur Angabe auf dem Etikett zählt. Eine internationale Leitlinie lässt einzelnen Ländern an manchen Stellen Spielraum."
+      ]
+    ],
+    "sources": [
+      [
+        "EU-Verordnung 1169/2011 · Anhang I Nr. 12 zur Definition von Ballaststoffen (PDF)",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02011R1169-20250401#page=35"
+      ],
+      [
+        "Codex Alimentarius · Wortlaut und Erläuterung der Definition mit beiden Fußnoten",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3648743/"
+      ],
+      [
+        "EU-Richtlinie 2008/100/EG · Hintergrund zur Miterfassung von Lignin",
+        "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32008L0100"
+      ]
+    ]
+  },
+  {
+    "id": "cellulose",
+    "short": "Cellulosebündel",
+    "title": "Warum ist es so schwer, eine Cellulosekette aus der Zellwand zu lösen?",
+    "lead": "Bisher haben wir eine einzelne Kette betrachtet. In der Apfelwand liegen viele Celluloseketten dicht nebeneinander. Um einen Teil davon abzubauen, muss ein Enzym mit der passenden Form die Bindung auch erreichen können.",
+    "body": "Bei Cellulose ist entlang der Kette jeder zweite Glukosering gegenüber seinem Nachbarn um etwa eine halbe Drehung gedreht. Die β(1→4)-Bindungen erlauben so eine lang gestreckte Anordnung. Mehrere solcher Ketten können sich über lange Abschnitte aneinanderlegen.",
+    "steps": [
+      [
+        "Wie die Ketten zusammenhalten",
+        "An den Zuckerringen sitzen Gruppen aus je einem Sauerstoff- und einem Wasserstoffatom (OH). Das Sauerstoffatom zieht die gemeinsamen Elektronen, also die negativ geladenen Teilchen der Bindung, stärker an. Dadurch wird das Wasserstoffende leicht positiv. Es kann einen leicht negativen Sauerstoff in der Nähe anziehen. Eine solche Anziehung heißt Wasserstoffbrücke."
+      ],
+      [
+        "Wie aus Ketten ein Bündel entsteht",
+        "Wasserstoffbrücken innerhalb einer Kette und zwischen benachbarten Ketten stabilisieren zusammen mit weiteren schwachen Anziehungskräften ein feines Bündel, die Mikrofibrille. Die vielen Kontakte machen es schwierig, eine Kette herauszuziehen. Wo sich die Anordnung der Bausteine regelmäßig wiederholt, spricht man von kristallinen Bereichen."
+      ],
+      [
+        "Welche Stellen ein Enzym erreicht",
+        "Enzyme, die Cellulose spalten, heißen Cellulasen. Manche Darmbakterien besitzen solche Enzyme. An frei liegenden Kettenabschnitten können sie leichter ansetzen als tief im Bündel. Wie viel Cellulose im Dickdarm abgebaut wird, hängt unter anderem von der Packung der Ketten und von den vorhandenen Mikroben ab. Ein Teil kann den Darm weitgehend unverändert verlassen."
+      ]
+    ],
+    "example": [
+      "Sechs kurze Ketten im Modell",
+      "Wir kürzen die langen Ketten für eine Rechnung auf je zwölf Bausteine. Sechs voneinander getrennte Ketten enthalten 6 × 12 = 72 Glukosebausteine und 6 × 11 = 66 glykosidische Bindungen. Beim Zusammenlagern zum Bündel kommen Kontakte zwischen den Ketten hinzu. Die Zahl der glykosidischen Bindungen bleibt 66."
+    ],
+    "check": [
+      "Drei der sechs Ketten lösen sich unversehrt aus dem Bündel. Wie viele zusätzliche freie Glukosemoleküle sind dadurch entstanden?",
+      "Keines. Die drei Ketten haben Kontakte zu ihren Nachbarn verloren, aber jede hat noch alle elf glykosidischen Bindungen. Die Ketten könnten für Enzyme jetzt leichter erreichbar sein."
+    ],
+    "related": [
+      [
+        "Werkstoffkunde · Kristallinität",
+        "Der Anteil geordneter Bereiche beeinflusst, wie gut Flüssigkeiten und größere Moleküle in einen Stoff eindringen. Eine gleichbleibende chemische Zusammensetzung lässt verschiedene Anordnungen zu."
+      ]
+    ],
+    "sources": [
+      [
+        "Anordnung und Zusammenhalt der Celluloseketten in der Zellwand",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6405478/"
+      ],
+      [
+        "Cellulose abbauende Bakterien im menschlichen Darm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615765/"
+      ],
+      [
+        "Modellstudie · Ordnung, Kettenlänge und Abbau von Cellulose",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10000603/"
+      ]
+    ]
+  },
+  {
+    "id": "pectin",
+    "short": "Pektin und Calcium",
+    "title": "Wie kann Calcium zwei Pektinketten miteinander verbinden?",
+    "lead": "Die pektinreiche Schicht zwischen den Zellen eines Apfels hält benachbarte Zellen zusammen. Einige der Pektinketten können über elektrisch geladene Calciumteilchen miteinander verbunden sein. Welche Stellen der Kette eignen sich dafür?",
+    "body": "Pektine sind eine Familie unterschiedlich aufgebauter Ketten. Wir betrachten einen unverzweigten Abschnitt aus gleichartigen Bausteinen. Diese heißen Galakturonsäure. Ein solcher Abschnitt trägt den Namen Homogalakturonan.",
+    "steps": [
+      [
+        "Eine Gruppe kann Ladung tragen",
+        "An jeder Galakturonsäure sitzt eine Carboxylgruppe, kurz COOH. Sie kann ein positiv geladenes Wasserstoffteilchen H⁺ abgeben. Zurück bleibt die negativ geladene Gruppe COO⁻. Geladene Teilchen heißen Ionen. Wie viele Gruppen ihre Ladung tragen, hängt vom pH-Wert ab. Er gibt an, wie sauer die Umgebung ist. Bei niedrigerem pH ist sie saurer und mehr Gruppen liegen als COOH vor."
+      ],
+      [
+        "Welche Stellen dafür frei sind",
+        "Anstelle des abspaltbaren H kann eine Methylgruppe sitzen, ein Kohlenstoffatom mit drei Wasserstoffatomen (CH₃). So entsteht ein Methylester (COOCH₃). Man sagt auch, die Gruppe sei mit dem Alkohol Methanol verestert. Wird der Ester mit Wasser gespalten, werden Methanol und die Carboxylgruppe wieder frei. Solange der Ester besteht, bleibt die Stelle ungeladen. Den Anteil der veresterten Carboxylgruppen nennt man Methylveresterungsgrad."
+      ],
+      [
+        "Wie Calcium die Ketten verknüpft",
+        "Ein Calciumion Ca²⁺ trägt zwei positive Ladungen. Es kann an negativ geladene Gruppen benachbarter Ketten binden. Besonders günstig ist es, wenn sich auf beiden Ketten mehrere passende Gruppen in Folge gegenüberliegen. Viele solche Kontakte können ein Netz bilden, das Wasser festhält. Ein solches wasserhaltiges Netz nennt man Gel."
+      ]
+    ],
+    "example": [
+      "Acht von zwanzig Stellen",
+      "Von 20 Galakturonsäurebausteinen tragen acht einen Methylester. Der Methylveresterungsgrad beträgt 8 ÷ 20 × 100 % = 40 %. Es bleiben zwölf unveresterte Gruppen. Wie viele davon als COO⁻ vorliegen, lässt sich aus dieser Rechnung allein noch nicht ablesen."
+    ],
+    "check": [
+      "Zwei Abschnitte haben jeweils 40 % Methylester. Müssen sie mit Calcium gleich feste Gele bilden?",
+      "Nein. Die übrigen Gruppen können in längeren Folgen oder verstreut liegen. Auch der pH-Wert und die Menge frei verfügbarer Calciumionen beeinflussen, wie viele Kontakte sich bilden."
+    ],
+    "related": [
+      [
+        "Chemie · Säure-Base-Gleichgewicht",
+        "COOH kann H⁺ abgeben, COO⁻ kann es wieder aufnehmen. Das Verhältnis der beiden Formen erklärt, warum sich die Ladung einer Kette ändern kann, ohne dass eine einzige Zuckerbindung gespalten wird."
+      ]
+    ],
+    "sources": [
+      [
+        "Pektinstruktur und Verknüpfungen durch Calciumionen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213510/"
+      ],
+      [
+        "Verteilung der Methylester entlang von Pektinketten",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9330511/"
+      ],
+      [
+        "Wie Ladung, Säure und Calcium die Gelbildung beeinflussen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6404037/"
+      ]
+    ]
+  },
+  {
+    "id": "diversity",
+    "short": "Vielfalt der Ketten",
+    "title": "Was unterscheidet die Ballaststoffe in Weizen, Hafer und Zwiebeln?",
+    "lead": "In einem Apfel hast du bereits Cellulose und Pektin kennengelernt. Bei anderen Lebensmitteln helfen dieselben drei Fragen weiter. Welche Zucker sind eingebaut? Wie sind sie verbunden? Wo zweigt eine Kette ab?",
+    "body": "Hemicellulosen bilden eine vielfältige Gruppe von Bestandteilen pflanzlicher Zellwände. Zu ihnen gehören die Arabinoxylane, die zum Beispiel in den äußeren Schichten eines Weizenkorns vorkommen. Ihr Name verrät schon die beiden wichtigsten Zuckerarten.",
+    "steps": [
+      [
+        "Weizen · Verzweigungen zählen",
+        "Bei Arabinoxylan bildet der Einfachzucker Xylose eine Hauptkette mit β(1→4)-Bindungen. An einzelnen Xylosebausteinen hängen seitlich Bausteine eines zweiten Einfachzuckers, der Arabinose. Die Seitenzweige verändern, wie dicht sich die Hauptketten aneinanderlegen können. Ein Enzym, das einen Zweig abtrennt, lässt die Hauptkette dabei ganz."
+      ],
+      [
+        "Hafer · Die Bindungsstelle wechseln",
+        "Eine aus Glukose aufgebaute Kette heißt Glucan. Beim β-Glucan aus Hafer folgen auf Abschnitte mit β(1→4)-Bindungen einzelne β(1→3)-Bindungen. Die Sauerstoffbrücke endet dann an C3 des nächsten Rings. Dadurch ändert die unverzweigte Kette ihre Richtung. Sie kann sich weniger regelmäßig an Nachbarketten anlegen als Cellulose."
+      ],
+      [
+        "Zwiebeln · Einen anderen Zucker speichern",
+        "Manche Pflanzen speichern Vorräte als Fruktane, Ketten überwiegend aus Fruktose. Inulin gehört zu dieser Gruppe. Es kommt etwa in Zichorienwurzeln vor. Auch Zwiebeln enthalten Fruktane. Bei Inulin verbindet eine β(2→1)-Bindung die Fruktosebausteine. An einem Ende kann Glukose sitzen. Die Ketten unterscheiden sich in der Länge. Für die Fruktoseverknüpfungen des Inulins fehlen uns die passenden Verdauungsenzyme."
+      ]
+    ],
+    "example": [
+      "Zwölf Bausteine mit vier Zweigen",
+      "Ein Modell für Arabinoxylan hat zwölf Xylosebausteine in der Hauptkette und vier Zweige mit je einer Arabinose. Insgesamt zählen wir 12 + 4 = 16 Bausteine. Zu den elf Verbindungen in der Hauptkette kommen vier zu den Seitenzweigen. Das ergibt 15 Bindungen."
+    ],
+    "check": [
+      "Ein zweites Molekül hat ebenfalls 16 Bausteine und 15 Bindungen. Kannst du ausschließen, dass es eine unverzweigte Kette ist?",
+      "Nein. Auch eine offene Kette aus 16 Bausteinen hat 15 Bindungen. Um einen Zweig zu erkennen, musst du wissen, welche Bausteine miteinander verknüpft sind."
+    ],
+    "related": [
+      [
+        "Mathematik · Graphentheorie",
+        "Eine zusammenhängende Struktur ohne geschlossenen Kreis heißt Baum. Bei n Punkten hat sie n − 1 Verbindungen. Das gilt für eine einfache Kette ebenso wie für eine verzweigte Struktur."
+      ]
+    ],
+    "sources": [
+      [
+        "Arabinoxylane und β-Glucane im Getreide",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8624990/"
+      ],
+      [
+        "Fruktane vom Inulintyp und ihre Kettenlängen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9834882/"
+      ],
+      [
+        "DGE · Ballaststoffe und ihre Wege im Darm",
+        "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-ballaststoffen/"
+      ]
+    ]
+  }
+]

@@ -5,6 +5,7 @@ import { metabolismFields } from './metabolism.mjs';
 import { carbohydrateFields } from './carbohydrates.mjs';
 import { fatFields } from './fats.mjs';
 import { proteinFields } from './protein.mjs';
+import { fibreFields } from './fibre.mjs';
 import { mineralFields } from './minerals.mjs';
 import { vitaminFields } from './vitamins.mjs';
 import { energyFields } from './energy.mjs';
@@ -12,7 +13,7 @@ import { energyFields } from './energy.mjs';
 const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
 const shell = read('templates/page.html');
-const labs = { digestion: digestionFields, metabolism: metabolismFields, energy: energyFields, carbohydrates: carbohydrateFields, fats: fatFields, protein: proteinFields, vitamins: vitaminFields, minerals: mineralFields };
+const labs = { digestion: digestionFields, metabolism: metabolismFields, energy: energyFields, carbohydrates: carbohydrateFields, fats: fatFields, protein: proteinFields, vitamins: vitaminFields, minerals: mineralFields, fibre: fibreFields };
 // Preserve the reading order of each course independently of its subject names.
 const modules = (third, fourth) => ['foundations','structure',third,fourth,'nutrition'];
 const courses = {
@@ -23,14 +24,15 @@ const courses = {
   fats: modules('transport','energy'),
   protein: modules('function','synthesis'),
   vitamins: ['foundations','transport','coenzymes','functions','evidence'],
-  minerals: ['foundations','iron','calcium','trace','evidence']
+  minerals: ['foundations','iron','calcium','trace','evidence'],
+  fibre: ['foundations','properties','community','metabolites','evidence']
 };
 const pages = ['overview', ...Object.keys(labs)];
 const symbols = read('assets/topics.svg');
 const illustrations = [...symbols.matchAll(/<symbol id="([a-z]+)"[^>]*>([\s\S]*?)<\/symbol>/g)];
 const editions = [
-  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html', fats: '05_fette.html', protein: '06_proteine.html', vitamins: '07_vitamine.html', minerals: '08_mineralstoffe.html' },
-  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html', fats: '05_fats.html', protein: '06_proteins.html', vitamins: '07_vitamins.html', minerals: '08_minerals.html' }
+  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html', fats: '05_fette.html', protein: '06_proteine.html', vitamins: '07_vitamine.html', minerals: '08_mineralstoffe.html', fibre: '09_ballaststoffe.html' },
+  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html', fats: '05_fats.html', protein: '06_proteins.html', vitamins: '07_vitamins.html', minerals: '08_minerals.html', fibre: '09_fibre.html' }
 ];
 
 function escape(value) {
@@ -67,7 +69,7 @@ function render(edition, page) {
   fields.chapterMenu = '';
   fields.dePage = editions[0][page];
   fields.enPage = editions[1][page];
-  const experiments = ['metabolism','digestion','vitamins','minerals'].includes(page);
+  const experiments = ['metabolism','digestion','vitamins','minerals','fibre'].includes(page);
   const chart = experiments || page === 'energy';
   fields.extras = lab ? `
   <link rel="stylesheet" href="lab.css">${course ? `\n  <link rel="stylesheet" href="course.css">\n  <script defer src="assessment.js"></script>` : ''}

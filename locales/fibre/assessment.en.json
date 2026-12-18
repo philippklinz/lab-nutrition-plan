@@ -1,0 +1,506 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "Follow an apple from the first bite to the large intestine. Explain what happens to its components in your own words. All amounts and observations in this test are fictional.",
+    "tasks": [
+      {
+        "chapter": "fibre",
+        "prompt": "An apple contains dissolved glucose and long chains of glucose called cellulose. A child thinks both must reach the blood equally quickly from the small intestine. What difference has the child overlooked? What might happen to the cellulose in the large intestine?",
+        "solution": "Cells of the small intestine can take up individual glucose molecules and pass them into the blood. For cellulose, the body would first have to split the chains. It lacks the digestive enzymes needed to do so. Some microorganisms in the large intestine can break down part of the cellulose. A portion may leave the gut unchanged.",
+        "rubric": [
+          "I explain why dissolved glucose and cellulose take different paths in the small intestine.",
+          "I describe one way microorganisms can affect cellulose in the large intestine."
+        ]
+      },
+      {
+        "chapter": "wall",
+        "prompt": "An apple has been peeled. You bite into its juicy flesh. Does it still contain fibre?",
+        "options": [
+          "No, only the peel consists of cells with cell walls.",
+          "Yes, the cells of the flesh also have walls containing cellulose and pectin.",
+          "No, peeling dissolves all the cell walls in the juice.",
+          "Yes, because every dissolved sugar in the juice counts as fibre."
+        ],
+        "correct": 1,
+        "solution": "The flesh also consists of many plant cells. Their walls contain fibre. Peeling removes the walls of the cells in the peel. The walls in the rest of the apple remain."
+      },
+      {
+        "chapter": "chains",
+        "prompt": "An open chain consists of 18 sugar units in a row. One bond connects each pair of neighbours. Five different bonds are broken. How many bonds between the units remain across all the pieces combined?",
+        "answer": 12,
+        "tolerance": 0,
+        "unit": "bonds",
+        "solution": "There are 17 links between 18 units. Breaking five leaves 17 − 5 = 12 bonds. You can also count the six pieces that have formed. Each piece has one fewer bond than it has units. This leaves 18 − 6 = 12."
+      },
+      {
+        "chapter": "starch",
+        "prompt": "A portion of potatoes contains 32 g of starch. In a model, 28 g are digested in the small intestine. What can we say about the remaining 4 g?",
+        "options": [
+          "All 4 g have turned into cellulose in the small intestine.",
+          "Whole starch chains have entered the blood.",
+          "They have escaped digestion in the small intestine. Microorganisms in the large intestine may still use them as food.",
+          "They must leave the body unchanged because no living thing can split them."
+        ],
+        "correct": 2,
+        "solution": "Starch that escapes digestion in the small intestine is called resistant starch. Microorganisms in the large intestine can use different enzymes. The calculation alone leaves open how much they actually break down."
+      },
+      {
+        "chapter": "matrix",
+        "prompt": "Two equal portions of apple each contain 9 g of fibre. The first is made into purée and everything stays in the bowl. The second is pressed for juice and the solids removed contain 7 g of fibre. Nothing else is lost. How much fibre is in the purée and in the juice? How does the purée differ from the whole apple despite having just as much fibre?",
+        "solution": "All 9 g stay in the purée. The juice retains 9 − 7 = 2 g. Crushing breaks open many cell walls and makes the pieces smaller. The structure of the tissue changes even when all its fibre remains in the purée.",
+        "rubric": [
+          "I find the amounts of fibre in the purée and juice.",
+          "I explain how crushing changes the plant tissue."
+        ]
+      },
+      {
+        "chapter": "hydration",
+        "prompt": "A dry fibre sample weighs 6 g. In a model each gram of the dry sample holds 4 g of water. How much does the wet sample weigh in total, including the water it holds?",
+        "answer": 30,
+        "tolerance": 0,
+        "unit": "g",
+        "solution": "The sample holds 6 × 4 = 24 g of water. The 6 g of dry matter are still there. The wet sample therefore weighs 24 + 6 = 30 g."
+      },
+      {
+        "chapter": "habitat",
+        "prompt": "A chart shows which microorganisms were found in a stool sample. Why might the community near the gut wall look different?",
+        "options": [
+          "The amounts of oxygen and food available near the wall may differ from those in the gut contents.",
+          "The wall is made entirely of water and offers no habitat.",
+          "Microorganisms in the gut are always evenly distributed. Only the drawing creates differences.",
+          "All microorganisms sit on the wall. The sample therefore contains only food residues."
+        ],
+        "correct": 0,
+        "solution": "Conditions vary between the mucus layer along the wall and the centre of the gut. A stool sample mainly shows what left the body with the gut contents. It captures only part of the habitats along the wall."
+      },
+      {
+        "chapter": "partnership",
+        "prompt": "In a model, one group of gut bacteria releases 16 units of lactate as it breaks down sugar. Another group uses 11 of these units. There was no lactate at the start. Nothing else is added or lost. How much remains? How can the first group provide food for the second?",
+        "solution": "There are 16 − 11 = 5 units of lactate left. What the first group releases can feed the second group. For this to happen, the second group need not be able to break down the original sugar itself.",
+        "rubric": [
+          "I calculate how much lactate remains at the end.",
+          "I explain the link between the two groups."
+        ]
+      },
+      {
+        "chapter": "abundance",
+        "prompt": "You count bacteria in two model samples of equal size. In the first, 12 out of 48 belong to group A. In the second, 12 out of 96 belong to A. Someone says there are now half as many A bacteria. What has actually halved and what has stayed the same?",
+        "solution": "There are twelve group A bacteria in each sample. In the first, one in four belongs to A. In the second, one in eight does. The share has halved because the total number has doubled.",
+        "rubric": [
+          "I compare the numbers of group A bacteria.",
+          "I find both shares and explain the change using the totals."
+        ]
+      },
+      {
+        "chapter": "prebiotic",
+        "prompt": "An advert calls a type of fibre a prebiotic. Certain groups of gut bacteria make greater use of it than others. What else would need to be shown to justify that name?",
+        "options": [
+          "The fibre must taste sweet.",
+          "The fibre must itself consist of living bacteria.",
+          "Every type of gut bacterium must use it equally well.",
+          "This selective use must bring a demonstrated health benefit to the person."
+        ],
+        "correct": 3,
+        "solution": "The term prebiotic requires both conditions. Particular microorganisms in the person selectively use the substance, and this results in a demonstrated health benefit for the person. Evidence that the bacteria use the substance establishes only the first part."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Link the structure of dietary fibres to their properties and the processes in the gut. Show your working and units in open calculations. Measurements and product data are fictional.",
+    "tasks": [
+      {
+        "chapter": "geometry",
+        "prompt": "An unbranched starch chain and a cellulose chain both consist of glucose. In each chain, the first carbon atom of one unit connects through oxygen to the fourth carbon of the next. Why can human α-amylase still split only one of these chains? Use lactose to test the idea that humans can never split β bonds.",
+        "solution": "The starch chain has α(1→4) bonds and cellulose has β(1→4) bonds. The difference lies in the orientation of the bond at the first carbon atom. The active site of α-amylase can position the α(1→4) bonds of starch for cleavage. The cellulose bonds do not fit in the required way. People with enough lactase activity can split the β(1→4) bond in lactose. The enzyme recognises the particular sugar and the arrangement of its bond.",
+        "rubric": [
+          "I name both bond types and locate the difference in orientation.",
+          "I connect the spatial arrangement to the action of α-amylase.",
+          "I test the claim using lactose and its matching enzyme."
+        ]
+      },
+      {
+        "chapter": "pectin",
+        "prompt": "A section of pectin has 24 carboxyl groups, 19 of which are initially esterified with methanol. Four of these ester bonds are broken. The chain stays intact. What percentage of carboxyl groups are still esterified with methanol?",
+        "answer": 62.5,
+        "tolerance": 0,
+        "unit": "%",
+        "solution": "Of the 19 esterified groups, 19 − 4 = 15 remain. All 24 carboxyl groups still count towards the total. The fraction is therefore 15 ÷ 24 × 100 = 62.5 %. The fraction of groups carrying a charge also depends on pH."
+      },
+      {
+        "chapter": "solution",
+        "prompt": "A solubility test classifies 7 g of a 10 g fibre mixture as soluble. In a model of digestion, 8 g of the original 10 g undergo fermentation. Which statement must hold if both results refer to the same starting material?",
+        "options": [
+          "Exactly 7 g of the soluble fraction undergo fermentation.",
+          "At least 1 g of the fraction classified as insoluble undergoes fermentation.",
+          "All 3 g of the insoluble fraction remain unchanged.",
+          "Exactly 1 g of the soluble fraction remains unchanged."
+        ],
+        "correct": 1,
+        "solution": "Even if all 7 g of the soluble fraction undergo fermentation, another gram is needed to reach the total of 8 g. A larger contribution from the insoluble fraction is also possible. Solubility and microbial use describe separate properties."
+      },
+      {
+        "chapter": "viscosity",
+        "prompt": "A liquid containing oat β-glucan shows a shear stress of 3 Pa at a shear rate of 12 s⁻¹. What is its apparent viscosity at this particular shear rate?",
+        "answer": 0.25,
+        "tolerance": 0,
+        "unit": "Pa·s",
+        "solution": "Apparent viscosity is shear stress divided by shear rate. Here this gives 3 Pa ÷ 12 s⁻¹ = 0.25 Pa·s. The ratio may change at a different shear rate."
+      },
+      {
+        "chapter": "diffusion",
+        "prompt": "In the first steady-state model, 24 µmol of a substance cross a still liquid layer per minute. In a second steady-state model, the diffusion coefficient D is three quarters of its original value. The layer is now three times as thick. The area and the concentration difference between the two sides remain constant. What is the new rate? Why is this insufficient to calculate actual absorption in the small intestine?",
+        "solution": "At fixed area and concentration difference, the rate is proportional to D divided by layer thickness. The factor is (3 ÷ 4) ÷ 3 = 1 ÷ 4. The new rate is 24 ÷ 4 = 6 µmol per minute. In the small intestine, mixing alters the layer. The substance also has to cross the intestinal wall, where factors such as the number of available transporters can limit absorption.",
+        "rubric": [
+          "I show how D and layer thickness jointly determine the rate.",
+          "I calculate the factor of change and the rate with its unit.",
+          "I identify another variable and explain its importance for absorption."
+        ]
+      },
+      {
+        "chapter": "transit",
+        "prompt": "In a model, twelve marker particles start together and leave the gut at three different times. The table shows how many leave at each time. What is the mean transit time for all twelve particles?",
+        "table": [
+          [
+            "Time in hours",
+            "Particles leaving"
+          ],
+          [
+            "8",
+            "3"
+          ],
+          [
+            "20",
+            "4"
+          ],
+          [
+            "32",
+            "5"
+          ]
+        ],
+        "answer": 22,
+        "tolerance": 0,
+        "unit": "h",
+        "solution": "Together the particles contribute 3 × 8 + 4 × 20 + 5 × 32 = 264 hours. This gives 264 ÷ 12 = 22 hours per particle. A simple mean of the three times would overlook the different group sizes."
+      },
+      {
+        "chapter": "functions",
+        "prompt": "A bacterial species becomes less abundant in the gut. Yet the same amount of a particular component of apple cell walls is broken down per hour. Which explanation fits functional redundancy?",
+        "options": [
+          "The number of bacterial species must stay constant for the breakdown rate to stay the same.",
+          "Each detected gene always produces the same amount of active enzyme.",
+          "The human gut wall automatically takes over every lost microbial function.",
+          "Another species with a suitable enzyme can take over a larger share of the breakdown."
+        ],
+        "correct": 3,
+        "solution": "Different species can perform the same task. The total rate of breakdown can stay constant as their contributions shift. The observation alone leaves open how much each species contributed."
+      },
+      {
+        "chapter": "fermentation",
+        "prompt": "In a simplified model, glucose is converted to lactate via pyruvate. Glycolysis transfers electrons to NAD⁺. What would happen if the cell could no longer convert pyruvate to lactate and no other pathway regenerated NAD⁺?",
+        "options": [
+          "The supply of NAD⁺ would run low. Glycolysis would then come to a halt.",
+          "Glycolysis could continue indefinitely as long as glucose was available.",
+          "All NADH would turn back into NAD⁺ by itself as soon as pyruvate was present.",
+          "Glucose would now break down completely to CO₂ without any further pathway."
+        ],
+        "correct": 0,
+        "solution": "When pyruvate is converted to lactate, NADH gives up electrons and NAD⁺ is regenerated. Without recycling, a finite supply of the electron acceptor needed for a step in glycolysis would soon run out."
+      },
+      {
+        "chapter": "acids",
+        "prompt": "In two samples we examine three short-chain fatty acids in their singly negatively charged forms. Compare the total amount of these ions in millimoles and the amount of carbon atoms they contain. Explain the difference.",
+        "table": [
+          [
+            "Ion",
+            "A in mmol",
+            "B in mmol"
+          ],
+          [
+            "Acetate",
+            "5",
+            "1"
+          ],
+          [
+            "Propionate",
+            "3",
+            "3"
+          ],
+          [
+            "Butyrate",
+            "1",
+            "5"
+          ]
+        ],
+        "solution": "Both samples contain 9 mmol of these ions. Each acetate ion has two carbon atoms, propionate three and butyrate four. A contains 5 × 2 + 3 × 3 + 1 × 4 = 23 mmol of carbon and B contains 1 × 2 + 3 × 3 + 5 × 4 = 31 mmol. In B, 4 mmol of butyrate replace 4 mmol of acetate. Each of these ions carries two extra carbon atoms. The increase is therefore 8 mmol of carbon.",
+        "rubric": [
+          "I find the combined amount of the three ions in both samples.",
+          "I calculate the carbon in each sample with the correct factors.",
+          "I explain the difference using chain lengths."
+        ]
+      },
+      {
+        "chapter": "label",
+        "prompt": "An oat product’s EU nutrition label lists 12 g of fibre per 100 g. A portion weighs 75 g. How much does its fibre contribute to the declared energy in kJ and kcal? Why does this value leave open how much energy a particular person obtains from it?",
+        "solution": "The serving contains 75 ÷ 100 × 12 = 9 g of fibre. The EU factors give 9 × 8 = 72 kJ and 9 × 2 = 18 kcal. Both figures describe the same contribution using the prescribed rounded factors for each unit. The amount accessible to the gut community for fermentation and the products the body uses can vary.",
+        "rubric": [
+          "I calculate fibre per portion and apply both energy factors correctly.",
+          "I explain why individual energy recovery can differ from the label calculation."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Use a calculator and explain the assumptions you need in open responses. Distinguish measurements, model calculations and justified conclusions. All data sets in this test are fictional.",
+    "tasks": [
+      {
+        "chapter": "arrival",
+        "prompt": "In a steady-state model, 144 units of an unchanged marker pass the end of the small intestine daily. The marker is fully and evenly mixed with the passing contents. A representative sample contains 30 marker units per litre and 5 g of residual carbohydrate per litre. How many grams of this residual carbohydrate reach the large intestine each day?",
+        "answer": 24,
+        "tolerance": 0,
+        "unit": "g/d",
+        "solution": "The volume flow is 144 units per day divided by 30 units per litre, giving 4.8 L per day. This gives 4.8 × 5 = 24 g per day. The volume flow alone cannot establish where the residues came from."
+      },
+      {
+        "chapter": "richness",
+        "prompt": "In a model, each independently sampled DNA read has a 2 % chance of belonging to group X. Among 50 reads none belongs to X. Which statement about this observation is justified?",
+        "options": [
+          "The expected number of hits is one, so this observation disproves the model.",
+          "The chance of no hits is 0.02⁵⁰. X must have almost disappeared.",
+          "The chance of no hits is 0.98⁵⁰ ≈ 36 %. Observed richness can underestimate the number of groups.",
+          "The chance of no hits stays at 98 % regardless of the number of draws."
+        ],
+        "correct": 2,
+        "solution": "Each draw has a probability of 0.98 of finding another group. For 50 independent draws these probabilities multiply. Even with X present, about 36 % of such samples will miss it. Translating a read probability into the fraction of cells also requires further assumptions."
+      },
+      {
+        "chapter": "entropy",
+        "prompt": "The table gives DNA read counts for the same three groups in two samples. Calculate the Shannon index H using natural logarithms and the effective number of groups exp(H) for both samples. Then find the Bray–Curtis dissimilarity. A team argues that equal H means composition has stayed the same. Assess this claim. What information is missing to establish a doubling of the absolute number of Y cells per gram?",
+        "table": [
+          [
+            "Group",
+            "Sample A",
+            "Sample B"
+          ],
+          [
+            "X",
+            "50",
+            "25"
+          ],
+          [
+            "Y",
+            "25",
+            "50"
+          ],
+          [
+            "Z",
+            "25",
+            "25"
+          ]
+        ],
+        "solution": "Both samples have proportions of 0.50, 0.25 and 0.25 in different orders. Thus H = −(0.50 × ln 0.50 + 2 × 0.25 × ln 0.25) ≈ 1.040 and exp(H) ≈ 2.83. Bray–Curtis gives (25 + 25 + 0) ÷ (100 + 100) = 0.25. Exchanging the proportions of X and Y leaves H unchanged, whereas Bray–Curtis compares groups individually. Equal numbers of reads per sample do not guarantee equal cell densities. An absolute comparison could use independent counts of Y cells per gram in both samples.",
+        "rubric": [
+          "I calculate H and the effective number of groups for both samples.",
+          "I calculate the Bray–Curtis dissimilarity with the appropriate denominator.",
+          "I explain why the two measures tell different stories.",
+          "I identify the additional information needed for an absolute comparison."
+        ]
+      },
+      {
+        "chapter": "acidity",
+        "prompt": "A sample contains a combined 202 µmol of a weak acid HA and its deprotonated form A⁻. In this model, pKₐ = 4.8 and the pH is 6.8. How many micromoles are present as uncharged HA?",
+        "answer": 2,
+        "tolerance": 0,
+        "unit": "µmol",
+        "solution": "The ratio of the concentrations of A⁻ and HA is 10^(6.8 − 4.8) = 100. Both forms occupy the same volume, giving exactly 100 parts A⁻ for each part HA. The amount of HA is therefore 202 ÷ 101 = 2 µmol. The remaining 200 µmol give the required ratio."
+      },
+      {
+        "chapter": "circulation",
+        "prompt": "In a model, the colon produces 80 mmol of labelled acetate and 40 mmol of labelled butyrate. The table gives the fraction passing each stage unchanged. The liver fraction applies only to the amount reaching it through the portal vein. Calculate how much of each substance reaches the portal vein and the systemic circulation, and the systemically available fraction of each starting amount. Why would it be problematic to infer the production ratio from the systemic ratio?",
+        "table": [
+          [
+            "Substance",
+            "To portal vein",
+            "Through liver"
+          ],
+          [
+            "Acetate",
+            "75 %",
+            "40 %"
+          ],
+          [
+            "Butyrate",
+            "20 %",
+            "25 %"
+          ]
+        ],
+        "solution": "Of the 80 mmol of acetate, 80 × 0.75 = 60 mmol reach the portal vein and 60 × 0.40 = 24 mmol reach the systemic circulation. This is 30 % of the starting amount. For butyrate, 40 × 0.20 = 8 mmol reach the portal vein and 8 × 0.25 = 2 mmol, or 5 %, reach the systemic circulation. Twelve times as much unchanged acetate as butyrate reaches systemic blood, although production differed only twofold. The gut wall can use much of the butyrate as fuel. The liver changes the ratio further. Labelled carbon can continue in other molecules.",
+        "rubric": [
+          "I calculate the amounts of both substances reaching the portal vein.",
+          "I apply the liver fractions to the correct amounts and calculate both systemic fractions.",
+          "I compare the two ratios and explain the difference through metabolism along the route."
+        ]
+      },
+      {
+        "chapter": "sample",
+        "prompt": "Two periods have equal duration. For each, the amount of butyrate in the colon is the same at the end as at the start. There are no other inputs or outputs besides those described. The table shows total stool mass and mean concentration per kilogram of wet stool. Other measurements give microbial consumption and uptake by the gut wall in mmol per period. Calculate the amount excreted and total production in both periods. Assess the claim that halving of concentration proves a halving of production. What would remain unknown without a measurement of uptake?",
+        "table": [
+          [
+            "Quantity",
+            "A",
+            "B"
+          ],
+          [
+            "Mass in kg",
+            "0.15",
+            "0.30"
+          ],
+          [
+            "Concentration in mmol/kg",
+            "40",
+            "20"
+          ],
+          [
+            "Consumption in mmol",
+            "4",
+            "7"
+          ],
+          [
+            "Uptake in mmol",
+            "30",
+            "37"
+          ]
+        ],
+        "solution": "Excretion is 0.15 × 40 = 6 mmol in A and 0.30 × 20 = 6 mmol in B. With the amount in the colon unchanged, production must replace all losses. This gives 6 + 4 + 30 = 40 mmol in A and 6 + 7 + 37 = 50 mmol in B. Twice the stool mass spreads the same excreted amount over more mass. Meanwhile production rose by 25 %. Without measuring uptake, only the difference between production and uptake could be determined, here 10 and 13 mmol. Production itself would remain unknown.",
+        "rubric": [
+          "I calculate both amounts excreted using the respective masses.",
+          "I derive production from the three losses and the assumption of an unchanged stock.",
+          "I evaluate the claim using concentrations, masses and production.",
+          "I explain which quantities could no longer be separated without measuring uptake."
+        ]
+      },
+      {
+        "chapter": "measurement",
+        "prompt": "For a pectin-degrading enzyme, the share of DNA reads assigned to its gene doubles in a study. The total number of reads also changes. An independent measurement finds equal numbers of RNA transcripts of this gene per gram in both samples. Calculate the number of matching DNA reads in each sample. Assess the conclusion “Twice as much enzyme and twice as fast a breakdown of pectin”. Which two quantities would more directly test the two parts of the claim?",
+        "table": [
+          [
+            "Sample",
+            "Total reads",
+            "Gene share"
+          ],
+          [
+            "A",
+            "80,000",
+            "0.5 %"
+          ],
+          [
+            "B",
+            "40,000",
+            "1.0 %"
+          ]
+        ],
+        "solution": "A has 80,000 × 0.005 = 400 reads assigned to the gene, and B has 40,000 × 0.01 = 400. The smaller denominator doubles the share. Equal read counts do not establish equal absolute gene copies per gram. DNA indicates a potential function. RNA measures transcripts, which may yield different amounts of active protein. One could measure the amount of that enzyme per gram and the amount of pectin broken down per gram per unit time at comparable substrate availability. Other enzymes may also contribute to overall breakdown.",
+        "rubric": [
+          "I calculate both read counts and explain the effect of the denominator.",
+          "I distinguish genetic potential and RNA transcripts from enzyme amount and reaction rate.",
+          "I name a suitable quantitative measure of the enzyme.",
+          "I identify a rate measurement with a time basis and comparable substrate availability."
+        ]
+      },
+      {
+        "chapter": "causality",
+        "prompt": "An observational study records who reported a particular digestive problem in the past month. Each table entry gives the number reporting the problem out of all people in that group. Compare the proportions at higher and lower fibre intakes, first within each age group and then across both ages combined. What accounts for the difference? Also suggest a plausible reverse direction of causation and an improvement to the study design.",
+        "table": [
+          [
+            "Age",
+            "Higher intake",
+            "Lower intake"
+          ],
+          [
+            "Younger",
+            "3 of 60",
+            "1 of 20"
+          ],
+          [
+            "Older",
+            "7 of 20",
+            "21 of 60"
+          ]
+        ],
+        "solution": "The proportions are 5 % for each intake among younger people and 35 % for each among older people. Combined, 10 out of 80 or 12.5 % report the problem at higher intake and 22 out of 80 or 27.5 % at lower intake. Far more younger people are in the higher intake group, and they report fewer symptoms in these data. Weighting both ages equally would give 20 % at both intakes. Symptoms might also have changed food choices. Randomly assigning otherwise comparable diets differing in fibre content and recording new symptoms afterwards could better test the direction of effect.",
+        "rubric": [
+          "I calculate the proportions within each age group.",
+          "I calculate the combined proportions and explain the role of the age distribution.",
+          "I propose a plausible reverse direction of causation.",
+          "I justify an improvement in the comparison or the order of observation."
+        ]
+      },
+      {
+        "chapter": "oats",
+        "prompt": "In a fictional randomised trial, two oat products contain equal amounts of β-glucan but differ in viscosity and processing. The table gives mean changes in LDL cholesterol in mmol/L. Calculate the change for each product compared with the control group and the direct difference between A and B. The 95 % confidence interval for A minus B runs from −0.19 to +0.03 mmol/L. What do the results tell us about the difference, its cause and the claim “Product A prevents heart attacks”?",
+        "table": [
+          [
+            "Group",
+            "Change in mmol/L"
+          ],
+          [
+            "Control",
+            "−0.04"
+          ],
+          [
+            "A, higher viscosity",
+            "−0.22"
+          ],
+          [
+            "B, lower viscosity",
+            "−0.14"
+          ]
+        ],
+        "solution": "Compared with control, the difference for A is −0.22 − (−0.04) = −0.18 mmol/L and for B it is −0.14 − (−0.04) = −0.10 mmol/L. A minus B is −0.08 mmol/L. The interval for that difference includes zero. The estimate favours a larger reduction with A, though the evidence for a difference is statistically inconclusive. The products also differ in processing. Random allocation does not separate the individual product characteristics. The trial measured a blood marker. Testing the claim would require comparing actual heart attacks between groups.",
+        "rubric": [
+          "I calculate both differences from control.",
+          "I calculate the direct difference and interpret its confidence interval using the appropriate null value.",
+          "I explain why the trial cannot isolate the effect of viscosity alone.",
+          "I distinguish the blood marker from the claimed effect on heart attacks."
+        ]
+      },
+      {
+        "chapter": "apple",
+        "prompt": "In a model, 120 units of labelled carbon from apple fibre reach the colon. The table gives the fate of the label at the end of a period. Of the units accounted for in acids, 30 have entered the body and remain in those acids there. The four table rows do not overlap. A team adds the 30 to the four rows. Correct the balance and divide the acids by location. Does the gap prove that all the missing carbon went into extra gas? Give another explanation and suggest a measurement with a prediction that could distinguish the two explanations.",
+        "table": [
+          [
+            "Fate of label",
+            "Carbon units"
+          ],
+          [
+            "Unchanged fibre",
+            "30"
+          ],
+          [
+            "Microbial cell mass",
+            "24"
+          ],
+          [
+            "Gases measured",
+            "12"
+          ],
+          [
+            "All short-chain fatty acids",
+            "42"
+          ]
+        ],
+        "solution": "The four rows account for 30 + 24 + 12 + 42 = 108 units. Of the 42 in acids, 30 are in the body and 12 in the gut contents. Transport moves labelled carbon. Adding it again counts it twice. Of 120 units, 12 are missing. They could, for instance, be in other metabolites that have yet to be measured. A separate measurement of the label in these products would find twelve additional units if all the missing label went there. If all went into unmeasured gas, no additional units would be expected in those products. Several routes could also contribute at once.",
+        "rubric": [
+          "I total the four separate categories and calculate the gap.",
+          "I split the acids between the two locations without double counting.",
+          "I explain why the balance leaves the destination open and suggest an alternative.",
+          "I propose a suitable measurement and predict contrasting results for the two explanations."
+        ]
+      }
+    ]
+  }
+]
