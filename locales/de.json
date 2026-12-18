@@ -32,6 +32,12 @@
   "list": "Liste",
   "status": "In Planung",
   "partTwo": "02 / Anwendung",
+  "partThree": "03 / Nachschlagen",
+  "reference": "Das Laborhandbuch",
+  "lookup": "Im Handbuch suchen",
+  "lookupExample": "z. B. Folsäure",
+  "lookupSubmit": "Suchen",
+  "directories": ["Glossar", "Formelsammlung", "Größen und Einheiten", "Referenztabellen"],
   "tools": "Vom Lebensmittel\nzum Plan",
   "guideAction": "Elsie betrachtet einen Apfel in ihrer Hand.",
   "guideGreeting": "Was steckt da eigentlich drin?",
@@ -92,6 +98,10 @@
     [
       "Nahrungsplanung",
       "Was liefert dein Warenkorb für einen Tag oder eine Woche? Welche Lebensmittel ergänzen deinen Plan und was kommt auf die Einkaufsliste?"
+    ],
+    [
+      "Laborhandbuch",
+      "Was unterscheidet Folsäure von Folat? Wie viel ist ein Mikrogramm? Finde die Erklärung und spring direkt zum passenden Kapitel."
     ]
   ],
   "available": "Interaktiv",

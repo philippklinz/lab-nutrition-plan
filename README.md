@@ -24,8 +24,9 @@ work without JavaScript.
 | 11 | [Nährstoffbedarf](11_naehrstoffbedarf.html) | [Nutrient requirements](11_requirements.html) |
 | 12 | [Lebensmittel-Explorer](12_lebensmittel.html) | [Food explorer](12_foods.html) |
 | 13 | [Nahrungsplanung](13_nahrungsplanung.html) | [Food planning](13_planning.html) |
+| 14 | [Laborhandbuch](14_handbuch.html) | [Lab handbook](14_handbook.html) |
 
-All eleven science labs and both tools are available. The site uses no analytics,
+Both editions include eleven science labs, two tools and a handbook. The site uses no analytics,
 accounts or persistent browser storage. Plans stay in the tab until you export a file.
 
 The nutrition mark returns to the current lab’s entry in the overview.
@@ -526,6 +527,26 @@ profile and notes too.
 
 Run `node --test tests/planning.test.mjs` to check the model against the actual BLS data.
 
+## Lab 14 · Lab handbook
+
+Search from the overview or [open the handbook](14_handbook.html). One index
+covers the glossary, worked formulas, quantities and units, and reference tables.
+Filter by directory or initial letter. The search recognises aliases and
+subscripts such as B₉. Use the arrow keys to browse results and Enter to open
+an entry. The address fragment holds the search or the selected entry.
+
+Try [folic acid](14_handbook.html#term-folic-acid) or
+[Folsäure](14_handbuch.html#term-folic-acid). Follow the chapter questions
+into Lab 07, compare the separate food rankings in Lab 12 or open the
+folate-equivalent balance in Lab 13. Opening the planner starts a new page.
+It cannot read a plan from another tab.
+
+Each formula includes a derivation, a worked example and a calculator.
+The tables identify the population, units, scope and sources of the figures.
+The handbook, examples and chapter links work offline. With JavaScript disabled,
+use the browser’s Find command to search the complete page. Calculators,
+interactive filters and the two planning tools require JavaScript.
+
 ## How we build a learning lab
 
 Two foods each provide 8 g of protein. Do they contain the same proteins?
@@ -710,8 +731,8 @@ breaks down, find the earliest missing step and improve the teaching there.
   [carbohydrates](templates/carbohydrates.html), [fats](templates/fats.html),
   [proteins](templates/protein.html), [vitamins](templates/vitamins.html),
   [minerals](templates/minerals.html), [fibre](templates/fibre.html), [water](templates/water.html),
-  [nutrient requirements](templates/requirements.html), [food explorer](templates/explorer.html)
-  and [food planning](templates/planning.html)
+  [nutrient requirements](templates/requirements.html), [food explorer](templates/explorer.html),
+  [food planning](templates/planning.html) and [handbook](templates/handbook.html)
   templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
@@ -796,7 +817,13 @@ breaks down, find the earliest missing step and improve the teaching there.
   [requirements-charts.js](requirements-charts.js) draws the variable parts of the diagrams.
   Run `node --test tests/requirements.test.mjs` to check the reference values,
   distributions, model settings, cross-references and assessment keys.
-- Run `node tools/render-overview.mjs` to refresh all twenty-eight HTML files and
+- Keep the bilingual entries in [locales/handbook](locales/handbook/) aligned by ID.
+  The [handbook renderer](tools/handbook.mjs) resolves chapter IDs against the course menus.
+  The [reference tables](tools/handbook-tables.mjs) reuse the planner’s reference model.
+  The static examples and the browser share [formulas](handbook-model.js) and
+  [unit factors](handbook-units.js). Run `node --test tests/handbook*.test.mjs`
+  to verify the entries, links, search, calculations and tables.
+- Run `node tools/render-overview.mjs` to refresh all thirty HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 

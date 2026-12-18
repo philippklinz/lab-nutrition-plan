@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "nutrient-requirement",
+    "term": "Nutrient requirement",
+    "aliases": [
+      "Daily requirement"
+    ],
+    "brief": "The amount of a nutrient a person needs under given conditions to maintain a specified body function.",
+    "detail": "The amount needed in food depends in part on the fraction absorbed in the gut.",
+    "links": [
+      "11/need",
+      "11/criterion",
+      "11/losses"
+    ],
+    "related": [
+      "requirement-criterion",
+      "nutrient-intake",
+      "dietary-reference-value"
+    ]
+  },
+  {
+    "id": "requirement-criterion",
+    "term": "Requirement criterion",
+    "aliases": [
+      "Criterion of adequacy"
+    ],
+    "brief": "A measure researchers use to judge whether intake of a nutrient is sufficient.",
+    "detail": "Preventing the first signs of deficiency and maintaining a particular body store can lead to different estimates.",
+    "links": [
+      "11/criterion",
+      "11/response"
+    ],
+    "related": [
+      "nutrient-requirement",
+      "nutritional-status",
+      "biomarker"
+    ]
+  },
+  {
+    "id": "nutrient-intake",
+    "term": "Nutrient intake",
+    "aliases": [
+      "Intake"
+    ],
+    "brief": "The amount of a nutrient a person consumes in food, drinks or supplements over a given period.",
+    "detail": "Only a fraction of that amount may pass through the gut wall into the body.",
+    "links": [
+      "11/need",
+      "11/absorption",
+      "11/sources"
+    ],
+    "related": [
+      "nutrient-requirement",
+      "total-intake",
+      "usual-intake"
+    ]
+  },
+  {
+    "id": "food-label",
+    "term": "Nutrition labelling",
+    "aliases": [
+      "Nutrition declaration",
+      "Nutrition label"
+    ],
+    "brief": "Information on packaging about energy and nutrients in a stated amount of food.",
+    "detail": "A 200 ml glass contains twice the amount shown per 100 ml.",
+    "links": [
+      "11/label",
+      "11/portion",
+      "11/verdict"
+    ],
+    "related": [
+      "nutrient-reference-value",
+      "comparison-basis",
+      "portion-size"
+    ]
+  },
+  {
+    "id": "nutrient-reference-value",
+    "term": "Nutrient reference value",
+    "aliases": [
+      "NRV"
+    ],
+    "brief": "Fixed amount used to calculate percentages for vitamins and minerals on EU food labels for adults.",
+    "detail": "Here 80 mg of vitamin C counts as 100%. A person’s actual requirement can differ.",
+    "links": [
+      "11/label",
+      "11/authorities",
+      "11/verdict"
+    ],
+    "related": [
+      "food-label",
+      "dietary-reference-value",
+      "population-reference-intake"
+    ]
+  },
+  {
+    "id": "dietary-reference-value",
+    "term": "Dietary reference value",
+    "aliases": [
+      "DRV",
+      "DRVs"
+    ],
+    "brief": "An umbrella term for scientific benchmarks used to assess or plan the diets of particular population groups.",
+    "detail": "Check whether a table gives an average requirement, an adequate intake or an upper level, for example.",
+    "links": [
+      "11/authorities",
+      "11/average",
+      "11/adequate"
+    ],
+    "related": [
+      "average-requirement",
+      "population-reference-intake",
+      "adequate-intake"
+    ]
+  },
+  {
+    "id": "reference-group",
+    "term": "Reference group",
+    "aliases": [
+      "Reference population"
+    ],
+    "brief": "The people for whom a particular reference value was derived.",
+    "detail": "Growth, pregnancy and lactation may call for different assumptions from those used for adults maintaining stable body stores.",
+    "links": [
+      "11/stages",
+      "11/authorities",
+      "13/setup"
+    ],
+    "related": [
+      "dietary-reference-value",
+      "reference-profile"
+    ]
+  },
+  {
+    "id": "average-requirement",
+    "term": "Average requirement",
+    "aliases": [
+      "AR",
+      "EAR",
+      "Estimated Average Requirement"
+    ],
+    "brief": "The daily intake expected to meet the needs of half the healthy people in a defined group over time.",
+    "detail": "EFSA uses the abbreviation AR. The corresponding North American estimate is called the EAR.",
+    "links": [
+      "11/average",
+      "11/coverage",
+      "11/cutpoint"
+    ],
+    "related": [
+      "population-reference-intake",
+      "cut-point-method",
+      "reference-group"
+    ]
+  },
+  {
+    "id": "population-reference-intake",
+    "term": "Population reference intake",
+    "aliases": [
+      "PRI"
+    ],
+    "brief": "An intake intended to meet the needs of nearly all healthy people in the reference group.",
+    "detail": "If requirements follow a normal distribution, the average requirement plus two standard deviations gives an approximation.",
+    "links": [
+      "11/coverage",
+      "11/skew",
+      "11/authorities"
+    ],
+    "related": [
+      "average-requirement",
+      "standard-deviation",
+      "reference-group"
+    ]
+  },
+  {
+    "id": "adequate-intake",
+    "term": "Adequate intake",
+    "aliases": [
+      "AI"
+    ],
+    "brief": "An intake judged sufficient when the average requirement cannot be determined reliably.",
+    "detail": "The proportion of people below this value whose intake falls short of their needs remains unknown.",
+    "links": [
+      "11/adequate",
+      "11/average"
+    ],
+    "related": [
+      "average-requirement",
+      "population-reference-intake"
+    ]
+  },
+  {
+    "id": "reference-intake-range",
+    "term": "Reference intake range",
+    "aliases": [
+      "RI",
+      "Intake range"
+    ],
+    "brief": "An interval for the share of total energy supplied by a particular nutrient.",
+    "detail": "EFSA gives a range of 45 to 60 percent of energy for carbohydrates in adults.",
+    "links": [
+      "11/range",
+      "13/balance"
+    ],
+    "related": [
+      "energy-percentage",
+      "dietary-reference-value",
+      "plan-target"
+    ]
+  },
+  {
+    "id": "energy-percentage",
+    "term": "Percentage of energy",
+    "aliases": [
+      "E%",
+      "En%",
+      "Energy share"
+    ],
+    "brief": "The energy a nutrient supplies as a percentage of total energy intake.",
+    "detail": "Carbohydrates supplying 1,000 out of 2,000 kcal account for 50% of energy.",
+    "links": [
+      "11/range",
+      "13/balance"
+    ],
+    "related": [
+      "reference-intake-range",
+      "comparison-basis"
+    ]
+  },
+  {
+    "id": "tolerable-upper-intake-level",
+    "term": "Tolerable upper intake level",
+    "aliases": [
+      "UL",
+      "Upper level"
+    ],
+    "brief": "The highest long-term daily intake unlikely to cause adverse health effects in the group considered.",
+    "detail": "Check which sources and forms of the nutrient count towards each UL. There is no need to aim for the limit.",
+    "links": [
+      "11/upper",
+      "11/uncertainty",
+      "13/balance"
+    ],
+    "related": [
+      "safe-level-of-intake",
+      "uncertainty-factor",
+      "total-intake"
+    ]
+  },
+  {
+    "id": "safe-level-of-intake",
+    "term": "Safe level of intake",
+    "aliases": [
+      "Safe intake level"
+    ],
+    "brief": "The highest intake for which the evidence gives reasonable confidence that adverse effects are absent when no UL can be set.",
+    "detail": "Counting people above this value cannot tell us the proportion at increased risk.",
+    "links": [
+      "13/balance",
+      "11/upper"
+    ],
+    "related": [
+      "tolerable-upper-intake-level",
+      "dietary-reference-value"
+    ]
+  },
+  {
+    "id": "noael",
+    "term": "No observed adverse effect level",
+    "aliases": [
+      "NOAEL"
+    ],
+    "brief": "The highest dose tested at which a study detects no adverse effect of the kind being investigated.",
+    "detail": "Small studies can miss rare effects.",
+    "links": [
+      "11/uncertainty"
+    ],
+    "related": [
+      "loael",
+      "benchmark-dose",
+      "uncertainty-factor"
+    ]
+  },
+  {
+    "id": "loael",
+    "term": "Lowest observed adverse effect level",
+    "aliases": [
+      "LOAEL"
+    ],
+    "brief": "The lowest dose tested at which a study detects a specified adverse effect.",
+    "detail": "The exact point where the effect begins may lie between two doses tested.",
+    "links": [
+      "11/uncertainty"
+    ],
+    "related": [
+      "noael",
+      "benchmark-dose"
+    ]
+  },
+  {
+    "id": "benchmark-dose",
+    "term": "Benchmark dose",
+    "aliases": [
+      "BMD",
+      "BMDL"
+    ],
+    "brief": "The dose estimated from a dose–response curve to produce a predefined change in response.",
+    "detail": "The lower confidence bound of this dose, the BMDL, can serve as a starting point for an upper level.",
+    "links": [
+      "11/uncertainty",
+      "11/response"
+    ],
+    "related": [
+      "dose-response",
+      "uncertainty-factor",
+      "noael"
+    ]
+  },
+  {
+    "id": "uncertainty-factor",
+    "term": "Uncertainty factor",
+    "aliases": [
+      "UF"
+    ],
+    "brief": "A divisor used to account for uncertainty when deriving an upper level from a reference point.",
+    "detail": "A larger factor leaves a wider margin, for example when differences in sensitivity are poorly understood.",
+    "links": [
+      "11/uncertainty",
+      "11/upper"
+    ],
+    "related": [
+      "noael",
+      "benchmark-dose",
+      "tolerable-upper-intake-level"
+    ]
+  },
+  {
+    "id": "factorial-method",
+    "term": "Factorial method",
+    "aliases": [
+      "Factorial approach"
+    ],
+    "brief": "A method that combines individual needs such as replacing losses and building new tissue to estimate requirements.",
+    "detail": "Estimating the necessary dietary intake also requires accounting for the fraction the body can absorb.",
+    "links": [
+      "11/factorial",
+      "11/losses",
+      "11/stages"
+    ],
+    "related": [
+      "nutrient-requirement",
+      "requirement-criterion"
+    ]
+  },
+  {
+    "id": "efsa",
+    "term": "European Food Safety Authority",
+    "aliases": [
+      "EFSA"
+    ],
+    "brief": "The EU agency that assesses, among other things, the scientific evidence behind dietary reference values.",
+    "detail": "The planner uses its adult tables and distinguishes several kinds of reference value.",
+    "links": [
+      "11/authorities",
+      "11/adequate",
+      "13/setup"
+    ],
+    "related": [
+      "dietary-reference-value",
+      "nutrition-societies"
+    ]
+  },
+  {
+    "id": "nutrition-societies",
+    "term": "German and Austrian Nutrition Societies",
+    "aliases": [
+      "DGE",
+      "ÖGE",
+      "German Nutrition Society",
+      "Austrian Nutrition Society"
+    ],
+    "brief": "These societies jointly publish dietary reference values for Germany and Austria.",
+    "detail": "When comparing them with EFSA values, check the population, the derivation method and the type of reference.",
+    "links": [
+      "11/authorities",
+      "11/range"
+    ],
+    "related": [
+      "efsa",
+      "dietary-reference-value"
+    ]
+  },
+  {
+    "id": "biomarker",
+    "term": "Biomarker",
+    "aliases": [
+      "Biological marker"
+    ],
+    "brief": "A measurable feature of the body that provides information about a biological process.",
+    "detail": "Ferritin can provide clues about iron stores. Inflammation can also raise the reading.",
+    "links": [
+      "11/response",
+      "11/status",
+      "11/criterion"
+    ],
+    "related": [
+      "nutritional-status",
+      "dose-response"
+    ]
+  },
+  {
+    "id": "nutritional-status",
+    "term": "Nutrient status",
+    "aliases": [
+      "Nutritional status"
+    ],
+    "brief": "The body's supply of a nutrient reflects intake, absorption, use, storage and losses.",
+    "detail": "A figure of 100% on a label cannot establish an individual’s status.",
+    "links": [
+      "11/status",
+      "11/verdict"
+    ],
+    "related": [
+      "biomarker",
+      "nutrient-intake",
+      "requirement-criterion"
+    ]
+  },
+  {
+    "id": "dose-response",
+    "term": "Dose–response curve",
+    "aliases": [
+      "Dose response",
+      "Plateau"
+    ],
+    "brief": "A curve showing how a measured response changes with the dose supplied.",
+    "detail": "A plateau appears when the response barely increases as the dose rises.",
+    "links": [
+      "11/response",
+      "11/uncertainty"
+    ],
+    "related": [
+      "biomarker",
+      "benchmark-dose"
+    ]
+  },
+  {
+    "id": "meta-analysis",
+    "term": "Meta-analysis",
+    "aliases": [
+      "Meta analysis"
+    ],
+    "brief": "A statistical analysis that combines results of several studies addressing the same question.",
+    "detail": "For example, researchers can pool nitrogen balance data from several studies to estimate protein requirements.",
+    "links": [
+      "11/protein"
+    ],
+    "related": [
+      "requirement-criterion",
+      "nutrient-requirement"
+    ]
+  },
+  {
+    "id": "total-intake",
+    "term": "Total intake",
+    "aliases": [
+      "All sources"
+    ],
+    "brief": "The sum of nutrient amounts from all foods, drinks and supplements over the same period.",
+    "detail": "If a food value already includes added vitamins, adding them again would count them twice.",
+    "links": [
+      "11/sources",
+      "11/study",
+      "11/upper"
+    ],
+    "related": [
+      "fortification",
+      "supplement",
+      "nutrient-intake"
+    ]
+  },
+  {
+    "id": "fortification",
+    "term": "Fortification",
+    "aliases": [
+      "Fortified foods"
+    ],
+    "brief": "The deliberate addition of nutrients to a food during production.",
+    "detail": "Breakfast cereals with added folic acid are one example.",
+    "links": [
+      "11/sources",
+      "11/study",
+      "07/folate"
+    ],
+    "related": [
+      "total-intake",
+      "supplement"
+    ]
+  },
+  {
+    "id": "supplement",
+    "term": "Food supplement",
+    "aliases": [
+      "Dietary supplement"
+    ],
+    "brief": "A product taken in measured doses to supplement the diet with concentrated nutrients or other substances.",
+    "detail": "One tablet every other day contributes half the amount in one tablet to the long-term daily average.",
+    "links": [
+      "11/sources",
+      "11/upper",
+      "11/study"
+    ],
+    "related": [
+      "total-intake",
+      "fortification"
+    ]
+  },
+  {
+    "id": "usual-intake",
+    "term": "Usual intake",
+    "aliases": [
+      "Habitual intake"
+    ],
+    "brief": "The amount a person consumes per day on average over a longer period.",
+    "detail": "A drink consumed only on Sundays contributes zero on the six other days of the week.",
+    "links": [
+      "11/usual",
+      "11/adjustment",
+      "11/confidence"
+    ],
+    "related": [
+      "diet-record",
+      "daily-average",
+      "within-person-variation"
+    ]
+  },
+  {
+    "id": "diet-record",
+    "term": "Food record",
+    "aliases": [
+      "Diet record",
+      "Food diary"
+    ],
+    "brief": "A record of foods, drinks and amounts made close to the time of consumption.",
+    "detail": "Subtracting leftovers improves the estimate. Keeping a record may itself change eating behaviour.",
+    "links": [
+      "11/records",
+      "11/bias"
+    ],
+    "related": [
+      "dietary-recall",
+      "food-frequency-questionnaire",
+      "usual-intake"
+    ]
+  },
+  {
+    "id": "dietary-recall",
+    "term": "24-hour dietary recall",
+    "aliases": [
+      "24-hour recall",
+      "24HR"
+    ],
+    "brief": "An interview or questionnaire in which a person recalls everything they ate and drank over a full day.",
+    "detail": "Prompts about second helpings, glass size and leftovers can improve estimates.",
+    "links": [
+      "11/records",
+      "11/study"
+    ],
+    "related": [
+      "diet-record",
+      "usual-intake",
+      "recall-bias"
+    ]
+  },
+  {
+    "id": "food-frequency-questionnaire",
+    "term": "Food frequency questionnaire",
+    "aliases": [
+      "FFQ"
+    ],
+    "brief": "A questionnaire about how often a person consumes listed foods and drinks over an extended period.",
+    "detail": "Grouping all fruit drinks together can obscure differences in vitamin content.",
+    "links": [
+      "11/records",
+      "11/usual"
+    ],
+    "related": [
+      "dietary-recall",
+      "usual-intake"
+    ]
+  },
+  {
+    "id": "recall-bias",
+    "term": "Recall bias",
+    "aliases": [
+      "Biased recall"
+    ],
+    "brief": "A systematic difference caused by uneven recall of past events such as meals.",
+    "detail": "Someone who routinely forgets drinks between meals will underestimate their contribution.",
+    "links": [
+      "11/records",
+      "11/bias"
+    ],
+    "related": [
+      "dietary-recall",
+      "systematic-error"
+    ]
+  },
+  {
+    "id": "systematic-error",
+    "term": "Systematic error",
+    "aliases": [
+      "Bias",
+      "Systematic bias"
+    ],
+    "brief": "A measurement method or habit consistently shifts results in a particular direction.",
+    "detail": "Recording a 300 ml glass as 200 ml every day also biases the monthly average.",
+    "links": [
+      "11/bias",
+      "11/variance"
+    ],
+    "related": [
+      "random-error",
+      "recall-bias"
+    ]
+  },
+  {
+    "id": "random-error",
+    "term": "Random error",
+    "aliases": [
+      "Random measurement error"
+    ],
+    "brief": "An unpredictable difference between a measurement and the underlying value that can go in either direction.",
+    "detail": "Averaging several independent measurements usually reduces the effect of random errors.",
+    "links": [
+      "11/bias",
+      "11/variance"
+    ],
+    "related": [
+      "systematic-error",
+      "standard-deviation"
+    ]
+  },
+  {
+    "id": "arithmetic-mean",
+    "term": "Arithmetic mean",
+    "aliases": [
+      "Mean",
+      "Average"
+    ],
+    "brief": "The sum of the values divided by their number.",
+    "detail": "The values 8, 8, 12 and 12 have the same mean as four tens despite their different spreads.",
+    "links": [
+      "11/spread",
+      "11/population"
+    ],
+    "related": [
+      "median",
+      "standard-deviation",
+      "daily-average"
+    ]
+  },
+  {
+    "id": "median",
+    "term": "Median",
+    "aliases": [
+      "Middle value"
+    ],
+    "brief": "The middle value in an ordered series. For an even number of observations the two middle values are usually averaged.",
+    "detail": "In the series 8, 10, 22 the median stays at 10 even if the highest value rises to 32.",
+    "links": [
+      "11/skew",
+      "11/average"
+    ],
+    "related": [
+      "arithmetic-mean",
+      "percentile",
+      "skewed-distribution"
+    ]
+  },
+  {
+    "id": "standard-deviation",
+    "term": "Standard deviation",
+    "aliases": [
+      "SD",
+      "Spread"
+    ],
+    "brief": "A measure of the spread around the mean, expressed in the same units as the observations.",
+    "detail": "The standard deviation is the square root of the variance.",
+    "links": [
+      "11/spread",
+      "11/coverage",
+      "11/variance"
+    ],
+    "related": [
+      "variance",
+      "coefficient-of-variation",
+      "z-score"
+    ]
+  },
+  {
+    "id": "coefficient-of-variation",
+    "term": "Coefficient of variation",
+    "aliases": [
+      "CV",
+      "Relative standard deviation"
+    ],
+    "brief": "The standard deviation divided by the mean for a quantity with a meaningful zero and a positive mean.",
+    "detail": "A standard deviation of 2 mg and a mean of 10 mg give a CV of 20%.",
+    "links": [
+      "11/spread",
+      "11/authorities"
+    ],
+    "related": [
+      "standard-deviation",
+      "arithmetic-mean"
+    ]
+  },
+  {
+    "id": "variance",
+    "term": "Variance",
+    "aliases": [
+      "Squared standard deviation"
+    ],
+    "brief": "A measure of spread based on squared distances from the mean.",
+    "detail": "In a model with independent sources of variation, their variances add.",
+    "links": [
+      "11/spread",
+      "11/variance",
+      "11/adjustment"
+    ],
+    "related": [
+      "standard-deviation",
+      "within-person-variation",
+      "between-person-variation"
+    ]
+  },
+  {
+    "id": "within-person-variation",
+    "term": "Within-person variation",
+    "aliases": [
+      "Day-to-day variation",
+      "Intra-individual variation"
+    ],
+    "brief": "How much a person’s daily intake varies around their usual intake.",
+    "detail": "Someone who eats pulses occasionally may have very different fibre intakes from day to day.",
+    "links": [
+      "11/variance",
+      "11/adjustment"
+    ],
+    "related": [
+      "between-person-variation",
+      "usual-intake",
+      "intake-adjustment"
+    ]
+  },
+  {
+    "id": "between-person-variation",
+    "term": "Between-person variation",
+    "aliases": [
+      "Inter-individual variation"
+    ],
+    "brief": "Differences in usual intake across people in a group.",
+    "detail": "Even after many days of observation, two people can have very different long-term averages.",
+    "links": [
+      "11/variance",
+      "11/population"
+    ],
+    "related": [
+      "within-person-variation",
+      "usual-intake"
+    ]
+  },
+  {
+    "id": "normal-distribution",
+    "term": "Normal distribution",
+    "aliases": [
+      "Gaussian distribution",
+      "Bell curve"
+    ],
+    "brief": "A symmetric bell-shaped distribution determined by its mean and standard deviation.",
+    "detail": "In this model about 95% of values lie within 1.96 standard deviations of the mean.",
+    "links": [
+      "11/coverage",
+      "11/individual",
+      "11/adjustment"
+    ],
+    "related": [
+      "standard-deviation",
+      "z-score",
+      "skewed-distribution"
+    ]
+  },
+  {
+    "id": "skewed-distribution",
+    "term": "Skewed distribution",
+    "aliases": [
+      "Right skew",
+      "Left skew"
+    ],
+    "brief": "A distribution with a tail extending further on one side than on the other.",
+    "detail": "In a right-skewed distribution a few high values pull the mean upwards.",
+    "links": [
+      "11/skew",
+      "11/probability"
+    ],
+    "related": [
+      "median",
+      "percentile",
+      "normal-distribution"
+    ]
+  },
+  {
+    "id": "percentile",
+    "term": "Percentile",
+    "aliases": [
+      "Quantile"
+    ],
+    "brief": "A value marking a specified percentage of the distribution at or below it.",
+    "detail": "In the lab model the 80th percentile is the smallest observed value at or below which at least 80% of the group fall.",
+    "links": [
+      "11/skew",
+      "11/coverage"
+    ],
+    "related": [
+      "median",
+      "skewed-distribution"
+    ]
+  },
+  {
+    "id": "z-score",
+    "term": "Z-score",
+    "aliases": [
+      "Standard score",
+      "Z value"
+    ],
+    "brief": "The signed distance from the mean measured in standard deviations.",
+    "detail": "With a mean of 10 and a standard deviation of 2, a value of 8 has a z-score of −1.",
+    "links": [
+      "11/coverage",
+      "11/individual",
+      "11/confidence"
+    ],
+    "related": [
+      "normal-distribution",
+      "standard-deviation"
+    ]
+  },
+  {
+    "id": "prevalence",
+    "term": "Prevalence",
+    "aliases": [
+      "Population proportion"
+    ],
+    "brief": "The proportion of a population with a given characteristic at a particular time or over a period.",
+    "detail": "A study of inadequate intake counts different cases from a study of clinically confirmed deficiencies.",
+    "links": [
+      "11/population",
+      "11/cutpoint",
+      "11/study"
+    ],
+    "related": [
+      "cut-point-method",
+      "probability-approach"
+    ]
+  },
+  {
+    "id": "cut-point-method",
+    "term": "EAR cut-point method",
+    "aliases": [
+      "Cut-point method"
+    ],
+    "brief": "Under certain assumptions the fraction of a group with usual intake below the EAR estimates the prevalence of inadequate intake.",
+    "detail": "These include approximately symmetric requirements, little dependence between requirement and intake, and greater variability in usual intake than in requirements.",
+    "links": [
+      "11/cutpoint",
+      "11/skew",
+      "11/correlation"
+    ],
+    "related": [
+      "average-requirement",
+      "probability-approach",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "probability-approach",
+    "term": "Probability approach",
+    "aliases": [
+      "Probability method"
+    ],
+    "brief": "For each usual intake, estimate the probability that the requirement is higher. Averaging these probabilities estimates the proportion with inadequate intake.",
+    "detail": "This requires a distribution of requirements and an allowance for any dependence on intake.",
+    "links": [
+      "11/probability",
+      "11/individual",
+      "11/correlation"
+    ],
+    "related": [
+      "cut-point-method",
+      "prevalence",
+      "statistical-dependence"
+    ]
+  },
+  {
+    "id": "statistical-dependence",
+    "term": "Statistical dependence",
+    "aliases": [
+      "Dependence of intake and requirement"
+    ],
+    "brief": "Two quantities are dependent when knowing one gives information about the distribution of the other.",
+    "detail": "Pairing the same requirements with different intakes can change the fraction of people whose intake is inadequate.",
+    "links": [
+      "11/correlation",
+      "11/probability"
+    ],
+    "related": [
+      "probability-approach",
+      "cut-point-method"
+    ]
+  },
+  {
+    "id": "intake-adjustment",
+    "term": "Adjustment for day-to-day variation",
+    "aliases": [
+      "Usual intake modelling"
+    ],
+    "brief": "A statistical method for estimating a group’s distribution of usual intakes from observations of individual days.",
+    "detail": "Repeated observations help separate daily fluctuations from differences between people.",
+    "links": [
+      "11/adjustment",
+      "11/variance",
+      "11/study"
+    ],
+    "related": [
+      "within-person-variation",
+      "usual-intake"
+    ]
+  },
+  {
+    "id": "nhanes",
+    "term": "National Health and Nutrition Examination Survey",
+    "aliases": [
+      "NHANES"
+    ],
+    "brief": "A US survey programme that combines interviews with physical examinations and measurements.",
+    "detail": "Lab 11 shows how including fortified foods and supplements changes estimates of vitamin C intake.",
+    "links": [
+      "11/study",
+      "11/sources"
+    ],
+    "related": [
+      "dietary-recall",
+      "intake-adjustment",
+      "total-intake"
+    ]
+  },
+  {
+    "id": "bls",
+    "term": "German Nutrient Database",
+    "aliases": [
+      "BLS",
+      "BLS 4.0",
+      "Bundeslebensmittelschlüssel",
+      "Max Rubner Institute"
+    ],
+    "brief": "The Max Rubner Institute’s database of the composition of foods and dishes in Germany.",
+    "detail": "Labs 12 and 13 use version 4.0 with 7,140 foods and 138 components per entry.",
+    "links": [
+      "12/sources",
+      "12",
+      "13/basket"
+    ],
+    "related": [
+      "food-code",
+      "preparation-state",
+      "food-value"
+    ]
+  },
+  {
+    "id": "food-code",
+    "term": "BLS food code",
+    "aliases": [
+      "Food code",
+      "BLS code"
+    ],
+    "brief": "An identifier for a specific food entry within a release of the German Nutrient Database.",
+    "detail": "H730132 identifies cooked lentils in BLS 4.0. The code finds the same entry in both languages.",
+    "links": [
+      "12",
+      "12/sources",
+      "13/basket"
+    ],
+    "related": [
+      "bls",
+      "preparation-state"
+    ]
+  },
+  {
+    "id": "food-value",
+    "term": "Nutrient content",
+    "aliases": [
+      "Composition value",
+      "Food composition"
+    ],
+    "brief": "The amount of a nutrient in a stated quantity of food.",
+    "detail": "The source in the food profile shows, for example, whether a value was measured or calculated.",
+    "links": [
+      "12/method",
+      "12/sources",
+      "11/bias"
+    ],
+    "related": [
+      "bls",
+      "comparison-basis",
+      "missing-value"
+    ]
+  },
+  {
+    "id": "comparison-basis",
+    "term": "Comparison basis",
+    "aliases": [
+      "Reference quantity",
+      "Per 100 g",
+      "Per 100 kcal"
+    ],
+    "brief": "The specified quantity to which a reported value refers.",
+    "detail": "Per 100 g compares equal masses, while per 100 kcal compares equal amounts of energy. Changing the basis can change the ranking.",
+    "links": [
+      "12/method",
+      "11/portion",
+      "11/label"
+    ],
+    "related": [
+      "portion-size",
+      "food-value",
+      "nutrient-density"
+    ]
+  },
+  {
+    "id": "nutrient-density",
+    "term": "Nutrient density",
+    "aliases": [
+      "Nutrient per 100 kcal"
+    ],
+    "brief": "The amount of a particular nutrient relative to the energy supplied by a food.",
+    "detail": "In the BLS, 100 g of cooked lentils provide about 9.08 g of protein and 119 kcal. This gives about 7.63 g of protein per 100 kcal.",
+    "links": [
+      "12/method",
+      "13/balance"
+    ],
+    "related": [
+      "comparison-basis",
+      "food-ranking"
+    ]
+  },
+  {
+    "id": "portion-size",
+    "term": "Portion size",
+    "aliases": [
+      "Portion",
+      "Serving size"
+    ],
+    "brief": "The amount of food or drink used for one eating occasion or comparison.",
+    "detail": "The explorer starts each serving at 100 g. Entering 150 g increases the calculated nutrient amount by half.",
+    "links": [
+      "11/portion",
+      "12/method",
+      "13/basket"
+    ],
+    "related": [
+      "edible-portion",
+      "comparison-basis",
+      "food-value"
+    ]
+  },
+  {
+    "id": "edible-portion",
+    "term": "Edible portion",
+    "aliases": [
+      "Edible weight"
+    ],
+    "brief": "The part of a food left for eating after removing unused components.",
+    "detail": "For an entry describing drained beans, use the weight of the beans after pouring off the liquid.",
+    "links": [
+      "12/method",
+      "13/basket"
+    ],
+    "related": [
+      "portion-size",
+      "preparation-state",
+      "food-basket"
+    ]
+  },
+  {
+    "id": "preparation-state",
+    "term": "Preparation state",
+    "aliases": [
+      "Raw weight",
+      "Cooked weight",
+      "Drained"
+    ],
+    "brief": "The condition of the food to which a database value applies, such as raw, cooked or drained.",
+    "detail": "Dry lentils absorb water during cooking, so 100 g of cooked and 100 g of dry lentils supply different amounts of nutrients.",
+    "links": [
+      "12/method",
+      "13/basket"
+    ],
+    "related": [
+      "food-code",
+      "edible-portion",
+      "food-value"
+    ]
+  },
+  {
+    "id": "limit-of-detection",
+    "term": "Limit of detection",
+    "aliases": [
+      "LOD"
+    ],
+    "brief": "The lowest content a method can reliably distinguish from a blank under specified conditions.",
+    "detail": "A result below this limit leaves open whether a small amount is present.",
+    "links": [
+      "12/method",
+      "13/balance"
+    ],
+    "related": [
+      "limit-of-quantification",
+      "trace-amount",
+      "missing-value"
+    ]
+  },
+  {
+    "id": "limit-of-quantification",
+    "term": "Limit of quantification",
+    "aliases": [
+      "LOQ"
+    ],
+    "brief": "The lowest content a method can quantify with specified accuracy and precision.",
+    "detail": "Below this limit a substance may be detectable even though its amount cannot yet be reliably quantified.",
+    "links": [
+      "12/method",
+      "13/balance"
+    ],
+    "related": [
+      "limit-of-detection",
+      "trace-amount",
+      "known-subtotal"
+    ]
+  },
+  {
+    "id": "trace-amount",
+    "term": "Trace amount",
+    "aliases": [
+      "TR",
+      "Traces"
+    ],
+    "brief": "The BLS flag TR indicates a small amount without a precise numerical value.",
+    "detail": "The explorer leaves it unranked and the exact total in the planner remains unknown.",
+    "links": [
+      "12/method",
+      "13/balance"
+    ],
+    "related": [
+      "missing-value",
+      "known-subtotal"
+    ]
+  },
+  {
+    "id": "missing-value",
+    "term": "Missing value",
+    "aliases": [
+      "Data gap",
+      "Missing data"
+    ],
+    "brief": "A dash in the BLS data means that no value is available for that component.",
+    "detail": "A numeric zero is a reported amount and can be included in the calculation.",
+    "links": [
+      "12/method",
+      "13/balance"
+    ],
+    "related": [
+      "trace-amount",
+      "known-subtotal",
+      "limit-of-detection"
+    ]
+  },
+  {
+    "id": "food-ranking",
+    "term": "Food ranking",
+    "aliases": [
+      "Nutrient ranking",
+      "Rank order"
+    ],
+    "brief": "Foods ordered by their content of a selected nutrient on the same comparison basis.",
+    "detail": "The explorer ranks values before rounding them for display. Equal values share a rank.",
+    "links": [
+      "12",
+      "12/method"
+    ],
+    "related": [
+      "comparison-basis",
+      "nutrient-density",
+      "missing-value"
+    ]
+  },
+  {
+    "id": "reference-profile",
+    "term": "Reference profile",
+    "aliases": [
+      "Planning profile"
+    ],
+    "brief": "The settings the planner uses to choose or calculate reference values for one person.",
+    "detail": "Reference weight affects the protein value, while the selected phytate intake affects the zinc reference.",
+    "links": [
+      "13/setup",
+      "11/stages",
+      "11/zinc"
+    ],
+    "related": [
+      "reference-group",
+      "plan-target"
+    ]
+  },
+  {
+    "id": "food-basket",
+    "term": "Food basket",
+    "aliases": [
+      "Basket"
+    ],
+    "brief": "The foods and edible amounts planned for the whole period.",
+    "detail": "Changing the period from seven to fourteen days while keeping the basket unchanged halves its daily contribution.",
+    "links": [
+      "13/basket",
+      "13/setup",
+      "12/method"
+    ],
+    "related": [
+      "edible-portion",
+      "daily-average",
+      "plan-balance"
+    ]
+  },
+  {
+    "id": "daily-average",
+    "term": "Daily average",
+    "aliases": [
+      "Daily mean",
+      "Average per day"
+    ],
+    "brief": "The total amount over a period divided by all days in that period.",
+    "detail": "700 g over seven days averages 100 g a day. Individual days can differ considerably.",
+    "links": [
+      "13/balance",
+      "11/usual",
+      "11/variance"
+    ],
+    "related": [
+      "food-basket",
+      "usual-intake",
+      "arithmetic-mean"
+    ]
+  },
+  {
+    "id": "plan-target",
+    "term": "Planning reference",
+    "aliases": [
+      "Plan target",
+      "Daily target"
+    ],
+    "brief": "The comparison amount for the selected duration and reference profile.",
+    "detail": "For a target range the planner calculates the percentage relative to the lower end. For a limit it shows the fraction of the limit used.",
+    "links": [
+      "13/balance",
+      "13/setup",
+      "11/authorities"
+    ],
+    "related": [
+      "reference-profile",
+      "dietary-reference-value",
+      "plan-balance"
+    ]
+  },
+  {
+    "id": "plan-balance",
+    "term": "Planned nutrient balance",
+    "aliases": [
+      "Balance",
+      "Target coverage",
+      "Remaining amount"
+    ],
+    "brief": "Comparison of the amounts supplied by the basket with the planning references for the same period.",
+    "detail": "A calculated gap shows how much is left to reach the target. It cannot establish a deficiency on its own.",
+    "links": [
+      "13/balance",
+      "11/verdict"
+    ],
+    "related": [
+      "plan-target",
+      "known-subtotal",
+      "nutritional-status"
+    ]
+  },
+  {
+    "id": "known-subtotal",
+    "term": "Known subtotal",
+    "aliases": [
+      "Lower bound",
+      "Incomplete balance"
+    ],
+    "brief": "The sum of contributions that can be quantified while the exact amount in at least one food remains unknown.",
+    "detail": "The symbol ≥ means “at least”. The known amount alone may already exceed a limit.",
+    "links": [
+      "13/balance",
+      "12/method"
+    ],
+    "related": [
+      "plan-balance",
+      "trace-amount",
+      "missing-value"
+    ]
+  }
+]

@@ -1,0 +1,1355 @@
+[
+  {
+    "id": "nutrient-requirement",
+    "term": "Nährstoffbedarf",
+    "aliases": [
+      "Tagesbedarf",
+      "Bedarf"
+    ],
+    "brief": "Die Menge eines Nährstoffs, die ein Mensch unter bestimmten Bedingungen benötigt, um eine festgelegte Körperfunktion zu erhalten.",
+    "detail": "Wie viel dafür im Essen stecken muss, hängt unter anderem davon ab, welchen Anteil der Darm aufnimmt.",
+    "links": [
+      "11/need",
+      "11/criterion",
+      "11/losses"
+    ],
+    "related": [
+      "requirement-criterion",
+      "nutrient-intake",
+      "dietary-reference-value"
+    ]
+  },
+  {
+    "id": "requirement-criterion",
+    "term": "Bedarfskriterium",
+    "aliases": [
+      "Versorgungskriterium"
+    ],
+    "brief": "Das Merkmal, an dem Forschende beurteilen, ob die Zufuhr eines Nährstoffs ausreicht.",
+    "detail": "Je nachdem, ob sie erste Mangelsymptome vermeiden oder einen bestimmten Vorrat erhalten wollen, können sie zu unterschiedlichen Werten kommen.",
+    "links": [
+      "11/criterion",
+      "11/response"
+    ],
+    "related": [
+      "nutrient-requirement",
+      "nutritional-status",
+      "biomarker"
+    ]
+  },
+  {
+    "id": "nutrient-intake",
+    "term": "Nährstoffzufuhr",
+    "aliases": [
+      "Zufuhr"
+    ],
+    "brief": "Die Menge eines Nährstoffs, die ein Mensch in einem bestimmten Zeitraum mit Nahrung, Getränken oder Präparaten zu sich nimmt.",
+    "detail": "Nur ein Teil davon gelangt durch die Darmwand ins Körperinnere.",
+    "links": [
+      "11/need",
+      "11/absorption",
+      "11/sources"
+    ],
+    "related": [
+      "nutrient-requirement",
+      "total-intake",
+      "usual-intake"
+    ]
+  },
+  {
+    "id": "food-label",
+    "term": "Nährwertkennzeichnung",
+    "aliases": [
+      "Nährwerttabelle",
+      "Etikett",
+      "LMIV"
+    ],
+    "brief": "Angaben auf einer Verpackung zu Energie und Nährstoffen in einer bestimmten Menge des Lebensmittels.",
+    "detail": "Bei einer Angabe für 100 ml enthält ein Glas mit 200 ml die doppelte Menge.",
+    "links": [
+      "11/label",
+      "11/portion",
+      "11/verdict"
+    ],
+    "related": [
+      "nutrient-reference-value",
+      "comparison-basis",
+      "portion-size"
+    ]
+  },
+  {
+    "id": "nutrient-reference-value",
+    "term": "Nährstoffbezugswert",
+    "aliases": [
+      "NRV",
+      "Nutrient Reference Value"
+    ],
+    "brief": "Feste Vergleichsmenge für die Prozentangaben zu Vitaminen und Mineralstoffen auf EU-Lebensmitteletiketten für Erwachsene.",
+    "detail": "80 mg Vitamin C entsprechen hier 100 %. Der individuelle Bedarf kann davon abweichen.",
+    "links": [
+      "11/label",
+      "11/authorities",
+      "11/verdict"
+    ],
+    "related": [
+      "food-label",
+      "dietary-reference-value",
+      "population-reference-intake"
+    ]
+  },
+  {
+    "id": "dietary-reference-value",
+    "term": "Referenzwert für die Nährstoffzufuhr",
+    "aliases": [
+      "DRV",
+      "Dietary Reference Value",
+      "Zufuhrempfehlung"
+    ],
+    "brief": "Oberbegriff für wissenschaftlich abgeleitete Vergleichswerte zur Ernährung bestimmter Bevölkerungsgruppen.",
+    "detail": "Prüfe zuerst, ob eine Tabelle etwa den mittleren Bedarf, eine angemessene Zufuhr oder eine Obergrenze angibt.",
+    "links": [
+      "11/authorities",
+      "11/average",
+      "11/adequate"
+    ],
+    "related": [
+      "average-requirement",
+      "population-reference-intake",
+      "adequate-intake"
+    ]
+  },
+  {
+    "id": "reference-group",
+    "term": "Referenzgruppe",
+    "aliases": [
+      "Bezugsgruppe"
+    ],
+    "brief": "Die Menschen, für die ein bestimmter Referenzwert abgeleitet wurde.",
+    "detail": "Für Wachstum, Schwangerschaft und Stillzeit können andere Annahmen gelten als für Erwachsene mit gleichbleibendem Körperbestand.",
+    "links": [
+      "11/stages",
+      "11/authorities",
+      "13/setup"
+    ],
+    "related": [
+      "dietary-reference-value",
+      "reference-profile"
+    ]
+  },
+  {
+    "id": "average-requirement",
+    "term": "Durchschnittlicher Bedarf",
+    "aliases": [
+      "AR",
+      "Average Requirement",
+      "EAR",
+      "Estimated Average Requirement",
+      "Mittlerer Bedarf"
+    ],
+    "brief": "Die tägliche Zufuhr, die auf Dauer den Bedarf der Hälfte einer definierten Gruppe gesunder Menschen deckt.",
+    "detail": "Die EFSA verwendet das Kürzel AR. In Nordamerika heißt die entsprechende Schätzgröße EAR.",
+    "links": [
+      "11/average",
+      "11/coverage",
+      "11/cutpoint"
+    ],
+    "related": [
+      "population-reference-intake",
+      "cut-point-method",
+      "reference-group"
+    ]
+  },
+  {
+    "id": "population-reference-intake",
+    "term": "Bevölkerungsreferenzwert",
+    "aliases": [
+      "PRI",
+      "Population Reference Intake",
+      "Referenzzufuhr für die Bevölkerung"
+    ],
+    "brief": "Eine Zufuhr, die für fast alle gesunden Menschen der Referenzgruppe ausreichen soll.",
+    "detail": "Bei normalverteiltem Bedarf lässt sich der Wert näherungsweise aus dem mittleren Bedarf plus zwei Standardabweichungen berechnen.",
+    "links": [
+      "11/coverage",
+      "11/skew",
+      "11/authorities"
+    ],
+    "related": [
+      "average-requirement",
+      "standard-deviation",
+      "reference-group"
+    ]
+  },
+  {
+    "id": "adequate-intake",
+    "term": "Angemessene Zufuhr",
+    "aliases": [
+      "AI",
+      "Adequate Intake",
+      "Schätzwert für eine angemessene Zufuhr"
+    ],
+    "brief": "Eine als ausreichend eingeschätzte Zufuhr, wenn sich der mittlere Bedarf nicht zuverlässig bestimmen lässt.",
+    "detail": "Wie viele Menschen mit einer Zufuhr unter diesem Wert ihren Bedarf verfehlen, bleibt offen.",
+    "links": [
+      "11/adequate",
+      "11/average"
+    ],
+    "related": [
+      "average-requirement",
+      "population-reference-intake"
+    ]
+  },
+  {
+    "id": "reference-intake-range",
+    "term": "Referenzbereich für die Zufuhr",
+    "aliases": [
+      "RI",
+      "Reference Intake Range",
+      "Zufuhrbereich"
+    ],
+    "brief": "Eine Spanne für den Anteil an der Gesamtenergie, den ein bestimmter Nährstoff liefern kann.",
+    "detail": "Die EFSA gibt für Kohlenhydrate bei Erwachsenen einen Bereich von 45 bis 60 Energieprozent an.",
+    "links": [
+      "11/range",
+      "13/balance"
+    ],
+    "related": [
+      "energy-percentage",
+      "dietary-reference-value",
+      "plan-target"
+    ]
+  },
+  {
+    "id": "energy-percentage",
+    "term": "Energieprozent",
+    "aliases": [
+      "E%",
+      "En%"
+    ],
+    "brief": "Anteil der Energie aus einem Nährstoff an der insgesamt zugeführten Energie, ausgedrückt in Prozent.",
+    "detail": "Liefern Kohlenhydrate 1.000 von 2.000 kcal, entspricht das 50 E%.",
+    "links": [
+      "11/range",
+      "13/balance"
+    ],
+    "related": [
+      "reference-intake-range",
+      "comparison-basis"
+    ]
+  },
+  {
+    "id": "tolerable-upper-intake-level",
+    "term": "Tolerierbare obere Zufuhrmenge",
+    "aliases": [
+      "UL",
+      "Tolerable Upper Intake Level",
+      "Obergrenze"
+    ],
+    "brief": "Die höchste langfristige tägliche Zufuhr, bei der für die betrachtete Gruppe wahrscheinlich kein gesundheitlicher Schaden entsteht.",
+    "detail": "Prüfe, welche Quellen und Stoffformen der jeweilige UL einschließt. Ein UL ist eine Grenze, die du nicht ausschöpfen musst.",
+    "links": [
+      "11/upper",
+      "11/uncertainty",
+      "13/balance"
+    ],
+    "related": [
+      "safe-level-of-intake",
+      "uncertainty-factor",
+      "total-intake"
+    ]
+  },
+  {
+    "id": "safe-level-of-intake",
+    "term": "Sichere Zufuhrmenge",
+    "aliases": [
+      "Safe Level of Intake",
+      "Sicheres Zufuhrniveau"
+    ],
+    "brief": "Die höchste Zufuhr, für die die Daten mit hinreichender Sicherheit gegen schädliche Wirkungen sprechen, wenn sich kein UL ableiten lässt.",
+    "detail": "Aus der Zahl der Menschen oberhalb dieses Wertes lässt sich der Anteil mit erhöhtem Risiko nicht berechnen.",
+    "links": [
+      "13/balance",
+      "11/upper"
+    ],
+    "related": [
+      "tolerable-upper-intake-level",
+      "dietary-reference-value"
+    ]
+  },
+  {
+    "id": "noael",
+    "term": "Dosis ohne beobachtete schädliche Wirkung",
+    "aliases": [
+      "NOAEL",
+      "No Observed Adverse Effect Level"
+    ],
+    "brief": "Die höchste geprüfte Dosis, bei der eine Studie keine schädliche Wirkung des untersuchten Typs nachweist.",
+    "detail": "Seltene Wirkungen können in kleinen Studien unentdeckt bleiben.",
+    "links": [
+      "11/uncertainty"
+    ],
+    "related": [
+      "loael",
+      "benchmark-dose",
+      "uncertainty-factor"
+    ]
+  },
+  {
+    "id": "loael",
+    "term": "Niedrigste Dosis mit beobachteter schädlicher Wirkung",
+    "aliases": [
+      "LOAEL",
+      "Lowest Observed Adverse Effect Level"
+    ],
+    "brief": "Die niedrigste untersuchte Dosis, bei der sich eine bestimmte schädliche Wirkung nachweisen lässt.",
+    "detail": "Zwischen zwei geprüften Dosen kann der genaue Beginn der Wirkung offenbleiben.",
+    "links": [
+      "11/uncertainty"
+    ],
+    "related": [
+      "noael",
+      "benchmark-dose"
+    ]
+  },
+  {
+    "id": "benchmark-dose",
+    "term": "Benchmark-Dosis",
+    "aliases": [
+      "BMD",
+      "Benchmark Dose",
+      "BMDL"
+    ],
+    "brief": "Die aus einer Dosis-Wirkungs-Kurve geschätzte Dosis, die zu einer vorab festgelegten Änderung der Wirkung gehört.",
+    "detail": "Die untere Vertrauensgrenze dieser Dosis heißt BMDL und kann als Ausgangspunkt für eine Obergrenze dienen.",
+    "links": [
+      "11/uncertainty",
+      "11/response"
+    ],
+    "related": [
+      "dose-response",
+      "uncertainty-factor",
+      "noael"
+    ]
+  },
+  {
+    "id": "uncertainty-factor",
+    "term": "Unsicherheitsfaktor",
+    "aliases": [
+      "UF",
+      "Uncertainty Factor"
+    ],
+    "brief": "Ein begründeter Divisor, mit dem Fachleute bei der Ableitung einer Obergrenze Unsicherheiten berücksichtigen.",
+    "detail": "Ein größerer Faktor lässt mehr Abstand zum Ausgangswert, etwa bei unbekannten Unterschieden in der Empfindlichkeit.",
+    "links": [
+      "11/uncertainty",
+      "11/upper"
+    ],
+    "related": [
+      "noael",
+      "benchmark-dose",
+      "tolerable-upper-intake-level"
+    ]
+  },
+  {
+    "id": "factorial-method",
+    "term": "Faktorielle Methode",
+    "aliases": [
+      "Faktorielle Bedarfsableitung"
+    ],
+    "brief": "Verfahren, das den Bedarf aus einzelnen Beiträgen wie dem Ersatz von Verlusten und dem Aufbau neuer Gewebe berechnet.",
+    "detail": "Für die nötige Zufuhr über das Essen muss zusätzlich der Anteil berücksichtigt werden, den der Körper aufnehmen kann.",
+    "links": [
+      "11/factorial",
+      "11/losses",
+      "11/stages"
+    ],
+    "related": [
+      "nutrient-requirement",
+      "requirement-criterion"
+    ]
+  },
+  {
+    "id": "efsa",
+    "term": "Europäische Behörde für Lebensmittelsicherheit",
+    "aliases": [
+      "EFSA",
+      "European Food Safety Authority"
+    ],
+    "brief": "EU-Behörde, die unter anderem die wissenschaftliche Grundlage für Nährstoffreferenzwerte bewertet.",
+    "detail": "Das Planungslabor verwendet ihre Tabellen für Erwachsene und unterscheidet mehrere Arten von Referenzwerten.",
+    "links": [
+      "11/authorities",
+      "11/adequate",
+      "13/setup"
+    ],
+    "related": [
+      "dietary-reference-value",
+      "nutrition-societies"
+    ]
+  },
+  {
+    "id": "nutrition-societies",
+    "term": "DGE und ÖGE",
+    "aliases": [
+      "DGE",
+      "ÖGE",
+      "Deutsche Gesellschaft für Ernährung",
+      "Österreichische Gesellschaft für Ernährung"
+    ],
+    "brief": "Die Ernährungsgesellschaften Deutschlands und Österreichs geben gemeinsam Referenzwerte für die Nährstoffzufuhr heraus.",
+    "detail": "Beim Vergleich mit der EFSA zählen die Bezugsgruppe, das Ableitungsverfahren und die Art des Wertes.",
+    "links": [
+      "11/authorities",
+      "11/range"
+    ],
+    "related": [
+      "efsa",
+      "dietary-reference-value"
+    ]
+  },
+  {
+    "id": "biomarker",
+    "term": "Biomarker",
+    "aliases": [
+      "Biologischer Marker"
+    ],
+    "brief": "Messbare Eigenschaft des Körpers, die Hinweise auf einen biologischen Vorgang gibt.",
+    "detail": "Ein Ferritinwert kann Hinweise auf Eisenspeicher geben. Eine Entzündung kann den Wert ebenfalls erhöhen.",
+    "links": [
+      "11/response",
+      "11/status",
+      "11/criterion"
+    ],
+    "related": [
+      "nutritional-status",
+      "dose-response"
+    ]
+  },
+  {
+    "id": "nutritional-status",
+    "term": "Versorgungszustand",
+    "aliases": [
+      "Nährstoffstatus",
+      "Versorgungsstatus"
+    ],
+    "brief": "Wie gut ein Körper mit einem Nährstoff versorgt ist, hängt von Zufuhr, Aufnahme, Nutzung, Speicherung und Verlusten ab.",
+    "detail": "Eine Angabe von 100 % auf einer Packung reicht zur Beurteilung einer einzelnen Person nicht aus.",
+    "links": [
+      "11/status",
+      "11/verdict"
+    ],
+    "related": [
+      "biomarker",
+      "nutrient-intake",
+      "requirement-criterion"
+    ]
+  },
+  {
+    "id": "dose-response",
+    "term": "Dosis-Wirkungs-Kurve",
+    "aliases": [
+      "Dosis-Wirkungs-Beziehung",
+      "Plateau"
+    ],
+    "brief": "Eine Kurve, die zeigt, wie sich ein Messwert mit der zugeführten Menge verändert.",
+    "detail": "Ein Plateau entsteht, wenn der Messwert trotz steigender Dosis kaum noch zunimmt.",
+    "links": [
+      "11/response",
+      "11/uncertainty"
+    ],
+    "related": [
+      "biomarker",
+      "benchmark-dose"
+    ]
+  },
+  {
+    "id": "meta-analysis",
+    "term": "Metaanalyse",
+    "aliases": [
+      "Meta-Analyse"
+    ],
+    "brief": "Eine statistische Auswertung, die Ergebnisse mehrerer Studien zu derselben Frage zusammenführt.",
+    "detail": "Für die Schätzung des Proteinbedarfs lassen sich beispielsweise Stickstoffbilanzen aus mehreren Studien gemeinsam auswerten.",
+    "links": [
+      "11/protein"
+    ],
+    "related": [
+      "requirement-criterion",
+      "nutrient-requirement"
+    ]
+  },
+  {
+    "id": "total-intake",
+    "term": "Gesamtzufuhr",
+    "aliases": [
+      "Alle Zufuhrquellen"
+    ],
+    "brief": "Summe der Nährstoffmengen aus allen Lebensmitteln, Getränken und Präparaten im gleichen Zeitraum.",
+    "detail": "Enthält der Tabellenwert bereits zugesetzte Vitamine, würde eine erneute Addition sie doppelt zählen.",
+    "links": [
+      "11/sources",
+      "11/study",
+      "11/upper"
+    ],
+    "related": [
+      "fortification",
+      "supplement",
+      "nutrient-intake"
+    ]
+  },
+  {
+    "id": "fortification",
+    "term": "Anreicherung",
+    "aliases": [
+      "Fortifikation",
+      "Angereicherte Lebensmittel"
+    ],
+    "brief": "Gezielter Zusatz von Nährstoffen zu einem Lebensmittel bei der Herstellung.",
+    "detail": "Ein Beispiel sind Frühstücksflocken mit zugesetzter Folsäure.",
+    "links": [
+      "11/sources",
+      "11/study",
+      "07/folate"
+    ],
+    "related": [
+      "total-intake",
+      "supplement"
+    ]
+  },
+  {
+    "id": "supplement",
+    "term": "Nahrungsergänzungsmittel",
+    "aliases": [
+      "NEM",
+      "Supplement",
+      "Präparat"
+    ],
+    "brief": "Produkt zur Ergänzung der Ernährung, das Nährstoffe oder andere Stoffe in konzentrierter, dosierter Form liefert.",
+    "detail": "Bei einer Tablette alle zwei Tage beträgt der langfristige Tagesbeitrag die Hälfte der Menge pro Tablette.",
+    "links": [
+      "11/sources",
+      "11/upper",
+      "11/study"
+    ],
+    "related": [
+      "total-intake",
+      "fortification"
+    ]
+  },
+  {
+    "id": "usual-intake",
+    "term": "Übliche Zufuhr",
+    "aliases": [
+      "Gewohnheitsmäßige Zufuhr"
+    ],
+    "brief": "Die Menge, die eine Person über einen längeren Zeitraum im Mittel pro Tag zu sich nimmt.",
+    "detail": "Trinkst du ein Getränk nur sonntags, zählen für das Wochenmittel auch die sechs Tage ohne dieses Getränk.",
+    "links": [
+      "11/usual",
+      "11/adjustment",
+      "11/confidence"
+    ],
+    "related": [
+      "diet-record",
+      "daily-average",
+      "within-person-variation"
+    ]
+  },
+  {
+    "id": "diet-record",
+    "term": "Verzehrprotokoll",
+    "aliases": [
+      "Ernährungsprotokoll",
+      "Ernährungstagebuch"
+    ],
+    "brief": "Zeitnahe Aufzeichnung verzehrter Lebensmittel und Getränke mit Mengenangaben.",
+    "detail": "Reste abzuziehen verbessert die Mengenschätzung. Schon das Aufschreiben kann das Essverhalten verändern.",
+    "links": [
+      "11/records",
+      "11/bias"
+    ],
+    "related": [
+      "dietary-recall",
+      "food-frequency-questionnaire",
+      "usual-intake"
+    ]
+  },
+  {
+    "id": "dietary-recall",
+    "term": "24-Stunden-Recall",
+    "aliases": [
+      "24-Stunden-Rückblick",
+      "24h-Recall",
+      "24HR"
+    ],
+    "brief": "Bei dieser Befragung rekonstruiert eine Person aus dem Gedächtnis, was sie an einem ganzen Tag gegessen und getrunken hat.",
+    "detail": "Nachfragen zu Nachschlag, Glasgröße und Resten helfen, die Mengen genauer zu erfassen.",
+    "links": [
+      "11/records",
+      "11/study"
+    ],
+    "related": [
+      "diet-record",
+      "usual-intake",
+      "recall-bias"
+    ]
+  },
+  {
+    "id": "food-frequency-questionnaire",
+    "term": "Häufigkeitsfragebogen",
+    "aliases": [
+      "FFQ",
+      "Food Frequency Questionnaire",
+      "Verzehrshäufigkeit"
+    ],
+    "brief": "Fragebogen dazu, wie oft eine Person bestimmte Lebensmittel in einem längeren Zeitraum isst oder trinkt.",
+    "detail": "Werden alle Fruchtgetränke zusammengefasst, gehen Unterschiede im Vitamingehalt leicht verloren.",
+    "links": [
+      "11/records",
+      "11/usual"
+    ],
+    "related": [
+      "dietary-recall",
+      "usual-intake"
+    ]
+  },
+  {
+    "id": "recall-bias",
+    "term": "Erinnerungsverzerrung",
+    "aliases": [
+      "Recall Bias",
+      "Erinnerungsfehler"
+    ],
+    "brief": "Systematische Abweichung, die entsteht, wenn Erinnerungen an frühere Mahlzeiten bestimmte Anteile häufiger auslassen oder verzerren.",
+    "detail": "Wer beim Rückblick regelmäßig die Getränke zwischen Mahlzeiten vergisst, unterschätzt deren Beitrag.",
+    "links": [
+      "11/records",
+      "11/bias"
+    ],
+    "related": [
+      "dietary-recall",
+      "systematic-error"
+    ]
+  },
+  {
+    "id": "systematic-error",
+    "term": "Systematischer Fehler",
+    "aliases": [
+      "Bias",
+      "Verzerrung"
+    ],
+    "brief": "Eine Messmethode oder Gewohnheit verschiebt Ergebnisse wiederholt in eine bestimmte Richtung.",
+    "detail": "Ein 300-ml-Glas jeden Tag als 200 ml zu erfassen verzerrt auch den Monatsmittelwert.",
+    "links": [
+      "11/bias",
+      "11/variance"
+    ],
+    "related": [
+      "random-error",
+      "recall-bias"
+    ]
+  },
+  {
+    "id": "random-error",
+    "term": "Zufallsfehler",
+    "aliases": [
+      "Zufälliger Messfehler"
+    ],
+    "brief": "Unvorhersehbare Abweichung einzelner Messungen, die in verschiedene Richtungen gehen kann.",
+    "detail": "Mittelt man mehrere unabhängige Messungen, nimmt der Einfluss der Zufallsfehler gewöhnlich ab.",
+    "links": [
+      "11/bias",
+      "11/variance"
+    ],
+    "related": [
+      "systematic-error",
+      "standard-deviation"
+    ]
+  },
+  {
+    "id": "arithmetic-mean",
+    "term": "Arithmetisches Mittel",
+    "aliases": [
+      "Mittelwert",
+      "Durchschnitt"
+    ],
+    "brief": "Die Summe aller Werte geteilt durch ihre Anzahl.",
+    "detail": "8, 8, 12 und 12 ergeben denselben Mittelwert wie viermal 10, obwohl die Werte unterschiedlich stark streuen.",
+    "links": [
+      "11/spread",
+      "11/population"
+    ],
+    "related": [
+      "median",
+      "standard-deviation",
+      "daily-average"
+    ]
+  },
+  {
+    "id": "median",
+    "term": "Median",
+    "aliases": [
+      "Zentralwert"
+    ],
+    "brief": "Der mittlere Wert einer sortierten Reihe. Bei gerader Anzahl verwendet man meist das Mittel der beiden mittleren Werte.",
+    "detail": "In der Reihe 8, 10, 22 bleibt der Median bei 10, selbst wenn der größte Wert auf 32 steigt.",
+    "links": [
+      "11/skew",
+      "11/average"
+    ],
+    "related": [
+      "arithmetic-mean",
+      "percentile",
+      "skewed-distribution"
+    ]
+  },
+  {
+    "id": "standard-deviation",
+    "term": "Standardabweichung",
+    "aliases": [
+      "SD",
+      "Streuung"
+    ],
+    "brief": "Maß für die Streuung der Werte um ihren Mittelwert, angegeben in derselben Einheit wie die Werte.",
+    "detail": "Die Standardabweichung ist die Quadratwurzel der Varianz.",
+    "links": [
+      "11/spread",
+      "11/coverage",
+      "11/variance"
+    ],
+    "related": [
+      "variance",
+      "coefficient-of-variation",
+      "z-score"
+    ]
+  },
+  {
+    "id": "coefficient-of-variation",
+    "term": "Variationskoeffizient",
+    "aliases": [
+      "CV",
+      "Relative Standardabweichung"
+    ],
+    "brief": "Verhältnis der Standardabweichung zum Mittelwert bei einer Messgröße mit sinnvollem Nullpunkt und positivem Mittelwert.",
+    "detail": "Eine Standardabweichung von 2 mg bei einem Mittel von 10 mg entspricht einem CV von 20 %.",
+    "links": [
+      "11/spread",
+      "11/authorities"
+    ],
+    "related": [
+      "standard-deviation",
+      "arithmetic-mean"
+    ]
+  },
+  {
+    "id": "variance",
+    "term": "Varianz",
+    "aliases": [
+      "Quadrat der Standardabweichung"
+    ],
+    "brief": "Maß für die Streuung, das auf den quadrierten Abständen zum Mittelwert beruht.",
+    "detail": "Im Modell mit unabhängigen Schwankungen addieren sich die Varianzen der einzelnen Beiträge.",
+    "links": [
+      "11/spread",
+      "11/variance",
+      "11/adjustment"
+    ],
+    "related": [
+      "standard-deviation",
+      "within-person-variation",
+      "between-person-variation"
+    ]
+  },
+  {
+    "id": "within-person-variation",
+    "term": "Tagesstreuung",
+    "aliases": [
+      "Intraindividuelle Streuung",
+      "Schwankungen innerhalb einer Person"
+    ],
+    "brief": "Wie stark die tägliche Zufuhr einer Person um ihre übliche Zufuhr schwankt.",
+    "detail": "Wer Hülsenfrüchte gelegentlich isst, kann an einzelnen Tagen sehr unterschiedliche Ballaststoffmengen erreichen.",
+    "links": [
+      "11/variance",
+      "11/adjustment"
+    ],
+    "related": [
+      "between-person-variation",
+      "usual-intake",
+      "intake-adjustment"
+    ]
+  },
+  {
+    "id": "between-person-variation",
+    "term": "Streuung zwischen Personen",
+    "aliases": [
+      "Interindividuelle Streuung"
+    ],
+    "brief": "Unterschiede in der üblichen Zufuhr verschiedener Menschen einer Gruppe.",
+    "detail": "Auch nach vielen Beobachtungstagen können die langfristigen Mittelwerte zweier Personen weit auseinanderliegen.",
+    "links": [
+      "11/variance",
+      "11/population"
+    ],
+    "related": [
+      "within-person-variation",
+      "usual-intake"
+    ]
+  },
+  {
+    "id": "normal-distribution",
+    "term": "Normalverteilung",
+    "aliases": [
+      "Gaußverteilung",
+      "Glockenkurve"
+    ],
+    "brief": "Eine symmetrische, glockenförmige Verteilung, die durch Mittelwert und Standardabweichung bestimmt ist.",
+    "detail": "Im Modell liegen etwa 95 % der Werte innerhalb von 1,96 Standardabweichungen beiderseits des Mittelwerts.",
+    "links": [
+      "11/coverage",
+      "11/individual",
+      "11/adjustment"
+    ],
+    "related": [
+      "standard-deviation",
+      "z-score",
+      "skewed-distribution"
+    ]
+  },
+  {
+    "id": "skewed-distribution",
+    "term": "Schiefe Verteilung",
+    "aliases": [
+      "Rechtsschiefe",
+      "Linksschiefe"
+    ],
+    "brief": "Eine Verteilung, die auf einer Seite weiter ausläuft als auf der anderen.",
+    "detail": "Bei einer rechtsschiefen Verteilung ziehen einzelne sehr hohe Werte den Mittelwert nach oben.",
+    "links": [
+      "11/skew",
+      "11/probability"
+    ],
+    "related": [
+      "median",
+      "percentile",
+      "normal-distribution"
+    ]
+  },
+  {
+    "id": "percentile",
+    "term": "Perzentil",
+    "aliases": [
+      "Quantil"
+    ],
+    "brief": "Ein Grenzwert, bis zu dem ein bestimmter prozentualer Anteil einer Verteilung reicht.",
+    "detail": "Im Labormodell ist das 80. Perzentil der kleinste beobachtete Wert, den mindestens 80 % der Gruppe nicht überschreiten.",
+    "links": [
+      "11/skew",
+      "11/coverage"
+    ],
+    "related": [
+      "median",
+      "skewed-distribution"
+    ]
+  },
+  {
+    "id": "z-score",
+    "term": "z-Wert",
+    "aliases": [
+      "z-Score",
+      "Standardisierter Wert"
+    ],
+    "brief": "Der Abstand eines Werts vom Mittelwert, gemessen in Standardabweichungen und mit Vorzeichen.",
+    "detail": "Bei einem Mittelwert von 10 und einer Standardabweichung von 2 ergibt der Wert 8 einen z-Wert von −1.",
+    "links": [
+      "11/coverage",
+      "11/individual",
+      "11/confidence"
+    ],
+    "related": [
+      "normal-distribution",
+      "standard-deviation"
+    ]
+  },
+  {
+    "id": "prevalence",
+    "term": "Prävalenz",
+    "aliases": [
+      "Anteil in einer Gruppe"
+    ],
+    "brief": "Anteil einer Bevölkerung, auf den ein Merkmal zu einem bestimmten Zeitpunkt oder in einem Zeitraum zutrifft.",
+    "detail": "Eine Studie zur unzureichenden Zufuhr zählt andere Fälle als eine Untersuchung klinisch bestätigter Mängel.",
+    "links": [
+      "11/population",
+      "11/cutpoint",
+      "11/study"
+    ],
+    "related": [
+      "cut-point-method",
+      "probability-approach"
+    ]
+  },
+  {
+    "id": "cut-point-method",
+    "term": "Schwellenmethode",
+    "aliases": [
+      "EAR Cut-Point Method",
+      "EAR-Methode"
+    ],
+    "brief": "Der Anteil mit üblicher Zufuhr unter dem EAR schätzt unter bestimmten Annahmen den Anteil mit unzureichender Zufuhr in einer Gruppe.",
+    "detail": "Das setzt unter anderem annähernd symmetrisch verteilten Bedarf, weitgehende Unabhängigkeit von der Zufuhr und eine größere Streuung der üblichen Zufuhr voraus.",
+    "links": [
+      "11/cutpoint",
+      "11/skew",
+      "11/correlation"
+    ],
+    "related": [
+      "average-requirement",
+      "probability-approach",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "probability-approach",
+    "term": "Wahrscheinlichkeitsmethode",
+    "aliases": [
+      "Wahrscheinlichkeitsansatz"
+    ],
+    "brief": "Für jede übliche Zufuhr wird geschätzt, wie wahrscheinlich der jeweilige Bedarf höher liegt. Der Mittelwert dieser Wahrscheinlichkeiten schätzt den Gruppenanteil mit unzureichender Zufuhr.",
+    "detail": "Dafür muss man die Bedarfsverteilung kennen und eine mögliche Abhängigkeit von der Zufuhr berücksichtigen.",
+    "links": [
+      "11/probability",
+      "11/individual",
+      "11/correlation"
+    ],
+    "related": [
+      "cut-point-method",
+      "prevalence",
+      "statistical-dependence"
+    ]
+  },
+  {
+    "id": "statistical-dependence",
+    "term": "Statistische Abhängigkeit",
+    "aliases": [
+      "Abhängigkeit zwischen Bedarf und Zufuhr"
+    ],
+    "brief": "Zwei Größen sind abhängig, wenn die Kenntnis der einen Information über die Verteilung der anderen liefert.",
+    "detail": "Wer dieselben Bedarfswerte anders mit den Zufuhren paart, kann einen anderen Anteil unzureichender Zufuhren erhalten.",
+    "links": [
+      "11/correlation",
+      "11/probability"
+    ],
+    "related": [
+      "probability-approach",
+      "cut-point-method"
+    ]
+  },
+  {
+    "id": "intake-adjustment",
+    "term": "Korrektur der Tagesstreuung",
+    "aliases": [
+      "Bereinigung der Zufuhrverteilung"
+    ],
+    "brief": "Statistisches Verfahren, das aus einzelnen Verzehrstagen die Verteilung der üblichen Zufuhr in einer Gruppe schätzt.",
+    "detail": "Wiederholte Beobachtungen helfen, Tagesschwankungen von Unterschieden zwischen Personen zu trennen.",
+    "links": [
+      "11/adjustment",
+      "11/variance",
+      "11/study"
+    ],
+    "related": [
+      "within-person-variation",
+      "usual-intake"
+    ]
+  },
+  {
+    "id": "nhanes",
+    "term": "US-Gesundheits- und Ernährungserhebung",
+    "aliases": [
+      "NHANES",
+      "National Health and Nutrition Examination Survey"
+    ],
+    "brief": "Ein US-Erhebungsprogramm, das Interviews mit Untersuchungen und Messungen verbindet.",
+    "detail": "Labor 11 zeigt, wie die Einbeziehung angereicherter Lebensmittel und Präparate die Auswertung der Vitamin-C-Zufuhr verändert.",
+    "links": [
+      "11/study",
+      "11/sources"
+    ],
+    "related": [
+      "dietary-recall",
+      "intake-adjustment",
+      "total-intake"
+    ]
+  },
+  {
+    "id": "bls",
+    "term": "Bundeslebensmittelschlüssel",
+    "aliases": [
+      "BLS",
+      "BLS 4.0",
+      "Deutsche Nährstoffdatenbank",
+      "Max Rubner-Institut"
+    ],
+    "brief": "Deutsche Datenbank des Max Rubner-Instituts zur Zusammensetzung von Lebensmitteln und Gerichten.",
+    "detail": "Die Labore 12 und 13 verwenden Version 4.0 mit 7.140 Lebensmitteln und 138 Komponenten je Eintrag.",
+    "links": [
+      "12/sources",
+      "12",
+      "13/basket"
+    ],
+    "related": [
+      "food-code",
+      "preparation-state",
+      "food-value"
+    ]
+  },
+  {
+    "id": "food-code",
+    "term": "BLS-Code",
+    "aliases": [
+      "Lebensmittelcode",
+      "Lebensmittelschlüssel"
+    ],
+    "brief": "Kennung für einen bestimmten Lebensmitteleintrag in einer Version des Bundeslebensmittelschlüssels.",
+    "detail": "H730132 bezeichnet in BLS 4.0 gekochte Linsen. Über den Code findest du denselben Eintrag in beiden Sprachfassungen.",
+    "links": [
+      "12",
+      "12/sources",
+      "13/basket"
+    ],
+    "related": [
+      "bls",
+      "preparation-state"
+    ]
+  },
+  {
+    "id": "food-value",
+    "term": "Nährstoffgehalt",
+    "aliases": [
+      "Tabellenwert",
+      "Lebensmittelzusammensetzung"
+    ],
+    "brief": "Menge eines Nährstoffs in einer angegebenen Menge eines Lebensmittels.",
+    "detail": "Die Herkunft im Lebensmittelprofil zeigt etwa, ob ein Wert gemessen oder berechnet wurde.",
+    "links": [
+      "12/method",
+      "12/sources",
+      "11/bias"
+    ],
+    "related": [
+      "bls",
+      "comparison-basis",
+      "missing-value"
+    ]
+  },
+  {
+    "id": "comparison-basis",
+    "term": "Bezugsgröße",
+    "aliases": [
+      "Vergleichsbasis",
+      "Pro 100 g",
+      "Pro 100 kcal"
+    ],
+    "brief": "Die festgelegte Größe, auf die sich ein Wert bezieht.",
+    "detail": "Je 100 g vergleichst du gleiche Massen, je 100 kcal gleiche Energiemengen. Der Wechsel kann die Reihenfolge der Lebensmittel ändern.",
+    "links": [
+      "12/method",
+      "11/portion",
+      "11/label"
+    ],
+    "related": [
+      "portion-size",
+      "food-value",
+      "nutrient-density"
+    ]
+  },
+  {
+    "id": "nutrient-density",
+    "term": "Nährstoffdichte",
+    "aliases": [
+      "Nährstoff je 100 kcal"
+    ],
+    "brief": "Menge eines bestimmten Nährstoffs im Verhältnis zur gelieferten Energie eines Lebensmittels.",
+    "detail": "100 g gekochte Linsen liefern im BLS rund 9,08 g Protein und 119 kcal. Das ergibt rund 7,63 g Protein pro 100 kcal.",
+    "links": [
+      "12/method",
+      "13/balance"
+    ],
+    "related": [
+      "comparison-basis",
+      "food-ranking"
+    ]
+  },
+  {
+    "id": "portion-size",
+    "term": "Portionsgröße",
+    "aliases": [
+      "Portion",
+      "Verzehrmenge"
+    ],
+    "brief": "Menge eines Lebensmittels oder Getränks, die für eine Mahlzeit oder einen Vergleich angesetzt wird.",
+    "detail": "Im Explorer starten Portionen bei 100 g. Trägst du 150 g ein, steigt die berechnete Nährstoffmenge um die Hälfte.",
+    "links": [
+      "11/portion",
+      "12/method",
+      "13/basket"
+    ],
+    "related": [
+      "edible-portion",
+      "comparison-basis",
+      "food-value"
+    ]
+  },
+  {
+    "id": "edible-portion",
+    "term": "Essbarer Anteil",
+    "aliases": [
+      "Verzehrgewicht"
+    ],
+    "brief": "Der Teil des Lebensmittels, der nach dem Entfernen ungenutzter Bestandteile zum Essen übrig bleibt.",
+    "detail": "Für einen Eintrag zu abgetropften Bohnen zählt das Gewicht der Bohnen ohne die abgegossene Flüssigkeit.",
+    "links": [
+      "12/method",
+      "13/basket"
+    ],
+    "related": [
+      "portion-size",
+      "preparation-state",
+      "food-basket"
+    ]
+  },
+  {
+    "id": "preparation-state",
+    "term": "Zubereitungszustand",
+    "aliases": [
+      "Rohgewicht",
+      "Gargewicht",
+      "Gekocht",
+      "Abgetropft"
+    ],
+    "brief": "Die Form des Lebensmittels, für die ein Datenbankwert gilt, etwa roh, gekocht oder abgetropft.",
+    "detail": "Trockene Linsen nehmen beim Kochen Wasser auf. 100 g gekochte und 100 g trockene Linsen liefern deshalb unterschiedliche Nährstoffmengen.",
+    "links": [
+      "12/method",
+      "13/basket"
+    ],
+    "related": [
+      "food-code",
+      "edible-portion",
+      "food-value"
+    ]
+  },
+  {
+    "id": "limit-of-detection",
+    "term": "Nachweisgrenze",
+    "aliases": [
+      "LOD",
+      "Limit of Detection"
+    ],
+    "brief": "Niedrigster Gehalt, den ein Messverfahren unter vorgegebenen Bedingungen verlässlich von einem Leerwert unterscheiden kann.",
+    "detail": "Eine Angabe unterhalb dieser Grenze lässt offen, ob eine kleine Menge vorhanden ist.",
+    "links": [
+      "12/method",
+      "13/balance"
+    ],
+    "related": [
+      "limit-of-quantification",
+      "trace-amount",
+      "missing-value"
+    ]
+  },
+  {
+    "id": "limit-of-quantification",
+    "term": "Bestimmungsgrenze",
+    "aliases": [
+      "LOQ",
+      "Limit of Quantification"
+    ],
+    "brief": "Niedrigster Gehalt, den ein Verfahren mit festgelegter Genauigkeit und Präzision beziffern kann.",
+    "detail": "Unterhalb dieser Grenze kann ein Stoff bereits nachweisbar sein, ohne dass seine Menge zuverlässig feststeht.",
+    "links": [
+      "12/method",
+      "13/balance"
+    ],
+    "related": [
+      "limit-of-detection",
+      "trace-amount",
+      "known-subtotal"
+    ]
+  },
+  {
+    "id": "trace-amount",
+    "term": "Spurenangabe",
+    "aliases": [
+      "TR",
+      "Spuren"
+    ],
+    "brief": "Das Kürzel TR im BLS kennzeichnet geringe Mengen ohne genauen Zahlenwert.",
+    "detail": "Der Explorer vergibt dafür keinen Rang. Im Plan bleibt die genaue Summe offen.",
+    "links": [
+      "12/method",
+      "13/balance"
+    ],
+    "related": [
+      "missing-value",
+      "known-subtotal"
+    ]
+  },
+  {
+    "id": "missing-value",
+    "term": "Fehlender Wert",
+    "aliases": [
+      "Datenlücke",
+      "Fehlende Angabe"
+    ],
+    "brief": "Ein Strich in den BLS-Daten bedeutet, dass für die Komponente kein Wert vorliegt.",
+    "detail": "Die Zahl null dagegen ist eine Mengenangabe und kann in die Rechnung eingehen.",
+    "links": [
+      "12/method",
+      "13/balance"
+    ],
+    "related": [
+      "trace-amount",
+      "known-subtotal",
+      "limit-of-detection"
+    ]
+  },
+  {
+    "id": "food-ranking",
+    "term": "Nährstoffrangliste",
+    "aliases": [
+      "Rangfolge",
+      "Ranking"
+    ],
+    "brief": "Reihenfolge von Lebensmitteln nach dem Gehalt eines ausgewählten Nährstoffs auf derselben Bezugsbasis.",
+    "detail": "Der Explorer ordnet die Werte vor der Rundung. Identische Werte teilen sich einen Rang.",
+    "links": [
+      "12",
+      "12/method"
+    ],
+    "related": [
+      "comparison-basis",
+      "nutrient-density",
+      "missing-value"
+    ]
+  },
+  {
+    "id": "reference-profile",
+    "term": "Referenzprofil",
+    "aliases": [
+      "Planprofil",
+      "Profil"
+    ],
+    "brief": "Die Einstellungen, mit denen das Planungslabor die Vergleichswerte für eine Person auswählt oder berechnet.",
+    "detail": "Das Bezugsgewicht beeinflusst den Proteinwert, die gewählte Phytatzufuhr den Vergleichswert für Zink.",
+    "links": [
+      "13/setup",
+      "11/stages",
+      "11/zinc"
+    ],
+    "related": [
+      "reference-group",
+      "plan-target"
+    ]
+  },
+  {
+    "id": "food-basket",
+    "term": "Warenkorb",
+    "aliases": [
+      "Lebensmittelauswahl"
+    ],
+    "brief": "Liste der Lebensmittel und essbaren Mengen, die für den gesamten Planungszeitraum vorgesehen sind.",
+    "detail": "Änderst du bei gleichem Warenkorb den Zeitraum von sieben auf vierzehn Tage, halbiert sich der Beitrag pro Tag.",
+    "links": [
+      "13/basket",
+      "13/setup",
+      "12/method"
+    ],
+    "related": [
+      "edible-portion",
+      "daily-average",
+      "plan-balance"
+    ]
+  },
+  {
+    "id": "daily-average",
+    "term": "Tagesmittel",
+    "aliases": [
+      "Tagesdurchschnitt",
+      "Durchschnitt pro Tag"
+    ],
+    "brief": "Gesamtmenge in einem Zeitraum geteilt durch alle Tage dieses Zeitraums.",
+    "detail": "700 g für sieben Tage ergeben im Mittel 100 g pro Tag. Einzelne Tage können deutlich davon abweichen.",
+    "links": [
+      "13/balance",
+      "11/usual",
+      "11/variance"
+    ],
+    "related": [
+      "food-basket",
+      "usual-intake",
+      "arithmetic-mean"
+    ]
+  },
+  {
+    "id": "plan-target",
+    "term": "Planwert",
+    "aliases": [
+      "Tagesziel",
+      "Zielwert"
+    ],
+    "brief": "Vergleichsmenge für die gewählte Dauer und das Referenzprofil des Plans.",
+    "detail": "Bei einem Zielbereich berechnet das Labor die Prozentanzeige relativ zum unteren Ende. Bei einer Obergrenze zeigt sie, wie weit die Grenze ausgeschöpft ist.",
+    "links": [
+      "13/balance",
+      "13/setup",
+      "11/authorities"
+    ],
+    "related": [
+      "reference-profile",
+      "dietary-reference-value",
+      "plan-balance"
+    ]
+  },
+  {
+    "id": "plan-balance",
+    "term": "Nährstoffbilanz im Plan",
+    "aliases": [
+      "Bilanz",
+      "Bedarfsdeckung",
+      "Zielerreichung",
+      "Offenes Ziel"
+    ],
+    "brief": "Vergleich der berechneten Beiträge aus dem Warenkorb mit den Planwerten für denselben Zeitraum.",
+    "detail": "Eine rechnerische Lücke zeigt, wie viel bis zum Ziel fehlt. Ob ein Mangel vorliegt, lässt sich daraus allein nicht ableiten.",
+    "links": [
+      "13/balance",
+      "11/verdict"
+    ],
+    "related": [
+      "plan-target",
+      "known-subtotal",
+      "nutritional-status"
+    ]
+  },
+  {
+    "id": "known-subtotal",
+    "term": "Bekannte Teilsumme",
+    "aliases": [
+      "Mindestmenge",
+      "Unvollständige Bilanz"
+    ],
+    "brief": "Summe der bezifferbaren Beiträge, solange für mindestens ein Lebensmittel die genaue Menge eines Nährstoffs offenbleibt.",
+    "detail": "Das Zeichen ≥ bedeutet „mindestens“. Schon die bekannte Menge kann eine Grenze überschreiten.",
+    "links": [
+      "13/balance",
+      "12/method"
+    ],
+    "related": [
+      "plan-balance",
+      "trace-amount",
+      "missing-value"
+    ]
+  }
+]

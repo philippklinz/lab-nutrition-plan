@@ -92,7 +92,7 @@
       if (db.foods.has(code) && validSize(+size)) state.portions.set(code, +size);
     }
     autoScope = false;
-    refresh();
+    refresh({ keepAnchor: ['#method', '#sources'].includes(location.hash) });
   }
 
   function save() {
@@ -367,7 +367,7 @@
     }
   }
 
-  function refresh() {
+  function refresh({ keepAnchor = false } = {}) {
     results = rank(db, state, lang);
     const pages = Math.ceil(results.rows.length / pageSize);
     state.page = Math.min(state.page, Math.max(0, pages - 1));
@@ -380,7 +380,7 @@
     showProfile();
     showPicks();
     if ($('comparison').open) showComparison();
-    save();
+    if (!keepAnchor) save();
   }
 
   function changePage(step) {
@@ -526,6 +526,7 @@
       bind();
       $('workspace').hidden = false;
       $('status').hidden = true;
+      if (['#method', '#sources'].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
     } catch (error) {
       console.error(error);
       $('status').textContent = t.error;

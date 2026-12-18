@@ -95,4 +95,11 @@
     <path d="M86 13V29M154 13V29" stroke-width="5"/>
     <path d="M77 53L81 57L89 48M77 72L81 76L89 67M101 53H161M101 72H144"/>
   </symbol>
+
+  <symbol id="handbook" viewBox="0 0 240 104">
+    <path d="M37 24h9v-9h49q16 0 25 8 9-8 25-8h49v9h9v63h-63q-14 0-20 5-6-5-20-5H37Z" fill="currentColor" fill-opacity=".08"/>
+    <path d="M46 24v54h50q15 0 24 7 9-7 24-7h50V24M120 23v62M59 30h32M59 40h45M59 50h45M59 60h26"/>
+    <path d="M135 65V30m0 35h46m-40-8 13-14 9 5 15-19" stroke-width="2.5"/>
+    <path d="M105 16v19l-5-4-5 4V16" fill="currentColor" fill-opacity=".22"/>
+  </symbol>
 </svg>

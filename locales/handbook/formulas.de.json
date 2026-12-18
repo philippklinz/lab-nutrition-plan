@@ -1,0 +1,573 @@
+[
+  {
+    "id": "portion",
+    "title": "Nährstoffmenge pro Portion",
+    "expression": "Q = c × m / 100",
+    "intro": "Wie viele Milligramm stecken in der gewogenen Portion? Gehalt und Gewicht müssen sich auf denselben Zustand beziehen, etwa jeweils auf gegarte Bohnen.",
+    "labels": [
+      "Gehalt je 100 g",
+      "Portionsgewicht"
+    ],
+    "derivation": "Die Portion enthält m / 100 Einheiten zu je 100 g. Multipliziere diese Zahl mit dem Tabellenwert c.",
+    "example": "150 g sind anderthalbmal 100 g. Bei 12 mg je 100 g liefert die Portion 18 mg.",
+    "links": [
+      "11/portion",
+      "12",
+      "13/basket"
+    ],
+    "aliases": [
+      "Portionsgröße",
+      "100 g",
+      "Dreisatz",
+      "BLS"
+    ]
+  },
+  {
+    "id": "daily-average",
+    "title": "Tagesmittel im Plan",
+    "expression": "A = Q / d",
+    "intro": "Verteile die Summe der Folat-Äquivalente (DFE) auf die Tage im Plan. Das Mittel zeigt keine Schwankungen zwischen Tagen.",
+    "labels": [
+      "Gesamtmenge",
+      "Anzahl der Tage"
+    ],
+    "derivation": "Ein gleichmäßiger Plan mit d Tagen und je A pro Tag ergibt Q = d × A. Teile die Summe durch d.",
+    "example": "1 848 µg DFE in sieben Tagen ergeben im Mittel 264 µg DFE pro Tag.",
+    "links": [
+      "11/usual",
+      "13/balance"
+    ],
+    "aliases": [
+      "Durchschnitt",
+      "Folat",
+      "B9",
+      "Wochenplan"
+    ]
+  },
+  {
+    "id": "coverage",
+    "title": "Anteil am Planwert",
+    "expression": "p = 100 × A / R",
+    "intro": "Vergleiche das Tagesmittel mit einem Referenzwert in derselben Einheit. Das Beispiel nutzt die EFSA-Referenzzufuhr für Folat bei Erwachsenen außerhalb von Schwangerschaft und Stillzeit.",
+    "labels": [
+      "Tagesmittel",
+      "Referenzwert"
+    ],
+    "derivation": "A / R ist der Anteil des Referenzwerts. Multipliziere ihn mit 100 für Prozent. Daraus allein lässt sich kein individueller Mangel ableiten.",
+    "example": "264 µg Folat-Äquivalente (DFE) pro Tag entsprechen 80 % von 330 µg DFE pro Tag.",
+    "links": [
+      "11/planning",
+      "07/folate",
+      "13/balance"
+    ],
+    "aliases": [
+      "Bedarfsdeckung",
+      "Deckungsgrad",
+      "Folsäure",
+      "B9",
+      "PRI"
+    ],
+    "sources": [
+      {
+        "title": "EFSA · Folat-Äquivalente und Referenzwerte",
+        "url": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "nutrient-density",
+    "title": "Nährstoffdichte je 100 kcal",
+    "expression": "D = 100 × Q / E",
+    "intro": "Vergleiche zwei Lebensmittel bei gleichem Energiegehalt. Für ein Lebensmittel ohne Energie ist diese Kennzahl nicht definiert.",
+    "labels": [
+      "Nährstoffmenge",
+      "Energie der Portion"
+    ],
+    "derivation": "Teile die Milligramm durch die Kilokalorien derselben Portion. Multipliziere den Wert für 1 kcal mit 100.",
+    "example": "12 mg in einer Portion mit 150 kcal entsprechen 8 mg je 100 kcal.",
+    "links": [
+      "12",
+      "13/balance"
+    ],
+    "aliases": [
+      "Nährstoffgehalt",
+      "Ranking",
+      "Lebensmittel-Explorer"
+    ]
+  },
+  {
+    "id": "energy-density",
+    "title": "Energiedichte",
+    "expression": "D = E / m",
+    "intro": "Wie viel Energie liefert ein Gramm eines Lebensmittels? Nutze die essbare Masse und die Energie derselben Portion.",
+    "labels": [
+      "Energie der Portion",
+      "Essbare Masse"
+    ],
+    "derivation": "Die Masse m multipliziert mit den Kilokalorien pro Gramm ergibt E. Löse nach der Energiedichte D auf.",
+    "example": "240 kcal in 150 g ergeben 1,6 kcal/g. Das sind 160 kcal je 100 g.",
+    "links": [
+      "05/portion",
+      "12"
+    ],
+    "aliases": [
+      "Kaloriendichte",
+      "Brennwert"
+    ]
+  },
+  {
+    "id": "food-energy",
+    "title": "Brennwert aus vier Nährstoffgruppen",
+    "expression": "E = 4 × (C + P) + 9 × F + 2 × B",
+    "intro": "Berechne den Energiebeitrag aus Kohlenhydraten ohne Polyole, Protein, gewöhnlichem Fett und Ballaststoffen. Weitere Energieträger wie Alkohol bleiben außen vor.",
+    "labels": [
+      "Kohlenhydrate ohne Polyole",
+      "Protein",
+      "Fett",
+      "Ballaststoffe"
+    ],
+    "derivation": "Multipliziere jede Masse mit ihrem EU-Faktor in kcal/g und addiere die Beiträge. Zähle Ballaststoffe separat von den Kohlenhydraten.",
+    "example": "40 g Kohlenhydrate, 15 g Protein, 10 g Fett und 5 g Ballaststoffe liefern zusammen 160 + 60 + 90 + 10 = 320 kcal.",
+    "links": [
+      "03/food",
+      "05/portion",
+      "09/label"
+    ],
+    "aliases": [
+      "Makronährstoffe",
+      "Kalorien",
+      "Eiweiß",
+      "Energiefaktoren"
+    ],
+    "sources": [
+      {
+        "title": "EU 1169/2011 · Anhang XIV",
+        "url": "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?uri=CELEX:32011R1169"
+      }
+    ]
+  },
+  {
+    "id": "fat-share",
+    "title": "Energieanteil von Fett",
+    "expression": "p = 100 × 9 × F / E",
+    "intro": "Welcher Anteil der Gesamtenergie stammt aus Fett? Die Fettenergie darf die Gesamtenergie für dieselbe Menge nicht übersteigen.",
+    "labels": [
+      "Fett",
+      "Gesamtenergie"
+    ],
+    "derivation": "Ein Gramm gewöhnliches Fett zählt mit 9 kcal. Teile den Fettbeitrag durch die gesamte Energie und rechne in Prozent um.",
+    "example": "70 g Fett liefern 630 kcal. Von insgesamt 2 100 kcal sind das 30 %.",
+    "links": [
+      "05/portion",
+      "11/range",
+      "13/balance"
+    ],
+    "aliases": [
+      "Energieprozent",
+      "Fettanteil",
+      "E%"
+    ],
+    "sources": [
+      {
+        "title": "EU 1169/2011 · Anhang XIV",
+        "url": "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?uri=CELEX:32011R1169"
+      }
+    ]
+  },
+  {
+    "id": "carbohydrate-mass",
+    "title": "Kohlenhydrate aus Energieprozent",
+    "expression": "C = E × (p / 100) / 4",
+    "intro": "Rechne einen gewählten Energieanteil in Gramm Kohlenhydrate um. Der Faktor gilt für verwertbare Kohlenhydrate ohne Polyole.",
+    "labels": [
+      "Gesamtenergie",
+      "Energieanteil"
+    ],
+    "derivation": "E × p / 100 ergibt die Energie aus Kohlenhydraten. Teile diese durch 4 kcal/g für die Masse.",
+    "example": "50 % von 2 100 kcal sind 1 050 kcal. Das entspricht 262,5 g Kohlenhydraten.",
+    "links": [
+      "04/labels",
+      "11/range",
+      "13/balance"
+    ],
+    "aliases": [
+      "E%",
+      "Kohlenhydratmenge",
+      "Zucker",
+      "Stärke"
+    ],
+    "sources": [
+      {
+        "title": "EU 1169/2011 · Anhang XIV",
+        "url": "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?uri=CELEX:32011R1169"
+      }
+    ]
+  },
+  {
+    "id": "daily-expenditure",
+    "title": "Tagesumsatz aus Grundumsatz und PAL",
+    "expression": "T = BMR × PAL",
+    "intro": "Schätze den gesamten Energieumsatz eines Tages mit dem Aktivitätsniveau PAL. Der Faktor erfasst den ganzen Tag einschließlich der Ruhephasen.",
+    "labels": [
+      "Grundumsatz",
+      "Aktivitätsniveau"
+    ],
+    "derivation": "PAL ist der Quotient aus Tagesumsatz T und Grundumsatz BMR für denselben Zeitraum. Multipliziere beide Seiten mit BMR.",
+    "example": "Bei einem Grundumsatz von 1 500 kcal pro Tag und PAL 1,6 ergeben sich 2 400 kcal pro Tag.",
+    "links": [
+      "03/factors",
+      "03/schedule",
+      "11/energy"
+    ],
+    "aliases": [
+      "Energiebedarf",
+      "Gesamtumsatz",
+      "BMR",
+      "Physical Activity Level"
+    ],
+    "sources": [
+      {
+        "title": "FAO/WHO/UNU · Energieumsatz bei Erwachsenen",
+        "url": "https://www.fao.org/4/y5686e/y5686e07.htm"
+      }
+    ]
+  },
+  {
+    "id": "energy-balance",
+    "title": "Energiebilanz eines Tages",
+    "expression": "ΔE = I − T",
+    "intro": "Bestimme die Änderung der Energiespeicher aus Zufuhr und Umsatz. Für eine Gewichtsprognose reicht diese Rechnung allein nicht aus.",
+    "labels": [
+      "Verwertbare Energiezufuhr",
+      "Gesamtumsatz"
+    ],
+    "derivation": "Der Anteil der verwertbaren Energie, der nach dem Umsatz übrig bleibt, erhöht die Speicher. Bei negativem Saldo geben die Speicher Energie ab.",
+    "example": "2 100 kcal Zufuhr und 2 400 kcal Umsatz ergeben eine Bilanz von −300 kcal für diesen Tag.",
+    "links": [
+      "03/balance",
+      "03/stores",
+      "03/adaptation"
+    ],
+    "aliases": [
+      "Energiedefizit",
+      "Energieüberschuss",
+      "Kalorienbilanz"
+    ]
+  },
+  {
+    "id": "daily-power",
+    "title": "Mittlere Leistung über 24 Stunden",
+    "expression": "P = E × 4 184 / 86 400",
+    "intro": "Drücke den Energieumsatz über genau einen Tag als durchschnittliche Leistung aus. Kurze Leistungsspitzen sind im Mittel nicht erkennbar.",
+    "labels": [
+      "Energie in 24 Stunden"
+    ],
+    "derivation": "Ein Tag hat 24 × 60 × 60 Sekunden. Rechne Kilokalorien mit 4 184 J/kcal in Joule um und teile durch die Sekunden. Ein Watt entspricht einem Joule pro Sekunde.",
+    "example": "2 160 kcal in 24 Stunden entsprechen einer mittleren Leistung von 104,6 W.",
+    "links": [
+      "03/units",
+      "03/power",
+      "03/schedule"
+    ],
+    "aliases": [
+      "Watt",
+      "Joule",
+      "Kilokalorien",
+      "Energieumsatz"
+    ]
+  },
+  {
+    "id": "protein-reference",
+    "title": "Referenzzufuhr für Protein",
+    "expression": "P = 0,83 × m",
+    "intro": "Die EFSA gibt für gesunde Erwachsene außerhalb von Schwangerschaft und Stillzeit eine Referenzzufuhr pro Kilogramm Körpergewicht an. Sie dient als Vergleichswert für die Bevölkerungsgruppe.",
+    "labels": [
+      "Körpermasse"
+    ],
+    "derivation": "Multipliziere 0,83 g Protein je Kilogramm und Tag mit der Masse in Kilogramm. Die Kilogramm kürzen sich heraus.",
+    "example": "Bei einer Beispielmasse von 60 kg ergibt sich ein Referenzwert von 49,8 g Protein pro Tag.",
+    "links": [
+      "11/protein",
+      "06/portions",
+      "13/balance"
+    ],
+    "aliases": [
+      "Proteinbedarf",
+      "Eiweißbedarf",
+      "PRI",
+      "EFSA"
+    ],
+    "sources": [
+      {
+        "title": "EFSA · Referenzzufuhr für Protein",
+        "url": "https://www.efsa.europa.eu/en/press/news/120209"
+      }
+    ]
+  },
+  {
+    "id": "nitrogen-balance",
+    "title": "Stickstoffbilanz",
+    "expression": "ΔN = P / 6,25 − U − L",
+    "intro": "Schätze die Nettobilanz von Stickstoff im ganzen Körper. Erfasse die Verluste über den Urin und alle übrigen Wege im gleichen Zeitraum.",
+    "labels": [
+      "Nahrungsprotein",
+      "Stickstoff im Urin",
+      "Sonstige Stickstoffverluste"
+    ],
+    "derivation": "Das Modell nimmt 16 % Stickstoff im Protein an. Daher entspricht P / 6,25 der Stickstoffzufuhr. Der tatsächliche Anteil hängt von der Proteinquelle ab.",
+    "example": "75 g Protein liefern rechnerisch 12 g Stickstoff. Bei Verlusten von 10 g über den Urin und 2 g über andere Wege bleibt die Bilanz bei null.",
+    "links": [
+      "06/balance",
+      "11/balance",
+      "11/protein"
+    ],
+    "aliases": [
+      "Stickstoffzufuhr",
+      "Proteinbilanz",
+      "Eiweiß"
+    ],
+    "sources": [
+      {
+        "title": "FAO · Berechnung aus Stickstoff",
+        "url": "https://www.fao.org/4/y5022e/y5022e03.htm"
+      }
+    ]
+  },
+  {
+    "id": "glycaemic-load",
+    "title": "Glykämische Last einer Portion",
+    "expression": "GL = GI × C / 100",
+    "intro": "Verbinde den glykämischen Index auf der Glukoseskala mit der Menge verfügbarer Kohlenhydrate. Die Last sagt keinen individuellen Blutzuckerverlauf voraus.",
+    "labels": [
+      "Glykämischer Index",
+      "Verfügbare Kohlenhydrate"
+    ],
+    "derivation": "Glukose hat den Referenzindex 100. Teile den Index des Lebensmittels durch 100 und multipliziere mit den Gramm verfügbarer Kohlenhydrate einer Portion.",
+    "example": "Bei einem GI von 55 und 20 g verfügbaren Kohlenhydraten ergibt sich eine glykämische Last von 11.",
+    "links": [
+      "04/index",
+      "04/load",
+      "04/portions"
+    ],
+    "aliases": [
+      "GL",
+      "GI",
+      "Blutzucker"
+    ],
+    "sources": [
+      {
+        "title": "Universität Sydney · Glykämische Last",
+        "url": "https://glycemicindex.com/2014/05/update-with-dr-alan-barclay-5/"
+      }
+    ]
+  },
+  {
+    "id": "salt-equivalent",
+    "title": "Salzäquivalent aus Natrium",
+    "expression": "m = 2,5 × Na / 1 000",
+    "intro": "Die EU-Nährwerttabelle zählt das gesamte Natrium als Salzäquivalent. Die Menge an zugesetztem Kochsalz bleibt dabei offen.",
+    "labels": [
+      "Gesamtes Natrium"
+    ],
+    "derivation": "Multipliziere die Natriummasse mit dem Kennzeichnungsfaktor 2,5. Teile die erhaltenen Milligramm durch 1 000 für Gramm.",
+    "example": "800 mg Natrium entsprechen einer Salzangabe von 2 g. Umgekehrt sind 1 g Salz auf dem Etikett 400 mg Natrium.",
+    "links": [
+      "08/label",
+      "10/label",
+      "13/balance"
+    ],
+    "aliases": [
+      "NaCl",
+      "Kochsalz",
+      "Salzgehalt"
+    ],
+    "sources": [
+      {
+        "title": "EU 1169/2011 · Anhang I Nr. 11",
+        "url": "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?uri=CELEX:32011R1169"
+      }
+    ]
+  },
+  {
+    "id": "water-balance",
+    "title": "Wasserbilanz eines Tages",
+    "expression": "ΔV = D + F + M − L",
+    "intro": "Zur täglichen Wasserzufuhr aus Getränken und Speisen kommt Wasser aus dem Stoffwechsel hinzu. Die Bilanz beschreibt die Änderung des Körperwassers.",
+    "labels": [
+      "Getränke",
+      "Wasser in Speisen",
+      "Oxidationswasser",
+      "Gesamte Wasserverluste"
+    ],
+    "derivation": "Addiere die drei Zuflüsse und ziehe die Verluste über Urin, Haut, Atemluft und Stuhl ab. Auch bei einer Bilanz von null wird Wasser ausgetauscht.",
+    "example": "1,5 L aus Getränken, 0,7 L aus Speisen und 0,3 L Oxidationswasser gleichen 2,5 L Verlust aus.",
+    "links": [
+      "10/day",
+      "10/turnover",
+      "10/reference"
+    ],
+    "aliases": [
+      "Flüssigkeitsbilanz",
+      "Trinkmenge",
+      "Stoffwechselwasser"
+    ]
+  },
+  {
+    "id": "absorption",
+    "title": "Resorbierte Nährstoffmenge",
+    "expression": "A = Q × p / 100",
+    "intro": "Wie viel eines gegessenen Nährstoffs gelangt aus dem Darm in den Körper? Die Resorptionsquote ist eine Annahme für dieses Beispiel.",
+    "labels": [
+      "Verzehrte Menge",
+      "Resorptionsquote"
+    ],
+    "derivation": "Teile die Prozentzahl durch 100 und multipliziere diesen Anteil mit der verzehrten Menge. Spätere Verluste im Körper bleiben unberücksichtigt.",
+    "example": "Bei 10 mg Zufuhr und 30 % Resorption nimmt der Körper 3 mg auf.",
+    "links": [
+      "11/absorption",
+      "08/availability",
+      "01/area"
+    ],
+    "aliases": [
+      "Aufnahme",
+      "Bioverfügbarkeit",
+      "Absorption"
+    ]
+  },
+  {
+    "id": "concentration",
+    "title": "Stoffmengenkonzentration",
+    "expression": "c = n / V",
+    "intro": "Wie viele Millimol eines gelösten Stoffs entfallen auf einen Liter der Lösung? Setze das Endvolumen der gut durchmischten Lösung ein.",
+    "labels": [
+      "Stoffmenge",
+      "Lösungsvolumen"
+    ],
+    "derivation": "Die Stoffmenge n ist das Produkt aus Konzentration und Volumen. Teile n durch V. Bei gleicher Stoffmenge halbiert doppeltes Volumen die Konzentration.",
+    "example": "4 mmol in 0,5 L Lösung ergeben 8 mmol/L.",
+    "links": [
+      "01/diffusion",
+      "08/concentration",
+      "10/concentration"
+    ],
+    "aliases": [
+      "Molarität",
+      "Verdünnung",
+      "Millimol"
+    ]
+  },
+  {
+    "id": "vitamin-retention",
+    "title": "Vitaminerhalt beim Garen",
+    "expression": "R = 100 × (m₂ × c₂) / (m₁ × c₁)",
+    "intro": "Vergleiche dieselbe Gemüseportion vor und nach dem Garen. Wasserverlust kann den Gehalt je 100 g erhöhen, während die gesamte Vitaminmenge sinkt.",
+    "labels": [
+      "Rohgewicht",
+      "Gehalt roh",
+      "Gargewicht",
+      "Gehalt gegart"
+    ],
+    "derivation": "Das Produkt aus Masse und Gehalt, geteilt durch 100, ergibt die Vitaminmenge in Milligramm. Im Verhältnis beider Mengen kürzt sich der Faktor 1/100 heraus.",
+    "example": "200 g rohe Paprika mit 50 mg Vitamin C je 100 g liefern 100 mg. Nach dem Garen bleiben 150 g mit 60 mg je 100 g, also 90 mg oder 90 %.",
+    "links": [
+      "07/retention",
+      "12"
+    ],
+    "aliases": [
+      "Retention",
+      "Garverlust",
+      "Vitamin C",
+      "Kochen"
+    ],
+    "sources": [
+      {
+        "title": "USDA · Nährstofferhalt",
+        "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/retn06.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "folate-equivalents",
+    "title": "Folat-Äquivalente aus Nahrungsfolat und Folsäure",
+    "expression": "DFE = F + 1,7 × A",
+    "intro": "Vitamin B₉ kommt in Lebensmitteln als Folat vor. Für zugesetzte Folsäure, die mit einer Mahlzeit aufgenommen wird, verwendet die EFSA einen anderen Faktor.",
+    "labels": [
+      "Natürliches Nahrungsfolat",
+      "Folsäure mit dem Essen"
+    ],
+    "derivation": "Folsäure ist im Mittel besser verfügbar. Zähle jedes µg Nahrungsfolat einfach und jedes µg Folsäure mit dem Faktor 1,7. Bereits als DFE angegebene Werte sind fertig umgerechnet. Für nüchtern eingenommene Präparate gilt diese Rechnung nicht.",
+    "example": "160 µg natürliches Folat und 100 µg zugesetzte Folsäure ergeben 160 + 170 = 330 µg Folat-Äquivalente (DFE).",
+    "links": [
+      "07/folate",
+      "12",
+      "13/balance"
+    ],
+    "aliases": [
+      "Folatäquivalente",
+      "Folsäure",
+      "Folat",
+      "Vitamin B9",
+      "DFE",
+      "FOL",
+      "FOLAC",
+      "FOLFD"
+    ],
+    "sources": [
+      {
+        "title": "EFSA · Folat-Äquivalente und Referenzwerte",
+        "url": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=73"
+      },
+      {
+        "title": "NIH · Folat und Folsäure",
+        "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/"
+      }
+    ]
+  },
+  {
+    "id": "enzyme-rate",
+    "title": "Anfangsgeschwindigkeit eines Enzyms",
+    "expression": "v₀ = Vₘₐₓ × S / (Kₘ + S)",
+    "intro": "Das Michaelis-Menten-Modell beschreibt hier ein Enzym mit einem Substrat. Zu Beginn bleibt die freie Substratkonzentration nahezu konstant.",
+    "labels": [
+      "Maximale Rate",
+      "Freies Substrat",
+      "Michaelis-Konstante"
+    ],
+    "derivation": "Im einfachen Modell ist der Anteil besetzter aktiver Zentren S / (Kₘ + S). Multipliziere ihn mit der Geschwindigkeit bei voller Belegung.",
+    "example": "Bei S = Kₘ = 2 mmol/L ist die Hälfte der Zentren besetzt. Aus maximal 12 µmol/min werden 6 µmol/min.",
+    "links": [
+      "02/kinetics",
+      "06/kinetics",
+      "04/kinetics"
+    ],
+    "aliases": [
+      "Michaelis-Menten",
+      "Sättigung",
+      "Enzymkinetik",
+      "Km",
+      "Vmax"
+    ]
+  },
+  {
+    "id": "sodium-loss",
+    "title": "Natriumverlust über den Schweiß",
+    "expression": "m = 23 × V × c",
+    "intro": "Berechne die Natriummasse in einer betrachteten Schweißmenge. Das Modell nimmt eine mittlere Natriumkonzentration an und erfasst nur diesen Verlustweg.",
+    "labels": [
+      "Schweißvolumen",
+      "Natriumkonzentration"
+    ],
+    "derivation": "Das Produkt aus Litern und Millimol je Liter ergibt die Stoffmenge in Millimol. Ein Millimol Natrium wiegt rund 23 mg.",
+    "example": "1 L Schweiß mit 40 mmol Natrium je Liter enthält etwa 920 mg Natrium.",
+    "links": [
+      "10/sweat",
+      "10/label",
+      "08/label"
+    ],
+    "aliases": [
+      "Na",
+      "Elektrolyte",
+      "Schwitzen"
+    ]
+  }
+]

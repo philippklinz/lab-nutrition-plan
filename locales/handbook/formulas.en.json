@@ -1,0 +1,570 @@
+[
+  {
+    "id": "portion",
+    "title": "Nutrient amount per serving",
+    "expression": "Q = c × m / 100",
+    "intro": "How many milligrams are in a weighed serving? Match the weight to the food in the table, for instance by using cooked beans for both.",
+    "labels": [
+      "Amount per 100 g",
+      "Serving weight"
+    ],
+    "derivation": "Divide m by 100 to count the 100 g units in the serving. Multiply that number by the listed amount c.",
+    "example": "A 150 g serving is 1.5 times 100 g. At 12 mg per 100 g, it provides 18 mg.",
+    "links": [
+      "11/portion",
+      "12",
+      "13/basket"
+    ],
+    "aliases": [
+      "portion",
+      "serving size",
+      "100 g",
+      "BLS"
+    ]
+  },
+  {
+    "id": "daily-average",
+    "title": "Daily average in a plan",
+    "expression": "A = Q / d",
+    "intro": "Spread a total of dietary folate equivalents (DFE) across all days in the plan. The mean hides differences between days.",
+    "labels": [
+      "Total amount",
+      "Number of days"
+    ],
+    "derivation": "If each of d days supplied A, their sum would be Q = d × A. Divide the total by d to find A.",
+    "example": "A total of 1,848 µg DFE over seven days averages 264 µg DFE per day.",
+    "links": [
+      "11/usual",
+      "13/balance"
+    ],
+    "aliases": [
+      "mean",
+      "folate",
+      "B9",
+      "weekly plan"
+    ]
+  },
+  {
+    "id": "coverage",
+    "title": "Share of a planning target",
+    "expression": "p = 100 × A / R",
+    "intro": "Compare a daily mean with a reference in the same unit. The example uses the EFSA population reference intake for folate in adults outside pregnancy and lactation.",
+    "labels": [
+      "Daily average",
+      "Reference intake"
+    ],
+    "derivation": "A / R gives the fraction of the reference. Multiply by 100 for a percentage. This comparison alone cannot establish deficiency in an individual.",
+    "example": "264 µg dietary folate equivalents (DFE) per day is 80% of 330 µg DFE per day.",
+    "links": [
+      "11/planning",
+      "07/folate",
+      "13/balance"
+    ],
+    "aliases": [
+      "coverage",
+      "folic acid",
+      "B9",
+      "PRI"
+    ],
+    "sources": [
+      {
+        "title": "EFSA · Dietary folate equivalents",
+        "url": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "nutrient-density",
+    "title": "Nutrient density per 100 kcal",
+    "expression": "D = 100 × Q / E",
+    "intro": "Compare two foods on an equal-energy basis. The ratio is undefined for foods with zero energy.",
+    "labels": [
+      "Nutrient amount",
+      "Serving energy"
+    ],
+    "derivation": "Divide milligrams by kilocalories for the same serving. Multiply the result for 1 kcal by 100.",
+    "example": "A serving with 12 mg and 150 kcal provides 8 mg per 100 kcal.",
+    "links": [
+      "12",
+      "13/balance"
+    ],
+    "aliases": [
+      "nutrient content",
+      "ranking",
+      "food explorer"
+    ]
+  },
+  {
+    "id": "energy-density",
+    "title": "Energy density",
+    "expression": "D = E / m",
+    "intro": "How much energy does a gram of this food supply? Use the edible mass and energy of the same serving.",
+    "labels": [
+      "Serving energy",
+      "Edible mass"
+    ],
+    "derivation": "Mass m times kilocalories per gram gives E. Divide E by m to obtain the density D.",
+    "example": "240 kcal in 150 g gives 1.6 kcal/g, or 160 kcal per 100 g.",
+    "links": [
+      "05/portion",
+      "12"
+    ],
+    "aliases": [
+      "calorie density",
+      "energy value"
+    ]
+  },
+  {
+    "id": "food-energy",
+    "title": "Energy from four nutrient groups",
+    "expression": "E = 4 × (C + P) + 9 × F + 2 × B",
+    "intro": "Calculate the energy supplied by carbohydrate excluding polyols, protein, ordinary fat and fibre. Other energy sources such as alcohol are outside this calculation.",
+    "labels": [
+      "Carbohydrate excluding polyols",
+      "Protein",
+      "Fat",
+      "Fibre"
+    ],
+    "derivation": "Multiply each mass by its EU factor in kcal/g and add the contributions. Count fibre separately from carbohydrate.",
+    "example": "40 g carbohydrate, 15 g protein, 10 g fat and 5 g fibre supply 160 + 60 + 90 + 10 = 320 kcal.",
+    "links": [
+      "03/food",
+      "05/portion",
+      "09/label"
+    ],
+    "aliases": [
+      "macronutrients",
+      "calories",
+      "energy factors",
+      "fiber"
+    ],
+    "sources": [
+      {
+        "title": "EU 1169/2011 · Annex XIV",
+        "url": "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?uri=CELEX:32011R1169"
+      }
+    ]
+  },
+  {
+    "id": "fat-share",
+    "title": "Energy share from fat",
+    "expression": "p = 100 × 9 × F / E",
+    "intro": "What fraction of total energy comes from fat? Energy from fat cannot exceed total energy for the same quantity of food.",
+    "labels": [
+      "Fat",
+      "Total energy"
+    ],
+    "derivation": "Each gram of ordinary fat counts as 9 kcal. Divide the fat contribution by total energy and convert the ratio to a percentage.",
+    "example": "70 g fat supplies 630 kcal. This accounts for 30% of 2,100 kcal.",
+    "links": [
+      "05/portion",
+      "11/range",
+      "13/balance"
+    ],
+    "aliases": [
+      "energy percentage",
+      "fat share",
+      "E%"
+    ],
+    "sources": [
+      {
+        "title": "EU 1169/2011 · Annex XIV",
+        "url": "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?uri=CELEX:32011R1169"
+      }
+    ]
+  },
+  {
+    "id": "carbohydrate-mass",
+    "title": "Carbohydrate from energy percentage",
+    "expression": "C = E × (p / 100) / 4",
+    "intro": "Convert a chosen energy share to grams of available carbohydrate. The factor excludes polyols.",
+    "labels": [
+      "Total energy",
+      "Energy share"
+    ],
+    "derivation": "E × p / 100 gives the energy from carbohydrate. Divide this by 4 kcal/g to obtain the mass.",
+    "example": "50% of 2,100 kcal is 1,050 kcal. This corresponds to 262.5 g carbohydrate.",
+    "links": [
+      "04/labels",
+      "11/range",
+      "13/balance"
+    ],
+    "aliases": [
+      "E%",
+      "carbohydrate mass",
+      "sugars",
+      "starch"
+    ],
+    "sources": [
+      {
+        "title": "EU 1169/2011 · Annex XIV",
+        "url": "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?uri=CELEX:32011R1169"
+      }
+    ]
+  },
+  {
+    "id": "daily-expenditure",
+    "title": "Daily expenditure from basal rate and PAL",
+    "expression": "T = BMR × PAL",
+    "intro": "Estimate total daily energy expenditure from physical activity level (PAL). The factor covers the entire day, including rest.",
+    "labels": [
+      "Basal metabolic rate",
+      "Physical activity level"
+    ],
+    "derivation": "PAL is the ratio of total expenditure T to basal metabolic rate BMR over the same period. Multiply both sides by BMR.",
+    "example": "A basal rate of 1,500 kcal per day and a PAL of 1.6 give 2,400 kcal per day.",
+    "links": [
+      "03/factors",
+      "03/schedule",
+      "11/energy"
+    ],
+    "aliases": [
+      "energy requirement",
+      "TDEE",
+      "BMR"
+    ],
+    "sources": [
+      {
+        "title": "FAO/WHO/UNU · Energy requirements of adults",
+        "url": "https://www.fao.org/4/y5686e/y5686e07.htm"
+      }
+    ]
+  },
+  {
+    "id": "energy-balance",
+    "title": "Daily energy balance",
+    "expression": "ΔE = I − T",
+    "intro": "Find the change in energy stores from intake and expenditure. This calculation alone cannot predict body weight.",
+    "labels": [
+      "Metabolisable intake",
+      "Total expenditure"
+    ],
+    "derivation": "Energy left over after expenditure increases the stores. A negative balance means the stores supply energy.",
+    "example": "An intake of 2,100 kcal with expenditure of 2,400 kcal gives a balance of −300 kcal for the day.",
+    "links": [
+      "03/balance",
+      "03/stores",
+      "03/adaptation"
+    ],
+    "aliases": [
+      "energy deficit",
+      "energy surplus",
+      "calorie balance"
+    ]
+  },
+  {
+    "id": "daily-power",
+    "title": "Mean power over 24 hours",
+    "expression": "P = E × 4 184 / 86 400",
+    "intro": "Express energy expenditure over exactly one day as mean power. The average hides brief peaks in power.",
+    "labels": [
+      "Energy in 24 hours"
+    ],
+    "derivation": "A day has 24 × 60 × 60 seconds. Convert kilocalories to joules using 4,184 J/kcal and divide by the number of seconds. One watt equals one joule per second.",
+    "example": "2,160 kcal in 24 hours corresponds to a mean power of 104.6 W.",
+    "links": [
+      "03/units",
+      "03/power",
+      "03/schedule"
+    ],
+    "aliases": [
+      "watt",
+      "joule",
+      "kilocalories",
+      "expenditure"
+    ]
+  },
+  {
+    "id": "protein-reference",
+    "title": "Population reference intake for protein",
+    "expression": "P = 0.83 × m",
+    "intro": "EFSA expresses the population reference intake for healthy adults outside pregnancy and lactation per kilogram of body weight. This is a population benchmark.",
+    "labels": [
+      "Body mass"
+    ],
+    "derivation": "Multiply 0.83 g of protein per kilogram per day by mass in kilograms. The kilograms cancel.",
+    "example": "For an example mass of 60 kg, the reference intake is 49.8 g of protein per day.",
+    "links": [
+      "11/protein",
+      "06/portions",
+      "13/balance"
+    ],
+    "aliases": [
+      "protein requirement",
+      "PRI",
+      "EFSA"
+    ],
+    "sources": [
+      {
+        "title": "EFSA · Population reference intakes for protein",
+        "url": "https://www.efsa.europa.eu/en/press/news/120209"
+      }
+    ]
+  },
+  {
+    "id": "nitrogen-balance",
+    "title": "Nitrogen balance",
+    "expression": "ΔN = P / 6.25 − U − L",
+    "intro": "Estimate whole-body nitrogen balance. Measure urinary losses and all other nitrogen losses over the same period.",
+    "labels": [
+      "Dietary protein",
+      "Urinary nitrogen",
+      "Other nitrogen losses"
+    ],
+    "derivation": "The model assumes protein contains 16% nitrogen, so P / 6.25 gives nitrogen intake. The actual fraction depends on the protein source.",
+    "example": "75 g protein supplies an estimated 12 g nitrogen. Losing 10 g in urine and 2 g by other routes gives a net balance of zero.",
+    "links": [
+      "06/balance",
+      "11/balance",
+      "11/protein"
+    ],
+    "aliases": [
+      "nitrogen intake",
+      "protein balance"
+    ],
+    "sources": [
+      {
+        "title": "FAO · Calculating protein from nitrogen",
+        "url": "https://www.fao.org/4/y5022e/y5022e03.htm"
+      }
+    ]
+  },
+  {
+    "id": "glycaemic-load",
+    "title": "Glycaemic load of a serving",
+    "expression": "GL = GI × C / 100",
+    "intro": "Combine the glycaemic index on the glucose scale with the amount of available carbohydrate. The load cannot predict an individual blood glucose curve.",
+    "labels": [
+      "Glycaemic index",
+      "Available carbohydrate"
+    ],
+    "derivation": "Glucose has a reference index of 100. Divide the food’s index by 100 and multiply by the grams of available carbohydrate in a serving.",
+    "example": "A GI of 55 and 20 g available carbohydrate give a glycaemic load of 11.",
+    "links": [
+      "04/index",
+      "04/load",
+      "04/portions"
+    ],
+    "aliases": [
+      "GL",
+      "GI",
+      "glycemic index",
+      "glycemic load",
+      "blood glucose"
+    ],
+    "sources": [
+      {
+        "title": "University of Sydney · Glycaemic load",
+        "url": "https://glycemicindex.com/2014/05/update-with-dr-alan-barclay-5/"
+      }
+    ]
+  },
+  {
+    "id": "salt-equivalent",
+    "title": "Salt equivalent from sodium",
+    "expression": "m = 2.5 × Na / 1 000",
+    "intro": "EU nutrition labels express all sodium as salt equivalent. The result cannot tell you how much table salt was added.",
+    "labels": [
+      "Total sodium"
+    ],
+    "derivation": "Multiply sodium mass by the labelling factor of 2.5. Divide the resulting milligrams by 1,000 to obtain grams.",
+    "example": "800 mg sodium corresponds to 2 g of salt on the label. Conversely, 1 g of declared salt corresponds to 400 mg sodium.",
+    "links": [
+      "08/label",
+      "10/label",
+      "13/balance"
+    ],
+    "aliases": [
+      "NaCl",
+      "table salt",
+      "salt content"
+    ],
+    "sources": [
+      {
+        "title": "EU 1169/2011 · Annex I, point 11",
+        "url": "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?uri=CELEX:32011R1169"
+      }
+    ]
+  },
+  {
+    "id": "water-balance",
+    "title": "Daily water balance",
+    "expression": "ΔV = D + F + M − L",
+    "intro": "Water produced in metabolism supplements water from drinks and food. The balance gives the change in body water.",
+    "labels": [
+      "Drinks",
+      "Water in food",
+      "Metabolic water",
+      "Total water losses"
+    ],
+    "derivation": "Add all three inputs and subtract losses in urine, through skin, in breath and in stool. Water still turns over when the balance is zero.",
+    "example": "1.5 L from drinks, 0.7 L from food and 0.3 L of metabolic water balance a loss of 2.5 L.",
+    "links": [
+      "10/day",
+      "10/turnover",
+      "10/reference"
+    ],
+    "aliases": [
+      "fluid balance",
+      "drinking water",
+      "oxidation water"
+    ]
+  },
+  {
+    "id": "absorption",
+    "title": "Absorbed nutrient amount",
+    "expression": "A = Q × p / 100",
+    "intro": "How much of a nutrient passes from the gut into the body? The absorption fraction is an assumption for this example.",
+    "labels": [
+      "Amount ingested",
+      "Fraction absorbed"
+    ],
+    "derivation": "Divide the percentage by 100 and multiply this fraction by the amount eaten. This leaves out later losses from the body.",
+    "example": "At 30% absorption, the body takes up 3 mg from an intake of 10 mg.",
+    "links": [
+      "11/absorption",
+      "08/availability",
+      "01/area"
+    ],
+    "aliases": [
+      "uptake",
+      "bioavailability",
+      "absorption"
+    ]
+  },
+  {
+    "id": "concentration",
+    "title": "Amount concentration",
+    "expression": "c = n / V",
+    "intro": "How many millimoles of a dissolved substance are present per litre of solution? Use the final volume of the well-mixed solution.",
+    "labels": [
+      "Amount of substance",
+      "Solution volume"
+    ],
+    "derivation": "Amount n equals concentration times volume. Divide n by V. At fixed amount, doubling the volume halves the concentration.",
+    "example": "4 mmol in 0.5 L of solution gives 8 mmol/L.",
+    "links": [
+      "01/diffusion",
+      "08/concentration",
+      "10/concentration"
+    ],
+    "aliases": [
+      "molar concentration",
+      "molarity",
+      "dilution",
+      "millimole"
+    ]
+  },
+  {
+    "id": "vitamin-retention",
+    "title": "Vitamin retention during cooking",
+    "expression": "R = 100 × (m₂ × c₂) / (m₁ × c₁)",
+    "intro": "Compare the same batch of vegetables before and after cooking. Water loss can raise the content per 100 g while total vitamin content falls.",
+    "labels": [
+      "Raw weight",
+      "Raw content",
+      "Cooked weight",
+      "Cooked content"
+    ],
+    "derivation": "Multiply weight by content and divide by 100 to obtain milligrams of the vitamin. The factor 1/100 cancels in the ratio of the two totals.",
+    "example": "200 g raw pepper at 50 mg vitamin C per 100 g provides 100 mg. After cooking, 150 g at 60 mg per 100 g provides 90 mg, or 90% retention.",
+    "links": [
+      "07/retention",
+      "12"
+    ],
+    "aliases": [
+      "true retention",
+      "cooking loss",
+      "vitamin C"
+    ],
+    "sources": [
+      {
+        "title": "USDA · Nutrient retention",
+        "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/retn06.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "folate-equivalents",
+    "title": "Dietary folate equivalents from food folate and folic acid",
+    "expression": "DFE = F + 1.7 × A",
+    "intro": "Vitamin B₉ occurs naturally in foods as folate. EFSA applies a different factor to added folic acid consumed with a meal.",
+    "labels": [
+      "Natural food folate",
+      "Folic acid with food"
+    ],
+    "derivation": "Folic acid is generally more bioavailable. Count each µg of food folate once and multiply each µg of folic acid by 1.7. Values already given in DFE need no further conversion. This calculation excludes supplements taken on an empty stomach.",
+    "example": "160 µg natural folate and 100 µg added folic acid yield 160 + 170 = 330 µg dietary folate equivalents (DFE).",
+    "links": [
+      "07/folate",
+      "12",
+      "13/balance"
+    ],
+    "aliases": [
+      "folic acid",
+      "folate",
+      "vitamin B9",
+      "DFE",
+      "FOL",
+      "FOLAC",
+      "FOLFD"
+    ],
+    "sources": [
+      {
+        "title": "EFSA · Dietary folate equivalents",
+        "url": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=73"
+      },
+      {
+        "title": "NIH · Folate and folic acid",
+        "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/"
+      }
+    ]
+  },
+  {
+    "id": "enzyme-rate",
+    "title": "Initial enzyme rate",
+    "expression": "v₀ = Vₘₐₓ × S / (Kₘ + S)",
+    "intro": "This Michaelis–Menten model describes an enzyme with one substrate. At the start, free substrate concentration remains nearly constant.",
+    "labels": [
+      "Maximum rate",
+      "Free substrate",
+      "Michaelis constant"
+    ],
+    "derivation": "In the simple model, the fraction of occupied active sites is S / (Kₘ + S). Multiply this by the rate at full occupancy.",
+    "example": "At S = Kₘ = 2 mmol/L, half the active sites are occupied. A maximum of 12 µmol/min gives an initial rate of 6 µmol/min.",
+    "links": [
+      "02/kinetics",
+      "06/kinetics",
+      "04/kinetics"
+    ],
+    "aliases": [
+      "Michaelis-Menten",
+      "saturation",
+      "kinetics",
+      "Km",
+      "Vmax"
+    ]
+  },
+  {
+    "id": "sodium-loss",
+    "title": "Sodium lost in sweat",
+    "expression": "m = 23 × V × c",
+    "intro": "Calculate the mass of sodium in a given volume of sweat. The model uses a mean sodium concentration and covers only this route of loss.",
+    "labels": [
+      "Sweat volume",
+      "Sodium concentration"
+    ],
+    "derivation": "Multiplying litres by millimoles per litre gives millimoles. One millimole of sodium weighs about 23 mg.",
+    "example": "1 L of sweat at 40 mmol sodium per litre contains about 920 mg sodium.",
+    "links": [
+      "10/sweat",
+      "10/label",
+      "08/label"
+    ],
+    "aliases": [
+      "Na",
+      "electrolytes",
+      "sweating"
+    ]
+  }
+]

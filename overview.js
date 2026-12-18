@@ -84,13 +84,28 @@
     const catalog = document.querySelector('.learning .catalog');
     const dialogue = document.querySelector('.guide-dialogue');
     if (dialogue) setupGuide(dialogue);
+    const lookup = document.getElementById('lookup');
+    if (lookup) {
+      lookup.hidden = false;
+      lookup.addEventListener('submit', event => {
+        event.preventDefault();
+        const destination = new URL(lookup.action);
+        destination.search = url.search;
+        const query = document.getElementById('lookup-query').value.trim();
+        if (query) destination.hash = new URLSearchParams({ q: query });
+        location.href = destination.href;
+      });
+    }
 
     function updateLinks() {
+      const entry = document.querySelector('.handbook #entries article:not([hidden])');
       for (const link of document.querySelectorAll('.language a, a[data-local]')) {
         const destination = new URL(link.href);
         destination.search = url.search;
-        if (link.hasAttribute('hreflang')) destination.hash = location.hash;
-        link.href = destination.href;
+        if (link.hasAttribute('hreflang')) {
+          destination.hash = entry && location.hash.includes('q=') ? entry.id : location.hash;
+        }
+        if (link.href !== destination.href) link.href = destination.href;
       }
     }
 

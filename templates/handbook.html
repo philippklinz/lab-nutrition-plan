@@ -1,0 +1,42 @@
+  <main class="wrap handbook" id="main" tabindex="-1">
+    <div class="lab-intro">
+      <p class="label">{{label}}</p>
+      <h1>{{headline}}</h1>
+      <p>{{intro}}</p>
+    </div>
+    <div class="finder" id="finder" hidden>
+      <div class="book-search" role="search" aria-label="{{lookup}}">
+        <label>
+          <span class="mo-sr-only">{{lookup}}</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="8" cy="8" r="6"/><path d="m12 12 6 6"/>
+          </svg>
+          <input class="mo-input" id="search" type="search" maxlength="100" placeholder="{{lookupExample}}" autocomplete="off">
+        </label>
+        <button class="mo-btn" type="button" id="clear">{{clear}}</button>
+      </div>
+      <div class="book-filters" role="group" aria-label="{{index}}">
+        <button type="button" data-section="all" aria-pressed="true">{{all}} <span></span></button>
+        {{filters}}
+      </div>
+    </div>
+    <noscript>
+      <p>{{noScript}}</p>
+      <nav class="print-index" aria-label="{{index}}">{{contents}}</nav>
+    </noscript>
+    <div class="book-layout">
+      <div class="book-index" hidden>
+        <div class="index-head">
+          <span role="status">{{matches}} <strong id="count"></strong></span>
+          <select class="mo-select" id="initial" aria-label="{{jump}}"><option value="">A–Z</option></select>
+        </div>
+        <nav id="results" aria-label="{{selectEntry}}"></nav>
+      </div>
+      <div id="empty" hidden>
+        <h2>{{empty}}</h2>
+        <p>{{retry}}</p>
+        <button class="mo-btn" type="button" id="widen">{{searchAll}}</button>
+      </div>
+      <div id="entries" data-invalid="{{invalid}}" data-matches="{{matchesOnly}}" data-rows="{{allRows}}">{{entries}}</div>
+    </div>
+  </main>

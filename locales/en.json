@@ -32,6 +32,12 @@
   "list": "List",
   "status": "Planned",
   "partTwo": "02 / Application",
+  "partThree": "03 / Reference",
+  "reference": "The lab handbook",
+  "lookup": "Search the handbook",
+  "lookupExample": "e.g. folic acid",
+  "lookupSubmit": "Search",
+  "directories": ["Glossary", "Formulas", "Quantities and units", "Reference tables"],
   "tools": "From food\nto a meal plan",
   "guideAction": "Elsie examines an apple in her hand.",
   "guideGreeting": "What’s really in it?",
@@ -92,6 +98,10 @@
     [
       "Food planning",
       "What does your basket provide over a day or a week? Which foods could close the gaps and what goes on your shopping list?"
+    ],
+    [
+      "Lab handbook",
+      "How does folic acid differ from folate? How much is a microgram? Look up the answer and jump straight to the relevant chapter."
     ]
   ],
   "available": "Interactive",

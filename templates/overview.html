@@ -79,4 +79,21 @@
         </div>
       </div>
     </section>
+    <section class="band reference" aria-labelledby="reference-title">
+      <div class="wrap reference-layout">
+        <div>
+          <p class="label">{{partThree}}</p>
+          <h2 id="reference-title">{{reference}}<span>.</span></h2>
+          <form id="lookup" role="search" action="{{handbookPage}}" hidden>
+            <label for="lookup-query">{{lookup}}</label>
+            <div>
+              <input class="mo-input" type="search" id="lookup-query" maxlength="100" placeholder="{{lookupExample}}" autocomplete="off">
+              <button class="mo-btn mo-btn-primary">{{lookupSubmit}}</button>
+            </div>
+          </form>
+          <nav aria-label="{{reference}}">{{handbookLinks}}</nav>
+        </div>
+        {{handbookCard}}
+      </div>
+    </section>
   </main>
