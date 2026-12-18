@@ -1,0 +1,440 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "Explain the main ideas in your own words. All calculations use basic arithmetic.",
+    "tasks": [
+      {
+        "chapter": "protein",
+        "prompt": "“Lentils don’t contain egg white. How can they contain protein?” Explain this to a friend. Give an example of a protein in the human body and describe its job.",
+        "solution": "Egg white is one source of protein. The cells of a lentil plant also make proteins from chains of amino acids. One example in the human body is haemoglobin, which carries oxygen in the blood.",
+        "rubric": [
+          "I explain that plants also contain protein and that protein can come from sources other than eggs.",
+          "I name a protein in the body and correctly describe its job."
+        ]
+      },
+      {
+        "chapter": "peptide",
+        "prompt": "Lay out nine beads in a row. Each bead stands for one building block of a short chain. One peptide bond joins each pair of immediate neighbours. How many bonds do you need in total?",
+        "answer": 8,
+        "tolerance": 0,
+        "unit": "bonds",
+        "solution": "The first bead needs no link. Each of the next eight beads adds one. The open chain therefore has 9 − 1 = 8 bonds."
+      },
+      {
+        "chapter": "folding",
+        "prompt": "Two models have the same building blocks in the same order. One chain folds differently. What could change as a result?",
+        "options": [
+          "The number of building blocks in the chain.",
+          "Which building blocks touch in space.",
+          "The identity of the first building block in the chain."
+        ],
+        "correct": 1,
+        "solution": "Bend a piece of string so that the ends touch. The order stays the same, but parts that were far apart now lie next to one another. Contacts like these can matter for what a protein does."
+      },
+      {
+        "chapter": "heat",
+        "prompt": "As an egg cooks, its clear egg white turns white and firm. What happens to the shape of the proteins and what holds the cooked egg white together?",
+        "solution": "Heat causes many proteins to lose their original folds. Parts that were buried can now touch parts of other chains. Many protein molecules form a network that traps water.",
+        "rubric": [
+          "I describe the change in shape caused by heat.",
+          "I explain how contacts among many proteins create a network."
+        ]
+      },
+      {
+        "chapter": "catalysis",
+        "prompt": "Three glasses contain equal amounts of starting material. Only the added substance differs. Which statement fits these invented measurements after one minute?",
+        "table": [
+          [
+            "Addition",
+            "Product formed"
+          ],
+          [
+            "None",
+            "2 mg"
+          ],
+          [
+            "Enzyme A",
+            "12 mg"
+          ],
+          [
+            "Enzyme B",
+            "2 mg"
+          ]
+        ],
+        "options": [
+          "Enzyme A made this product form faster.",
+          "Enzyme B stopped all product formation.",
+          "After an hour the glass with A will contain exactly 720 mg of product."
+        ],
+        "correct": 0,
+        "solution": "With A, 12 mg of product formed in the time it took to make 2 mg without it. With B the amount was the same as without an enzyme. We cannot tell how long the starting material will last."
+      },
+      {
+        "chapter": "information",
+        "prompt": "Two cells have the same kinds of amino acids available. What determines their order when a cell makes a particular protein?",
+        "options": [
+          "The order in which the foods were eaten at the last meal.",
+          "The size of each amino acid.",
+          "The order of the letters in the instructions read by the ribosome."
+        ],
+        "correct": 2,
+        "solution": "The cell copies the relevant information from DNA into messenger RNA. A ribosome reads the message in groups of three letters. They specify which amino acids to add in sequence."
+      },
+      {
+        "chapter": "turnover",
+        "prompt": "A cell starts with 40 molecules of a particular protein. It makes 12 new ones and breaks down 7. How many are present now if none enter or leave?",
+        "answer": 45,
+        "tolerance": 0,
+        "unit": "molecules",
+        "solution": "Adding 12 gives 40 + 12 = 52. Subtract the 7 molecules that were broken down to get 45. A cell can make and break down a protein at the same time."
+      },
+      {
+        "chapter": "digestion",
+        "prompt": "A lentil protein supplies building blocks to a muscle cell. Describe their journey from the stomach through the small intestine to a new protein chain in the muscle.",
+        "solution": "In the stomach and small intestine, digestive enzymes cut the protein into smaller pieces and individual amino acids. Intestinal cells take these up and break the small pieces down further. Blood carries amino acids first to the liver. Some reach muscles, where a cell can use its own instructions to assemble a new muscle protein.",
+        "rubric": [
+          "I explain how digestion breaks the protein chain into smaller parts.",
+          "I describe absorption in the small intestine and transport in the blood.",
+          "I describe how the muscle cell assembles a new protein."
+        ]
+      },
+      {
+        "chapter": "essential",
+        "prompt": "A protein requires an essential amino acid. What does essential mean for humans?",
+        "options": [
+          "It occurs only in eggs.",
+          "The body cannot make enough of it and needs a dietary source.",
+          "The body can replace it with any other amino acid."
+        ],
+        "correct": 1,
+        "solution": "The body cannot make enough to meet its needs. Food must supply this amino acid. The instructions specify which building block belongs at a particular position in the chain."
+      },
+      {
+        "chapter": "portions",
+        "prompt": "In this example, 100 g of prepared pea soup contains 4 g of protein. How much protein does a 250 g serving of the same well-mixed soup contain?",
+        "answer": 10,
+        "tolerance": 0,
+        "unit": "g",
+        "solution": "A 200 g portion contains twice 4 g, which gives 8 g. Another 50 g of soup adds half of 4 g, or 2 g. The total is 10 g of protein."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Connect structure to function. Explain your reasoning in open responses and pay attention to the direction of chains and transport pathways.",
+    "tasks": [
+      {
+        "chapter": "side-chains",
+        "prompt": "A simplified structural formula reads H₂N–CH(CH₂OH)–C(=O)–OH. Identify the side chain. Explain why it can form hydrogen bonds with water more readily than the –CH₃ side chain of alanine.",
+        "solution": "The central carbon is attached to the amino group, the carboxyl group, a hydrogen and the side chain –CH₂OH. This is serine. The oxygen in its polar OH group can accept a hydrogen bond from water, and the OH group can also donate one. Alanine has a nonpolar methyl group without this feature.",
+        "rubric": [
+          "I identify –CH₂OH as the side chain and distinguish it from the two common groups.",
+          "I explain the difference in terms of the polar OH group and its interaction with water."
+        ]
+      },
+      {
+        "chapter": "sequence",
+        "prompt": "Calculate the molar mass of the linear peptide G–S–S–A–G with unmodified ends. Use A = 89, S = 105 and G = 75 for the free amino acids and 18 for water, all in g/mol.",
+        "answer": 377,
+        "tolerance": 0,
+        "unit": "g/mol",
+        "solution": "The free building blocks add up to 2 × 75 + 2 × 105 + 89 = 449 g/mol. Five units form four peptide bonds. Accounting for the atoms means subtracting 4 × 18 = 72 g/mol. That leaves 377 g/mol."
+      },
+      {
+        "chapter": "backbone",
+        "prompt": "In a model, the bonds adjoining the α-carbon can rotate. Why would it be misleading to build the C–N bond of the peptide group as a freely rotating joint too? What does this imply for the arrangement of the atoms?",
+        "solution": "Electrons are delocalised over O–C–N. This gives the C–N bond partial double-bond character. Twisting the bond would disrupt the electron distribution and costs energy. The atoms of the peptide group therefore lie approximately in one plane. Adjacent torsion angles still allow many chain shapes.",
+        "rubric": [
+          "I relate restricted rotation to the electron distribution or partial double-bond character.",
+          "I describe the peptide group as approximately planar."
+        ]
+      },
+      {
+        "chapter": "secondary",
+        "prompt": "An ideal α-helical segment has exactly nine internal hydrogen bonds of the form i → i + 4. All possible bonds of this kind are present. How many amino acid residues are in the segment?",
+        "answer": 13,
+        "tolerance": 0,
+        "unit": "residues",
+        "solution": "The first possible bond connects positions 1 and 5. The ninth reaches from 9 to 13. The last four positions have no further partner towards the end of the chain. The segment therefore has 9 + 4 = 13 residues."
+      },
+      {
+        "chapter": "assembly",
+        "prompt": "Haemoglobin binds oxygen. Which observation demonstrates positive cooperativity between subunits?",
+        "options": [
+          "Each molecule has four potential binding sites.",
+          "The subunits have different amino acid sequences.",
+          "After the first binding event, the oxygen affinity of other sites increases.",
+          "More binding sites are occupied at a higher oxygen supply."
+        ],
+        "correct": 2,
+        "solution": "Cooperativity means that occupation of one site affects binding at others. With positive cooperativity, further binding becomes easier. Even independent sites can have a higher occupancy when more oxygen is available."
+      },
+      {
+        "chapter": "transport",
+        "prompt": "Glucose concentration in an intestinal cell exceeds that in both the gut contents and the nearby blood. The inward sodium gradient provides enough driving force. Explain how glucose can travel through this cell from the gut into the blood. Identify the transporter and driving force at each membrane.",
+        "solution": "On the gut side, SGLT1 couples glucose uptake against its gradient to sodium entry down its gradient. The sodium–potassium pump maintains this gradient using ATP. On the blood side, glucose leaves through GLUT2 down its own concentration gradient.",
+        "rubric": [
+          "I explain how SGLT1 uses sodium entry to take up glucose against its gradient.",
+          "I name GLUT2 and explain glucose exit into the blood using the glucose gradient."
+        ]
+      },
+      {
+        "chapter": "transcription",
+        "prompt": "The DNA template strand of a simplified gene reads 3′–TAC CCA CTC ATT–5′. Write the mRNA with its direction and translate it. What changes in the peptide when CTC is replaced by CTT on the template? Use the code shown.",
+        "table": [
+          [
+            "mRNA codon",
+            "Meaning"
+          ],
+          [
+            "AUG",
+            "Start, methionine"
+          ],
+          [
+            "GAG, GAA",
+            "Glutamate"
+          ],
+          [
+            "GGU",
+            "Glycine"
+          ],
+          [
+            "UAA",
+            "Stop"
+          ]
+        ],
+        "solution": "The complementary RNA runs 5′–AUG GGU GAG UAA–3′. The ribosome makes methionine–glycine–glutamate. UAA ends synthesis. CTT produces GAA in the RNA. Both GAA and GAG specify glutamate, so the peptide sequence stays the same.",
+        "rubric": [
+          "I write the complete complementary mRNA with the correct direction.",
+          "I translate the three amino acids in order and stop at UAA.",
+          "I derive GAA from CTT and explain why the amino acid sequence is unchanged."
+        ]
+      },
+      {
+        "chapter": "targeting",
+        "prompt": "A cell normally secretes a protein. Only the signal for entry into the endoplasmic reticulum is missing. The mRNA remains stable and the ribosome can make the complete chain. Which immediate effect would you expect in the usual secretory pathway?",
+        "options": [
+          "The protein lacks instructions for entry into the secretory pathway.",
+          "The ribosome loses the ability to recognise a stop codon.",
+          "The completed protein is automatically pumped across the cell membrane."
+        ],
+        "correct": 0,
+        "solution": "The signal directs the growing chain to the endoplasmic reticulum. Without it, normal entry is disrupted. Translation can still end. Further observations are necessary to establish the fate of the misdirected protein."
+      },
+      {
+        "chapter": "uptake",
+        "prompt": "You observe uptake of small peptides containing two amino acids at the intestinal wall. In the portal blood leaving the intestine you mainly find free amino acids. How do these observations fit together?",
+        "options": [
+          "Blood carries only intact dietary proteins.",
+          "The intestinal cell breaks down the absorbed peptides further and releases free amino acids.",
+          "The liver first breaks down the peptides before the blood reaches the portal vein."
+        ],
+        "correct": 1,
+        "solution": "A transporter can take up these short peptides from the gut contents. Enzymes in the intestinal cell split them. Free amino acids leave on the blood side and travel to the liver in the portal blood."
+      },
+      {
+        "chapter": "nitrogen",
+        "prompt": "Alanine transfers its amino group to α-ketoglutarate. Identify the two products. Trace one possible path of the nitrogen to excretion and give a possible use of the carbon skeleton.",
+        "solution": "Alanine becomes pyruvate and α-ketoglutarate becomes glutamate. In the liver, glutamate can give up nitrogen as ammonium. The urea cycle can incorporate this nitrogen into urea, which the kidneys excrete. Pyruvate can be broken down further to release energy.",
+        "rubric": [
+          "I match pyruvate and glutamate to their respective starting materials.",
+          "I trace a plausible route for nitrogen via the liver to excreted urea.",
+          "I give a possible further use of pyruvate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Use a calculator and explain your assumptions, calculations and conclusions in open responses. All datasets were constructed for this test.",
+    "tasks": [
+      {
+        "chapter": "charge",
+        "prompt": "An acidic side chain occurs as COOH or COO⁻. Its local environment gives it a pKₐ of 6.4. In the simple equilibrium model, what percentage of these groups are COO⁻ at pH 7.2? Give your answer to one decimal place.",
+        "answer": 86.3,
+        "tolerance": 0.06,
+        "unit": "%",
+        "solution": "The ratio of COO⁻ to COOH is r = 10^(7.2 − 6.4) ≈ 6.31. The fraction of all groups is r/(1 + r) ≈ 6.31/7.31 = 0.863. About 86.3% of these side chains therefore carry a negative charge."
+      },
+      {
+        "chapter": "stability",
+        "prompt": "A two-state model assumes constant folding parameters ΔH = −84 kJ/mol and ΔS = −250 J/(mol·K) over the range considered. Calculate the folding ΔG at 310 K and 340 K and the temperature of equal stability. Evaluate the claim that every chain unfolds immediately at 340 K.",
+        "solution": "ΔS is −0.250 kJ/(mol·K). Using ΔG = ΔH − TΔS gives −84 + 77.5 = −6.5 kJ/mol at 310 K and −84 + 85 = +1 kJ/mol at 340 K. When ΔG = 0, T = ΔH/ΔS = 336 K. At 340 K the unfolded state is favoured at equilibrium. Folded molecules may also be present. The free energy difference alone does not determine the rate.",
+        "rubric": [
+          "I convert ΔS to compatible units and obtain −6.5 and +1 kJ/mol.",
+          "I determine the transition temperature of 336 K from ΔG = 0.",
+          "I distinguish a favoured state at equilibrium from complete unfolding.",
+          "I explain why these data alone cannot establish the rate."
+        ]
+      },
+      {
+        "chapter": "binding",
+        "prompt": "A solution contains a total of 10 µmol/L protein with one independent binding site per molecule. The dissociation constant is 3 µmol/L. What total ligand concentration gives 80% occupancy at equilibrium? All ligand is either free or bound to this protein.",
+        "answer": 20,
+        "tolerance": 0.01,
+        "unit": "µmol/L",
+        "solution": "In θ = [L]/(Kd + [L]), [L] refers to free ligand. Rearrangement gives [L] = Kd × θ/(1 − θ) = 3 × 0.8/0.2 = 12 µmol/L. A further 0.8 × 10 = 8 µmol/L is bound. The total concentration is 12 + 8 = 20 µmol/L."
+      },
+      {
+        "chapter": "kinetics",
+        "prompt": "An enzyme follows Michaelis–Menten kinetics. At a substrate concentration equal to Km, the initial rate is 72 µmol/(L·min). The concentration of active enzyme molecules, each with a single active site, is 0.080 µmol/L. Calculate the turnover number kcat per second.",
+        "answer": 30,
+        "tolerance": 0.01,
+        "unit": "s⁻¹",
+        "solution": "At [S] = Km the rate is half the maximum. Thus Vmax = 144 µmol/(L·min). Dividing by 0.080 µmol/L gives 1,800 turnovers per active site per minute. Divide by 60 to obtain 30 s⁻¹."
+      },
+      {
+        "chapter": "inhibition",
+        "prompt": "Equal amounts of an enzyme are assayed with and without an inhibitor. Separate saturation experiments give Vmax = 120 µmol/(L·min) for both series. The table shows initial rates in these units. Determine both apparent Km values, distinguish competitive from pure noncompetitive inhibition and check your interpretation by calculating the rates in the last row. What remains unknown about the binding site?",
+        "table": [
+          [
+            "[S] in mmol/L",
+            "No inhibitor",
+            "With inhibitor"
+          ],
+          [
+            "2",
+            "60",
+            "30"
+          ],
+          [
+            "6",
+            "90",
+            "60"
+          ],
+          [
+            "18",
+            "108",
+            "90"
+          ]
+        ],
+        "solution": "Half the maximum is 60. This is reached at 2 mmol/L without inhibitor and 6 mmol/L with inhibitor. An increased apparent Km at unchanged Vmax fits competitive inhibition. Pure noncompetitive inhibition would lower Vmax. For [S] = 18, the predicted rates are 120 × 18/20 = 108 and 120 × 18/24 = 90. The kinetics are consistent with the model but cannot directly locate the inhibitor’s binding site.",
+        "rubric": [
+          "I derive both Km values from the half-maximal rate and give units.",
+          "I use both parameters to justify competitive inhibition and distinguish it from pure noncompetitive inhibition.",
+          "I predict rates of 108 and 90 using the rate equation.",
+          "I distinguish the kinetic pattern from evidence for the exact binding site."
+        ]
+      },
+      {
+        "chapter": "mutation",
+        "prompt": "In haemoglobin variant HbS, valine replaces glutamate at position 6 of the mature β-chain. Explain why low oxygen is a problem, tracing events from the side-chain substitution to red blood cell deformation. How would you use purified HbA and HbS to test whether fibre formation depends on both variant and oxygenation? Specify your measurement, the conditions you would hold constant and the expected result.",
+        "solution": "A side chain carrying a negative charge at physiological pH is replaced by a nonpolar one. In deoxygenated HbS, valine can interact with a hydrophobic site on a neighbouring haemoglobin molecule. Repeated contacts promote fibres that deform and stiffen cells. Compare HbA and HbS at both high and low oxygen saturation. Match the sufficiently high protein concentration, temperature, pH and observation time. Use microscopy to measure fibre formation. Expect the most fibres in deoxygenated HbS.",
+        "rubric": [
+          "I describe the switch from a charged to a nonpolar side chain.",
+          "I link oxygen-dependent contacts between molecules to fibres and cell deformation.",
+          "I propose four conditions covering each variant at both oxygen levels.",
+          "I include an appropriate measurement, controlled conditions and the expected pattern."
+        ]
+      },
+      {
+        "chapter": "tracing",
+        "prompt": "After a brief labelling pulse, you measure the amount of intact labelled protein in cultured cells and the surrounding medium. Values are comparable totals in the same units. There is no further incorporation or recycling of label. Assuming exponential decay, calculate the apparent half-life for the cells alone and for both compartments combined. What biases the first estimate as a measure of degradation? Suggest a measurement control.",
+        "table": [
+          [
+            "Time in h",
+            "In cells",
+            "In medium"
+          ],
+          [
+            "0",
+            "80",
+            "0"
+          ],
+          [
+            "2",
+            "40",
+            "20"
+          ],
+          [
+            "4",
+            "20",
+            "25"
+          ]
+        ],
+        "solution": "The amount inside cells halves every 2 h. The totals are 80, 60 and 45 units. The fraction remaining after each 2 h interval is 0.75. Therefore T = 2 h × ln(2)/ln(80/60) ≈ 4.82 h. Intact protein enters the medium. Looking only inside cells would count that loss as apparent degradation. A known standard added to both types of sample can reveal differences in recovery. Three time points alone cannot validate the model.",
+        "rubric": [
+          "I obtain 2 h for the intracellular signal.",
+          "I sum the amounts to 80, 60 and 45 and calculate about 4.82 h for the total signal.",
+          "I explain how transfer to the medium shortens the apparent intracellular half-life.",
+          "I describe a control that can test for measurement error or an alternative explanation."
+        ]
+      },
+      {
+        "chapter": "quality",
+        "prompt": "Two protein sources are mixed. Values are digestible amounts in mg per g of protein. What fraction of the protein in the mixture should come from A to maximise the lower of the two ratios to the reference? Justify the maximum and explain why these data cannot establish a full DIAAS.",
+        "table": [
+          [
+            "Amino acids",
+            "A",
+            "B",
+            "Reference"
+          ],
+          [
+            "Lysine",
+            "20",
+            "65",
+            "50"
+          ],
+          [
+            "Methionine + cysteine",
+            "35",
+            "20",
+            "25"
+          ]
+        ],
+        "solution": "Let x denote the fraction of the protein from A. The ratios are (65 − 45x)/50 for lysine and (20 + 15x)/25 for methionine plus cysteine. One falls and the other rises. Their minimum peaks where they cross. Solving 65 − 45x = 40 + 30x gives x = 25/75 = 1/3. Both ratios reach 100% there. Other indispensable amino acids might be more limiting. A complete DIAAS requires checking the full reference pattern.",
+        "rubric": [
+          "I weight by protein fraction and divide both amounts by their respective reference values.",
+          "I use the opposing slopes to explain why the lower ratio peaks where the lines cross.",
+          "I obtain one third from A and 100% for each group.",
+          "I explain why missing data on other amino acids leave the full DIAAS unresolved."
+        ]
+      },
+      {
+        "chapter": "balance",
+        "prompt": "A daily record shows 87.5 g of dietary protein. Assume 6.25 g protein per g of nitrogen. Measured nitrogen losses are 11 g in urine, 1.5 g in faeces and 0.5 g by other routes. A missing urine sample containing another 2 g of nitrogen is then found. Calculate the balance before and after correction. Can it quantify muscle protein loss?",
+        "solution": "Intake is 87.5/6.25 = 14 g of nitrogen. The first balance is 14 − (11 + 1.5 + 0.5) = +1 g per day. With the additional sample, losses rise to 15 g and the balance falls to −1 g per day. The whole-body balance includes many tissues and other nitrogen-containing compounds. It cannot provide a specific measurement of muscle protein.",
+        "rubric": [
+          "I calculate an intake of 14 g of nitrogen and an initial balance of +1 g of nitrogen per day.",
+          "I correct the balance to −1 g of nitrogen per day.",
+          "I explain why this balance cannot isolate a particular tissue."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "In an eight-week observational study, participants choose their own lunches. The table shows group means. A report claims that protein source A causes greater strength gains. Calculate the observed difference in gains, assess the claim and design a more informative comparison of protein sources. How would you assess the effect and its uncertainty?",
+        "table": [
+          [
+            "Source",
+            "Sessions/week",
+            "Load before",
+            "Load after"
+          ],
+          [
+            "A",
+            "4",
+            "50 kg",
+            "60 kg"
+          ],
+          [
+            "B",
+            "2",
+            "45 kg",
+            "51 kg"
+          ]
+        ],
+        "solution": "Mean weight lifted rises by 10 kg with A and 6 kg with B. Gains differ by 4 kg. The groups trained at different frequencies and chose their own meals, so the role of protein source remains unclear. Randomly assign the sources, match total protein and energy intake and use the same training programme. Compare changes on a standardised strength test and report variation or an uncertainty interval.",
+        "rubric": [
+          "I compare changes and find a difference of 4 kg.",
+          "I explain how training frequency or self-selection weakens causal inference.",
+          "I propose random assignment and matching total protein, energy intake and training.",
+          "I describe a consistent outcome measure and a way to assess uncertainty."
+        ]
+      }
+    ]
+  }
+]

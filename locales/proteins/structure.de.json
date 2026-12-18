@@ -1,0 +1,312 @@
+[
+  {
+    "id": "backbone",
+    "short": "Peptidrückgrat",
+    "title": "Wie kann sich eine Kette mit starren Peptidbindungen falten?",
+    "lead": "Lies eine Aminosäuresequenz von links nach rechts. Sie gibt dir die Reihenfolge der Bausteine vor. Wie kann sich der letzte Baustein trotzdem direkt neben dem ersten befinden?",
+    "body": "Verfolge dazu die Atome, die sich in der Kette wiederholen. Dieses Rückgrat besteht aus Stickstoff (N), dem zentralen Kohlenstoff (Cα) und dem Kohlenstoff der C=O-Gruppe (C′). Der Strich an C′ hilft dir, die beiden Kohlenstoffatome auseinanderzuhalten.",
+    "steps": [
+      [
+        "Wo die Kette fast starr ist",
+        "Die Peptidbindung verbindet C′ eines Restes mit N des nächsten. In der Schreibweise O=C′–N sieht sie wie eine Einfachbindung aus. Ein Elektronenpaar des Stickstoffs ist aber über die Gruppe O–C′–N verteilt. Diese Verteilung heißt Delokalisierung. Man beschreibt sie mit mehreren möglichen Bindungsbildern, den Resonanzstrukturen. Die C′–N-Bindung hat dadurch teilweise den Charakter einer Doppelbindung. Eine Drehung würde die Verteilung der Elektronen stören und kostet viel Energie."
+      ],
+      [
+        "Wo sich die Richtung ändern kann",
+        "Die Gruppe um die Peptidbindung bleibt annähernd eben. Meist liegen die beiden benachbarten Cα-Atome auf entgegengesetzten Seiten der C′–N-Bindung. Das heißt trans. Auf beiden Seiten eines Cα können sich die angrenzenden Ebenen gegeneinander verdrehen. Den Drehwinkel um N–Cα nennen wir φ (Phi), den um Cα–C′ nennen wir ψ (Psi)."
+      ],
+      [
+        "Welche Winkel zusammenpassen",
+        "Blicke entlang einer Drehachse und vergleiche die Richtungen, in die die Bindungen davor und danach zeigen. Das ist das Prinzip eines Torsionswinkels. Manche Kombinationen von φ und ψ würden Atome so dicht zusammenbringen, dass sie sich stark abstoßen. Ein Ramachandran-Diagramm trägt für jeden untersuchten Rest φ waagrecht und ψ senkrecht auf. Häufige Kombinationen erscheinen als Punktwolken."
+      ]
+    ],
+    "example": [
+      "Eine enge Kurve",
+      "Glycin trägt als Seitenkette nur ein Wasserstoffatom. In einer engen Kurve kann es daher eine Winkelkombination einnehmen, bei der die größere Seitenkette von Alanin mit dem Rückgrat zusammenstoßen würde. Schon ein Austausch an einer einzigen Stelle kann so die Form der gesamten Kette beeinflussen."
+    ],
+    "check": [
+      "Die Seitenkette von Prolin schließt einen Ring mit dem Stickstoff am selben Cα. Welchen der beiden Winkel schränkt der Ring besonders ein?",
+      "φ beschreibt die Drehung um N–Cα. Diese Bindung gehört zum Ring. Eine große Drehung würde den Ring stark verformen."
+    ],
+    "related": [
+      [
+        "Räumliche Geometrie",
+        "Mit einem Diederwinkel beschreibst du die Neigung zweier Ebenen, die eine Kante gemeinsam haben."
+      ],
+      [
+        "Organische Chemie",
+        "Mesomerie erklärt, warum mehrere Strukturformeln zusammen die Elektronenverteilung in einer einzigen Atomgruppe beschreiben."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Wisconsin–Madison · Planarity of Peptide Bonds",
+        "https://www2.chem.wisc.edu/deptfiles/genchem/netorial/modules/biomolecules/modules/protein1/prot16.htm"
+      ],
+      [
+        "EMBL-EBI · The nature of the peptide bond",
+        "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/fundamentals-of-protein-composition/the-peptide-bond-and-primary-structure/the-nature-of-the-peptide-bond/"
+      ],
+      [
+        "EMBL-EBI · The Ramachandran plot",
+        "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/fundamentals-of-protein-composition/the-peptide-bond-and-primary-structure/the-ramachandran-plot-a-map-of-the-possible/"
+      ]
+    ]
+  },
+  {
+    "id": "secondary",
+    "short": "Helix und Faltblatt",
+    "title": "Warum bilden viele Ketten dieselben räumlichen Muster?",
+    "lead": "Zwei Proteine können ganz verschiedene Seitenketten tragen. In beiden wiederholen sich aber die C=O-Gruppen und meist auch die N–H-Gruppen des Rückgrats. Damit stehen entlang der Kette immer wieder dieselben Kontaktstellen zur Verfügung.",
+    "body": "Je nachdem, wie sich das Rückgrat dreht, finden diese Gruppen andere Partner. Wiederkehrende räumliche Muster des Rückgrats bilden die Sekundärstruktur. Zwei besonders häufige Muster sind die α-Helix und das β-Faltblatt.",
+    "steps": [
+      [
+        "Wie eine Wasserstoffbrücke entsteht",
+        "Der Stickstoff zieht die gemeinsamen Elektronen der N–H-Bindung stärker an als der Wasserstoff. Am Wasserstoff bleibt eine positive Teilladung. Der Sauerstoff der C=O-Gruppe trägt eine negative Teilladung. Bei passendem Abstand und passender Ausrichtung ziehen sie sich an. Ein solcher Kontakt heißt Wasserstoffbrücke. In N–H···O=C markieren die Punkte diesen Kontakt. Das H bleibt an N gebunden."
+      ],
+      [
+        "Die α-Helix",
+        "Wiederholen sich bestimmte Drehwinkel, windet sich die Kette wie eine Schraube. Bei der üblichen rechtsgängigen α-Helix entfallen rund 3,6 Reste auf eine Windung. Der Sauerstoff von Rest i bildet eine Wasserstoffbrücke zum N–H von Rest i + 4. Dabei steht i für die laufende Nummer. Die Seitenketten zeigen nach außen."
+      ],
+      [
+        "Das β-Faltblatt",
+        "Gestreckte Kettenabschnitte heißen hier β-Stränge. Liegen sie nebeneinander, können Wasserstoffbrücken von einem Strang zum nächsten führen. Verfolgst du beide Stränge vom N- zum C-Ende, laufen sie entweder gleichgerichtet (parallel) oder entgegengesetzt (antiparallel). Auch weit voneinander entfernte Abschnitte einer einzigen Kette können so zusammentreffen."
+      ]
+    ],
+    "example": [
+      "Zwölf Reste in einer idealen α-Helix",
+      "Die erste interne Brücke verbindet Rest 1 mit 5, die nächste 2 mit 6. Die letzte reicht von 8 bis 12. Rest 9 bräuchte bereits einen Partner an Position 13. Für diesen idealen Abschnitt mit vollständigen N–H-Gruppen bleiben also 12 − 4 = 8 interne Brücken."
+    ],
+    "check": [
+      "Eine ideale α-Helix umfasst die Positionen 21 bis einschließlich 35. Welcher Rest ist der letzte, dessen C=O-Gruppe noch einen Partner innerhalb der Helix findet? Wie viele interne Brücken sind möglich?",
+      "Der letzte Partner ist Rest 35. Sein Gegenstück liegt bei 35 − 4 = 31. Die Startpositionen 21 bis 31 ergeben einschließlich beider Grenzen elf Brücken."
+    ],
+    "related": [
+      [
+        "Elektrostatik",
+        "Elektronegativität und Teilladungen erklären, warum sich auch elektrisch neutrale Moleküle gegenseitig anziehen können."
+      ],
+      [
+        "Schraubengeometrie",
+        "Aus 360° pro Windung und 3,6 Resten pro Windung erhältst du rund 100° Drehung pro Schritt der Helix."
+      ]
+    ],
+    "sources": [
+      [
+        "EMBL-EBI · α-Helix",
+        "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/principles-of-protein-folding-and-architecture/secondary-structure-%CE%B1-helices-and-%CE%B2-sheets/%CE%B1-helix/"
+      ],
+      [
+        "EMBL-EBI · β-Sheet",
+        "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/principles-of-protein-folding-and-architecture/secondary-structure-%CE%B1-helices-and-%CE%B2-sheets/%CE%B2-sheet/"
+      ]
+    ]
+  },
+  {
+    "id": "folding",
+    "short": "Räumliche Faltung",
+    "title": "Was hält eine ganze Proteinkette in Form?",
+    "lead": "Ein Stück der Kette bildet eine Helix, ein anderes ein Faltblatt. Wo liegt die Helix im Verhältnis zum Blatt? Welche Seitenketten berühren sich? Die räumliche Anordnung einer gesamten Kette heißt Tertiärstruktur.",
+    "body": "Betrachte ein kompaktes Protein in Wasser. Während die Kette ihre Form verändert, lösen sich Kontakte und neue entstehen. Auch die Wassermoleküle in der Umgebung ordnen sich dabei um.",
+    "steps": [
+      [
+        "Warum unpolare Gruppen oft innen liegen",
+        "Wassermoleküle bilden untereinander Wasserstoffbrücken. An einer kleinen unpolaren Oberfläche haben sie weniger Möglichkeiten, sich dafür auszurichten. Rücken mehrere unpolare Seitenketten zusammen, wird insgesamt weniger Fläche dem Wasser ausgesetzt. Viele Wassermoleküle können sich wieder freier anordnen. Das trägt zum hydrophoben Effekt bei. Bei vielen löslichen Proteinen entsteht so ein unpolarer Kern."
+      ],
+      [
+        "Wie die Seitenketten zusammenpassen",
+        "In diesem Kern begünstigen viele schwache Anziehungskräfte zwischen eng benachbarten Atomen eine dichte Packung. Sie heißen Van-der-Waals-Kräfte. Polare Gruppen können Wasserstoffbrücken bilden. Eine positiv und eine negativ geladene Seitenkette können sich als sogenannte Salzbrücke anziehen. Ob ein neuer Kontakt die Faltung stabilisiert, hängt auch davon ab, welche Kontakte zum Wasser dafür verloren gehen."
+      ],
+      [
+        "Eine zusätzliche Verbindung",
+        "Cystein trägt eine Schwefelgruppe (–SH). Kommen zwei solche Gruppen zusammen, können sie bei einer Oxidation Elektronen abgeben und eine feste S–S-Bindung bilden. Diese Disulfidbrücke verknüpft zwei Seitenketten und schränkt die Beweglichkeit der Kette ein. Sie kommt beispielsweise in Proteinen vor, die eine Zelle nach außen abgibt."
+      ]
+    ],
+    "example": [
+      "Zwei weit entfernte Nachbarn",
+      "Die Cysteine an Position 8 und 60 einer Kette bilden eine Disulfidbrücke. Entlang des Rückgrats liegen 60 − 8 = 52 Peptidbindungen zwischen ihnen. Im gefalteten Protein berühren sich ihre Seitenketten unmittelbar. Löst du nur die S–S-Bindung, bleiben alle 52 Peptidbindungen erhalten."
+    ],
+    "check": [
+      "Eine geladene Seitenkette ersetzt eine unpolare im dicht gepackten Inneren eines löslichen Proteins. Dort liegt keine Gegenladung. Warum könnte das die Faltung erschweren?",
+      "Die geladene Gruppe verliert günstige Kontakte zum Wasser. Im Kern fehlen passende Partner, die diesen Verlust ausgleichen könnten. Die tatsächliche Wirkung hängt davon ab, wie sich die Umgebung neu anordnet."
+    ],
+    "related": [
+      [
+        "Physikalische Chemie",
+        "Die Solvatation beschreibt, wie Lösungsmittel Teilchen umgeben und deren energetische Eigenschaften verändern."
+      ],
+      [
+        "Redoxchemie",
+        "Bei einer Oxidation werden Elektronen abgegeben. Durch eine Reduktion lässt sich eine Disulfidbrücke wieder in zwei –SH-Gruppen überführen."
+      ]
+    ],
+    "sources": [
+      [
+        "EMBL-EBI · Stabilisation forces",
+        "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/principles-of-protein-folding-and-architecture/tertiary-structure/stabilisation-forces/"
+      ],
+      [
+        "OpenStax · Protein Structure",
+        "https://openstax.org/books/organic-chemistry/pages/26-9-protein-structure"
+      ],
+      [
+        "Jakubowski & Flatt · Protein Stability",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/04%3A_The_Three-Dimensional_Structure_of_Proteins/4.09%3A_Protein_Stability_-_Thermodynamics"
+      ]
+    ]
+  },
+  {
+    "id": "stability",
+    "short": "Faltungsenergie",
+    "title": "Wie lässt sich die Stabilität eines Proteins berechnen?",
+    "lead": "Beim Falten entstehen günstige Kontakte. Gleichzeitig verliert die Kette viele mögliche Anordnungen. Welcher Beitrag überwiegt bei einer bestimmten Temperatur?",
+    "body": "Wir vereinfachen ein lösliches Protein auf zwei Zustände, gefaltet und entfaltet. Die Moleküle wechseln in beide Richtungen. Im Gleichgewicht wechseln pro Zeit gleich viele hin wie zurück. Die Anteile beider Zustände bleiben dann konstant, auch wenn sie unterschiedlich groß sind.",
+    "steps": [
+      [
+        "Die Richtung der Rechnung",
+        "Wir rechnen vom entfalteten zum gefalteten Zustand. Das Zeichen Δ bedeutet hier „gefaltet minus entfaltet“. Die freie Enthalpie G erfasst, wie günstig ein Zustand bei gegebenem Druck und gegebener Temperatur ist. Wir vergleichen beide bei derselben Referenzkonzentration. Diese Differenz heißt hier ΔG, fachlich ΔG°. Ist sie negativ, überwiegt im Gleichgewicht die gefaltete Form. Ist sie positiv, überwiegt die entfaltete. Über die Geschwindigkeit der Faltung sagt das Vorzeichen nichts aus."
+      ],
+      [
+        "Wärme und mögliche Anordnungen",
+        "Bei konstantem Druck entspricht die Enthalpieänderung ΔH der aufgenommenen Wärme, sofern das System nur durch Ausdehnen oder Zusammendrücken Arbeit austauscht. Gibt das System beim Falten Wärme ab, ist ΔH negativ. Die Entropie S erfasst, wie viele mikroskopische Anordnungen zugänglich sind und wie wahrscheinlich sie sind. Die Kette verliert beim Falten Bewegungsfreiheit. Das Wasser kann welche gewinnen. Für ΔS zählt die gesamte Änderung."
+      ],
+      [
+        "Temperatur und Einheiten",
+        "Bei fester Temperatur T gilt ΔG = ΔH − T·ΔS. Setze T in Kelvin ein. Dazu addierst du 273,15 zur Temperatur in Grad Celsius. Für ΔH verwenden wir Kilojoule je Mol Protein (kJ/mol), für ΔS Kilojoule je Mol und Kelvin (kJ/(mol·K)). Erst die Multiplikation mit T kürzt die Einheit Kelvin weg. Das Minuszeichen der Formel macht aus einem negativen ΔS einen positiven Beitrag −T·ΔS."
+      ],
+      [
+        "Wo das Modell endet",
+        "Wir halten ΔH und ΔS über den betrachteten Temperaturbereich konstant. Bei echten Proteinen können beide Größen mit der Temperatur variieren. Auch Zwischenzustände und das Verklumpen mehrerer Ketten können die Rechnung verändern."
+      ]
+    ],
+    "example": [
+      "Ein Vorzeichenwechsel beim Erwärmen",
+      "Nimm als Modellwerte ΔH = −100 kJ/mol und ΔS = −300 J/(mol·K) = −0,300 kJ/(mol·K). Bei 300 K ist T·ΔS = −90 kJ/mol. Damit ergibt sich ΔG = −100 − (−90) = −10 kJ/mol. Bei 350 K erhältst du −100 − (−105) = +5 kJ/mol. Der Übergang liegt bei ΔG = 0, also bei T = ΔH/ΔS ≈ 333,3 K. Dort ist im Gleichgewicht die Hälfte der Moleküle gefaltet."
+    ],
+    "check": [
+      "Eine Variante hat ΔH = −96 kJ/mol und dasselbe ΔS von −0,300 kJ/(mol·K). Welcher Zustand überwiegt bei 330 K?",
+      "ΔG = −96 − 330·(−0,300) = +3 kJ/mol. Die entfaltete Form überwiegt. Der Übergang liegt schon bei 320 K. Die ursprüngliche Variante hat bei 330 K noch ΔG = −1 kJ/mol."
+    ],
+    "related": [
+      [
+        "Thermodynamik",
+        "Wärmekapazität erklärt, weshalb sich die Enthalpie von gefaltetem und entfaltetem Protein beim Erwärmen verschieden stark ändern kann."
+      ],
+      [
+        "Gleichgewichtsrechnung",
+        "Die Gleichung ΔG° = −RT·ln K verknüpft die Energiedifferenz mit dem Konzentrationsverhältnis K von gefalteter zu entfalteter Form in verdünnter Lösung. R ist die Gaskonstante, ln der natürliche Logarithmus."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Utah · Protein Folding and Unfolding, § 6.3",
+        "https://goldenberg.biology.utah.edu/courses/biol3550/courseMaterial/notes/3550_notes_ch1-7.pdf#page=197"
+      ],
+      [
+        "Jakubowski & Flatt · Protein Stability",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/04%3A_The_Three-Dimensional_Structure_of_Proteins/4.09%3A_Protein_Stability_-_Thermodynamics"
+      ]
+    ]
+  },
+  {
+    "id": "assembly",
+    "short": "Untereinheiten",
+    "title": "Wie arbeiten vier Proteinketten beim Sauerstofftransport zusammen?",
+    "lead": "Wenn du dich bewegst, verbrauchen deine Muskeln Sauerstoff. Die roten Blutkörperchen nehmen ihn in der Lunge auf und geben ihn auf ihrem Weg durch das Gewebe wieder ab. Beides gelingt mit demselben Protein, dem Hämoglobin.",
+    "body": "Das häufigste Hämoglobin bei Erwachsenen heißt HbA. Es besteht aus vier gefalteten Ketten, den Untereinheiten. Wie mehrere Ketten räumlich zusammengefügt sind, heißt Quartärstruktur.",
+    "steps": [
+      [
+        "Vier Plätze für Sauerstoff",
+        "HbA enthält zwei α- und zwei β-Ketten. Die Buchstaben unterscheiden hier zwei Aminosäuresequenzen. In jeder Kette sitzt eine ringförmige Gruppe namens Häm. An ihr zentrales Eisenion kann sich ein Sauerstoffmolekül (O₂) anlagern und wieder lösen. Ein HbA-Molekül kann damit bis zu vier O₂-Moleküle tragen."
+      ],
+      [
+        "Eine Bindung verändert die übrigen Plätze",
+        "Wie stark eine Stelle einen Bindungspartner unter gegebenen Bedingungen bindet, beschreibt ihre Affinität. Hämoglobin kann zwischen räumlichen Anordnungen mit niedriger und hoher Sauerstoffaffinität wechseln. Bindet O₂, bewegt sich das Eisen im Häm und mit ihm ein Abschnitt der Kette. Über die Kontaktflächen der Untereinheiten verschiebt sich das Gleichgewicht zugunsten der Form mit höherer Affinität. Dadurch binden weitere O₂-Moleküle leichter. Das ist positive Kooperativität."
+      ],
+      [
+        "Wie die Abgabe gelingt",
+        "Der Sauerstoffpartialdruck ist ein Maß dafür, wie viel Sauerstoff für die Bindung zur Verfügung steht. Die Sättigung ist der Anteil der besetzten Plätze. Trägst du sie gegen den Partialdruck auf, entsteht durch die Kooperativität eine S-förmige Kurve. Bei hohem Partialdruck in der Lunge sind fast alle Plätze besetzt. Sinkt der Partialdruck im Gewebe in den steilen Bereich, gibt das Hämoglobin schon bei einer kleinen weiteren Abnahme viel Sauerstoff ab."
+      ]
+    ],
+    "example": [
+      "Sauerstoffmoleküle zählen",
+      "In einem Rechenbeispiel tragen 100 HbA-Moleküle zusammen 400 Bindungsstellen. Bei 95 % Sättigung sind 0,95·400 = 380 besetzt. Bei 65 % sind es 260. Die Differenz von 30 Prozentpunkten entspricht 120 abgegebenen O₂-Molekülen. Die Sättigung beschreibt hier alle 400 Plätze zusammen."
+    ],
+    "check": [
+      "Eine Probe mit 50 HbA-Molekülen ist zu 50 % gesättigt. Trägt jedes HbA genau zwei O₂-Moleküle?",
+      "Insgesamt sind 100 von 200 Stellen besetzt. Pro HbA sind das im Mittel zwei. Auch 25 voll besetzte und 25 leere HbA ergäben rechnerisch denselben Mittelwert. Wie die Moleküle tatsächlich verteilt sind, bleibt offen."
+    ],
+    "related": [
+      [
+        "Gasphysik",
+        "Das Dalton-Gesetz verknüpft den Sauerstoffanteil in einem Gasgemisch mit dessen Gesamtdruck und dem Sauerstoffpartialdruck."
+      ],
+      [
+        "Kurveninterpretation",
+        "Die lokale Steigung gibt an, wie stark sich die Sättigung bei einer kleinen Änderung des Partialdrucks verändert."
+      ]
+    ],
+    "sources": [
+      [
+        "RCSB PDB-101 · Hemoglobin",
+        "https://pdb101.rcsb.org/motm/41"
+      ],
+      [
+        "NCBI Bookshelf · Oxygen Transport",
+        "https://www.ncbi.nlm.nih.gov/books/NBK54103/"
+      ]
+    ]
+  },
+  {
+    "id": "heat",
+    "short": "Hitze und Spaltung",
+    "title": "Was passiert mit den Proteinen, wenn ein Ei fest wird?",
+    "lead": "Beim Kochen wird das durchscheinende Eiklar weiß und fest. Du siehst eine Veränderung des ganzen Lebensmittels. Wie weit reicht dieser Befund, wenn du wissen möchtest, was mit den einzelnen Molekülen passiert ist?",
+    "body": "Im Eiklar sind viele Proteine in Wasser verteilt. Wärme kann die Faltung einer Kette verändern. Dadurch können sich auch die Kontakte zwischen verschiedenen Ketten verändern. Für die spätere Verdauung ist noch eine dritte Veränderung wichtig.",
+    "steps": [
+      [
+        "Denaturierung verändert die Faltung",
+        "Die räumliche Anordnung, in der ein Protein seine biologische Aufgabe erfüllt, heißt seine native Struktur. Verliert es wesentliche Teile dieser Struktur, spricht man von Denaturierung. Wärme kann zum Beispiel die entfaltete Form begünstigen. Schon eine teilweise Entfaltung kann einen Bereich verformen, an den vorher ein bestimmtes Molekül passte. Die Reihenfolge der Aminosäuren bleibt dabei erhalten."
+      ],
+      [
+        "Aggregation verbindet viele Moleküle",
+        "Durch das Entfalten können zuvor verborgene unpolare Flächen mit anderen Proteinen in Kontakt kommen. Lagern sich mehrere Moleküle zusammen, entstehen Aggregate. Im Eiklar streuen sie Licht. Ein zusammenhängendes Netz hält Wasser fest und gibt dem gekochten Eiklar seine Form. Beim Abkühlen behindern die neuen Kontakte die Rückkehr zur ursprünglichen Faltung. Das einfache Modell zweier frei ineinander übergehender Zustände reicht hier nicht mehr aus."
+      ],
+      [
+        "Hydrolyse spaltet das Rückgrat",
+        "Bei der Hydrolyse wird unter Verbrauch von Wasser eine Peptidbindung gespalten. Es entstehen ein neues N-Ende und ein neues C-Ende. In der Verdauung beschleunigen spezialisierte Proteine, die Proteasen, diese Reaktion. Dass das Eiklar fest geworden ist, sagt dir noch nicht, wie viele Peptidbindungen gespalten wurden."
+      ]
+    ],
+    "example": [
+      "Eine Modellkette vor und nach vier Schnitten",
+      "Eine lineare Kette aus 101 Resten enthält 100 Peptidbindungen und ein N-Ende. Nach dem Entfalten zählt man weiterhin ein N-Ende. Nach vier Spaltungen im Rückgrat zählt man fünf N-Enden und 96 intakte Peptidbindungen. Der Anteil gespaltener Bindungen beträgt 4/100 = 4 %. Eine Trübungsmessung allein könnte diese Zahlen nicht liefern."
+    ],
+    "check": [
+      "Eine Lösung wird nach dem Erhitzen trüb. Ein Test auf neue Kettenenden zeigt keine messbare Zunahme. Welche Erklärung passt dazu?",
+      "Größere Aggregate können Licht streuen, obwohl die Rückgrate der Ketten intakt bleiben. Die Beobachtung passt zu einer Aggregation. Wenige Spaltungen unterhalb der Nachweisgrenze bleiben möglich."
+    ],
+    "related": [
+      [
+        "Optik",
+        "Lichtstreuung erklärt, warum sich die Trübung ändern kann, obwohl die Menge an Protein gleich bleibt."
+      ],
+      [
+        "Analytische Chemie",
+        "Beim Nachweis freier Aminogruppen muss man bereits vorhandene Gruppen und Beiträge aus Seitenketten berücksichtigen."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Hawaiʻi · Cooking and Denaturation",
+        "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/6-the-role-of-proteins-in-foods-cooking-and-denaturation/"
+      ],
+      [
+        "Exploratorium · Egg Science",
+        "https://www.exploratorium.edu/explore/cooking/egg-science"
+      ],
+      [
+        "Rutherfurd · Measuring the degree of hydrolysis",
+        "https://pubmed.ncbi.nlm.nih.gov/21140664/"
+      ]
+    ]
+  }
+]

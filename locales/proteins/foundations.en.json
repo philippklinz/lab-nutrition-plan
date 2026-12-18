@@ -1,0 +1,328 @@
+[
+  {
+    "id": "protein",
+    "short": "What is a protein?",
+    "title": "What do lentils and tendons have in common?",
+    "lead": "Both contain proteins. The word “protein” on a food label describes a whole family of substances. An individual protein is a large molecule made of one or more chains. The building blocks of these chains are called amino acids.",
+    "body": "Some proteins in a lentil provide a reserve for the seedling. Proteins in your tendons form fibres capable of withstanding tension. How can the same kinds of building blocks serve such different purposes?",
+    "steps": [
+      [
+        "From atoms to molecules",
+        "An atom is a tiny unit of matter. Different kinds of atoms correspond to different chemical elements. Hydrogen (H) and oxygen (O) are two of them. A chemical bond holds atoms together. Two hydrogen atoms joined to one oxygen atom make a water molecule. We write H₂O. The small 2 counts the hydrogen atoms."
+      ],
+      [
+        "From molecules to chains",
+        "A single amino acid is itself a molecule. As well as H and O, it contains carbon (C) and nitrogen (N). Living cells, the smallest living units of an organism, can chemically join many amino acids in a particular order. The resulting chain is itself one large molecule."
+      ],
+      [
+        "From chains to function",
+        "The building blocks differ in the groups of atoms that project from the chain. Their order influences which parts of the chain attract or repel one another. A chain can fold and assemble with other chains. In the blood, a compact protein called haemoglobin binds oxygen and releases it in tissues. In tendon collagen, three chains wind around each other. Many of these molecules assemble into strong fibres."
+      ]
+    ],
+    "example": [
+      "From a lentil protein to a human protein",
+      "Digestion breaks lentil proteins down into small fragments and individual amino acids. Once absorbed, these building blocks are available to your cells. A cell in a tendon can take some of them and join them in a new order to make a collagen chain. The cell has its own instructions for that order."
+    ],
+    "check": [
+      "Two foods each provide 8 g of protein. Do they necessarily contain the same proteins?",
+      "The label gives the total mass of protein. Many different combinations of proteins can add up to 8 g. The figure alone cannot tell you which amino acids occur in which order."
+    ],
+    "related": [
+      [
+        "Chemical formulae",
+        "Element symbols and subscripts help you count each type of atom in a molecule."
+      ],
+      [
+        "Histology",
+        "The structure of a tendon shows how many small fibres share a tensile load."
+      ]
+    ],
+    "sources": [
+      [
+        "Gesundheitsportal Österreich · Eiweiß",
+        "https://www.gesundheit.gv.at/leben/ernaehrung/info/eiweiss.html"
+      ],
+      [
+        "OpenStax · Biology 2e, 3.4 Proteins",
+        "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      ],
+      [
+        "Alberts et al. · The Shape and Structure of Proteins",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26830/"
+      ]
+    ]
+  },
+  {
+    "id": "amino",
+    "short": "Amino acids",
+    "title": "How do you recognise an amino acid?",
+    "lead": "Consider one building block before it joins a chain. Its name tells you about two characteristic parts of the molecule. An amino acid carries an amino group and a group that can act as an acid.",
+    "body": "You can find both in glycine. Its simplified structural formula H₂N–CH₂–C(=O)–OH shows which atoms are connected. We will examine the charges that these groups carry in water separately.",
+    "steps": [
+      [
+        "What a line represents",
+        "Atoms contain negatively charged particles called electrons. Two atoms sharing a pair of electrons form a single bond. Bonds formed by sharing electrons are called covalent bonds. One line represents this bond. A double line stands for two shared pairs. In our uncharged structures, hydrogen (H) usually has one bond line, oxygen (O) two, nitrogen (N) three and carbon (C) four. The bonds to H are often implied by the number of H atoms."
+      ],
+      [
+        "Finding both groups",
+        "In H₂N– on the left, nitrogen is bonded to two hydrogen atoms and to the central carbon. This is the amino group. On the right is –C(=O)–OH, often shortened to –COOH. The parentheses indicate a branch. One oxygen is double-bonded to this carbon, which also carries an OH group. Together with the carbon, they form the carboxyl group."
+      ],
+      [
+        "What stays the same",
+        "The first carbon next to the carbon of the carboxyl group is called the α-carbon, pronounced alpha carbon. In our protein building blocks, it carries the amino group, the carboxyl group, one H and a variable side chain. We write R for the side chain. This gives the general pattern H₂N–CH(R)–COOH. In proline, the side chain loops back to the nitrogen. Its nitrogen carries just one H in this notation."
+      ]
+    ],
+    "example": [
+      "Why glycine has CH₂ in the middle",
+      "Replace R with H and the α-carbon carries two hydrogen atoms. Count the bonds. One leads to nitrogen, one to the carbon of the carboxyl group and two to hydrogen. That makes four in total."
+    ],
+    "check": [
+      "What molecular formula do you obtain by counting each type of atom in H₂N–CH₂–COOH?",
+      "C₂H₅NO₂. The central carbon and the carboxyl group contribute one C each. The three groups contribute 2 + 2 + 1 = 5 H. There is also one N and there are two O atoms. The subscript 1 is omitted."
+    ],
+    "related": [
+      [
+        "Covalent bonds",
+        "Lewis structures explain how an atom’s outer electrons relate to the number of bonds it forms."
+      ],
+      [
+        "Geometry in three dimensions",
+        "The four single bonds of carbon point roughly towards the corners of a tetrahedron. A flat formula simplifies these angles."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Chemistry, Atoms First 2e, 4.2 Covalent Bonding",
+        "https://openstax.org/books/chemistry-atoms-first-2e/pages/4-2-covalent-bonding"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 26.1 Structures of Amino Acids",
+        "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids"
+      ],
+      [
+        "PubChem · Glycine",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/Glycine"
+      ]
+    ]
+  },
+  {
+    "id": "side-chains",
+    "short": "Side chains",
+    "title": "What changes when you swap just the side chain?",
+    "lead": "Cells rely mainly on the same 20 kinds of amino acids to build proteins. Their shared structure allows them to form chains. Their different side chains help determine how a chain behaves in its surroundings.",
+    "body": "Compare glycine, alanine and serine. Their side chains are –H, –CH₃ and –CH₂OH. The molecular formula of serine contains just one extra oxygen compared with alanine. Why does that change how the side chain interacts with water?",
+    "steps": [
+      [
+        "How a bond acquires two poles",
+        "The two atoms in a bond often attract the shared electron pair with different strengths. In O–H, oxygen pulls harder. The oxygen carries a little extra negative charge and the hydrogen a little extra positive charge. These are partial charges. A bond with this uneven distribution is polar. Water also has polar O–H bonds."
+      ],
+      [
+        "How water makes contact",
+        "The partially positive H in an OH group can be attracted to the partially negative O of a nearby water molecule. This directional contact is called a hydrogen bond. The –OH of serine can make such contacts. Its O can also attract the partially positive H of water. The nearly nonpolar CH₃ group of alanine offers little opportunity to do so."
+      ],
+      [
+        "How contacts add up",
+        "Side chains that make favourable contacts with water are called hydrophilic. In many water-soluble proteins they occur frequently on the surface. Nonpolar side chains tend to gather in the interior. This is hydrophobic behaviour. Space matters too. Glycine’s single H allows more freedom of movement than a bulky side chain."
+      ],
+      [
+        "Where a plus or minus sign comes from",
+        "Some side chains carry a full electrical charge under typical conditions inside a cell. In aspartate, the side chain usually ends in –COO⁻. In lysine, it usually ends in –NH₃⁺. Opposite charges attract. These contacts can hold together parts that are far apart along the same chain."
+      ]
+    ],
+    "example": [
+      "Changing a contact with water",
+      "Replace a serine on the protein surface with alanine. The OH group at this site is gone. A hydrogen bond that previously depended on that group is lost. Whether the overall fold changes depends on the other contacts."
+    ],
+    "check": [
+      "Another amino acid carries the side chain –CH₂–CH₂–OH. Can it form a hydrogen bond with water despite the two CH₂ groups?",
+      "Yes. The OH group at the end contains a polar O–H bond that allows contact with water. How readily the contact forms also depends on whether water can reach that site."
+    ],
+    "related": [
+      [
+        "Electronegativity",
+        "This measure helps you estimate which atom pulls the shared electron pair more strongly."
+      ],
+      [
+        "Electrostatics",
+        "Charge, distance and the surrounding medium influence the attraction between two charged groups."
+      ]
+    ],
+    "sources": [
+      [
+        "Cooper · The Molecular Composition of Cells",
+        "https://www.ncbi.nlm.nih.gov/books/NBK9879/"
+      ],
+      [
+        "OpenStax · Biology 2e, 3.4 Proteins",
+        "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      ]
+    ]
+  },
+  {
+    "id": "charge",
+    "short": "pH and charge",
+    "title": "How can glycine carry both a plus and a minus sign?",
+    "lead": "In water, certain groups can give a positively charged hydrogen ion, written H⁺, to another particle or accept one from it. A donor of H⁺ acts as an acid. An acceptor acts as a base.",
+    "body": "The carboxyl group –COOH can give up H⁺. The electrons from the O–H bond stay behind, leaving –COO⁻. The amino group –NH₂ can accept H⁺ to become –NH₃⁺.",
+    "steps": [
+      [
+        "Two charges in one molecule",
+        "The pH of a solution tells you how acidic it is. At 25 °C pure water is neutral at pH 7. Lower values mean a more acidic solution. At pH 7, most free glycine in water takes the form ⁺H₃N–CH₂–COO⁻. It carries two opposite charges. Their sum, the net charge, is zero. This form is called a zwitterion."
+      ],
+      [
+        "Three forms of glycine",
+        "In a very acidic solution there is plenty of H⁺ available. Even –COO⁻ usually takes up H⁺ and becomes –COOH. The nitrogen keeps its positive charge. In a strongly basic solution at high pH, –NH₃⁺ also gives up its extra H⁺. This leaves the negative charge of –COO⁻. The three forms thus have net charges of +1, 0 and −1."
+      ],
+      [
+        "How many groups have released H⁺?",
+        "Consider one group on many identical molecules. In a dilute solution, the pH at which the two forms occur in equal numbers is called the pKₐ of that group. Raising the pH by one unit multiplies the ratio of the form without this H⁺ to the form with it by ten. The Henderson–Hasselbalch equation gives this ratio as r = 10^(pH − pKₐ). The ^ sign means “raised to the power of”. For free glycine these values are about 2.34 for the carboxyl group and 9.60 for the group containing nitrogen. A pH of 7 falls between the two, explaining why the form with –COO⁻ and –NH₃⁺ predominates."
+      ],
+      [
+        "From ratio to fraction",
+        "For every one part with H⁺, there are r parts without that H⁺. That makes 1 + r parts in total. The fraction without H⁺ is therefore r / (1 + r). This calculation describes a population of molecules at equilibrium. In a folded protein, nearby groups can shift the pKₐ."
+      ]
+    ],
+    "example": [
+      "A model carboxyl group with pKₐ = 4",
+      "At pH 5 we obtain r = 10^(5 − 4) = 10. For every –COOH group there are ten –COO⁻ groups. Thus 10 / 11 ≈ 91% of these groups carry a negative charge. At pH 4 the fraction would be 1 / 2 = 50%."
+    ],
+    "check": [
+      "A model amino group has pKₐ = 9. What fraction carries a positive charge at pH 8?",
+      "r = 10^(8 − 9) = 0.1. For every –NH₂ group there are ten –NH₃⁺ groups. The positive form carries the extra H⁺. Its fraction is 1 / (1 + 0.1) ≈ 91%."
+    ],
+    "related": [
+      [
+        "Powers and logarithms",
+        "The base-ten logarithm reverses exponentiation with base 10. This is why a single pH step corresponds to a factor of ten."
+      ],
+      [
+        "Chemical equilibrium",
+        "Groups continue to release and accept H⁺ even when the fractions of the two forms remain constant."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 26.1 Structures of Amino Acids",
+        "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 26.2 Amino Acids and the Henderson–Hasselbalch Equation",
+        "https://openstax.org/books/organic-chemistry/pages/26-2-amino-acids-and-the-henderson-hasselbalch-equation-isoelectric-points"
+      ]
+    ]
+  },
+  {
+    "id": "peptide",
+    "short": "The peptide bond",
+    "title": "How do two amino acids become one molecule?",
+    "lead": "Imagine glycine next to alanine. As long as their charged ends merely attract one another, they remain separate particles. A continuous chain requires a bond with a shared electron pair.",
+    "body": "This bond forms between the carbon of the carboxyl group in glycine and the nitrogen of the amino group in alanine. The new C–N bond in –C(=O)–NH– is called a peptide bond.",
+    "steps": [
+      [
+        "Which atoms remain in the chain?",
+        "To count atoms we return to the uncharged formulae. Compare –COOH and H₂N– in the separate molecules with –C(=O)–NH– in the chain. The chain has one fewer OH and one fewer H. Together they make H₂O. Joining molecules with the loss of a small molecule such as water is called condensation."
+      ],
+      [
+        "Why a chain has a direction",
+        "The parts of amino acids incorporated in a chain are called residues. A short chain is called a peptide and a longer one a polypeptide. Two linked residues form a dipeptide. Our dipeptide has a free amino group on glycine and a free carboxyl group on alanine. We read from the free amino group at the N-terminus towards the free carboxyl group at the C-terminus. Both ends can form further bonds."
+      ],
+      [
+        "How a cell forms the bond",
+        "The atom count tells you which atoms are in the finished peptide. In a cell, constructing a chain takes energy. The building blocks are first attached to carrier molecules. At the ribosome, the site of protein synthesis, the growing chain moves from its current carrier onto the next amino acid. The previous carrier is released in this step."
+      ],
+      [
+        "Reversing the calculation",
+        "When a peptide bond is split using water, the carbon side formally gains an OH and the nitrogen side an H. This reaction is called hydrolysis. During digestion, specialised proteins called proteases speed up these reactions. Proteases are enzymes, substances that accelerate chemical reactions."
+      ]
+    ],
+    "example": [
+      "One bond in the middle",
+      "Glycine and alanine form H₂N–CH₂–C(=O)–NH–CH(CH₃)–COOH. The critical bond runs from the C of the first C(=O) group to the N of NH. Splitting it with H₂O restores glycine and alanine."
+    ],
+    "check": [
+      "The carboxyl group of alanine could also be joined to the amino group of glycine. What changes in the dipeptide?",
+      "Alanine now lies at the N-terminus and glycine at the C-terminus. The two dipeptides have the same number of each kind of atom but different connections. You can tell them apart by looking at which end carries the CH₃ side chain."
+    ],
+    "related": [
+      [
+        "Chemical equations",
+        "Counting atoms on both sides of an equation lets you check that each element is accounted for."
+      ],
+      [
+        "Organic chemistry",
+        "The peptide bond belongs to the family of amide bonds. This will help explain why rotation around it is restricted."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 26.4 Peptides and Proteins",
+        "https://openstax.org/books/organic-chemistry/pages/26-4-peptides-and-proteins"
+      ],
+      [
+        "NCBI Bookshelf · RNA-Catalyzed Genetics II, Protein Synthesis",
+        "https://www.ncbi.nlm.nih.gov/books/NBK6255/"
+      ],
+      [
+        "OpenStax · Biology 2e, 3.4 Proteins",
+        "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      ]
+    ]
+  },
+  {
+    "id": "sequence",
+    "short": "Sequence and mass",
+    "title": "What can the order of the building blocks tell you?",
+    "lead": "The order of amino acid residues along a chain is its sequence. It describes the primary structure of the protein. To keep even long chains readable, each of the 20 common amino acids has standard abbreviations.",
+    "body": "Glycine is Gly or G, alanine is Ala or A, and serine is Ser or S. Gly–Ala–Ser and GAS therefore denote the same chain of three residues. G is at the N-terminus and S at the C-terminus.",
+    "steps": [
+      [
+        "Three positions, many possibilities",
+        "If we allow only G, A and S, the first position has three possibilities. Each allows three choices for the second and three more for the third. Repeats such as GGG are allowed. That gives 3 × 3 × 3 = 27 sequences. With 20 independent choices at each of n positions there are 20ⁿ sequences. Only some of the possible sequences yield a stable, functional protein."
+      ],
+      [
+        "Counting the connections",
+        "The first residue in a single open chain initially has no neighbour. Each additional residue adds one peptide bond. This gives n − 1 bonds for n residues. To split the chain completely into free amino acids therefore takes n − 1 water molecules per chain."
+      ],
+      [
+        "From particles to grams",
+        "A mole, abbreviated mol, is a fixed number of particles, much like a dozen but far larger. One mole contains about 6.022 × 10²³ particles. The molar mass M tells you how much one mole of a substance weighs. Water has a molar mass of about 18 grams per mole, written 18 g/mol."
+      ],
+      [
+        "Why the chain is lighter",
+        "Add the molar masses of the free amino acids. For each peptide bond, subtract the molar mass of water. For a single open chain with no other chemical modifications, this gives the approximation M(chain) = sum of individual values − (n − 1) × 18 g/mol."
+      ]
+    ],
+    "example": [
+      "The mass of GAS",
+      "The rounded molar masses of the free amino acids are G = 75, A = 89 and S = 105 g/mol. Together they add up to 269 g/mol. Three residues have two bonds. For GAS this gives 269 − 2 × 18 = 233 g/mol. We can check by reversing the calculation for complete hydrolysis. We obtain 233 + 36 = 269 g/mol."
+    ],
+    "check": [
+      "Can molar mass tell you whether a sample contains GAS or SAG? Could you distinguish either from GASA?",
+      "GAS and SAG contain the same three residues and the same number of bonds. Both give 233 g/mol. GASA has one extra alanine and one more bond. This gives 233 + 89 − 18 = 304 g/mol. Here the mass is enough to tell them apart."
+    ],
+    "related": [
+      [
+        "Combinatorics",
+        "The product rule counts the possibilities when the choice at each position is independent."
+      ],
+      [
+        "Amount of substance and units",
+        "The relation mass = amount of substance × molar mass lets you calculate the mass of a sample in grams from mol and g/mol."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 26.1 Structures of Amino Acids",
+        "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 26.4 Peptides and Proteins",
+        "https://openstax.org/books/organic-chemistry/pages/26-4-peptides-and-proteins"
+      ],
+      [
+        "BIPM · SI base unit, mole",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ]
+    ]
+  }
+]

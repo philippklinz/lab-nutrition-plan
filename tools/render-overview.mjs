@@ -4,22 +4,24 @@ import { digestionFields } from './digestion.mjs';
 import { metabolismFields } from './metabolism.mjs';
 import { carbohydrateFields } from './carbohydrates.mjs';
 import { fatFields } from './fats.mjs';
+import { proteinFields } from './protein.mjs';
 import { energyFields } from './energy.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
 const shell = read('templates/page.html');
-const labs = { digestion: digestionFields, metabolism: metabolismFields, energy: energyFields, carbohydrates: carbohydrateFields, fats: fatFields };
+const labs = { digestion: digestionFields, metabolism: metabolismFields, energy: energyFields, carbohydrates: carbohydrateFields, fats: fatFields, protein: proteinFields };
 const pages = ['overview', ...Object.keys(labs)];
 const symbols = read('assets/topics.svg');
 const illustrations = [...symbols.matchAll(/<symbol id="([a-z]+)"[^>]*>([\s\S]*?)<\/symbol>/g)];
 const editions = [
-  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html', fats: '05_fette.html' },
-  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html', fats: '05_fats.html' }
+  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html', fats: '05_fette.html', protein: '06_proteine.html' },
+  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html', fats: '05_fats.html', protein: '06_proteins.html' }
 ];
 
 function escape(value) {
   if (Array.isArray(value)) return value.map(escape);
+  if (typeof value === 'number') return value;
   if (typeof value === 'object') {
     return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, escape(item)]));
   }
@@ -33,6 +35,12 @@ function render(edition, page) {
   }
   const lab = Object.hasOwn(labs, page);
   const extra = lab ? JSON.parse(read(`locales/${page}.${edition.lang}.json`)) : {};
+  if (page === 'protein') {
+    const part = name => JSON.parse(read(`locales/proteins/${name}.${edition.lang}.json`));
+    extra.modules = ['foundations','structure','function','synthesis','nutrition'].map(part);
+    extra.tests = part('assessment');
+    extra.figures = part('figures');
+  }
   const fields = escape({ ...copy, ...extra });
   fields.description = lab ? fields.intro : fields.note + ' ' + fields.toolsNote;
   fields.home = lab ? edition.overview + '#' + page : '#top';
@@ -42,7 +50,7 @@ function render(edition, page) {
   fields.enPage = editions[1][page];
   fields.extras = lab ? `
   <link rel="stylesheet" href="lab.css">
-  <link rel="stylesheet" href="${page}.css">${['energy', 'carbohydrates', 'fats'].includes(page) ? `\n  <script defer src="${page}-model.js"></script>` : ''}
+  <link rel="stylesheet" href="${page}.css">${['energy', 'carbohydrates', 'fats', 'protein'].includes(page) ? `\n  <script defer src="${page}-model.js"></script>` : ''}
   <script defer src="${page}.js"></script>` : '';
   if (page === 'metabolism') fields.extras += `
   <link rel="stylesheet" href="metabolism-chapters.css">

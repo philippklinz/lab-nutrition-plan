@@ -1,0 +1,426 @@
+[
+  {
+    "id": "digestion",
+    "short": "Proteinverdauung",
+    "title": "Wie zerlegt der Körper das Eiweiß einer Linse?",
+    "lead": "In der Linse liegen Proteine als Vorrat für den Keimling. Wie kann dein Körper aus diesen pflanzlichen Proteinen zum Beispiel ein menschliches Verdauungsenzym herstellen?",
+    "body": "Die Bauanleitung für das Enzym liefern deine Gene. Aus der Linse kommen Bausteine dafür. Verfolge zunächst, wie deine Verdauung die Bausteine aus einer gefalteten Kette löst.",
+    "steps": [
+      [
+        "Zugang zur Kette",
+        "In einer Linse umgeben Zellwände und andere Bestandteile die Proteine. Dieses Gefüge heißt Lebensmittelmatrix. Kochen kann Proteine entfalten und Stoffe inaktivieren, die sonst Verdauungsenzyme hemmen. Beim Kauen brechen Zellstrukturen auf. So erreichen Enzyme mehr Stellen der Kette. Die meisten Peptidbindungen sind noch intakt."
+      ],
+      [
+        "Im Magen wirken Säure und Enzym zusammen",
+        "Die Magensäure verändert die Ladung vieler Seitenketten. Wechselwirkungen, die eine Faltung stabilisieren, können dadurch verloren gehen. Im sauren Milieu entsteht aus der inaktiven Vorstufe Pepsinogen das aktive Enzym Pepsin. Es spaltet unter Wasserverbrauch Peptidbindungen im Inneren zugänglicher Ketten. Solche Enzyme heißen Proteasen."
+      ],
+      [
+        "Im Dünndarm übernehmen weitere Proteasen",
+        "Der Bauchspeichel enthält Hydrogencarbonat, das Säure abpuffert. Er liefert auch inaktive Enzymvorstufen. Ein Enzym an der Darmwand, die Enteropeptidase, aktiviert die Vorstufe Trypsinogen zu Trypsin. Trypsin aktiviert wiederum weitere Vorstufen. So beginnt ein Großteil der Spaltung erst dort, wo die Nahrung liegt."
+      ],
+      [
+        "Vom Kettenstück zum Baustein",
+        "Einige Enzyme schneiden innerhalb der Kette, andere lösen einzelne Aminosäuren vom Ende ab. Jeder Schnitt im Inneren erzeugt zwei neue Enden, an denen die zweite Gruppe angreifen kann. Es entsteht eine Mischung aus freien Aminosäuren und kurzen Peptiden."
+      ]
+    ],
+    "example": [
+      "Drei Schnitte in einer linearen Kette",
+      "Eine durchgehende Kette aus 20 Resten hat 19 Peptidbindungen. Drei hydrolytische Schnitte verbrauchen drei Wassermoleküle. Es bleiben 16 Peptidbindungen, verteilt auf vier Stücke. Die 20 Reste sind weiterhin vorhanden."
+    ],
+    "check": [
+      "Eine Kette aus 20 Resten wird durch Hitze vollständig entfaltet. Wie viele ihrer 19 Peptidbindungen müssen dabei brechen?",
+      "Keine. Schon der Verlust stabilisierender Wechselwirkungen kann die Faltung aufheben. Erst die Hydrolyse einer Peptidbindung unterbricht das Rückgrat."
+    ],
+    "related": [
+      [
+        "Oberflächenphysik",
+        "Wie sich die zugängliche Oberfläche bei gleicher Masse durch Zerkleinern verändert."
+      ],
+      [
+        "Säure-Base-Chemie",
+        "Wie Hydrogencarbonat Säure bindet und den pH-Wert beeinflusst."
+      ]
+    ],
+    "sources": [
+      [
+        "Die Verarbeitung von Hülsenfrüchten und ihre Verdaulichkeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6616939/"
+      ],
+      [
+        "OpenStax · Chemische Verdauung und Aufnahme",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "NCBI Bookshelf · Verdauungsenzyme und ihre Aktivierung",
+        "https://www.ncbi.nlm.nih.gov/books/NBK554545/"
+      ]
+    ]
+  },
+  {
+    "id": "uptake",
+    "short": "Aufnahme ins Blut",
+    "title": "Wie gelangen die Bausteine vom Darm zu den Zellen?",
+    "lead": "Der Nahrungsbrei im Darm ist durch eine Zellschicht vom Blut getrennt. Eine Aminosäure muss auf einer Seite in eine Darmzelle hinein und auf der anderen Seite wieder heraus.",
+    "body": "Die beiden Zellseiten tragen unterschiedliche Transportproteine. Ein Teil der Bausteine überquert die erste Membran sogar noch als Paar oder Dreiergruppe.",
+    "steps": [
+      [
+        "Zwei Wege in die Darmzelle",
+        "Eine aufnehmende Zelle des Dünndarms heißt Enterozyt. An ihrer dem Nahrungsbrei zugewandten Seite sitzen viele feine Ausstülpungen. Dieser Bürstensaum vergrößert die Oberfläche. Verschiedene Transporter binden dort freie Aminosäuren. Einige nehmen dabei gleichzeitig Natriumionen auf. Der Transporter PEPT1 befördert dagegen Di- und Tripeptide zusammen mit Wasserstoffionen (H⁺)."
+      ],
+      [
+        "Woher kommt der Antrieb?",
+        "H⁺ gelangt entlang seines elektrochemischen Gefälles in die Zelle. PEPT1 nutzt die dabei frei werdende Energie für den Peptidtransport. Ein Austauscher befördert H⁺ wieder hinaus und lässt dafür Natrium hinein. Den nötigen Natriumunterschied erhält eine Pumpe auf der Blutseite unter ATP-Verbrauch aufrecht. Damit hängt auch der Peptidtransport indirekt von ATP ab."
+      ],
+      [
+        "Vom Darm zur Leber",
+        "In der Darmzelle spalten Enzyme die meisten aufgenommenen Peptide in einzelne Aminosäuren. Einen Teil nutzt die Darmzelle selbst. Weitere Transporter geben Aminosäuren auf der anderen Seite ins Gewebe ab. Von dort gelangen sie in feine Blutgefäße. Die Pfortader führt dieses Blut zuerst zur Leber, die ebenfalls Aminosäuren aufnehmen und umsetzen kann."
+      ],
+      [
+        "Ein ständig erneuerter Bestand",
+        "Freie Aminosäuren in Zellen und Körperflüssigkeiten bilden zusammen den Aminosäurepool. Die Nahrung und der Abbau körpereigener Proteine füllen ihn auf. Proteinsynthese und weitere Stoffwechselwege entnehmen ihm Bausteine. Die Konzentration im Blut erfasst nur einen Teil dieses Bestands."
+      ]
+    ],
+    "example": [
+      "Ein markiertes Dreierstück",
+      "Ein Tripeptid aus Glycin, Alanin und Serin gelangt über PEPT1 in eine Darmzelle. Zwei Hydrolysen setzen drei Aminosäuren frei. Wenn die Darmzelle das Alanin verbraucht, können aus diesem Stück noch Glycin und Serin unverändert ins Blut gelangen."
+    ],
+    "check": [
+      "PEPT1 fällt in einem Modell aus. Kommt damit jede Aminosäureaufnahme zum Erliegen?",
+      "Freie Aminosäuren haben eigene Transportwege. Peptide können außerdem schon am Bürstensaum weiter zerlegt werden. Wie stark die Gesamtaufnahme sinkt, hängt auch von der Leistung dieser Wege ab."
+    ],
+    "related": [
+      [
+        "Elektrochemie",
+        "Wie Konzentrationsunterschied und Membranspannung gemeinsam bestimmen, in welche Richtung sich ein Ion bevorzugt bewegt."
+      ]
+    ],
+    "sources": [
+      [
+        "Physiologie der Darmwand · Aminosäuren und Peptide",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956471/"
+      ],
+      [
+        "Aminosäurestoffwechsel in Darm und Leber",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5241341/"
+      ],
+      [
+        "Aminosäuretransport und Stoffgleichgewicht in Zellen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754572/"
+      ]
+    ]
+  },
+  {
+    "id": "essential",
+    "short": "Essenzielle Bausteine",
+    "title": "Warum braucht der Körper bestimmte Aminosäuren aus der Nahrung?",
+    "lead": "Beim Abbau eigener Proteine gewinnt eine Zelle Aminosäuren zurück. Ein Teil der Bausteine wird jedoch weiter abgebaut. Woher kommen neue, wenn das Recycling allein die Verluste nicht ausgleicht?",
+    "body": "Um eine Aminosäure selbst herzustellen, braucht die Zelle passende Ausgangsstoffe und für jeden Reaktionsschritt geeignete Enzyme. Für einige Aminosäuren fehlen uns die nötigen Synthesewege.",
+    "steps": [
+      [
+        "Welche neun sind essenziell?",
+        "Essenziell bedeutet, dass wir auf eine Zufuhr mit der Nahrung angewiesen sind. Bei Erwachsenen gilt das für Histidin, Isoleucin, Leucin, Lysin, Methionin, Phenylalanin, Threonin, Tryptophan und Valin. Auch diese neun werden im Körper recycelt. Recycling allein kann ihre Gesamtmenge auf Dauer nur erhalten, wenn es keinerlei Verluste gibt."
+      ],
+      [
+        "Welche kann der Körper bilden?",
+        "Alanin kann der Körper aus einem Zwischenprodukt des Glukoseabbaus herstellen, indem er eine Aminogruppe überträgt. Bei Tyrosin gibt es eine Abhängigkeit. Ein Enzym kann die Seitenkette des essenziellen Phenylalanins um eine OH-Gruppe ergänzen. So entsteht Tyrosin. Fehlt der Ausgangsstoff oder reicht die Synthese unter besonderen Bedingungen nicht aus, kann eine sonst herstellbare Aminosäure bedingt essenziell werden."
+      ],
+      [
+        "Warum hilft überschüssiges Leucin bei Lysinknappheit wenig?",
+        "Das Ribosom liest für jede Position ein bestimmtes Codon. Für ein Lysin-Codon braucht es eine passende, mit Lysin beladene tRNA. Ist zu wenig Lysin verfügbar, kann die Translation an dieser Stelle stocken. Mehr Leucin liefert dem Ribosom keinen Ersatz für das fehlende Lysin."
+      ]
+    ],
+    "example": [
+      "Wie viele Ketten können fertig werden?",
+      "Eine Modellkette benötigt zwei Lysinreste und einen Leucinrest. Es gibt sieben Lysinmoleküle, acht Leucinmoleküle und reichlich von den anderen Bausteinen. Lysin reicht für drei vollständige Ketten, Leucin für acht. Höchstens drei können fertig werden. Ein Lysinmolekül bleibt übrig. Diese Rechnung beschreibt eine Obergrenze in einem geschlossenen Modell."
+    ],
+    "check": [
+      "Vier weitere Leucinmoleküle kommen hinzu. Was braucht es noch für eine vierte Kette?",
+      "Ein weiteres Lysin. Für vier Ketten sind acht Lysinmoleküle nötig. Durch das zusätzliche Leucin hat sich der Bestand von sieben Lysinmolekülen nicht verändert."
+    ],
+    "related": [
+      [
+        "Mathematik · Ganzzahlige Optimierung",
+        "Wie man aus mehreren begrenzten Vorräten die größte Zahl vollständiger Produkte berechnet."
+      ]
+    ],
+    "sources": [
+      [
+        "MedlinePlus · Essenzielle und bedingt essenzielle Aminosäuren",
+        "https://medlineplus.gov/ency/article/002222.htm"
+      ],
+      [
+        "Chandel · Stoffwechselwege der Aminosäuren",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8015690/"
+      ]
+    ]
+  },
+  {
+    "id": "quality",
+    "short": "Proteinqualität",
+    "title": "Wie können sich zwei Proteinquellen ergänzen?",
+    "lead": "Zehn Gramm Protein aus Getreide können andere Mengen an Lysin und Methionin liefern als zehn Gramm aus Hülsenfrüchten. Die Mengen der einzelnen Aminosäuren bilden das Aminosäureprofil.",
+    "body": "Für einen Vergleich brauchen wir denselben Nenner. Wir rechnen deshalb in Milligramm einer Aminosäure je Gramm verzehrtes Protein. Ein Referenzmuster gibt für jede Altersgruppe Vergleichswerte in derselben Einheit vor.",
+    "steps": [
+      [
+        "Welcher Anteil ist verdaulich?",
+        "Am Ende des Dünndarms, dem Ileum, lässt sich abschätzen, welcher Anteil einer Aminosäure bis dort aufgenommen wurde. Dafür muss man körpereigene Beiträge wie Verdauungsenzyme berücksichtigen. Bei 40 mg Lysin je Gramm Protein und einer angenommenen Verdaulichkeit von 75 % ergeben sich 40 × 0,75 = 30 mg verdauliches Lysin je Gramm Protein."
+      ],
+      [
+        "Der kleinste Quotient entscheidet",
+        "Teile für jede unentbehrliche Aminosäure oder bewertete Gruppe die verdauliche Menge durch ihren Referenzwert. Der niedrigste Quotient bestimmt, was zuerst knapp wird. Diese Aminosäure heißt limitierend. Der Digestible Indispensable Amino Acid Score (DIAAS) verwendet dafür die einzelnen Verdaulichkeiten am Ende des Dünndarms und drückt das Minimum in Prozent aus."
+      ],
+      [
+        "Zwei Spalten zum Nachrechnen",
+        "Wir betrachten nur Lysin und die schwefelhaltigen Aminosäuren Methionin und Cystein zusammen. Alle Zahlen sind erfunden, die Verdaulichkeit ist bereits berücksichtigt. Die Referenzwerte seien 50 und 25 mg/g. Getreideprotein A liefert 30 und 35 mg/g, Hülsenfruchtprotein B liefert 70 und 15 mg/g. Bei A begrenzt Lysin mit 30 ÷ 50 = 60 %, bei B die Gruppe der schwefelhaltigen Aminosäuren mit 15 ÷ 25 = 60 %."
+      ],
+      [
+        "Warum die Reihenfolge der Rechnung zählt",
+        "Gewichte zuerst jede Aminosäuremenge nach dem Anteil der Quelle am gesamten Protein. Erst dann suchst du das Minimum. Ein Mittelwert der beiden fertigen Bewertungen würde die Ergänzung übersehen. Für einen vollständigen DIAAS müssten auch alle übrigen Gruppen und ein passendes reales Referenzmuster einfließen."
+      ]
+    ],
+    "example": [
+      "Welche Mischung erreicht das höchste Minimum?",
+      "Sei x der Proteinanteil aus A zwischen 0 und 1. Für Lysin ergibt sich (30x + 70(1 − x)) ÷ 50 = 1,4 − 0,8x. Für Methionin plus Cystein erhältst du (35x + 15(1 − x)) ÷ 25 = 0,6 + 0,8x. Bis zum Schnittpunkt steigt der kleinere Wert, danach fällt er. Setze beide gleich. Aus 1,4 − 0,8x = 0,6 + 0,8x folgt 0,8 = 1,6x, also x = 0,5. Bei gleichen Proteinanteilen liefern die Quellen zusammen 50 und 25 mg/g. Beide Quotienten erreichen 100 %."
+    ],
+    "check": [
+      "Welcher Wert begrenzt die Mischung bei 60 % Protein aus A und 40 % aus B?",
+      "Lysin erreicht 0,6 × 30 + 0,4 × 70 = 46 mg/g. Die zweite Gruppe erreicht 0,6 × 35 + 0,4 × 15 = 27 mg/g. Von 46 ÷ 50 = 92 % und 27 ÷ 25 = 108 % ist der Lysinwert mit 92 % kleiner."
+    ],
+    "related": [
+      [
+        "Mathematik · Gewichtetes Mittel",
+        "Warum sich die Anteile auf Gramm Protein beziehen und wie das Minimum zweier Geraden vom Mischungsverhältnis abhängt."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO · Bewertung der Proteinqualität, Kapitel 4",
+        "https://www.fao.org/4/i3124e/i3124e.pdf"
+      ],
+      [
+        "Proteinqualität und Grenzen verschiedener Messgrößen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8912699/"
+      ],
+      [
+        "Modellierung pflanzlicher Proteinmischungen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8850771/"
+      ]
+    ]
+  },
+  {
+    "id": "portions",
+    "short": "Protein pro Portion",
+    "title": "Wie viel Protein steckt im fertigen Essen?",
+    "lead": "Gleich viel Reis und Linsen auf dem Teller bedeutet noch lange nicht, dass die beiden Lebensmittel gleich viel zum Protein der Mahlzeit beitragen. Das lässt sich mit einer Küchenwaage und einer Nährwerttabelle prüfen.",
+    "body": "Die norwegische Lebensmitteltabelle Matvaretabellen nennt je 100 g gekochte grüne Linsen 7,8 g Protein und je 100 g gekochten Langkorn-Naturreis 3,0 g. Es sind Beispiele für bestimmte Lebensmittel in einem bestimmten Zustand.",
+    "steps": [
+      [
+        "Gewicht und Tabellenzeile aufeinander abstimmen",
+        "Beim Garen nehmen Reis und Linsen Wasser auf. Dadurch verteilt sich das Protein auf mehr Masse. Wiegst du die gekochten Zutaten, brauchst du die Werte für gekochte Ware. Wiegst du sie trocken, rechnest du mit den Trockenwerten der Packung. Abgegossene Flüssigkeit kann zusätzlich lösliche Stoffe mitnehmen."
+      ],
+      [
+        "Von 100 Gramm zur Portion",
+        "Teile das Gewicht deiner Portion durch 100 g. Das Ergebnis gibt an, wie oft die angegebene Bezugsmenge enthalten ist. Bei 150 g gekochten Linsen ist der Faktor 1,5. Daher liefern sie 1,5 × 7,8 g = 11,7 g Protein. 100 g gekochter Reis liefern weitere 3,0 g."
+      ],
+      [
+        "Welche Quelle trägt wie viel bei?",
+        "Zusammen wiegen die Zutaten 250 g und enthalten 14,7 g Protein. Der Gewichtsanteil der Linsen ist 150 ÷ 250 = 60 %. Ihr Anteil am Protein beträgt aber 11,7 ÷ 14,7 ≈ 80 %. Diesen zweiten Anteil bräuchtest du, um reale Aminosäureprofile zu gewichten. Die zwei erfundenen Profile aus dem vorigen Kapitel reichen dafür nicht aus."
+      ]
+    ],
+    "example": [
+      "Ein Topf für zwei Portionen",
+      "Wiege 300 g gegarte Linsen und 200 g gegarten Reis ab. Zusammen enthalten sie nach diesen Tabellenwerten 3 × 7,8 + 2 × 3,0 = 29,4 g Protein. Teile die gleichmäßig gemischte Menge in zwei gleich schwere Portionen. Jede enthält ungefähr 14,7 g Protein aus diesen Zutaten."
+    ],
+    "check": [
+      "Wie viel gekochter Reis hätte denselben Proteingehalt wie 100 g gekochte Linsen?",
+      "Je 100 g liefert der Reis 3,0 g Protein. Für 7,8 g brauchst du rechnerisch 7,8 ÷ 3,0 × 100 g = 260 g. Die Menge an Protein stimmt dann überein. Das Aminosäureprofil und die übrigen Nährwerte können sich weiterhin unterscheiden."
+    ],
+    "related": [
+      [
+        "Dreisatz und Bezugsgrößen",
+        "Wie du zwischen Gramm je 100 g, Gramm je Portion und dem prozentualen Beitrag einer Zutat umrechnest."
+      ]
+    ],
+    "sources": [
+      [
+        "Matvaretabellen · Grüne Linsen, gekocht",
+        "https://www.matvaretabellen.no/en/lentils-green-cooked/"
+      ],
+      [
+        "Matvaretabellen · Langkorn-Naturreis, gekocht",
+        "https://www.matvaretabellen.no/en/rice-brown-long-grain-cooked/"
+      ]
+    ]
+  },
+  {
+    "id": "nitrogen",
+    "short": "Weg des Stickstoffs",
+    "title": "Was geschieht mit einer Aminosäure, die abgebaut wird?",
+    "lead": "Wenn die Leber eine Aminosäure abbaut, können ihre Kohlenstoffatome und ihr Stickstoff ganz verschiedene Wege nehmen. Mit zwei gedachten Markierungen kannst du diese Wege getrennt verfolgen.",
+    "body": "Betrachte Alanin. Es enthält drei Kohlenstoffatome und ein Stickstoffatom in seiner Aminogruppe. Das Gerüst aus Kohlenstoff bleibt beim ersten Schritt zusammen.",
+    "steps": [
+      [
+        "Eine Aminogruppe wechselt den Partner",
+        "Die Übertragung einer Aminogruppe auf ein anderes Kohlenstoffgerüst heißt Transaminierung. Das Enzym Alanin-Aminotransferase überträgt die Gruppe auf α-Ketoglutarat, ein Molekül mit fünf Kohlenstoffatomen. Die Reaktion ist umkehrbar. Alanin + α-Ketoglutarat ⇌ Pyruvat + Glutamat. Die drei Kohlenstoffatome des Alanins stecken jetzt im Pyruvat, sein Stickstoff im Glutamat."
+      ],
+      [
+        "Das Kohlenstoffgerüst bleibt nutzbar",
+        "Pyruvat kennst du vielleicht als Produkt des Glukoseabbaus. Die Leber kann es für den Aufbau neuer Glukose nutzen. Beim vollständigen oxidativen Abbau gelangen die Kohlenstoffatome schließlich als CO₂ in die Ausatemluft. Die Zelle gewinnt dabei Energie, mit der sie den Energieträger ATP bildet. Welcher Weg möglich ist, hängt vom jeweiligen Kohlenstoffgerüst ab."
+      ],
+      [
+        "Zwei Stickstoffatome treffen sich",
+        "Glutamat kann Stickstoff als Ammonium (NH₄⁺) abgeben. Dieses steht mit Ammoniak (NH₃) im Gleichgewicht. Hohe Konzentrationen schädigen Zellen. Ein zweites Glutamat kann seine Aminogruppe auf ein anderes Gerüst übertragen und so die Aminosäure Aspartat bilden. Ammoniak und Aspartat liefern je einen Stickstoff für ein Molekül Harnstoff, CO(NH₂)₂."
+      ],
+      [
+        "Warum heißt es Harnstoffzyklus?",
+        "In der Leber wird der erste Stickstoff unter ATP-Verbrauch zusammen mit Kohlenstoff aus Hydrogencarbonat in ein Zwischenprodukt eingebaut. Die Verbindung Ornithin übernimmt diese Gruppe. Später liefert Aspartat den zweiten Stickstoff. Beim Abspalten des Harnstoffs entsteht wieder Ornithin, das für die nächste Runde bereitsteht. Das Blut bringt Harnstoff zu den Nieren, die ihn mit dem Urin ausscheiden."
+      ]
+    ],
+    "example": [
+      "Ein Millimol Alanin",
+      "Ein Millimol (mmol) ist ein Tausendstel Mol. Überträgt man alle Aminogruppen von 1 mmol Alanin auf 1 mmol α-Ketoglutarat, entstehen 1 mmol Pyruvat und 1 mmol Glutamat. Das Alanin liefert 1 mmol Stickstoffatome. Würde dieser gesamte Stickstoff beide Positionen im Harnstoff besetzen, entspräche das 0,5 mmol Harnstoff."
+    ],
+    "check": [
+      "Du markierst nur die drei Kohlenstoffatome des Alanins. Welches unmittelbare Produkt enthält die Markierung und warum?",
+      "Pyruvat trägt alle drei Markierungen. Die Aminogruppe wechselt den Partner, das Kohlenstoffgerüst des Alanins bleibt bei dieser Reaktion intakt."
+    ],
+    "related": [
+      [
+        "Stöchiometrie",
+        "Wie du von der Stoffmenge eines Moleküls auf die Stoffmenge einzelner Atome schließt."
+      ],
+      [
+        "Zellatmung und Glukoneogenese",
+        "Welche Reaktionswege Pyruvat mit Energiegewinnung und Glukoseaufbau verbinden."
+      ]
+    ],
+    "sources": [
+      [
+        "Stoffwechsel · Übertragung der Aminogruppe von Alanin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545035/"
+      ],
+      [
+        "Chandel · Verwendung der Kohlenstoffgerüste",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8015690/"
+      ],
+      [
+        "NCBI Bookshelf · Der Harnstoffzyklus",
+        "https://www.ncbi.nlm.nih.gov/books/NBK513323/"
+      ]
+    ]
+  },
+  {
+    "id": "balance",
+    "short": "Stickstoffbilanz",
+    "title": "Was verrät die Stickstoffbilanz über den ganzen Körper?",
+    "lead": "Ein einzelnes Stickstoffatom kann mehrmals zwischen freien Aminosäuren und Proteinen wechseln, bevor es den Körper verlässt. Für die Bilanz zählt nur, was die Grenze des Körpers überschreitet.",
+    "body": "Wähle für alle Messungen denselben Zeitraum. Ziehe von der Stickstoffzufuhr sämtliche Stickstoffverluste ab. Das Ergebnis ist die Stickstoffbilanz, hier ausgedrückt in Gramm Stickstoff pro Tag (g N/Tag).",
+    "steps": [
+      [
+        "Woher kommt der Faktor 6,25?",
+        "Im vereinfachten Modell bestehen 100 g Protein aus 16 g Stickstoff und 84 g anderen Elementen. Ein Gramm Stickstoff entspricht damit rechnerisch 100 ÷ 16 = 6,25 g Protein. Um von Protein auf Stickstoff zu kommen, teilst du durch 6,25. Je nach Aminosäuremuster schwankt der wirkliche Anteil. Nahrung enthält zudem Stickstoff in anderen Verbindungen."
+      ],
+      [
+        "Die Ausgänge erfassen",
+        "Ein Versuch erfasst den gesamten Stickstoff im Urin, einschließlich des Harnstoffs, dazu den Stickstoff im Stuhl. Auch über Haut, Haare und Schweiß gehen kleine Mengen verloren. Ein Teil davon muss häufig geschätzt werden. Würdest du nur die Masse des Harnstoffs messen, müsstest du zuerst seinen Stickstoffanteil berechnen und weitere Stickstoffverbindungen im Urin berücksichtigen."
+      ],
+      [
+        "Das Vorzeichen richtig lesen",
+        "Eine positive Bilanz bedeutet unter den Annahmen des Modells, dass der Körper Stickstoff zurückbehält. Bei negativer Bilanz verliert er Stickstoff. Auch wenn die Bilanz null ergibt, können gleichzeitig große Mengen Protein aufgebaut und abgebaut werden. Die Differenz verrät weder die beiden Geschwindigkeiten noch das beteiligte Gewebe."
+      ],
+      [
+        "Wie empfindlich ist das Ergebnis?",
+        "Die Bilanz ist oft klein gegenüber den beiden Größen, die du voneinander abziehst. Fehlt bei der Erfassung ein Teil des Urins, erscheint die Bilanz zu positiv. Auch Schwankungen der Zufuhr und eine verzögerte Ausscheidung beeinflussen einzelne Tage. Deshalb sind kontrollierte Messungen über mehrere Tage aussagekräftiger."
+      ]
+    ],
+    "example": [
+      "Ein fiktiver Messtag",
+      "75 g Nahrungsprotein ergeben im Modell 75 ÷ 6,25 = 12 g N. Gemessen oder geschätzt wurden 9 g N im Urin, 1,5 g N im Stuhl und 0,5 g N über weitere Wege. Insgesamt verlassen 11 g N den Körper. Die Bilanz ist 12 − 11 = +1 g N an diesem Tag."
+    ],
+    "check": [
+      "Der Urin eines Messintervalls wurde vergessen. Er enthielt weitere 1,2 g N. Wie ändert sich die Aussage?",
+      "Die korrigierte Bilanz beträgt 12 − (11 + 1,2) = −0,2 g N. Schon dieser eine Fehler kehrt das Vorzeichen um. Ein Muskelzuwachs lässt sich aus keiner der beiden Rechnungen ableiten."
+    ],
+    "related": [
+      [
+        "Messunsicherheit",
+        "Wie sich absolute Messfehler auf eine kleine Differenz zweier großer Zahlen auswirken."
+      ],
+      [
+        "Systemgrenzen",
+        "Warum Vorgänge innerhalb eines Systems bei der Bilanz über dessen Grenze herausfallen."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO/INFOODS · Umrechnung von Stickstoff und Protein",
+        "https://www.fao.org/4/i3089e/i3089e.pdf"
+      ],
+      [
+        "Systematische Übersicht zu Stickstoffbilanzen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389376/"
+      ],
+      [
+        "Stoffflüsse und Grenzen der Bilanzmethode",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534933/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "Studien beurteilen",
+    "title": "Was müsste eine Studie zeigen, um Muskelaufbau zu belegen?",
+    "lead": "Nach einer Mahlzeit kann die Menge essenzieller Aminosäuren im Blut steigen. Darf man daraus schließen, dass die Muskeln langfristig stärker wachsen? Prüfe die einzelnen Schritte an einer veröffentlichten Studie.",
+    "body": "Die Forschenden um Pinckaers untersuchten 24 gesunde junge Männer. Die eine Gruppe trank 30 g Milchprotein, die andere 30 g pflanzliches Protein aus 15 g Weizenprotein und je 7,5 g Mais- und Erbsenprotein.",
+    "steps": [
+      [
+        "Was wurde verglichen?",
+        "Wer im Alltag mehr Protein isst, trainiert vielleicht auch häufiger. Dann könnte das Training einen beobachteten Unterschied im Muskelwachstum miterklären. Solch einen Störfaktor nennt man Confounder. In der Studie entschied der Zufall über die Zuteilung. Diese Randomisierung macht die Gruppenzugehörigkeit unabhängig von bewusster Auswahl. Gerade in kleinen Gruppen können dennoch zufällige Unterschiede verbleiben."
+      ],
+      [
+        "Was wurde gemessen?",
+        "Die Forschenden verfolgten markiertes Phenylalanin in Blut und Muskelproben über fünf Stunden. Wie viel davon in die an der Muskelkontraktion beteiligten Proteine eingebaut wurde, erlaubte eine Schätzung der Syntheserate. Sie gibt hier an, welcher Anteil des untersuchten Proteinbestands pro Stunde neu entsteht. Die Konzentration freier Aminosäuren im Blut war eine eigene Messgröße."
+      ],
+      [
+        "Welche Aussage tragen die Zahlen?",
+        "Nach dem Milchprotein stieg die Konzentration essenzieller Aminosäuren im Blut über die fünf Stunden insgesamt stärker. Die mittlere Syntheserate betrug 0,053 % pro Stunde nach Milchprotein und 0,064 % nach der Pflanzenmischung. Der Unterschied im Blut lässt sich also nicht direkt auf die Rangfolge der gemessenen Syntheseraten übertragen."
+      ],
+      [
+        "Welche Unsicherheit bleibt?",
+        "Nimm an, dass die wahren mittleren Syntheseraten gleich sind. Der p-Wert beschreibt, wie wahrscheinlich unter dieser Annahme und dem Testmodell ein mindestens so extremes Testergebnis ist. Hier lag p bei 0,08. Damit ist der Unterschied bei einer Schwelle von 0,05 statistisch nicht gesichert. Um praktische Gleichwertigkeit zu belegen, müsste man vorher festlegen, wie groß ein noch unerheblicher Unterschied wäre, und die Unsicherheit der Schätzung daran messen."
+      ]
+    ],
+    "example": [
+      "Vom Stundenwert zur Langzeitfrage",
+      "Die beobachtete Differenz Pflanze minus Milch beträgt +0,011 Prozentpunkte pro Stunde. Für einen Zuwachs zählt zusätzlich der Abbau. Eine Folgestudie könnte beide Proteinquellen über Monate zufällig zuweisen, Training, Energie- und Proteinzufuhr vergleichbar halten und vorab die Veränderung des Muskelvolumens als wichtigste Messgröße festlegen. Berechne in jeder Gruppe die mittlere Änderung vom Start bis zum Ende. Vergleiche dann diese Änderungen zwischen den Gruppen und gib die Unsicherheit der Differenz an."
+    ],
+    "check": [
+      "Eine Schlagzeile behauptet, jede beliebige Pflanzenmahlzeit baue genauso viel Muskelmasse auf wie Milchprotein. Welche zwei Grenzen der Studie reichen, um diese Aussage zurückzuweisen?",
+      "Untersucht wurde eine bestimmte Proteinmischung in einer bestimmten Menge. Außerdem erfasste der Versuch die Synthese über fünf Stunden. Wie sich die Muskelmasse über Monate entwickelt, bleibt offen. Auch die Auswahl gesunder junger Männer begrenzt die Übertragbarkeit."
+    ],
+    "related": [
+      [
+        "Statistik · Konfidenzintervalle und Äquivalenztests",
+        "Wie ein Intervall für die Differenz im Verhältnis zu vorher festgelegten Grenzen beurteilt wird."
+      ],
+      [
+        "Versuchsplanung",
+        "Wie Randomisierung, Verblindung und eine zuvor festgelegte Hauptmessgröße verschiedene Fehlerquellen begrenzen."
+      ]
+    ],
+    "sources": [
+      [
+        "Pinckaers und Team · Originalstudie zu Milch- und Pflanzenprotein",
+        "https://pubmed.ncbi.nlm.nih.gov/36170964/"
+      ],
+      [
+        "Störfaktoren in randomisierten Studien",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686148/"
+      ],
+      [
+        "Häufige Fehler bei der Interpretation von p-Werten",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9354639/"
+      ]
+    ]
+  }
+]

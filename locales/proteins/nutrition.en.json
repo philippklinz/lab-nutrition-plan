@@ -1,0 +1,426 @@
+[
+  {
+    "id": "digestion",
+    "short": "Protein digestion",
+    "title": "How does the body break down the protein in a lentil?",
+    "lead": "A lentil stores proteins to feed its seedling. How can your body use those plant proteins to make a human digestive enzyme?",
+    "body": "Your genes supply the instructions for making the enzyme. The lentil contributes some of the building blocks. First, follow how digestion releases those building blocks from a folded chain.",
+    "steps": [
+      [
+        "Reaching the chain",
+        "Cell walls and other components surround the proteins inside a lentil. Together they form the food matrix. Cooking can unfold proteins and inactivate substances that would otherwise inhibit digestive enzymes. Chewing breaks up cell structures. This exposes more sites on the protein to enzymes. Most of the peptide bonds are still intact."
+      ],
+      [
+        "Acid and enzyme work together in the stomach",
+        "Stomach acid changes the charge of many side chains. This can disrupt interactions that stabilise the fold. The acidic environment also helps convert an inactive precursor, pepsinogen, into the active enzyme pepsin. Pepsin uses water to split peptide bonds within accessible chains. Enzymes that cut peptide bonds are called proteases."
+      ],
+      [
+        "Other proteases take over in the small intestine",
+        "Pancreatic juice contains bicarbonate, which buffers the acid. It also supplies inactive enzyme precursors. An enzyme on the intestinal wall called enteropeptidase converts trypsinogen to active trypsin. Trypsin then activates other precursors. Delaying activation helps direct digestion to the site where food is present."
+      ],
+      [
+        "From fragments to building blocks",
+        "Some enzymes cut within a chain. Others release individual amino acids from an end. Each internal cut creates two more ends for the second group to work on. The result is a mixture of free amino acids and short peptides."
+      ]
+    ],
+    "example": [
+      "Three cuts in a linear chain",
+      "An unbroken chain of 20 residues has 19 peptide bonds. Three hydrolytic cuts consume three water molecules. The four pieces now contain a total of 16 peptide bonds. All 20 residues are accounted for."
+    ],
+    "check": [
+      "Heat completely unfolds a chain of 20 residues. How many of its 19 peptide bonds must break?",
+      "None. Losing the interactions that stabilise the fold can be enough to unfold the chain. Hydrolysis of a peptide bond would break the backbone."
+    ],
+    "related": [
+      [
+        "Surface physics",
+        "How breaking particles into smaller pieces changes their accessible surface area at constant mass."
+      ],
+      [
+        "Acid–base chemistry",
+        "How bicarbonate takes up acid and affects pH."
+      ]
+    ],
+    "sources": [
+      [
+        "Processing legumes and the digestibility of their proteins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6616939/"
+      ],
+      [
+        "OpenStax · Chemical digestion and absorption",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "NCBI Bookshelf · Digestive enzymes and activation",
+        "https://www.ncbi.nlm.nih.gov/books/NBK554545/"
+      ]
+    ]
+  },
+  {
+    "id": "uptake",
+    "short": "Into the blood",
+    "title": "How do amino acids get from the intestine to your cells?",
+    "lead": "A layer of cells separates the intestinal contents from the blood. An amino acid must enter an intestinal cell on one side and leave it on the other.",
+    "body": "Different transport proteins operate on the two sides. Some of the building blocks even cross the first membrane in pairs or groups of three.",
+    "steps": [
+      [
+        "Two ways into an intestinal cell",
+        "An absorptive cell of the small intestine is called an enterocyte. Fine projections on the side facing the food form the brush border, increasing the surface area. Several transporters here bind free amino acids. Some bring sodium ions into the cell at the same time. A transporter called PEPT1 carries dipeptides and tripeptides together with hydrogen ions (H⁺)."
+      ],
+      [
+        "Where does the energy come from?",
+        "H⁺ enters the cell down its electrochemical gradient. PEPT1 uses the energy released to transport peptides. An exchanger moves H⁺ back out in return for sodium entering the cell. On the blood side, a pump uses ATP to maintain the sodium gradient. Peptide transport therefore depends indirectly on ATP."
+      ],
+      [
+        "From gut to liver",
+        "Enzymes inside the enterocyte split most incoming peptides into individual amino acids. The cell uses some itself. Transporters release amino acids on the opposite side into the tissue, from which they enter tiny blood vessels. The portal vein carries this blood first to the liver, which can also take up and metabolise amino acids."
+      ],
+      [
+        "A constantly renewed supply",
+        "Free amino acids in cells and body fluids make up the amino acid pool. Food and the breakdown of body proteins replenish the pool. Protein synthesis and other metabolic pathways draw from it. Blood concentrations reflect only part of the total supply."
+      ]
+    ],
+    "example": [
+      "Tracking a labelled tripeptide",
+      "A tripeptide of glycine, alanine and serine enters an intestinal cell via PEPT1. Two hydrolysis reactions release three amino acids. If the intestinal cell uses the alanine, glycine and serine can still reach the blood unchanged."
+    ],
+    "check": [
+      "In a model, PEPT1 stops working. Does all amino acid uptake stop?",
+      "Free amino acids have transporters of their own. Enzymes on the brush border can also break peptides down further. The overall drop in uptake depends in part on the capacity of these other routes."
+    ],
+    "related": [
+      [
+        "Electrochemistry",
+        "How membrane voltage and concentration differences combine to determine which way an ion tends to move."
+      ]
+    ],
+    "sources": [
+      [
+        "Intestinal physiology · Amino acids and peptides",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956471/"
+      ],
+      [
+        "Amino acid metabolism in the gut and liver",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5241341/"
+      ],
+      [
+        "Amino acid transport and cellular homeostasis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754572/"
+      ]
+    ]
+  },
+  {
+    "id": "essential",
+    "short": "Essential amino acids",
+    "title": "Why must some amino acids come from food?",
+    "lead": "When cells break down their own proteins, they recover amino acids. Some of these are broken down further. Where can new ones come from when recycling cannot keep up with losses?",
+    "body": "To make an amino acid, a cell needs suitable starting materials and enzymes for every step. Humans lack the necessary synthesis pathways for some amino acids.",
+    "steps": [
+      [
+        "Which nine are essential?",
+        "An essential amino acid is one that we need to obtain from food. For adults these are histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan and valine. The body recycles these nine too. Recycling alone could maintain their total supply indefinitely only if there were no losses at all."
+      ],
+      [
+        "Which ones can we make?",
+        "The body can make alanine by transferring an amino group to an intermediate of glucose breakdown. Tyrosine illustrates a dependency. An enzyme can add an OH group to the side chain of the essential amino acid phenylalanine, producing tyrosine. If the starting material is scarce or synthesis cannot meet demand under particular conditions, an amino acid the body usually makes can become conditionally essential."
+      ],
+      [
+        "Why can extra leucine do so little for a shortage of lysine?",
+        "The ribosome reads a specific codon at each position. For a lysine codon it needs a matching tRNA carrying lysine. If too little lysine is available, translation can stall at that point. More leucine cannot supply a substitute for the missing lysine."
+      ]
+    ],
+    "example": [
+      "How many chains can be completed?",
+      "A model chain needs two lysine residues and one leucine residue. Seven lysine and eight leucine molecules are available along with plenty of all the other units. There is enough lysine for three complete chains and enough leucine for eight. At most three chains can be completed, leaving one lysine molecule. This is an upper bound in a closed model."
+    ],
+    "check": [
+      "Four more leucine molecules become available. What else is needed for a fourth chain?",
+      "One more lysine. Four chains require eight lysine molecules. The extra leucine leaves the supply of lysine unchanged at seven."
+    ],
+    "related": [
+      [
+        "Mathematics · Integer optimisation",
+        "How to calculate the maximum number of complete products from several limited supplies."
+      ]
+    ],
+    "sources": [
+      [
+        "MedlinePlus · Essential and conditionally essential amino acids",
+        "https://medlineplus.gov/ency/article/002222.htm"
+      ],
+      [
+        "Chandel · Amino acid metabolism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8015690/"
+      ]
+    ]
+  },
+  {
+    "id": "quality",
+    "short": "Protein quality",
+    "title": "How can two protein sources complement each other?",
+    "lead": "Ten grams of protein from grain may provide different amounts of lysine and methionine from ten grams of protein from pulses. The amounts of the individual amino acids make up the amino acid profile.",
+    "body": "A comparison needs a common denominator. We use milligrams of an amino acid per gram of protein eaten. A reference pattern gives comparison values for each age group in the same units.",
+    "steps": [
+      [
+        "How much is digestible?",
+        "At the end of the small intestine, the ileum, we can estimate the fraction of an amino acid absorbed up to that point. We must account for the body's own contributions, such as digestive enzymes. If each gram of protein contains 40 mg of lysine and digestibility is 75%, we get 40 × 0.75 = 30 mg of digestible lysine per gram of protein."
+      ],
+      [
+        "The smallest ratio sets the limit",
+        "For each indispensable amino acid or scoring group, divide the digestible amount by its reference value. The lowest ratio identifies the first shortfall. This is the limiting amino acid. The Digestible Indispensable Amino Acid Score (DIAAS) uses the individual digestibility values at the end of the small intestine and expresses the minimum as a percentage."
+      ],
+      [
+        "A model with two columns",
+        "Consider just lysine and the two sulphur-containing amino acids methionine and cysteine combined. These numbers are fictional and already account for digestibility. The two reference values are 50 and 25 mg/g. Grain protein A supplies 30 and 35 mg/g. Pulse protein B supplies 70 and 15 mg/g. Lysine limits A at 30 ÷ 50 = 60%. The sulphur-containing amino acids limit B at 15 ÷ 25 = 60%."
+      ],
+      [
+        "Why the order matters",
+        "First weight each amino acid amount by the source’s share of total protein. Then take the minimum. Averaging the two final scores would miss the complementary effect. A full DIAAS would also require the remaining groups and a suitable real reference pattern."
+      ]
+    ],
+    "example": [
+      "Which blend maximises the minimum?",
+      "Let x be the share of protein from A, between 0 and 1. For lysine we get (30x + 70(1 − x)) ÷ 50 = 1.4 − 0.8x. For methionine plus cysteine we get (35x + 15(1 − x)) ÷ 25 = 0.6 + 0.8x. The lower value rises up to the intersection and then falls. Set the two expressions equal. From 1.4 − 0.8x = 0.6 + 0.8x we get 0.8 = 1.6x, hence x = 0.5. Equal protein shares supply 50 and 25 mg/g. Each ratio reaches 100%."
+    ],
+    "check": [
+      "Which value limits the blend when 60% of the protein comes from A and 40% from B?",
+      "Lysine reaches 0.6 × 30 + 0.4 × 70 = 46 mg/g. The other group reaches 0.6 × 35 + 0.4 × 15 = 27 mg/g. Comparing 46 ÷ 50 = 92% with 27 ÷ 25 = 108% shows that lysine limits the blend at 92%."
+    ],
+    "related": [
+      [
+        "Mathematics · Weighted means",
+        "Why the shares refer to grams of protein and how the minimum of two linear functions varies with the blend."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO · Dietary protein quality evaluation, chapter 4",
+        "https://www.fao.org/4/i3124e/i3124e.pdf"
+      ],
+      [
+        "Protein quality and the limits of different metrics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8912699/"
+      ],
+      [
+        "Modelling blends of plant proteins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8850771/"
+      ]
+    ]
+  },
+  {
+    "id": "portions",
+    "short": "Protein per portion",
+    "title": "How much protein is in a cooked meal?",
+    "lead": "Equal weights of rice and lentils on a plate can contribute very different amounts of protein to a meal. You can check this with kitchen scales and a food composition table.",
+    "body": "The Norwegian food composition table Matvaretabellen lists 7.8 g of protein per 100 g of cooked green lentils and 3.0 g per 100 g of cooked long-grain brown rice. These are examples for particular foods in a particular state.",
+    "steps": [
+      [
+        "Match the weight to the table entry",
+        "Rice and lentils absorb water during cooking. This distributes the protein across a larger mass. If you weigh the cooked ingredients, use values for cooked food. If you weigh them dry, use the dry values on the packet. Draining the cooking liquid can also remove soluble substances."
+      ],
+      [
+        "From 100 grams to a portion",
+        "Divide the weight of the portion by 100 g. This gives the number of reference portions it contains. The factor for 150 g of cooked lentils is 1.5. They therefore provide 1.5 × 7.8 g = 11.7 g of protein. A further 100 g of cooked rice provides 3.0 g."
+      ],
+      [
+        "How much comes from each source?",
+        "Together the ingredients weigh 250 g and contain 14.7 g of protein. Lentils make up 150 ÷ 250 = 60% of the weight. Their share of protein is 11.7 ÷ 14.7 ≈ 80%. You would need this second fraction to weight actual amino acid profiles. The two fictional profiles in the previous chapter cannot supply the actual values for these foods."
+      ]
+    ],
+    "example": [
+      "One pot for two portions",
+      "Weigh out 300 g of cooked lentils and 200 g of cooked rice. The table values give a total of 3 × 7.8 + 2 × 3.0 = 29.4 g of protein. Mix evenly and divide into two portions of equal weight. Each contains about 14.7 g of protein from these ingredients."
+    ],
+    "check": [
+      "How much cooked rice would give the same amount of protein as 100 g of cooked lentils?",
+      "The rice provides 3.0 g of protein per 100 g. To obtain 7.8 g, calculate 7.8 ÷ 3.0 × 100 g = 260 g. The protein amounts then match. Amino acid profiles and other nutritional values can still differ."
+    ],
+    "related": [
+      [
+        "Proportional reasoning",
+        "How to convert between grams per 100 g, grams per portion and the percentage contributed by an ingredient."
+      ]
+    ],
+    "sources": [
+      [
+        "Matvaretabellen · Green lentils, cooked",
+        "https://www.matvaretabellen.no/en/lentils-green-cooked/"
+      ],
+      [
+        "Matvaretabellen · Long-grain brown rice, cooked",
+        "https://www.matvaretabellen.no/en/rice-brown-long-grain-cooked/"
+      ]
+    ]
+  },
+  {
+    "id": "nitrogen",
+    "short": "Nitrogen and urea",
+    "title": "What happens when the body breaks down an amino acid?",
+    "lead": "When the liver breaks down an amino acid, its carbon atoms and nitrogen can take very different paths. Imagine using two distinct labels to trace them separately.",
+    "body": "Consider alanine. It contains three carbon atoms and one nitrogen atom in its amino group. The carbon skeleton stays together in the first step.",
+    "steps": [
+      [
+        "An amino group changes partners",
+        "Transferring an amino group to another carbon skeleton is called transamination. The enzyme alanine aminotransferase transfers the group to α-ketoglutarate, a five-carbon molecule. The reaction is reversible. Alanine + α-ketoglutarate ⇌ pyruvate + glutamate. The three carbons from alanine are now in pyruvate and its nitrogen is in glutamate."
+      ],
+      [
+        "The carbon skeleton remains useful",
+        "You may recognise pyruvate as a product of glucose breakdown. The liver can use it to make new glucose. If it is fully oxidised, the carbon atoms eventually leave in exhaled CO₂. Oxidation releases energy that the cell can use to make ATP, a carrier of chemical energy. Which routes are available depends on the particular carbon skeleton."
+      ],
+      [
+        "Two nitrogen atoms meet",
+        "Glutamate can release nitrogen as ammonium (NH₄⁺), which is in equilibrium with ammonia (NH₃). High concentrations damage cells. A second glutamate can transfer its amino group to another skeleton to form the amino acid aspartate. Ammonia and aspartate each contribute one nitrogen to a molecule of urea, CO(NH₂)₂."
+      ],
+      [
+        "Why call it a urea cycle?",
+        "In the liver, a reaction requiring ATP incorporates the first nitrogen and a carbon from bicarbonate into an intermediate. A compound called ornithine accepts this group. Aspartate later supplies the second nitrogen. Releasing urea regenerates ornithine, ready for the next round. Blood carries the urea to the kidneys, which excrete it in urine."
+      ]
+    ],
+    "example": [
+      "One millimole of alanine",
+      "A millimole (mmol) is one thousandth of a mole. Transferring all the amino groups from 1 mmol of alanine to 1 mmol of α-ketoglutarate yields 1 mmol of pyruvate and 1 mmol of glutamate. The alanine contributes 1 mmol of nitrogen atoms. If this nitrogen supplied both positions in urea, it would account for 0.5 mmol of urea."
+    ],
+    "check": [
+      "You label only the three carbon atoms of alanine. Which immediate product carries the label and why?",
+      "Pyruvate carries all three labels. The amino group changes partners while the carbon skeleton of alanine stays intact in this reaction."
+    ],
+    "related": [
+      [
+        "Stoichiometry",
+        "How to use the amount of a molecule in moles to calculate the amounts of individual atoms."
+      ],
+      [
+        "Cellular respiration and gluconeogenesis",
+        "How metabolic pathways connect pyruvate to energy release and glucose synthesis."
+      ]
+    ],
+    "sources": [
+      [
+        "Metabolism · Transferring the amino group of alanine",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545035/"
+      ],
+      [
+        "Chandel · Uses of carbon skeletons",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8015690/"
+      ],
+      [
+        "NCBI Bookshelf · The urea cycle",
+        "https://www.ncbi.nlm.nih.gov/books/NBK513323/"
+      ]
+    ]
+  },
+  {
+    "id": "balance",
+    "short": "Nitrogen balance",
+    "title": "What can nitrogen balance tell us about the whole body?",
+    "lead": "A single nitrogen atom can pass back and forth between free amino acids and proteins several times before leaving the body. For the balance, only movements across the body's boundary count.",
+    "body": "Choose the same time interval for every measurement. Subtract all nitrogen losses from nitrogen intake. The result is nitrogen balance, expressed here in grams of nitrogen per day (g N/day).",
+    "steps": [
+      [
+        "Where does the factor 6.25 come from?",
+        "In the simplified model, 100 g of protein consists of 16 g of nitrogen and 84 g of other elements. One gram of nitrogen then corresponds to 100 ÷ 16 = 6.25 g of protein. To convert protein to nitrogen, divide by 6.25. The actual fraction varies with the amino acid profile. Food also contains nitrogen in other compounds."
+      ],
+      [
+        "Count the losses",
+        "An experiment measures total urinary nitrogen, including the nitrogen in urea, as well as nitrogen in faeces. Small amounts also leave through skin, hair and sweat. Some of these losses often have to be estimated. If you measured only the mass of urea, you would first have to convert it to nitrogen and then account for the other nitrogen compounds in urine."
+      ],
+      [
+        "Read the sign",
+        "A positive balance indicates nitrogen retention under the assumptions of the model. A negative balance indicates a loss. Even with zero balance, large amounts of protein can be synthesised and broken down at the same time. The difference alone gives neither the individual rates nor the tissue involved."
+      ],
+      [
+        "How sensitive is the result?",
+        "Balance is often small relative to the two values you subtract. Missing part of the urine collection makes the balance appear too positive. Fluctuations in intake and delayed excretion also affect individual days. Controlled measurements over several days are therefore more informative."
+      ]
+    ],
+    "example": [
+      "A fictional day of measurements",
+      "In this model, 75 g of dietary protein gives 75 ÷ 6.25 = 12 g N. Measured or estimated losses are 9 g N in urine, 1.5 g N in faeces and 0.5 g N by other routes. Total losses are 11 g N. The balance is 12 − 11 = +1 g N that day."
+    ],
+    "check": [
+      "Urine from one collection interval was missed. It contained another 1.2 g N. How does this affect the conclusion?",
+      "The corrected balance is 12 − (11 + 1.2) = −0.2 g N. This single error reverses the sign. Neither calculation establishes a gain in muscle."
+    ],
+    "related": [
+      [
+        "Measurement uncertainty",
+        "How absolute measurement errors affect a small difference between two large numbers."
+      ],
+      [
+        "System boundaries",
+        "Why transfers inside a system cancel out when calculating the balance across its boundary."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO/INFOODS · Converting between nitrogen and protein",
+        "https://www.fao.org/4/i3089e/i3089e.pdf"
+      ],
+      [
+        "Systematic review of nitrogen balance studies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389376/"
+      ],
+      [
+        "Metabolic flux and the limits of balance measurements",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534933/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "Reading studies",
+    "title": "What would a study have to show to establish muscle growth?",
+    "lead": "After a meal, the concentration of essential amino acids in blood can rise. Can we infer that muscles will grow more over time? Examine the steps in that argument using a published study.",
+    "body": "Pinckaers and colleagues studied 24 healthy young men. One group drank 30 g of milk protein. The other drank a blend of 15 g of wheat protein and 7.5 g each of maize and pea protein, also totalling 30 g.",
+    "steps": [
+      [
+        "What did the researchers compare?",
+        "People who choose to eat more protein might also train more often. Training could then help explain a difference in muscle growth. A factor like this is called a confounder. In the study, chance determined group assignment. Such randomisation removes deliberate selection from the allocation process. Chance imbalances can still occur, especially in small groups."
+      ],
+      [
+        "What did they measure?",
+        "The researchers tracked labelled phenylalanine in blood and muscle samples for five hours. Its incorporation into the proteins involved in muscle contraction allowed them to estimate the rate of synthesis. Here the rate is the fraction of the protein pool under study made anew per hour. The concentration of free amino acids in blood was a separate measurement."
+      ],
+      [
+        "What do the numbers tell us?",
+        "Over five hours, essential amino acid concentrations in blood rose more overall after milk protein. Mean synthesis rates were 0.053% per hour after milk protein and 0.064% after the plant blend. The ordering of the measured synthesis rates therefore cannot be predicted directly from the difference in blood concentrations."
+      ],
+      [
+        "How much uncertainty remains?",
+        "Assume the true mean synthesis rates are equal. The p-value gives the probability, under that assumption and the test model, of a test result at least as extreme as the one observed. Here p was 0.08. The difference did not reach statistical significance at a threshold of 0.05. Establishing practical equivalence would require specifying in advance how large a difference could be considered negligible and assessing the uncertainty of the estimate against those limits."
+      ]
+    ],
+    "example": [
+      "From an hourly rate to a long-term question",
+      "The observed difference for plant minus milk was +0.011 percentage points per hour. Net gain also depends on breakdown. A follow-up study could randomly assign the two sources for several months, match training, energy intake and total protein, and specify change in muscle volume as its primary outcome in advance. Calculate the mean change from start to finish in each group. Then compare the changes between groups and report the uncertainty of that difference."
+    ],
+    "check": [
+      "A headline claims that any plant meal builds as much muscle as milk protein. Give two reasons the study cannot support that statement.",
+      "The study tested one specific blend in a specific amount. It also measured synthesis over five hours. Changes in muscle mass over months remain unknown. The choice of healthy young men further limits generalisation."
+    ],
+    "related": [
+      [
+        "Statistics · Confidence intervals and equivalence testing",
+        "How to assess an interval for a difference against limits chosen before collecting the data."
+      ],
+      [
+        "Experimental design",
+        "How randomisation, blinding and a predefined primary outcome guard against different sources of error."
+      ]
+    ],
+    "sources": [
+      [
+        "Pinckaers and colleagues · Original study of milk and plant protein",
+        "https://pubmed.ncbi.nlm.nih.gov/36170964/"
+      ],
+      [
+        "Confounding in randomised trials",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686148/"
+      ],
+      [
+        "Common pitfalls in interpreting p-values",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9354639/"
+      ]
+    ]
+  }
+]

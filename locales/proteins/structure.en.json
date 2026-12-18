@@ -1,0 +1,312 @@
+[
+  {
+    "id": "backbone",
+    "short": "Peptide backbone",
+    "title": "How can a chain fold if its peptide bonds are almost rigid?",
+    "lead": "Read an amino acid sequence from left to right. It tells you the order of the building blocks. How can the last one end up right next to the first?",
+    "body": "Follow the repeating atoms along the chain. This backbone consists of nitrogen (N), the central carbon (Cα) and the carbon of the C=O group (C′). The little mark after C′ helps distinguish the two carbon atoms.",
+    "steps": [
+      [
+        "Where the chain stays nearly rigid",
+        "The peptide bond joins C′ of one residue to N of the next. In O=C′–N it looks like a single bond. Yet a pair of electrons from nitrogen spreads across the O–C′–N group. This sharing across several atoms is called delocalisation. Chemists use several bonding diagrams called resonance structures to describe it. It gives the C′–N bond some of the properties of a double bond. Twisting the bond would disrupt the electron distribution and costs considerable energy."
+      ],
+      [
+        "Where the chain can change direction",
+        "The group around the peptide bond stays nearly flat. The two neighbouring Cα atoms usually lie on opposite sides of the C′–N bond. This arrangement is called trans. The adjacent planes can turn relative to one another around the bonds on either side of Cα. We call the angle of rotation around N–Cα φ (phi) and the one around Cα–C′ ψ (psi)."
+      ],
+      [
+        "Which angles work together",
+        "Look along the axis of rotation and compare the directions of the bonds immediately before and after it. This is how you measure a torsion angle. Some combinations of φ and ψ bring atoms so close that they strongly repel each other. A Ramachandran plot places a point for each residue examined, with φ on the horizontal axis and ψ on the vertical. Common combinations form clusters."
+      ]
+    ],
+    "example": [
+      "A tight turn",
+      "Glycine has just a hydrogen atom as its side chain. In a tight turn it can therefore adopt angles that would make the larger side chain of alanine clash with the backbone. A change at a single position can influence the shape of the whole chain."
+    ],
+    "check": [
+      "The side chain of proline forms a ring with the nitrogen attached to the same Cα. Which angle does the ring restrict most?",
+      "φ describes rotation around N–Cα. That bond is part of the ring. A large rotation would severely distort the ring."
+    ],
+    "related": [
+      [
+        "Spatial geometry",
+        "A dihedral angle measures the relative inclination of two planes that share an edge."
+      ],
+      [
+        "Organic chemistry",
+        "Resonance explains how several structural formulas together describe the electron distribution in one group of atoms."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Wisconsin–Madison · Planarity of Peptide Bonds",
+        "https://www2.chem.wisc.edu/deptfiles/genchem/netorial/modules/biomolecules/modules/protein1/prot16.htm"
+      ],
+      [
+        "EMBL-EBI · The nature of the peptide bond",
+        "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/fundamentals-of-protein-composition/the-peptide-bond-and-primary-structure/the-nature-of-the-peptide-bond/"
+      ],
+      [
+        "EMBL-EBI · The Ramachandran plot",
+        "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/fundamentals-of-protein-composition/the-peptide-bond-and-primary-structure/the-ramachandran-plot-a-map-of-the-possible/"
+      ]
+    ]
+  },
+  {
+    "id": "secondary",
+    "short": "Helices and sheets",
+    "title": "Why do different chains form the same patterns?",
+    "lead": "Two proteins can carry very different side chains. Yet both have repeating C=O groups and usually N–H groups along the backbone. The same potential points of contact recur throughout each chain.",
+    "body": "As the backbone twists, these groups find different partners. Recurring three-dimensional patterns in the backbone form the secondary structure. Two particularly common patterns are the α-helix and the β-sheet.",
+    "steps": [
+      [
+        "How a hydrogen bond forms",
+        "Nitrogen in an N–H bond attracts the shared electrons more strongly than hydrogen does. This leaves the hydrogen with a partial positive charge. The oxygen in a C=O group carries a partial negative charge. At the right distance and orientation the two atoms attract each other, forming a hydrogen bond. The dots in N–H···O=C mark this contact. H stays bonded to N."
+      ],
+      [
+        "The α-helix",
+        "When certain angles recur, the chain coils like a screw. The usual right-handed α-helix has about 3.6 residues per turn. The oxygen of residue i forms a hydrogen bond with the N–H of residue i + 4. Here i is the position in the sequence. The side chains point outwards."
+      ],
+      [
+        "The β-sheet",
+        "Extended stretches of chain can form β-strands. When strands lie side by side, hydrogen bonds can form between them. Trace each strand from its N-terminus to its C-terminus. The strands can run in the same direction (parallel) or in opposite directions (antiparallel). Even distant sections of a single chain can meet this way."
+      ]
+    ],
+    "example": [
+      "Twelve residues in an ideal α-helix",
+      "The first internal hydrogen bond links residue 1 to 5, the next 2 to 6. The last runs from 8 to 12. Residue 9 would need a partner at position 13. This ideal segment with all N–H groups present therefore has 12 − 4 = 8 internal hydrogen bonds."
+    ],
+    "check": [
+      "An ideal α-helix runs from position 21 to position 35 inclusive. Which is the last residue whose C=O group can find a partner within the helix? How many internal hydrogen bonds are possible?",
+      "The last partner is residue 35. Its match is at 35 − 4 = 31. The starting positions 21 to 31 inclusive give eleven bonds."
+    ],
+    "related": [
+      [
+        "Electrostatics",
+        "Electronegativity and partial charges help explain how even electrically neutral molecules can attract one another."
+      ],
+      [
+        "Helical geometry",
+        "Dividing 360° per turn by 3.6 residues per turn gives a rotation of about 100° for each step along the helix."
+      ]
+    ],
+    "sources": [
+      [
+        "EMBL-EBI · α-Helix",
+        "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/principles-of-protein-folding-and-architecture/secondary-structure-%CE%B1-helices-and-%CE%B2-sheets/%CE%B1-helix/"
+      ],
+      [
+        "EMBL-EBI · β-Sheet",
+        "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/principles-of-protein-folding-and-architecture/secondary-structure-%CE%B1-helices-and-%CE%B2-sheets/%CE%B2-sheet/"
+      ]
+    ]
+  },
+  {
+    "id": "folding",
+    "short": "Folding in water",
+    "title": "What holds a whole protein chain in shape?",
+    "lead": "One stretch of chain forms a helix and another forms part of a sheet. Where does the helix sit relative to the sheet? Which side chains touch? The three-dimensional arrangement of an entire chain is its tertiary structure.",
+    "body": "Consider a compact protein in water. As the chain changes shape, some contacts break and new ones form. Water molecules around the chain rearrange as well.",
+    "steps": [
+      [
+        "Why nonpolar groups often end up inside",
+        "Water molecules form hydrogen bonds with one another. Next to a small nonpolar surface they have fewer ways of orienting themselves to do so. When several nonpolar side chains come together, less surface is exposed to water overall. Many water molecules can arrange themselves more freely again. This contributes to the hydrophobic effect. Many soluble proteins develop a nonpolar core this way."
+      ],
+      [
+        "How side chains fit together",
+        "In this core, many weak attractions between atoms at close range favour tight packing. They are called van der Waals forces. Polar groups can form hydrogen bonds. A positively charged side chain can attract a negatively charged one to form a salt bridge. Whether a new contact stabilises the fold also depends on which contacts with water it replaces."
+      ],
+      [
+        "An extra connection",
+        "Cysteine carries a sulphur-containing group (–SH). When two of these groups meet, they can lose electrons in a process called oxidation and form a strong S–S bond. This disulphide bridge links two side chains and restricts movement of the chain. Such bridges occur, for example, in proteins that cells release into their surroundings."
+      ]
+    ],
+    "example": [
+      "Two distant neighbours",
+      "Cysteine residues at positions 8 and 60 of a chain form a disulphide bridge. Along the backbone there are 60 − 8 = 52 peptide bonds between them. In the folded protein their side chains touch directly. Breaking just the S–S bond leaves all 52 peptide bonds intact."
+    ],
+    "check": [
+      "A charged side chain replaces a nonpolar one in the tightly packed core of a soluble protein. There is no opposite charge nearby. Why might this make folding less favourable?",
+      "The charged group loses favourable contacts with water. Partners that might compensate for this loss are missing in the core. The actual effect depends on how the surroundings rearrange."
+    ],
+    "related": [
+      [
+        "Physical chemistry",
+        "Solvation describes how the solvent surrounds particles and changes their energetic properties."
+      ],
+      [
+        "Redox chemistry",
+        "Oxidation involves a loss of electrons. Reduction can convert a disulphide bridge back into two –SH groups."
+      ]
+    ],
+    "sources": [
+      [
+        "EMBL-EBI · Stabilisation forces",
+        "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/principles-of-protein-folding-and-architecture/tertiary-structure/stabilisation-forces/"
+      ],
+      [
+        "OpenStax · Protein Structure",
+        "https://openstax.org/books/organic-chemistry/pages/26-9-protein-structure"
+      ],
+      [
+        "Jakubowski & Flatt · Protein Stability",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/04%3A_The_Three-Dimensional_Structure_of_Proteins/4.09%3A_Protein_Stability_-_Thermodynamics"
+      ]
+    ]
+  },
+  {
+    "id": "stability",
+    "short": "Folding energy",
+    "title": "How can we calculate the stability of a protein?",
+    "lead": "Folding creates favourable contacts. At the same time the chain loses many possible arrangements. Which contribution outweighs the other at a given temperature?",
+    "body": "We simplify a soluble protein to two states, folded and unfolded. Molecules switch in both directions. At equilibrium just as many molecules switch one way per second as the other. The proportions in each state then stay constant, even if they differ in size.",
+    "steps": [
+      [
+        "Which way to calculate",
+        "We go from unfolded to folded. The symbol Δ here means “folded minus unfolded”. Gibbs free energy G measures how favourable a state is at a given pressure and temperature. We compare both states at the same reference concentration. We call this difference ΔG, formally ΔG°. A negative value favours the folded state at equilibrium. A positive value favours the unfolded state. The sign tells us nothing about the speed of folding."
+      ],
+      [
+        "Heat and possible arrangements",
+        "The enthalpy change ΔH equals the heat absorbed at constant pressure when the only work is expansion or compression. If the system releases heat on folding, ΔH is negative. Entropy S reflects how many microscopic arrangements are accessible and how probable they are. The chain loses freedom of movement as it folds. Water can gain some. The total change determines ΔS."
+      ],
+      [
+        "Temperature and units",
+        "At a fixed temperature T we have ΔG = ΔH − T·ΔS. Use kelvin for T. Add 273.15 to the temperature in degrees Celsius to convert it. We express ΔH in kilojoules per mole of protein (kJ/mol) and ΔS in kilojoules per mole per kelvin (kJ/(mol·K)). Multiplying by T cancels the kelvin. The minus sign in the formula turns a negative ΔS into a positive contribution −T·ΔS."
+      ],
+      [
+        "Limits of this model",
+        "We hold ΔH and ΔS constant across this temperature range. Both can vary with temperature in real proteins. Intermediate states and the clustering of several chains can also change the calculation."
+      ]
+    ],
+    "example": [
+      "A change of sign on heating",
+      "Take the model values ΔH = −100 kJ/mol and ΔS = −300 J/(mol·K) = −0.300 kJ/(mol·K). At 300 K, T·ΔS = −90 kJ/mol. This gives ΔG = −100 − (−90) = −10 kJ/mol. At 350 K you get −100 − (−105) = +5 kJ/mol. The midpoint occurs at ΔG = 0, so T = ΔH/ΔS ≈ 333.3 K. At this temperature half the molecules are folded at equilibrium."
+    ],
+    "check": [
+      "A variant has ΔH = −96 kJ/mol and the same ΔS of −0.300 kJ/(mol·K). Which state predominates at 330 K?",
+      "ΔG = −96 − 330·(−0.300) = +3 kJ/mol. The unfolded state predominates. The midpoint is now at 320 K. The original protein still has ΔG = −1 kJ/mol at 330 K."
+    ],
+    "related": [
+      [
+        "Thermodynamics",
+        "Heat capacity explains why the enthalpies of the folded and unfolded forms can change by different amounts on heating."
+      ],
+      [
+        "Equilibrium calculations",
+        "The equation ΔG° = −RT·ln K relates the free energy difference to the concentration ratio K of folded to unfolded protein in dilute solution. R is the gas constant and ln is the natural logarithm."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Utah · Protein Folding and Unfolding, § 6.3",
+        "https://goldenberg.biology.utah.edu/courses/biol3550/courseMaterial/notes/3550_notes_ch1-7.pdf#page=197"
+      ],
+      [
+        "Jakubowski & Flatt · Protein Stability",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/04%3A_The_Three-Dimensional_Structure_of_Proteins/4.09%3A_Protein_Stability_-_Thermodynamics"
+      ]
+    ]
+  },
+  {
+    "id": "assembly",
+    "short": "Protein subunits",
+    "title": "How do four protein chains work together to transport oxygen?",
+    "lead": "When you move, your muscles use oxygen. Red blood cells pick it up in the lungs and release it as they pass through the tissues. The same protein, haemoglobin, performs both tasks.",
+    "body": "The most common haemoglobin in adults is called HbA. It consists of four folded chains, its subunits. The way several chains fit together in space is called quaternary structure.",
+    "steps": [
+      [
+        "Four places for oxygen",
+        "HbA contains two α chains and two β chains. Here the letters distinguish two amino acid sequences. Each chain holds a ring-shaped group called haem. One oxygen molecule (O₂) can bind to the central iron ion of each haem and subsequently detach. One HbA molecule can therefore carry up to four O₂ molecules."
+      ],
+      [
+        "How binding affects the remaining sites",
+        "Affinity describes how strongly a site binds a partner under given conditions. Haemoglobin can switch between arrangements with low and high oxygen affinity. When O₂ binds, the iron moves within the haem, taking a segment of the chain with it. The contacts between subunits transmit this change, shifting the equilibrium towards the higher-affinity form. Further O₂ molecules then bind more readily. This is positive cooperativity."
+      ],
+      [
+        "How oxygen is released",
+        "Oxygen partial pressure is a measure of how much oxygen is available for binding. Saturation is the fraction of occupied sites. Plotting saturation against partial pressure gives an S-shaped curve because of cooperativity. At the high partial pressure in the lungs almost all sites are occupied. When partial pressure in the tissues falls into the steep part of the curve, even a small further fall releases considerable oxygen."
+      ]
+    ],
+    "example": [
+      "Counting oxygen molecules",
+      "Consider 100 HbA molecules with 400 binding sites in total. At 95% saturation, 0.95·400 = 380 sites are occupied. At 65%, 260 sites are occupied. The difference of 30 percentage points corresponds to 120 O₂ molecules released. Saturation describes all 400 sites together."
+    ],
+    "check": [
+      "A sample of 50 HbA molecules is 50% saturated. Does each HbA carry exactly two O₂ molecules?",
+      "A total of 100 of the 200 sites are occupied. This averages two per HbA. Even 25 fully occupied and 25 empty molecules would give the same mean. The actual distribution remains unknown."
+    ],
+    "related": [
+      [
+        "Gas physics",
+        "Dalton’s law relates the proportion of oxygen in a gas mixture to its total pressure and oxygen partial pressure."
+      ],
+      [
+        "Reading curves",
+        "The local slope tells you how much saturation changes for a small change in partial pressure."
+      ]
+    ],
+    "sources": [
+      [
+        "RCSB PDB-101 · Hemoglobin",
+        "https://pdb101.rcsb.org/motm/41"
+      ],
+      [
+        "NCBI Bookshelf · Oxygen Transport",
+        "https://www.ncbi.nlm.nih.gov/books/NBK54103/"
+      ]
+    ]
+  },
+  {
+    "id": "heat",
+    "short": "Heat and hydrolysis",
+    "title": "What happens to proteins when an egg sets?",
+    "lead": "During cooking the translucent egg white becomes opaque and firm. You see a change in the food as a whole. How much does that tell you about the individual molecules?",
+    "body": "Egg white contains many proteins dispersed in water. Heat can alter how one chain folds. This can in turn change how different chains interact. A third process matters when you digest the egg.",
+    "steps": [
+      [
+        "Denaturation changes the fold",
+        "The three-dimensional arrangement in which a protein performs its biological function is its native structure. Losing key parts of this structure is called denaturation. Heat, for example, can favour the unfolded state. Even partial unfolding can distort a region where a particular molecule used to fit. The order of the amino acids stays the same."
+      ],
+      [
+        "Aggregation brings molecules together",
+        "Unfolding can expose previously buried nonpolar surfaces to other proteins. When several molecules cluster together they form aggregates. In egg white these aggregates scatter light. An interconnected network traps water and gives the cooked egg white its shape. On cooling, the new contacts hinder a return to the original fold. Our simple model of two freely interconverting states no longer suffices."
+      ],
+      [
+        "Hydrolysis splits the backbone",
+        "Hydrolysis breaks a peptide bond using water. It creates a new N-terminus and a new C-terminus. Specialised proteins called proteases accelerate this reaction during digestion. Seeing that the egg white has set tells you little about how many peptide bonds have been broken."
+      ]
+    ],
+    "example": [
+      "A model chain before and after four cuts",
+      "A linear chain of 101 residues contains 100 peptide bonds and one N-terminus. After unfolding it still has one N-terminus. After four cuts in the backbone you count five N-termini and 96 intact peptide bonds. The fraction of bonds split is 4/100 = 4%. Measuring cloudiness alone could never give you these figures."
+    ],
+    "check": [
+      "A solution turns cloudy on heating. An assay for new chain ends shows no measurable increase. What could explain this?",
+      "Larger aggregates can scatter light while the chain backbones remain intact. The observation fits aggregation. A small number of cuts below the detection limit remains possible."
+    ],
+    "related": [
+      [
+        "Optics",
+        "Light scattering explains why cloudiness can change while the amount of protein stays constant."
+      ],
+      [
+        "Analytical chemistry",
+        "When measuring free amino groups you need to account for groups already present and contributions from side chains."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Hawaiʻi · Cooking and Denaturation",
+        "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/6-the-role-of-proteins-in-foods-cooking-and-denaturation/"
+      ],
+      [
+        "Exploratorium · Egg Science",
+        "https://www.exploratorium.edu/explore/cooking/egg-science"
+      ],
+      [
+        "Rutherfurd · Measuring the degree of hydrolysis",
+        "https://pubmed.ncbi.nlm.nih.gov/21140664/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,312 @@
+[
+  {
+    "id": "binding",
+    "short": "Bindung und Affinität",
+    "title": "Wann ist eine Bindungsstelle besetzt?",
+    "lead": "Im Muskel speichert das Protein Myoglobin Sauerstoff. Ein Sauerstoffmolekül kann sich an das Eisen der Hämgruppe im Protein anlagern und später wieder lösen. Solche Bindungen sind reversibel, also umkehrbar.",
+    "body": "Einen Stoff, der an ein Protein bindet, nennt man Ligand. Beim Myoglobin ist Sauerstoff der Ligand. Anders als das Hämoglobin aus vier Untereinheiten hat ein Myoglobinmolekül nur eine Bindungsstelle für Sauerstoff. Das vereinfacht die Rechnung.",
+    "steps": [
+      [
+        "Was entscheidet, wer bindet?",
+        "Eine Bindungsstelle kann bestimmte Moleküle bevorzugen. Diese Auswahl heißt Spezifität. Form, Ladung und die Lage der Seitenketten bestimmen mit, welche Kontakte ein Ligand bilden kann. Wie stark ein bestimmter Partner unter gegebenen Bedingungen zur Bindung neigt, beschreibt die Affinität."
+      ],
+      [
+        "Bindung und Lösung laufen gleichzeitig",
+        "Schreiben wir P für das freie Protein und L für den freien Liganden. Zusammen bilden sie den Komplex PL. Die Gleichung P + L ⇌ PL erlaubt beide Richtungen. Im Gleichgewicht entstehen im Mittel genauso viele Komplexe pro Sekunde, wie sich auflösen. Einzelne Stellen wechseln weiterhin zwischen frei und besetzt."
+      ],
+      [
+        "Wie viel Ligand bleibt frei?",
+        "Eckige Klammern bezeichnen Konzentrationen, also Stoffmengen pro Volumen. Ein Mikromol pro Liter heißt kurz 1 µM. Im Gleichgewicht gilt für die Dissoziationskonstante Kd = [P] · [L] / [PL]. Umgestellt ergibt sich [PL] / [P] = [L] / Kd. Bei gleicher freier Ligandenkonzentration bedeutet ein kleineres Kd also mehr Komplexe je freiem Protein und damit höhere Affinität."
+      ],
+      [
+        "Vom Verhältnis zum Anteil",
+        "Bei einer Stelle pro Protein ist der Anteil der besetzten Stellen θ (Theta) gleich [PL] / ([P] + [PL]). Teile Zähler und Nenner durch [PL] und setze [P] / [PL] = Kd / [L] ein. So erhältst du θ = [L] / (Kd + [L]). Bei [L] = Kd ist die Hälfte der Stellen besetzt. Für die kooperativen Bindungsstellen des Hämoglobins reicht dieses Modell nicht aus."
+      ]
+    ],
+    "example": [
+      "Drei besetzte Stellen auf eine freie",
+      "Ein Modellprotein hat Kd = 2 µM. Bei [L] = 6 µM ergibt sich θ = 6 / (2 + 6) = 0,75. Von 100 Stellen sind im Mittel 75 besetzt. Bei insgesamt 4 µM Protein sind 0,75 · 4 µM = 3 µM Ligand gebunden. Zusammen mit den freien 6 µM brauchst du also insgesamt 9 µM Ligand, sofern er an keine anderen Partner bindet."
+    ],
+    "check": [
+      "Bei welcher freien Ligandenkonzentration sind für Kd = 2 µM genau 90 % der Stellen besetzt?",
+      "Auf neun besetzte Stellen kommt eine freie. Damit ist [PL] / [P] = 9 = [L] / Kd. Du brauchst [L] = 9 · 2 µM = 18 µM."
+    ],
+    "related": [
+      [
+        "Gleichgewichtschemie",
+        "Das Massenwirkungsgesetz erklärt, warum sich aus den Konzentrationen im Gleichgewicht ein konstanter Quotient bilden lässt."
+      ],
+      [
+        "Bruchrechnung",
+        "Ein Verhältnis von besetzt zu frei lässt sich in einen Anteil an der Gesamtzahl umrechnen."
+      ]
+    ],
+    "sources": [
+      [
+        "RCSB PDB-101 · Myoglobin",
+        "https://pdb101.rcsb.org/motm/1"
+      ],
+      [
+        "Biology LibreTexts · Ligand binding",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Supplemental_Modules_(Biochemistry)/6._Lab_Notes_Part_2/6.3%253A_Ligand_binding"
+      ]
+    ]
+  },
+  {
+    "id": "catalysis",
+    "short": "Enzyme und Katalyse",
+    "title": "Wie beschleunigt ein Protein eine Reaktion?",
+    "lead": "Das Protein Laktase in der Dünndarmwand bindet Milchzucker, auch Laktose genannt. Es hilft dann, die Bindung zwischen den beiden Zuckerbausteinen zu spalten. Dabei wird Wasser verbraucht. Es entstehen Glukose und Galaktose.",
+    "body": "Ein Stoff, der eine Reaktion beschleunigt und am Ende wieder zur Verfügung steht, heißt Katalysator. Biologische Katalysatoren heißen Enzyme. Die meisten sind Proteine. Was das Enzym umsetzt, nennt man Substrat.",
+    "steps": [
+      [
+        "Vom Binden zum Umsetzen",
+        "Das aktive Zentrum ist der Bereich eines Enzyms, in dem das Substrat bindet und die Reaktion abläuft. Die Faltung kann Seitenketten, die in der Sequenz weit auseinanderliegen, dort zusammenbringen. Eine hält das Substrat in Position, eine andere kann Wasser für den Angriff auf eine Bindung ausrichten."
+      ],
+      [
+        "Warum überhaupt eine Barriere?",
+        "Wenn sich Bindungen lösen und neue entstehen, durchlaufen die beteiligten Atome kurzzeitig eine besonders ungünstige Anordnung, den Übergangszustand. Der Unterschied in der freien Energie zwischen dem Übergangszustand und dem Ausgangszustand heißt freie Aktivierungsenergie ΔG‡. Bei hoher Barriere erreichen nur wenige Teilchen pro Sekunde diesen Zustand."
+      ],
+      [
+        "Ein anderer Reaktionsweg",
+        "Das Enzym kann etwa Ladungen stabilisieren, die während der Reaktion entstehen. Dadurch wird der Übergangszustand relativ zum Ausgangszustand günstiger. Mehr Teilchen überwinden pro Zeit die Barriere. Würde das Enzym nur das gebundene Substrat besonders stark stabilisieren, könnte die Barriere vom gebundenen Zustand aus sogar wachsen."
+      ],
+      [
+        "Wohin läuft die Reaktion?",
+        "Die freie Reaktionsenergie ΔG ist die Differenz zwischen Endpunkt und Anfang. Der Katalysator beschleunigt Hin- und Rückreaktion. Bei gleicher Temperatur und gleichen Ausgangsmengen stellt sich in einem geschlossenen System dasselbe chemische Gleichgewicht schneller ein."
+      ]
+    ],
+    "example": [
+      "Eine Barriere aus zwei Richtungen",
+      "In einem vereinfachten Energieprofil liegen die Ausgangsstoffe bei 0 und die Produkte bei −12 kJ/mol. Der höchste Punkt sinkt durch Katalyse von +80 auf +55 kJ/mol. Vorwärts sinkt die Barriere um 25 kJ/mol. Rückwärts sinkt sie von 80 − (−12) = 92 auf 55 − (−12) = 67 kJ/mol. Die Differenz der Endpunkte bleibt −12 kJ/mol."
+    ],
+    "check": [
+      "Eine Reaktion ist im Gleichgewicht. Du gibst eine winzige Menge Enzym zu. Was ändert sich, wenn das Enzym nur einen verschwindend kleinen Teil der Stoffe bindet?",
+      "Pro Sekunde können mehr Hin- und Rückreaktionen stattfinden. Beide Raten bleiben gleich groß. Die Konzentrationen ändern sich deshalb im Mittel nicht."
+    ],
+    "related": [
+      [
+        "Physikalische Chemie",
+        "Ein Reaktionsprofil trägt freie Energie gegen den Verlauf der molekularen Umordnung auf. Die waagrechte Achse ist keine Zeitachse."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax Biology 2e · Enzymes",
+        "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      ],
+      [
+        "OpenStax Organic Chemistry · Disaccharides",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ]
+    ]
+  },
+  {
+    "id": "kinetics",
+    "short": "Enzymkinetik",
+    "title": "Wann ist ein Enzym ausgelastet?",
+    "lead": "Vergleiche gleich große Proben mit derselben Enzymkonzentration und unterschiedlich viel Substrat. Miss jeweils, wie schnell die Produktkonzentration anfangs steigt. Dieser Anstieg pro Zeit ist die Anfangsgeschwindigkeit v₀. Die Untersuchung solcher Geschwindigkeiten heißt Kinetik.",
+    "body": "Solange viele aktive Zentren frei sind, hilft mehr Substrat. Sind fast alle besetzt, bestimmt vor allem die Dauer eines Umsatzes, wie schnell weiteres Produkt entsteht. Das Enzym nähert sich der Sättigung.",
+    "steps": [
+      [
+        "Ein Modell mit einem Substrat",
+        "E steht für Enzym, S für Substrat und P hier für Produkt. Im Modell E + S ⇌ ES → E + P kann der Komplex ES wieder zerfallen oder Produkt liefern. Wir messen kurz nach dem Anlaufen bei großem Substratüberschuss. Dann ändert sich [S] kaum und die Rückreaktion vom Produkt ist vernachlässigbar."
+      ],
+      [
+        "Wie viele Komplexe bleiben im Einsatz?",
+        "Die Geschwindigkeitskonstante k₁ beschreibt das Zusammenfinden. ES entsteht mit der Rate k₁ · [E] · [S]. Für das Lösen steht k₋₁, für die Produktbildung kcat. Zusammen entfernen beide Prozesse ES mit der Rate (k₋₁ + kcat) · [ES]. Nach kurzer Zeit entstehen und verschwinden fast gleich viele Komplexe pro Sekunde. Das heißt quasi-stationärer Zustand. [ES] bleibt annähernd konstant, obwohl laufend Produkt entsteht."
+      ],
+      [
+        "Die Michaelis-Konstante",
+        "Setze die Raten gleich und teile durch k₁. So erhältst du [E] · [S] = Km · [ES] mit Km = (k₋₁ + kcat) / k₁. Die Dissoziationskonstante der reinen Bindung wäre Kd = k₋₁ / k₁. Erst wenn die Umsetzung viel langsamer ist als das Lösen, gilt näherungsweise Km ≈ Kd."
+      ],
+      [
+        "Die Michaelis-Menten-Gleichung",
+        "Die gesamte Enzymkonzentration ist [E]gesamt = [E] + [ES]. Setze [E] = [E]gesamt − [ES] ein. Nach dem Ausmultiplizieren folgt [E]gesamt · [S] = [ES] · (Km + [S]). Da v₀ = kcat · [ES], gilt v₀ = Vmax · [S] / (Km + [S]). Der Grenzwert Vmax = kcat · [E]gesamt beschreibt die Rate bei vollständiger Sättigung. Bei [S] = Km erhältst du genau Vmax / 2."
+      ]
+    ],
+    "example": [
+      "Die Konzentration steigt auf das Dreifache",
+      "Die Wechselzahl kcat gibt an, wie viele Moleküle ein aktives Zentrum bei Sättigung pro Zeit im Mittel umsetzt. Hier sind es 60 pro Minute, also eines pro Sekunde. Bei 2 µmol Zentren pro Liter ist Vmax = 60 min⁻¹ · 2 µmol/L = 120 µmol/(L·min). Für Km = 4 mmol/L ergeben 4 mmol/L Substrat die Rate 60 µmol/(L·min). Bei 12 mmol/L erhältst du 120 · 12 / 16 = 90 µmol/(L·min). Das sind 50 % mehr Produkt pro Zeit."
+    ],
+    "check": [
+      "Welche Substratkonzentration liefert bei Km = 4 mmol/L genau 90 % von Vmax?",
+      "Setze 0,9 = [S] / (Km + [S]). Daraus folgt 0,9 · Km = 0,1 · [S]. Also sind [S] = 9 · Km = 36 mmol/L nötig."
+    ],
+    "related": [
+      [
+        "Differenzialrechnung",
+        "Die lokale Steigung einer Konzentrationskurve gibt eine Rate an. Der Grenzwert der Rate bei sehr großem [S] beschreibt die Sättigung."
+      ],
+      [
+        "Einheitenrechnung",
+        "Eine Konzentration mal einer Häufigkeit pro Minute ergibt eine Konzentrationsänderung pro Minute."
+      ]
+    ],
+    "sources": [
+      [
+        "Biology LibreTexts · Enzyme kinetics",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Supplemental_Modules_(Biochemistry)/6._Lab_Notes_Part_2/6.2%3A_Enzyme_kinetics"
+      ],
+      [
+        "Chemistry LibreTexts · The Michaelis-Menten Mechanism",
+        "https://chem.libretexts.org/Courses/University_of_Wisconsin_Oshkosh/Chem_370%3A_Physical_Chemistry_1_-_Thermodynamics_%28Gutow%29/07%3A_Kinetic_Mechanisms_2/7.02%3A_The_Michaelis-Menten_Mechanism"
+      ]
+    ]
+  },
+  {
+    "id": "inhibition",
+    "short": "Enzymhemmung",
+    "title": "Wie lässt sich eine Enzymhemmung erkennen?",
+    "lead": "Du wiederholst die Messung mit einem zusätzlichen Stoff. Die Anfangsgeschwindigkeit sinkt. Ein Stoff, der die Enzymaktivität verringert, heißt Hemmstoff oder Inhibitor. Hier betrachten wir Hemmstoffe, die sich wieder lösen können.",
+    "body": "Miss bei mehreren Substratkonzentrationen jeweils mit und ohne Hemmstoff. Halte die Enzymmenge pro Volumen, den pH-Wert und die Temperatur konstant. So kannst du vergleichen, wie sich Vmax und die für den halben Maximalwert nötige Substratkonzentration ändern.",
+    "steps": [
+      [
+        "Wenn zwei Partner konkurrieren",
+        "Bei kompetitiver Hemmung schließen sich die Bindung von Substrat und Hemmstoff gegenseitig aus. Ein möglicher Grund ist eine gemeinsame Bindungsstelle. Je mehr Substrat vorliegt, desto häufiger bindet es an frei werdendes Enzym. Bei sehr hoher Substratkonzentration nähert sich die Rate demselben Vmax wie ohne Hemmstoff. Für die halbe Maximalrate brauchst du jetzt mehr Substrat."
+      ],
+      [
+        "Wenn der Hemmstoff den Umsatz blockiert",
+        "Bei rein nichtkompetitiver Hemmung bindet der Hemmstoff gleich gut an das freie Enzym und an den Komplex ES. Solange er gebunden ist, entsteht dort kein Produkt. Auch viel Substrat kann diesen Anteil nicht zurückgewinnen. Vmax sinkt. Die Konzentration für die Hälfte des neuen Vmax bleibt gleich. Bei ungleichen Affinitäten kann eine gemischte Hemmung beide Werte ändern."
+      ],
+      [
+        "Was bedeuten die veränderten Werte?",
+        "Die unter Hemmung beobachteten Werte heißen scheinbare Parameter. Für die beiden Idealfälle beschreibt der Faktor α = 1 + [I] / Ki die Änderung. [I] ist die freie Hemmstoffkonzentration und Ki seine Dissoziationskonstante am freien Enzym. Kompetitiv wird aus Km der Wert α · Km. Rein nichtkompetitiv wird aus Vmax der Wert Vmax / α. Setze jeweils den veränderten Wert in die Michaelis-Menten-Gleichung ein."
+      ]
+    ],
+    "example": [
+      "Zwei Wege zu einer langsameren Reaktion",
+      "Ohne Hemmung gelten Km = 4 mmol/L und Vmax = 120 µmol/(L·min). Bei [I] = Ki ist α = 2. Mit 4 mmol/L Substrat ergibt sich kompetitiv v₀ = 120 · 4 / (8 + 4) = 40 µmol/(L·min). Rein nichtkompetitiv erhältst du v₀ = 60 · 4 / (4 + 4) = 30 µmol/(L·min). Ohne Hemmstoff wären es 60 µmol/(L·min)."
+    ],
+    "check": [
+      "Bei gleichen Bedingungen fällt Vmax von 120 auf 60 und Km bleibt gleich. Welches Modell passt? Was könnte denselben Befund vortäuschen?",
+      "Rein nichtkompetitive Hemmung passt. Auch halb so viel funktionsfähiges Enzym halbiert Vmax, denn Vmax = kcat · [E]gesamt. Prüfe deshalb die Enzymmenge und die Stabilität des Enzyms in einer Kontrollprobe. Eine Kurve allein verrät keinen eindeutigen Bindungsort."
+    ],
+    "related": [
+      [
+        "Versuchsplanung",
+        "Eine Kontrollprobe enthält dasselbe Lösungsmittel in derselben Menge wie der Testansatz. So lässt sich dessen Wirkung von der des Hemmstoffs trennen."
+      ],
+      [
+        "Kurvenanpassung",
+        "Eine nichtlineare Regression schätzt Km und Vmax gemeinsam aus Messpunkten. Daten nahe der Sättigung helfen, den Grenzwert einzugrenzen."
+      ]
+    ],
+    "sources": [
+      [
+        "NCBI Assay Guidance Manual · Models of enzyme inhibition",
+        "https://www.ncbi.nlm.nih.gov/books/NBK92001/table/enzymemoa.T.summary_of_competitive_nonco/"
+      ],
+      [
+        "Chemistry LibreTexts · Enzyme inhibition",
+        "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_for_the_Biosciences_%28LibreTexts%29/10%3A_Enzyme_Kinetics/10.05%3A_Enzyme_Inhibition"
+      ],
+      [
+        "Biology LibreTexts · Enzyme kinetics",
+        "https://bio.libretexts.org/Bookshelves/Biochemistry/Supplemental_Modules_(Biochemistry)/6._Lab_Notes_Part_2/6.2%3A_Enzyme_kinetics"
+      ]
+    ]
+  },
+  {
+    "id": "transport",
+    "short": "Membrantransport",
+    "title": "Wie gelangt Glukose durch die Darmwand?",
+    "lead": "Nach der Spaltung von Milchzucker liegt Glukose im Dünndarm vor. Auf dem Weg zum Blut muss sie in eine Darmzelle hinein und auf der anderen Seite wieder hinaus. Dabei hilft ihr eine weitere Eigenschaft von Proteinen. Sie können beim Binden ihre Form ändern.",
+    "body": "Das Grundgerüst einer Zellmembran ist eine Doppelschicht aus fettähnlichen Molekülen, den Lipiden. Ihre wasserabweisenden Ketten zeigen ins Innere der Schicht. Polare Glukosemoleküle und geladene Teilchen, die Ionen, durchqueren diesen Bereich nur sehr langsam.",
+    "steps": [
+      [
+        "Eine Bindungsstelle wechselt die Seite",
+        "Ein Transportprotein vom Typ Carrier öffnet seine Bindungsstelle abwechselnd zu je einer Membranseite. Unter typischen Bedingungen nach einer Mahlzeit ist die Glukosekonzentration in der Darmzelle höher als auf der Blutseite. Über den Carrier GLUT2 gelangen dann insgesamt mehr Glukosemoleküle hinaus als hinein. Der Transport folgt dem Konzentrationsgefälle und heißt passiv."
+      ],
+      [
+        "Woher kommt der Antrieb für die Aufnahme?",
+        "Zur Darmseite hin kann die Zelle Glukose auch gegen ihr Konzentrationsgefälle aufnehmen. Der Carrier SGLT1 koppelt dazu den Eintritt einer Glukose an den Eintritt von zwei positiv geladenen Natriumionen (Na⁺). Im Zellinneren ist die Natriumkonzentration niedriger und das elektrische Potenzial negativer als außen. Beides begünstigt den Natriumeinstrom. Zusammen bilden diese Unterschiede den elektrochemischen Gradienten."
+      ],
+      [
+        "Eine Pumpe erhält das Gefälle",
+        "Mit jedem Einstrom nimmt die Natriummenge in der Zelle zu. Die Natrium-Kalium-Pumpe auf der Blutseite transportiert pro Zyklus drei Na⁺ hinaus und zwei Kaliumionen (K⁺) hinein. Die nötige Energie liefert die Spaltung eines Moleküls Adenosintriphosphat (ATP). Die Pumpe nutzt ATP unmittelbar und arbeitet primär aktiv. SGLT1 nutzt das aufgebaute Gefälle und arbeitet sekundär aktiv."
+      ]
+    ],
+    "example": [
+      "Die Bilanz für drei Glukosemoleküle",
+      "Drei Transporte über SGLT1 bringen 3 · 2 = 6 Na⁺ in die Zelle. Um genau diese sechs Ionen hinauszubefördern, braucht die Pumpe 6 / 3 = 2 Zyklen. Dabei verbraucht sie zwei ATP und bringt vier K⁺ hinein. Diese Teilbilanz lässt andere Ionenströme und den restlichen Energieverbrauch der Zelle offen."
+    ],
+    "check": [
+      "Die Pumpe fällt aus, das Natriumgefälle besteht zunächst weiter. Wie verändert sich die Fähigkeit von SGLT1, Glukose gegen ihr Gefälle aufzunehmen?",
+      "Anfangs kann das vorhandene Gefälle den Transport noch antreiben. Mit schwächerem elektrochemischem Gradienten steht weniger Energie zur Verfügung. Schließlich reicht sie nicht mehr, um Glukose gegen das vorgegebene Gefälle aufzunehmen."
+    ],
+    "related": [
+      [
+        "Elektrostatik",
+        "Eine Spannungsdifferenz zwischen zwei Seiten einer Membran beeinflusst die Bewegungsrichtung geladener Teilchen."
+      ],
+      [
+        "Diffusion",
+        "Zufällige Bewegung in beide Richtungen kann in der Summe einen gerichteten Stoffstrom ergeben."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax Biology · Active transport",
+        "https://openstax.org/books/biology/pages/5-3-active-transport"
+      ],
+      [
+        "SLC5 family · Sodium-coupled glucose transport",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7462921/"
+      ],
+      [
+        "OpenStax Anatomy and Physiology · The cell membrane",
+        "https://openstax.org/books/anatomy-and-physiology/pages/3-1-the-cell-membrane"
+      ]
+    ]
+  },
+  {
+    "id": "mutation",
+    "short": "Mutation und Funktion",
+    "title": "Wie kann eine einzige Aminosäure eine Blutzelle verformen?",
+    "lead": "Rote Blutkörperchen verformen sich auf dem Weg durch enge Gefäße. In ihrem Inneren bindet Hämoglobin Sauerstoff und gibt ihn im Gewebe ab. Eine Veränderung an der Oberfläche des Proteins kann genau bei dieser Abgabe zum Problem werden.",
+    "body": "Eine Mutation ist eine bleibende Änderung in der Bausteinfolge des Erbmaterials. Sie kann dazu führen, dass beim Aufbau eines Proteins an einer bestimmten Stelle eine andere Aminosäure eingebaut wird. Am Hämoglobin lässt sich verfolgen, was daraus entstehen kann.",
+    "steps": [
+      [
+        "Von der Sequenz zur Oberfläche",
+        "Das häufigste Hämoglobin bei Erwachsenen, HbA, hat zwei α- und zwei β-Ketten. An Position 6 der reifen β-Kette liegt Glutamat (Glu). Seine Seitenkette trägt beim pH-Wert im Blut eine negative Ladung und steht in Kontakt mit Wasser. In der Variante HbS sitzt dort Valin (Val). Seine Seitenkette ist ungeladen und wasserabweisend. Die Kurzschreibweise β6 Glu → Val bezeichnet diesen Austausch."
+      ],
+      [
+        "Vom Kontakt zur Faser",
+        "Wenn Hämoglobin Sauerstoff abgibt, verschieben sich seine Untereinheiten gegeneinander. In der sauerstoffarmen Form passt das Valin von HbS in eine wasserabweisende Tasche an einem anderen Hämoglobinmolekül. Bei ausreichend hoher HbS-Konzentration können sich solche Kontakte wiederholen. Viele einzelne Hämoglobinmoleküle lagern sich zu langen Fasern zusammen. Diesen Vorgang nennt man Polymerisation."
+      ],
+      [
+        "Von der Faser zur Zelle",
+        "Faserbündel versteifen das rote Blutkörperchen und können es sichelförmig verformen. Dadurch kann der Blutfluss in kleinen Gefäßen stocken. Für diese Wirkung ist entscheidend, wie viel HbS vorliegt und wie viel Sauerstoff es gebunden hat. Aus der einzelnen veränderten Aminosäure allein lässt sich der Verlauf einer Sichelzellkrankheit nicht vorhersagen."
+      ]
+    ],
+    "example": [
+      "Vier Proben trennen zwei Einflüsse",
+      "Vergleiche gleich konzentrierte Lösungen von HbA und HbS bei hohem und niedrigem Sauerstoffangebot. Halte Temperatur, pH-Wert und Beobachtungszeit gleich. Prüfe alle vier Proben mit demselben mikroskopischen Verfahren. Wenn sich nur in der sauerstoffarmen HbS-Probe Fasern zeigen, spricht das für ein Zusammenspiel von Proteinvariante und Sauerstoffangebot. Die sauerstoffarme HbA-Probe prüft, ob Sauerstoffmangel allein den Effekt erklärt."
+    ],
+    "check": [
+      "Beim Aufbau einer Aminosäurekette und bei der Faserbildung von HbS entstehen lange Strukturen. An welchen Bindungen unterscheiden sich die Vorgänge?",
+      "In der Aminosäurekette verbinden kovalente Peptidbindungen die Bausteine. In der HbS-Faser halten viele schwächere, nichtkovalente Kontakte bereits aufgebaute Hämoglobinmoleküle zusammen. Der Austausch in der Kette verändert also die Kontakte zwischen Molekülen."
+    ],
+    "related": [
+      [
+        "Genetik",
+        "Die Nummerierung einer reifen Proteinkette kann von der zuerst hergestellten Kette abweichen, wenn am Anfang eine Aminosäure entfernt wird."
+      ],
+      [
+        "Strömungsmechanik",
+        "Die Verformbarkeit einer Zelle beeinflusst, wie gut sie eine Engstelle im Gefäß passieren kann."
+      ]
+    ],
+    "sources": [
+      [
+        "RCSB PDB-101 · Hemoglobin",
+        "https://pdb101.rcsb.org/motm/41"
+      ],
+      [
+        "Pathophysiology of Sickle Cell Disease · HbS polymerization",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053558/"
+      ]
+    ]
+  }
+]

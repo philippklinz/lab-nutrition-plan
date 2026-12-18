@@ -4,10 +4,10 @@ import { readFileSync } from 'node:fs';
 
 const read = file => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const pages = [
-  ['index.html', '01_verdauung.html', '02_stoffwechsel.html', '03_energiehaushalt.html', '04_kohlenhydrate.html', '05_fette.html'],
-  ['en.html', '01_digestion.html', '02_metabolism.html', '03_energy.html', '04_carbohydrates.html', '05_fats.html']
+  ['index.html', '01_verdauung.html', '02_stoffwechsel.html', '03_energiehaushalt.html', '04_kohlenhydrate.html', '05_fette.html', '06_proteine.html'],
+  ['en.html', '01_digestion.html', '02_metabolism.html', '03_energy.html', '04_carbohydrates.html', '05_fats.html', '06_proteins.html']
 ];
-const topics = ['', 'digestion', 'metabolism', 'energy', 'carbohydrates', 'fats'];
+const topics = ['', 'digestion', 'metabolism', 'energy', 'carbohydrates', 'fats', 'protein'];
 
 for (const edition of pages) {
   for (const [lab, file] of edition.entries()) {
@@ -28,7 +28,7 @@ for (const edition of pages) {
     test(`${file} · menu and text share every chapter in reading order`, () => {
       const chapters = [...main.matchAll(/<section class="chapter" id="([^"]+)"[^>]*>\s*<div class="chapter-text">\s*<p class="label">(\d+) \/ ([^<]+)<\/p>/g)];
       const entries = [...header.matchAll(/<a href="#([^"]+)"><b>(\d+)<\/b> <span>([^<]+)<\/span>/g)];
-      assert.equal(chapters.length, topics[lab] === 'carbohydrates' ? 10 : 9);
+      assert.equal(chapters.length, ({ carbohydrates: 10, protein: 33 })[topics[lab]] ?? 9);
       assert.deepEqual(entries.map(row => row.slice(1)), chapters.map(row => row.slice(1)));
       // In-page shortcuts can skip ahead or go back, but must not duplicate the next heading.
       for (const [i, chapter] of chapters.entries()) {

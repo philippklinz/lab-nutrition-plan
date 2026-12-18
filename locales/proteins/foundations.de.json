@@ -1,0 +1,328 @@
+[
+  {
+    "id": "protein",
+    "short": "Was ist ein Protein?",
+    "title": "Was haben Linsen und deine Sehnen gemeinsam?",
+    "lead": "Beide enthalten Proteine. In der Nährwerttabelle heißt Protein auch Eiweiß. Ein Protein ist ein großes Molekül, das aus einer oder mehreren Ketten aufgebaut ist. Die Bausteine dieser Ketten heißen Aminosäuren.",
+    "body": "Eine Linse enthält unter anderem Proteine, die dem Keimling als Vorrat dienen. In deinen Sehnen bilden Proteine zugfeste Fasern. Wie können aus den gleichen Arten von Bausteinen so unterschiedliche Dinge entstehen?",
+    "steps": [
+      [
+        "Vom Atom zum Molekül",
+        "Ein Atom ist ein winziger Baustein der Materie. Es gibt verschiedene Atomsorten, die chemischen Elemente. Wasserstoff (H) und Sauerstoff (O) sind zwei davon. Eine chemische Bindung hält Atome zusammen. Zwei Wasserstoffatome und ein Sauerstoffatom bilden zusammen ein Wassermolekül. Wir schreiben H₂O. Die kleine 2 zählt die H-Atome."
+      ],
+      [
+        "Vom Molekül zur Kette",
+        "Auch eine einzelne Aminosäure ist ein Molekül. Sie enthält außer H und O auch Kohlenstoff (C) und Stickstoff (N). Lebende Zellen, die kleinsten lebenden Einheiten eines Organismus, können viele Aminosäuren in einer bestimmten Reihenfolge chemisch verknüpfen. So entsteht eine Kette, die selbst ein einziges großes Molekül ist."
+      ],
+      [
+        "Von der Kette zur Aufgabe",
+        "Die Bausteine unterscheiden sich in den Atomgruppen, die seitlich von der Kette abstehen. Je nach Reihenfolge ziehen sich bestimmte Teile der Kette an oder stoßen sich ab. Die Kette kann sich falten und mit anderen Ketten zusammenlagern. Im Blut bindet das kompakte Protein Hämoglobin Sauerstoff und gibt ihn im Gewebe ab. Beim Kollagen in einer Sehne winden sich drei Ketten umeinander. Viele solcher Moleküle bilden gemeinsam belastbare Fasern."
+      ]
+    ],
+    "example": [
+      "Vom Linsenprotein zum Körperprotein",
+      "Beim Verdauen zerlegt dein Körper Linsenproteine in kleine Stücke und einzelne Aminosäuren. Nach der Aufnahme stehen die Bausteine deinen Zellen zur Verfügung. Eine Zelle in einer Sehne kann einige davon in einer neuen Reihenfolge zu einer Kollagenkette verbinden. Die Reihenfolge für Kollagen ist in der Zelle vorgegeben."
+    ],
+    "check": [
+      "Zwei Lebensmittel liefern jeweils 8 g Eiweiß. Enthalten sie damit dieselben Proteine?",
+      "Die Angabe verrät nur die Gesamtmasse an Eiweiß. Viele verschiedene Kombinationen von Proteinen können zusammen 8 g wiegen. Welche Aminosäuren in welcher Reihenfolge vorkommen, bleibt offen."
+    ],
+    "related": [
+      [
+        "Chemische Formeln",
+        "Elementsymbole und tiefgestellte Zahlen helfen dir, die Atome in einem Molekül zu zählen."
+      ],
+      [
+        "Gewebelehre",
+        "Der Aufbau einer Sehne zeigt, wie viele kleine Fasern gemeinsam Zugkräfte aufnehmen."
+      ]
+    ],
+    "sources": [
+      [
+        "Gesundheitsportal Österreich · Eiweiß",
+        "https://www.gesundheit.gv.at/leben/ernaehrung/info/eiweiss.html"
+      ],
+      [
+        "OpenStax · Biology 2e, 3.4 Proteins",
+        "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      ],
+      [
+        "Alberts et al. · The Shape and Structure of Proteins",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26830/"
+      ]
+    ]
+  },
+  {
+    "id": "amino",
+    "short": "Aminosäuren",
+    "title": "Woran erkennst du eine Aminosäure?",
+    "lead": "Betrachte einen einzelnen Baustein vor dem Einbau in die Kette. Der Name Aminosäure nennt zwei charakteristische Teile dieses Moleküls. Es trägt eine Aminogruppe und eine Gruppe, die als Säure reagieren kann.",
+    "body": "Am Beispiel Glycin kannst du beide finden. Seine vereinfachte Strukturformel H₂N–CH₂–C(=O)–OH zeigt, welche Atome verbunden sind. Die Ladungen im Wasser betrachten wir anschließend gesondert.",
+    "steps": [
+      [
+        "Was ein Strich bedeutet",
+        "Atome enthalten negativ geladene Teilchen, die Elektronen. Teilen zwei Atome ein Elektronenpaar, entsteht eine Einfachbindung. Solche Bindungen über gemeinsame Elektronenpaare nennt man kovalent. Dafür steht ein Strich. Ein Doppelstrich bedeutet zwei gemeinsame Paare. In unseren ungeladenen Formeln hat Wasserstoff (H) meist einen Bindungsstrich, Sauerstoff (O) zwei, Stickstoff (N) drei und Kohlenstoff (C) vier. Die Bindungen zu H sind oft nur durch die Anzahl der H-Atome angegeben."
+      ],
+      [
+        "Die beiden Gruppen finden",
+        "Links sitzt H₂N–. Der Stickstoff trägt zwei Wasserstoffatome und ist mit dem mittleren Kohlenstoff verbunden. Das ist die Aminogruppe. Rechts sitzt –C(=O)–OH, kurz –COOH. Die Klammer zeigt einen Seitenzweig. Am selben Kohlenstoff hängen ein doppelt gebundener Sauerstoff und eine OH-Gruppe. Zusammen bilden sie mit diesem Kohlenstoff die Carboxylgruppe."
+      ],
+      [
+        "Was bei allen gleich bleibt",
+        "Das erste Kohlenstoffatom neben dem Kohlenstoff der Carboxylgruppe heißt α-Kohlenstoff, gesprochen Alpha-Kohlenstoff. An ihm sitzen bei unseren Proteinbausteinen die Aminogruppe, die Carboxylgruppe, ein H und eine variable Seitenkette. R ist der Platzhalter für die Seitenkette. So erhältst du das allgemeine Muster H₂N–CH(R)–COOH. Bei Prolin schließt sich die Seitenkette zum Stickstoff zurück. Er trägt dann in dieser Schreibweise nur ein H."
+      ]
+    ],
+    "example": [
+      "Warum Glycin in der Mitte CH₂ hat",
+      "Setzt du für R ein H ein, trägt der α-Kohlenstoff zwei H-Atome. Zähle seine Bindungen nach. Eine führt zum Stickstoff, eine zum Kohlenstoff der Carboxylgruppe, zwei führen zu Wasserstoff. Insgesamt sind es vier."
+    ],
+    "check": [
+      "Welche Summenformel, also welche Gesamtzahl je Atomsorte, ergibt sich für H₂N–CH₂–COOH?",
+      "C₂H₅NO₂. Die Mitte und die Carboxylgruppe liefern je ein C. Die drei Gruppen liefern zusammen 2 + 2 + 1 = 5 H. Dazu kommen ein N und zwei O. Bei einem einzelnen Atom entfällt die tiefgestellte 1."
+    ],
+    "related": [
+      [
+        "Elektronenpaarbindung",
+        "Lewis-Formeln erklären, wie die Außenelektronen eines Atoms mit der Zahl seiner Bindungen zusammenhängen."
+      ],
+      [
+        "Räumliche Geometrie",
+        "Vier Einfachbindungen am Kohlenstoff zeigen ungefähr in die Ecken eines Tetraeders. Die ebene Formel gibt diese Winkel nur vereinfacht wieder."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Chemistry, Atoms First 2e, 4.2 Covalent Bonding",
+        "https://openstax.org/books/chemistry-atoms-first-2e/pages/4-2-covalent-bonding"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 26.1 Structures of Amino Acids",
+        "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids"
+      ],
+      [
+        "PubChem · Glycine",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/Glycine"
+      ]
+    ]
+  },
+  {
+    "id": "side-chains",
+    "short": "Seitenketten",
+    "title": "Was ändert sich, wenn du nur die Seitenkette austauschst?",
+    "lead": "Für den Aufbau von Proteinen verwenden Zellen meist dieselben 20 Arten von Aminosäuren. Ihr gemeinsamer Aufbau ermöglicht die Kettenbildung. Die unterschiedlichen Seitenketten bestimmen mit, wie sich die Kette in ihrer Umgebung verhält.",
+    "body": "Vergleiche Glycin, Alanin und Serin. Ihre Seitenketten sind –H, –CH₃ und –CH₂OH. Von Alanin zu Serin kommt in der Summenformel nur ein Sauerstoffatom hinzu. Warum verändert das den Kontakt mit Wasser?",
+    "steps": [
+      [
+        "Wie eine Bindung zwei Pole bekommt",
+        "Die beiden Atome einer Bindung ziehen das gemeinsame Elektronenpaar oft unterschiedlich stark an. Bei O–H zieht der Sauerstoff stärker. So trägt er etwas mehr negative Ladung und der Wasserstoff etwas mehr positive Ladung. Das sind Teilladungen. Eine Bindung mit dieser ungleichen Verteilung heißt polar. Auch Wasser hat solche O–H-Bindungen."
+      ],
+      [
+        "Woran Wasser Halt findet",
+        "Das teilweise positive H einer OH-Gruppe kann vom teilweise negativen O eines benachbarten Wassermoleküls angezogen werden. Einen solchen gerichteten Kontakt nennt man Wasserstoffbrücke. Serin kann über sein –OH solche Kontakte bilden. Sein O kann auch das teilweise positive H eines Wassermoleküls anziehen. Die fast unpolare CH₃-Gruppe von Alanin bietet dafür kaum Möglichkeiten."
+      ],
+      [
+        "Wie aus vielen Kontakten eine Vorliebe entsteht",
+        "Seitenketten, die günstige Kontakte mit Wasser bilden, nennt man hydrophil. Bei vielen wasserlöslichen Proteinen liegen sie häufig an der Oberfläche. Unpolare Seitenketten sammeln sich eher im Inneren. Das nennt man hydrophobes Verhalten. Auch der Platz spielt eine Rolle. Das einzelne H von Glycin lässt mehr Bewegung zu als eine große Seitenkette."
+      ],
+      [
+        "Woher ein Plus oder Minus kommt",
+        "Manche Seitenketten tragen unter den Bedingungen im Zellinneren eine ganze elektrische Ladung. Bei Aspartat endet die Seitenkette meist in –COO⁻, bei Lysin in –NH₃⁺. Entgegengesetzte Ladungen ziehen sich an. Solche Kontakte können weit voneinander entfernte Stellen derselben Kette zusammenhalten."
+      ]
+    ],
+    "example": [
+      "Eine Kontaktstelle für Wasser verändern",
+      "Ersetzt du an der Oberfläche eines Proteins ein Serin durch Alanin, fehlt an dieser Stelle die OH-Gruppe. Eine Wasserstoffbrücke, die vorher genau über diese Gruppe lief, fällt weg. Ob sich dadurch die gesamte Faltung ändert, hängt von den übrigen Kontakten ab."
+    ],
+    "check": [
+      "Eine weitere Aminosäure trägt die Seitenkette –CH₂–CH₂–OH. Kann diese Seitenkette trotz der beiden CH₂-Gruppen eine Wasserstoffbrücke mit Wasser bilden?",
+      "Ja. Die OH-Gruppe am Ende enthält eine polare O–H-Bindung. Über diese Stelle kann die Seitenkette mit Wasser in Kontakt treten. Wie gut sie das kann, hängt auch davon ab, ob Wasser die Stelle erreicht."
+    ],
+    "related": [
+      [
+        "Elektronegativität",
+        "Mit diesem Maß kannst du abschätzen, welches Atom das gemeinsame Elektronenpaar stärker anzieht."
+      ],
+      [
+        "Elektrostatik",
+        "Ladung, Abstand und das umgebende Material beeinflussen die Anziehung zwischen zwei geladenen Gruppen."
+      ]
+    ],
+    "sources": [
+      [
+        "Cooper · The Molecular Composition of Cells",
+        "https://www.ncbi.nlm.nih.gov/books/NBK9879/"
+      ],
+      [
+        "OpenStax · Biology 2e, 3.4 Proteins",
+        "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      ]
+    ]
+  },
+  {
+    "id": "charge",
+    "short": "pH und Ladung",
+    "title": "Wie kann Glycin gleichzeitig ein Plus und ein Minus tragen?",
+    "lead": "In Wasser können bestimmte Gruppen ein positiv geladenes Wasserstoffteilchen, kurz H⁺, an ein anderes Teilchen abgeben oder von ihm aufnehmen. Wer H⁺ abgibt, wirkt als Säure. Wer es aufnimmt, wirkt als Base.",
+    "body": "Die Carboxylgruppe –COOH kann H⁺ abgeben. Die Elektronen der O–H-Bindung bleiben zurück. Es entsteht –COO⁻. Die Aminogruppe –NH₂ kann H⁺ aufnehmen. So wird sie zu –NH₃⁺.",
+    "steps": [
+      [
+        "Zwei Ladungen im selben Molekül",
+        "Wie sauer eine Lösung ist, beschreibt ihr pH-Wert. Bei 25 °C ist reines Wasser mit pH 7 neutral. Kleinere Werte bedeuten eine saurere Lösung. Bei pH 7 liegt freies Glycin in Wasser überwiegend als ⁺H₃N–CH₂–COO⁻ vor. Es trägt zwei entgegengesetzte Ladungen. Ihre Summe, die Nettoladung, ist null. Diese Form heißt Zwitterion."
+      ],
+      [
+        "Drei Formen von Glycin",
+        "In sehr saurer Lösung steht viel H⁺ zur Verfügung. Selbst –COO⁻ nimmt meist H⁺ auf und wird zu –COOH. Am Stickstoff bleibt das Plus. In stark basischer Lösung mit hohem pH gibt auch –NH₃⁺ sein zusätzliches H⁺ ab. Dann bleibt das Minus an –COO⁻. Die drei Formen haben somit die Nettoladungen +1, 0 und −1."
+      ],
+      [
+        "Wie viele Gruppen haben H⁺ abgegeben?",
+        "Betrachte eine einzelne Gruppe in vielen gleichen Molekülen. In verdünnter Lösung gibt es einen pH-Wert, bei dem beide Formen gleich häufig sind. Er heißt pKₐ-Wert dieser Gruppe. Jede pH-Stufe nach oben verzehnfacht das Verhältnis der Form ohne dieses H⁺ zur Form mit H⁺. Die Henderson-Hasselbalch-Gleichung liefert dafür r = 10^(pH − pKₐ). Das Zeichen ^ bedeutet „hoch“. Beim freien Glycin liegen die beiden pKₐ-Werte bei etwa 2,34 für die Carboxylgruppe und 9,60 für die Gruppe am Stickstoff. Der pH-Wert 7 liegt dazwischen. So erklärt sich die vorherrschende Form mit –COO⁻ und –NH₃⁺."
+      ],
+      [
+        "Vom Verhältnis zum Anteil",
+        "Auf einen Teil mit H⁺ kommen r Teile ohne dieses H⁺. Zusammen sind das 1 + r Teile. Der Anteil der Form ohne H⁺ beträgt also r / (1 + r). Diese Rechnung beschreibt viele Moleküle im Gleichgewicht. In einem gefalteten Protein können Nachbargruppen den pKₐ-Wert verschieben."
+      ]
+    ],
+    "example": [
+      "Eine Carboxylgruppe mit dem Modellwert pKₐ = 4",
+      "Bei pH 5 ergibt sich r = 10^(5 − 4) = 10. Auf eine Gruppe –COOH kommen zehn Gruppen –COO⁻. Damit tragen 10 / 11 ≈ 91 % der betrachteten Gruppen eine negative Ladung. Bei pH 4 wären es 1 / 2 = 50 %."
+    ],
+    "check": [
+      "Eine Aminogruppe hat den Modellwert pKₐ = 9. Welcher Anteil ist bei pH 8 positiv geladen?",
+      "r = 10^(8 − 9) = 0,1. Auf eine Gruppe –NH₂ kommen also zehn Gruppen –NH₃⁺. Die positive Form trägt das zusätzliche H⁺. Ihr Anteil ist 1 / (1 + 0,1) ≈ 91 %."
+    ],
+    "related": [
+      [
+        "Potenzen und Logarithmen",
+        "Der Zehnerlogarithmus kehrt das Potenzieren mit Basis 10 um. Deshalb entspricht ein Schritt auf der pH-Skala einem Faktor zehn."
+      ],
+      [
+        "Chemisches Gleichgewicht",
+        "Abgabe und Aufnahme von H⁺ laufen weiter, auch wenn die Anteile der beiden Formen konstant bleiben."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 26.1 Structures of Amino Acids",
+        "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 26.2 Amino Acids and the Henderson–Hasselbalch Equation",
+        "https://openstax.org/books/organic-chemistry/pages/26-2-amino-acids-and-the-henderson-hasselbalch-equation-isoelectric-points"
+      ]
+    ]
+  },
+  {
+    "id": "peptide",
+    "short": "Peptidbindung",
+    "title": "Wie werden zwei Aminosäuren zu einem Molekül?",
+    "lead": "Lege Glycin und Alanin in Gedanken nebeneinander. Solange sich ihre geladenen Enden nur anziehen, sind es zwei getrennte Teilchen. Für eine durchgehende Kette braucht es eine Bindung mit einem gemeinsamen Elektronenpaar.",
+    "body": "Diese Bindung entsteht zwischen dem Kohlenstoff der Carboxylgruppe von Glycin und dem Stickstoff der Aminogruppe von Alanin. Die neue C–N-Bindung im Abschnitt –C(=O)–NH– heißt Peptidbindung.",
+    "steps": [
+      [
+        "Welche Atome bleiben in der Kette?",
+        "Für die Bilanz verwenden wir wieder die ungeladenen Formeln. Vergleiche –COOH und H₂N– der getrennten Moleküle mit –C(=O)–NH– in der Kette. In der Kette fehlen formal ein OH und ein H. Zusammen ergeben sie H₂O. Eine Verknüpfung unter Abspaltung eines kleinen Moleküls wie Wasser heißt Kondensation."
+      ],
+      [
+        "Woher die Kette ihre Richtung hat",
+        "Die eingebauten Bausteine heißen Aminosäurereste. Eine kurze Kette nennt man Peptid, eine längere Polypeptid. Zwei verbundene Reste bilden ein Dipeptid. Unser Dipeptid trägt die freie Aminogruppe am Glycin und die freie Carboxylgruppe am Alanin. Wir lesen von der freien Aminogruppe am N-Ende zur freien Carboxylgruppe am C-Ende. An diesen Enden kann die Kette weitere Bindungen eingehen."
+      ],
+      [
+        "Wie eine Zelle die Bindung herstellt",
+        "Die Bilanz erklärt, welche Atome im fertigen Peptid stecken. In einer Zelle kostet der Aufbau Energie. Zunächst werden die Bausteine an Trägermoleküle gekoppelt. Am Ribosom, der Stelle des Proteinaufbaus, wechselt die wachsende Kette vom bisherigen Träger auf die nächste Aminosäure. Bei diesem Schritt wird der bisherige Träger frei."
+      ],
+      [
+        "Den Weg zurückrechnen",
+        "Bei der Spaltung einer Peptidbindung mit Wasser erhält die Kohlenstoffseite rechnerisch ein OH und die Stickstoffseite ein H. Diese Reaktion heißt Hydrolyse. Bei der Verdauung beschleunigen spezialisierte Proteine, die Proteasen, solche Spaltungen. Proteasen sind Enzyme, also Stoffe, die chemische Reaktionen beschleunigen."
+      ]
+    ],
+    "example": [
+      "Ein Bindungsstrich in der Mitte",
+      "Glycin und Alanin bilden H₂N–CH₂–C(=O)–NH–CH(CH₃)–COOH. Die entscheidende Bindung führt vom C der ersten C(=O)-Gruppe zum N von NH. Spaltest du sie mit H₂O, erhältst du wieder Glycin und Alanin."
+    ],
+    "check": [
+      "Auch Alanin kann seine Carboxylgruppe mit der Aminogruppe von Glycin verbinden. Was ändert sich am Dipeptid?",
+      "Jetzt liegt Alanin am N-Ende und Glycin am C-Ende. Beide Dipeptide haben dieselbe Anzahl jeder Atomsorte, aber unterschiedliche Verknüpfungen. Das erkennst du daran, an welchem Ende die CH₃-Seitenkette sitzt."
+    ],
+    "related": [
+      [
+        "Reaktionsgleichungen",
+        "Mit einer Atombilanz prüfst du, ob auf beiden Seiten einer Gleichung jede Atomsorte gleich oft vorkommt."
+      ],
+      [
+        "Organische Chemie",
+        "Die Peptidbindung gehört zur Gruppe der Amidbindungen. Das erklärt später ihre eingeschränkte Drehbarkeit."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 26.4 Peptides and Proteins",
+        "https://openstax.org/books/organic-chemistry/pages/26-4-peptides-and-proteins"
+      ],
+      [
+        "NCBI Bookshelf · RNA-Catalyzed Genetics II, Protein Synthesis",
+        "https://www.ncbi.nlm.nih.gov/books/NBK6255/"
+      ],
+      [
+        "OpenStax · Biology 2e, 3.4 Proteins",
+        "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      ]
+    ]
+  },
+  {
+    "id": "sequence",
+    "short": "Sequenz und Masse",
+    "title": "Wie viel verrät dir die Reihenfolge der Bausteine?",
+    "lead": "Die Reihenfolge der Aminosäurereste einer Kette heißt Sequenz. Sie beschreibt die Primärstruktur des Proteins. Damit du auch lange Ketten lesen kannst, gibt es für jede der 20 üblichen Aminosäuren feste Kürzel.",
+    "body": "Glycin heißt kurz Gly oder G, Alanin Ala oder A, Serin Ser oder S. Gly–Ala–Ser und GAS bezeichnen also dieselbe Kette aus drei Resten. G steht am N-Ende, S am C-Ende.",
+    "steps": [
+      [
+        "Drei Stellen, viele Möglichkeiten",
+        "Erlauben wir nur G, A und S, hat die erste Stelle drei Möglichkeiten. Zu jeder passen drei zweite und jeweils drei dritte. Wiederholungen wie GGG sind erlaubt. So erhalten wir 3 × 3 × 3 = 27 Sequenzen. Mit 20 frei wählbaren Bausteinarten und n Stellen sind es 20ⁿ. Nur ein Teil der denkbaren Sequenzen ergibt ein stabiles, funktionsfähiges Protein."
+      ],
+      [
+        "Die Verbindungen zählen",
+        "Der erste Rest einer einzelnen offenen Kette hat anfangs keinen Nachbarn. Jeder weitere Rest fügt eine Peptidbindung hinzu. Bei n Resten ergeben sich n − 1 Bindungen. Um die Kette vollständig in freie Aminosäuren zu zerlegen, brauchst du daher pro Kette n − 1 Wassermoleküle."
+      ],
+      [
+        "Von Teilchen zu Gramm",
+        "Ein Mol, abgekürzt mol, ist eine feste Anzahl von Teilchen. So wie ein Dutzend für zwölf steht, steht ein Mol für eine sehr große Zahl. Ein Mol enthält rund 6,022 × 10²³ Teilchen. Die molare Masse M gibt an, wie viel ein Mol eines Stoffes wiegt. Für Wasser sind es rund 18 Gramm pro Mol, kurz 18 g/mol."
+      ],
+      [
+        "Warum die Kette leichter ist",
+        "Addiere die molaren Massen der freien Aminosäuren. Ziehe für jede Peptidbindung die molare Masse von Wasser ab. Für eine offene Kette ohne weitere chemische Veränderungen gilt damit näherungsweise M(Kette) = Summe der Einzelwerte − (n − 1) × 18 g/mol."
+      ]
+    ],
+    "example": [
+      "Die Masse von GAS",
+      "Die gerundeten Werte der freien Aminosäuren sind G = 75, A = 89 und S = 105 g/mol. Zusammen sind das 269 g/mol. Bei drei Resten gibt es zwei Bindungen. Für GAS erhältst du 269 − 2 × 18 = 233 g/mol. Die Umkehrprobe bei vollständiger Hydrolyse ergibt 233 + 36 = 269 g/mol."
+    ],
+    "check": [
+      "Kannst du mit der molaren Masse entscheiden, ob eine Probe GAS oder SAG enthält? Könntest du beide von GASA unterscheiden?",
+      "GAS und SAG enthalten dieselben drei Reste und gleich viele Bindungen. Beide ergeben 233 g/mol. Für GASA kommt ein Alanin und eine Bindung hinzu. Das ergibt 233 + 89 − 18 = 304 g/mol. Hier reicht die Masse zur Unterscheidung."
+    ],
+    "related": [
+      [
+        "Kombinatorik",
+        "Die Produktregel zählt Möglichkeiten für Positionen, an denen du jeweils unabhängig wählen kannst."
+      ],
+      [
+        "Stoffmenge und Einheiten",
+        "Mit Masse = Stoffmenge × molare Masse kannst du aus mol und g/mol die Masse einer Probe in Gramm bestimmen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 26.1 Structures of Amino Acids",
+        "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 26.4 Peptides and Proteins",
+        "https://openstax.org/books/organic-chemistry/pages/26-4-peptides-and-proteins"
+      ],
+      [
+        "BIPM · SI-Basiseinheit Mol",
+        "https://www.bipm.org/en/si-base-units/mole"
+      ]
+    ]
+  }
+]

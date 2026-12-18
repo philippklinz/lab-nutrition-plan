@@ -1,0 +1,145 @@
+{
+  "protein": [
+    "Eine Aminosäure",
+    "Eine Kette",
+    "Dieselbe Kette, gefaltet",
+    "Jede Kugel steht für einen Baustein. Gleiche Farben bezeichnen hier gleiche Bausteine. Die beiden Kettenbilder zeigen dieselbe Reihenfolge."
+  ],
+  "amino": [
+    "Aminogruppe",
+    "Carboxylgruppe",
+    "Seitenkette",
+    "Grundform mit einer variablen Gruppe R. Die Zeichnung zeigt die Bindungen. In Wasser hängt die Ladung vom pH-Wert ab."
+  ],
+  "side-chains": [
+    "Glycin",
+    "Alanin",
+    "Serin",
+    "Aspartat",
+    "Lysin",
+    "Nur die Seitenketten sind abgebildet. Der Strich links verbindet sie mit dem α-Kohlenstoff. Die Ladungen entsprechen typischen Formen bei pH 7."
+  ],
+  "peptide": [
+    "Glycin",
+    "Alanin",
+    "Glycylalanin",
+    "Die goldene Bindung verbindet beide Reste. Die Summenbilanz enthält auch ein Wassermolekül. Das Schema ist keine Darstellung des Reaktionswegs am Ribosom."
+  ],
+  "backbone": [
+    "Drehbar",
+    "Fast starr",
+    "Drehbar",
+    "Die blau hinterlegte Peptidgruppe ist fast eben. Die Zeichnung markiert beispielhaft φ am linken und ψ am rechten Aminosäurerest. Jeder innere Rest hat beide Winkel."
+  ],
+  "secondary": [
+    "α-Helix",
+    "β-Faltblatt",
+    "Die gestrichelten Linien zeigen ausgewählte Wasserstoffbrücken. Sie verlaufen innerhalb einer Helix oder zwischen benachbarten Strängen. Die Pfeile markieren die Kettenrichtung."
+  ],
+  "folding": [
+    "Cystein 8",
+    "Cystein 60",
+    "Eine Disulfidbrücke",
+    "Zwei weit voneinander entfernte Abschnitte einer einzigen Kette kommen in Kontakt. Die goldenen Schwefelatome bilden eine kovalente Bindung."
+  ],
+  "assembly": [
+    "Vier Untereinheiten",
+    "Häm mit O₂",
+    "Ein Hämoglobinmolekül besteht hier aus zwei α- und zwei β-Ketten. Die vier Hämgruppen sind in diesem Beispiel alle mit Sauerstoff besetzt."
+  ],
+  "heat": [
+    "Gefaltet",
+    "Entfaltet",
+    "Gespalten",
+    "Vergleiche die durchgehende Verbindung der Kugeln. Beim Entfalten bleibt sie erhalten. Erst die unterste Zeile zeigt die Spaltung einer Peptidbindung."
+  ],
+  "catalysis": [
+    "Freie Energie",
+    "Ohne Enzym",
+    "Mit Enzym",
+    "Reaktionsverlauf",
+    "Beide Wege beginnen und enden auf gleicher Höhe. Die Kurven zeigen vereinfacht eine einzelne Barriere. Die waagrechte Achse ist keine Zeitachse."
+  ],
+  "transport": [
+    "Darm",
+    "Darmzelle",
+    "Blutseite",
+    "Glukose",
+    "Ein SGLT1 transportiert zwei Natriumionen zusammen mit einer Glukose. GLUT2 lässt Glukose entlang ihres Gefälles austreten. Die Pumpe rechts unten nutzt ATP."
+  ],
+  "mutation": [
+    "Position 6",
+    "Glutamat",
+    "Valin",
+    "Ausschnitt aus dem Anfang der reifen β-Kette. Die Buchstaben stehen für die Aminosäuren. An Position sechs ändert sich die Ladung der Seitenkette."
+  ],
+  "information": [
+    "Gleiche Position",
+    "Glutamat",
+    "Valin",
+    "Lies die mRNA von 5′ nach 3′. Der mittlere Buchstabe verändert sich von A zu U. Hier siehst du die beiden möglichen Codons an derselben Stelle."
+  ],
+  "transcription": [
+    "Codierender DNA-Strang",
+    "DNA-Matrizenstrang",
+    "RNA-Abschrift",
+    "Lies jede Zeile von links nach rechts. Die Vorlage ist dabei in Richtung 3′ nach 5′ eingezeichnet. Die RNA wächst in die Gegenrichtung der Nummerierung."
+  ],
+  "targeting": [
+    "Zytosol",
+    "Kanal",
+    "ER",
+    "Golgi",
+    "Vesikel",
+    "Außenraum",
+    "Der goldene Punkt steht für das spätere Sekretprotein. Nach der Passage durch den ER-Kanal bleibt es im Inneren der Transportkompartimente, bis das Vesikel mit der Zellmembran verschmilzt."
+  ],
+  "turnover": [
+    "Neubildung",
+    "Bestand",
+    "Abbau",
+    "Zelle A",
+    "Zelle B",
+    "Beide Zellen enthalten gleich viele Moleküle dieses Proteins. Die Zahlen an den Pfeilen geben Moleküle pro Stunde an."
+  ],
+  "digestion": [
+    "Magen",
+    "Dünndarm",
+    "Darmwand",
+    "Das Beispiel verfolgt zwölf Bausteine einer Kette. Proteasen erzeugen kürzere Peptide. Zur Aufnahme bleiben einzelne Aminosäuren und kurze Peptide übrig."
+  ],
+  "uptake": [
+    "Darminhalt",
+    "Darmzelle",
+    "Pfortader",
+    "Aminosäure",
+    "Peptid",
+    "Einzelne Aminosäuren und kleine Peptide nehmen verschiedene Wege in die Darmzelle. Die meisten aufgenommenen Peptide werden dort weiter zerlegt."
+  ],
+  "essential": [
+    "Histidin",
+    "Isoleucin",
+    "Leucin",
+    "Lysin",
+    "Methionin",
+    "Phenylalanin",
+    "Threonin",
+    "Tryptophan",
+    "Valin",
+    "Die neun für Erwachsene unentbehrlichen Aminosäuren mit ihren Einbuchstabencodes."
+  ],
+  "nitrogen": [
+    "Alanin",
+    "Glutamat",
+    "Pyruvat",
+    "α-Ketoglutarat",
+    "Übertragung der Aminogruppe",
+    "Die goldene Spur folgt dem Stickstoff. Der Kohlenstoffanteil des Alanins bleibt im Pyruvat. Die Reaktion kann auch in die Gegenrichtung laufen."
+  ],
+  "evidence": [
+    "Milch",
+    "Pflanzenmischung",
+    "Syntheserate in % pro Stunde",
+    "Mittelwerte aus fünf Stunden. Der Balkenabstand zeigt den beobachteten Unterschied. Die Streuung ist hier nicht dargestellt."
+  ]
+}
