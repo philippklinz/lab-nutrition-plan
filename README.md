@@ -22,8 +22,9 @@ work without JavaScript.
 | 09 | [Ballaststoffe und Darmmikrobiom](09_ballaststoffe.html) | [Fibre and the gut microbiome](09_fibre.html) |
 | 10 | [Wasser und Elektrolyte](10_wasser.html) | [Water and electrolytes](10_water.html) |
 | 11 | [Nährstoffbedarf](11_naehrstoffbedarf.html) | [Nutrient requirements](11_requirements.html) |
+| 12 | [Lebensmittel-Explorer](12_lebensmittel.html) | [Food explorer](12_foods.html) |
 
-All eleven science labs are available. The food explorer and meal planner are planned.
+All eleven science labs and the food explorer are available. Lab 13 will cover meal planning.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 The nutrition mark returns to the current lab’s entry in the overview.
@@ -396,6 +397,73 @@ Each of the three [final tests](11_requirements.html#assessment) has ten
 tasks. The browser marks choices and numerical answers. Readers use the
 worked solutions and scoring criteria to assess their explanations.
 
+## Lab 12 · Food explorer
+
+Which cooked legumes contain the most protein? [Start with cooked legumes](12_foods.html#scope=cooked)
+and switch between 100 g and 100 kcal. Open a row to inspect the food,
+then expand its protein value to see the BLS amount per 100 g, the origin
+and any reported reference. Use **+** on two or three foods to compare
+them. [Try 200 g of cooked lentils against 160 g of cooked chickpeas](12_foods.html#scope=cooked&basis=portion&compare=H730132,G770432&g=H730132:200,G770432:160)
+and select **Compare**. Both the ranking and the comparison use the same
+weights. The selected nutrient links back to a related course chapter.
+
+- The 87 everyday foods are an editorial starting point. Search the German
+  or English names, a BLS code or a regional term such as *Erdäpfel*.
+  Search shows everyday matches first and offers the complete result set.
+  If there are no everyday matches, it widens the search automatically.
+  Explicit food groups restrict the search. Groups, aliases and the cooked
+  legume selection are local editorial aids derived from codes and names.
+- The [model](explorer-model.js) ranks numeric values before display rounding.
+  Ties share a position. Missing values, traces and results below detection
+  or quantification limits remain distinguishable and unranked. Zero is
+  numeric. The 100 kcal calculation excludes zero-energy foods. The short
+  bars in the list use the largest value in the filtered set. Profile bars
+  show mass fractions. A nutrient concentration alone cannot establish
+  absorption or overall dietary quality.
+- The BLS reports values per 100 g of edible food. A serving starts at 100 g
+  until edited. The serving calculation multiplies by grams divided by 100.
+  For an equal energy comparison the factor is 100 divided by the recorded
+  kcal per 100 g. Check whether each entry describes a raw, cooked or
+  drained food. BLS entries describe generic foods and recipes.
+- The [browser code](explorer.js) keeps filters, selection and serving weights
+  in the URL fragment so a link reopens the same choices in either language.
+  Anyone with that link can read the choices. Reset clears them. There are
+  no remote API calls. Only Lab 12 loads the data scripts. Search requires
+  JavaScript and a browser supporting `DecompressionStream('gzip')`.
+  The worked example and data attribution remain readable without scripts.
+
+### Data and reproduction
+
+Max Rubner-Institut (2025): [Bundeslebensmittelschlüssel (BLS), Version 4.0
+— Deutsche Nährstoffdatenbank](https://doi.org/10.25826/Data20251217-134202-0).
+Karlsruhe. DOI: 10.25826/Data20251217-134202-0.
+The [data](data/bls/) retain the [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/).
+The [official download](https://blsdb.de/download) includes the data, component
+definitions and documentation. This import used the two XLSX files from a
+[public mirror of the release](https://github.com/rfivesix/train-libre-bls-catalog/tree/ac5334cea6968460805fc40440699f0ea89eacd8/sources/bls/4.0).
+The [importer](tools/import-bls.py) pins both SHA-256 digests and checks
+the header triplets, units, row count and non-numeric flags before writing.
+
+The derived scripts contain gzip-compressed JSON in base64 for local use.
+The catalogue stores component definitions and a dictionary of provenance
+pairs. The seven food blocks store code, both names, note, values and
+source indices. Their positions match the same 138 components for each
+of 7,140 foods. The importer keeps the reported values, symbols, origins
+and references. It trims component names, groups components by their
+first BLS group, and omits the separate component formula descriptions.
+All serving calculations and editorial overlays run separately in the browser.
+
+To rebuild, place `BLS_4_0_Daten_2025_DE.xlsx` and
+`BLS_4_0_Components_DE_EN.xlsx` outside the site. The checked-in scripts
+were generated with Python 3.12, openpyxl 3.1.5 and zlib 1.4.
+Use the same compression library for byte-for-byte checks.
+
+```sh
+python3 tools/import-bls.py /path/to/bls-4.0
+python3 tools/import-bls.py /path/to/bls-4.0 --check
+node --test tests/explorer.test.mjs
+```
+
 ## How we build a learning lab
 
 Two foods each provide 8 g of protein. Do they contain the same proteins?
@@ -580,7 +648,8 @@ breaks down, find the earliest missing step and improve the teaching there.
   [carbohydrates](templates/carbohydrates.html), [fats](templates/fats.html),
   [proteins](templates/protein.html), [vitamins](templates/vitamins.html),
   [minerals](templates/minerals.html), [fibre](templates/fibre.html), [water](templates/water.html)
-  and [nutrient requirements](templates/requirements.html) templates share a [page shell](templates/page.html).
+  [nutrient requirements](templates/requirements.html) and [food explorer](templates/explorer.html)
+  templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
   chapter openings from the same IDs and short titles. Shared presentation
@@ -664,7 +733,7 @@ breaks down, find the earliest missing step and improve the teaching there.
   [requirements-charts.js](requirements-charts.js) draws the variable parts of the diagrams.
   Run `node --test tests/requirements.test.mjs` to check the reference values,
   distributions, model settings, cross-references and assessment keys.
-- Run `node tools/render-overview.mjs` to refresh all twenty-four HTML files and
+- Run `node tools/render-overview.mjs` to refresh all twenty-six HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 
@@ -672,7 +741,8 @@ breaks down, find the earliest missing step and improve the teaching there.
 
 The project's original code, learning materials and illustrations are licensed
 under the [GNU General Public License, version 2 only](LICENSE) (`GPL-2.0-only`).
-Third-party materials retain their own licenses. The design system and fonts
+Third-party materials retain their own licenses. The [BLS 4.0 data](#data-and-reproduction)
+are distributed under CC BY 4.0. The design system and fonts
 are listed below.
 
 ## Design and assets

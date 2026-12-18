@@ -15,7 +15,7 @@ import { energyFields } from './energy.mjs';
 const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
 const shell = read('templates/page.html');
-const labs = { digestion: digestionFields, metabolism: metabolismFields, energy: energyFields, carbohydrates: carbohydrateFields, fats: fatFields, protein: proteinFields, vitamins: vitaminFields, minerals: mineralFields, fibre: fibreFields, water: waterFields, requirements: requirementsFields };
+const labs = { digestion: digestionFields, metabolism: metabolismFields, energy: energyFields, carbohydrates: carbohydrateFields, fats: fatFields, protein: proteinFields, vitamins: vitaminFields, minerals: mineralFields, fibre: fibreFields, water: waterFields, requirements: requirementsFields, explorer: explorerFields };
 // Preserve the reading order of each course independently of its subject names.
 const modules = (third, fourth) => ['foundations','structure',third,fourth,'nutrition'];
 const courses = {
@@ -35,8 +35,8 @@ const pages = ['overview', ...Object.keys(labs)];
 const symbols = read('assets/topics.svg');
 const illustrations = [...symbols.matchAll(/<symbol id="([a-z]+)"[^>]*>([\s\S]*?)<\/symbol>/g)];
 const editions = [
-  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html', fats: '05_fette.html', protein: '06_proteine.html', vitamins: '07_vitamine.html', minerals: '08_mineralstoffe.html', fibre: '09_ballaststoffe.html', water: '10_wasser.html', requirements: '11_naehrstoffbedarf.html' },
-  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html', fats: '05_fats.html', protein: '06_proteins.html', vitamins: '07_vitamins.html', minerals: '08_minerals.html', fibre: '09_fibre.html', water: '10_water.html', requirements: '11_requirements.html' }
+  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html', fats: '05_fette.html', protein: '06_proteine.html', vitamins: '07_vitamine.html', minerals: '08_mineralstoffe.html', fibre: '09_ballaststoffe.html', water: '10_wasser.html', requirements: '11_naehrstoffbedarf.html', explorer: '12_lebensmittel.html' },
+  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html', fats: '05_fats.html', protein: '06_proteins.html', vitamins: '07_vitamins.html', minerals: '08_minerals.html', fibre: '09_fibre.html', water: '10_water.html', requirements: '11_requirements.html', explorer: '12_foods.html' }
 ];
 
 function escape(value) {
@@ -75,9 +75,12 @@ function render(edition, page) {
   fields.enPage = editions[1][page];
   const experiments = ['metabolism','digestion','vitamins','minerals','fibre','water','requirements'].includes(page);
   const chart = experiments || page === 'energy';
-  fields.extras = lab ? `
-  <link rel="stylesheet" href="lab.css">${course ? `\n  <link rel="stylesheet" href="course.css">\n  <script defer src="assessment.js"></script>` : ''}
-  <link rel="stylesheet" href="${page}.css">${course ? `\n  <script defer src="${page}-model.js"></script>` : ''}
+  fields.extras = course ? `
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="course.css">
+  <script defer src="assessment.js"></script>
+  <link rel="stylesheet" href="${page}.css">
+  <script defer src="${page}-model.js"></script>
   ${experiments ? `<script defer src="experiments.js"></script>\n  ` : ''}${chart ? `<script defer src="${page}-charts.js"></script>\n  ` : ''}<script defer src="${page}.js"></script>` : '';
   if (page === 'metabolism') fields.extras += `
   <link rel="stylesheet" href="metabolism-chapters.css">
@@ -88,11 +91,25 @@ function render(edition, page) {
     return `<a href="${item[page]}" lang="${item.lang}" hreflang="${item.lang}"${current}>${item.label}</a>`;
   }).join('\n          ');
 
-  Object.assign(fields, lab ? labs[page](fields) : overviewFields(edition, fields, topics));
+  Object.assign(fields, lab ? labs[page](fields, edition, extra) : overviewFields(edition, fields, topics));
   return shell.replace('{{content}}', read(`templates/${page}.html`)).replace(/{{(\w+)}}/g, (_, key) => {
     if (typeof fields[key] !== 'string') throw new Error(`Missing translation for ${key}`);
     return fields[key];
   });
+}
+
+function explorerFields(fields, edition, { ui }) {
+  const routes = Object.values(edition).filter(value => /^\d\d_/.test(value));
+  const pages = Object.fromEntries(routes.map(path => [path.slice(0, 2), path]));
+  const scripts = ['catalog', 'bcde', 'fgh', 'kmnp', 'qrst', 'uvw', 'x', 'y']
+    .map(name => `data/bls/${name}`).concat('explorer-model', 'explorer');
+  return {
+    explorerCopy: JSON.stringify({ ...ui, pages }).replaceAll('<', '\\u003c'),
+    extras: `
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="explorer.css">
+  ${scripts.map(name => `<script defer src="${name}.js"></script>`).join('\n  ')}`
+  };
 }
 
 function overviewFields(edition, fields, topics) {
