@@ -105,19 +105,34 @@ projections and symbols. All explanations and worked examples are available offl
 
 ## Lab 05 · Fats
 
-Nine chapters start with butter and rapeseed oil at room temperature. Follow
-a single triglyceride, compare cis and trans bonds, count from both ends of a
-fatty acid and trace long-chain lipids from the intestine to muscle.
+Thirty chapters follow a fatty acid from a [triglyceride](05_fats.html#fat)
+through digestion, transport, storage and energy metabolism. The first six
+introduce atoms, bonds, water and the chemical groups that make up a fat.
+Only then do [cis and trans geometry](05_fats.html#geometry), packing and
+melting explain the contrast between butter and rapeseed oil. Each chapter
+has a worked example, a question with a solution, background topics and sources.
 
-- [Saturation](05_fats.html#saturation) relates carbon count and double bonds
-  to the molecular formula of a free, unbranched fatty acid.
-- [Melting](05_fats.html#melting) compares rounded equilibrium thresholds
-  for three pure free acids. Food mixtures have a melting range.
-- [β-Oxidation](05_fats.html#oxidation) tracks carbon pairs in an even
-  saturated chain. The net equation covers complete oxidation of the free acid.
-- [Portions](05_fats.html#portion) compares fat and fatty acid classes as
-  the ratio of butter to rapeseed oil changes. The model uses two cited
-  Matvaretabellen entries and the EU labelling factors for energy from fat.
+Twelve interactive models include these investigations.
+
+- [Acid groups](05_fats.html#acid) relates pH to the charged fraction of a
+  free acid. [Saturation](05_fats.html#saturation) counts the hydrogen atoms.
+- [Melting](05_fats.html#melting) compares three pure free acids.
+  [Emulsification](05_fats.html#emulsion) changes surface area at fixed volume.
+- [β-Oxidation](05_fats.html#oxidation) tracks carbon pairs. The separate
+  [ATP calculation](05_fats.html#yield) counts electron transfers, direct
+  production and the cost of activating an even, saturated fatty acid.
+- [Portions](05_fats.html#portion) and [substitution](05_fats.html#exchange)
+  compare equal amounts of food, fat or energy using Matvaretabellen data.
+- [Evidence](05_fats.html#evidence) applies a published risk ratio to
+  hypothetical baselines. [Two breakfasts](05_fats.html#conclusion) uses
+  invented measurements to examine sampling time and limits of inference.
+
+The [final tests](05_fats.html#assessment) contain ten tasks each at three
+levels, from grade 5 through upper secondary to undergraduate study. Each
+solution links back to a chapter. Numerical and choice scores are computed
+locally, with separate self-assessment criteria for written reasoning.
+The lab stores no answers or scores. All examples and solutions remain readable
+without JavaScript.
 
 ## Lab 06 · Proteins
 
@@ -345,9 +360,14 @@ breaks down, find the earliest missing step and improve the teaching there.
   and diagrams in [tools/carbohydrate-figures.mjs](tools/carbohydrate-figures.mjs).
   The initial examples and the interactive controls share the same
   [model](carbohydrates-model.js). Run `node --test tests/carbohydrates.test.cjs` for the calculations.
-- Edit the fat chapters in [tools/fats.mjs](tools/fats.mjs) and illustrations
-  in [tools/fat-figures.mjs](tools/fat-figures.mjs). Both language editions use
-  [fats-model.js](fats-model.js). Run `node --test tests/fats.test.cjs` to check the model.
+- Edit fat chapters, figure labels and tests in [locales/fats](locales/fats/).
+  [tools/fats.mjs](tools/fats.mjs) assembles the activities and
+  [tools/fat-figures.mjs](tools/fat-figures.mjs) draws the illustrations.
+  Both language editions use [fats-model.js](fats-model.js).
+  Run `node --test tests/fats.test.cjs` to check the models and assessment keys.
+- Labs 05 and 06 share the [course layout](tools/course.mjs),
+  [styles](course.css), [test renderer](tools/assessment.mjs) and
+  [browser scoring](assessment.js). Each lab has its own chapters and tasks.
 - Protein chapter texts, figure labels and tests are in [locales/proteins](locales/proteins/).
   [tools/protein.mjs](tools/protein.mjs) assembles the sections from that content.
   The renderer and browser share [protein-model.js](protein-model.js).

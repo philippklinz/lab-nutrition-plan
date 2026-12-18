@@ -1,0 +1,72 @@
+{
+  "acid": [
+    "Wie verändert sich das Verhältnis, wenn der pH-Wert um eins steigt? Das Modell betrachtet Buttersäure in verdünnter Lösung mit pKₐ = 4,8.",
+    "pH-Wert",
+    "Verhältnis –COO⁻ zu –COOH",
+    "Anteil –COO⁻",
+    "Anteil –COOH"
+  ],
+  "emulsion": [
+    "Teile einen Tropfen mit 1 mm Radius in gleich große Kugeln. Was passiert mit der Gesamtfläche, wenn du den Radius halbierst? Alle Ansichten enthalten gleich viel Öl.",
+    "Teiler des Radius",
+    "Tropfen",
+    "Radius pro Tropfen",
+    "Gesamtfläche im Vergleich",
+    "Ein Tropfen",
+    "Nach dem Teilen"
+  ],
+  "delivery": [
+    "Markiere einen Teil der 600 mg Triglyceride in 3 L Plasma. Neu zugeführte Moleküle sind unmarkiert. Finde zwei Einstellungen, bei denen der Bestand gleich bleibt. Wie schnell verschwindet jeweils die Markierung?",
+    "Zufluss I",
+    "Rate k",
+    "Abfluss bei 600 mg",
+    "Änderungsrate bei 600 mg",
+    "Bestand im Gleichgewicht",
+    "Konzentration im Gleichgewicht",
+    "Übrige Markierung (%)",
+    "Stunden"
+  ],
+  "yield": [
+    "Verlängere eine gesättigte Fettsäure um zwei C-Atome. Woher kommt der Mehrertrag? Die Tabelle zeigt ATP-Äquivalente. Von ihrer Summe gehen zwei für die Aktivierung ab.",
+    "C-Atome",
+    "Über NADH",
+    "Über FADH₂",
+    "Direkt über GTP",
+    "Netto nach Aktivierung"
+  ],
+  "labels": [
+    "Verändere das Buttergewicht. Welchen Anteil der gesamten Energie liefert das Fett bei 10 g und bei 100 g? Die gesättigten Fettsäuren sind im Fett bereits enthalten.",
+    "Butter",
+    "Fett",
+    "Davon gesättigt",
+    "Energie aus Fett",
+    "Energie insgesamt"
+  ],
+  "exchange": [
+    "Ersetze Butter durch Rapsöl. Die ersten vier Zeilen halten die Fettmasse gleich. Die letzte zeigt einen anderen Vergleich mit gleicher Gesamtenergie in kcal. Wie weit liegen die Ölmengen auseinander?",
+    "Ausgangsmenge Butter",
+    "Fett in beiden Portionen",
+    "Öl für gleich viel Fett",
+    "Gesättigte Fettsäuren · Butter",
+    "Gesättigte Fettsäuren · Öl",
+    "Öl für gleich viele kcal"
+  ],
+  "evidence": [
+    "Setze für vier Jahre verschiedene fiktive Ausgangsrisiken ein. Alle Zahlen sind Ereignisrisiken je 1 000 Personen. Der Punkt zeigt die Schätzung mit dem Risikoverhältnis 0,83. Die Linie zeigt die Grenzen des 95-%-Konfidenzintervalls bei festem Ausgangsrisiko.",
+    "Ausgangsrisiko je 1 000",
+    "Modellwert je 1 000",
+    "Weniger je 1 000",
+    "Bei RR = 0,70",
+    "Bei RR = 0,98",
+    "Schätzung mit 95-%-Konfidenzintervall"
+  ],
+  "conclusion": [
+    "Wähle einen der drei Messzeitpunkte. Bleibt die Rangfolge der beiden Frühstücke gleich? Die Werte sind erfunden. Zwischen den Messungen liegen keine Daten vor.",
+    "Zeit nach dem Frühstück",
+    "A · Butter",
+    "B · Rapsöl",
+    "Differenz A − B",
+    "Triglyceride in mmol/L",
+    "Stunden"
+  ]
+}

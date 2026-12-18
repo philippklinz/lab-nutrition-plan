@@ -1,0 +1,304 @@
+[
+  {
+    "id": "saturation",
+    "short": "Saturation",
+    "title": "Why does a chain carry two fewer hydrogens for each C=C bond?",
+    "lead": "Two fatty acids with the same number of carbon atoms can carry different amounts of hydrogen. The key is how many of each carbon’s four bonds it already uses to connect to its neighbours in the chain.",
+    "body": "Consider a free, uncharged fatty acid. Its carboxyl group is attached to an open, unbranched chain of carbon and hydrogen ending in a methyl group. We’ll allow only single and double bonds between carbons, with no two double bonds sharing a carbon.",
+    "steps": [
+      [
+        "What saturation means",
+        "When all the carbon–carbon bonds are single, the chain carries as much hydrogen as it can. It is saturated. One C=C bond makes a fatty acid monounsaturated. Two or more make it polyunsaturated. The C=O double bond belongs to the carboxyl group in all three cases and is excluded from this count."
+      ],
+      [
+        "Include both ends",
+        "Let n be the total number of carbon atoms, including the carbon in the carboxyl group –COOH and the one in the methyl group –CH₃. Together these ends contribute 1 + 3 = 4 hydrogen atoms. Each of the n − 2 inner carbons in the saturated chain bonds to two neighbours and two hydrogens. In total that gives 4 + 2 × (n − 2) = 2n hydrogen atoms."
+      ],
+      [
+        "From CH₂ to CH",
+        "Compare –CH₂–CH₂– with –CH=CH–. The second line between the carbons uses one more of the four bonds available to each. Each carbon therefore carries one fewer hydrogen. If d counts the C=C bonds, the molecular formula is CₙHₓO₂ with x = 2n − 2d. In the shorthand n:d the chain length comes before the colon and the number of C=C bonds comes after it."
+      ]
+    ],
+    "example": [
+      "Four types of group in 18:2",
+      "With 18 carbons and two C=C bonds you get 2 × 18 − 2 × 2 = 32 hydrogens. Check by counting groups. Between –COOH and –CH₃ there are four CH groups and twelve CH₂ groups. That gives 1 + 3 + 4 + 24 = 32 hydrogens, hence C₁₈H₃₂O₂."
+    ],
+    "check": [
+      "A free fatty acid in this model has the formula C₁₆H₃₀O₂. What is its shorthand?",
+      "16:1. The saturated acid would have 2 × 16 = 32 hydrogens. The difference of two hydrogens means exactly one C=C bond. Its position is still unknown."
+    ],
+    "related": [
+      [
+        "Algebra",
+        "Rearrange x = 2n − 2d to get d = (2n − x) / 2. You can now work backwards from the atom counts to the number of double bonds."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 27.1 Waxes, Fats, and Oils",
+        "https://openstax.org/books/organic-chemistry/pages/27-1-waxes-fats-and-oils"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 7.2 Calculating the Degree of Unsaturation",
+        "https://openstax.org/books/organic-chemistry/pages/7-2-calculating-the-degree-of-unsaturation"
+      ],
+      [
+        "FAO · Composition of Dietary Fat",
+        "https://www.fao.org/4/v4700e/V4700E07.htm"
+      ]
+    ]
+  },
+  {
+    "id": "geometry",
+    "short": "Cis and trans",
+    "title": "Why can’t you simply twist the bend out of oleic acid?",
+    "lead": "Oleic acid and elaidic acid both have the molecular formula C₁₈H₃₄O₂. Even their double bond is in the same place.",
+    "body": "Number the chain starting with the carbon in the carboxyl group. Call it C1. In both acids, C9 and C10 form the segment –CH=CH–. The arrangement of atoms in space here tells you which acid you have.",
+    "steps": [
+      [
+        "Which parts can turn?",
+        "The two nuclei in a C–C single bond lie on an axis. The shared pair of electrons is distributed roughly symmetrically around that axis. If one part of the chain turns about the axis, the bond stays intact. A single chain can therefore adopt many shapes. Some are less favourable because they bring atoms too close together."
+      ],
+      [
+        "What a double bond fixes in place",
+        "You can picture the region where an electron is likely to be found as a cloud. In a C=C bond the carbons share a second pair of electrons. This second bond, called a π bond (pronounced pie), requires two such clouds to overlap sideways. A quarter turn of one end would eliminate that overlap. This costs enough energy to prevent free rotation about the double bond at room temperature."
+      ],
+      [
+        "Six atoms in one plane",
+        "The two carbons and their four immediate neighbours lie roughly in one plane. Imagine a line through C9 and C10. In oleic acid both hydrogens lie on one side of the line. This arrangement is called cis and introduces a bend. In elaidic acid one hydrogen lies on either side. This arrangement is called trans and allows a more extended chain. These two acids are stereoisomers. Their atoms have the same connections and different arrangements in space."
+      ]
+    ],
+    "example": [
+      "From oleic acid to stearic acid",
+      "In the formula for oleic acid, add one hydrogen each to C9 and C10. Each carbon now has room for only a single bond to the other. The result is stearic acid, C₁₈H₃₆O₂. Rotation is now possible at this point. Adding the two hydrogens to elaidic acid would give the same stearic acid."
+    ],
+    "check": [
+      "Part of an oleic acid molecule turns around the C10–C11 single bond. Can it become elaidic acid this way?",
+      "No. This moves the chain beyond the double bond. The hydrogens on C9 and C10 stay on the same side of the C=C bond."
+    ],
+    "related": [
+      [
+        "Quantum chemistry",
+        "An orbital describes the spatial state of an electron. The dumbbell-shaped p orbitals on the two carbons need to be parallel to form the π bond."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 7.4 Cis–Trans Isomerism in Alkenes",
+        "https://openstax.org/books/organic-chemistry/pages/7-4-cis-trans-isomerism-in-alkenes"
+      ],
+      [
+        "William Reusch · Fatty Acids, Chemistry LibreTexts",
+        "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_%28Organic_Chemistry%29/Lipids/Properties_and_Classification_of_Lipids/Fatty_Acids"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 1.8 sp² Hybrid Orbitals and the Structure of Ethylene",
+        "https://openstax.org/books/organic-chemistry/pages/1-8-sp2-hybrid-orbitals-and-the-structure-of-ethylene"
+      ]
+    ]
+  },
+  {
+    "id": "omega",
+    "short": "Delta and omega",
+    "title": "How can a fatty acid with three double bonds belong to the omega-6 family?",
+    "lead": "The number in omega-6 gives a position along the chain. To find it, you need to know which end to count from.",
+    "body": "Rapeseed oil contains triglycerides with chains derived from oleic, linoleic and α-linolenic acids. Each acid has 18 carbons and all its carbon–carbon double bonds are cis. Counting from the carboxyl end, the first double bond is in the same place in all three.",
+    "steps": [
+      [
+        "Locate each double bond",
+        "The Greek letter Δ, pronounced delta, introduces a position here. As before, start at C1 in –COOH. For each double bond, give the lower of its two carbon numbers. So Δ9 means C9=C10. That covers oleic acid. Linoleic acid also has Δ12. Alpha-linolenic acid, or ALA, has both of these plus Δ15. For ALA this gives 18:3 Δ9,12,15."
+      ],
+      [
+        "Reverse direction",
+        "To find the omega family, count the methyl carbon as number one. Stop at the first carbon that takes part in a double bond. In ALA you pass C18 and C17 to reach C16. From this direction the bond starts at C16 and goes to C15. You reach it at the third carbon. Another way to write omega-3 is n−3."
+      ],
+      [
+        "Why the highest delta number matters",
+        "The higher the delta number, the closer the bond is to the methyl end. In linoleic acid, six carbons follow C12, from C13 to C18. Counting backwards, C13 is therefore sixth. To get the omega number, subtract the highest delta number from the chain length. That gives 18 − 12 = 6 for linoleic acid and 18 − 9 = 9 for oleic acid."
+      ]
+    ],
+    "example": [
+      "Two different 18:3 acids",
+      "In γ-linolenic acid, pronounced gamma-linolenic acid, the bonds are at Δ6, Δ9 and Δ12. The calculation 18 − 12 = 6 places it in the omega-6 family. ALA belongs to the omega-3 family because 18 − 15 = 3. Both have the molecular formula C₁₈H₃₀O₂."
+    ],
+    "check": [
+      "A fatty acid is written 20:4 with double bonds at Δ5, Δ8, Δ11 and Δ14. Which omega family does it belong to?",
+      "Omega-6. Starting at the methyl end, the first bond you meet is C15=C14. From C20 to C15 inclusive you count 20 − 14 = 6 carbons."
+    ],
+    "related": [
+      [
+        "Coordinate systems",
+        "In a row of 18 positions, the two position numbers for the same atom add up to 19. For a bond, reversing direction also changes which of the two atoms you meet first."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO · Composition of Dietary Fat, Table 2.1",
+        "https://www.fao.org/4/v4700e/V4700E07.htm"
+      ],
+      [
+        "Oregon State University · Essential Fatty Acids",
+        "https://lpi.oregonstate.edu/mic/other-nutrients/essential-fatty-acids"
+      ],
+      [
+        "Matvaretabellen · Oil, rapeseed",
+        "https://www.matvaretabellen.no/en/oil-rapeseed/"
+      ]
+    ]
+  },
+  {
+    "id": "packing",
+    "short": "Packing in crystals",
+    "title": "What holds two nonpolar chains side by side?",
+    "lead": "Fatty acid chains attract one another even in the absence of water. Ordinary hydrogen bonds cannot form between the nearly nonpolar sections. Where does the attraction come from?",
+    "body": "Nonpolar describes the average distribution of charge. For an instant, one side of a section of chain may have more electrons than the other. One side is then slightly more negative and the other slightly more positive.",
+    "steps": [
+      [
+        "How a neighbour responds",
+        "Two separated poles of opposite charge form a dipole. If the negative pole of this temporary dipole faces a neighbouring chain, it pushes that chain’s electrons slightly away. The near side becomes slightly positive. The opposite poles attract. This attraction is called a London dispersion force, one of the van der Waals forces."
+      ],
+      [
+        "Many weak contacts",
+        "The attraction drops off rapidly with distance. When two extended chains lie parallel, many sections can come close together at once. Their contributions add up. Longer chains offer more opportunities for such contacts. There is an optimal separation, since repulsion takes over if the chains come even closer."
+      ],
+      [
+        "From neighbours to a crystal",
+        "A crystal is a solid with a regularly repeating arrangement in space. Its molecules vibrate around fixed positions. Extended saturated chains fit neatly into parallel rows. Chains with a trans double bond can often pack closely too. A cis bend makes this packing harder because the sections beyond the bend pull away from straight neighbours. Bent molecules can still form crystals if they find a suitable arrangement."
+      ]
+    ],
+    "example": [
+      "Two extra CH₂ groups",
+      "Palmitic acid is 16:0 and stearic acid is 18:0. The longer chain has two extra CH₂ groups at the same degree of saturation. Crystals of the pure acids melt at about 63 and 69 °C respectively. This fits the extra contacts along the longer chain."
+    ],
+    "check": [
+      "Would comparing palmitic acid, 16:0, with oleic acid, 18:1 cis, be as useful for testing the effect of length?",
+      "No. Along with length, the shape changes because of the cis double bond. The bend can hinder regular packing even though the chain is longer."
+    ],
+    "related": [
+      [
+        "Electrostatics",
+        "Polarisability measures how readily an electric field distorts the electron distribution. It affects the strength of dispersion forces."
+      ],
+      [
+        "Crystallography",
+        "X-ray diffraction can reveal the distances over which an arrangement of molecules repeats."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Chemistry 2e, 10.1 Intermolecular Forces",
+        "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 27.1 Waxes, Fats, and Oils",
+        "https://openstax.org/books/organic-chemistry/pages/27-1-waxes-fats-and-oils"
+      ],
+      [
+        "OpenStax · University Physics, 15.2 Energy in Simple Harmonic Motion",
+        "https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion"
+      ]
+    ]
+  },
+  {
+    "id": "melting",
+    "short": "Melting points",
+    "title": "When is the liquid more stable than the crystal?",
+    "lead": "When a crystal melts, molecules leave their fixed positions and change neighbours. The covalent bonds within each fatty acid stay intact.",
+    "body": "The crystal and the liquid are two phases, each a region with uniform properties. Consider a pure, free fatty acid at normal atmospheric pressure. At its melting point both phases can coexist in equilibrium.",
+    "steps": [
+      [
+        "Heat and freedom of movement",
+        "Here Δ indicates a change on melting. The sample absorbs heat to loosen some of the favourable contacts in the crystal. At constant pressure this heat equals the increase in enthalpy, written ΔH. The liquid offers many more ways to arrange the molecules and distribute the energy. Entropy is a measure of this range of possibilities. The entropy change ΔS is also positive."
+      ],
+      [
+        "How temperature tips the balance",
+        "Compare equal amounts of the substance at the same pressure and temperature. The phase with the lower Gibbs free energy G is more stable. For melting, ΔG = ΔH − T × ΔS. T is the absolute temperature in kelvin (K). To find it, add 273.15 to the Celsius value. The higher the temperature, the more weight the gain in entropy carries."
+      ],
+      [
+        "Calculate the boundary",
+        "At the melting point both phases are equally stable. Setting ΔG = 0 gives ΔH = T × ΔS and hence T = ΔH / ΔS using values at the melting point. Below it, ΔG for melting is positive and the crystal is more stable. Above it, ΔG is negative and the liquid is more stable."
+      ],
+      [
+        "Two crystal forms of oleic acid",
+        "For one crystal form of oleic acid the NIST Chemistry WebBook reports ΔH = 39.6 kilojoules per mole and ΔS = 138.4 joules per mole per kelvin on melting. One kilojoule (kJ) equals 1,000 joules (J). That gives T = 39,600 / 138.4 ≈ 286 K, or about 13 °C. Another crystal form of the same acid melts at about 16 °C. Our model considers one form per acid at equilibrium. It can’t tell you how fast the sample melts."
+      ]
+    ],
+    "example": [
+      "Three pure acids at 20 °C",
+      "The model uses 69 °C for stearic acid, 45 °C for elaidic acid and 13 °C for oleic acid. At 20 °C only oleic acid is liquid. The difference of 45 − 13 = 32 °C between the trans and cis forms shows how much geometry can matter even with the same molecular formula."
+    ],
+    "check": [
+      "At exactly 45 °C in this rounded model, is half the elaidic acid liquid?",
+      "The fraction is undetermined. At ΔG = 0 the crystal and liquid can coexist in different proportions. Adding more heat can melt more of the crystal at the same temperature."
+    ],
+    "related": [
+      [
+        "Dimensional analysis",
+        "Divide the enthalpy of fusion in joules per mole by the entropy change in joules per mole per kelvin. The remaining unit is the kelvin."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Chemistry 2e, 16.4 Free Energy",
+        "https://openstax.org/books/chemistry-2e/pages/16-4-free-energy"
+      ],
+      [
+        "NIST Chemistry WebBook · Oleic Acid, Phase Change Data",
+        "https://webbook.nist.gov/cgi/cbook.cgi?ID=C112801&Mask=4"
+      ],
+      [
+        "William Reusch · Fatty Acids, Chemistry LibreTexts",
+        "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_%28Organic_Chemistry%29/Lipids/Properties_and_Classification_of_Lipids/Fatty_Acids"
+      ]
+    ]
+  },
+  {
+    "id": "samples",
+    "short": "Butter and rapeseed oil",
+    "title": "How can butter hold its shape when some of its fat is liquid?",
+    "lead": "Tilt a plate at 20 °C and rapeseed oil runs straight down it. A piece of butter can keep a sharp cut edge at the same temperature, even though it contains less fat per gram.",
+    "body": "Both foods contain a mixture of many triglycerides. One molecule might carry two saturated chains and a bent chain derived from oleic acid. All three have to fit into a crystal together.",
+    "steps": [
+      [
+        "Which molecules crystallise first?",
+        "Saturated chains are particularly common in butterfat. As it cools, triglycerides that fit together well form small crystals. Other molecules initially stay in the liquid, changing its composition. When warmed, the mixture melts over a range of temperatures. Averaging the melting points of the free fatty acids would miss both the way the chains are linked and the effects of mixing."
+      ],
+      [
+        "How butter supports its weight",
+        "The crystals touch at many points. When they connect across the entire piece, they transmit forces from one crystal to the next. This crystal network supports the weight of the butter. Liquid fat fills the spaces between the crystals. The continuous fat phase also contains tiny water droplets. Water dispersed in fat this way forms a water-in-oil emulsion."
+      ],
+      [
+        "What rapeseed oil lacks",
+        "Most chains in rapeseed oil are cis-unsaturated, especially those derived from oleic acid. At 20 °C ordinary rapeseed oil lacks a continuous crystal network. The presence of some saturated chains alone cannot guarantee a solid fraction. What matters is which triglycerides contain them and how these molecules arrange themselves in the mixture."
+      ]
+    ],
+    "example": [
+      "What two days of chilling can change",
+      "Rønholt and colleagues made butter from slowly cooled cream. One batch of cream matured for an extra 48 hours at 5 °C before churning. The team repeatedly deformed the butter slightly and measured how strongly it tended to spring back. The measure of this elastic response is called the storage modulus. It was 0.38 megapascals with maturation and 0.30 without. That’s an increase of (0.38 − 0.30) / 0.30 ≈ 27% despite no detectable difference in the proportion of solid fat."
+    ],
+    "check": [
+      "Two samples contain the same amount of solid fat. Crystals form separate clusters in one and a continuous network in the other. All else being equal, which is more likely to hold its shape?",
+      "The sample with the network. The connected crystals can transmit forces across the entire sample. Separate clusters can slide past one another."
+    ],
+    "related": [
+      [
+        "Mechanics",
+        "One pascal is a force of one newton per square metre. One megapascal equals one million pascals. For the same deformation a higher storage modulus means a greater elastic restoring force per unit area."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Wisconsin–Madison · Butter Science 101",
+        "https://cdr.wisc.edu/butter-science-101"
+      ],
+      [
+        "Matvaretabellen · Oil, rapeseed",
+        "https://www.matvaretabellen.no/en/oil-rapeseed/"
+      ],
+      [
+        "Rønholt et al. · Polymorphism, Microstructure and Rheology of Butter, 2012",
+        "https://www.nbi.dk/~kell/publ/2012_FoodChem_Butter_Stine.pdf"
+      ]
+    ]
+  }
+]

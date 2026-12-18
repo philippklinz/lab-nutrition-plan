@@ -1,0 +1,328 @@
+[
+  {
+    "id": "fat",
+    "short": "What is fat?",
+    "title": "What do a pat of butter and a drop of rapeseed oil have in common?",
+    "lead": "Fat is a nutrient that provides energy and building blocks for your cells. Butter and rapeseed oil are both rich in fat. Why can you spread one on bread and pour the other from a spoon?",
+    "body": "If you weigh out 50 g of butter, how much of it is actually fat? The figure for fat on a food label covers many different substances. You can see the structure most of them share by looking at a single particle of fat.",
+    "steps": [
+      [
+        "From food to molecules",
+        "Substances are made of tiny building blocks called atoms. Carbon is one of many types of atom. Chemical bonds can hold several atoms together as a single particle called a molecule. Butter contains water molecules as well as much larger fat molecules. Rapeseed oil consists almost entirely of fat."
+      ],
+      [
+        "One backbone and three chains",
+        "The most common fat molecules in both foods are triglycerides. A small building block called glycerol forms the backbone of each one. Three chains attach to it. Each comes from a fatty acid, a molecule with a chain of carbon atoms and one end that can act as an acid. The part that becomes attached is called a fatty acyl group. The three groups can come from different fatty acids."
+      ],
+      [
+        "How your body stores energy",
+        "Cells are the smallest living units of your body. Fat cells store triglycerides in droplets. Between meals, they can release fatty acids from these stores. Muscle cells can use oxygen to break down the fatty acids and harness some of the energy released to power movement."
+      ],
+      [
+        "Which substances are lipids?",
+        "Lipids are a large group of substances that generally dissolve poorly in water. They include triglycerides and fatty acids as well as cholesterol. One role of cholesterol is to help form the cell membrane, the thin layer that surrounds a cell."
+      ]
+    ],
+    "example": [
+      "What 50 g of butter contains",
+      "The Norwegian Food Composition Table lists about 82 g of fat and 17 g of water per 100 g of butter. If you cut off a 50 g piece, it contains about 41 g of fat and 8.5 g of water. The reading on the scales includes both of these and all the other components."
+    ],
+    "check": [
+      "You break four triglycerides down completely into their building blocks. How many fatty acid molecules do you get? Do they all have to be different?",
+      "Each triglyceride releases three fatty acids, giving 4 × 3 = 12 in total. The same kind of fatty acid can occur several times, even three times in a single triglyceride."
+    ],
+    "related": [
+      [
+        "Microscopy",
+        "Special stains can make lipid droplets visible inside a cell. A single droplet contains many molecules."
+      ],
+      [
+        "Mass fraction",
+        "Divide the mass of fat by the total mass of the food to find the mass fraction of fat. Cutting the piece in half leaves this fraction unchanged."
+      ]
+    ],
+    "sources": [
+      [
+        "Cooper · The Molecular Composition of Cells",
+        "https://www.ncbi.nlm.nih.gov/books/NBK9879/"
+      ],
+      [
+        "OpenStax · Biology 2e, 3.3 Lipids",
+        "https://openstax.org/books/biology-2e/pages/3-3-lipids"
+      ],
+      [
+        "Matvaretabellen · Butter",
+        "https://www.matvaretabellen.no/en/butter/"
+      ]
+    ]
+  },
+  {
+    "id": "atoms",
+    "short": "Atoms and bonds",
+    "title": "How do you read the lines and numbers in a chemical formula?",
+    "lead": "We can describe the fat molecules in butter and rapeseed oil using just three types of atom. Their chemical symbols are C for carbon, H for hydrogen and O for oxygen.",
+    "body": "A molecular formula counts the atoms in a molecule. A small number at the lower right refers to the symbol immediately before it. We leave out the number one. H₂O therefore contains two hydrogen atoms and one oxygen atom. The structural formula H–O–H also shows which atoms are connected.",
+    "steps": [
+      [
+        "What holds two atoms together?",
+        "An atom contains a positively charged nucleus and negatively charged particles called electrons. Opposite electrical charges attract. When two atoms share a pair of electrons, both nuclei attract that pair. This holds the atoms together. A bond formed by sharing pairs of electrons is called a covalent bond."
+      ],
+      [
+        "One line for each pair of electrons",
+        "A single bond such as O–H represents one shared pair. In a double bond such as C=O the atoms share two pairs. Counting the bond lines at an atom gives you its valency. In the simple uncharged structures we are considering, H has one line, O has two and C has four. In O=C=O the central carbon has four lines even though it has just two neighbours."
+      ],
+      [
+        "Where are the lines to hydrogen?",
+        "In short forms such as CH₃–CH₃ we leave out the lines to H. Each carbon has one bond to the other carbon and three to hydrogen atoms. In the middle of a longer chain with only single bonds, two lines already go to neighbouring carbons. That leaves room for two hydrogen atoms, giving a –CH₂– unit. A chain made up of carbon and hydrogen alone is called a hydrocarbon chain."
+      ]
+    ],
+    "example": [
+      "Two carbons joined by a double bond",
+      "In C=C each carbon already has two bond lines. Complete the remaining bonds with hydrogen. Each carbon now carries two hydrogen atoms. The structural formula is CH₂=CH₂ and the molecular formula is C₂H₄."
+    ],
+    "check": [
+      "Complete the skeleton C–C=C using only hydrogen. How many hydrogen atoms does the middle carbon carry? What is the molecular formula?",
+      "The middle carbon has one bond line on the left and two on the right. The fourth goes to a single hydrogen atom. Including the two ends gives CH₃–CH=CH₂, or C₃H₆."
+    ],
+    "related": [
+      [
+        "Atomic physics",
+        "The shell model groups electrons by energy. Electrons in the outermost shell help explain why C, H and O form different numbers of bonds."
+      ],
+      [
+        "Solid geometry",
+        "Four single bonds at a carbon point roughly towards the corners of a tetrahedron. A flat structural formula mainly shows which atoms are connected."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Chemistry 2e, 2.4 Chemical Formulas",
+        "https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 1.4 Development of Chemical Bonding Theory",
+        "https://openstax.org/books/organic-chemistry/pages/1-4-development-of-chemical-bonding-theory"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 1.12 Drawing Chemical Structures",
+        "https://openstax.org/books/organic-chemistry/pages/1-12-drawing-chemical-structures"
+      ]
+    ]
+  },
+  {
+    "id": "water",
+    "short": "Oil and water",
+    "title": "Why do rapeseed oil and water separate after shaking?",
+    "lead": "Shake rapeseed oil and water in a jar and the mixture turns cloudy. For a while, tiny droplets of oil hang suspended in the water. Each droplet still contains a great many oil molecules clustered together.",
+    "body": "For oil to dissolve, individual oil molecules would have to spread out among water molecules. The bonds in water and in the long chains of oil molecules determine which contacts are possible.",
+    "steps": [
+      [
+        "A molecule with two poles",
+        "In an O–H bond, oxygen attracts the shared pair of electrons more strongly than hydrogen does. This gives O a small partial negative charge and H a partial positive charge. A bond with this uneven distribution of charge is polar. A water molecule is bent, with both hydrogen atoms on the same side. It therefore has a positive side and a negative side even though it is electrically neutral overall."
+      ],
+      [
+        "How water molecules interact",
+        "The partially positive H of one water molecule attracts the partially negative O of a neighbour. This directional attraction is called a hydrogen bond. It is weaker than the covalent O–H bond within the molecule. In liquid water, hydrogen bonds constantly break and form again."
+      ],
+      [
+        "Why droplets merge",
+        "In a C–C bond, both atoms pull equally on the electron pair. This bond is nonpolar. C–H is nearly nonpolar too. The long chains of triglycerides therefore offer water few opportunities for hydrogen bonding. Water molecules in contact with a chain have fewer ways to orient themselves while still forming hydrogen bonds with each other. When two droplets merge, the total area in contact with water shrinks. Fewer water molecules face this constraint. The tendency of nonpolar surfaces to come together in water is called the hydrophobic effect."
+      ]
+    ],
+    "example": [
+      "Why the oil floats on top",
+      "Density is mass per unit volume. Using the same measuring jug each time, compare the weight of 100 millilitres of water with that of 100 millilitres of rapeseed oil. The oil weighs less, so it has a lower density. This explains why it rises to the top. The two layers form in the first place because the liquids mix so poorly."
+    ],
+    "check": [
+      "You can no longer see a layer of oil with the naked eye, but a microscope reveals tiny oil droplets in the water. Has all the oil dissolved?",
+      "The droplets show that many oil molecules are still clustered together. Shaking has dispersed the oil into fine droplets. In a true solution, the individual molecules would be spread among the water molecules."
+    ],
+    "related": [
+      [
+        "Optics",
+        "Tiny droplets scatter light, which explains the cloudy appearance. Finely dispersed particles in milk also scatter light."
+      ],
+      [
+        "Thermodynamics",
+        "Entropy depends on how many microscopic arrangements are possible. When considering mixing, include the possible arrangements of the water molecules too."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Biology for AP Courses 2e, 2.2 Water",
+        "https://openstax.org/books/biology-ap-courses-2e/pages/2-2-water"
+      ],
+      [
+        "Georgia Tech · Molecular Interactions, H4 The Hydrophobic Effect",
+        "https://williams.chemistry.gatech.edu/structure/molecular_interactions/mol_int.html"
+      ],
+      [
+        "University of Virginia · Lehmann Lab, The Hydrophobic Effect",
+        "https://lehmannlab.faculty.virginia.edu/bad-chemistry"
+      ]
+    ]
+  },
+  {
+    "id": "acid",
+    "short": "Fatty acids and pH",
+    "title": "What makes a fatty acid an acid?",
+    "lead": "A particularly short fatty acid can be released from the fat in butter. It is called butyric acid. Its uncharged form has the structure CH₃–CH₂–CH₂–COOH.",
+    "body": "On the left is the methyl group –CH₃. The –COOH on the right is called the carboxyl group. Its carbon counts towards the chain length, giving butyric acid four carbons in total. Which end can change its electrical charge?",
+    "steps": [
+      [
+        "Two oxygen atoms on the same carbon",
+        "Write out –COOH in more detail as –C(=O)–OH. The brackets show a branch attached to the preceding atom. The carbon has a double bond to one oxygen and a single bond to the oxygen of the OH group. The fourth bond line leads to the rest of the chain."
+      ],
+      [
+        "Where the charge comes from",
+        "An acid can donate a positively charged hydrogen particle called a proton, written H⁺. In a free fatty acid, this H⁺ comes from the O–H bond of the carboxyl group. The electron pair stays behind, leaving a negatively charged carboxylate group, –COO⁻. A charged particle is an ion and the process of forming ions is called ionisation. When water accepts the H⁺, it becomes H₃O⁺. The two charges still add up to zero."
+      ],
+      [
+        "Which form predominates?",
+        "The pH of a solution tells you how acidic it is. In dilute solutions, a lower pH means more H₃O⁺ is available and –COO⁻ can regain H⁺ more readily. When as many groups give up H⁺ each second as take it up, the proportions stay constant. This is chemical equilibrium."
+      ],
+      [
+        "From pH to a ratio",
+        "The pH at which the charged and uncharged forms are equally abundant at equilibrium is called the pKₐ. Each step up by one pH unit increases the ratio of –COO⁻ to –COOH tenfold. Using ^ to mean “raised to the power of”, we can write the approximate ratio as 10^(pH − pKₐ). The surroundings can shift the pKₐ."
+      ]
+    ],
+    "example": [
+      "Free butyric acid in dilute solution",
+      "The pKₐ is about 4.8. At pH 5.8 the ratio is 10^(5.8 − 4.8) = 10. There are about ten charged groups for every uncharged one. That gives eleven groups in total. The charged fraction is 10 / 11, or about 91%. This calculation applies to the free acid. In a triglyceride, the acid end is linked to glycerol."
+    ],
+    "check": [
+      "What fraction of free butyric acid is in the –COO⁻ form at pH 3.8? Use a pKₐ of 4.8.",
+      "The ratio is 10^(3.8 − 4.8) = 10⁻¹ = 0.1. There is one charged group for every ten uncharged groups. The charged fraction is 1 / 11, or about 9%."
+    ],
+    "related": [
+      [
+        "Logarithms",
+        "On a base-ten logarithmic scale, one step corresponds to a factor of ten. In a dilute solution, raising the pH by one unit reduces the H₃O⁺ concentration to a tenth of its previous value."
+      ],
+      [
+        "Food chemistry",
+        "The breakdown of milk fat can release free butyric acid. Small amounts contribute to the smell of rancid butter."
+      ]
+    ],
+    "sources": [
+      [
+        "Spektrum · Lexikon der Biochemie, n-Buttersäure",
+        "https://www.spektrum.de/lexikon/biochemie/n-buttersaeure/917"
+      ],
+      [
+        "Schönfeld and Wojtczak · Short- and medium-chain fatty acids in energy metabolism, Table 1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4878196/"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 20.3 Biological Acids and the Henderson–Hasselbalch Equation",
+        "https://openstax.org/books/organic-chemistry/pages/20-3-biological-acids-and-the-henderson-hasselbalch-equation"
+      ]
+    ]
+  },
+  {
+    "id": "alcohol",
+    "short": "Glycerol as an alcohol",
+    "title": "Why can exactly three fatty acids attach to glycerol?",
+    "lead": "In butyric acid, one end of the chain reacts. Glycerol, also known as glycerine, has three sites that can each link to one such acid end.",
+    "body": "To tell these sites apart from the acid end, look at the surroundings of the –OH group. This group consists of an oxygen atom bonded to a hydrogen atom. It is known as a hydroxy group, often called a hydroxyl group in biology.",
+    "steps": [
+      [
+        "Which carbon carries the OH?",
+        "In a carboxyl group, the carbon carries both an OH group and a double bond to oxygen. An OH group attached to a carbon with four single bonds is an alcoholic OH group. Substances with such groups are called alcohols. Ethanol, CH₃–CH₂–OH, the alcohol in alcoholic drinks, is one example."
+      ],
+      [
+        "Three sites on one backbone",
+        "The structure of glycerol is HO–CH₂–CH(OH)–CH₂–OH. Read the three carbons from left to right. At the left, we write HO so that O sits next to the first carbon. The OH in brackets attaches to the middle carbon. The last carbon carries the third OH. Glycerol is therefore a triol, an alcohol with three such groups. Its backbone of three connected carbons stays intact when a triglyceride forms."
+      ],
+      [
+        "Why glycerol dissolves readily in water",
+        "Each OH group can form hydrogen bonds with water. Its oxygen attracts a partially positive hydrogen atom of water. Its own hydrogen can form a hydrogen bond with an oxygen atom of water. In free glycerol these sites run the length of the short chain. In a triglyceride all three OH groups have reacted and the long nonpolar chains occupy much of the space."
+      ]
+    ],
+    "example": [
+      "Where are all eight hydrogen atoms?",
+      "In HO–CH₂–CH(OH)–CH₂–OH the two outer carbons each carry two hydrogen atoms and the middle carbon carries one. That gives five hydrogen atoms bonded directly to carbon. Three more are bonded to oxygen. The molecular formula of glycerol is therefore C₃H₈O₃."
+    ],
+    "check": [
+      "The molecule HO–CH₂–CH₂–COOH contains three oxygen atoms. How many alcoholic OH groups does it have?",
+      "One. On the left, the oxygen of HO is attached to a carbon with four single bonds. Both oxygen atoms on the right belong to the carboxyl group. Counting oxygen atoms alone cannot tell you the number of alcoholic OH groups."
+    ],
+    "related": [
+      [
+        "Chemical nomenclature",
+        "In the name propane-1,2,3-triol, propane identifies the three-carbon backbone. The numbers specify the positions of the three OH groups."
+      ],
+      [
+        "Food technology",
+        "The ability of a substance to take up water from its surroundings is called hygroscopicity. This explains the use of glycerol as a humectant, an ingredient that helps retain moisture."
+      ]
+    ],
+    "sources": [
+      [
+        "IUPAC Gold Book · Alcohols",
+        "https://goldbook.iupac.org/terms/view/A00204"
+      ],
+      [
+        "OpenStax · Organic Chemistry, 17.2 Properties of Alcohols and Phenols",
+        "https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols"
+      ],
+      [
+        "Roberts and Caserio · Polyhydric Alcohols",
+        "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Basic_Principles_of_Organic_Chemistry_%28Roberts_and_Caserio%29/15%3A_Alcohols_and_Ethers/15.08%3A_Polyhydric_Alcohols"
+      ]
+    ]
+  },
+  {
+    "id": "glycerol",
+    "short": "Ester linkages",
+    "title": "Why does a fat molecule weigh less than its separate building blocks?",
+    "lead": "Add the masses of one glycerol molecule and three free fatty acids and you get a value that is too high for the finished fat molecule. You can account for the difference by looking at each of the three links.",
+    "body": "Start with one link. The carbon in the carboxyl group of a fatty acid bonds to the oxygen of an alcoholic OH group on glycerol. This forms an ester group, recognisable by the pattern –C(=O)–O–C–. The new C–O single bond next to the double bond is called an ester linkage.",
+    "steps": [
+      [
+        "Which atoms are missing from the fat molecule?",
+        "Compare the uncharged formulae before and after the link forms. In this calculation, the acid end loses an OH and glycerol loses an H. Together they make one H₂O. Joining molecules with the loss of a small molecule is called condensation. A triglyceride, also called a triacylglycerol, has three ester linkages, so subtract three H₂O. In cells, fatty acyl groups are first attached to carrier molecules and then transferred from them."
+      ],
+      [
+        "Breaking the bond with water",
+        "Breaking a bond by using water is called hydrolysis. In the atom count, the acid end regains an OH and the oxygen on glycerol regains an H. Complete hydrolysis of one triglyceride consumes three water molecules and yields one glycerol molecule and three free fatty acids."
+      ],
+      [
+        "From molecules to grams",
+        "A mole, abbreviated mol, is a fixed number of particles, about 6.022 × 10²³. Here 10²³ means a one followed by 23 zeros. Molar mass tells you the mass per mole, here in grams per mole, written g/mol. Using whole numbers, we take 12 g/mol for C, 1 g/mol for H and 16 g/mol for O. This gives 2 × 1 + 16 = 18 g/mol for water and 3 × 12 + 8 + 3 × 16 = 92 g/mol for glycerol, C₃H₈O₃."
+      ]
+    ],
+    "example": [
+      "Tripalmitin from three identical fatty acids",
+      "With these rounded values, free palmitic acid, C₁₆H₃₂O₂, has a molar mass of 16 × 12 + 32 + 2 × 16 = 256 g/mol. When glycerol carries three groups derived from this acid, the triglyceride is called tripalmitin. Its molar mass is 92 + 3 × 256 − 3 × 18 = 806 g/mol. More precise atomic masses give about 807.3 g/mol."
+    ],
+    "check": [
+      "How many oxygen atoms are in one molecule of tripalmitin? Start with glycerol, C₃H₈O₃, and three molecules of palmitic acid, C₁₆H₃₂O₂.",
+      "The building blocks supply 3 + 3 × 2 = 9 oxygen atoms. Subtract three oxygen atoms for the three water molecules. This leaves six, two in each ester group."
+    ],
+    "related": [
+      [
+        "Conservation of mass",
+        "In our rounded calculation, complete hydrolysis of a mole of tripalmitin adds 54 g of water to 806 g of fat. The products together weigh 860 g."
+      ],
+      [
+        "Isotopes and atomic masses",
+        "Atoms of an element can differ in mass. Tabulated values account for the natural abundances of these variants. If you round early, small differences accumulate."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Organic Chemistry, 27.1 Waxes, Fats, and Oils",
+        "https://openstax.org/books/organic-chemistry/pages/27-1-waxes-fats-and-oils"
+      ],
+      [
+        "OpenStax · Chemistry 2e, 3.1 Formula Mass and the Mole Concept",
+        "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+      ],
+      [
+        "PubChem · Tripalmitin",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/tripalmitin"
+      ]
+    ]
+  }
+]

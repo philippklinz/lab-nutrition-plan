@@ -1,0 +1,308 @@
+[
+  {
+    "id": "storage",
+    "short": "Fettspeicher",
+    "title": "Wie gelangt eine gespeicherte Fettsäure wieder ins Blut?",
+    "lead": "Im Blutgefäß setzt die Lipoproteinlipase nach einer Mahlzeit Fettsäuren frei. Eine Fettzelle kann sie aufnehmen und Stunden später wieder ins Blut abgeben.",
+    "body": "Kehren wir zur Ölsäure aus dem Rapsöl zurück. Die Fettzelle verknüpft sie und zwei weitere Fettsäuren mit einem Glyceringerüst. Das neue Triglycerid sammelt sich mit vielen anderen in einem Lipidtröpfchen im Zellinneren.",
+    "steps": [
+      [
+        "Signale am Tröpfchen",
+        "Hormone sind Botenstoffe, die über das Blut zu Zellen gelangen. Nach einer gemischten Mahlzeit steigt meist der Spiegel des Hormons Insulin. Es bremst die Spaltung gespeicherter Triglyceride, die Lipolyse. Zwischen Mahlzeiten lässt diese Hemmung nach. Bei körperlicher Belastung kann Adrenalin die Lipolyse fördern. Es bindet an bestimmte Empfängerproteine auf der Zelloberfläche. Über mehrere Zwischenschritte verändert sich dadurch die Hülle des Tröpfchens. Lipasen erhalten leichter Zugang zum Fett."
+      ],
+      [
+        "Drei Spaltungen in der Zelle",
+        "Die Lipase ATGL löst meist den ersten Fettsäurerest ab. Am Glycerin verbleiben zwei. Die hormonsensitive Lipase, kurz HSL, spaltet bevorzugt den zweiten ab. Die Monoacylglycerinlipase entfernt den letzten. Zusammen verbrauchen die drei Spaltungen drei Wassermoleküle. Es entstehen Glycerin und drei Fettsäuren."
+      ],
+      [
+        "Im Blut an ein Protein gebunden",
+        "Die Zelle kann einen Teil der Fettsäuren sofort wieder verestern. Gelangt unsere Ölsäure ins Blut, bindet sie vorübergehend an das wasserlösliche Blutprotein Albumin. So kann sie einen Muskel erreichen. „Freie Fettsäure“ bedeutet hier, dass sie unverestert vorliegt. Sie kann dennoch an Albumin haften."
+      ]
+    ],
+    "example": [
+      "Wie viel verlässt die Fettzelle?",
+      "Eine Modellzelle spaltet zehn Triglyceride vollständig. Von den 30 frei gewordenen Fettsäuren baut sie zwölf wieder ein. Wenn alle übrigen ins Blut gelangen, sind das 18 Fettsäuren. Wie viele davon ein Muskel abbaut, bleibt offen."
+    ],
+    "check": [
+      "Die Lipoproteinlipase arbeitet normal, aber in der Fettzelle ist ATGL gehemmt. Welcher Schritt gelingt noch, welcher wird langsamer?",
+      "Im Blutgefäß kann die Lipoproteinlipase weiterhin Fettsäuren aus vorbeiströmenden Teilchen freisetzen. Am Tröpfchen in der Fettzelle verlangsamt sich die erste Spaltung eines gespeicherten Triglycerids."
+    ],
+    "related": [
+      [
+        "Zellbiologie",
+        "Ein Lipidtröpfchen besitzt eine einzelne Schicht aus Phospholipiden. Ihre wasserabweisenden Ketten weisen zum Fett im Inneren."
+      ],
+      [
+        "Signalübertragung",
+        "Der Botenstoff cAMP überträgt das Adrenalinsignal im Zellinneren auf ein Enzym, das Phosphatgruppen an Proteine heftet. Das verändert unter anderem die Tröpfchenhülle."
+      ]
+    ],
+    "sources": [
+      [
+        "Young und Zechner · Lipolyse im Gefäß und in der Zelle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3605461/"
+      ],
+      [
+        "Jönsson et al. · Hormonelle Kontrolle der Lipolyse in menschlichen Fettzellen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6792037/"
+      ]
+    ]
+  },
+  {
+    "id": "activation",
+    "short": "Aktivierung",
+    "title": "Warum kostet der Abbau einer Fettsäure zuerst Energie?",
+    "lead": "Eine Muskelzelle nimmt Palmitat auf, die negativ geladene Form der Palmitinsäure. Diese gesättigte Fettsäure mit 16 C-Atomen kommt zum Beispiel in Butter vor.",
+    "body": "Vor dem Abbau verbindet die Zelle den Fettsäurerest mit einem Träger und bringt ihn ins Innere eines Mitochondriums. Mitochondrien sind Zellbestandteile mit einer äußeren und einer inneren Membran. Der Raum innerhalb der inneren Membran heißt Matrix.",
+    "steps": [
+      [
+        "Eine Bindung über Schwefel",
+        "Wie in der Darmzelle dient Coenzym A (CoA) als Träger. Es hat eine –SH-Gruppe. S steht für Schwefel. Bei der Aktivierung entsteht zwischen dem Schwefel und C1 der Fettsäure eine Bindung. Ersetzt du in der Estergruppe –C(=O)–O– den verbindenden Sauerstoff durch Schwefel, erhältst du einen Thioester, –C(=O)–S–. Der gebundene Säurerest heißt Acylgruppe, die gesamte Verbindung Acyl-CoA."
+      ],
+      [
+        "Was die Aktivierung kostet",
+        "Adenosintriphosphat (ATP) trägt drei Phosphatgruppen. Seine Spaltung kann andere Reaktionen antreiben. Hier bindet ein Enzym die Fettsäure kurz an den Teil mit einem Phosphat, das Adenosinmonophosphat (AMP). Zwei Phosphate gehen zusammen als Pyrophosphat ab und werden durch Wasser getrennt. CoA übernimmt die Acylgruppe, AMP wird frei. Zurück zum ATP fehlen zwei Phosphatgruppen. Die erste macht aus AMP Adenosindiphosphat (ADP), die zweite aus ADP wieder ATP. Diesen Aufwand zählen wir als zwei ATP-Äquivalente."
+      ],
+      [
+        "Mit Carnitin durch die innere Membran",
+        "Langkettiges Acyl-CoA kann diese Membran nicht direkt passieren. An der äußeren Membran überträgt das Enzym CPT1 die Acylgruppe auf den Träger Carnitin. Dieses Acylcarnitin gelangt über ein Transportprotein im Austausch gegen freies Carnitin in die Matrix. Dort überträgt das Enzym CPT2 die Acylgruppe wieder auf CoA. Bei Palmitat heißen die Verbindungen mit den beiden Trägern Palmitoyl-CoA und Palmitoylcarnitin."
+      ]
+    ],
+    "example": [
+      "Drei Ketten aus Tripalmitin",
+      "Nach vollständiger Spaltung eines Moleküls Tripalmitin liegen drei Palmitatmoleküle vor. Ihre Aktivierung setzt drei ATP zu drei AMP um. Die Kosten betragen 3 × 2 = 6 ATP-Äquivalente. Der Trägerwechsel über Carnitin erfordert keine zweite Aktivierung."
+    ],
+    "check": [
+      "Du markierst nur das Schwefelatom des äußeren CoA. Trägt das neu gebildete Acyl-CoA in der Matrix die Markierung?",
+      "Nein. Nur die Acylgruppe wechselte auf Carnitin. Der Schwefel im neuen Thioester stammt vom CoA der Matrix."
+    ],
+    "related": [
+      [
+        "Membrantransport",
+        "Beim Antiport wechseln zwei Stoffe in entgegengesetzte Richtungen die Membranseite. Der Austausch von beladenem gegen freies Carnitin ist ein Beispiel."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Utah · Aktivierung von Fettsäuren",
+        "https://library.med.utah.edu/NetBiochem/FattyAcids/faq/1_8a.html"
+      ],
+      [
+        "Malik · Aktivierung und Abbau von Fettsäuren",
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_%28Malik%29/09%3A_Food_to_energy_metabolic_pathways/9.06%3A_Oxidation_of_fatty_acids"
+      ],
+      [
+        "Wanders et al. · Enzyme des Carnitintransports",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2946543/"
+      ]
+    ]
+  },
+  {
+    "id": "oxidation",
+    "short": "β-Oxidation",
+    "title": "Wie lässt sich eine Kohlenstoffkette paarweise zerlegen?",
+    "lead": "Zähle am Acyl-CoA vom Schwefel aus. Direkt daran liegt C1 der Fettsäure. Die nächsten beiden C-Atome heißen auch α (Alpha) und β (Beta).",
+    "body": "Gibt ein Stoff Elektronen ab, wird er oxidiert. Der Empfänger nimmt Elektronen auf und wird reduziert. In der Matrix bereiten zwei solche Übertragungen die Spaltung der Kette vor. Eine davon verändert gezielt das β-Atom C3. Daher heißt der Ablauf β-Oxidation.",
+    "steps": [
+      [
+        "Erst eine Doppelbindung, dann eine OH-Gruppe",
+        "Ein Enzym entzieht der gesättigten Kette an C2 und C3 je ein H. Dabei entsteht eine trans-Doppelbindung. Der am Enzym gebundene Elektronenempfänger FAD nimmt zwei Elektronen und zwei H⁺ auf. So entsteht FADH₂. Danach lagert sich Wasser an die Doppelbindung an. C2 erhält ein H und C3 eine OH-Gruppe."
+      ],
+      [
+        "Die zweite Oxidation und die Spaltung",
+        "Die Gruppe –CH(OH)– an C3 wird zu –C(=O)–. Ein zweiter Empfänger, NAD⁺, nimmt zwei Elektronen und ein H⁺ auf und wird zu NADH. Ein weiteres H⁺ wird frei. An der neuen C=O-Gruppe kann der Schwefel eines weiteren CoA angreifen. Ein Enzym spaltet dabei die Bindung zwischen C2 und C3. Das Paar aus C1 und C2 heißt Acetylgruppe und bildet mit dem bisherigen CoA das Acetyl-CoA. Die Restkette am neuen CoA beginnt beim früheren C3."
+      ],
+      [
+        "Paare und Schnitte zählen",
+        "Ist die Zahl n der C-Atome gerade, enthält die unverzweigte Kette n/2 Paare. Dazwischen liegen n/2 − 1 Schnittstellen. Jede Runde trennt an einer davon. Bei gesättigten Ketten entstehen dabei ein NADH und ein FADH₂."
+      ]
+    ],
+    "example": [
+      "Stearinsäure bis zu den Endprodukten",
+      "18 C-Atome ergeben neun Acetyl-CoA in acht Runden. Erst nach weiteren Reaktionen ist der Abbau zu Kohlendioxid (CO₂) und Wasser vollständig. Für die freie Säure gilt insgesamt C₁₈H₃₆O₂ + 26 O₂ → 18 CO₂ + 18 H₂O. Rechts zählst du 36 + 18 = 54 O-Atome. Zwei liefert die Säure, die übrigen 52 stammen aus 26 O₂."
+    ],
+    "check": [
+      "Eine gesättigte, unverzweigte Kette hat zwölf C-Atome. Wie viele Elektronenpaare überträgt ihre β-Oxidation insgesamt auf FAD und NAD⁺?",
+      "Sechs Kohlenstoffpaare erfordern fünf Schnitte. Fünf Runden liefern je zwei Elektronenpaare, zusammen zehn. Fünf gehen auf FAD und fünf auf NAD⁺."
+    ],
+    "related": [
+      [
+        "Organische Chemie",
+        "Die Oxidation eines sekundären Alkohols zum Keton erklärt, wie aus –CH(OH)– eine Gruppe mit einer C=O-Doppelbindung wird."
+      ],
+      [
+        "Stöchiometrie",
+        "Ein Millimol (mmol) ist ein Tausendstel Mol. Ein Tausendstel davon ist ein Mikromol (µmol) und dessen Tausendstel ein Nanomol (nmol). Die Zahlen vor den Formeln geben auch das Stoffmengenverhältnis an. Für 1 mmol Stearinsäure brauchst du 26 mmol O₂."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Die vier Schritte der β-Oxidation",
+        "https://openstax.org/books/organic-chemistry/pages/29-3-catabolism-of-triacylglycerols-b-oxidation"
+      ],
+      [
+        "Malik · Zahl der Abbaurunden",
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_%28Malik%29/09%3A_Food_to_energy_metabolic_pathways/9.06%3A_Oxidation_of_fatty_acids"
+      ]
+    ]
+  },
+  {
+    "id": "cycle",
+    "short": "Zellatmung",
+    "title": "Wo entstehen Kohlendioxid, Wasser und ATP?",
+    "lead": "Nach der β-Oxidation stecken noch alle C-Atome der Fettsäure in Acetylgruppen. Ein Teil der Elektronen ist schon auf andere Moleküle übergegangen. Verfolge beide Wege getrennt.",
+    "body": "Der Citratzyklus ist eine Folge von Reaktionen, die ihren Ausgangsstoff immer wieder herstellt. In jeder Runde nimmt dieser Stoff eine Acetylgruppe auf. Dabei wird CoA frei.",
+    "steps": [
+      [
+        "Zwei C-Atome hinein, zwei hinaus",
+        "Der Ausgangsstoff Oxalacetat hat vier C-Atome. Mit den beiden C-Atomen der Acetylgruppe entsteht Citrat mit sechs. Nach einer Umlagerung spalten zwei Reaktionen nacheinander je ein CO₂ ab. Beide abgegebenen C-Atome stammen aus dem ursprünglichen Oxalacetat. Die gerade eingetretenen C-Atome können erst in späteren Runden als CO₂ austreten."
+      ],
+      [
+        "Vier Elektronenpaare pro Runde",
+        "Jede CO₂-Abspaltung liefert ein NADH. Auf dem Weg vom Vierergerüst zurück zum Oxalacetat nimmt enzymgebundenes FAD ein Elektronenpaar auf und wird zu FADH₂. Der letzte Schritt, die Oxidation des Zwischenprodukts Malat zu Oxalacetat, liefert das dritte NADH. Pro Runde entsteht außerdem direkt ein ATP oder ein Guanosintriphosphat (GTP). GTP kann seine äußere Phosphatgruppe auf ADP übertragen und so ein ATP liefern."
+      ],
+      [
+        "Sauerstoff nimmt die Elektronen auf",
+        "In der inneren Membran geben mehrere Proteine Elektronen schrittweise weiter. Sie bilden die Atmungskette. Am Ende nimmt ein O₂ vier Elektronen auf und bildet mit vier H⁺ zwei H₂O. Indem NADH und FADH₂ ihre Elektronen weitergeben, stehen NAD⁺ und FAD erneut für Oxidationen bereit."
+      ],
+      [
+        "Wie der Rückstrom ATP liefert",
+        "Einige Proteine der Atmungskette nutzen die frei werdende Energie, um H⁺, auch Protonen genannt, aus der Matrix in den Raum zwischen den Membranen zu pumpen. Dort steigt die H⁺-Konzentration, und die Matrix wird elektrisch negativer. Beide Unterschiede begünstigen den Rückstrom. Fließen H⁺ durch das Enzym ATP-Synthase zurück, dreht sich ein Teil des Enzyms. Seine Bindungsstellen ändern ihre Form, verbinden ADP mit Phosphat und geben ATP frei."
+      ]
+    ],
+    "example": [
+      "Der Sauerstoffbedarf einer Runde",
+      "Vier Elektronenpaare entsprechen acht Elektronen. Um sie aufzunehmen, braucht die Atmungskette 8 / 4 = 2 O₂. Die Elektronen aus der vorausgegangenen β-Oxidation kommen noch hinzu."
+    ],
+    "check": [
+      "Warum stockt ohne Sauerstoff schließlich auch die β-Oxidation, obwohl keiner ihrer vier Schritte O₂ verbraucht?",
+      "Der Atmungskette fehlt der letzte Elektronenempfänger. Wenn die Träger ihre Elektronen nicht mehr abgeben können, fehlen der β-Oxidation bald NAD⁺ und verfügbares FAD."
+    ],
+    "related": [
+      [
+        "Elektrochemie",
+        "Die elektrochemische Potenzialdifferenz fasst den Einfluss der Spannung und des Konzentrationsunterschieds auf die Bewegung geladener Teilchen zusammen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Citratzyklus",
+        "https://openstax.org/books/organic-chemistry/pages/29-7-the-citric-acid-cycle"
+      ],
+      [
+        "Boston University · Herkunft der C-Atome im CO₂",
+        "https://www.bu.edu/aldolase/biochemistry2/12_TCA%20Cycle25.pdf#page=8"
+      ],
+      [
+        "OpenStax · Atmungskette und ATP-Synthase",
+        "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+      ]
+    ]
+  },
+  {
+    "id": "yield",
+    "short": "ATP-Ausbeute",
+    "title": "Wie kommt man bei Palmitat auf 106 ATP?",
+    "lead": "Wie viel ATP entstehen kann, hängt davon ab, wie viele Elektronenpaare die Atmungskette erreichen und wo sie eintreten.",
+    "body": "NADH gibt sein Elektronenpaar an die erste Pumpe der Atmungskette ab, den Komplex I. Die an FAD übertragenen Elektronen aus der β-Oxidation und dem Citratzyklus erreichen über verschiedene Wege den beweglichen Träger Coenzym Q. Beide Wege umgehen die erste Pumpe.",
+    "steps": [
+      [
+        "Vom Elektronenpaar zum ATP",
+        "Pro Elektronenpaar aus NADH befördert die Atmungskette etwa zehn H⁺ nach außen. Ohne die erste Pumpe sind es etwa sechs. Pro ATP rechnen wir mit dem Gegenwert von rund vier zurückströmenden H⁺. Darin ist der Transport von ADP, Phosphat und ATP schon enthalten. Das ergibt 10 / 4 = 2,5 ATP je NADH und 6 / 4 = 1,5 je FADH₂. Das sind Mittelwerte über viele Moleküle."
+      ],
+      [
+        "Zwei Beiträge getrennt berechnen",
+        "NADH und FADH₂ aus einer Runde β-Oxidation liefern zusammen 2,5 + 1,5 = 4 ATP-Äquivalente. Pro Acetyl-CoA bringt der Citratzyklus drei NADH, ein FADH₂ und ein ATP oder GTP. Das ergibt 3 × 2,5 + 1,5 + 1 = 10 ATP-Äquivalente."
+      ],
+      [
+        "Weniger ATP trotz schnellerer Atmung",
+        "Je größer die Unterschiede in Ladung und H⁺-Konzentration, desto mehr Arbeit leisten die Pumpen pro H⁺. Dieser elektrochemische Gradient bremst die Atmungskette. Fließen H⁺ an der ATP-Synthase vorbei zurück, sinkt der Gradient. Dann kann die Atmungskette mehr O₂ pro Minute verbrauchen, obwohl pro O₂ weniger ATP entsteht."
+      ],
+      [
+        "Was sich bei Ölsäure ändert",
+        "Die Rechnung gilt für vollständig abgebaute gesättigte Ketten mit gerader C-Zahl. Bei der Ölsäure aus Rapsöl entfällt nach Umlagerung ihrer Doppelbindung in einer Runde der erste Schritt. Dadurch erhält FAD ein Elektronenpaar weniger."
+      ]
+    ],
+    "example": [
+      "Vom freien Palmitat zur Nettobilanz",
+      "Die 16 C-Atome ergeben acht Acetyl-CoA in sieben Runden. Das ergibt 7 + 8 × 3 = 31 NADH und 7 + 8 = 15 FADH₂. In der Tabelle siehst du die Beiträge dieser beiden Wege mit 31 × 2,5 = 77,5 und 15 × 1,5 = 22,5 ATP-Äquivalenten. Mit den acht direkt gebildeten GTP sind es 108. Zur Kontrolle kannst du auch nach Abbauabschnitten rechnen. Dann erhältst du 7 × 4 + 8 × 10 = 108. Ziehe für die einmalige Aktivierung zwei ab. Im Modell bleiben 106 ATP-Äquivalente pro Palmitat."
+    ],
+    "check": [
+      "Ein O₂ nimmt zwei Elektronenpaare auf. Wie viele O₂-Moleküle erfordert der vollständige Abbau eines Palmitatmoleküls?",
+      "Die β-Oxidation liefert 7 × 2 = 14 Paare, der Citratzyklus 8 × 4 = 32. Die 46 Paare brauchen 46 / 2 = 23 O₂. Das stimmt mit der Gesamtgleichung überein."
+    ],
+    "related": [
+      [
+        "Wärmelehre",
+        "Beim Rückstrom von H⁺ ohne ATP-Bildung wird Energie als Wärme frei. Braunes Fettgewebe nutzt diesen Vorgang zur Wärmeerzeugung."
+      ]
+    ],
+    "sources": [
+      [
+        "Ferguson · Wie viele ATP die Atmung liefert",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2947903/"
+      ],
+      [
+        "Elektronenübertragung aus der β-Oxidation auf Coenzym Q",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1637562/"
+      ],
+      [
+        "Malik · ATP-Bilanz des Fettsäureabbaus",
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_%28Malik%29/09%3A_Food_to_energy_metabolic_pathways/9.06%3A_Oxidation_of_fatty_acids"
+      ]
+    ]
+  },
+  {
+    "id": "synthesis",
+    "short": "Fettsäuresynthese",
+    "title": "Wie baut die Leber eine neue Fettsäure auf?",
+    "lead": "Eine Fettzelle kann vorhandene Fettsäuren mit Glycerin verknüpfen und speichern. Eine Leberzelle kann auch die Kohlenstoffkette selbst aufbauen. Das nennt man Fettsäuresynthese.",
+    "body": "Aus Glukose, einem Zucker, kann in Mitochondrien Acetyl-CoA entstehen. Die Acetylgruppe kann die Matrix als Teil von Citrat verlassen. In der umgebenden Zellflüssigkeit, dem Cytosol, setzt ein Enzym Citrat und CoA zu Acetyl-CoA und Oxalacetat um. Dafür verbraucht es ein ATP.",
+    "steps": [
+      [
+        "Einen Baustein vorbereiten",
+        "Ein Acetylrest mit zwei C-Atomen bildet den Anfang. Für jede Verlängerung überträgt das Enzym Acetyl-CoA-Carboxylase ein zusätzliches C aus Hydrogencarbonat (HCO₃⁻) auf ein weiteres Acetyl-CoA. Dabei wird ein ATP zu ADP und Phosphat umgesetzt. Das Produkt Malonyl-CoA trägt nun einen Rest mit drei C-Atomen."
+      ],
+      [
+        "Warum nur zwei C-Atome bleiben",
+        "Die Fettsäuresynthase vereint mehrere Enzymfunktionen. Ein beweglicher Teil trägt die Zwischenprodukte. Beim Verknüpfen der wachsenden Kette mit dem Malonylrest geht das eben hinzugefügte C wieder als CO₂ ab. Diese Abspaltung erleichtert die Bildung der neuen C–C-Bindung. Die Kette wächst um 3 − 1 = 2 C-Atome."
+      ],
+      [
+        "Zwei Elektronenpaare zuführen",
+        "Ein mit NADH verwandter Träger, NADPH, liefert Elektronen für den Aufbau. Ein erstes NADPH hilft, die neue C=O-Gruppe zum Alkohol zu reduzieren. Nach Abspaltung von Wasser bleibt eine C=C-Bindung. Ein zweites NADPH liefert das Elektronenpaar zur Reduktion dieser Bindung. Der neue Abschnitt ist nun gesättigt."
+      ],
+      [
+        "Aufbau und Abbau abstimmen",
+        "Bei reichlichem Glukoseangebot fördert Insulin in der Leber die Fettsäuresynthese. Malonyl-CoA hemmt zugleich CPT1. Dadurch gelangen weniger langkettige Acylgruppen zum Abbau in die Matrix. Beim Fasten sinkt meist die Malonyl-CoA-Konzentration. Die Hemmung lässt nach und der Abbau wird begünstigt."
+      ]
+    ],
+    "example": [
+      "Palmitat aus acht Acetyl-CoA",
+      "Vom Start mit zwei C-Atomen bis zu 16 fehlen 14. Sieben Verlängerungen brauchen sieben Malonyl-CoA. Mit dem Startmolekül sind das acht Acetyl-CoA, dazu sieben ATP und 7 × 2 = 14 NADPH. Die Rechnung beginnt bei Acetyl-CoA im Cytosol. Dessen Bereitstellung aus Citrat kostet zusätzlich Energie."
+    ],
+    "check": [
+      "Für eine begonnene Kette stehen fünf Malonylreste und acht NADPH bereit. Wie viele vollständige Verlängerungen sind möglich?",
+      "Fünf Malonylreste reichen für fünf Verlängerungen. Mit acht NADPH sind aber nur 8 / 2 = 4 möglich. Die Kette wächst also um acht C-Atome, und ein Malonylrest bleibt übrig."
+    ],
+    "related": [
+      [
+        "Isotopenmarkierung",
+        "Der stabile, etwas schwerere Kohlenstoff ¹³C lässt sich mit einem Massenspektrometer von ¹²C unterscheiden. So kannst du die Herkunft bestimmter C-Atome experimentell verfolgen."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Aufbau einer Fettsäure",
+        "https://openstax.org/books/organic-chemistry/pages/29-4-biosynthesis-of-fatty-acids"
+      ],
+      [
+        "University of Utah · Gesamtbilanz der Palmitatsynthese",
+        "https://library.med.utah.edu/NetBiochem/FattyAcids/5_1b.html"
+      ],
+      [
+        "Giudetti et al. · Regulation des Citrat- und Carnitintransports",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4926351/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "membrane",
+    "short": "Cell membranes",
+    "title": "How can lipids form a boundary around a cell?",
+    "lead": "A cell contains water and sits in a watery fluid. A thin layer separates the two. Lipids provide the basic structure of this layer, the cell membrane.",
+    "body": "Compare a triglyceride in rapeseed oil with a common membrane lipid called phosphatidylcholine. Its glycerol backbone carries two fatty acid residues. At the third position, a phosphate group links glycerol to another building block called choline. The phosphate group consists of one phosphorus atom and four oxygen atoms.",
+    "steps": [
+      [
+        "One head and two tails",
+        "Phosphate and choline form a polar head that interacts readily with water. The two nonpolar hydrocarbon tails tend to avoid contact with water. Molecules with both a polar and a nonpolar region like this are called amphiphilic. Phosphatidylcholine belongs to a family of lipids containing phosphate groups, the phospholipids."
+      ],
+      [
+        "How shape affects packing",
+        "A broad head with one narrow tail gives a molecule a wedge shape. In water, many such molecules can form a small sphere called a micelle. The heads face outwards and the tails fill the centre. With two tails, phosphatidylcholine is more like a cylinder. These molecules fit side by side in two layers. The tails meet inside this bilayer, and the heads face water on both sides."
+      ],
+      [
+        "How freely the tails move",
+        "Cholesterol sits between phospholipids in your cell membranes. Its OH group lies near the polar heads. In a fluid membrane, its rigid carbon rings limit the movement of nearby tails. As the membrane cools, those same rings hinder the regular packing you saw in crystal formation."
+      ]
+    ],
+    "example": [
+      "A flat sheet closes into a bubble",
+      "At the edge of a patch of bilayer, water touches nonpolar tails. When the sheet closes into a tiny bubble, or vesicle, that unfavourable edge disappears. The vesicle encloses water, which touches the heads of the inner layer."
+    ],
+    "check": [
+      "Imagine travelling from the outside to the centre of a spherical micelle. Now do the same for a vesicle made of one bilayer. How many layers of heads do you cross in each case?",
+      "You cross one in the micelle and then move between tails all the way to the centre. In the vesicle, you cross two layers of heads before reaching the water inside."
+    ],
+    "related": [
+      [
+        "Geometry of curvature",
+        "As you move towards the centre of a sphere, the area available for packing shrinks. This helps explain why wedges fit into a sharply curved layer."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · The Lipid Bilayer",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26871/"
+      ],
+      [
+        "Alberts et al. · The Endoplasmic Reticulum",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26841/?report=printable"
+      ]
+    ]
+  },
+  {
+    "id": "emulsion",
+    "short": "Droplets and area",
+    "title": "How much surface area can a cubic centimetre of oil have?",
+    "lead": "Think back to shaking rapeseed oil with water. As the oil breaks up into droplets, the amount of oil stays the same. The area where oil and water meet grows.",
+    "body": "The surface where they meet is called the interface. Molecules in the water can reach the fat here. How much room they have depends on the size of the droplets.",
+    "steps": [
+      [
+        "What surrounds the droplets?",
+        "An emulsion forms when one liquid disperses as droplets in a second liquid with which it mixes poorly. Rapeseed oil droplets surrounded by water form an oil-in-water emulsion. Butter has the opposite arrangement. Water droplets sit in partially solid fat, making butter a water-in-oil emulsion."
+      ],
+      [
+        "Why the droplets merge again",
+        "It takes work to create more interface. When droplets merge, the area shrinks again. A substance that helps form or stabilise an emulsion is called an emulsifier. Phospholipids can arrange themselves with their tails in the oil and their heads in the water. This layer makes small droplets easier to form and harder to merge."
+      ],
+      [
+        "From volume to area",
+        "Assume all droplets are spheres of radius r. Using the circle constant π ≈ 3.14, each has surface area 4πr² and volume 4πr³/3. Divide area by volume. The factors 4π and r² cancel, leaving 3/r. For many identical spheres, both area and volume scale with the number of spheres. So for a total oil volume V, the total area is A = 3V/r."
+      ]
+    ],
+    "example": [
+      "One cubic centimetre of rapeseed oil",
+      "With V = 1 cm³ and r = 0.01 cm, the area is A = 3 × 1 cm³ / 0.01 cm = 300 cm². At one tenth of the radius you get 3,000 cm². Dispersing the oil more finely creates this extra area while all the ester bonds remain intact."
+    ],
+    "check": [
+      "Reduce the droplet radius to a third of its original value while keeping the total oil volume fixed. How many droplets do you now need, and what happens to their combined area?",
+      "Each droplet has 1/27 of the volume because volume scales with r³. You need 27 times as many droplets. Each has 1/9 of the original area because area scales with r². The total area triples."
+    ],
+    "related": [
+      [
+        "Interfacial tension",
+        "This quantity tells you how much work it takes under specified conditions to increase the area of an interface by one unit."
+      ]
+    ],
+    "sources": [
+      [
+        "Oklahoma State University · Food Emulsifiers",
+        "https://extension.okstate.edu/fact-sheets/food-emulsifiers"
+      ],
+      [
+        "University of Massachusetts Amherst · Droplet Characteristics",
+        "https://people.umass.edu/mcclemen/FoodEmulsions2008/Presentations%28PDF%29/%282%29Droplet_Characteristics.pdf#page=7"
+      ]
+    ]
+  },
+  {
+    "id": "digestion",
+    "short": "Fat digestion",
+    "title": "What remains after a triglyceride is split?",
+    "lead": "Even in the tiniest oil droplet, an intact triglyceride still has three chains attached to glycerol. Digestion breaks ester bonds by hydrolysis. Each bond broken uses one water molecule.",
+    "body": "An enzyme speeds up a chemical reaction and is available to act again afterwards. Lipases are enzymes that split fats. The pancreas releases pancreatic lipase, which does much of the work in the small intestine. It is a protein. Proteins are made of chains of small building blocks called amino acids.",
+    "steps": [
+      [
+        "Reaching the interface",
+        "The liver makes bile, a fluid that enters the small intestine. Its amphiphilic bile salts help disperse fat into small droplets. But they can cover the surface so thoroughly that lipase struggles to attach. A second protein called colipase binds both lipase and the droplet surface, keeping the enzyme where it can reach the ester bonds."
+      ],
+      [
+        "Breaking one bond",
+        "The reaction takes place in a particular region of the enzyme called the active site. Here an amino acid called serine carries an OH group. Its oxygen forms a bond to the carbon of the ester’s C=O group. The fatty acid residue comes away from glycerol and briefly stays attached to the enzyme. Water splits this new bond, releasing the fatty acid and restoring the enzyme’s OH group."
+      ],
+      [
+        "Moving away from the surface",
+        "Pancreatic lipase preferentially acts at the two ends of glycerol. After two cleavages, one fatty acid residue remains attached to the middle carbon, position 2. The product is called a 2-monoacylglycerol. These molecules, free long-chain fatty acids and bile salts form mixed micelles. This helps the poorly water-soluble products travel from the oil surface through the watery layer next to the intestinal wall."
+      ]
+    ],
+    "example": [
+      "Accounting for three triglycerides",
+      "Start with nine attached chains. Two cleavages per triglyceride release six chains in total. Using six H₂O gives six free fatty acids and three 2-monoacylglycerols. Each of the three glycerol backbones still carries one chain."
+    ],
+    "check": [
+      "In an experiment you have finely dispersed oil. After you add bile salts, very little pancreatic lipase sticks to the droplets. Which protein could be missing?",
+      "Colipase. It can bind lipase to the surface covered in bile salts. A large interface is of little use if the enzyme can barely reach it."
+    ],
+    "related": [
+      [
+        "Enzyme kinetics",
+        "If every active site is already occupied, increasing droplet area alone can do little to speed up the reaction."
+      ]
+    ],
+    "sources": [
+      [
+        "Pandol · Digestive Enzymes",
+        "https://www.ncbi.nlm.nih.gov/books/NBK54127/?report=printable"
+      ],
+      [
+        "Brownlee et al. · Physiological parameters governing the action of pancreatic lipase",
+        "https://www.cambridge.org/core/journals/nutrition-research-reviews/article/physiological-parameters-governing-the-action-of-pancreatic-lipase/3D2D52519BA5BD6B66E5CEA3FB07E384"
+      ],
+      [
+        "Adlercreutz · How lipases catalyse reactions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5219020/"
+      ]
+    ]
+  },
+  {
+    "id": "uptake",
+    "short": "Intestinal uptake",
+    "title": "Why does an intestinal cell rebuild triglycerides?",
+    "lead": "Follow a molecule of oleic acid released from rapeseed oil. A mixed micelle brings it to the surface of an intestinal cell. It must now cross a membrane and eventually travel in a watery fluid.",
+    "body": "The cells that absorb nutrients in the small intestine are called enterocytes. One side faces the contents of the gut. The other releases substances into the tissue beneath.",
+    "steps": [
+      [
+        "Across the cell membrane",
+        "Fatty acids and monoacylglycerols leave the micelles individually and cross the cell membrane. Bile salts stay in the gut for now. Fatty acids can move through the lipid bilayer. Membrane proteins also help with uptake. Processing the incoming fatty acids keeps the concentration of free fatty acids low inside the cell and favours further uptake."
+      ],
+      [
+        "Two new ester bonds",
+        "The cell uses energy to attach oleic acid to a carrier molecule called coenzyme A. From this activated form, an enzyme can transfer the fatty acid residue to a free OH group on a monoacylglycerol. The glycerol now carries two chains. A second transfer produces a triglyceride. Forming ester bonds again in this way is called re-esterification."
+      ],
+      [
+        "Two routes into the blood",
+        "As triglycerides, many chains can pack together in a core containing very little water. The cell surrounds this core with other lipids and proteins. The whole particle is called a chylomicron. These large particles enter tiny lymphatic vessels. The fluid inside, called lymph, eventually drains into a vein, bringing the particles into the general circulation. Shorter, more water-soluble fatty acids can enter small intestinal blood vessels directly. Blood from these vessels flows first to the liver through the portal vein."
+      ]
+    ],
+    "example": [
+      "Four or eighteen carbon atoms",
+      "Butyric acid from butter has four carbons. It can reach the portal blood as a free fatty acid. After a meal, the longer oleic acid with 18 carbons travels mainly as part of triglycerides in chylomicrons."
+    ],
+    "check": [
+      "You label the middle chain of a triglyceride. Later you find it in a triglyceride inside a chylomicron. Does this prove that the original molecule entered the cell intact?",
+      "No. The labelled chain could have stayed attached to the monoacylglycerol. The intestinal cell could then have added different fatty acid residues at the two free positions."
+    ],
+    "related": [
+      [
+        "Diffusion",
+        "Random molecular motion can produce a net flow from higher to lower concentration. Processing molecules inside the cell helps maintain this difference."
+      ]
+    ],
+    "sources": [
+      [
+        "Iqbal and Hussain · Intestinal lipid absorption",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2692399/"
+      ],
+      [
+        "Frontiers in Physiology · Chylomicron assembly in enterocytes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7873531/"
+      ],
+      [
+        "Clinical Science · Uptake and transport by chain length",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13570428/"
+      ]
+    ]
+  },
+  {
+    "id": "particles",
+    "short": "Lipoproteins",
+    "title": "Which organ sent these triglycerides into the bloodstream?",
+    "lead": "In the blood, a chylomicron floats in plasma, the watery part of blood. How can it carry so many water-insoluble triglycerides there?",
+    "body": "Chylomicrons belong to a group of particles called lipoproteins. These particles consist of lipids and proteins. A particle’s composition tells you something about where it came from and what it carries.",
+    "steps": [
+      [
+        "A core wrapped in a single layer",
+        "The core contains triglycerides and cholesteryl esters. Such an ester forms when a fatty acid residue attaches to the OH group of cholesterol. A single layer of phospholipids surrounds the core. The tails point into the nonpolar core and the heads touch the plasma. Free cholesterol and proteins sit among them. These proteins are called apolipoproteins, or Apo for short. Some stabilise the particle, others help cells recognise it."
+      ],
+      [
+        "Triglycerides from the gut and liver",
+        "A chylomicron from the intestine carries a structural protein called ApoB-48. The liver also releases triglyceride-rich particles. These carry a longer version, ApoB-100. They are called very low-density lipoproteins, or VLDL. Density is mass per unit volume. Fat is less dense than protein, so a high proportion of fat lowers a particle’s density."
+      ],
+      [
+        "Different routes for cholesterol",
+        "As VLDL lose triglycerides they become smaller. Some go through an intermediate stage to become low-density lipoproteins, or LDL. LDL are rich in cholesterol and retain ApoB-100. Cells, especially liver cells, have binding sites that recognise ApoB-100 and help them take up LDL. High-density lipoproteins, or HDL, are rich in protein and accept cholesterol from cells. This cholesterol reaches the liver directly or via other lipoproteins."
+      ]
+    ],
+    "example": [
+      "Same reading, different particle counts",
+      "LDL cholesterol measures the amount of cholesterol carried by LDL per volume of plasma. If each particle carries half as much cholesterol on average, it takes twice as many particles in the same volume to give the same reading."
+    ],
+    "check": [
+      "A sample contains a triglyceride-rich particle carrying ApoB-48. Which organ produced it?",
+      "The intestine. Both chylomicrons and VLDL carry plenty of triglycerides. The structural protein of VLDL from the liver would be ApoB-100."
+    ],
+    "related": [
+      [
+        "Density gradient centrifugation",
+        "In a spinning tube with a gradient of fluid densities, particles collect where their density matches that of the surrounding fluid. This separates lipoprotein classes."
+      ]
+    ],
+    "sources": [
+      [
+        "Feingold · Introduction to Lipids and Lipoproteins",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK305896/"
+      ],
+      [
+        "Journal of Lipid Research · The structure of LDL",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023539/"
+      ],
+      [
+        "Methods of Low-Density Lipoprotein-Cholesterol Measurement",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9768618/"
+      ]
+    ]
+  },
+  {
+    "id": "delivery",
+    "short": "Delivery to tissues",
+    "title": "How much fat reaches tissues when blood levels stay constant?",
+    "lead": "A muscle can keep taking up fatty acids from the blood while the triglyceride concentration in plasma stays constant. This can happen when incoming triglycerides replace those that leave.",
+    "body": "Here, concentration gives mass per volume, such as milligrams per litre. Flow tells you how much mass enters or leaves per unit time, such as milligrams per hour.",
+    "steps": [
+      [
+        "Cleavage at the vessel wall",
+        "An enzyme called lipoprotein lipase sits on the inner surface of the smallest blood vessels, the capillaries. It splits triglycerides in passing chylomicrons and VLDL. Muscle cells can use the released fatty acids for energy. Fat cells can assemble them into triglycerides for storage. What remains of each chylomicron is a smaller particle called a remnant. The liver takes up most of these remnants."
+      ],
+      [
+        "A balance for VLDL",
+        "Consider only the triglycerides in all the VLDL in plasma. Their mass M in milligrams is the pool size. The liver supplies an input I in milligrams per hour (mg/h). Assume that the removal rate is proportional to the current mass. Dividing the outflow in mg/h by M in mg gives the fractional clearance rate k in units of 1/h. Conversely, multiplying k by M gives the current outflow in mg/h."
+      ],
+      [
+        "When does the pool stay constant?",
+        "The rate of change is input minus output, or I − kM. With constant I and a positive, constant k, the mass stays the same when I = kM. Divide by k to get the steady-state mass M = I/k. After a meal, the rates can fluctuate. Then I − kM tells you whether M is currently rising or falling."
+      ],
+      [
+        "How long does a molecule stay in the blood?",
+        "Imagine labelling a small amount of the triglycerides in the pool. Incoming molecules are unlabelled. If half of the label remaining disappears each hour, the fraction left after two hours is ½ × ½ = ¼. With uniform mixing, constant k and no return of label, the fraction remaining after t hours is f = exp(−kt). Here exp(x) means e raised to the power x, with e ≈ 2.718. The total pool can stay the same throughout."
+      ]
+    ],
+    "example": [
+      "Two pools of equal size",
+      "With I = 300 mg/h and k = 0.5/h you get 600 mg. Dividing 150 mg/h by 0.25/h also gives 600 mg. In 3 litres of plasma the concentration in both cases is 600 mg / 3 L = 200 mg/L. In the first case twice as much triglyceride mass leaves VLDL per hour. How much goes to muscle remains an open question. After two hours the first pool retains exp(−0.5 × 2) ≈ 37% of the original label, the second about 61%."
+    ],
+    "check": [
+      "With M = 600 mg and I = 300 mg/h, k drops to 0.25/h. How fast does M change at first?",
+      "The outflow is now 0.25/h × 600 mg = 150 mg/h. Initially M rises at 300 mg/h − 150 mg/h = 150 mg/h. As the pool grows, the outflow increases again."
+    ],
+    "related": [
+      [
+        "Isotope labelling",
+        "Atoms with distinguishable masses help researchers track how quickly new molecules appear in plasma even when the total amount stays constant."
+      ],
+      [
+        "Exponential function and natural logarithm",
+        "The natural logarithm ln reverses exp. If f = exp(−kt), then ln(f) = −kt. Divide by the elapsed time t > 0 to obtain k = −ln(f)/t."
+      ]
+    ],
+    "sources": [
+      [
+        "Feingold · Introduction to Lipids and Lipoproteins",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK305896/"
+      ],
+      [
+        "Magkos et al. · Measuring VLDL triglyceride turnover",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3319734/"
+      ],
+      [
+        "VLDL triglycerides · Measurement and model assumptions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7379070/"
+      ]
+    ]
+  }
+]

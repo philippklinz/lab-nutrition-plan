@@ -1,0 +1,296 @@
+[
+  {
+    "id": "membrane",
+    "short": "Zellmembranen",
+    "title": "Wie können Lipide eine Zelle umschließen?",
+    "lead": "Im Inneren einer Zelle und in ihrer Umgebung gibt es Wasser. Dazwischen liegt eine dünne Hülle, die Zellmembran. Ihr Grundgerüst besteht aus Lipiden.",
+    "body": "Vergleiche ein Triglycerid aus Rapsöl mit einem häufigen Membranlipid, dem Phosphatidylcholin. An seinem Glycerin hängen zwei Fettsäurereste. Am dritten Platz verbindet eine Phosphatgruppe das Glycerin mit einem weiteren Baustein namens Cholin. Die Phosphatgruppe besteht aus einem Phosphoratom und vier Sauerstoffatomen.",
+    "steps": [
+      [
+        "Ein Kopf und zwei Ketten",
+        "Phosphat und Cholin bilden einen polaren Kopf, der gut mit Wasser wechselwirkt. Die beiden unpolaren Kohlenwasserstoffketten meiden den Kontakt mit Wasser. Moleküle mit solchen gegensätzlichen Bereichen heißen amphiphil. Phosphatidylcholin gehört zu den Phospholipiden, den Lipiden mit einer Phosphatgruppe."
+      ],
+      [
+        "Wie die Form die Anordnung bestimmt",
+        "Ein breiter Kopf mit nur einer schmalen Kette ähnelt einem Keil. Viele solche Moleküle können in Wasser eine kleine Kugel bilden, eine Mizelle. Die Köpfe liegen außen, die Ketten füllen die Mitte. Mit zwei Ketten ähnelt Phosphatidylcholin eher einem Zylinder. Solche Moleküle passen gut nebeneinander in zwei Lagen. Die Ketten treffen sich im Inneren dieser Doppelschicht. Auf beiden Seiten zeigen Köpfe zum Wasser."
+      ],
+      [
+        "Wie beweglich die Schicht bleibt",
+        "Zwischen den Phospholipiden deiner Zellmembranen sitzt auch Cholesterin. Dieses Lipid trägt eine OH-Gruppe nahe den Köpfen. Seine starren Kohlenstoffringe schränken die Bewegung benachbarter Ketten in einer flüssigen Membran ein. Beim Abkühlen stören sie zugleich die regelmäßige Packung, die du von der Kristallbildung kennst."
+      ]
+    ],
+    "example": [
+      "Aus einer flachen Schicht wird ein Bläschen",
+      "Am freien Rand eines Stücks Doppelschicht treffen unpolare Ketten auf Wasser. Schließt sich die Schicht zu einem Bläschen, verschwindet dieser ungünstige Rand. Im Bläschen ist Wasser eingeschlossen. Die Köpfe der inneren Lage berühren dieses Wasser."
+    ],
+    "check": [
+      "Stell dir den Weg von außen bis zur Mitte einer kugeligen Mizelle vor. Wiederhole das für ein Bläschen aus einer Doppelschicht. Wie viele Schichten aus Köpfen durchquerst du jeweils?",
+      "Bei der Mizelle eine. Danach bleibst du bis zur Mitte zwischen Ketten. Beim Bläschen durchquerst du zwei Kopfschichten und erreichst dann das eingeschlossene Wasser."
+    ],
+    "related": [
+      [
+        "Geometrie der Krümmung",
+        "Auf einer Kugel nimmt die verfügbare Fläche zum Mittelpunkt hin ab. Das erklärt, warum Keile gut in eine stark gekrümmte Schicht passen."
+      ]
+    ],
+    "sources": [
+      [
+        "Alberts et al. · The Lipid Bilayer",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26871/"
+      ],
+      [
+        "Alberts et al. · The Endoplasmic Reticulum",
+        "https://www.ncbi.nlm.nih.gov/books/NBK26841/?report=printable"
+      ]
+    ]
+  },
+  {
+    "id": "emulsion",
+    "short": "Tropfen und Fläche",
+    "title": "Wie viel Oberfläche kann ein Kubikzentimeter Öl haben?",
+    "lead": "Schüttelst du das Glas mit Rapsöl und Wasser, zerfällt das Öl in viele Tropfen. Die Ölmenge bleibt gleich, doch die Kontaktfläche zwischen Öl und Wasser wächst.",
+    "body": "An dieser Grenzfläche können Moleküle aus dem Wasser an das Fett gelangen. Wie viel Platz sie dafür haben, hängt von der Tropfengröße ab.",
+    "steps": [
+      [
+        "Was umgibt die Tropfen?",
+        "Verteilt sich eine Flüssigkeit als Tropfen in einer zweiten, mit der sie sich kaum mischt, entsteht eine Emulsion. Bildet das Rapsöl die Tropfen und das Wasser die zusammenhängende Umgebung, hast du eine Öl-in-Wasser-Emulsion. Bei Butter ist es umgekehrt. Wassertröpfchen liegen im teilweise festen Fett. Das ist eine Wasser-in-Öl-Emulsion."
+      ],
+      [
+        "Warum Schütteln allein oft nur kurz hilft",
+        "Um neue Grenzfläche zu schaffen, musst du Arbeit aufwenden. Fließen Tropfen zusammen, verkleinert sich die Fläche wieder. Ein Stoff, der die Bildung oder Stabilisierung einer Emulsion erleichtert, heißt Emulgator. Phospholipide können sich mit den Ketten zum Öl und den Köpfen zum Wasser anordnen. Diese Schicht erleichtert die Bildung kleiner Tropfen und erschwert ihr Zusammenfließen."
+      ],
+      [
+        "Fläche aus dem Volumen berechnen",
+        "Nimm gleich große Kugeln mit Radius r an. Mit der Kreiszahl π ≈ 3,14 hat jede Kugel die Oberfläche 4πr² und das Volumen 4πr³/3. Teile die Fläche durch das Volumen. Die Faktoren 4π und r² kürzen sich weg, übrig bleibt 3/r. Bei vielen Kugeln wachsen Fläche und Volumen mit derselben Anzahl. Für das gesamte Ölvolumen V erhältst du also die Gesamtfläche A = 3V/r."
+      ]
+    ],
+    "example": [
+      "Ein Kubikzentimeter Rapsöl",
+      "Bei V = 1 cm³ und r = 0,01 cm ergibt sich A = 3 × 1 cm³ / 0,01 cm = 300 cm². Bei einem Zehntel des Radius sind es 3 000 cm². Die zusätzliche Fläche entsteht durch die feinere Verteilung. Alle Esterbindungen bleiben dabei erhalten."
+    ],
+    "check": [
+      "Du verkleinerst den Radius bei gleichem Ölvolumen auf ein Drittel. Wie viele Tropfen brauchst du jetzt und wie ändert sich die Gesamtfläche?",
+      "Wegen r³ enthält jeder Tropfen nur noch 1/27 des Volumens. Du brauchst 27-mal so viele Tropfen. Wegen r² hat jeder 1/9 der ursprünglichen Oberfläche. Zusammen ergibt das die dreifache Fläche."
+    ],
+    "related": [
+      [
+        "Grenzflächenspannung",
+        "Sie gibt an, wie viel Arbeit unter festgelegten Bedingungen nötig ist, um die Grenzfläche um eine Flächeneinheit zu vergrößern."
+      ]
+    ],
+    "sources": [
+      [
+        "Oklahoma State University · Food Emulsifiers",
+        "https://extension.okstate.edu/fact-sheets/food-emulsifiers"
+      ],
+      [
+        "University of Massachusetts Amherst · Droplet Characteristics",
+        "https://people.umass.edu/mcclemen/FoodEmulsions2008/Presentations%28PDF%29/%282%29Droplet_Characteristics.pdf#page=7"
+      ]
+    ]
+  },
+  {
+    "id": "digestion",
+    "short": "Fettverdauung",
+    "title": "Was bleibt nach der Spaltung eines Triglycerids übrig?",
+    "lead": "Selbst im kleinsten Öltropfen hängen noch alle drei Ketten eines unversehrten Triglycerids am Glycerin. Für die Verdauung müssen sich Esterbindungen lösen. Bei dieser Reaktion, der Hydrolyse, wird pro Bindung ein Wassermolekül verbraucht.",
+    "body": "Enzyme beschleunigen chemische Reaktionen und stehen danach erneut zur Verfügung. Fettspaltende Enzyme heißen Lipasen. Im Dünndarm wirkt vor allem die Pankreaslipase aus der Bauchspeicheldrüse. Sie ist ein Protein. Die Bausteine eines Proteins heißen Aminosäuren und sind zu Ketten verbunden.",
+    "steps": [
+      [
+        "Zugang zur Grenzfläche",
+        "Die Leber bildet Galle, eine Flüssigkeit, die in den Dünndarm gelangt. Ihre amphiphilen Gallensalze erleichtern die Verteilung des Fetts in kleinen Tropfen. Allerdings können sie die Oberfläche so bedecken, dass die Lipase schlecht daran haftet. Ein zweites Protein, die Colipase, bindet an die Lipase und an die Tropfenoberfläche. So bleibt das Enzym dort, wo es die Esterbindungen erreicht."
+      ],
+      [
+        "Eine Bindung lösen",
+        "Die Reaktion läuft an einer bestimmten Stelle des Enzyms ab, dem aktiven Zentrum. Dort trägt die Aminosäure Serin eine OH-Gruppe. Ihr Sauerstoff bildet eine Bindung zum Kohlenstoff der C=O-Gruppe des Esters. Der Fettsäurerest löst sich vom Glycerin und hängt kurz am Enzym. Wasser spaltet diese neue Bindung. Die Fettsäure wird frei und die OH-Gruppe am Enzym ist wiederhergestellt."
+      ],
+      [
+        "Von der Oberfläche weg",
+        "Die Pankreaslipase erreicht bevorzugt die Ester an den beiden Enden des Glycerins. Nach zwei Spaltungen bleibt am mittleren Kohlenstoff, Position 2, ein Fettsäurerest gebunden. Das Produkt heißt 2-Monoacylglycerin. Zusammen mit Gallensalzen bilden solche Moleküle und freie langkettige Fettsäuren gemischte Mizellen. Dadurch gelangen die schwer wasserlöslichen Produkte von der Tropfenoberfläche durch die wässrige Schicht vor der Darmwand."
+      ]
+    ],
+    "example": [
+      "Die Bilanz für drei Triglyceride",
+      "Von neun gebundenen Ketten lösen sich bei je zwei Spaltungen insgesamt sechs. Mit sechs H₂O entstehen sechs freie Fettsäuren und drei 2-Monoacylglycerine. Alle drei Glyceringerüste tragen noch je eine Kette."
+    ],
+    "check": [
+      "Im Versuch liegt das Öl fein verteilt vor. Nach Zugabe von Gallensalzen haftet die Pankreaslipase aber kaum an den Tropfen. Welches Protein könnte fehlen?",
+      "Die Colipase. Sie kann die Lipase mit der von Gallensalzen bedeckten Oberfläche verbinden. Auch eine große Grenzfläche hilft wenig, wenn das Enzym sie kaum erreicht."
+    ],
+    "related": [
+      [
+        "Enzymkinetik",
+        "Ist bereits jedes aktive Zentrum besetzt, kann mehr Tropfenfläche allein die Reaktion kaum noch beschleunigen."
+      ]
+    ],
+    "sources": [
+      [
+        "Pandol · Digestive Enzymes",
+        "https://www.ncbi.nlm.nih.gov/books/NBK54127/?report=printable"
+      ],
+      [
+        "Brownlee et al. · Physiological parameters governing the action of pancreatic lipase",
+        "https://www.cambridge.org/core/journals/nutrition-research-reviews/article/physiological-parameters-governing-the-action-of-pancreatic-lipase/3D2D52519BA5BD6B66E5CEA3FB07E384"
+      ],
+      [
+        "Adlercreutz · Reaktionsmechanismus der Lipasen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5219020/"
+      ]
+    ]
+  },
+  {
+    "id": "uptake",
+    "short": "Aufnahme im Darm",
+    "title": "Warum baut die Darmzelle wieder Triglyceride auf?",
+    "lead": "Verfolge ein Molekül Ölsäure, das aus Rapsöl freigesetzt wurde. Eine gemischte Mizelle bringt es zur Oberfläche einer Darmzelle. Jetzt muss es eine Membran überwinden und später in einer wässrigen Flüssigkeit weiterreisen.",
+    "body": "Die Zellen, die im Dünndarm Nährstoffe aufnehmen, heißen Enterozyten. Eine Seite grenzt an den Darminhalt. Auf der anderen geben sie Stoffe ins Gewebe ab.",
+    "steps": [
+      [
+        "Durch die Zellmembran",
+        "Fettsäuren und Monoacylglycerine lösen sich einzeln aus den Mizellen und gelangen durch die Zellmembran. Dabei bleiben die Gallensalze zunächst im Darm. Fettsäuren können durch die Lipiddoppelschicht wandern. Auch Proteine in der Membran unterstützen die Aufnahme. Im Inneren verarbeitet die Zelle die aufgenommenen Fettsäuren weiter. So bleibt die Konzentration freier Fettsäuren in der Zelle niedrig. Das begünstigt die weitere Aufnahme."
+      ],
+      [
+        "Zwei neue Esterbindungen",
+        "Unter Energieaufwand koppelt die Zelle die Ölsäure an ein Trägermolekül, das Coenzym A. Aus dieser aktivierten Form kann ein Enzym den Fettsäurerest auf eine freie OH-Gruppe des Monoacylglycerins übertragen. Das Glycerin trägt jetzt zwei Ketten. Eine zweite Übertragung ergibt ein Triglycerid. Diesen erneuten Aufbau von Esterbindungen nennt man Wiederveresterung."
+      ],
+      [
+        "Zwei Wege ins Blut",
+        "In Form von Triglyceriden lassen sich viele Ketten in einem wasserarmen Kern zusammenlagern. Die Zelle umhüllt ihn mit weiteren Lipiden und Proteinen. Das ganze Teilchen heißt Chylomikron. Solche großen Teilchen gelangen in feine Lymphgefäße. Die Flüssigkeit darin, die Lymphe, fließt später in eine Vene und damit in den Körperkreislauf. Kürzere, besser wasserlösliche Fettsäuren können direkt in kleine Blutgefäße des Darms gelangen. Ihr Blut fließt über die Pfortader zuerst zur Leber."
+      ]
+    ],
+    "example": [
+      "Vier oder achtzehn Kohlenstoffatome",
+      "Buttersäure aus der Butter hat vier C-Atome. Sie kann als freie Fettsäure ins Pfortaderblut gelangen. Die längere Ölsäure mit 18 C-Atomen findest du nach einer Mahlzeit überwiegend wieder gebunden in den Triglyceriden der Chylomikronen."
+    ],
+    "check": [
+      "Du markierst die mittlere Kette eines Triglycerids. Später findest du sie im Triglycerid eines Chylomikrons. Belegt das die Aufnahme des ganzen ursprünglichen Moleküls?",
+      "Nein. Die markierte Kette konnte am Monoacylglycerin bleiben. An den beiden freien Stellen konnte die Darmzelle andere Fettsäurereste anfügen."
+    ],
+    "related": [
+      [
+        "Diffusion",
+        "Zufällige Molekülbewegung kann einen Nettotransport von höherer zu niedrigerer Konzentration bewirken. Die Weiterverarbeitung in der Zelle hilft, den Unterschied zu erhalten."
+      ]
+    ],
+    "sources": [
+      [
+        "Iqbal und Hussain · Intestinal lipid absorption",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2692399/"
+      ],
+      [
+        "Frontiers in Physiology · Chylomikronen in der Darmzelle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7873531/"
+      ],
+      [
+        "Clinical Science · Aufnahme und Transport nach Kettenlänge",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13570428/"
+      ]
+    ]
+  },
+  {
+    "id": "particles",
+    "short": "Lipoproteine",
+    "title": "Welches Organ hat diese Triglyceride ins Blut geschickt?",
+    "lead": "Im Blut schwimmt ein Chylomikron im Plasma, dem wässrigen Anteil des Blutes. Wie kann es dort so viele wasserunlösliche Triglyceride mitführen?",
+    "body": "Chylomikronen gehören zu den Lipoproteinen. Das sind Teilchen aus Lipiden und Proteinen. Ihre Zusammensetzung verrät dir etwas über ihre Herkunft und darüber, welche Stoffe sie transportieren.",
+    "steps": [
+      [
+        "Ein Kern mit einer einzigen Hülle",
+        "Im Kern liegen Triglyceride und Cholesterinester. Ein solcher Ester entsteht, wenn an der OH-Gruppe des Cholesterins ein Fettsäurerest gebunden wird. Zum unpolaren Kern hin zeigen die Ketten einer einzigen Schicht aus Phospholipiden. Ihre Köpfe berühren das Plasma. Dazwischen sitzen freies Cholesterin und Proteine. Diese Proteine heißen Apolipoproteine, kurz Apo. Manche stabilisieren das Teilchen, andere helfen Zellen, es zu erkennen."
+      ],
+      [
+        "Triglyceride aus Darm und Leber",
+        "Ein Chylomikron aus dem Darm trägt ein bestimmtes Gerüstprotein, ApoB-48. Auch die Leber gibt triglyceridreiche Teilchen ab. Sie tragen die längere Variante ApoB-100. Man nennt sie VLDL, englisch very low-density lipoproteins, also Lipoproteine sehr geringer Dichte. Die Dichte gibt die Masse pro Volumen an. Fett ist weniger dicht als Protein. Ein hoher Fettanteil senkt daher die Dichte des Teilchens."
+      ],
+      [
+        "Verschiedene Wege für Cholesterin",
+        "Verlieren VLDL Triglyceride, entstehen kleinere Teilchen. Aus einem Teil davon werden über eine Zwischenstufe LDL, Lipoproteine geringer Dichte. Sie sind reich an Cholesterin und behalten ApoB-100. Vor allem Leberzellen haben Bindungsstellen, die ApoB-100 erkennen und die Aufnahme von LDL ermöglichen. HDL sind proteinreiche Lipoproteine hoher Dichte. Sie nehmen Cholesterin aus Zellen auf. Dieses gelangt direkt oder über andere Lipoproteine zur Leber."
+      ]
+    ],
+    "example": [
+      "Gleicher Messwert, andere Teilchenzahl",
+      "LDL-Cholesterin beschreibt die Menge an Cholesterin in LDL pro Plasmavolumen. Trägt jedes Teilchen im Mittel nur halb so viel Cholesterin, braucht es für denselben Messwert doppelt so viele Teilchen im gleichen Volumen."
+    ],
+    "check": [
+      "In einer Probe findest du ein triglyceridreiches Teilchen mit ApoB-48. Aus welchem Organ stammt es?",
+      "Aus dem Darm. Sowohl Chylomikronen als auch VLDL tragen viele Triglyceride. Das Gerüstprotein der VLDL aus der Leber wäre ApoB-100."
+    ],
+    "related": [
+      [
+        "Dichtegradientenzentrifugation",
+        "In einem rotierenden Röhrchen mit Flüssigkeit unterschiedlicher Dichte sammeln sich Teilchen dort, wo ihre Dichte der Umgebung entspricht. So lassen sich Lipoproteinklassen trennen."
+      ]
+    ],
+    "sources": [
+      [
+        "Feingold · Introduction to Lipids and Lipoproteins",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK305896/"
+      ],
+      [
+        "Journal of Lipid Research · Aufbau von LDL",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023539/"
+      ],
+      [
+        "Methods of Low-Density Lipoprotein-Cholesterol Measurement",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9768618/"
+      ]
+    ]
+  },
+  {
+    "id": "delivery",
+    "short": "Abgabe ans Gewebe",
+    "title": "Wie viel Fett erreicht das Gewebe bei gleichbleibendem Blutwert?",
+    "lead": "Ein Muskel kann laufend Fettsäuren aus dem Blut aufnehmen, während die Konzentration der Triglyceride im Plasma gleich bleibt. Das gelingt, wenn genauso viel nachkommt, wie verschwindet.",
+    "body": "Die Konzentration beschreibt hier die Masse pro Volumen, etwa Milligramm pro Liter. Der Stoffstrom gibt an, welche Masse pro Zeit zu- oder abfließt, etwa in Milligramm pro Stunde.",
+    "steps": [
+      [
+        "Spaltung am Blutgefäß",
+        "An der Innenseite feinster Blutgefäße, der Kapillaren, sitzt das Enzym Lipoproteinlipase. Es spaltet Triglyceride in vorbeiströmenden Chylomikronen und VLDL. Muskelzellen können die frei werdenden Fettsäuren zur Energiegewinnung nutzen. Fettzellen können sie wieder zu Triglyceriden verbinden und speichern. Die kleineren Restteilchen der Chylomikronen nimmt vor allem die Leber auf."
+      ],
+      [
+        "Eine Bilanz für VLDL",
+        "Betrachte nur die Triglyceride in allen VLDL des Plasmas. Ihre Masse M in Milligramm ist der Bestand. Die Leber liefert den Zufluss I in Milligramm pro Stunde (mg/h). Im Modell ist der Abfluss proportional zum Bestand. Teilst du den Abfluss in mg/h durch M in mg, erhältst du die relative Abflussrate k in der Einheit 1/h. Umgekehrt ergibt k × M den momentanen Abfluss in mg/h."
+      ],
+      [
+        "Wann bleibt der Bestand gleich?",
+        "Die momentane Änderungsrate ist Zufluss minus Abfluss, also I − kM. Nimm an, I und k bleiben konstant und k ist größer als null. Der Bestand bleibt gleich, wenn I = kM gilt. Teilen durch k ergibt den stationären Bestand M = I/k. Nach einer Mahlzeit können die Raten schwanken. Dann zeigt dir I − kM, ob M gerade steigt oder fällt."
+      ],
+      [
+        "Wie lange bleibt ein Molekül im Blut?",
+        "Markiere gedanklich eine kleine Menge der vorhandenen Triglyceride. Neu hinzukommende Moleküle tragen keine Markierung. Verschwindet in jeder Stunde die Hälfte der noch markierten Menge, bleiben nach zwei Stunden ½ × ½ = ¼. Bei gleichmäßiger Durchmischung, konstanter Rate k und ohne Rückkehr der Markierung gilt für den verbleibenden Anteil nach t Stunden f = exp(−kt). Dabei bedeutet exp(x) die Potenz e hoch x mit e ≈ 2,718. Der Gesamtbestand kann währenddessen unverändert bleiben."
+      ]
+    ],
+    "example": [
+      "Zwei gleich große Bestände",
+      "Bei I = 300 mg/h und k = 0,5/h erhältst du 600 mg. Auch 150 mg/h geteilt durch 0,25/h ergibt 600 mg. In 3 Litern Plasma beträgt die Konzentration jeweils 600 mg / 3 L = 200 mg/L. Im ersten Fall verlässt pro Stunde doppelt so viel Triglyceridmasse die VLDL. Welcher Anteil davon zum Muskel gelangt, bleibt offen. Nach zwei Stunden sind von der ursprünglichen Markierung im ersten Fall exp(−0,5 × 2) ≈ 37 % übrig, im zweiten noch rund 61 %."
+    ],
+    "check": [
+      "Bei M = 600 mg und I = 300 mg/h sinkt k auf 0,25/h. Wie schnell ändert sich M zunächst?",
+      "Der Abfluss beträgt jetzt 0,25/h × 600 mg = 150 mg/h. Anfangs wächst M mit 300 mg/h − 150 mg/h = 150 mg/h. Mit wachsendem Bestand nimmt der Abfluss wieder zu."
+    ],
+    "related": [
+      [
+        "Isotopenmarkierung",
+        "Anhand von Atomen mit unterscheidbarer Masse lässt sich verfolgen, wie schnell neue Moleküle im Plasma erscheinen, selbst wenn die Gesamtmenge gleich bleibt."
+      ],
+      [
+        "Exponentialfunktion und natürlicher Logarithmus",
+        "Der natürliche Logarithmus ln macht exp rückgängig. Aus f = exp(−kt) folgt ln(f) = −kt. Für t > 0 erhältst du durch Teilen k = −ln(f)/t."
+      ]
+    ],
+    "sources": [
+      [
+        "Feingold · Introduction to Lipids and Lipoproteins",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK305896/"
+      ],
+      [
+        "Magkos et al. · Bestimmung des VLDL-Triglyceridumsatzes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3319734/"
+      ],
+      [
+        "VLDL-Triglyceride · Messung und Grenzen des Modells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7379070/"
+      ]
+    ]
+  }
+]

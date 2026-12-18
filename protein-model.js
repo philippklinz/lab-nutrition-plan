@@ -48,14 +48,6 @@ const ProteinLab = (() => {
     const intake = protein/6.25, loss = urine + 1.5 + 0.5;
     return [intake,loss,intake-loss];
   }
-  function number(input) {
-    const standard = input.trim().replace('−','-').replace(',','.');
-    return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(standard) ? Number(standard) : NaN;
-  }
-  function within(input, answer, tolerance) {
-    const n = number(input);
-    return Number.isFinite(n) && Math.abs(n-answer) <= tolerance + Number.EPSILON*Math.max(1,Math.abs(answer));
-  }
-  return { curves, peptide, codons, translate, portions, balance, number, within };
+  return { curves, peptide, codons, translate, portions, balance };
 })();
 if (typeof module !== 'undefined') module.exports = ProteinLab;

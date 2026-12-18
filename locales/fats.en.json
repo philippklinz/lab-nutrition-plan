@@ -3,14 +3,10 @@
   "label": "Lab 05 / Fats",
   "footer": "Nutrition / 05 Fats",
   "back": "Lab overview",
-  "headline": "Why is butter solid and rapeseed oil",
-  "accent": "liquid?",
-  "afterAccent": "",
-  "intro": "Leave both on a table at 20 °C. The butter softens but a piece still holds its shape. The oil flows as soon as you tilt the container. Part of the answer lies in the positions of two hydrogen atoms.",
+  "headline": "What is",
+  "accent": "fat?",
+  "intro": "Butter and rapeseed oil both consist mostly of fat. What is a fat molecule made of? How does its shape help explain why butter spreads and oil flows? Follow a fatty acid from breakfast to a muscle cell.",
   "descriptionArt": "A block of butter and a beaker of rapeseed oil at 20 °C. The details below show a crystal network in butter and mobile molecules in oil.",
-  "noScript": "All drawings, explanations and worked examples are available without JavaScript. Enable it to switch views and run the four experiments.",
-  "read": "Sources and further reading",
-  "reset": "Reset",
   "links": [
     "Lab 04 · Bonds and water",
     "Lab 01 · Pancreas",
@@ -106,12 +102,17 @@
     "Energy from fat",
     "All bars use the selected mass of food as their scale."
   ],
-  "chapters": [
-    {
-      "short": "Butter and oil",
-      "title": "What holds a piece of butter together?",
-      "lead": "Cut through a block of butter and the cut face stays upright. Yet even in firm butter some of the fat is liquid. How can a liquid hold its shape?",
-      "body": "As fat cools, some molecules arrange themselves into small crystals. Many crystals together form a continuous network. Liquid fat fills the spaces between them. Butter also contains tiny water droplets dispersed in this fat.",
+  "path": "30 chapters · 3 final tests",
+  "parts": [
+    "Building blocks and bonds",
+    "Shape and properties",
+    "From gut to tissues",
+    "Storage and metabolism",
+    "Nutrition and evidence"
+  ],
+  "testTitle": "How well do you understand fats?",
+  "activities": {
+    "samples": {
       "task": "Compare butter and oil at the same temperature. Look for the pale connections between crystals.",
       "views": [
         [
@@ -124,17 +125,9 @@
           "Molecules change neighbours",
           "At 20 °C ordinary rapeseed oil is liquid. The molecules can slide past one another. There is no supporting crystal network in this view."
         ]
-      ],
-      "insight": [
-        "Why does butter melt over a range of temperatures?",
-        "Both foods contain many different fat molecules. Their melting behaviour varies with composition and crystal structure. To find the origin of these differences, let’s examine one molecule."
       ]
     },
-    {
-      "short": "Structure of a fat",
-      "title": "How do three chains fit onto a single molecule?",
-      "lead": "Most dietary fat consists of triglycerides. The name describes their architecture. A small glycerol molecule provides three sites, each of which can hold one fatty acid.",
-      "body": "A fatty acid has a chain of carbon atoms with a carboxyl group COOH at one end and a methyl group CH₃ at the other. The carboxyl end forms an ester linkage with an OH group of glycerol.",
+    "glycerol": {
       "task": "Follow the turquoise highlights. Find the three OH groups of glycerol and then the oxygen bridges in the finished triglyceride.",
       "views": [
         [
@@ -152,32 +145,12 @@
           "Three ester linkages",
           "Each of the three turquoise oxygen atoms connects the glycerol backbone to a fatty acyl group through an ester linkage. The three chains can differ in length and in their double bonds."
         ]
-      ],
-      "insight": [
-        "Where did the other atoms go?",
-        "Compare one glycerol and three free fatty acids with the triglyceride. The difference is three H₂O. Complete hydrolysis therefore requires three water molecules. This calculation accounts for atoms. Cells assemble triglycerides through activated intermediates."
       ]
     },
-    {
-      "short": "Saturation",
-      "title": "What saturates a fatty acid?",
-      "lead": "Hydrogen. A carbon atom can form four bonds in total. When two carbon atoms share a double bond, each has one fewer place available for hydrogen.",
-      "body": "Only carbon–carbon double bonds, written C=C, count towards unsaturation. Even a saturated fatty acid has a C=O bond in its carboxyl group. In the shorthand 18:1 the first number counts 18 carbon atoms and the second counts one C=C bond. Counting starts at C1 at the carboxyl end.",
-      "task": "Keep the chain length at 18. Increase the number of double bonds from zero to three. How many hydrogen atoms disappear from the formula at each step? Then change only the chain length.",
-      "insight": [
-        "How can you check the result?",
-        "A free saturated fatty acid with n carbon atoms has the formula CₙH₂ₙO₂ in this model. With d carbon–carbon double bonds there are 2n − 2d hydrogen atoms. For 18:2 this gives 36 − 4 = 32. The formula leaves the positions of those double bonds open."
-      ],
-      "detail": [
-        "Count the groups individually",
-        "The COOH and CH₃ ends supply four hydrogen atoms together. Of the n − 2 internal carbon atoms, 2d carry one hydrogen each and the others carry two. The model counts groups in an unbranched free fatty acid with no rings or double bonds sharing a carbon. The table groups atoms by type and does not specify their sequence."
-      ]
+    "saturation": {
+      "task": "Keep the chain length at 18. Increase the number of double bonds from zero to three. How many hydrogen atoms disappear from the formula at each step? Then change only the chain length."
     },
-    {
-      "short": "Cis and trans",
-      "title": "How can one formula describe two shapes?",
-      "lead": "Oleic and elaidic acid both have the formula C₁₈H₃₄O₂. In each, a double bond joins carbon atoms nine and ten. Yet the two sections of the chain occupy different positions in space.",
-      "body": "Sections of a chain can rotate around a C–C single bond. A C=C double bond prevents this rotation. The two hydrogens on the double bond stay on the same side or on opposite sides.",
+    "geometry": {
       "task": "Compare the hydrogens on C9 and C10, then trace the gold chain. The dashed line extends the bond axis. Only the area around this bond is shown.",
       "views": [
         [
@@ -195,32 +168,12 @@
           "Two more hydrogen atoms",
           "In saturated stearic acid a single bond connects C9 and C10. Each now carries two hydrogens. This view shows one possible extended arrangement of the flexible chain."
         ]
-      ],
-      "insight": [
-        "How does shape affect melting?",
-        "Extended chains can lie close together over longer stretches in a crystal. Many weak attractions then act together. A cis bend makes regular packing harder. We can examine this effect with three pure substances."
       ]
     },
-    {
-      "short": "Melting points",
-      "title": "Which sample melts first?",
-      "lead": "Consider three separate samples of pure free fatty acids. Each has 18 carbon atoms. This holds chain length constant while we compare the influence of a double bond and its geometry.",
-      "body": "Gold marks the rounded melting point of each fatty acid and white the selected temperature. Below the melting point the sample is solid, above it liquid. At the melting point both phases can coexist.",
-      "task": "Start at 0 °C and heat the samples. Find a range where only the cis form is liquid. Then compare 20 °C with 50 °C.",
-      "insight": [
-        "What does this explain about butter?",
-        "At 20 °C oleic acid is above its melting point. Elaidic and stearic acids are below theirs. Rapeseed oil contains many cis-unsaturated chains. Milk fat contains more saturated chains. This helps explain why butter forms a crystal network more readily."
-      ],
-      "detail": [
-        "Limits of the temperature model",
-        "The reference values of about 13, 45 and 69 °C refer to the free acids chosen here. Three bound chains interact in a triglyceride. Crystal form, mixing and cooling history also affect melting. Averaging the three values cannot predict a food’s melting point. This model shows equilibrium states without a time course."
-      ]
+    "melting": {
+      "task": "Start at 0 °C and heat the samples. Find a range where only the cis form is liquid. Then compare 20 °C with 50 °C.Gold marks the melting point and white the selected temperature."
     },
-    {
-      "short": "Omega families",
-      "title": "Why start counting from the other end?",
-      "lead": "So far we have started at C1 at the carboxyl end. For the name of an omega family, reverse direction. Start at the methyl end and find the first C=C double bond you reach.",
-      "body": "The notation Δ9 marks a bond from C9 to C10 counting from the carboxyl end. In an 18-carbon chain this is also between positions 9 and 10 from the other end. If another double bond lies closer to the methyl end, that bond determines the omega family.",
+    "omega": {
       "task": "Read the upper scale from the left and the lower one from the right. Which bond is closest to the methyl end? It is marked in turquoise.",
       "views": [
         [
@@ -238,17 +191,9 @@
           "18:3 n−3",
           "A third double bond at Δ15 brings us closer to the methyl end. 18 − 15 = 3 gives omega-3. The 3 in 18:3 counts all C=C bonds."
         ]
-      ],
-      "insight": [
-        "Which of these must come from food?",
-        "Linoleic acid and alpha-linolenic acid are essential for humans. We lack the enzymes to introduce the double bonds at Δ12 and Δ15 into the corresponding precursor chains. Both serve as starting materials for other fatty acids. Rapeseed oil supplies both."
       ]
     },
-    {
-      "short": "Digestion and transport",
-      "title": "How does fat cross a watery environment?",
-      "lead": "In the small intestine, fat meets a watery fluid. Fat and water mix poorly. A digestive enzyme in the fluid initially has access mainly to the surface of each fat droplet.",
-      "body": "Bile salts help keep small droplets separate. For the same volume of fat, many small droplets provide more surface area than one large drop. Pancreatic lipase can cleave ester bonds at this interface.",
+    "digestion": {
       "task": "Trace a long-chain fatty acid. Notice where the triglyceride is split and where a new one is assembled.",
       "views": [
         [
@@ -276,45 +221,13 @@
           "Arrival at a capillary",
           "At small blood vessels, lipoprotein lipase releases fatty acids from triglycerides. Muscles can use them as fuel. Fat cells can store them as triglycerides. The liver takes up most of the remnant particles."
         ]
-      ],
-      "insight": [
-        "How does glucose differ?",
-        "Glucose from the gut reaches the liver first via the portal vein. Fat packaged in chylomicrons takes a different route through lymph to the systemic circulation. Shorter fatty acids can also enter the portal blood directly."
-      ],
-      "detail": [
-        "How much surface do eight smaller droplets gain?",
-        "Imagine a spherical droplet of radius r. Its volume is 4πr³/3 and its surface area is 4πr². At half the radius each smaller droplet has one eighth of the volume and one quarter of the area. Eight such droplets contain the same amount of fat and provide 8 × ¼ = 2 times the surface area. The rate of cleavage also depends on conditions at the interface."
       ]
     },
-    {
-      "short": "β-Oxidation",
-      "title": "How does a muscle extract energy from a long chain?",
-      "lead": "A muscle cell activates fatty acids and transports long chains into mitochondria. Each cycle shortens a chain by two carbon atoms. The name β-oxidation tells you where a key reaction takes place. Starting from C1 at the acid end, C2 is also called α and C3 is called β. Oxidation takes place at this third carbon.",
-      "body": "Each two-carbon unit is attached to a carrier called coenzyme A. Together they form acetyl-CoA. The cell can break down the two-carbon unit further in the citric acid cycle. Both β-oxidation and the citric acid cycle supply electrons to the respiratory chain. The cell uses the energy released to make ATP.",
-      "task": "Start with 16 carbon atoms and run six cycles. Four carbons remain. How many acetyl-CoA molecules does the final cycle produce?",
-      "insight": [
-        "Why do seven cycles give eight units?",
-        "Splitting the last four-carbon chain yields two pairs at once. A saturated chain with an even number n of carbon atoms gives n/2 acetyl-CoA in n/2 − 1 cycles. The model counts only carbons from the fatty acid, excluding the carrier’s carbon atoms."
-      ],
-      "detail": [
-        "Where does the oxygen in the net equation come from?",
-        "The equation describes complete oxidation of the free fatty acid. The citric acid cycle and respiratory chain contribute to the final products CO₂ and H₂O. For C₁₆H₃₂O₂ the products contain 48 oxygen atoms in total. The acid supplies two. The remaining 46 come from respiration as 23 O₂. The overall balance spans many reactions beyond β-oxidation."
-      ]
+    "oxidation": {
+      "task": "Start with 16 carbon atoms and run six cycles. Four carbons remain. How many acetyl-CoA molecules does the final cycle produce?"
     },
-    {
-      "short": "Fat in a portion",
-      "title": "What changes when some butter is replaced with oil?",
-      "lead": "On a food label, the amount listed as saturates is already included in total fat. Two entries from the Norwegian food composition table Matvaretabellen let you examine the amount and composition of fat separately.",
-      "body": "First keep the weight of the ingredients constant. In these entries 100 g of butter contains 82 g of fat and 100 g of rapeseed oil contains 99 g. The weight of butter includes water. A swap by weight therefore changes total fat too.",
-      "task": "Select 20 g and compare butter alone with rapeseed oil alone. What happens to total fat and to saturated fatty acids? Then try equal weights of both.",
-      "insight": [
-        "What do the two lines tell you together?",
-        "The 20 g portion of butter contains 16.4 g of fat and 10.4 g of saturated fatty acids. For 20 g of rapeseed oil the figures are 19.8 g and 1.46 g. Total fat rises in this comparison while saturated fatty acids fall."
-      ],
-      "detail": [
-        "Calculation and data",
-        "For each ingredient, grams per portion = grams per 100 g × portion weight / 100 g. The two contributions are added before rounding. The fatty acid classes come from individual table entries. Glycerol and separately reported trans fatty acids are among the reasons they do not sum exactly to total fat. The energy from fat uses the EU labelling factors 37 kJ/g and 9 kcal/g. It excludes other nutrients. Actual products can vary."
-      ]
+    "portion": {
+      "task": "Select 20 g and compare butter alone with rapeseed oil alone. What happens to total fat and to saturated fatty acids? Then try equal weights of both."
     }
-  ]
+  }
 }

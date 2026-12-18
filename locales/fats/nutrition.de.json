@@ -1,0 +1,316 @@
+[
+  {
+    "id": "essential",
+    "short": "Essenzielle Fettsäuren",
+    "title": "Warum braucht dein Körper Fettsäuren aus der Nahrung, wenn er selbst Fett bilden kann?",
+    "lead": "Deine Zellen können Palmitat aufbauen und die Kette verlängern. Doch für manche Aufgaben kommt es darauf an, an welchen Stellen die Kette Doppelbindungen trägt.",
+    "body": "Fettsäuren, die dein Körper braucht und über die Nahrung aufnehmen muss, heißen essenziell. Dazu gehören Linolsäure (LA) aus der Omega-6-Familie und α-Linolensäure (ALA) aus der Omega-3-Familie.",
+    "steps": [
+      [
+        "Zwei fehlende Enzyme",
+        "Ein Enzym, das eine Doppelbindung in eine Fettsäurekette einführt, heißt Desaturase. Die menschliche Δ9-Desaturase kann aus einer Stearinsäurekette eine Ölsäurekette machen. Vom Carboxylende aus liegt die neue Doppelbindung zwischen C9 und C10. Für Linolsäure bräuchte die Kette eine weitere bei Δ12, für α-Linolensäure zusätzlich eine bei Δ15. Uns fehlen die passenden Desaturasen für diese beiden Schritte."
+      ],
+      [
+        "Die Omega-Familie bleibt erhalten",
+        "Mit einer Kette aus der Nahrung können deine Zellen weiterarbeiten. Sie können am Carboxylende zwei C-Atome anfügen und auf dieser Seite der vorhandenen Doppelbindungen weitere einführen. Der Abstand der ersten Doppelbindung vom Methylende bleibt dabei gleich. So kann aus Linolsäure die längere Omega-6-Fettsäure Arachidonsäure entstehen."
+      ],
+      [
+        "Von der Vorstufe zum Membranbaustein",
+        "Aus ALA entsteht über mehrere Schritte Eicosapentaensäure (EPA, 20:5 n−3) und daraus Docosahexaensäure (DHA, 22:6 n−3). Nur ein kleiner Teil der ALA durchläuft diese Umwandlung. Besonders viel DHA steckt in den Phospholipiden der Netzhaut im Auge. Die Angabe „Omega-3“ allein verrät dir also noch nicht, welches Molekül vorliegt."
+      ]
+    ],
+    "example": [
+      "Welche Omega-3-Fettsäure liefert Rapsöl?",
+      "Die norwegische Lebensmitteltabelle Matvaretabellen nennt je 100 g Rapsöl 7,7 g ALA und jeweils 0 g EPA und DHA. In 10 g dieses Öls stecken damit 7,7 g × 0,10 = 0,77 g ALA. Wie viel DHA eine Person daraus bildet, lässt sich an der Tabelle allein nicht ablesen."
+    ],
+    "check": [
+      "Eine Kette mit 18 C-Atomen hat ihre letzte Doppelbindung vom Carboxylende aus bei Δ12. Wo liegt sie nach Verlängerung um zwei C-Atome, und zu welcher Familie gehört die Kette dann?",
+      "Die Position verschiebt sich auf Δ14. Vom Methylende gerechnet bleibt der Abstand gleich, denn 20 − 14 = 18 − 12 = 6. Die Kette gehört weiter zur Omega-6-Familie."
+    ],
+    "related": [
+      [
+        "Pflanzenphysiologie",
+        "Pflanzen besitzen Δ12- und Δ15-Desaturasen. Damit lässt sich erklären, wie beide essenziellen Fettsäuren im Samen einer Rapspflanze entstehen."
+      ],
+      [
+        "Sinnesphysiologie",
+        "Die lichtempfindlichen Zellen der Netzhaut tragen viele dicht gestapelte Membranen. An ihnen lässt sich untersuchen, welche Rolle DHA beim Sehen spielt."
+      ]
+    ],
+    "sources": [
+      [
+        "Sidorkiewicz (2024) · Umwandlung mehrfach ungesättigter Fettsäuren, Abschnitt 2",
+        "https://www.mdpi.com/2072-6643/16/22/3937"
+      ],
+      [
+        "NIH Office of Dietary Supplements · Omega-3 Fatty Acids",
+        "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
+      ],
+      [
+        "Matvaretabellen · Fettsäuren in Rapsöl",
+        "https://www.matvaretabellen.no/en/oil-rapeseed/"
+      ]
+    ]
+  },
+  {
+    "id": "labels",
+    "short": "Nährwertangaben",
+    "title": "Wie kann Butter zu 82 % aus Fett bestehen und daraus 99 % ihrer Energie beziehen?",
+    "lead": "In 100 g Butter stecken laut Matvaretabellen 82 g Fett. Das sind 82 % der Masse. Auch das Wasser in der Butter wiegt etwas, liefert aber keine Energie.",
+    "body": "Für einen Prozentwert teilst du einen Teil durch das Ganze und multiplizierst mit 100. Was dabei als Ganzes zählt, hängt von deiner Frage ab.",
+    "steps": [
+      [
+        "Die Zeile „davon“ lesen",
+        "In der EU beziehen sich die Nährwertangaben normalerweise auf 100 g oder 100 ml des Lebensmittels. Unter „Fett“ steht „davon gesättigte Fettsäuren“. In unserer Butter sind das 52 g je 100 g. Sie sind in den 82 g Fett bereits enthalten. Würdest du beide Zahlen addieren, würdest du die gesättigten Fettsäuren doppelt zählen."
+      ],
+      [
+        "Den Anteil an den Fettsäuren bestimmen",
+        "Die ausführliche Tabelle führt vier Gruppen getrennt auf. Gesättigte, einfach ungesättigte, mehrfach ungesättigte und trans-Fettsäuren ergeben hier 52 + 19,8 + 1,8 + 2,4 = 76 g. Davon sind 52 ÷ 76 × 100 ≈ 68,4 % gesättigt. Die 76 g bleiben unter der Gesamtfettmenge. Schon ein Triglycerid enthält außer den Fettsäureresten auch das Glyceringerüst."
+      ],
+      [
+        "Energie aus Fett berechnen",
+        "Kilojoule (kJ) und Kilokalorien (kcal) sind zwei Energieeinheiten. Für die EU-Kennzeichnung rechnest du pro Gramm Fett mit 37 kJ beziehungsweise 9 kcal. Rechne beide Werte direkt aus der Fettmenge aus, da die Faktoren gerundet sind. Die Angabe für das gesamte Lebensmittel umfasst auch die Energie aus anderen Nährstoffen."
+      ]
+    ],
+    "example": [
+      "Energieanteil von Fett in Butter",
+      "82 g Fett liefern rechnerisch 82 × 37 = 3 034 kJ oder 82 × 9 = 738 kcal. Für 100 g Butter nennt die Tabelle insgesamt 744 kcal. Der Energieanteil aus Fett beträgt somit 738 ÷ 744 × 100 ≈ 99,2 %."
+    ],
+    "check": [
+      "Eine Suppe liefert je 100 g insgesamt 90 kcal und enthält 4 g Fett, davon 1 g gesättigte Fettsäuren. Wie groß ist der Energieanteil aus Fett?",
+      "Die 4 g Fett liefern 4 × 9 = 36 kcal. Das sind 36 ÷ 90 × 100 = 40 % der Energie. Die Masse der gesättigten Fettsäuren ist in den 4 g schon enthalten."
+    ],
+    "related": [
+      [
+        "Prozentrechnung",
+        "Der Grundwert steht im Nenner des Bruchs. Schreibst du seine Einheit dazu, erkennst du, ob du eine Masse durch eine Masse oder eine Energie durch eine Energie teilst."
+      ]
+    ],
+    "sources": [
+      [
+        "Verordnung (EU) Nr. 1169/2011 · Artikel 30 bis 32 und Anhänge XIV und XV",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ],
+      [
+        "Matvaretabellen · Butter",
+        "https://www.matvaretabellen.no/en/butter/"
+      ],
+      [
+        "FAO · Food Composition Data, Anhang 5 zur Masse von Fett und Fettsäuren",
+        "https://www.fao.org/4/y4705e/y4705e22.htm"
+      ]
+    ]
+  },
+  {
+    "id": "portion",
+    "short": "Fett in einer Portion",
+    "title": "Wie viel Fett steckt in einer Mischung aus Butter und Rapsöl?",
+    "lead": "Für ein Gericht wiegst du insgesamt 20 g Butter und Rapsöl ab. Schon das Verhältnis der beiden Zutaten entscheidet darüber, wie viel Fett die Portion enthält.",
+    "body": "Wir rechnen mit zwei Einträgen aus der norwegischen Lebensmitteltabelle Matvaretabellen. Je 100 g enthält die Butter 82 g Fett und das Rapsöl 99 g. Für einzelne Produkte können die Werte abweichen.",
+    "steps": [
+      [
+        "Von 100 g auf 20 g umrechnen",
+        "20 g sind ein Fünftel von 100 g. Für 20 g Butter nimmst du daher ein Fünftel von jeder Tabellenangabe. Du erhältst 82 ÷ 5 = 16,4 g Fett und aus 52 g gesättigten Fettsäuren je 100 g entsprechend 52 ÷ 5 = 10,4 g in der Portion."
+      ],
+      [
+        "Gleich viel Rapsöl abwiegen",
+        "Im Öl stehen den 99 g Fett nur 7,3 g gesättigte Fettsäuren je 100 g gegenüber. In 20 g stecken also 19,8 g Fett und 1,46 g gesättigte Fettsäuren. Bei gleicher Portionsmasse steigt die Fettmenge um 3,4 g, während die Menge gesättigter Fettsäuren um 8,94 g sinkt."
+      ],
+      [
+        "Beide Zutaten zusammenrechnen",
+        "Bei einer Mischung zählt für jede Zutat ihr eigenes Gewicht. Wenn 25 % der 20 g auf Rapsöl entfallen, rechnest du für das Öl mit 5 g und für die Butter mit den übrigen 15 g. Multipliziere jeden Tabellenwert mit der jeweiligen Zutatenmasse geteilt durch 100 g. Addiere die Beiträge derselben Nährstoffzeile und runde erst am Ende."
+      ]
+    ],
+    "example": [
+      "Je 10 g Butter und Rapsöl",
+      "Jede Zutat liefert ein Zehntel ihres Wertes je 100 g. Das ergibt 8,2 + 9,9 = 18,1 g Fett und 5,2 + 0,73 = 5,93 g gesättigte Fettsäuren. Aus dem Fett stammen rund 670 kJ oder 163 kcal. Weil beide Zutaten gleich viel wiegen, liegt jeder Wert genau in der Mitte zwischen den ungerundeten Werten der beiden reinen Portionen."
+    ],
+    "check": [
+      "Eine Mischung aus Butter und Rapsöl wiegt 30 g. Ein Drittel davon ist Rapsöl. Wie viel Fett steckt insgesamt in der Mischung?",
+      "Ein Drittel von 30 g sind 10 g Rapsöl. Es bleiben 20 g Butter. Die Butter liefert 20 × 0,82 = 16,4 g Fett, das Öl 10 × 0,99 = 9,9 g. Zusammen sind das 26,3 g Fett."
+    ],
+    "related": [
+      [
+        "Gewichtetes Mittel",
+        "Der Fettgehalt je 100 g einer Mischung ist ein Mittelwert der beiden Fettgehalte. Die Massenanteile der Zutaten bestimmen, wie stark jeder Wert in das Ergebnis eingeht."
+      ]
+    ],
+    "sources": [
+      [
+        "Matvaretabellen · Butter",
+        "https://www.matvaretabellen.no/en/butter/"
+      ],
+      [
+        "Matvaretabellen · Rapsöl",
+        "https://www.matvaretabellen.no/en/oil-rapeseed/"
+      ],
+      [
+        "Verordnung (EU) Nr. 1169/2011 · Anhang XIV zur Berechnung der Energie",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ]
+    ]
+  },
+  {
+    "id": "exchange",
+    "short": "Gleiche Energie",
+    "title": "Wie viel Rapsöl ersetzt 20 g Butter bei gleicher Energie?",
+    "lead": "Wenn du 20 g Butter durch 20 g Rapsöl ersetzt, steigt die Fettmenge von 16,4 auf 19,8 g. Die zusätzlichen 3,4 g Fett liefern rechnerisch 30,6 kcal.",
+    "body": "Ob das für deinen Vergleich eine Rolle spielt, hängt von der Frage ab. Für ein Rezept kann das Gewicht entscheidend sein. In einer Ernährungsstudie will man oft die Energiezufuhr konstant halten. Einen Austausch bei gleicher Energie nennt man isoenergetisch.",
+    "steps": [
+      [
+        "Die Energie aus Fett konstant halten",
+        "Für beide Zutaten gelten 9 kcal je Gramm Fett. Sollen aus Fett jeweils 16,4 × 9 = 147,6 kcal stammen, brauchst du auch im zweiten Fall 16,4 g Fett. Jedes Gramm Rapsöl enthält laut Tabelle 0,99 g Fett. Teile daher die gewünschte Fettmenge durch 0,99. Du erhältst rund 16,57 g Rapsöl."
+      ],
+      [
+        "Die Fettsäuren vergleichen",
+        "Die Butter liefert 10,4 g gesättigte Fettsäuren. Für die angepasste Ölportion ergeben sich 16,57 × 0,073 ≈ 1,21 g. Zugleich ändern sich die Mengen einfach und mehrfach ungesättigter Fettsäuren. Ein Vergleich beider Lebensmittel erfasst all diese Änderungen zusammen. Welchen Anteil eine einzelne Fettsäure an einer gemessenen Wirkung hat, bleibt offen."
+      ],
+      [
+        "Die gesamte Energie konstant halten",
+        "Auch Eiweiß und Kohlenhydrate tragen zur Energie bei. Deshalb ergibt sich mit der Gesamtenergie ein etwas anderes Ergebnis. Laut Tabelle liefern 100 g Butter 744 kcal und 100 g Rapsöl 892 kcal. Für einen Austausch bei gleicher Kalorienzahl verwendest du jetzt diese beiden Werte."
+      ]
+    ],
+    "example": [
+      "Die gleiche Kalorienzahl für beide Zutaten",
+      "20 g Butter liefern 0,20 × 744 = 148,8 kcal. Ein Gramm Öl liefert 892 ÷ 100 = 8,92 kcal. Bei sonst unverändertem Rezept brauchst du also 148,8 ÷ 8,92 ≈ 16,68 g Öl. Der kleine Unterschied zu 16,57 g entsteht, weil du eine andere Größe konstant hältst."
+    ],
+    "check": [
+      "In einem Rechenmodell sollen 8 g reines Fett durch verdauliche Stärke mit 4 kcal je Gramm ersetzt werden. Wie viel Stärke liefert gleich viele Kilokalorien?",
+      "8 g Fett liefern 8 × 9 = 72 kcal. Für diese Energie brauchst du 72 ÷ 4 = 18 g Stärke. 8 g Stärke würden nur 32 kcal liefern."
+    ],
+    "related": [
+      [
+        "Versuchsplanung",
+        "Eine Kontrollvariable hältst du im Vergleich konstant. Bei gleicher Energie kannst du untersuchen, was sich beim Wechsel der Energiequelle verändert."
+      ],
+      [
+        "Lineare Gleichungssysteme",
+        "Nenne die Gramm Butter x und die Gramm Öl y. Dann stecken 0,82x + 0,99y Gramm Fett und 0,52x + 0,073y Gramm gesättigte Fettsäuren in der Mischung. Gibst du beide Zielmengen vor, kannst du eine Gleichung nach y auflösen und diesen Ausdruck in die andere einsetzen."
+      ]
+    ],
+    "sources": [
+      [
+        "Matvaretabellen · Energie und Fettsäuren in Butter",
+        "https://www.matvaretabellen.no/en/butter/"
+      ],
+      [
+        "Matvaretabellen · Energie und Fettsäuren in Rapsöl",
+        "https://www.matvaretabellen.no/en/oil-rapeseed/"
+      ],
+      [
+        "Verordnung (EU) Nr. 1169/2011 · Anhang XIV zu Fett und Kohlenhydraten",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "Risiken vergleichen",
+    "title": "Was bedeutet ein um 17 % geringeres Risiko?",
+    "lead": "Wie viele Menschen erleben innerhalb einiger Jahre einen Herzinfarkt, einen Schlaganfall oder ein anderes Herz-Kreislauf-Ereignis? Den Anteil der Betroffenen in einer Gruppe über diesen Zeitraum nennen wir hier Risiko.",
+    "body": "Für eine systematische Übersichtsarbeit wählen Forschende Studien nach vorab festgelegten Kriterien aus. 2020 veröffentlichten Lee Hooper und ihr Team bei Cochrane eine solche Arbeit zur Frage, was sich ändert, wenn Menschen über mindestens zwei Jahre weniger gesättigte Fettsäuren essen.",
+    "steps": [
+      [
+        "Was die Studien verglichen",
+        "In den Studien entschied der Zufall über die Gruppenzuteilung. Diese Randomisierung soll andere Einflüsse im Mittel gleich verteilen. Die Vergleichsgruppe aß wie gewohnt oder nahm mehr gesättigte Fettsäuren auf. Als Ersatz dienten je nach Studie etwa mehrfach ungesättigte Fette oder Kohlenhydrate. Wie sich allein der Wechsel von Butter zu Rapsöl auswirkt, bleibt offen."
+      ],
+      [
+        "Was die Forschenden zählten",
+        "Für den kombinierten Endpunkt zählte, ob eine Person mindestens eines der festgelegten Herz-Kreislauf-Ereignisse erlebte. Dazu lieferten 12 Studien mit 53 758 Erwachsenen Daten. Teilt man das Risiko der Gruppe mit weniger gesättigten Fettsäuren durch das der Vergleichsgruppe, erhält man das Risikoverhältnis (RR). Bei gleichem Risiko wäre RR = 1."
+      ],
+      [
+        "Wie genau die Schätzung ist",
+        "Zusammen ergaben die Studien ein geschätztes RR von 0,83. Relativ zur Vergleichsgruppe sind das 1 − 0,83 = 0,17 oder 17 % weniger. Das 95-%-Konfidenzintervall von 0,70 bis 0,98 zeigt, welche Werte unter den statistischen Annahmen mit den Daten vereinbar sind. Das Intervall liegt ganz unter 1. Für die Sterblichkeit insgesamt fand sich hingegen kein klarer Unterschied (RR 0,96, Intervall 0,90 bis 1,03)."
+      ]
+    ],
+    "example": [
+      "Eine angenommene Vergleichsgruppe",
+      "Nimm für vier Jahre ein frei gewähltes Ausgangsrisiko von 100 je 1 000 Personen an. Nimmst du an, dass dasselbe RR auch hier gilt, erhältst du 100 × 0,83 = 83 je 1 000. Die Intervallgrenzen ergeben bei festem Ausgangsrisiko 70 bis 98 je 1 000. Der Schätzwert entspricht einem Rückgang von 10 % auf 8,3 %, also um 1,7 Prozentpunkte. Diese Zahlen sind ein Rechenbeispiel."
+    ],
+    "check": [
+      "Wie groß wäre der absolute Unterschied bei 200 Betroffenen je 1 000 in der Vergleichsgruppe und demselben RR von 0,83?",
+      "200 × 0,83 = 166. Das wären 34 Betroffene weniger je 1 000 oder 3,4 Prozentpunkte. Bei doppeltem Ausgangsrisiko verdoppelt sich hier der absolute Unterschied."
+    ],
+    "related": [
+      [
+        "Statistische Inferenz",
+        "Würde man die Untersuchung unter denselben Modellannahmen sehr oft wiederholen, enthielten etwa 95 % der so berechneten Konfidenzintervalle den wahren Wert."
+      ],
+      [
+        "Metaanalyse",
+        "Die statistische Zusammenführung mehrerer Studien gewichtet ihre Schätzungen unter anderem nach deren Genauigkeit. Unterschiedliche Ergebnisse der Einzelstudien können hinter dem gemeinsamen Schätzwert verborgen bleiben."
+      ]
+    ],
+    "sources": [
+      [
+        "Hooper et al. (2020) · Cochrane, deutschsprachige Zusammenfassung",
+        "https://www.cochrane.org/de/evidence/CD011737_effect-cutting-down-saturated-fat-we-eat-our-risk-heart-disease"
+      ],
+      [
+        "Hooper et al. (2020) · Cochrane, Studienzahlen und Risikoverhältnisse",
+        "https://www.cochrane.org/evidence/CD011737_effect-cutting-down-saturated-fat-we-eat-our-risk-heart-disease"
+      ],
+      [
+        "Cochrane Handbook · Kapitel 15 zur Auswertung und Interpretation",
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15"
+      ]
+    ]
+  },
+  {
+    "id": "conclusion",
+    "short": "Zwei Frühstücke",
+    "title": "Was verrät ein Blutwert zwei Stunden nach dem Frühstück?",
+    "lead": "Zwei Frühstücke unterscheiden sich durch eine Zutat. Zu demselben Brot gibt es einmal 20 g Butter (A) und einmal rund 16,57 g Rapsöl (B). Beide Zutaten liefern je 16,4 g Fett, aber sehr unterschiedliche Mengen gesättigter Fettsäuren.",
+    "body": "In einem gedachten Versuch untersuchst du, wie sich die Konzentration der Triglyceride im Blutplasma nach beiden Mahlzeiten verändert. Die folgenden Messwerte sind erfunden.",
+    "steps": [
+      [
+        "Jede Person mit sich selbst vergleichen",
+        "Alle Teilnehmenden erhalten an zwei getrennten Tagen beide Frühstücke in zufälliger Reihenfolge. Das nennt man eine randomisierte Crossover-Studie. Zwischen den Terminen lässt du genug Zeit, damit die erste Mahlzeit die zweite Messung nicht mehr beeinflusst. Halte Abendessen, Fastendauer und Bewegung vor beiden Terminen möglichst gleich."
+      ],
+      [
+        "Den Weg der Fettsäuren verfolgen",
+        "Eine Lipase spaltet im Dünndarm Esterbindungen. Die Darmzellen nehmen die Spaltprodukte auf und bauen daraus erneut Triglyceride auf. Chylomikronen bringen sie über die Lymphe ins Blut. Auch die Leber liefert Triglyceride in VLDL. Gleichzeitig spaltet die Lipoproteinlipase Triglyceride aus beiden Teilchensorten. Ein niedrigerer Messwert könnte also auf langsameren Zustrom oder schnelleren Abbau zurückgehen."
+      ],
+      [
+        "Den Zeitpunkt berücksichtigen",
+        "Du misst vor dem Essen sowie zwei und vier Stunden danach. Die Einheit mmol/L bedeutet Millimol pro Liter. Ein Millimol ist ein Tausendstel Mol. Für A misst du bei einer Person erst 1,0, dann 1,6 und schließlich 1,4 mmol/L. Für B sind es erst 1,0, dann 1,4 und schließlich 1,6 mmol/L. Nach zwei Stunden liegt A höher, nach vier Stunden B."
+      ],
+      [
+        "Den ganzen Zeitraum vergleichen",
+        "Lege vorab fest, dass du die Fläche zwischen der Messkurve und dem Ausgangswert über vier Stunden vergleichst. Ziehe zuerst den Ausgangswert ab. Nimmst du zwischen zwei Messungen einen geraden Verlauf an, ist die mittlere Höhe der Durchschnitt beider Randwerte. Multipliziere diese Höhe mit der Zeitspanne und addiere die Teilflächen. Das ist die Trapezregel."
+      ]
+    ],
+    "example": [
+      "Vier Stunden nach Frühstück A",
+      "Nach Abzug des Ausgangswerts bleiben 0,0 mmol/L, 0,6 mmol/L und 0,4 mmol/L. In den ersten zwei Stunden beträgt die Fläche (0 + 0,6) ÷ 2 × 2 = 0,6. Danach kommen (0,6 + 0,4) ÷ 2 × 2 = 1,0 hinzu. Zusammen sind das 1,6 mmol·h/L. Ein kurzer Gipfel zwischen zwei Messungen könnte unentdeckt bleiben."
+    ],
+    "check": [
+      "Welche Fläche ergibt sich für B, wenn du erst 1,0, dann 1,4 und zuletzt 1,6 mmol/L misst, jeweils im Abstand von zwei Stunden? Was sagt der Vergleich über Herzinfarkte aus?",
+      "Nach Abzug des Ausgangswerts bleiben 0,0 mmol/L, 0,4 mmol/L und 0,6 mmol/L. Die Teilflächen ergeben 0,4 + 1,0 = 1,4 mmol·h/L. Das ist für diese Person die kleinere geschätzte Fläche. Für eine Aussage über Herzinfarkte müsste eine Studie viele Menschen länger beobachten und tatsächliche Ereignisse erfassen."
+    ],
+    "related": [
+      [
+        "Numerische Integration",
+        "Die Trapezregel nähert eine Fläche mit wenigen Messpunkten an. Weitere Messwerte in schnell veränderlichen Abschnitten können die Schätzung verbessern."
+      ],
+      [
+        "Gepaarte Daten",
+        "Berechne für jede Person die Differenz ihrer beiden Flächen. Aus diesen Differenzen kannst du die mittlere Veränderung in der Gruppe und ihre Unsicherheit schätzen."
+      ]
+    ],
+    "sources": [
+      [
+        "Bozzetto et al. (2020) · Fetttransport nach einer Mahlzeit",
+        "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2020.00337/full"
+      ],
+      [
+        "Svensson et al. (2011) · Reale Crossover-Studie mit anderen Mahlzeiten und Messzeiten",
+        "https://link.springer.com/article/10.1186/1476-511X-10-106"
+      ],
+      [
+        "Hooper et al. (2020) · Langzeitstudien zu Herz-Kreislauf-Ereignissen",
+        "https://www.cochrane.org/de/evidence/CD011737_effect-cutting-down-saturated-fat-we-eat-our-risk-heart-disease"
+      ]
+    ]
+  }
+]

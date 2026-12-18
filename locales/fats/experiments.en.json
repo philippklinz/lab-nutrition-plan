@@ -1,0 +1,72 @@
+{
+  "acid": [
+    "What happens to the ratio when pH rises by one unit? The example uses butyric acid in dilute solution with pKₐ = 4.8.",
+    "pH",
+    "Ratio of –COO⁻ to –COOH",
+    "Fraction –COO⁻",
+    "Fraction –COOH"
+  ],
+  "emulsion": [
+    "Divide a drop of radius 1 mm into equally sized spheres. What happens to the total surface area when you halve the radius? The volume of oil is constant.",
+    "Divide the radius by",
+    "Droplets",
+    "Radius of each drop",
+    "Relative surface area",
+    "One drop",
+    "After division"
+  ],
+  "delivery": [
+    "Label some of the 600 mg of triglycerides in 3 L of plasma. Incoming molecules are unlabelled. Find two settings that keep the pool constant. How quickly does the label disappear in each case?",
+    "Input I",
+    "Rate k",
+    "Removal at 600 mg",
+    "Rate of change at 600 mg",
+    "Steady-state pool",
+    "Steady concentration",
+    "Label remaining (%)",
+    "Hours"
+  ],
+  "yield": [
+    "Add two carbon atoms to a saturated fatty acid. Where does the extra yield come from? Values are ATP equivalents. Activation costs two of the total.",
+    "Carbon atoms",
+    "From NADH",
+    "From FADH₂",
+    "Directly via GTP",
+    "Net after activation"
+  ],
+  "labels": [
+    "Adjust the weight of butter. What fraction of the energy comes from fat in 10 g and in 100 g? Saturated fatty acids already count towards total fat.",
+    "Butter",
+    "Fat",
+    "Of which saturates",
+    "Energy from fat",
+    "Total energy"
+  ],
+  "exchange": [
+    "Replace butter with rapeseed oil. The first four rows match fat mass. The last row matches total energy in kcal. How much do the two oil quantities differ?",
+    "Initial butter mass",
+    "Fat in either serving",
+    "Oil for equal fat",
+    "Saturates in butter",
+    "Saturates in oil",
+    "Oil for equal kcal"
+  ],
+  "evidence": [
+    "Try different hypothetical four-year baseline risks. All risks are per 1,000 people. The dot marks the estimate using a risk ratio of 0.83. The line uses the limits of its 95% confidence interval at a fixed baseline.",
+    "Baseline per 1,000",
+    "Estimate per 1,000",
+    "Fewer per 1,000",
+    "At RR = 0.70",
+    "At RR = 0.98",
+    "Estimate and 95% confidence interval"
+  ],
+  "conclusion": [
+    "Select one of the three sampling times. Does the ranking of the two breakfasts stay the same? These are invented observations. No data are available between them.",
+    "Time since breakfast",
+    "A · Butter",
+    "B · Rapeseed oil",
+    "Difference A − B",
+    "Triglycerides in mmol/L",
+    "Hours"
+  ]
+}

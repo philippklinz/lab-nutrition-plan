@@ -3,14 +3,10 @@
   "label": "Labor 05 / Fette",
   "footer": "Ernährung / 05 Fette",
   "back": "Zur Übersicht",
-  "headline": "Warum ist Butter fest und Rapsöl",
-  "accent": "flüssig?",
-  "afterAccent": "",
-  "intro": "Stell beides bei 20 °C auf den Tisch. Die Butter wird weich, ein Stück davon behält aber seine Form. Das Öl fließt schon beim kleinsten Kippen. Ein Teil der Erklärung steckt in der Stellung zweier Wasserstoffatome.",
+  "headline": "Was ist",
+  "accent": "Fett?",
+  "intro": "Butter und Rapsöl bestehen zum größten Teil aus Fett. Was steckt in einem einzelnen Fettmolekül? Wie hängt seine Form damit zusammen, dass Butter streichfähig ist und Öl fließt? Folge einer Fettsäure vom Frühstück bis in die Muskelzelle.",
   "descriptionArt": "Ein Stück Butter und ein Messbecher mit Rapsöl bei 20 °C. Unter der Butter liegt ein Netz aus Fettkristallen, unter dem Öl liegen bewegliche Moleküle.",
-  "noScript": "Alle Zeichnungen, Erklärungen und Rechenbeispiele sind auch ohne JavaScript lesbar. Mit JavaScript kannst du die Ansichten wechseln und die vier Versuche durchführen.",
-  "read": "Quellen und Vertiefung",
-  "reset": "Zurücksetzen",
   "links": [
     "Labor 04 · Bindungen und Wasser",
     "Labor 01 · Bauchspeicheldrüse",
@@ -106,12 +102,17 @@
     "Energie aus Fett",
     "Alle Balken beziehen sich auf die gewählte Lebensmittelmenge."
   ],
-  "chapters": [
-    {
-      "short": "Butter und Öl",
-      "title": "Was hält ein Stück Butter zusammen?",
-      "lead": "Schneidest du durch Butter, bleibt die Schnittfläche stehen. Dabei ist selbst in fester Butter ein Teil des Fetts flüssig. Wie kann eine Flüssigkeit ihre Form behalten?",
-      "body": "Beim Abkühlen ordnen sich manche Fettmoleküle zu kleinen Kristallen. Viele dieser Kristalle bilden ein zusammenhängendes Gerüst. In seinen Zwischenräumen sitzt flüssiges Fett. In der Butter sind darin auch feine Wassertröpfchen verteilt.",
+  "path": "30 Kapitel · 3 Abschlusstests",
+  "parts": [
+    "Bausteine und Bindungen",
+    "Form und Eigenschaften",
+    "Vom Darm ins Gewebe",
+    "Speichern und umsetzen",
+    "Ernährung und Evidenz"
+  ],
+  "testTitle": "Wie gut verstehst du Fette?",
+  "activities": {
+    "samples": {
       "task": "Vergleiche bei gleicher Temperatur das Innere der Butter mit dem Öl. Achte auf die hellen Verbindungen zwischen den Kristallen.",
       "views": [
         [
@@ -124,17 +125,9 @@
           "Die Moleküle wechseln ihre Nachbarn",
           "Bei 20 °C ist gewöhnliches Rapsöl flüssig. Die Moleküle können aneinander vorbeigleiten. Im Ausschnitt fehlt ein tragendes Kristallnetz."
         ]
-      ],
-      "insight": [
-        "Warum schmilzt Butter über einen Temperaturbereich?",
-        "In beiden Lebensmitteln stecken viele verschiedene Fettmoleküle. Je nach Zusammensetzung und Anordnung der Kristalle schmelzen sie bei unterschiedlichen Temperaturen. Um zu verstehen, woher diese Unterschiede kommen, schauen wir uns ein einzelnes Molekül an."
       ]
     },
-    {
-      "short": "Aufbau eines Fettes",
-      "title": "Wie passen drei Ketten an ein Molekül?",
-      "lead": "Der größte Teil des Nahrungsfetts besteht aus Triglyceriden. Der Name verrät den Bauplan. Ein kleines Glycerinmolekül bietet drei Stellen, an denen jeweils eine Fettsäure gebunden sein kann.",
-      "body": "Eine Fettsäure hat eine Kette aus Kohlenstoffatomen. An einem Ende sitzt die Carboxylgruppe COOH, am anderen eine Methylgruppe CH₃. Das Carboxylende bildet mit einer OH-Gruppe des Glycerins eine Esterbindung.",
+    "glycerol": {
       "task": "Folge der türkisen Markierung. Suche die drei OH-Gruppen des Glycerins und dann die Sauerstoffbrücken im fertigen Triglycerid.",
       "views": [
         [
@@ -152,32 +145,12 @@
           "Drei Esterbindungen",
           "Die drei türkisen O-Atome verbinden das Glyceringerüst über je eine Estergruppe mit einem Fettsäurerest. Die drei Ketten dürfen unterschiedlich lang sein und unterschiedliche Doppelbindungen enthalten."
         ]
-      ],
-      "insight": [
-        "Wo sind die übrigen Atome geblieben?",
-        "Vergleichst du ein Glycerin und drei freie Fettsäuren mit dem Triglycerid, beträgt die Differenz drei H₂O. Für die vollständige Rückspaltung braucht man entsprechend drei Wassermoleküle. Das ist eine Atombilanz. In Zellen läuft der Aufbau über aktivierte Zwischenprodukte."
       ]
     },
-    {
-      "short": "Sättigung",
-      "title": "Womit ist eine Fettsäure gesättigt?",
-      "lead": "Mit Wasserstoff. Ein Kohlenstoffatom kann insgesamt vier Bindungen eingehen. Teilt es mit einem Nachbarn zwei Bindungen, bleibt an jedem dieser beiden C-Atome ein Platz weniger für Wasserstoff.",
-      "body": "Für die Sättigung zählen nur Doppelbindungen zwischen Kohlenstoffatomen, kurz C=C. Die Bindung C=O der Carboxylgruppe kommt auch in einer gesättigten Fettsäure vor. In der Kurzschreibweise 18:1 bedeutet die erste Zahl 18 C-Atome, die zweite eine C=C-Bindung. Die Zählung beginnt am Carboxylende mit C1.",
-      "task": "Halte die Kettenlänge bei 18. Erhöhe die Zahl der Doppelbindungen von null auf drei. Wie viele H-Atome verschwinden je Schritt aus der Formel? Ändere danach nur die Kettenlänge.",
-      "insight": [
-        "Wie rechnet man das nach?",
-        "Eine freie gesättigte Fettsäure mit n C-Atomen hat hier die Formel CₙH₂ₙO₂. Für d Doppelbindungen zwischen C-Atomen bleiben 2n − 2d Wasserstoffatome. Bei 18:2 sind es 36 − 4 = 32. Die Formel verrät noch nichts über die Lage der Doppelbindungen."
-      ],
-      "detail": [
-        "Die Gruppen einzeln zählen",
-        "Die beiden Enden COOH und CH₃ liefern zusammen vier H-Atome. Von den n − 2 inneren Kohlenstoffatomen tragen 2d je ein H und die übrigen je zwei H. Das Modell zählt Gruppen einer unverzweigten, freien Fettsäure ohne Ringe oder unmittelbar aufeinanderfolgende Doppelbindungen. Die Reihenfolge der Gruppen in der Tabelle zeigt keine Bindungspositionen."
-      ]
+    "saturation": {
+      "task": "Halte die Kettenlänge bei 18. Erhöhe die Zahl der Doppelbindungen von null auf drei. Wie viele H-Atome verschwinden je Schritt aus der Formel? Ändere danach nur die Kettenlänge."
     },
-    {
-      "short": "Cis und trans",
-      "title": "Wie kann dieselbe Formel zwei Formen beschreiben?",
-      "lead": "Ölsäure und Elaidinsäure haben beide die Summenformel C₁₈H₃₄O₂. Bei beiden verbindet eine Doppelbindung das neunte mit dem zehnten C-Atom. Trotzdem liegen die beiden Kettenteile räumlich verschieden.",
-      "body": "Um eine C–C-Einfachbindung können sich die Kettenteile drehen. An einer C=C-Doppelbindung ist diese Drehung blockiert. Die beiden H-Atome an der Doppelbindung bleiben auf derselben Seite oder auf entgegengesetzten Seiten.",
+    "geometry": {
       "task": "Vergleiche die H-Atome an C9 und C10 und dann den Verlauf der goldenen Kette. Die gestrichelte Linie verlängert die Bindungsachse. Der Ausschnitt zeigt nur die Umgebung dieser Bindung.",
       "views": [
         [
@@ -195,32 +168,12 @@
           "Zwei Wasserstoffatome mehr",
           "In der gesättigten Stearinsäure sind C9 und C10 einfach verbunden. Jedes trägt jetzt zwei H-Atome. Die Ansicht zeigt eine mögliche gestreckte Anordnung der beweglichen Kette."
         ]
-      ],
-      "insight": [
-        "Was hat die Form mit dem Schmelzen zu tun?",
-        "Gestreckte Ketten können im Kristall über längere Strecken dicht nebeneinanderliegen. Viele schwache Anziehungskräfte wirken dann zusammen. Ein cis-Knick erschwert diese regelmäßige Packung. Das lässt sich an drei reinen Stoffen überprüfen."
       ]
     },
-    {
-      "short": "Schmelzpunkte",
-      "title": "Welche Probe schmilzt zuerst?",
-      "lead": "Wir betrachten drei getrennte Proben reiner, freier Fettsäuren. Alle haben 18 Kohlenstoffatome. Damit können wir den Einfluss der Doppelbindung und ihrer räumlichen Anordnung bei gleicher Kettenlänge vergleichen.",
-      "body": "Gold markiert den gerundeten Schmelzpunkt jeder Fettsäure, Weiß die gewählte Temperatur. Unterhalb des Schmelzpunkts ist die Probe fest, oberhalb flüssig. Direkt am Schmelzpunkt können beide Phasen nebeneinander bestehen.",
-      "task": "Beginne bei 0 °C und erwärme die Proben. Finde einen Bereich, in dem nur die cis-Form flüssig ist. Vergleiche anschließend 20 °C mit 50 °C.",
-      "insight": [
-        "Was erklärt das für die Butter?",
-        "Bei 20 °C liegt Ölsäure über ihrem Schmelzpunkt, Elaidinsäure und Stearinsäure liegen darunter. In Rapsöl kommen viele cis-ungesättigte Ketten vor. Butterfett enthält mehr gesättigte Ketten. Damit wird verständlich, warum Butter leichter ein Kristallnetz bildet."
-      ],
-      "detail": [
-        "Grenzen des Temperaturmodells",
-        "Die drei Richtwerte von rund 13, 45 und 69 °C gelten für die hier gewählten freien Fettsäuren. In einem Triglycerid wirken drei gebundene Ketten zusammen. Kristallform, Mischung und Abkühlverlauf beeinflussen das Schmelzen zusätzlich. Aus den drei Werten lässt sich kein Schmelzpunkt für ein Lebensmittel mitteln. Das Modell zeigt Gleichgewichtszustände ohne Zeitverlauf."
-      ]
+    "melting": {
+      "task": "Beginne bei 0 °C und erwärme die Proben. Finde einen Bereich, in dem nur die cis-Form flüssig ist. Vergleiche anschließend 20 °C mit 50 °C. Gold markiert den Schmelzpunkt, Weiß die gewählte Temperatur."
     },
-    {
-      "short": "Omega-Familien",
-      "title": "Warum zählt man plötzlich vom anderen Ende?",
-      "lead": "Bisher haben wir am Carboxylende mit C1 begonnen. Für den Namen einer Omega-Familie wechselst du die Blickrichtung. Du beginnst am Methylende und suchst von dort die erste C=C-Doppelbindung.",
-      "body": "Die Schreibweise Δ9 bezeichnet eine Bindung zwischen C9 und C10, vom Carboxylende gezählt. Bei 18 C-Atomen entspricht das vom anderen Ende aus den Positionen 9 und 10. Liegt eine weitere Doppelbindung näher am Methylende, bestimmt diese die Omega-Familie.",
+    "omega": {
       "task": "Lies die obere Skala von links und die untere von rechts. Welche Bindung liegt dem Methylende am nächsten? Sie ist türkis markiert.",
       "views": [
         [
@@ -238,17 +191,9 @@
           "18:3 n−3",
           "Eine dritte Doppelbindung bei Δ15 rückt näher ans Methylende. 18 − 15 = 3 ergibt Omega-3. Die 3 in 18:3 zählt dagegen sämtliche C=C-Bindungen."
         ]
-      ],
-      "insight": [
-        "Welche davon müssen wir mit der Nahrung aufnehmen?",
-        "Linolsäure und α-Linolensäure sind für Menschen essenziell. Uns fehlen die Enzyme, die in den entsprechenden Ausgangsketten die Doppelbindungen an Δ12 und Δ15 einführen. Beide Fettsäuren dienen unter anderem als Ausgangsstoffe für weitere Fettsäuren. Rapsöl liefert beide."
       ]
     },
-    {
-      "short": "Verdauung und Transport",
-      "title": "Wie kommt Fett durch eine wässrige Umgebung?",
-      "lead": "Im Dünndarm trifft Fett auf eine wasserreiche Flüssigkeit. Fett und Wasser mischen sich schlecht. Ein Verdauungsenzym in dieser Flüssigkeit erreicht zunächst vor allem die Oberfläche eines Fetttropfens.",
-      "body": "Gallensalze helfen, kleine Tröpfchen getrennt zu halten. Viele kleine Tröpfchen bieten bei gleichem Fettvolumen mehr Oberfläche als ein großer Tropfen. Dort kann die Lipase aus der Bauchspeicheldrüse die Esterbindungen spalten.",
+    "digestion": {
       "task": "Verfolge eine langkettige Fettsäure. Achte darauf, wann das Triglycerid zerlegt wird und wo ein neues entsteht.",
       "views": [
         [
@@ -276,45 +221,13 @@
           "Ankunft an der Kapillare",
           "An kleinen Blutgefäßen setzt die Lipoproteinlipase Fettsäuren aus den Triglyceriden frei. Muskeln können sie als Brennstoff nutzen, Fettzellen wieder als Triglyceride speichern. Die verbliebenen Partikel nimmt vor allem die Leber auf."
         ]
-      ],
-      "insight": [
-        "Was ist bei Glukose anders?",
-        "Glukose erreicht aus dem Darm über die Pfortader zuerst die Leber. In Chylomikronen verpackte Fette nehmen über die Lymphe einen anderen Weg in den Körperkreislauf. Kürzere Fettsäuren können auch direkt ins Pfortaderblut gelangen."
-      ],
-      "detail": [
-        "Wie viel Oberfläche gewinnen acht kleine Tropfen?",
-        "Stell dir einen kugelförmigen Tropfen mit Radius r vor. Sein Volumen ist 4πr³/3, seine Oberfläche 4πr². Bei halbem Radius hat jeder kleine Tropfen ein Achtel des Volumens und ein Viertel der Oberfläche. Acht solcher Tropfen enthalten gleich viel Fett und bieten zusammen die doppelte Oberfläche (8 × ¼ = 2). Die Geschwindigkeit der Spaltung hängt zusätzlich von den Bedingungen an der Grenzfläche ab."
       ]
     },
-    {
-      "short": "β-Oxidation",
-      "title": "Wie gewinnt der Muskel Energie aus einer langen Kette?",
-      "lead": "Die Muskelzelle aktiviert Fettsäuren und transportiert lange Ketten in die Mitochondrien. Dort verkürzt sich die Kette in jeder Runde um zwei C-Atome. Der Name β-Oxidation verrät, wo eine entscheidende Reaktion abläuft. Von C1 am Säureende aus heißt C2 auch α und C3 auch β. An diesem dritten C-Atom findet eine Oxidation statt.",
-      "body": "Die Zweiergruppe wird an einen Träger gebunden, das Coenzym A. Zusammen heißen sie Acetyl-CoA. Im Citratzyklus kann die Zelle die Zweiergruppe weiter abbauen. Die β-Oxidation und der Citratzyklus liefern Elektronen für die Atmungskette. Mit der dabei frei werdenden Energie bildet die Zelle ATP.",
-      "task": "Beginne mit 16 C-Atomen und führe sechs Runden durch. Es sind noch vier C-Atome übrig. Wie viele Acetyl-CoA entstehen in der letzten Runde?",
-      "insight": [
-        "Warum reichen sieben Runden für acht Einheiten?",
-        "Die letzte Viererkette liefert beim Teilen zwei Zweiergruppen zugleich. Für eine gesättigte Kette mit gerader C-Zahl n ergeben sich n/2 Acetyl-CoA in n/2 − 1 Runden. Das Modell bilanziert nur die Kohlenstoffatome der Fettsäure. Die C-Atome des Trägers zählen wir nicht mit."
-      ],
-      "detail": [
-        "Woher kommt der Sauerstoff in der Gesamtbilanz?",
-        "Die angezeigte Gleichung fasst den vollständigen Abbau der freien Fettsäure zusammen. Erst im Zusammenspiel mit Citratzyklus und Atmungskette entstehen die Endprodukte CO₂ und H₂O. Für C₁₆H₃₂O₂ braucht es insgesamt 48 O-Atome auf der Produktseite. Zwei bringt die Säure schon mit. Die übrigen 46 liefert die Atmung in Form von 23 O₂. Diese Bilanz ist keine einzelne Reaktion der β-Oxidation."
-      ]
+    "oxidation": {
+      "task": "Beginne mit 16 C-Atomen und führe sechs Runden durch. Es sind noch vier C-Atome übrig. Wie viele Acetyl-CoA entstehen in der letzten Runde?"
     },
-    {
-      "short": "Fett in einer Portion",
-      "title": "Was ändert sich, wenn ein Teil der Butter durch Öl ersetzt wird?",
-      "lead": "Auf einem Etikett steht unter „Fett“ die Zeile „davon gesättigte Fettsäuren“. Diese Menge gehört bereits zum Fett. Mit zwei Beispielen aus der norwegischen Lebensmitteltabelle Matvaretabellen kannst du Gesamtmenge und Zusammensetzung getrennt verfolgen.",
-      "body": "Wir halten zunächst das Gewicht der Zutaten gleich. 100 g Butter enthalten in diesen Tabelleneinträgen 82 g Fett, 100 g Rapsöl 99 g. Das Gewicht der Butter umfasst auch Wasser. Ein gleich schwerer Tausch verändert daher zugleich die Fettmenge.",
-      "task": "Stelle 20 g ein und vergleiche reine Butter mit reinem Rapsöl. Was passiert mit der Gesamtfettmenge und was mit den gesättigten Fettsäuren? Prüfe dann eine Mischung zu gleichen Teilen.",
-      "insight": [
-        "Was zeigen die beiden Zeilen zusammen?",
-        "Bei 20 g Butter sind es 16,4 g Fett und 10,4 g gesättigte Fettsäuren. Bei 20 g Rapsöl sind es 19,8 g Fett und 1,46 g gesättigte Fettsäuren. Der Gesamtfettgehalt steigt in diesem Vergleich, während die Menge gesättigter Fettsäuren sinkt."
-      ],
-      "detail": [
-        "Rechenweg und Datenbasis",
-        "Für jede Zutat gilt Gramm in der Portion = Gramm je 100 g × Portionsgewicht / 100 g. Die beiden Beiträge werden vor dem Runden addiert. Die Fettsäuregruppen stammen aus eigenen Tabellenzeilen. Unter anderem wegen des Glycerinanteils und separat erfasster trans-Fettsäuren ergeben sie keine exakte Summe des Gesamtfetts. Für den Energieanteil aus Fett verwenden wir die EU-Kennzeichnungsfaktoren 37 kJ/g und 9 kcal/g. Andere Nährstoffe sind darin nicht enthalten. Die Werte einzelner Produkte können abweichen."
-      ]
+    "portion": {
+      "task": "Stelle 20 g ein und vergleiche reine Butter mit reinem Rapsöl. Was passiert mit der Gesamtfettmenge und was mit den gesättigten Fettsäuren? Prüfe dann eine Mischung zu gleichen Teilen."
     }
-  ]
+  }
 }

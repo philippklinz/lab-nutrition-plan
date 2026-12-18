@@ -2,7 +2,8 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { readFileSync } = require('node:fs');
 const { join } = require('node:path');
-const { curves, peptide, translate, portions, balance, number, within } = require('../protein-model.js');
+const { curves, peptide, translate, portions, balance } = require('../protein-model.js');
+const { number, within } = require('../assessment.js');
 
 const close = (x,y) => assert.ok(Math.abs(x-y)<1e-8, `${x} ≠ ${y}`);
 test('each peptide bond accounts for one water equivalent', () => {

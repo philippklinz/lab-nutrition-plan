@@ -1,0 +1,308 @@
+[
+  {
+    "id": "storage",
+    "short": "Fat stores",
+    "title": "How does a stored fatty acid get back into the blood?",
+    "lead": "After a meal, a fat cell can take up fatty acids that lipoprotein lipase releases inside a blood vessel. Hours later, the same cell can release fatty acids into the blood.",
+    "body": "Think back to the oleic acid from rapeseed oil. The fat cell attaches it and two other fatty acids to a glycerol backbone. The new triglyceride joins many others in a lipid droplet inside the cell.",
+    "steps": [
+      [
+        "Signals reaching the droplet",
+        "Hormones are chemical messengers that travel through the blood to cells. Levels of one hormone, insulin, usually rise after a mixed meal. Insulin slows the breakdown of stored triglycerides, a process called lipolysis. This inhibition eases between meals. During exercise, adrenaline can stimulate lipolysis. It binds to specific proteins called receptors on the cell surface. A series of reactions then alters the coating of the droplet, giving lipases better access to the fat."
+      ],
+      [
+        "Three reactions inside the cell",
+        "A lipase called ATGL usually removes the first fatty acid, leaving two attached to glycerol. Hormone-sensitive lipase, or HSL, specialises in removing the second. Monoacylglycerol lipase removes the last one. Together the three reactions use three water molecules and release glycerol and three fatty acids."
+      ],
+      [
+        "Travelling with a blood protein",
+        "The cell can immediately re-esterify some of the fatty acids. If our oleic acid molecule enters the bloodstream, it binds temporarily to albumin, a water-soluble blood protein. This allows it to travel to a muscle. Here, a “free fatty acid” means one that is unesterified. It can still bind to albumin."
+      ]
+    ],
+    "example": [
+      "How much leaves the fat cell?",
+      "Suppose a cell completely hydrolyses ten triglycerides. It reuses twelve of the 30 fatty acids to make triglycerides. If all the others enter the blood, that leaves 18 for transport. This leaves open how many a muscle will break down."
+    ],
+    "check": [
+      "Lipoprotein lipase works normally, but ATGL inside a fat cell is inhibited. Which step can continue as usual and which slows down?",
+      "Inside the blood vessel, lipoprotein lipase can still release fatty acids from passing particles. At the lipid droplet inside the cell, the first step in breaking down a stored triglyceride slows down."
+    ],
+    "related": [
+      [
+        "Cell biology",
+        "A single layer of phospholipids coats a lipid droplet. Their water-repelling tails point inwards towards the fat."
+      ],
+      [
+        "Signal transduction",
+        "A messenger called cAMP relays the adrenaline signal inside the cell to an enzyme that attaches phosphate groups to proteins. One effect is a change in the droplet coating."
+      ]
+    ],
+    "sources": [
+      [
+        "Young and Zechner · Lipolysis in blood vessels and inside cells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3605461/"
+      ],
+      [
+        "Jönsson et al. · Hormonal control of lipolysis in human fat cells",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6792037/"
+      ]
+    ]
+  },
+  {
+    "id": "activation",
+    "short": "Activation",
+    "title": "Why does breaking down a fatty acid cost energy at first?",
+    "lead": "A muscle cell takes up palmitate, the negatively charged form of palmitic acid. Butter is one source of this saturated fatty acid with 16 carbon atoms.",
+    "body": "Before breakdown can begin, the cell attaches the fatty acid to a carrier and moves the fatty acid group into a mitochondrion. Mitochondria are structures inside the cell with an outer and an inner membrane. The space enclosed by the inner membrane is called the matrix.",
+    "steps": [
+      [
+        "A bond through sulphur",
+        "As in the intestinal cell, coenzyme A (CoA) serves as the carrier. It has an –SH group. S stands for sulphur. During activation, a bond forms between this sulphur and C1 of the fatty acid. Recall the ester group –C(=O)–O–. Replacing the bridging oxygen with sulphur gives a thioester, –C(=O)–S–. The part derived from the acid is called an acyl group. The whole molecule is called acyl-CoA."
+      ],
+      [
+        "The cost of activation",
+        "Adenosine triphosphate (ATP) carries three phosphate groups. Splitting ATP can drive other reactions. Here an enzyme temporarily links the fatty acid to the part containing one phosphate, adenosine monophosphate (AMP). The other two phosphates leave together as pyrophosphate, which then splits by hydrolysis. CoA takes up the acyl group, releasing AMP. Restoring ATP takes two phosphate additions. The first converts AMP to adenosine diphosphate (ADP), the second converts ADP to ATP. We count this cost as two ATP equivalents."
+      ],
+      [
+        "Across the inner membrane with carnitine",
+        "Long-chain acyl-CoA cannot cross this membrane directly. At the outer membrane, an enzyme called CPT1 transfers the acyl group to a carrier called carnitine. A transport protein moves this acylcarnitine into the matrix in exchange for free carnitine. There, an enzyme called CPT2 transfers the acyl group back to CoA. For palmitate, the two carrier-bound forms are called palmitoyl-CoA and palmitoylcarnitine."
+      ]
+    ],
+    "example": [
+      "Three chains from tripalmitin",
+      "Complete hydrolysis of one tripalmitin molecule yields three palmitate molecules. Activating them converts three ATP to three AMP. The cost is 3 × 2 = 6 ATP equivalents. The transfer via carnitine requires no second activation."
+    ],
+    "check": [
+      "You label only the sulphur atom of the CoA on the outside. Will the newly formed acyl-CoA in the matrix carry the label?",
+      "No. Only the acyl group moved onto carnitine. The sulphur in the new thioester came from CoA in the matrix."
+    ],
+    "related": [
+      [
+        "Membrane transport",
+        "In antiport, two substances move across a membrane in opposite directions. The exchange of loaded and free carnitine is one example."
+      ]
+    ],
+    "sources": [
+      [
+        "University of Utah · Fatty acid activation",
+        "https://library.med.utah.edu/NetBiochem/FattyAcids/faq/1_8a.html"
+      ],
+      [
+        "Malik · Activation and oxidation of fatty acids",
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_%28Malik%29/09%3A_Food_to_energy_metabolic_pathways/9.06%3A_Oxidation_of_fatty_acids"
+      ],
+      [
+        "Wanders et al. · Enzymes of the carnitine shuttle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2946543/"
+      ]
+    ]
+  },
+  {
+    "id": "oxidation",
+    "short": "β-Oxidation",
+    "title": "How can a cell take a carbon chain apart two carbons at a time?",
+    "lead": "Start counting along the fatty acid chain from the sulphur in acyl-CoA. C1 is the carbon attached to the sulphur. The next two carbons are also called α (alpha) and β (beta).",
+    "body": "A substance that gives up electrons is oxidised. The substance that accepts them is reduced. In the matrix, two such transfers prepare the chain for cleavage. One specifically oxidises the β carbon, C3. This gives the process its name, β-oxidation.",
+    "steps": [
+      [
+        "First a double bond, then an OH group",
+        "An enzyme removes one H each from C2 and C3 of the saturated chain, creating a trans double bond. An electron acceptor called FAD, bound to the enzyme, takes up two electrons and two H⁺ to form FADH₂. Water then adds across the double bond. C2 gains an H and C3 gains an OH group."
+      ],
+      [
+        "The second oxidation and cleavage",
+        "The –CH(OH)– group at C3 becomes –C(=O)–. A second acceptor, NAD⁺, takes up two electrons and one H⁺ to become NADH. Another H⁺ is released. The sulphur of a second CoA can now attack the new C=O group. An enzyme breaks the bond between C2 and C3 in the process. C1 and C2 form an acetyl group. Together with the original CoA, this makes acetyl-CoA. The remaining chain on the new CoA begins at the former C3."
+      ],
+      [
+        "Counting pairs and cuts",
+        "If an unbranched chain has an even number n of carbon atoms, it contains n/2 pairs. There are n/2 − 1 bonds between those pairs. Each round cuts the chain at one such bond. For a saturated chain, each round yields one NADH and one FADH₂."
+      ]
+    ],
+    "example": [
+      "Following stearic acid to the final products",
+      "Its 18 carbons yield nine acetyl-CoA in eight rounds. Further reactions complete the breakdown to carbon dioxide (CO₂) and water. The overall equation for the free acid is C₁₈H₃₆O₂ + 26 O₂ → 18 CO₂ + 18 H₂O. Count 36 + 18 = 54 oxygen atoms on the right. Two come from the acid and the other 52 from 26 O₂."
+    ],
+    "check": [
+      "An unbranched saturated chain contains twelve carbons. How many electron pairs are transferred to FAD and NAD⁺ in total during β-oxidation?",
+      "Six carbon pairs require five cuts. Each of the five rounds transfers two electron pairs, giving ten in total. Five go to FAD and five to NAD⁺."
+    ],
+    "related": [
+      [
+        "Organic chemistry",
+        "Oxidation of a secondary alcohol to a ketone explains how –CH(OH)– becomes a group with a C=O double bond."
+      ],
+      [
+        "Stoichiometry",
+        "A millimole (mmol) is one thousandth of a mole. A thousandth of that is a micromole (µmol) and a thousandth of a micromole is a nanomole (nmol). The numbers before the formulae also give the ratio of amounts in moles. So 1 mmol of stearic acid requires 26 mmol of O₂."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · The four steps of β-oxidation",
+        "https://openstax.org/books/organic-chemistry/pages/29-3-catabolism-of-triacylglycerols-b-oxidation"
+      ],
+      [
+        "Malik · Counting rounds of β-oxidation",
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_%28Malik%29/09%3A_Food_to_energy_metabolic_pathways/9.06%3A_Oxidation_of_fatty_acids"
+      ]
+    ]
+  },
+  {
+    "id": "cycle",
+    "short": "Cellular respiration",
+    "title": "Where do carbon dioxide, water and ATP form?",
+    "lead": "After β-oxidation, all the carbons of the fatty acid are still in acetyl groups. Some of the electrons have already passed to other molecules. Follow the two paths separately.",
+    "body": "The citric acid cycle is a sequence of reactions that regenerates its starting material. In each turn this molecule takes up one acetyl group, releasing CoA.",
+    "steps": [
+      [
+        "Two carbons in, two out",
+        "The starting material, oxaloacetate, has four carbons. Joining it to the two-carbon acetyl group forms citrate with six. After a rearrangement, two successive reactions each release one CO₂. Both carbons released in this turn came from the original oxaloacetate. The two that just entered can only leave as CO₂ in later turns."
+      ],
+      [
+        "Four electron pairs per turn",
+        "Each step that releases CO₂ also produces one NADH. Several reactions turn the remaining four-carbon skeleton back into oxaloacetate. Along the way, enzyme-bound FAD accepts an electron pair to become FADH₂. In the final step, oxidation of an intermediate called malate regenerates oxaloacetate and yields the third NADH. Each turn also produces either one ATP or one guanosine triphosphate (GTP) directly. GTP can transfer its outermost phosphate group to ADP, yielding one ATP."
+      ],
+      [
+        "Oxygen accepts the electrons",
+        "A series of proteins in the inner membrane passes electrons along in stages. Together they form the electron transport chain. At the end, one O₂ accepts four electrons and combines with four H⁺ to form two H₂O. When NADH and FADH₂ pass on their electrons, NAD⁺ and FAD become available for further oxidation reactions."
+      ],
+      [
+        "How the return flow powers ATP production",
+        "Some proteins in the chain use the energy released to pump hydrogen ions (H⁺), also called protons, from the matrix into the space between the membranes. The H⁺ concentration rises there, and the matrix becomes electrically more negative. Both differences favour a return flow. As H⁺ flows back through an enzyme called ATP synthase, part of the enzyme rotates. Its binding sites change shape, joining ADP to phosphate and releasing ATP."
+      ]
+    ],
+    "example": [
+      "Oxygen needed for one turn",
+      "Four electron pairs amount to eight electrons. The electron transport chain needs 8 / 4 = 2 O₂ to accept them. Electrons from the preceding β-oxidation require additional oxygen."
+    ],
+    "check": [
+      "Why does β-oxidation eventually stall without oxygen even though none of its four steps uses O₂?",
+      "The electron transport chain loses its final electron acceptor. When the carriers can no longer pass on their electrons, β-oxidation soon runs short of NAD⁺ and available FAD."
+    ],
+    "related": [
+      [
+        "Electrochemistry",
+        "The electrochemical potential difference combines the effects of voltage and concentration differences on the movement of charged particles."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · The citric acid cycle",
+        "https://openstax.org/books/organic-chemistry/pages/29-7-the-citric-acid-cycle"
+      ],
+      [
+        "Boston University · Origin of the carbon atoms in CO₂",
+        "https://www.bu.edu/aldolase/biochemistry2/12_TCA%20Cycle25.pdf#page=8"
+      ],
+      [
+        "OpenStax · Electron transport and ATP synthase",
+        "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+      ]
+    ]
+  },
+  {
+    "id": "yield",
+    "short": "ATP yield",
+    "title": "How do we get 106 ATP from palmitate?",
+    "lead": "ATP yield depends on how many electron pairs reach the electron transport chain and where they enter it.",
+    "body": "NADH passes its electron pair to the first pump in the chain, called complex I. Electrons transferred to FAD in β-oxidation and the citric acid cycle reach a mobile carrier called coenzyme Q by different routes. Both routes bypass the first pump.",
+    "steps": [
+      [
+        "From electron pairs to ATP",
+        "The chain pumps about ten H⁺ out of the matrix per electron pair from NADH. Without the first pump the total is about six. We budget the equivalent of about four H⁺ flowing back per ATP made, including the cost of transporting ADP, phosphate and ATP. That gives 10 / 4 = 2.5 ATP per NADH and 6 / 4 = 1.5 per FADH₂. These are averages over many molecules."
+      ],
+      [
+        "Calculating two contributions separately",
+        "In one round of β-oxidation, NADH and FADH₂ together account for 2.5 + 1.5 = 4 ATP equivalents. Each acetyl-CoA entering the citric acid cycle yields three NADH, one FADH₂ and one ATP or GTP made directly. That gives 3 × 2.5 + 1.5 + 1 = 10 ATP equivalents."
+      ],
+      [
+        "Less ATP despite faster respiration",
+        "The greater the differences in charge and H⁺ concentration across the membrane, the more work the pumps must do. This electrochemical gradient slows electron transport. If H⁺ leaks back past ATP synthase, the gradient decreases. The chain can then use more O₂ per minute even as the amount of ATP produced per O₂ falls."
+      ],
+      [
+        "What changes for oleic acid",
+        "The calculation assumes complete breakdown of an even-numbered saturated chain. For oleic acid from rapeseed oil, rearranging the existing double bond allows one round to skip its first step. FAD receives one fewer electron pair."
+      ]
+    ],
+    "example": [
+      "The net yield from free palmitate",
+      "Its 16 carbon atoms give eight acetyl-CoA in seven rounds. That gives 7 + 8 × 3 = 31 NADH and 7 + 8 = 15 FADH₂. The table shows how much each route contributes, 31 × 2.5 = 77.5 and 15 × 1.5 = 22.5 ATP equivalents. The eight GTP made directly bring the total to 108. You can check by counting each stage separately. That gives 7 × 4 + 8 × 10 = 108. Subtract two for the initial activation. The model gives a net yield of 106 ATP equivalents per palmitate."
+    ],
+    "check": [
+      "How many O₂ molecules accept the electrons from the complete breakdown of palmitate if each O₂ accepts two electron pairs?",
+      "β-oxidation supplies 7 × 2 = 14 pairs and the citric acid cycle supplies 8 × 4 = 32. Those 46 pairs need 46 / 2 = 23 O₂. Counting the oxygen atoms in the overall equation gives the same answer."
+    ],
+    "related": [
+      [
+        "Thermodynamics",
+        "When H⁺ flows back without driving ATP production, energy is released as heat. Brown fat uses this process to generate heat."
+      ]
+    ],
+    "sources": [
+      [
+        "Ferguson · Estimating ATP yield from respiration",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2947903/"
+      ],
+      [
+        "Electron transfer from β-oxidation to coenzyme Q",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1637562/"
+      ],
+      [
+        "Malik · ATP yield from fatty acid oxidation",
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_%28Malik%29/09%3A_Food_to_energy_metabolic_pathways/9.06%3A_Oxidation_of_fatty_acids"
+      ]
+    ]
+  },
+  {
+    "id": "synthesis",
+    "short": "Fatty acid synthesis",
+    "title": "How does the liver build a new fatty acid?",
+    "lead": "A fat cell can attach existing fatty acids to glycerol for storage. A liver cell can also build the carbon chain itself. This is called fatty acid synthesis.",
+    "body": "Mitochondria can make acetyl-CoA from a sugar called glucose. The acetyl group can leave the matrix as part of citrate. In the surrounding cell fluid, the cytosol, an enzyme converts citrate and CoA into acetyl-CoA and oxaloacetate. This uses one ATP.",
+    "steps": [
+      [
+        "Preparing a building block",
+        "A two-carbon acetyl group starts the chain. For each extension, an enzyme called acetyl-CoA carboxylase adds a carbon from bicarbonate (HCO₃⁻) to another acetyl-CoA. This converts one ATP to ADP and phosphate. The product, malonyl-CoA, now carries a three-carbon group."
+      ],
+      [
+        "Why only two carbons stay",
+        "Fatty acid synthase combines several enzyme activities. A moving part carries the intermediate products. As the growing chain joins the malonyl group, the carbon just added leaves again as CO₂. This release helps drive the formation of the new C–C bond. The chain grows by 3 − 1 = 2 carbons."
+      ],
+      [
+        "Supplying two electron pairs",
+        "A carrier related to NADH, called NADPH, supplies electrons for synthesis. The first NADPH helps reduce the new C=O group to an alcohol. Removal of water leaves a C=C bond. A second NADPH supplies the electron pair needed to reduce this bond. The new section is now saturated."
+      ],
+      [
+        "Coordinating synthesis and breakdown",
+        "When glucose is plentiful, insulin promotes fatty acid synthesis in the liver. At the same time, malonyl-CoA inhibits CPT1. Fewer long-chain acyl groups enter the matrix for breakdown. During fasting, malonyl-CoA levels usually fall. Inhibition eases, favouring fatty acid breakdown."
+      ]
+    ],
+    "example": [
+      "Palmitate from eight acetyl-CoA",
+      "Starting with two carbons, the chain needs another 14 to reach 16. Seven extensions require seven malonyl-CoA. Including the starter, that takes eight acetyl-CoA, seven ATP and 7 × 2 = 14 NADPH. We start counting with acetyl-CoA already in the cytosol. Producing it from citrate costs additional energy."
+    ],
+    "check": [
+      "You have five malonyl groups and eight NADPH for a chain already in progress. How many extensions can you complete?",
+      "Five malonyl groups would allow five extensions. Eight NADPH only allow 8 / 2 = 4. The chain grows by eight carbons, leaving one malonyl group unused."
+    ],
+    "related": [
+      [
+        "Isotope labelling",
+        "A mass spectrometer can distinguish the stable, slightly heavier carbon isotope ¹³C from ¹²C. This lets you trace the origin of particular carbon atoms experimentally."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Fatty acid biosynthesis",
+        "https://openstax.org/books/organic-chemistry/pages/29-4-biosynthesis-of-fatty-acids"
+      ],
+      [
+        "University of Utah · Overall reaction for palmitate synthesis",
+        "https://library.med.utah.edu/NetBiochem/FattyAcids/5_1b.html"
+      ],
+      [
+        "Giudetti et al. · Regulation of citrate and carnitine transport",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4926351/"
+      ]
+    ]
+  }
+]

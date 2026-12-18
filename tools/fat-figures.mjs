@@ -212,3 +212,213 @@ export function diagram(c,chapter,i) {
   const draw = { samples:sample, glycerol:molecule, geometry, omega:ruler, digestion };
   return draw[chapter](c,i);
 }
+
+// These plates introduce the notation before the reader encounters it in a model.
+const dashed = (d,colour=blue) => `<path d="${d}" stroke="${colour}" stroke-width="2.5" stroke-dasharray="4 7"/>`;
+const tag = (x,y,w,name,colour=white) =>
+  `<rect x="${x-w/2}" y="${y-22}" width="${w}" height="44" stroke="${colour}" fill="#173745"/>` +
+  label(x,y+7,name,colour,19);
+const ribbon = (x,y,n=8,w=14) => group(x,y,0,edge('M0 0'+repeat(n,i=>`l${w} ${i%2?7:-7}`),gold,5));
+
+function fat(t) {
+  return svg(290,label(210,24,t[0],white,22)+
+    edge('M92 75V189',mint,13)+repeat(3,i=>{
+      const y=75+57*i;
+      return ribbon(103,y,[12,10,14][i],18)+dot(92,y,9,mint);
+    })+edge('M92 208v27',mint,2)+edge('M204 209v13h159v-13M283.5 222v13',gold,2)+
+    label(92,264,t[1],mint,18)+label(283.5,264,t[2],gold,18));
+}
+
+function atoms(t) {
+  return svg(240,[0,1].map(i=>{
+    const x=104+212*i;
+    const bond=i?'M-21 -5H21M-21 5H21':'M-21 0H21';
+    return group(x,110,0,edge(bond,mint,4)+[-1,1].map(side=>group(side*36,0,0,
+      label(0,8,'C',gold,25)+edge('M0 -19V-47M0 18V46',white,2.5)+
+      label(0,-58,'H')+label(0,70,'H')+(i?'':edge(`M${side*16} 0h${side*20}`,white,2.5)+label(side*50,7,'H'))
+    )).join(''))+label(x,225,t[i],mint,19);
+  }).join(''));
+}
+
+function water(t) {
+  const atom=(x,y,o)=>dot(x,y,o?23:17,o?'#285875':'#1c5653')+
+    label(x,y+7,o?'O':'H',o?blue:mint,20);
+  return svg(280,edge('M72 199L89 132H157M300 80L261 132L300 184',white,4)+
+    dashed('M179 132H233',gold)+atom(89,132,true)+atom(157,132,false)+atom(72,199,false)+
+    atom(261,132,true)+atom(300,80,false)+atom(300,184,false)+
+    label(46,125,'δ−',blue)+label(158,105,'δ+',mint)+label(45,236,'δ+',mint)+
+    label(244,91,'δ−',blue)+label(341,83,'δ+',mint)+label(341,192,'δ+',mint)+
+    label(89,30,t[0],blue)+edge('M89 43V95',blue,2)+
+    label(300,30,t[1],mint)+edge('M300 43V53',mint,2)+
+    edge('M206 147V233',gold,1.7)+label(206,263,t[2],gold));
+}
+
+function alcohol(t) {
+  return svg(299,label(210,25,t[0],mint,20)+edge('M88 61V49H332V61',mint,2)+
+    repeat(3,i=>group(94+i*116,0,0,label(0,91,'OH',mint,24)+
+      edge('M0 105V140',mint)+label(0,168,'C',gold,27)+edge('M0 178V212',white)+label(0,237,'H',white,22)))+
+    edge('M42 159H75M113 159H191M229 159H307M345 159H379',white)+
+    label(26,167,'H',white,22)+label(395,167,'H',white,22)+label(210,282,t[1]+' · C₃H₈O₃',gold,22));
+}
+
+function packing(t) {
+  const ties = (n,y)=>repeat(n,j=>dashed(`M${93+j*47} ${y}v27`,mint));
+  return svg(294,label(210,24,t[0],white,20)+ribbon(70,58,14,20)+
+    ties(6,63)+ribbon(70,104,14,20)+label(210,158,t[1],white,20)+
+    ribbon(70,194,14,20)+ties(3,200)+ribbon(70,240,6,20)+
+    edge('M190 240l20 -7 17 21 21 -4 17 21 21 -4 17 21',gold,5));
+}
+
+function membrane(t) {
+  const head=(x,y)=>dot(x,y,8,mint)+dot(x-2,y-2,3,'#cef9ed');
+  const lipid = (x,y,a)=>group(x,y,a,edge('M-3 2L-5 21L-4 47M4 3L6 21L4 47',gold,3)+head(0,0));
+  return svg(259,label(98,28,t[0])+label(306,28,t[1])+
+    repeat(18,i=>group(98,125,20*i,edge('M0 -64V-11',gold,4)+head(0,-65)))+
+    repeat(8,i=>lipid(222+i*24,76,0)+lipid(222+i*24,174,180))+
+    head(30,232)+label(50,239,t[2],mint,18,'start')+
+    edge('M220 232h21',gold,4)+label(253,239,t[3],gold,18,'start'));
+}
+
+function uptake(t) {
+  return svg(325,tag(210,29,212,t[0])+
+    edge('M210 51V68H107M210 68H313',mint,2.4)+
+    [107,313].map((x,i)=>arrow(x,68,28,90)+label(x,122,t[1+i*3])+
+      label(x,152,i?'18:1':'4:0',gold,22)+arrow(x,169,26,90)+
+      tag(x,228,180,t[2+i*3],mint)+arrow(x,253,26,90)+label(x,308,t[3+i*3])).join(''));
+}
+
+function particles(t) {
+  return svg(310,dot(208,151,108,'#513927')+repeat(32,i=>group(208,151,11.25*i,
+    edge('M-4 -113v21M4 -113v21',gold,3)+dot(0,-116,7,mint)))+
+    edge('M126 68Q145 37 194 35Q225 37 248 47','#d0b1fd',16)+
+    label(61,34,t[2],'#d0b1fd')+edge('M66 46L135 57','#d0b1fd',2)+
+    label(367,68,t[0],mint)+edge('M360 79L315 100',mint,2)+
+    label(208,158,t[1],gold,22)+ribbon(161,110,6)+ribbon(161,202,6)+
+    label(56,264,t[3],blue));
+}
+
+function storage(t) {
+  return svg(278,label(210,24,t[0])+
+    repeat(4,i=>group(23+i*108,62,0,
+      edge('M0 0V70',mint,7)+repeat(3,j=>ribbon(j<i?16:2,j<i?110+17*j:35*j,4,11))+
+      (i<3?arrow(55,35,34):'')))+
+    edge('M20 247h21',mint,6)+label(51,253,t[1],mint,18,'start')+
+    edge('M165 247h21',gold,6)+label(193,253,t[2],gold,18,'start'));
+}
+
+function activation(t) {
+  return svg(325,label(93,26,t[0])+label(328,26,t[2])+
+    tag(93,75,154,t[3],gold)+arrow(93,102,43,90)+label(52,130,'CPT1',mint,17)+
+    tag(328,75,154,t[3],gold)+arrow(328,147,43,-90)+label(367,130,'CPT2',mint,17)+
+    repeat(14,i=>edge(`M198 ${52+17*i}h24`,'#325767',6)+dot(198,52+17*i,5.5,blue)+dot(222,52+17*i,5.5,blue))+
+    tag(93,174,154,t[4],gold)+tag(328,174,154,t[4],gold)+
+    arrow(173,174,72)+label(93,258,t[5],mint)+label(328,258,t[5],mint)+arrow(242,252,65,180)+
+    label(210,315,t[1],blue));
+}
+
+function cycle(t) {
+  return svg(310,tag(210,29,227,t[0]+' · 2 C',gold)+arrow(210,55,49,90)+
+    edge('M75 186Q49 111 160 112',mint,3)+arrow(160,112,40)+
+    arrow(219,112,54)+tag(339,112,123,t[1]+' · 6 C',mint)+
+    edge('M339 135Q345 183 296 199',mint,3)+arrow(296,199,22,157)+tag(225,213,94,'5 C',mint)+
+    arrow(175,213,16,180)+tag(82,213,148,t[2],mint)+label(82,264,'4 C',mint)+
+    arrow(332,166,45)+label(382,152,'CO₂',gold)+arrow(164,224,45,90)+label(164,296,'CO₂',gold));
+}
+
+function synthesis(t) {
+  return svg(290,label(56,27,t[0],mint)+label(247,27,t[1],gold)+
+    repeat(8,i=>{
+      const x=42+i*47;
+      const pair=(y)=>dot(x-9,y,8,i?gold:mint)+dot(x+9,y,8,i?gold:mint);
+      return pair(76)+(i?dot(x,52,7,blue):'')+pair(228);
+    })+
+    label(214,120,'7 × CO₂',blue)+arrow(46,111,85,90)+arrow(371,111,85,90)+
+    label(210,175,'2 + 7 × 2 = 16',white,24)+label(210,276,t[2]+' · 16:0',gold,21));
+}
+
+function essential(t) {
+  return svg(300,label(104,26,'Omega-6',mint,22)+label(314,26,'Omega-3',gold,22)+
+    tag(104,75,194,t[0],mint)+tag(314,75,194,t[2],gold)+
+    label(104,126,'18:2 n−6')+label(314,126,'18:3 n−3')+
+    arrow(104,141,42,90)+arrow(314,141,42,90)+
+    tag(104,216,194,t[1],mint)+label(104,270,'20:4 n−6')+
+    label(314,206,'EPA · 20:5 n−3',gold)+arrow(314,216,32,90)+label(314,274,'DHA · 22:6 n−3',gold));
+}
+
+const plates = { fat, atoms, water, alcohol, packing, membrane, uptake, particles, storage, activation, cycle, synthesis, essential };
+export function plateFor(id,t) {
+  if (!plates[id] || !t) throw new Error('Missing fat diagram for '+id);
+  return plates[id](t)+`<figcaption>${t.at(-1)}</figcaption>`;
+}
+
+function drops(t,division) {
+  const oilDrop = (x,y,r) => dot(x,y,r,'url(#fat-oil)')+dot(x-r*.32,y-r*.35,r*.18,'#fff6b8');
+  return svg(214,oilDrop(89,86,38)+arrow(168,86,43)+repeat(4,i=>{
+    const k=i+1, num=k**3, cols=Math.ceil(Math.sqrt(num)), rows=Math.ceil(num/cols);
+    const radius=38/k;
+    const dx=Math.min(2*radius+6,161/cols);
+    const dy=Math.min(2*radius+6,161/rows);
+    return `<g data-division="${k}" opacity="${k===division?1:0}">`+repeat(num,j=>
+      oilDrop(313+(j%cols-(cols-1)/2)*dx,86+(Math.floor(j/cols)-(rows-1)/2)*dy,radius))+'</g>';
+  })+label(89,200,t[4])+label(312,200,t[5]));
+}
+
+function titration(t,ph,lang) {
+  const x = value=>52+85*(value-2.8);
+  const y = value=>179-1.42*model.exercises.acid({ph:value}).ionised;
+  const path = repeat(81,i=>{
+    const value = 2.8+i/20;
+    return (i?'L':'M')+x(value).toFixed(2)+' '+y(value).toFixed(2);
+  });
+  return svg(249,label(52,21,t[2]+' (%)',mint,18,'start')+
+    repeat(3,i=>edge(`M52 ${179-71*i}H392`,'#45626a',1)+label(26,185-71*i,50*i,blue,17))+
+    edge('M52 37V179H392',blue,2)+edge(path,mint,3)+
+    repeat(5,i=>label(x(2.8+i),207,(2.8+i).toLocaleString(lang),blue,17))+
+    label(222,239,t[0])+
+    `<g data-ph transform="translate(${x(ph)} ${y(ph)})">${dot(0,0,9,gold)}${dot(0,0,4,'#0e2028')}</g>`);
+}
+
+function turnover(t,clearance) {
+  return svg(228,label(52,21,t[6],mint,18,'start')+
+    repeat(3,i=>edge(`M52 ${158-60*i}H388`,'#45626a',1)+label(26,164-60*i,50*i,blue,17))+
+    edge('M52 38V158H388',blue,2)+
+    repeat(7,i=>label(52+i*56,184,i,blue,17))+label(220,215,t[7])+
+    `<polyline data-tracer points="${model.tracer(clearance).join(' ')}" transform="translate(52 158) scale(56 -1.2)"
+      vector-effect="non-scaling-stroke" stroke="${mint}" stroke-width="3"/>`);
+}
+
+function interval(t,baseline) {
+  const {expected,lower,upper} = model.exercises.evidence({baseline});
+  return svg(175,label(30,21,t[0],gold,18,'start')+
+    label(30,86,t[5],mint,18,'start')+
+    repeat(4,i=>edge(`M${30+120*i} 32V134`,'#45626a',1)+label(30+120*i,157,100*i,blue,17))+
+    edge('M30 134H390',blue,2)+
+    `<g transform="translate(30 0) scale(1.2 1)">
+      <rect data-baseline width="${baseline}" y="36" height="13" fill="${gold}"/>
+      <path data-interval d="M${lower} 97v18m0 -9H${upper}m0 -9v18" stroke="${mint}" stroke-width="3"/>
+      <circle data-estimate cx="${expected}" cy="106" r="6" fill="${mint}"/>
+    </g>`);
+}
+
+function observations(t,hour,lang) {
+  const x = i=>74+144*i, y=v=>183-165*(v-1);
+  const marker=(i,v,j)=>j===0?dot(x(i),y(v),8,mint):
+    `<rect x="${x(i)-5}" y="${y(v)-5}" width="10" height="10" fill="${gold}"/>`;
+  return svg(300,label(15,22,t[4],white,18,'start')+
+    repeat(5,i=>edge(`M54 ${183-33*i}H395`,'#42636e',1)+label(23,189-33*i,(1+0.2*i).toLocaleString(lang,{minimumFractionDigits:1}),blue,17))+
+    edge('M54 43V195H395',blue,2)+
+    `<path data-time d="M0 42V194" transform="translate(${x(hour/2)} 0)" stroke="#ddf6f7" stroke-width="2" stroke-dasharray="4 5"/>`+
+    repeat(3,i=>label(x(i),220,2*i))+label(215,248,t[5])+
+    model.series.map((values,j)=>values.map((v,i)=>marker(i,v,j)).join('')).join('')+
+    dot(75,278,7,mint)+label(93,284,t[1],mint,18,'start')+
+    `<rect x="236" y="272" width="12" height="12" fill="${gold}"/>`+label(258,284,t[2],gold,18,'start'));
+}
+
+export function plotFor(id,names,values,lang) {
+  if (id==='acid') return titration(names,values.ph,lang);
+  if (id==='delivery') return turnover(names,values.clearance);
+  if (id==='evidence') return interval(names,values.baseline);
+  if (id==='emulsion') return drops(names,values.division);
+  if (id==='conclusion') return observations(names,values.hour,lang);
+  return '';
+}
