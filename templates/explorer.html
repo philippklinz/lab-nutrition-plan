@@ -1,0 +1,88 @@
+  <main id="main" class="wrap explorer" tabindex="-1">
+    <div class="lab-intro">
+      <p class="label">{{label}}</p>
+      <h1>{{headline}}</h1>
+      <p>{{intro}}</p>
+    </div>
+    <noscript><p>{{noScript}}</p></noscript>
+    <p id="status" role="status" hidden>{{loading}}</p>
+    <div id="workspace" hidden>
+      <div class="filters" role="search" aria-label="{{headline}}">
+        <label class="food-search">{{search}}
+          <input id="query" type="search" class="mo-input" placeholder="{{placeholder}}" maxlength="100" autocomplete="off">
+        </label>
+        <label>{{scope}}<select id="scope" class="mo-select"></select></label>
+        <label>{{nutrient}}<select id="nutrient" class="mo-select"></select></label>
+        <label>{{basis}}
+          <select id="basis" class="mo-select">
+            <option value="mass">{{mass}}</option>
+            <option value="kcal">{{kcal}}</option>
+            <option value="portion">{{portion}}</option>
+          </select>
+        </label>
+        <button id="reset" type="button" class="mo-btn" aria-label="{{reset}}" title="{{reset}}">
+          <span>{{reset}}</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M3 3v6h6M3 9a7 7 0 1 1 1.3 5"/>
+          </svg>
+        </button>
+      </div>
+      <p id="hint" hidden></p>
+      <div class="comparison-bar" id="shelf" hidden>
+        <div id="picks"></div>
+        <button id="compare" type="button" class="mo-btn mo-btn-primary">{{compare}}</button>
+      </div>
+      <div class="panes">
+        <section id="list" aria-labelledby="results-title">
+          <div class="list-head">
+            <div>
+              <h2 id="results-title" tabindex="-1"></h2>
+              <span id="count" role="status"></span>
+              <button type="button" id="more" hidden></button>
+            </div>
+            <button type="button" id="order" class="mo-btn"></button>
+          </div>
+          <div id="rows"></div>
+          <div id="empty" hidden>
+            <p>{{empty}}</p>
+            <button class="mo-btn" type="button" id="expand">{{expand}}</button>
+          </div>
+          <nav class="pages" aria-label="{{pages}}">
+            <button id="previous" class="mo-btn" type="button">{{previous}}</button>
+            <span id="page"></span>
+            <button id="next" class="mo-btn" type="button">{{next}}</button>
+          </nav>
+        </section>
+        <div id="inspector"><section id="profile" aria-labelledby="food-title"><h2 id="food-title"></h2></section></div>
+      </div>
+    </div>
+    <dialog id="detail" aria-labelledby="food-title">
+      <div class="dialog-head"><button type="button" class="mo-btn" data-close>← {{backList}}</button></div>
+    </dialog>
+    <dialog id="comparison" aria-labelledby="comparison-title">
+      <div class="dialog-head">
+        <h2 id="comparison-title">{{compare}}</h2>
+        <button class="mo-btn" type="button" data-close>{{close}} ×</button>
+      </div>
+      <div id="matrix"></div>
+    </dialog>
+    <section class="guide" aria-labelledby="method">
+      <h2 id="method">{{guide}}</h2>
+      <div>
+        <h3>{{basisTitle}}</h3>
+        <p>{{example}}</p>
+        <p>{{servings}}</p>
+      </div>
+      <div>
+        <h3>{{valuesTitle}}</h3>
+        <p>{{values}}</p>
+        <p>{{limits}}</p>
+      </div>
+    </section>
+    <section class="credits" id="sources" aria-labelledby="source-title">
+      <h2 id="source-title">{{sources}}</h2>
+      <p lang="de">Max Rubner-Institut (2025): <a href="https://doi.org/10.25826/Data20251217-134202-0">Bundeslebensmittelschlüssel (BLS), Version 4.0 — Deutsche Nährstoffdatenbank</a>. Karlsruhe. DOI: 10.25826/Data20251217-134202-0 · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></p>
+      <p>{{changes}} <a href="https://blsdb.de/download">{{download}} ↗</a></p>
+    </section>
+    <script type="application/json" id="copy">{{explorerCopy}}</script>
+  </main>
