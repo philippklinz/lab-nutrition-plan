@@ -1,0 +1,398 @@
+[
+  {
+    "id": "starch",
+    "short": "Resistente Stärke",
+    "title": "Wie kann Stärke zum Ballaststoff werden?",
+    "lead": "Die Verdauungsenzyme des Menschen können Stärke zu Glukose abbauen. Trotzdem gelangt nach einer Mahlzeit mit Kartoffeln oder Bohnen ein Teil der Stärke bis in den Dickdarm. Diesen Anteil nennt man resistente Stärke.",
+    "body": "„Resistent“ bezieht sich auf die Verdauung bis zum Ende des Dünndarms. Entscheidend ist, ob ein Enzym die passende Bindung innerhalb der verfügbaren Zeit auch erreicht. Dafür spielt der Aufbau des Lebensmittels auf mehreren Größenebenen eine Rolle. Im Dickdarm können Mikroben mit eigenen Enzymen einen Teil dieser Stärke abbauen.",
+    "steps": [
+      [
+        "Eine Zellwand hält das Enzym auf",
+        "Die Pflanze lagert Stärke in ihren Zellen ein. Bleibt die Wand einer Bohnenzelle beim Zerkleinern und Kauen weitgehend intakt, kann das stärkespaltende Enzym Amylase nur schwer ins Innere gelangen. Diese räumlich eingeschlossene Stärke zählt zum Typ 1. Wird die Zelle aufgebrochen, kann die Amylase dieselben Ketten leichter erreichen."
+      ],
+      [
+        "Das Stärkekorn selbst bietet Widerstand",
+        "In einem Stärkekorn liegen Abschnitte der Glukoseketten dicht und regelmäßig geordnet. Bei manchen Körnern, etwa in rohen Kartoffeln, erschwert das den Angriff der Amylase. Das ist Typ 2. Beim Erhitzen mit genügend Wasser quellen die Körner und verlieren einen Teil ihrer Ordnung. Diesen Vorgang nennt man Verkleisterung. Viele Ketten werden dabei leichter zugänglich."
+      ],
+      [
+        "Beim Abkühlen entsteht neue Ordnung",
+        "Ein Teil der beweglich gewordenen Ketten lagert sich erneut dicht zusammen. Diese Neuordnung heißt Retrogradation. Die dadurch schwer verdaulichen Bereiche zählen zum Typ 3. Wie viel davon entsteht, hängt unter anderem von den Kettenlängen, der Wassermenge und dem Temperaturverlauf ab. Eine feste Prozentzahl für alle abgekühlten Kartoffeln lässt sich daraus nicht ableiten."
+      ]
+    ],
+    "example": [
+      "Eine Bilanz in Gramm Stärke",
+      "Eine Modellportion enthält 40 g Stärke. Bis zum Ende des Dünndarms werden davon 35 g verdaut. Es bleiben 40 − 35 = 5 g resistente Stärke. Bezogen auf die anfängliche Stärke sind das 5 ÷ 40 × 100 = 12,5 %."
+    ],
+    "check": [
+      "Eine andere Portion enthält 25 g Stärke, von denen 20 g verdaut werden. Welche Portion liefert mehr resistente Stärke in Gramm und wo ist ihr Anteil größer?",
+      "Beide liefern 5 g. In der zweiten Portion entsprechen sie 5 ÷ 25 × 100 = 20 % der Stärke. Die gleiche Restmenge macht dort einen größeren Anteil aus."
+    ],
+    "related": [
+      [
+        "Materialwissenschaft · Kristallinität",
+        "Untersuche, wie sich regelmäßig geordnete und ungeordnete Bereiche desselben Materials darin unterscheiden, wie gut Wasser und andere Moleküle eindringen können."
+      ]
+    ],
+    "sources": [
+      [
+        "Resistant starch, microbiome, and precision modulation · Aufbau und Zugänglichkeit von Stärke",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8288039/"
+      ],
+      [
+        "Harnessing the power of resistant starch · Einteilung und Verarbeitung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10987757/"
+      ],
+      [
+        "Intrinsic dietary fibers and the gut microbiome · Wie die Zellstruktur den Zugang verändert",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434118/"
+      ]
+    ]
+  },
+  {
+    "id": "matrix",
+    "short": "Lebensmittelstruktur",
+    "title": "Was ändert sich, wenn aus einem Apfel Püree oder Saft wird?",
+    "lead": "Im Apfel umschließen Zellwände viele kleine, mit Saft gefüllte Räume. Die räumliche Anordnung von Zellen, Wasser und Inhaltsstoffen nennt man die Lebensmittelmatrix. Sie kann sich ändern, auch wenn alle Zutaten dieselben bleiben.",
+    "body": "Vergleiche drei Formen derselben essbaren Apfelportion. Wir verfolgen dabei zwei verschiedene Größen. Wie viele Gramm Ballaststoffe sind vorhanden? Und welcher Teil der Zellstruktur ist noch intakt?",
+    "steps": [
+      [
+        "Was beim Kauen aufbricht",
+        "Beim ersten Biss reißen einige Zellwände. Saft mit gelöstem Zucker tritt aus. Andere Zellen bleiben in den gekauten Stücken zunächst geschlossen. Wie viel Zellinhalt schon frei zugänglich ist, hängt auch davon ab, wo die Bruchflächen durch das Gewebe laufen."
+      ],
+      [
+        "Was im Püree bleibt",
+        "Beim Pürieren zerfällt das Gewebe in kleinere Stücke. Manche Zellen lösen sich voneinander, andere platzen. Dabei können Teile des Pektins aus dem Verband der Zellwände in die Flüssigkeit übergehen. Auch kleine Bruchstücke der Wände enthalten weiterhin Cellulose. Ein Riss durch das Gewebe sagt wenig darüber aus, wie viele chemische Bindungen in den Zuckerketten gespalten wurden."
+      ],
+      [
+        "Was beim Pressen getrennt wird",
+        "Beim Pressen bleibt ein feuchter Rückstand zurück, der Trester. Er enthält viele Zellwände und Schalenstücke. Gelöstes Pektin und feine Teilchen können je nach Verarbeitung in den Saft gelangen. Das Entfernen weiterer Schwebstoffe beim Klären verändert die Zusammensetzung erneut."
+      ]
+    ],
+    "example": [
+      "Den ganzen Apfelanteil verfolgen",
+      "Unsere Modellportion enthält 5 g Ballaststoffe. Beim Pürieren wird nichts entfernt oder chemisch abgebaut. Die 5 g bleiben erhalten. Trennen wir anschließend mit dem Trester 4 g Ballaststoffe ab, bleibt 1 g im Saft. Das entspricht 1 ÷ 5 × 100 = 20 % der ursprünglichen Menge. Der Trester selbst wiegt wegen des Wassers mehr als 4 g."
+    ],
+    "check": [
+      "Die Hälfte des gleichmäßig durchmischten Tresters kommt zurück in den Saft. Wie viel Ballaststoff enthält die Mischung? Ist die ursprüngliche Zellstruktur damit wiederhergestellt?",
+      "Die Hälfte von 4 g sind 2 g. Zusammen mit 1 g im Saft enthält die Mischung 3 g. Beim Mischen schließen sich die aufgerissenen Zellen nicht wieder."
+    ],
+    "related": [
+      [
+        "Geometrie · Oberfläche und Volumen",
+        "Wenn ein Stück in viele kleine Stücke zerfällt, entstehen zusätzliche Oberflächen. An diesen Flächen können zuvor eingeschlossene Stoffe austreten."
+      ]
+    ],
+    "sources": [
+      [
+        "Haber et al. · Vergleich von Apfel, Püree und Saft",
+        "https://pubmed.ncbi.nlm.nih.gov/71495/"
+      ],
+      [
+        "Intrinsic dietary fibers and the gut microbiome · Wie die Zellstruktur den Zugang verändert",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434118/"
+      ],
+      [
+        "Analysis of Material-Characterization Properties · Was beim Pressen von Äpfeln zurückbleibt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9143984/"
+      ]
+    ]
+  },
+  {
+    "id": "solution",
+    "short": "Löslichkeit",
+    "title": "Welche Ballaststoffe können die Darmmikroben nutzen?",
+    "lead": "Ein Teil des Pektins aus dem Apfel kann sich in Wasser lösen. Cellulose bleibt meist als fester Bestandteil von Zellwänden zurück. Um herauszufinden, wie viel davon Darmmikroben abbauen können, brauchen wir eine zweite Beobachtung.",
+    "body": "Eine Flüssigkeit kann gleichmäßig trüb aussehen, weil viele winzige feste Teilchen darin schweben. Eine solche Verteilung nennt man Dispersion. In einer echten Lösung sind einzelne Moleküle zwischen den Wassermolekülen verteilt. Auch eine lange Zuckerkette kann als ganzes Molekül gelöst vorliegen.",
+    "steps": [
+      [
+        "Wie die Einteilung zustande kommt",
+        "In einer Ballaststoffanalyse trennt man unter festgelegten Bedingungen einen unlöslichen Rückstand von einer Flüssigkeit. Welche Ketten in die Flüssigkeit übergehen und dort erfasst werden, hängt unter anderem von der Temperatur und vom Trennverfahren ab. „Löslich“ beschreibt hier das Ergebnis eines bestimmten Messverfahrens."
+      ],
+      [
+        "Was Mikroben mit einer Kette anfangen",
+        "Manche Darmmikroben gewinnen Energie, indem sie Zuckerbausteine ohne Sauerstoff umsetzen. Das nennt man hier Fermentation. Um eine lange Kette zu nutzen, brauchen Mikroben passende Enzyme, die ihre Bindungen spalten. Auch an der Oberfläche eines festen Teilchens können solche Enzyme angreifen."
+      ],
+      [
+        "Warum zwei Angaben nötig sind",
+        "Viele gelöste Pektine werden im Dickdarm rasch umgesetzt. Wie schnell das geschieht, hängt auch von den vorhandenen Mikroben ab. Die verfügbare Zeit beeinflusst, wie viel sie umsetzen. Ein unlöslicher Rest kann teilweise fermentiert werden. Und eine gelöste Kette kann weiterwandern, bevor eine Mikrobe sie verwertet hat."
+      ]
+    ],
+    "example": [
+      "Eine Menge mit zwei Einteilungen",
+      "Von 6 g Ballaststoffen gelten im Modell 4 g als löslich und 2 g als unlöslich. Im betrachteten Zeitraum werden insgesamt 3 g fermentiert. Davon muss mindestens ein Gramm aus dem löslichen Anteil stammen, weil nur 2 g unlöslich sind. Auch das andere Extrem ist möglich. Alle 3 g könnten aus dem löslichen Anteil stammen."
+    ],
+    "check": [
+      "Eine zusätzliche Messung zeigt, dass 1,5 g des unlöslichen Anteils fermentiert wurden. Wie viel des löslichen Anteils blieb dann übrig?",
+      "Von 3 g fermentiertem Material stammten 3 − 1,5 = 1,5 g aus dem löslichen Anteil. Von anfänglich 4 g bleiben 4 − 1,5 = 2,5 g übrig."
+    ],
+    "related": [
+      [
+        "Mathematik · Schnittmenge",
+        "Zwei Eigenschaften können sich überschneiden. Eine Vierfeldertafel zeigt, welche Kombinationen mit den bekannten Summen vereinbar sind."
+      ]
+    ],
+    "sources": [
+      [
+        "Measurement of Dietary Fiber · Welche Anteile die einzelnen Verfahren erfassen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10350623/"
+      ],
+      [
+        "Dietary fibre · Grenzen der Einteilung nach Löslichkeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6537190/"
+      ],
+      [
+        "Recommendations for characterization and reporting of dietary fibers · Löslichkeit, Fließen und Fermentation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6134289/"
+      ]
+    ]
+  },
+  {
+    "id": "hydration",
+    "short": "Wasser und Quellung",
+    "title": "Wie kann eine unlösliche Faser Wasser festhalten?",
+    "lead": "Der feuchte Trester eines Apfels enthält auch dann noch Wasser, wenn kein Saft mehr abläuft. Wasser kann an der Oberfläche der Zellwände haften und in winzigen Hohlräumen zwischen den Fasern zurückbleiben.",
+    "body": "Wenn Wassermoleküle sich an einer Oberfläche anlagern, spricht man von Adsorption. Dringt Wasser in das Innere eines Materials ein, spricht man von Absorption. Bei einer porösen Faser kann beides gleichzeitig stattfinden. Auch im Inneren gibt es Oberflächen.",
+    "steps": [
+      [
+        "Warum Wasser an Cellulose haftet",
+        "An vielen Stellen der Cellulose sitzt eine Gruppe aus Sauerstoff und Wasserstoff, kurz OH. Die elektrische Ladung ist darin ungleich verteilt. Zwischen den leicht positiv und leicht negativ geladenen Bereichen dieser Gruppen und benachbarter Wassermoleküle können Anziehungskräfte wirken. Solche Wasserstoffbrücken helfen, eine Faser zu benetzen. Die Celluloseketten können dabei im festen Verbund bleiben."
+      ],
+      [
+        "Wie sich Volumen und Masse unterscheiden",
+        "Dringt Wasser zwischen die Ketten, können sie auseinanderrücken. Nimmt das Volumen dabei zu, quillt das Material. Wasser kann aber auch schon vorhandene Poren füllen, ohne das äußere Volumen stark zu verändern. Aus einer Gewichtszunahme allein lässt sich das Quellvolumen deshalb nicht berechnen."
+      ],
+      [
+        "Was ein Messwert in g/g bedeutet",
+        "Die Wasserhaltekraft gibt hier an, wie viele Gramm Wasser pro Gramm trockener Probe nach dem Abtrennen von überschüssigem Wasser zurückbleiben. Das Ergebnis hängt auch davon ab, wie viel Wasser verfügbar war und wie stark die Probe beim Abtrennen belastet wurde. Es beschreibt diese Messbedingungen. Daraus folgt keine Trinkmenge."
+      ]
+    ],
+    "example": [
+      "Trockene und feuchte Masse",
+      "Eine 4 g schwere trockene Probe hält im Modell bei reichlich vorhandenem Wasser 3 g Wasser je Gramm Trockenmasse zurück. Das sind 4 × 3 = 12 g Wasser. Zusammen wiegt die feuchte Probe 4 + 12 = 16 g. Davon sind 12 ÷ 16 = 75 % Wasser."
+    ],
+    "check": [
+      "Dieselbe trockene Probe hat nur 8 g Wasser zur Verfügung. Wie schwer kann sie höchstens werden, wenn kein weiteres Material hinzukommt?",
+      "Selbst wenn sie das gesamte verfügbare Wasser hält, wiegt sie nur 4 + 8 = 12 g. Die zuvor gemessene Kapazität von 12 g Wasser lässt sich hier nicht ausschöpfen."
+    ],
+    "related": [
+      [
+        "Physik · Kapillarität",
+        "In engen, gut benetzbaren Poren kann die Oberflächenspannung Wasser gegen die Schwerkraft halten. Das erklärt einen Teil des eingeschlossenen Wassers."
+      ]
+    ],
+    "sources": [
+      [
+        "Robertson und Eastwood · Was die Wasserhaltekraft von Ballaststoffen beeinflusst",
+        "https://pubmed.ncbi.nlm.nih.gov/6258627/"
+      ],
+      [
+        "Understanding Nanocellulose–Water Interactions · Wasser an Celluloseoberflächen und in Poren",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9999435/"
+      ],
+      [
+        "Ballaststoffe aus Walnüssen · Quellvolumen und zurückgehaltenes Wasser",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6085258/"
+      ]
+    ]
+  },
+  {
+    "id": "viscosity",
+    "short": "Viskosität und Gele",
+    "title": "Warum fließt ein Haferbrei anders als Wasser?",
+    "lead": "Ein Löffel lässt sich durch Wasser leichter bewegen als durch dicken Haferbrei. Neben den gequollenen Stärkekörnern und den Flocken spielt dabei auch die Flüssigkeit zwischen den Flocken eine Rolle. In ihr kann der Ballaststoff β-Glucan gelöst sein.",
+    "body": "Lange β-Glucanketten nehmen in Wasser viel Platz ein. Bei ausreichender Konzentration überlappen sich die beweglichen Ketten und können sich ineinander verschlingen. Dadurch leisten sie dem Fließen mehr Widerstand.",
+    "steps": [
+      [
+        "Wie man das Fließen beschreibt",
+        "Stell dir benachbarte Flüssigkeitsschichten vor. Die obere bewegt sich schneller als die untere. Dieses Aneinandervorbeigleiten heißt Scherung. Die Geschwindigkeitsdifferenz geteilt durch den Abstand der Schichten ergibt die Scherrate γ̇, gesprochen „Gamma Punkt“. Aus Metern pro Sekunde geteilt durch Meter bleibt die Einheit pro Sekunde, kurz s⁻¹."
+      ],
+      [
+        "Welche Kraft dafür nötig ist",
+        "Die parallel zu den Schichten wirkende Kraft pro Fläche heißt Schubspannung τ, gesprochen „Tau“. Ihre Einheit ist Pascal, kurz Pa. Ein Pascal entspricht einem Newton pro Quadratmeter. Teile die Schubspannung durch die Scherrate. Das Ergebnis ist die scheinbare Viskosität η, gesprochen „Eta“, bei dieser Scherrate. Es gilt η = τ ÷ γ̇. Die Einheit ist die Pascalsekunde, Pa·s."
+      ],
+      [
+        "Warum eine Zahl nicht immer reicht",
+        "Bei stärkerer Scherung können sich die Ketten teilweise in Fließrichtung ausrichten. Dann kann die gemessene Viskosität sinken. Damit ein Vergleich sinnvoll ist, müssen Scherrate und Temperatur bekannt sein. Für ein Gel braucht es darüber hinaus ein zusammenhängendes Netz. Es kann sich unter geringer Belastung elastisch verformen und beim Entlasten zurückfedern. Auch eine sehr zähe Flüssigkeit kann auf Dauer weiterfließen."
+      ]
+    ],
+    "example": [
+      "Zwei Proben bei gleicher Scherrate",
+      "Bei 10 s⁻¹ erfordert Probe A im Modell 2 Pa, Probe B nur 0,5 Pa. Für A ergibt sich 2 ÷ 10 = 0,2 Pa·s, für B 0,5 ÷ 10 = 0,05 Pa·s. A hat bei dieser Scherrate die vierfache Viskosität von B."
+    ],
+    "check": [
+      "Bei 20 s⁻¹ braucht dieselbe Probe A jetzt 3 Pa. Wie hat sich ihre Viskosität verändert?",
+      "3 ÷ 20 = 0,15 Pa·s. Die Schubspannung ist gestiegen, die Scherrate aber noch stärker. Ihr Quotient ist gegenüber 0,2 Pa·s um ein Viertel gesunken."
+    ],
+    "related": [
+      [
+        "Physik · Rheologie",
+        "Die Rheologie untersucht, wie Materialien fließen und sich verformen. Eine Fließkurve zeigt die Schubspannung bei unterschiedlichen Scherraten."
+      ]
+    ],
+    "sources": [
+      [
+        "IUPAC Gold Book · Von der Scherrate abhängige Viskosität",
+        "https://goldbook.iupac.org/terms/view/S05634"
+      ],
+      [
+        "Influence of oat components on lipid digestion · Fließeigenschaften von Haferbestandteilen im Modell",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6020131/"
+      ],
+      [
+        "Recommendations for characterization and reporting of dietary fibers · Löslichkeit, Fließen und Fermentation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6134289/"
+      ]
+    ]
+  },
+  {
+    "id": "diffusion",
+    "short": "Diffusion im Dünndarm",
+    "title": "Wie gelangt gelöster Zucker bis an die Darmwand?",
+    "lead": "Ein Glukosemolekül aus dem Apfel befindet sich im flüssigen Inhalt des Dünndarms. Bevor eine Darmzelle es aufnehmen kann, muss es ihre Oberfläche erreichen. Dafür gibt es zwei Arten von Bewegung.",
+    "body": "Die Darmmuskulatur bewegt und durchmischt die Flüssigkeit. Sie nimmt darin gelöste Teilchen mit. Gleichzeitig bewegen sich diese Teilchen durch die Wärme ständig und ungeordnet relativ zur Flüssigkeit. Die Verteilung durch diese Zufallsbewegung heißt Diffusion.",
+    "steps": [
+      [
+        "Warum es eine Nettorichtung gibt",
+        "Nahe der Darmwand kann die Aufnahme durch die Zellen die Glukosekonzentration senken. Jedes Molekül bewegt sich weiterhin zufällig. Wo mehr Moleküle pro Volumen vorliegen, starten aber auch mehr Wege. So wandern im Mittel mehr Moleküle von der Seite hoher Konzentration zur Seite niedriger Konzentration als umgekehrt."
+      ],
+      [
+        "Eine ruhende Schicht als Modell",
+        "Dicht an der Wand ist die Durchmischung schwächer. Wir betrachten eine ebene, ruhende Flüssigkeitsschicht der Dicke L. An den beiden Rändern halten wir die Konzentrationen konstant. Die Differenz Δc ist der höhere Wert minus dem niedrigeren. Wenn sich das Konzentrationsprofil zeitlich nicht mehr ändert und in der Schicht keine Reaktion abläuft, fällt die Konzentration bei gleichmäßigen Materialeigenschaften geradlinig ab. Das Gefälle hat die Größe Δc ÷ L."
+      ],
+      [
+        "Wie viel pro Sekunde ankommt",
+        "Der Diffusionskoeffizient D beschreibt, wie beweglich der Stoff in seiner Umgebung ist. Für eine Fläche A liefert das erste Fick’sche Gesetz die Nettomenge pro Zeit in Richtung der niedrigeren Konzentration. Sie beträgt D × A × Δc ÷ L. Bei gleicher Fläche und gleichen Randwerten entscheidet damit das Verhältnis D ÷ L. Die Durchmischung kann L beeinflussen. Die Viskosität allein legt weder D noch L fest."
+      ]
+    ],
+    "example": [
+      "Zwei Veränderungen zugleich",
+      "Verdoppeln wir L, halbiert sich bei gleichem D die Rate. Sinkt zusätzlich D auf die Hälfte, bleibt ½ × ½ = ¼ der ursprünglichen Rate. Das Modell endet an der Zelloberfläche. Wie schnell Transportproteine dort Glukose aufnehmen, ist eine weitere Frage."
+    ],
+    "check": [
+      "Wie verändert sich die Rate bei gleichbleibendem D und gleicher Fläche, wenn die Schicht doppelt so dick wird und sich auch die Konzentrationsdifferenz verdoppelt?",
+      "Im Quotienten 2 × Δc ÷ (2 × L) kürzen sich beide Faktoren 2. Das Konzentrationsgefälle bleibt gleich und damit auch die Rate."
+    ],
+    "related": [
+      [
+        "Physik · Stofftransport",
+        "D hat die Einheit m²/s. Multiplizierst du mit einer Fläche in m² und einem Konzentrationsgefälle in g/m⁴, bleiben g/s. So kannst du die Formel prüfen."
+      ],
+      [
+        "Chemie · Stoffmenge",
+        "Ein Mikromol, kurz µmol, steht für etwa 6,022 × 10¹⁷ Teilchen. Eine Rate in µmol pro Minute zählt also, wie viele Teilchen pro Minute die Fläche passieren."
+      ]
+    ],
+    "sources": [
+      [
+        "Colorado State University · Stofftransport und erstes Fick’sches Gesetz",
+        "https://www.engr.colostate.edu/CBE101/topics/mass_transfer.html"
+      ],
+      [
+        "Effect of Physicochemical Properties of Carboxymethyl Cellulose on Diffusion of Glucose · Diffusion und Durchmischung im Modell",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8143308/"
+      ],
+      [
+        "Gut · Untersuchungen zur Flüssigkeitsschicht an der Darmwand im Modell",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1419248/"
+      ]
+    ]
+  },
+  {
+    "id": "transit",
+    "short": "Passagezeit",
+    "title": "Wie lange bleiben Apfelreste im Dickdarm?",
+    "lead": "Teile derselben Mahlzeit können zu verschiedenen Zeiten ausgeschieden werden. Der Dickdarm mischt seinen Inhalt, hält ihn abschnittsweise zurück und schiebt ihn in Schüben weiter.",
+    "body": "Die Zeit, die ein Teilchen für den Weg zwischen zwei festgelegten Orten braucht, heißt Passagezeit. Für die Dickdarmpassage beginnt die Uhr am Übergang vom Dünndarm in den Dickdarm. Eine Messung ab dem Schlucken schließt zusätzlich den Weg durch Speiseröhre, Magen und Dünndarm ein.",
+    "steps": [
+      [
+        "Was sich unterwegs verändert",
+        "Die Dickdarmwand nimmt Wasser und gelöste Salze auf. Ein Teil des Wassers bleibt zwischen den Teilchen und in deren Poren zurück. Mikroben bauen einen Teil der ankommenden Ballaststoffe ab und nutzen Bausteine daraus unter anderem zum Aufbau neuer Zellen. Die Masse dieser Zellen gehört zur mikrobiellen Biomasse."
+      ],
+      [
+        "Welche Masse man am Ende wiegt",
+        "Zur feuchten Stuhlmasse zählen Wasser, verbliebene Nahrungsreste, Mikroben und körpereigenes Material wie abgestoßene Darmzellen. Ein Abbau von Pflanzenfasern kann also mit einem Zuwachs an mikrobieller Masse einhergehen. Eine größere feuchte Masse kann auch allein auf mehr Wasser beruhen. Sie verrät für sich genommen wenig über die verbliebene Ballaststoffmenge."
+      ],
+      [
+        "Wessen Weg eine Messung verfolgt",
+        "Ein Marker ist ein erkennbarer Stoff oder Gegenstand, dessen Weg man verfolgt. Wir betrachten zehn gleichartige, unverdauliche Teilchen. Jedes hat seine eigene Passagezeit. Wir zählen jedes beim Verlassen des Dickdarms genau einmal. Die Zeiten beschreiben den Weg solcher Teilchen. Wasser und gelöste Stoffe können einen anderen Verlauf haben."
+      ]
+    ],
+    "example": [
+      "Ein Mittelwert für zehn Teilchen",
+      "Im Modell brauchen zwei Teilchen 12 Stunden, fünf brauchen 24 und drei brauchen 48. Die Summe aller Einzelzeiten ist 2 × 12 + 5 × 24 + 3 × 48 = 288 Stunden. Geteilt durch zehn ergeben sich 28,8 Stunden. Die häufigste Zeit von 24 Stunden geht fünfmal ein."
+    ],
+    "check": [
+      "Ein Teilchen der letzten Gruppe verlässt den Dickdarm bereits nach 24 statt nach 48 Stunden. Um wie viel sinkt der Mittelwert?",
+      "Die Summe fällt um 24 Stunden. Verteilt auf zehn Teilchen sinkt der Mittelwert um 2,4 Stunden auf 26,4 Stunden."
+    ],
+    "related": [
+      [
+        "Statistik · Gewichteter Mittelwert",
+        "Wenn mehrere Beobachtungen denselben Wert haben, dient ihre Anzahl als Gewicht. Der Mittelwert allein sagt wenig darüber aus, wie weit die Einzelzeiten auseinanderliegen."
+      ]
+    ],
+    "sources": [
+      [
+        "Advancing human gut microbiota research by considering gut transit time · Passagezeiten in den Darmabschnitten",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9763197/"
+      ],
+      [
+        "The microbial contribution to human faecal mass · Bakterien als Teil der Trockenmasse",
+        "https://pubmed.ncbi.nlm.nih.gov/7359576/"
+      ],
+      [
+        "Gut · Marker und mittlere Passagezeit beim Menschen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1411154/"
+      ]
+    ]
+  },
+  {
+    "id": "arrival",
+    "short": "Am Ende des Dünndarms",
+    "title": "Wie viel Material erreicht den Dickdarm in einem Tag?",
+    "lead": "Die Ballaststoffangabe auf einem Apfelprodukt bezieht sich auf das Lebensmittel. Für die Mikroben im Dickdarm ist eine andere Größe wichtig. Wie viele Gramm verwertbares Material kommen dort pro Tag an?",
+    "body": "Der letzte Abschnitt des Dünndarms heißt Ileum. An seinem Ende, dem terminalen Ileum, lässt sich eine Grenze für die Rechnung ziehen. Was diese Grenze passiert, gelangt in den Dickdarm.",
+    "steps": [
+      [
+        "Welche Stoffe die Grenze passieren",
+        "Neben Zellwandresten und resistenter Stärke können weitere Nahrungsreste, etwa Eiweiß, ankommen. Der Körper trägt selbst Material bei. Zum Beispiel geben Zellen der Darmwand Mucine ab. Diese Eiweiße tragen viele Zuckerketten und bilden einen wichtigen Bestandteil des Schleims. Solche körpereigenen Stoffe heißen endogen. Auch im Dickdarm selbst kommen Mucine hinzu. Einige Mikroben können ihre Zuckerketten nutzen."
+      ],
+      [
+        "Warum Gramm pro Liter nicht reichen",
+        "Wir verfolgen einen bestimmten Reststoff im Darminhalt. Seine Konzentration sagt, wie viele Gramm ein Liter enthält. Für Gramm pro Tag brauchen wir zusätzlich den Volumenstrom, also die Liter, die pro Tag die Grenze passieren. Wasseraufnahme und die Abgabe von Verdauungsflüssigkeit verändern diese Größe unterwegs."
+      ],
+      [
+        "Wie ein Marker die fehlende Größe liefert",
+        "Im Modell kommt ein Marker mit bekannter Menge pro Tag hinzu. Er wird vollständig weitergegeben, bleibt gleichmäßig mit dem Reststoff gemischt und sammelt sich unterwegs nicht an. Wir nehmen einen zeitlich gleichmäßigen, also stationären Fluss an. Dann entspricht die passierende Markermenge pro Tag der zugeführten Menge. Teilen wir sie durch die Markerkonzentration, erhalten wir Liter pro Tag."
+      ]
+    ],
+    "example": [
+      "Von der Konzentration zum Tageswert",
+      "Bei 100 Markereinheiten pro Tag und 40 Einheiten pro Liter ergeben sich 100 ÷ 40 = 2,5 L pro Tag. Enthält jeder Liter 6 g Reststoff, passieren 2,5 × 6 = 15 g pro Tag die Grenze. Wie viel davon die Mikroben verwerten, ist noch offen."
+    ],
+    "check": [
+      "Nur 80 der 100 Markereinheiten erreichen täglich die Grenze. Dort messen wir weiterhin 40 Einheiten und 6 g Reststoff pro Liter. Wie groß ist der tatsächliche Fluss des Reststoffs?",
+      "80 ÷ 40 ergibt 2 L pro Tag. Damit passieren 2 × 6 = 12 g pro Tag die Grenze. Wer weiterhin mit allen 100 Einheiten rechnet, überschätzt die Menge um 3 g pro Tag."
+    ],
+    "related": [
+      [
+        "Verfahrenstechnik · Stoffbilanz",
+        "Eine bekannte Menge eines Begleitstoffs erlaubt die Berechnung eines unbekannten Flusses. Überlege, wie eine Trennung von festen und flüssigen Anteilen die Rechnung stören könnte."
+      ]
+    ],
+    "sources": [
+      [
+        "National Academies · Markerverfahren zur Flussmessung am Ende des Dünndarms",
+        "https://www.ncbi.nlm.nih.gov/books/NBK615613/"
+      ],
+      [
+        "Protein and amino acid digestibility · Körpereigene Anteile im Dünndarminhalt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11222961/"
+      ],
+      [
+        "How glycan metabolism shapes the human gut microbiota · Zuckerketten aus Nahrung und Schleim",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4005082/"
+      ]
+    ]
+  }
+]

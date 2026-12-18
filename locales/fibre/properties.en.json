@@ -1,0 +1,398 @@
+[
+  {
+    "id": "starch",
+    "short": "Resistant starch",
+    "title": "How can starch count as fibre?",
+    "lead": "Human digestive enzymes can break starch down into glucose. Yet after a meal of potatoes or beans some starch reaches the large intestine. This fraction is called resistant starch.",
+    "body": "“Resistant” refers to digestion up to the end of the small intestine. The key question is whether an enzyme can reach a suitable bond in the time available. Food structure matters at several different scales. In the large intestine microbes can break down some of this starch using their own enzymes.",
+    "steps": [
+      [
+        "A cell wall gets in the way",
+        "Plants store starch inside their cells. If a bean cell wall remains largely intact after cutting and chewing, the starch-digesting enzyme amylase has trouble getting in. This physically trapped starch is called type 1 resistant starch. Breaking open the cell can give amylase easier access to the very same chains."
+      ],
+      [
+        "The starch granule itself resists digestion",
+        "Inside a starch granule, stretches of glucose chains pack closely together in an ordered pattern. In some granules, such as those in raw potatoes, this makes it harder for amylase to attack the starch. This is type 2. When heated with enough water the granules swell and lose some of their internal order. This process is called gelatinisation. Many chains become more accessible."
+      ],
+      [
+        "New order develops on cooling",
+        "Some of the chains that are now free to move pack closely together again. This rearrangement is called retrogradation. Regions that become hard to digest as a result count as type 3. How much forms depends in part on chain length, water content and how the temperature changes over time. There is no single percentage that applies to all cooled potatoes."
+      ]
+    ],
+    "example": [
+      "Accounting for grams of starch",
+      "A model serving contains 40 g of starch. By the end of the small intestine 35 g of it has been digested. That leaves 40 − 35 = 5 g of resistant starch. As a percentage of the original starch this is 5 ÷ 40 × 100 = 12.5%."
+    ],
+    "check": [
+      "Another serving contains 25 g of starch, of which 20 g is digested. Which serving supplies more grams of resistant starch? Which has the higher percentage?",
+      "Both supply 5 g. In the second serving that accounts for 5 ÷ 25 × 100 = 20% of the starch. The same amount left over represents a larger share."
+    ],
+    "related": [
+      [
+        "Materials science · Crystallinity",
+        "Investigate how easily water and other molecules enter ordered and disordered regions of the same material."
+      ]
+    ],
+    "sources": [
+      [
+        "Resistant starch, microbiome, and precision modulation · Starch structure and accessibility",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8288039/"
+      ],
+      [
+        "Harnessing the power of resistant starch · Classification and processing",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10987757/"
+      ],
+      [
+        "Intrinsic dietary fibers and the gut microbiome · How cell structure affects access",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434118/"
+      ]
+    ]
+  },
+  {
+    "id": "matrix",
+    "short": "Food structure",
+    "title": "What changes when an apple becomes purée or juice?",
+    "lead": "In an apple, cell walls enclose many tiny spaces filled with juice. The way the cells, water and other constituents are arranged in space is called the food matrix. It can change even when all the ingredients stay the same.",
+    "body": "Compare three forms of the same portion of edible apple. We will track two things. How many grams of fibre are present? And how much of the original cell structure remains intact?",
+    "steps": [
+      [
+        "What breaks when you chew",
+        "The first bite tears some cell walls. Juice containing dissolved sugar escapes. Other cells initially stay closed inside the pieces you have chewed. How much of the cell contents is already accessible depends in part on where the tissue breaks."
+      ],
+      [
+        "What stays in the purée",
+        "Blending breaks the tissue into smaller pieces. Some cells separate from their neighbours and others burst. Some pectin can leave the cell walls and enter the liquid. Even small pieces of wall still contain cellulose. A tear through the tissue tells you little about how many chemical bonds within the sugar chains have been broken."
+      ],
+      [
+        "What pressing separates",
+        "Pressing leaves a moist residue called pomace. It contains many cell walls and pieces of skin. Depending on the process, dissolved pectin and fine particles can pass into the juice. Removing more suspended particles to clarify the juice changes its composition again."
+      ]
+    ],
+    "example": [
+      "Accounting for the entire portion",
+      "Our model portion contains 5 g of fibre. Nothing is removed or chemically broken down during blending. All 5 g remain. If the pomace then takes away 4 g of fibre, 1 g remains in the juice. This is 1 ÷ 5 × 100 = 20% of the original amount. The pomace itself weighs more than 4 g because it contains water too."
+    ],
+    "check": [
+      "Half the evenly mixed pomace goes back into the juice. How much fibre does the mixture contain? Does this restore the original cell structure?",
+      "Half of 4 g is 2 g. With the 1 g in the juice, that gives 3 g in the mixture. Mixing does not reseal the torn cells."
+    ],
+    "related": [
+      [
+        "Geometry · Surface area and volume",
+        "Breaking one piece into many small pieces creates new surfaces. Substances that were enclosed can escape through these surfaces."
+      ]
+    ],
+    "sources": [
+      [
+        "Haber et al. · Comparing apples, purée and juice",
+        "https://pubmed.ncbi.nlm.nih.gov/71495/"
+      ],
+      [
+        "Intrinsic dietary fibers and the gut microbiome · How cell structure affects access",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434118/"
+      ],
+      [
+        "Analysis of Material-Characterization Properties · What remains after pressing apples",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9143984/"
+      ]
+    ]
+  },
+  {
+    "id": "solution",
+    "short": "Solubility",
+    "title": "Which fibres can gut microbes use?",
+    "lead": "Some of the pectin from an apple can dissolve in water. Cellulose usually remains as solid material from the cell walls. To find out how much of either material gut microbes can break down, we need a second observation.",
+    "body": "A liquid can look uniformly cloudy because it contains many tiny suspended particles. This is a dispersion. In a true solution, individual molecules are distributed among the water molecules. Even a long sugar chain can dissolve as a whole molecule.",
+    "steps": [
+      [
+        "How the categories arise",
+        "Fibre analysis separates an insoluble residue from a liquid under defined conditions. Which chains enter the liquid and are measured there depends in part on temperature and how the fractions are separated. Here “soluble” describes the result of a particular measurement procedure."
+      ],
+      [
+        "What microbes can do with a chain",
+        "Some gut microbes obtain energy by converting sugar units into other products without using oxygen. Here we call this process fermentation. To use a long chain, microbes need enzymes capable of splitting its bonds. These enzymes can also act at the surface of a solid particle."
+      ],
+      [
+        "Why we need both observations",
+        "Many dissolved pectins are broken down rapidly in the large intestine. The rate depends on the microbes present. The time available also affects how much they break down. An insoluble residue can undergo partial fermentation. A dissolved chain can move on before a microbe makes use of it."
+      ]
+    ],
+    "example": [
+      "One amount classified in two ways",
+      "Of 6 g of fibre in a model, 4 g is classified as soluble and 2 g as insoluble. A total of 3 g is fermented over the period studied. At least 1 g of this must have come from the soluble fraction because only 2 g was insoluble. At the other extreme, all 3 g could have come from the soluble fraction."
+    ],
+    "check": [
+      "An additional measurement shows that 1.5 g of the insoluble fraction was fermented. How much of the soluble fraction remained?",
+      "Of the 3 g fermented, 3 − 1.5 = 1.5 g came from the soluble fraction. Starting with 4 g, that leaves 4 − 1.5 = 2.5 g."
+    ],
+    "related": [
+      [
+        "Mathematics · Intersection of sets",
+        "Two properties can overlap. A two-by-two table reveals which combinations are consistent with the known totals."
+      ]
+    ],
+    "sources": [
+      [
+        "Measurement of Dietary Fiber · Which fractions different methods measure",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10350623/"
+      ],
+      [
+        "Dietary fibre · Limits of classification by solubility",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6537190/"
+      ],
+      [
+        "Recommendations for characterization and reporting of dietary fibers · Solubility, flow and fermentation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6134289/"
+      ]
+    ]
+  },
+  {
+    "id": "hydration",
+    "short": "Water and swelling",
+    "title": "How can an insoluble fibre hold water?",
+    "lead": "Moist apple pomace still contains water even when juice has stopped dripping from it. Water can cling to cell wall surfaces and remain in tiny spaces between fibres.",
+    "body": "When water molecules collect on a surface the process is called adsorption. When water enters the bulk of a material it is called absorption. In a porous fibre both can occur at once. There are surfaces inside the fibre too.",
+    "steps": [
+      [
+        "Why water clings to cellulose",
+        "Cellulose has many groups consisting of oxygen and hydrogen, written OH. Electrical charge is unevenly distributed in each group. Slightly positive and slightly negative regions on these groups and on neighbouring water molecules can attract each other. These attractions, called hydrogen bonds, help water wet the fibre. The cellulose chains can remain together in the solid."
+      ],
+      [
+        "How volume and mass differ",
+        "Water entering between the chains can push them apart. If the volume increases, the material swells. Water can also fill existing pores with little change to the overall volume. A gain in mass alone is therefore insufficient to calculate the swollen volume."
+      ],
+      [
+        "What a value in g/g means",
+        "Here, water-holding capacity gives the grams of water retained per gram of dry sample after excess water has been removed. The result also depends on how much water was available and how much pressure the sample experienced during separation. It describes these test conditions. It cannot tell you how much to drink."
+      ]
+    ],
+    "example": [
+      "Dry and wet mass",
+      "In our model a 4 g dry sample with ample water available holds 3 g of water for every gram of dry material. That gives 4 × 3 = 12 g of water. The wet sample weighs 4 + 12 = 16 g in total. Water accounts for 12 ÷ 16 = 75% of this."
+    ],
+    "check": [
+      "The same dry sample now has only 8 g of water available. What is the most it can weigh if no other material enters?",
+      "Even if it retains every gram of available water, it weighs just 4 + 8 = 12 g. There is too little water to reach the previously measured capacity of 12 g of water."
+    ],
+    "related": [
+      [
+        "Physics · Capillary action",
+        "Surface tension can hold water against gravity in narrow pores that water wets readily. This accounts for some of the water trapped inside."
+      ]
+    ],
+    "sources": [
+      [
+        "Robertson and Eastwood · Factors affecting the water-holding capacity of fibre",
+        "https://pubmed.ncbi.nlm.nih.gov/6258627/"
+      ],
+      [
+        "Understanding Nanocellulose–Water Interactions · Water on cellulose surfaces and in pores",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9999435/"
+      ],
+      [
+        "Walnut fibre · Swelling volume and retained water",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6085258/"
+      ]
+    ]
+  },
+  {
+    "id": "viscosity",
+    "short": "Viscosity and gels",
+    "title": "Why does porridge flow differently from water?",
+    "lead": "It is easier to move a spoon through water than through thick porridge. The swollen starch granules and oat flakes make a difference, and so does the liquid between the flakes. It can contain a dissolved fibre called β-glucan.",
+    "body": "Long β-glucan chains take up a lot of space in water. At a high enough concentration these flexible chains overlap and can become entangled. This makes the liquid resist flow more strongly.",
+    "steps": [
+      [
+        "How to describe flow",
+        "Imagine neighbouring layers of liquid. The upper one moves faster than the lower one. This sliding past one another is called shear. The difference in speed divided by the distance between the layers gives the shear rate γ̇, pronounced “gamma dot”. Dividing metres per second by metres leaves the unit per second, written s⁻¹."
+      ],
+      [
+        "How much force it takes",
+        "The force parallel to the layers per unit area is called shear stress τ, pronounced “tau”. Its unit is the pascal, or Pa. One pascal equals one newton per square metre. Divide shear stress by shear rate to find the apparent viscosity η, pronounced “eta”, at that shear rate. The equation is η = τ ÷ γ̇. The unit is the pascal second, Pa·s."
+      ],
+      [
+        "Why one number may be insufficient",
+        "Under stronger shear, chains can partly align in the direction of flow. The measured viscosity can then decrease. To compare samples meaningfully, you need to know the shear rate and temperature. A gel also requires a connected network. Under a small load it can deform elastically and spring back when the load is removed. Even a very viscous liquid can keep flowing over time."
+      ]
+    ],
+    "example": [
+      "Two samples at the same shear rate",
+      "At 10 s⁻¹, sample A in the model requires 2 Pa and sample B just 0.5 Pa. This gives 2 ÷ 10 = 0.2 Pa·s for A and 0.5 ÷ 10 = 0.05 Pa·s for B. At this shear rate A has four times the viscosity of B."
+    ],
+    "check": [
+      "At 20 s⁻¹ the same sample A now requires 3 Pa. How has its viscosity changed?",
+      "3 ÷ 20 = 0.15 Pa·s. Shear stress has risen, but shear rate has risen by a larger factor. Their ratio has fallen by a quarter from 0.2 Pa·s."
+    ],
+    "related": [
+      [
+        "Physics · Rheology",
+        "Rheology studies how materials flow and deform. A flow curve shows shear stress at different shear rates."
+      ]
+    ],
+    "sources": [
+      [
+        "IUPAC Gold Book · Shear-dependent viscosity",
+        "https://goldbook.iupac.org/terms/view/S05634"
+      ],
+      [
+        "Influence of oat components on lipid digestion · Flow properties of oat components in a model",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6020131/"
+      ],
+      [
+        "Recommendations for characterization and reporting of dietary fibers · Solubility, flow and fermentation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6134289/"
+      ]
+    ]
+  },
+  {
+    "id": "diffusion",
+    "short": "Diffusion in the gut",
+    "title": "How does dissolved sugar reach the gut wall?",
+    "lead": "A glucose molecule from the apple is in the liquid contents of the small intestine. Before an intestinal cell can absorb it, the molecule has to reach the surface of that cell. Two kinds of motion help it get there.",
+    "body": "Gut muscles move and mix the liquid, carrying dissolved particles along with it. At the same time, thermal motion keeps those particles moving at random relative to the liquid. Spreading by this random motion is called diffusion.",
+    "steps": [
+      [
+        "Why there is a net direction",
+        "Near the gut wall, uptake by cells can lower the glucose concentration. Each molecule still moves at random. But wherever there are more molecules per unit volume, more journeys begin. On average, more molecules therefore move from the side with a high concentration towards the side with a low concentration than the other way round."
+      ],
+      [
+        "A still layer as a model",
+        "Mixing is weaker close to the wall. Consider a flat layer of still liquid of thickness L. We keep the concentration constant at each boundary. The difference Δc is the higher value minus the lower one. Once the concentration profile has stopped changing with time, the concentration falls in a straight line provided the material is uniform and no reaction takes place in the layer. The magnitude of this gradient is Δc ÷ L."
+      ],
+      [
+        "How much arrives per second",
+        "The diffusion coefficient D describes how mobile a substance is in its surroundings. For an area A, Fick’s first law gives the net amount moving towards the lower concentration per unit time. It equals D × A × Δc ÷ L. With the same area and boundary concentrations, the ratio D ÷ L determines the rate. Mixing can affect L. Viscosity alone determines neither D nor L."
+      ]
+    ],
+    "example": [
+      "Two changes at once",
+      "Doubling L halves the rate if D stays the same. If D also falls to half its initial value, the result is ½ × ½ = ¼ of the original rate. The model ends at the cell surface. How fast transport proteins take up glucose there is a separate question."
+    ],
+    "check": [
+      "How does the rate change at constant D and area if the layer doubles in thickness and the concentration difference also doubles?",
+      "In the ratio 2 × Δc ÷ (2 × L) the factors of two cancel. The concentration gradient stays the same, so the rate stays the same too."
+    ],
+    "related": [
+      [
+        "Physics · Mass transfer",
+        "D has units of m²/s. Multiplying by an area in m² and a concentration gradient in g/m⁴ leaves g/s. You can use this to check the equation."
+      ],
+      [
+        "Chemistry · Amount of substance",
+        "A micromole, written µmol, represents about 6.022 × 10¹⁷ particles. A rate in µmol per minute therefore counts how many particles cross the area per minute."
+      ]
+    ],
+    "sources": [
+      [
+        "Colorado State University · Mass transfer and Fick’s first law",
+        "https://www.engr.colostate.edu/CBE101/topics/mass_transfer.html"
+      ],
+      [
+        "Effect of Physicochemical Properties of Carboxymethyl Cellulose on Diffusion of Glucose · Diffusion and mixing in a model",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8143308/"
+      ],
+      [
+        "Gut · A model study of the fluid layer at the intestinal surface",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1419248/"
+      ]
+    ]
+  },
+  {
+    "id": "transit",
+    "short": "Transit time",
+    "title": "How long do apple residues stay in the large intestine?",
+    "lead": "Different parts of one meal can leave the body at different times. The large intestine mixes its contents, holds them in places and moves them along in bursts.",
+    "body": "The time a particle takes to travel between two specified places is called transit time. For colonic transit the clock starts at the junction between the small and large intestines. Starting at swallowing also includes the journey through the oesophagus, stomach and small intestine.",
+    "steps": [
+      [
+        "What changes along the way",
+        "The wall of the large intestine absorbs water and dissolved salts. Some water remains between particles and in their pores. Microbes break down some of the arriving fibre and use some of the building blocks to make new cells. The mass of these cells contributes to microbial biomass."
+      ],
+      [
+        "What contributes to the final mass",
+        "Wet stool mass includes water, food residues, microbes and material from the body such as shed intestinal cells. Breakdown of plant fibre can therefore coincide with a gain in microbial mass. An increase in wet mass could also result from extra water alone. On its own it tells us little about the amount of fibre left."
+      ],
+      [
+        "Whose journey are we measuring?",
+        "A marker is an identifiable substance or object that can be tracked. Consider ten identical indigestible particles. Each has its own transit time. We count each exactly once as it leaves the large intestine. These times describe the journey of particles like these. Water and dissolved substances can follow a different course."
+      ]
+    ],
+    "example": [
+      "A mean for ten particles",
+      "In our model two particles take 12 hours, five take 24 and three take 48. Adding the individual times gives 2 × 12 + 5 × 24 + 3 × 48 = 288 hours. Dividing by ten gives 28.8 hours. The most frequent time of 24 hours enters the sum five times."
+    ],
+    "check": [
+      "One particle from the last group leaves after 24 hours instead of 48. By how much does the mean fall?",
+      "The sum falls by 24 hours. Spread over ten particles, this lowers the mean by 2.4 hours to 26.4 hours."
+    ],
+    "related": [
+      [
+        "Statistics · Weighted mean",
+        "When several observations have the same value, their count acts as a weight. The mean alone tells you little about how widely the individual times vary."
+      ]
+    ],
+    "sources": [
+      [
+        "Advancing human gut microbiota research by considering gut transit time · Transit times in different gut regions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9763197/"
+      ],
+      [
+        "The microbial contribution to human faecal mass · Bacteria as part of dry matter",
+        "https://pubmed.ncbi.nlm.nih.gov/7359576/"
+      ],
+      [
+        "Gut · Markers and mean transit time in humans",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1411154/"
+      ]
+    ]
+  },
+  {
+    "id": "arrival",
+    "short": "At the terminal ileum",
+    "title": "How much material reaches the large intestine in a day?",
+    "lead": "The fibre content on an apple product label describes the food. A different quantity matters to microbes in the large intestine. How many grams of material they can use arrive each day?",
+    "body": "The last section of the small intestine is called the ileum. Its far end, the terminal ileum, gives us a boundary for our calculation. Material passing this boundary enters the large intestine.",
+    "steps": [
+      [
+        "What crosses the boundary",
+        "Alongside cell wall fragments and resistant starch, other food residues such as protein can arrive. The body also contributes material of its own. For instance, cells in the gut wall release mucins. These proteins carry many sugar chains and form an important part of mucus. Substances produced by the body are called endogenous. More mucins enter the gut in the large intestine itself. Some microbes can use their sugar chains."
+      ],
+      [
+        "Why grams per litre are insufficient",
+        "We are tracking a particular residue in the gut contents. Its concentration tells us how many grams each litre contains. To obtain grams per day we also need the volume flow rate, the number of litres passing the boundary per day. Water absorption and the release of digestive fluids change this flow along the way."
+      ],
+      [
+        "How a marker gives the missing quantity",
+        "A known amount of a marker enters the model each day. All of it passes through, it stays evenly mixed with the residue and none accumulates on the way. We assume steady flow over time. The amount of marker crossing the boundary per day then equals the amount entering each day. Dividing this by the marker concentration gives litres per day."
+      ]
+    ],
+    "example": [
+      "From concentration to daily amount",
+      "With 100 marker units per day and 40 units per litre we get 100 ÷ 40 = 2.5 L per day. If each litre contains 6 g of residue, then 2.5 × 6 = 15 g of residue passes the boundary each day. How much the microbes use remains an open question."
+    ],
+    "check": [
+      "Only 80 of the 100 marker units reach the boundary each day. There we still measure 40 units and 6 g of residue per litre. What is the actual flow of residue?",
+      "80 ÷ 40 gives 2 L per day. That brings 2 × 6 = 12 g across the boundary each day. Using all 100 units would overestimate the daily amount by 3 g."
+    ],
+    "related": [
+      [
+        "Chemical engineering · Mass balance",
+        "A known amount of a marker allows you to calculate an unknown flow. Consider how the separation of solid and liquid fractions might interfere with this calculation."
+      ]
+    ],
+    "sources": [
+      [
+        "National Academies · Using markers to measure flow at the end of the small intestine",
+        "https://www.ncbi.nlm.nih.gov/books/NBK615613/"
+      ],
+      [
+        "Protein and amino acid digestibility · Endogenous components in small intestinal contents",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11222961/"
+      ],
+      [
+        "How glycan metabolism shapes the human gut microbiota · Sugar chains from food and mucus",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4005082/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,398 @@
+[
+  {
+    "id": "sample",
+    "short": "Was übrig bleibt",
+    "title": "Verrät eine Stuhlprobe, wie viel Acetat im Dickdarm entstand?",
+    "lead": "Aus dem Pektin eines Apfels können Darmmikroben Acetat bilden. Finden wir später wenig Acetat in einer Stuhlprobe, könnte das an einer geringen Produktion liegen. Dieselbe Beobachtung passt aber auch zu einer besonders wirksamen Aufnahme durch die Darmwand.",
+    "body": "Für eine Bilanz grenzen wir den Innenraum des Dickdarms ab und betrachten 24 Stunden. Wir zählen Millimol (mmol) Acetat. Der Einfachheit halber nehmen wir an, dass aus dem Dünndarm kein Acetat nachkommt und dass am Anfang und Ende gleich viel im Dickdarm liegt.",
+    "steps": [
+      [
+        "Die Wege aus dem Dickdarm",
+        "Was die Mikroben in dieser Zeit bilden, kann drei Wege nehmen. Andere Mikroben können das Acetat weiterverarbeiten, etwa zu Butyrat. Die Darmwand kann es aufnehmen. Der Rest verlässt den Körper mit dem Stuhl. Nur dieser letzte Anteil taucht in der Ausscheidung auf."
+      ],
+      [
+        "Von der Produktion zur Ausscheidung",
+        "In einem Rechenbeispiel bilden Mikroben 100 mmol Acetat. Davon verbrauchen Mikroben wieder 8 mmol und die Darmwand nimmt 80 mmol auf. Es bleiben 100 − 8 − 80 = 12 mmol für die Ausscheidung. Würden sich stattdessen 3 mmol zusätzlich im Dickdarm ansammeln, könnten nur 9 mmol nach außen gelangen."
+      ],
+      [
+        "Was eine Konzentration misst",
+        "Nun verteilen sich die 12 mmol auf 0,2 kg frischen Stuhl. Im Mittel sind das 12 mmol ÷ 0,2 kg = 60 mmol/kg. Enthielte der Stuhl mehr Wasser und wöge insgesamt 0,4 kg, wären es nur 30 mmol/kg. Die ausgeschiedene Menge wäre dieselbe. Eine einzelne Probe muss zudem den Tagesdurchschnitt nicht treffen."
+      ]
+    ],
+    "example": [
+      "Zwei verschiedene Produktionsraten",
+      "Auch bei einer Produktion von 120 mmol pro Tag, einem Verbrauch von 8 mmol und einer Aufnahme von 100 mmol bleiben täglich 12 mmol übrig. Selbst bei bekannter Tagesmenge fehlt damit noch Information über die anderen Wege."
+    ],
+    "check": [
+      "Die Konzentration sinkt von 60 auf 40 mmol/kg, gleichzeitig steigt die tägliche Frischmasse von 0,2 auf 0,3 kg. Was weißt du über die Produktion?",
+      "An beiden Tagen wurden 12 mmol ausgeschieden. Ob sich die Produktion geändert hat, bleibt offen. Dafür müssten wir auch die Aufnahme, den mikrobiellen Verbrauch und eine mögliche Änderung des Vorrats kennen."
+    ],
+    "related": [
+      [
+        "Physik · Bilanzgleichung",
+        "In einem abgegrenzten Raum entspricht die Änderung des Vorrats der Summe aller Zuflüsse und der Bildung abzüglich Abflüssen und Verbrauch."
+      ]
+    ],
+    "sources": [
+      [
+        "Sakata · Grenzen von Konzentrationsmessungen im Darm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6587520/"
+      ],
+      [
+        "Vogt und Wolever · Acetat im Stuhl und Aufnahme durch die Darmwand",
+        "https://pubmed.ncbi.nlm.nih.gov/14519799/"
+      ],
+      [
+        "Boets et al. · Umwandlung markierter Fettsäuren im menschlichen Dickdarm",
+        "https://pubmed.ncbi.nlm.nih.gov/27510655/"
+      ]
+    ]
+  },
+  {
+    "id": "measurement",
+    "short": "Gene und Aktivität",
+    "title": "Kann man an den Genen ablesen, wie schnell Pektin zerlegt wird?",
+    "lead": "In einer Darmprobe finden sich Gene für Enzyme, die Pektin spalten könnten. Vom Gen bis zur tatsächlichen Spaltung einer Bindung im Apfel sind es noch mehrere Schritte. Jeder hinterlässt eine andere messbare Spur.",
+    "body": "Ein Gen ist ein Abschnitt der Erbsubstanz DNA. Beim Lesen von DNA erhält man meist viele kurze Folgen ihrer Bausteine. Eine solche gelesene Folge heißt Read. Welche Frage du damit beantworten kannst, hängt davon ab, welche Abschnitte erfasst wurden.",
+    "steps": [
+      [
+        "Wer könnte da sein?",
+        "Das Gen für die 16S-RNA enthält den Bauplan für einen Teil des Ribosoms, an dem die Zelle Eiweiße aufbaut. Manche seiner Abschnitte unterscheiden sich zwischen Gruppen von Bakterien und Archaeen. Sie dienen als Erkennungsmerkmale, sogenannte Marker. Ein Treffer kann auf eine Gruppe hinweisen. Er sagt wenig darüber, welche Pektinenzyme ihre Vertreter in dieser Probe besitzen."
+      ],
+      [
+        "Welche Funktion wäre möglich?",
+        "Die gesamte mikrobielle Erbinformation in einer Probe nennt man Metagenom. Der Vergleich mit bekannten Genen kann darin Hinweise auf Pektin spaltende Enzyme liefern. Um ein solches Enzym herzustellen, schreibt die Zelle das Gen zunächst in ein RNA-Molekül um. Diese Abschrift heißt Transkript. Ihre Häufigkeit hängt sowohl von ihrer Bildung als auch von ihrem Abbau ab."
+      ],
+      [
+        "Was läuft tatsächlich ab?",
+        "Erst aus der Abschrift kann die Zelle ein Enzym herstellen. Aus gleich vielen Abschriften können unterschiedlich viele aktive Enzymmoleküle entstehen. Selbst wenn sich das Eiweiß nachweisen lässt, muss es noch auf zugängliches Pektin treffen. Auch ein Stoffwechselprodukt wie Acetat kann aus vielen Quellen stammen. Für eine Geschwindigkeit brauchen wir eine umgesetzte Menge pro Zeit und eine Möglichkeit, sie dem Pektin zuzuordnen."
+      ]
+    ],
+    "example": [
+      "Ein halbierter Anteil",
+      "In einer Beispielprobe passen 100 von 1 000 Reads zu einem Marker, in einer zweiten 100 von 2 000. Der Anteil fällt von 10 % auf 5 %, also auf das 0,5-Fache. Die Gesamtzahl der Reads hängt vom Umfang der Messung ab. Das Verhältnis allein verrät deshalb keine Zellzahl pro Gramm."
+    ],
+    "check": [
+      "Du findest das Enzymgen in der DNA, aber keine passende RNA. Beweist das, dass die Mikroben dieses Gen nie nutzen?",
+      "Nein. Die Abschrift könnte unter der Nachweisgrenze liegen oder zu einem anderen Zeitpunkt entstanden und bereits abgebaut sein. Auch schon gebildetes Enzym kann noch vorhanden sein."
+    ],
+    "related": [
+      [
+        "Molekularbiologie · Transkription und Translation",
+        "Die beiden Begriffe unterscheiden das Abschreiben eines Gens in RNA vom Aufbau eines Proteins anhand dieser Abschrift."
+      ]
+    ],
+    "sources": [
+      [
+        "Franzosa et al. · Vergleich von DNA und RNA im menschlichen Darm",
+        "https://pubmed.ncbi.nlm.nih.gov/24843156/"
+      ],
+      [
+        "Gloor et al. · Relative Anteile in Mikrobiomdaten",
+        "https://pubmed.ncbi.nlm.nih.gov/27143475/"
+      ],
+      [
+        "Messmethoden · Mehrere Datenarten in zeitlich aufeinanderfolgenden Proben",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13539529/"
+      ]
+    ]
+  },
+  {
+    "id": "label",
+    "short": "Ballaststoffangaben",
+    "title": "Warum stehen Ballaststoffe getrennt von den Kohlenhydraten auf der Packung?",
+    "lead": "Ein Haferprodukt enthält Stärke und β-Glucan. Beide bestehen aus Glukosebausteinen. Trotzdem zählt die Nährwerttabelle der EU die Stärke, soweit der Mensch sie verdaut, und das β-Glucan in verschiedenen Zeilen.",
+    "body": "Die EU fasst in der Zeile „Kohlenhydrate“ die Kohlenhydrate zusammen, die der Mensch selbst verstoffwechselt. Ballaststoffe können in einer eigenen Zeile stehen. Du brauchst deren Wert deshalb nicht noch einmal von den angegebenen Kohlenhydraten abzuziehen.",
+    "steps": [
+      [
+        "Die Portion ausrechnen",
+        "Ein erfundenes Haferprodukt liefert 8 g Ballaststoffe und insgesamt 400 Kilokalorien (kcal) je 100 g. Bei einer Portion von 50 g beträgt der Anteil an der Bezugsmenge 50 ÷ 100 = 0,5. Die Portion enthält also 4 g Ballaststoffe und insgesamt 200 kcal."
+      ],
+      [
+        "Warum Ballaststoffe zum Brennwert beitragen",
+        "Bei der Fermentation entstehen unter anderem kurzkettige Fettsäuren, aus denen menschliche Zellen Energie gewinnen. Für den Brennwert verwendet die EU zwei gerundete Faktoren, 8 Kilojoule (kJ) oder 2 kcal je Gramm Ballaststoffe. Für die 4 g der Portion ergeben sich 32 kJ beziehungsweise 8 kcal. Dieser Beitrag steckt schon im Gesamtwert. Wie viel Energie tatsächlich nutzbar wird, hängt unter anderem davon ab, wie weit Mikroben die Fasern abbauen."
+      ],
+      [
+        "Zwei Wege zu einer Angabe",
+        "Für „Ballaststoffquelle“ verlangt die EU mindestens 3 g je 100 g oder 1,5 g je 100 kcal. Für „hoher Ballaststoffgehalt“ sind es mindestens 6 g je 100 g oder 3 g je 100 kcal. Für die jeweilige Mengenbedingung genügt einer der beiden Wege. Das sagt noch nichts über die Art der Faser oder ihre Wirkung."
+      ]
+    ],
+    "example": [
+      "Dieselbe Packung, zwei Bezugsgrößen",
+      "Die 8 g je 100 g reichen für die höhere Stufe. Auf 100 kcal entfallen nur 8 g ÷ 4 = 2 g. Dieser zweite Wert allein würde dafür nicht reichen. Eine kleinere Portion ändert keines der beiden Verhältnisse."
+    ],
+    "check": [
+      "Eine Suppe enthält 2 g Ballaststoffe und 50 kcal je 100 g. Erfüllt sie die Mengenbedingung für einen hohen Ballaststoffgehalt?",
+      "Ja. Bei 100 kcal sind es 200 g Suppe mit 4 g Ballaststoffen. Der Wert je 100 kcal reicht aus, obwohl die Suppe je 100 g unter 6 g bleibt."
+    ],
+    "related": [
+      [
+        "Mathematik · Verhältnisgrößen",
+        "Der Wechsel von Gramm Lebensmittel zu Kilokalorien im Nenner kann die Reihenfolge zweier Lebensmittel in einem Vergleich umkehren."
+      ]
+    ],
+    "sources": [
+      [
+        "EU-Verordnung 1169/2011 · Definitionen, Nährwerttabelle und Brennwertfaktoren",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ],
+      [
+        "EG-Verordnung 1924/2006 · Bedingungen für nährwertbezogene Angaben im Anhang",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02006R1924-20141213"
+      ],
+      [
+        "Nordische Ernährungsempfehlungen · Nutzbare Energie und Umrechnungsfaktoren",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710868/"
+      ]
+    ]
+  },
+  {
+    "id": "prebiotic",
+    "short": "Präbiotika",
+    "title": "Wann darf man einen Ballaststoff wissenschaftlich als Präbiotikum bezeichnen?",
+    "lead": "Einige Darmbakterien können Pektin aus dem Apfel verwerten. Dass dabei eine bestimmte Bakteriengruppe zunimmt, wäre eine Beobachtung über Mikroben. Für die Bezeichnung Präbiotikum braucht es zusätzlich einen belegten Nutzen für den Menschen.",
+    "body": "Ein Stoff, den Mikroorganismen umsetzen, heißt hier Substrat. Nach dem wissenschaftlichen Konsens der Fachgesellschaft ISAPP ist ein Präbiotikum ein Substrat, das bestimmte Mikroorganismen des Wirts bevorzugt nutzen und das ihm auf diesem Weg gesundheitlich zugutekommt. Der Wirt ist in unserem Beispiel der Mensch.",
+    "steps": [
+      [
+        "Was selektive Nutzung bedeutet",
+        "Verschiedene Mikroben besitzen unterschiedliche Enzyme. Manche können ein bestimmtes Substrat deshalb besser erschließen als andere. Diese bevorzugte Nutzung heißt selektiv. Auch mehrere Gruppen können beteiligt sein, wenn eine die Produkte der anderen weiterverarbeitet. Die Menge an Ballaststoffen auf dem Etikett verrät dir darüber wenig."
+      ],
+      [
+        "Welche Verbindung noch fehlt",
+        "Ein Ballaststoff kann Wasser binden und dadurch die Beschaffenheit des Darminhalts verändern. Selbst ein belegter Vorteil durch diese physikalische Wirkung allein würde die präbiotische Wirkung nicht zeigen. Dafür braucht man Belege, die den Nutzen mit der selektiven Nutzung durch Mikroorganismen verbinden. Die Definition lässt auch Substrate außerhalb der Ballaststoffe zu."
+      ],
+      [
+        "Was bei einem Probiotikum anders ist",
+        "Bei einem Probiotikum geht es um lebende Mikroorganismen, die in ausreichender Menge einen belegten gesundheitlichen Nutzen vermitteln. „Fermentiert“ beschreibt dagegen die Herstellung eines Lebensmittels durch erwünschtes mikrobielles Wachstum und enzymatische Umwandlungen. Im Sauerteigbrot haben Mikroben den Teig verändert. Ob nach dem Backen noch genügend lebende Mikroorganismen mit belegter Wirkung vorhanden sind, ist eine eigene Frage."
+      ]
+    ],
+    "example": [
+      "Ein erfundener Vergleich",
+      "Eine Studie zeigt, dass bestimmte Mikroben einen untersuchten Apfelfaserbestandteil bevorzugt nutzen. Die Forschenden messen außerdem mehr Acetat. Sie erfassen keine gesundheitliche Veränderung bei den Teilnehmenden. Belegt sind damit die selektive Nutzung und ein veränderter Stoffwechselwert. Für die Einstufung als Präbiotikum fehlt der Nachweis des Nutzens."
+    ],
+    "check": [
+      "Eine zweite Studie zeigt eine Verbesserung von Beschwerden, untersucht aber nur die Wasserbindung der Faser. Schließt sie die Lücke?",
+      "Die Verbesserung wäre für die Betroffenen wichtig. Ob sie auf der mikrobiellen Nutzung beruht, bleibt trotzdem offen. Die Wasserbindung bietet eine andere Erklärung."
+    ],
+    "related": [
+      [
+        "Kausalanalyse · Vermittelnde Faktoren",
+        "Ein vermittelnder Faktor liegt auf dem Weg von einer Ursache zu einer Wirkung. Um ihn zu identifizieren, musst du auch andere mögliche Wege untersuchen."
+      ]
+    ],
+    "sources": [
+      [
+        "Gibson et al. · Konsens zur Definition von Präbiotika",
+        "https://pubmed.ncbi.nlm.nih.gov/28611480/"
+      ],
+      [
+        "Hill et al. · Konsens zur Definition von Probiotika",
+        "https://pubmed.ncbi.nlm.nih.gov/24912386/"
+      ],
+      [
+        "Marco et al. · Konsens zu fermentierten Lebensmitteln",
+        "https://pubmed.ncbi.nlm.nih.gov/33398112/"
+      ]
+    ]
+  },
+  {
+    "id": "causality",
+    "short": "Ursache und Wirkung",
+    "title": "Wie kann ein Unterschied verschwinden, wenn man genauer vergleicht?",
+    "lead": "In einer erfundenen Umfrage berichten 14 von 100 Menschen mit höherer Ballaststoffzufuhr über Beschwerden nach dem Essen. Bei geringerer Zufuhr sind es 26 von 100. Haben die Ballaststoffe 12 von 100 Menschen vor Beschwerden bewahrt?",
+    "body": "Die Differenz von 12 Prozentpunkten beschreibt zunächst einen Zusammenhang. Die Befragten haben ihre Ernährung selbst gewählt. Nehmen wir an, ihre körperliche Aktivität habe sowohl die Lebensmittelauswahl als auch die Wahrscheinlichkeit von Beschwerden beeinflusst. Eine solche gemeinsame Ursache kann den Vergleich verzerren. Das heißt Confounding.",
+    "steps": [
+      [
+        "Wer steckt in den beiden Gruppen?",
+        "Bei höherer Ballaststoffzufuhr bewegen sich 80 Personen regelmäßig und 20 wenig. Bei geringerer Zufuhr ist die Zusammensetzung umgekehrt. Um unter ähnlicheren Bedingungen zu vergleichen, teilen wir die Daten nach Aktivität auf. Dieses Aufteilen in Schichten heißt Stratifizierung."
+      ],
+      [
+        "Jede Schicht für sich betrachten",
+        "Bei regelmäßiger Bewegung berichten 8 von 80 Personen mit höherer und 2 von 20 mit geringerer Zufuhr über Beschwerden. Das sind jeweils 10 %. Bei wenig Bewegung sind es 6 von 20 und 24 von 80, also jeweils 30 %. Der Unterschied in der Gesamtgruppe entsteht hier allein dadurch, dass die beiden Schichten verschieden stark vertreten sind."
+      ],
+      [
+        "Welche Richtung hat der Zusammenhang?",
+        "In einer echten Befragung könnten Menschen bestimmte Lebensmittel bereits wegen ihrer Beschwerden meiden. Diese umgekehrte Kausalität lässt sich durch das Aufteilen nach Aktivität nicht ausschließen. In einem Experiment kann man die Ernährung vor der Beobachtung des Ergebnisses zufällig zuteilen. Die Auslosung hilft zudem, andere Einflussfaktoren im Mittel gleich zu verteilen."
+      ]
+    ],
+    "example": [
+      "Beiden Gruppen dieselben Gewichte geben",
+      "Stell dir für beide Ernährungsgruppen je 50 regelmäßig und 50 wenig aktive Personen vor. Mit den beobachteten Anteilen ergeben sich 50 × 0,10 + 50 × 0,30 = 20 Personen mit Beschwerden pro 100. Das ist ein rechnerischer Vergleich unter gleicher Zusammensetzung, keine neue Beobachtung."
+    ],
+    "check": [
+      "Was ergäbe sich bei je 70 regelmäßig und 30 wenig Aktiven? Wäre damit bewiesen, dass Bewegung Beschwerden verhindert?",
+      "Beide Gruppen kämen auf 7 + 9 = 16 %. Die Aktivität selbst wurde ebenfalls frei gewählt. Weitere Unterschiede zwischen aktiven und weniger aktiven Menschen könnten den Zusammenhang erklären."
+    ],
+    "related": [
+      [
+        "Epidemiologie · Direkte Standardisierung",
+        "Für alle Gruppen werden dieselben Gewichte gewählt. So kannst du Anteile vergleichen, obwohl sich die Zusammensetzung der Gruppen unterscheidet."
+      ]
+    ],
+    "sources": [
+      [
+        "Epidemiologie · Verzerrungen durch Schichtvergleiche untersuchen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC557157/"
+      ],
+      [
+        "Ernährungsforschung · Zeitliche Reihenfolge und umgekehrte Kausalität",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6054238/"
+      ],
+      [
+        "Ernährungsepidemiologie · Von Beobachtungen zu kausalen Fragen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4288279/"
+      ]
+    ]
+  },
+  {
+    "id": "oats",
+    "short": "Hafer und LDL",
+    "title": "Warum ist bei β-Glucan aus Hafer auch die Länge der Ketten interessant?",
+    "lead": "Bei gleicher Masse können wenige lange oder viele kurze β-Glucanketten vorliegen. Wie zähflüssig der Darminhalt wird, hängt unter anderem von der Kettenlänge und davon ab, wie viel β-Glucan sich löst.",
+    "body": "Eine mögliche Folge betrifft die Gallensäuren. Der Darm nimmt normalerweise einen großen Teil davon wieder auf. Eine zähere Flüssigkeit kann ihre Rückkehr zur Darmwand erschweren. Muss die Leber mehr Gallensäuren ersetzen, braucht sie dafür Cholesterin. Das ergibt eine prüfbare Vermutung über den Cholesterintransport im Blut.",
+    "steps": [
+      [
+        "Was gemessen wurde",
+        "Bestimmte Transportteilchen im Blut heißen Lipoproteine niedriger Dichte, englisch low-density lipoproteins (LDL). LDL-Cholesterin bezeichnet das von ihnen transportierte Cholesterin. Wolever und Kollegen untersuchten seine Konzentration in Millimol pro Liter Blutserum (mmol/L). 367 Menschen wurden zufällig fünf Gruppen zugeteilt. 345 schlossen die vierwöchige Studie ab. Eine Gruppe erhielt Frühstückscerealien mit Weizenfasern, die anderen erhielten verschiedene Haferprodukte."
+      ],
+      [
+        "Welche Eigenschaften sich unterschieden",
+        "Bei gleichartigen Ketten bedeutet eine größere mittlere Molekülmasse im Allgemeinen längere Ketten. Eine Einheit dafür ist das Kilodalton (kDa). Die Hafergruppen erhielten täglich 3 g β-Glucan mit 2 210 oder 530 kDa beziehungsweise 4 g mit 850 oder 210 kDa. Damit variierten Menge und Molekülmasse."
+      ],
+      [
+        "Wie man den Vergleich liest",
+        "Wir ziehen den LDL-Wert der Weizenvergleichsgruppe vom Wert der jeweiligen Hafergruppe ab. Bei 3 g mit 2 210 kDa lag der geschätzte Unterschied bei −0,21 mmol/L. Das 95-%-Konfidenzintervall reichte von −0,30 bis −0,11. Würde man solche Studien häufig wiederholen, enthielten unter den Modellannahmen rund 95 % der so berechneten Intervalle den wahren Unterschied."
+      ],
+      [
+        "Wo die Aussage endet",
+        "Bei 4 g mit 210 kDa lag die Schätzung bei −0,10 mmol/L. Das Intervall von −0,20 bis +0,02 umfasst auch null. Sowohl eine Abnahme als auch ein kleiner Anstieg sind mit diesen Daten vereinbar. Die LDL-Messung allein belegt weder den genauen Weg über Gallensäuren noch die Häufigkeit späterer Erkrankungen."
+      ]
+    ],
+    "example": [
+      "Die beiden mittleren Molekülmassen",
+      "Gegenüber Weizen betrug der Unterschied bei 4 g mit 850 kDa −0,26 mmol/L und bei 3 g mit 530 kDa −0,19 mmol/L. Die Differenz ist −0,26 − (−0,19) = −0,07 mmol/L. Sie lässt sich keiner einzelnen Eigenschaft zuordnen, denn beide änderten sich."
+    ],
+    "check": [
+      "Ein Intervall schließt null aus, das andere enthält null. Beweist das einen Unterschied zwischen diesen beiden Haferprodukten?",
+      "Nein. Beide Intervalle beziehen sich auf Weizen. Für die Frage nach den Haferprodukten brauchst du einen direkten Vergleich der beiden Gruppen mit eigener Unsicherheitsangabe."
+    ],
+    "related": [
+      [
+        "Statistik · Kontraste",
+        "Ein Kontrast legt fest, welche Gruppenmittel voneinander abgezogen werden. Seine Unsicherheit hängt davon ab, welche Gruppen in beiden Schätzungen vorkommen."
+      ]
+    ],
+    "sources": [
+      [
+        "Wolever et al. · Randomisierte Studie zu Hafer-β-Glucan und LDL, 2010",
+        "https://pubmed.ncbi.nlm.nih.gov/20660224/"
+      ],
+      [
+        "Übersicht · Gallensäuren und mögliche Wirkwege von β-Glucan",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6892284/"
+      ],
+      [
+        "Statistik · Fallstricke beim Vergleich von Studiengruppen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4817356/"
+      ]
+    ]
+  },
+  {
+    "id": "intervention",
+    "short": "Zwei Ernährungsweisen",
+    "title": "Kann sich das Abbaupotenzial der Darmgemeinschaft ändern, obwohl ihre Vielfalt gleich bleibt?",
+    "lead": "Wie viele verschiedene Mikroben nachweisbar sind und welche Aufgaben sie übernehmen können, sind zwei verschiedene Fragen. In einer Ernährungsstudie von Wastyk und Kollegen lassen sich beide an denselben Menschen untersuchen.",
+    "body": "Das Team begleitete gesunde Erwachsene 17 Wochen lang. Eine Gruppe aß mehr ballaststoffreiche Lebensmittel, die andere mehr fermentierte Lebensmittel. Beide Gruppen erhöhten den Verzehr vier Wochen lang und hielten das höhere Niveau anschließend sechs Wochen lang. Die übrige Zeit diente der Beobachtung davor und danach.",
+    "steps": [
+      [
+        "Welche Frage vorher feststand",
+        "Ein vorab als Hauptziel festgelegter Messwert heißt primärer Endpunkt. Hier fasste ein Wert zusammen, wie stark Immunzellen auf Botenstoffe reagieren, die man Zytokine nennt. Für diesen Wert, den Cytokine Response Score, ließ sich zwischen der Ausgangsmessung und Woche zehn in keiner Gruppe eine statistisch eindeutige Änderung nachweisen."
+      ],
+      [
+        "Warum die Teilnehmerzahl wichtig ist",
+        "In der Gesamtauswertung waren es 18 Personen je Gruppe. Zwei Personen hatten sich die ballaststoffreiche Ernährung ausdrücklich gewünscht und waren ihr ohne Losentscheid zugeteilt worden. Für die Hauptfrage berücksichtigte das Team nur zufällig zugeteilte Personen. Die Gesamtzahl ist also nicht automatisch die Zahl hinter jedem Ergebnis."
+      ],
+      [
+        "Was weitere Messungen zeigten",
+        "In der Ballaststoffgruppe blieb die Vielfalt innerhalb der Proben über die Zeit im Mittel weitgehend stabil. Zugleich stiegen die relativen Anteile von Genen für elf Gruppen kohlenhydratverarbeitender Enzyme. Das spricht für veränderte Abbaumöglichkeiten. Wie schnell bestimmte Fasern tatsächlich abgebaut wurden, bleibt offen. In der Gruppe mit mehr fermentierten Lebensmitteln stieg die Vielfalt über die Zeit."
+      ],
+      [
+        "Was sich erst beim Erkunden zeigte",
+        "Bei genauerer Betrachtung der Ballaststoffgruppe zeigten sich drei Muster von Immunreaktionen. In einer Teilgruppe mit abnehmenden Entzündungssignalen war die anfängliche Vielfalt höher als in der Teilgruppe mit zunehmenden Signalen. Bei der anderen Teilgruppe mit abnehmenden Signalen war dieser Unterschied statistisch unklar. Solche nachträglichen Vergleiche kleiner Gruppen liefern Vermutungen für neue Studien."
+      ]
+    ],
+    "example": [
+      "Was sich beim Essen änderte",
+      "In der Ballaststoffgruppe stieg die mittlere Zufuhr von 21,5 auf 45,1 g pro Tag, also um 23,6 g. Die andere Gruppe erhöhte den Verzehr fermentierter Lebensmittel von 0,4 auf 6,3 Portionen täglich. Die beiden Zunahmen haben unterschiedliche Einheiten."
+    ],
+    "check": [
+      "Zeigt der Anstieg der Vielfalt in der zweiten Gruppe, dass dort weniger Erkrankungen auftraten?",
+      "Dafür müsste eine Studie Erkrankungen erfassen und zwischen Gruppen vergleichen. Die Vielfalt beschreibt die Gemeinschaft. Auch der primäre Endpunkt war eine Messung an Immunzellen."
+    ],
+    "related": [
+      [
+        "Statistik · Mehrfachvergleiche",
+        "Je mehr Untergruppen und Messwerte man durchsucht, desto leichter stößt man zufällig auf auffällige Unterschiede. Eine unabhängige Prüfung hilft, belastbare Muster zu erkennen."
+      ]
+    ],
+    "sources": [
+      [
+        "Wastyk et al. · Studienaufbau, Abbildungen 3 bis 5 und Auswertung des primären Endpunkts",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020749/"
+      ],
+      [
+        "Wastyk et al. · Zusammenfassung der Studie in Cell, 2021",
+        "https://pubmed.ncbi.nlm.nih.gov/34256014/"
+      ]
+    ]
+  },
+  {
+    "id": "apple",
+    "short": "Zurück zum Apfel",
+    "title": "Wo bleibt der Kohlenstoff aus den Fasern eines Apfels?",
+    "lead": "Im Fruchtfleisch des Apfels lag Zucker im Zellsaft. Pektin und Cellulose gehörten zur Zellwand. Wir verfolgen jetzt nur den Kohlenstoff aus den Zellwandfasern, die den Dickdarm erreichen.",
+    "body": "Stell dir vor, die Apfelfasern enthalten mehr vom stabilen Kohlenstoffisotop ¹³C als üblich. Einem einzelnen ¹³C-Atom sieht man seine Herkunft nicht an. Deshalb vergleichen wir den Anteil von ¹³C mit dem natürlichen Ausgangswert. Der Überschuss hilft uns, den Kohlenstoff der Fasern in neuen Verbindungen wiederzufinden. Alle Zahlen hier sind erfunden.",
+    "steps": [
+      [
+        "Was wir zählen",
+        "Zu Beginn gelangen 100 Einheiten markierter Kohlenstoff in den Dickdarm. Jede Einheit steht für gleich viele markierte Kohlenstoffatome. Ein vollständig markiertes Butyratmolekül trägt vier solcher Atome, ein vollständig markiertes Acetatmolekül zwei. Die Zahl der Moleküle allein würde also nicht genügen."
+      ],
+      [
+        "Eine Bestandsaufnahme machen",
+        "Zum vereinbarten Zeitpunkt liegen noch 20 Einheiten in unveränderten Fasern vor. 20 stecken in mikrobieller Zellmasse, 10 in Gasen wie Kohlendioxid und 50 in kurzkettigen Fettsäuren. Auch bereits abgegebene Gase sind erfasst. Jedes markierte Kohlenstoffatom wird genau einmal gezählt. Im vereinfachten Modell ergeben 20 + 20 + 10 + 50 wieder 100."
+      ],
+      [
+        "Ort und Stoff auseinanderhalten",
+        "Von den 50 Einheiten in Fettsäuren sind 40 bereits in den Körper gelangt und dort im Modell noch in diesen Säuren gebunden. 10 liegen im Darminhalt. Der Transport schafft keinen neuen Kohlenstoff. Würde eine Darmzelle später Butyrat vollständig zu Kohlendioxid oxidieren, müssten wir die betreffenden Atome in der nächsten Bilanz von den Fettsäuren zu den Gasen verschieben."
+      ]
+    ],
+    "example": [
+      "Fünf Einheiten fehlen",
+      "Eine zweite Auswertung erfasst nur 5 Einheiten im Gas und sonst dieselben Mengen. Damit fehlen 5 von 100. Vielleicht ist Gas entgangen. Vielleicht liegen die Atome aber auch in einem anderen Stoff wie Laktat, den die Auswertung nicht erfasst hat."
+    ],
+    "check": [
+      "Welche Beobachtung würde die Erklärung stützen, dass die gesamte Lücke auf Laktat entfällt?",
+      "Über den natürlichen Hintergrund hinaus müssten sich alle fünf fehlenden Einheiten im Laktat wiederfinden. Bei einem reinen Gasverlust wäre dort keine zusätzliche Markierung zu erwarten. Findest du nur zwei Einheiten, bleiben drei ungeklärt. Eine einzelne Acetatkonzentration könnte diese Frage nicht beantworten."
+    ],
+    "related": [
+      [
+        "Chemie · Erhaltung der Atome",
+        "Bei einer chemischen Reaktion ändern sich die Bindungen. Eine Bilanz über markierte Atome verbindet deshalb Moleküle, die vor und nach der Reaktion verschieden aussehen."
+      ]
+    ],
+    "sources": [
+      [
+        "Grundlagen · Natürlicher Isotopenanteil und Anreicherung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2758620/"
+      ],
+      [
+        "Boets et al. · Produktion kurzkettiger Fettsäuren aus Inulin beim Menschen",
+        "https://pubmed.ncbi.nlm.nih.gov/26516911/"
+      ],
+      [
+        "Boets et al. · Verbleib markierter Fettsäuren aus dem Dickdarm",
+        "https://pubmed.ncbi.nlm.nih.gov/27510655/"
+      ]
+    ]
+  }
+]

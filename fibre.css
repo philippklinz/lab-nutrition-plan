@@ -1,0 +1,9 @@
+.fibre-cover text { fill: #e4f6fb; font-size: 24px; text-anchor: middle; }
+.fibre-cover .mint { fill: var(--mint); }
+.fibre-plate .dark { fill: #0e2028; }
+.fibre-plate .purple { fill: var(--violet); }
+.fibre-index { gap: 1.25rem; }
+.fibre-index a { grid-template-columns: minmax(0,1fr) 2em; }
+@media (max-width: 34rem) {
+  .fibre-cover text { font-size: 28px; }
+}

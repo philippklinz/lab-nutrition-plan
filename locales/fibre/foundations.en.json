@@ -1,0 +1,394 @@
+[
+  {
+    "id": "fibre",
+    "short": "What is fibre?",
+    "title": "What is left of a bite of apple for the microbes in your gut?",
+    "lead": "Most dietary fibres are chains of sugar units that we can neither digest nor absorb in the small intestine. In an apple, such chains help strengthen the cell walls. When we eat the apple, the chains travel all the way to the large intestine.",
+    "body": "The large intestine begins where the small intestine ends. It is home to a particularly large number of tiny organisms, including bacteria. The community of microorganisms in the gut is called the gut microbiota. Here we use gut microbiome for this community together with its habitat, genetic material and the substances it transforms and produces.",
+    "steps": [
+      [
+        "Two forms of the same sugar",
+        "A cell is a tiny living building block of the apple. One sugar dissolved in its sap is glucose, also called grape sugar. Glucose particles occur individually in the sap. In the cell wall, glucose occurs in a different form. Many glucose units are joined into long chains. These chains make up a type of fibre called cellulose."
+      ],
+      [
+        "What can cross the gut wall",
+        "Chewing breaks open some of the apple cells. The glucose released can enter the blood through the cells lining the small intestine. Specific proteins carry individual glucose particles into those cells. A whole cellulose chain cannot take this route. To reach the individual units our body would first have to split the chain."
+      ],
+      [
+        "What remains after digestion",
+        "Splitting the chain takes the right enzymes. These are proteins that speed up particular chemical reactions. We lack the digestive enzymes needed to break down cellulose. Such undigested material was once thought to be useless bulk, which explains the German term for dietary fibre, ‘Ballaststoffe’. Some of it can still feed microbes in the large intestine because they have different enzymes."
+      ]
+    ],
+    "example": [
+      "Another route into the body",
+      "Pectin is another type of fibre from apple cell walls. Bacteria can break it down and turn parts of it into small acids. One is acetic acid. The wall of the large intestine can absorb these products. This allows the body to obtain energy from them even though the pectin chain itself passed through the small intestine."
+    ],
+    "check": [
+      "You find a certain amount of pectin in the last section of the small intestine. Can you predict that the same amount will still be there at the end of the large intestine?",
+      "No. Microbes in the large intestine can break down some of the pectin. To calculate the amount left over, you would need to know how much they used."
+    ],
+    "related": [
+      [
+        "Ecology · Communities and habitats",
+        "Describing a habitat includes the local conditions. The food that reaches a section of the gut helps determine which microbes can live there."
+      ]
+    ],
+    "sources": [
+      [
+        "German Nutrition Society · What happens to fibre in the gut (in German)",
+        "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-ballaststoffen/"
+      ],
+      [
+        "Berg and colleagues · What microbiota and microbiome mean",
+        "https://link.springer.com/article/10.1186/s40168-020-00875-0"
+      ],
+      [
+        "AOK · Origins of the German name for dietary fibre (in German)",
+        "https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/einfach-erklaert-was-sind-ballaststoffe/"
+      ]
+    ]
+  },
+  {
+    "id": "wall",
+    "short": "The apple cell wall",
+    "title": "Why does a peeled apple still contain fibre?",
+    "lead": "The skin surrounds the whole apple. A cell wall surrounds every individual cell in the flesh. Even at the centre of the apple you eat many such walls in every bite.",
+    "body": "Picture two adjacent cells in the flesh. Trace the route from the sweet sap of one cell to the sap of the other. In between are several layers with different jobs.",
+    "steps": [
+      [
+        "Where the sap is",
+        "A large part of the mature cell is taken up by the vacuole, a space enclosed by a thin layer called a membrane. Sugars including glucose and fructose, also known as fruit sugar, are dissolved in the water in the vacuole. Between the vacuole and the outer cell membrane lies a thin layer of cytoplasm containing other parts of the cell."
+      ],
+      [
+        "What holds the cell wall together",
+        "The cell wall lies outside the cell membrane. Bundles of cellulose resist pulling forces. Some other chains, the hemicelluloses, lie directly against the bundles. Pectins and water fill spaces between them. The tissue is moist even outside the cell membrane. As the cell takes up water, its contents push against the wall. The wall limits how far the cell expands."
+      ],
+      [
+        "How two cells stick together",
+        "The middle lamella lies between the walls of neighbouring cells. This pectin-rich layer helps hold cells together. Only after crossing it do you reach the wall and then the membrane of the second cell. As fruit ripens, changes in the pectins are among the changes that affect how firmly the tissue holds together."
+      ]
+    ],
+    "example": [
+      "When the flesh gives way",
+      "At one point two cells separate from one another. At another a cell tears open. Only at the tear can the enclosed sap escape directly. In both cases cell walls or parts of them remain. Their constituents count as dietary fibre even when you cannot see individual strands."
+    ],
+    "check": [
+      "Two pieces of apple contain the same amount of cellulose. Must they feel equally firm when you bite into them?",
+      "No. The pressure in the cells and the adhesion at the pectin-rich surfaces can differ. The cellulose content alone captures neither of these."
+    ],
+    "related": [
+      [
+        "Mechanics · Tension and pressure",
+        "Water inside a cell pushes outwards. This creates tension in the surrounding wall. A thin wall can thus give a water-filled cell stability."
+      ]
+    ],
+    "sources": [
+      [
+        "The vacuole as a store of sugars and water in fruit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10509827/"
+      ],
+      [
+        "Mapping pectin and cellulose in apple cell walls",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4819746/"
+      ],
+      [
+        "Hemicelluloses in apple cell walls",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5024441/"
+      ]
+    ]
+  },
+  {
+    "id": "chains",
+    "short": "Splitting chains",
+    "title": "What has to happen to release individual sugars from a chain?",
+    "lead": "Glucose is a simple sugar, or monosaccharide. This means it cannot be split into smaller sugars. Many units like it can form a long chain. Simple sugars and their chains belong to a group called carbohydrates.",
+    "body": "A single glucose particle is a molecule. It consists of smaller building blocks called atoms, held together by chemical bonds. Glucose contains three kinds of atoms, carbon, hydrogen and oxygen.",
+    "steps": [
+      [
+        "An oxygen bridge",
+        "Two sugar units can be connected through an oxygen atom. This link is called a glycosidic bond. It joins two individual units into a larger molecule. An open chain of twelve units contains eleven such bonds. The first unit is already there and each of the eleven others needs a link to the previous one."
+      ],
+      [
+        "Where the water goes",
+        "An enzyme can use a water molecule to split this bond. Water consists of two hydrogen atoms (H) and one oxygen atom (O), written H₂O. One H from this molecule ends up at one of the new ends and an OH group at the other. Splitting a bond with water in this way is called hydrolysis."
+      ],
+      [
+        "From a fragment to absorption",
+        "Our enzymes can split many of these bonds in starch, a substance that potatoes use to store energy. Shorter pieces form first. Tiny projections on the cells lining the small intestine together resemble the bristles of a brush. Enzymes on this brush border release individual glucose molecules from the fragments. Transport proteins in the cell membrane can now take them up."
+      ]
+    ],
+    "example": [
+      "Three cuts in an open chain",
+      "An unbranched chain of twelve units is split after the third, sixth and ninth units. Each cut uses one water molecule and produces one additional piece. This leaves four pieces of three units each. Each piece has two bonds. Together the pieces retain 4 × 2 = 8 of the original eleven bonds."
+    ],
+    "check": [
+      "How many more water molecules does it take to break the four pieces down completely into simple sugars?",
+      "Each of the eight remaining bonds takes one water molecule. Together with the first three that makes eleven. At the end there are twelve individual sugars."
+    ],
+    "related": [
+      [
+        "Mathematics · Open chains",
+        "An open row of n points has n − 1 links between neighbours. Closing it into a ring adds a link and the first cut only opens the ring."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Simple sugars, starch and cellulose",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      [
+        "OpenStax · Making and breaking chains",
+        "https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules"
+      ],
+      [
+        "OpenStax · Brush border enzymes and sugar absorption",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ]
+    ]
+  },
+  {
+    "id": "geometry",
+    "short": "α and β",
+    "title": "Why can amylase split starch but leave cellulose intact?",
+    "lead": "The digestive enzyme α-amylase, pronounced alpha-amylase, breaks starch into smaller pieces. Both potato starch and the cellulose in apple cell walls are made of glucose. The difference lies in the oxygen bridge between two units.",
+    "body": "The six carbon atoms in glucose are numbered 1 to 6 for reference. We write C1 to C6 because C is the symbol for carbon. In the form we are considering, C1 to C5 and an oxygen atom form a ring. C6 sits outside the ring, attached to C5.",
+    "steps": [
+      [
+        "What 1→4 means",
+        "Start at C1 of the first glucose ring and follow the oxygen bridge to C4 of the next. This link is called 1→4. The numbers tell us which positions are involved. They leave open how the bridge is oriented in space at the first ring."
+      ],
+      [
+        "Which side the bridge starts on",
+        "On the first ring, compare the bridging oxygen at C1 with the group containing C6. If they lie on opposite sides of the ring, this bond is called alpha (α). If they are on the same side, it is called beta (β). Starch contains α(1→4) bonds and also α(1→6) bonds at branch points. Cellulose has β(1→4) bonds."
+      ],
+      [
+        "How the enzyme can tell",
+        "The part of an enzyme where the reaction takes place is called the active site. Several points of contact hold the sugars in a particular position there. This lets human α-amylase align an accessible α(1→4) bond inside a starch chain for hydrolysis. With cellulose the contact points and the bond to be split cannot all get into the required positions together."
+      ]
+    ],
+    "example": [
+      "A β bond in milk sugar",
+      "Milk sugar is called lactose. A β(1→4) bond joins the simple sugar galactose to glucose. The human enzyme lactase can split this bond provided the small intestine produces enough of the enzyme. The sugars involved and the length of the piece that fits also matter for recognition at the active site."
+    ],
+    "check": [
+      "You turn a drawing of a cellulose chain so that the bridging oxygen points downwards. Has it become an α bond?",
+      "No. The group containing C6 has turned as well. Both remain on the same side of their ring. Their relative positions determine the name of the bond."
+    ],
+    "related": [
+      [
+        "Stereochemistry · Anomers",
+        "When the glucose ring closes, two arrangements are possible at C1. This explains why listing the linked carbon atoms alone gives an incomplete picture of the structure."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Simple sugars, starch and cellulose",
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      [
+        "OpenStax · Bonds in maltose, cellobiose and lactose",
+        "https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides"
+      ],
+      [
+        "OpenStax · Brush border enzymes and sugar absorption",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ]
+    ]
+  },
+  {
+    "id": "definition",
+    "short": "The EU definition",
+    "title": "When does a sugar chain count as fibre on a label?",
+    "lead": "One short chain can yield glucose in the small intestine. Another of the same length can reach the large intestine. What counts as ‘fibre’ on a food label in the EU depends on both the structure and the journey through the gut.",
+    "body": "A single building block is called a monomer. A molecule made of many such units is a polymer. The number of units per molecule is the degree of polymerisation, abbreviated DP.",
+    "steps": [
+      [
+        "Where the EU draws the line",
+        "The EU regulation on food information covers edible carbohydrate polymers of at least three units. They must be neither digested nor absorbed in the human small intestine. A chain with DP 12 that breaks down completely into glucose there is therefore excluded. Lactose with DP 2 is also excluded even if a person produces too little lactase."
+      ],
+      [
+        "Why the source matters",
+        "The first group covers such chains naturally present in the food as eaten, such as cellulose in an apple. Two other groups cover chains obtained from food raw materials or made synthetically. In both cases there must also be generally accepted scientific evidence of a beneficial effect on a body function."
+      ],
+      [
+        "Why textbooks also mention lignin",
+        "Lignin contributes to the woody character of some cell walls. It belongs to a different chemical family from carbohydrates. Some methods of measuring fibre also pick up lignin closely associated with sugar chains in plants. The international food standard Codex Alimentarius allows this. The exception does not apply when lignin is isolated and added back to a food."
+      ]
+    ],
+    "example": [
+      "A naturally occurring chain of DP 6",
+      "Codex sets the general threshold at ten units and leaves the inclusion of three to nine up to national authorities. An edible chain of six units that occurs naturally in a food and is neither digested nor absorbed in the small intestine meets the EU criteria for naturally occurring chains. When comparing tables from different countries, check which definition they use."
+    ],
+    "check": [
+      "An edible synthetic carbohydrate chain of DP 20 passes through the small intestine undigested and is not absorbed there. What information is missing for EU classification?",
+      "The synthetic chain still needs scientific evidence of a beneficial effect on a body function. Length and behaviour in the small intestine alone are insufficient here."
+    ],
+    "related": [
+      [
+        "Food law · Definitions",
+        "Annex I, point 12 of EU Regulation 1169/2011 specifies what counts towards the value on the label. An international guideline allows individual countries some discretion."
+      ]
+    ],
+    "sources": [
+      [
+        "EU Regulation 1169/2011 · Definition of fibre in Annex I, point 12 (PDF)",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02011R1169-20250401#page=35"
+      ],
+      [
+        "Codex Alimentarius · Definition and discussion of both footnotes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3648743/"
+      ],
+      [
+        "Directive 2008/100/EC · Background to including associated lignin",
+        "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32008L0100"
+      ]
+    ]
+  },
+  {
+    "id": "cellulose",
+    "short": "Cellulose bundles",
+    "title": "Why is it so hard to pull a cellulose chain out of a cell wall?",
+    "lead": "So far we have looked at a single chain. Many cellulose chains sit close together in the apple cell wall. To break some of it down, an enzyme with the right shape also has to be able to reach the bond.",
+    "body": "In cellulose each glucose ring is turned about half a turn relative to its neighbour along the chain. The β(1→4) bonds thus allow an extended arrangement. Several chains can lie alongside one another over long stretches.",
+    "steps": [
+      [
+        "What holds the chains together",
+        "The sugar rings carry groups consisting of one oxygen and one hydrogen atom (OH). Oxygen attracts the shared electrons, the negatively charged particles in the bond, more strongly. This makes the hydrogen end slightly positive. It can attract a slightly negative oxygen nearby. This attraction is called a hydrogen bond."
+      ],
+      [
+        "How chains form a bundle",
+        "Hydrogen bonds within a chain and between neighbouring chains combine with other weak attractive forces to stabilise a fine bundle called a microfibril. The many contacts make pulling a chain out difficult. Regions with a regularly repeating arrangement of building blocks are described as crystalline."
+      ],
+      [
+        "Which sites an enzyme can reach",
+        "Enzymes that split cellulose are called cellulases. Some gut bacteria have these enzymes. They can act more easily on exposed sections of chain than deep inside a bundle. How much cellulose breaks down in the large intestine depends in part on how the chains are packed and which microbes are present. Some may leave the gut largely unchanged."
+      ]
+    ],
+    "example": [
+      "Six short chains in a model",
+      "For this calculation we shorten the long chains to twelve units each. Six separate chains contain 6 × 12 = 72 glucose units and 6 × 11 = 66 glycosidic bonds. Forming a bundle adds contacts between chains. The number of glycosidic bonds stays at 66."
+    ],
+    "check": [
+      "Three of the six chains come loose from the bundle intact. How many extra free glucose molecules does this produce?",
+      "None. The three chains have lost contacts with their neighbours, but each still has all eleven glycosidic bonds. The chains may now be easier for enzymes to reach."
+    ],
+    "related": [
+      [
+        "Materials science · Crystallinity",
+        "The proportion of ordered regions influences how easily liquids and larger molecules can penetrate a material. The same chemical composition allows different arrangements."
+      ]
+    ],
+    "sources": [
+      [
+        "How cellulose chains pack together in the cell wall",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6405478/"
+      ],
+      [
+        "Cellulose-degrading bacteria in the human gut",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615765/"
+      ],
+      [
+        "Model study · Chain order, length and breakdown of cellulose",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10000603/"
+      ]
+    ]
+  },
+  {
+    "id": "pectin",
+    "short": "Pectin and calcium",
+    "title": "How can calcium link two pectin chains?",
+    "lead": "The pectin-rich layer between the cells of an apple holds neighbouring cells together. Some of the pectin chains can be connected by electrically charged calcium particles. Which sites on the chain can take part?",
+    "body": "Pectins are a family of chains with a range of structures. We will focus on an unbranched stretch of identical units called galacturonic acid. Such a stretch is known as homogalacturonan.",
+    "steps": [
+      [
+        "A group that can carry charge",
+        "Each galacturonic acid unit has a carboxyl group, written COOH. It can release a positively charged hydrogen particle H⁺. That leaves a negatively charged group COO⁻. Charged particles are called ions. How many groups carry a charge depends on pH, a measure of how acidic the surroundings are. At lower pH the surroundings are more acidic and more groups occur as COOH."
+      ],
+      [
+        "Which sites are available",
+        "The H that can come off may be replaced by a methyl group, a carbon atom with three hydrogen atoms (CH₃). This gives a methyl ester (COOCH₃). We say the group is esterified with the alcohol methanol. Splitting the ester with water releases methanol and restores the carboxyl group. While the ester remains intact, the site is uncharged. The fraction of carboxyl groups that are esterified in this way is the degree of methyl esterification."
+      ],
+      [
+        "How calcium connects the chains",
+        "A calcium ion Ca²⁺ carries two positive charges. It can bind to negatively charged groups on neighbouring chains. This works particularly well where several suitable groups in a row face each other on both chains. Many such contacts can form a network that holds water. Such a water-containing network is called a gel."
+      ]
+    ],
+    "example": [
+      "Eight sites out of twenty",
+      "Eight of 20 galacturonic acid units carry a methyl ester. The degree of methyl esterification is 8 ÷ 20 × 100% = 40%. This leaves twelve unesterified groups. The calculation alone cannot tell you how many of these are present as COO⁻."
+    ],
+    "check": [
+      "Two stretches each have 40% methyl esters. Must they form gels of equal strength with calcium?",
+      "No. The other groups might lie in long runs or be scattered. The pH and amount of available free calcium ions also influence how many contacts form."
+    ],
+    "related": [
+      [
+        "Chemistry · Acid–base equilibrium",
+        "COOH can release H⁺ and COO⁻ can take it up again. The ratio of the two forms explains how a chain can change its charge without a single link between sugars breaking."
+      ]
+    ],
+    "sources": [
+      [
+        "Pectin structure and crosslinks formed by calcium ions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213510/"
+      ],
+      [
+        "Distribution of methyl esters along pectin chains",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9330511/"
+      ],
+      [
+        "How charge, acidity and calcium affect gel formation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6404037/"
+      ]
+    ]
+  },
+  {
+    "id": "diversity",
+    "short": "Variety of chains",
+    "title": "How do the fibres in wheat, oats and onions differ?",
+    "lead": "You have already met cellulose and pectin in an apple. Three questions also help with other foods. Which sugars are present? How are they connected? Where does a chain branch?",
+    "body": "Hemicelluloses are a diverse group of plant cell wall components. They include arabinoxylans, found for example in the outer layers of a wheat grain. Their name gives away the two main types of sugar they contain.",
+    "steps": [
+      [
+        "Wheat · Counting branches",
+        "In arabinoxylan the simple sugar xylose forms a main chain with β(1→4) bonds. Units of a second simple sugar, arabinose, are attached to the sides of some xylose units. The branches affect how closely the main chains can pack together. An enzyme that cuts off a branch leaves the main chain intact."
+      ],
+      [
+        "Oats · Changing the link",
+        "A chain built from glucose is called a glucan. In oat β-glucan, single β(1→3) bonds separate stretches of β(1→4) bonds. The oxygen bridge then ends at C3 of the next ring. This changes the direction of the unbranched chain. It cannot pack as regularly alongside neighbouring chains as cellulose can."
+      ],
+      [
+        "Onions · Storing a different sugar",
+        "Some plants store reserves as fructans, chains made mostly of fructose. Inulin belongs to this group. One source is chicory roots. Onions also contain fructans. In inulin a β(2→1) bond connects the fructose units. There can be a glucose unit at one end. The chains vary in length. We lack the digestive enzymes needed to split the links between fructose units in inulin."
+      ]
+    ],
+    "example": [
+      "Twelve units with four branches",
+      "A model arabinoxylan has twelve xylose units in its main chain and four branches, each with one arabinose. In total we count 12 + 4 = 16 units. The four links to the side branches add to the eleven links in the main chain. That makes 15 bonds."
+    ],
+    "check": [
+      "A second molecule also has 16 units and 15 bonds. Can you rule out an unbranched chain?",
+      "No. An open chain of 16 units also has 15 bonds. To identify a branch, you need to know which units are connected to one another."
+    ],
+    "related": [
+      [
+        "Mathematics · Graph theory",
+        "A connected structure with no closed loop is called a tree. With n points it has n − 1 links. This holds for a simple chain as well as a branching structure."
+      ]
+    ],
+    "sources": [
+      [
+        "Arabinoxylans and β-glucans in cereals",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8624990/"
+      ],
+      [
+        "Inulin-type fructans and their chain lengths",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9834882/"
+      ],
+      [
+        "German Nutrition Society · What happens to fibre in the gut (in German)",
+        "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-ballaststoffen/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,218 @@
+{
+  "chains": {
+    "cuts": "Bonds cut",
+    "pieces": "Separate pieces",
+    "intact": "Bonds left",
+    "task": "How many cuts give four pieces of three? Then find when only single units remain.",
+    "solution": "Three cuts after positions 3, 6 and 9 give four triplets. All twelve units are free after eleven cuts. The number of cuts alone does not determine fragment lengths."
+  },
+  "cellulose": {
+    "strands": "Chains in bundle",
+    "units": "Glucose units",
+    "bonds": "Bonds within chains",
+    "task": "Compare a bundle of six chains with one continuous chain of 72 units. Why do the bond counts differ?",
+    "solution": "Six separate chains have eleven bonds each, or 66 in total. One continuous chain would have 71. The five links joining six pieces are absent."
+  },
+  "pectin": {
+    "ester": "Methyl esters",
+    "degree": "Degree of esterification",
+    "free": "Unesterified groups",
+    "task": "Increase esterification from 40 to 75%. How many groups remain potentially available to bind calcium?",
+    "solution": "With 15 esters, 5 of 20 groups remain unesterified, down from 12 with 8 esters. Their charge and spatial arrangement still matter."
+  },
+  "starch": {
+    "digested": "Digested in small intestine",
+    "left": "Resistant starch",
+    "fraction": "Share of initial starch",
+    "task": "Reduce digestion from 35 to 30 g. What doubles?",
+    "solution": "First 5 g and then 10 g out of 40 g remain. The resistant share doubles from 12.5 to 25% while the original starch mass stays the same."
+  },
+  "matrix": {
+    "removed": "Removed with pulp",
+    "passed": "Left in product",
+    "yield": "Fraction retained",
+    "task": "Start with no separation. How much can leave with the pulp if three quarters of the fibre must stay in the product?",
+    "solution": "One quarter of 5 g is 1.25 g. Removing that amount leaves 3.75 g in the product. The amount per 100 ml also depends on volume."
+  },
+  "solution": {
+    "soluble": "Soluble",
+    "fermented": "Fermented",
+    "minimum": "Minimum in both",
+    "maximum": "Maximum in both",
+    "task": "Keep fermentation at 3 g. When could all 3 g come from the insoluble fraction? When must they all come from the soluble fraction?",
+    "solution": "At most 3 g soluble leaves at least 3 g insoluble. Only at 6 g soluble is the insoluble fraction absent. In between, the overlap can only be bounded."
+  },
+  "hydration": {
+    "dry": "Dry mass",
+    "retention": "Water per gram",
+    "water": "Water retained",
+    "wet": "Wet mass",
+    "task": "Halve dry mass at constant retention. Can you reach the same wet mass with 4 g of dry matter?",
+    "solution": "At 3 g/g, 2 g retain 6 g of water for a total of 8 g. At 1 g/g, 4 g also give 8 g. Wet mass alone cannot tell you the composition."
+  },
+  "viscosity": {
+    "stress": "Shear stress τ",
+    "rate": "Shear rate γ̇",
+    "eta": "Viscosity τ / γ̇",
+    "ratio": "Multiple of B",
+    "task": "Double the stress first, then double the rate as well. Compare the ratio with the initial value.",
+    "solution": "4 Pa at 10 s⁻¹ gives 0.4 Pa·s. At 20 s⁻¹ it returns to 0.2 Pa·s. These are freely chosen readings. Describing a real sample requires paired measurements."
+  },
+  "diffusion": {
+    "mobility": "Relative D",
+    "thickness": "Relative thickness L",
+    "flux": "Rate vs initial rate",
+    "task": "Find two combinations giving a quarter of the starting rate. What is missing from the slope alone?",
+    "solution": "D = 1 and L = 4 give a shallow slope. D = 0.5 and L = 2 give the same D/L with a steeper slope. The mobility of sugar is captured by D."
+  },
+  "transit": {
+    "early": "Exiting at 12 h",
+    "late": "Exiting at 48 h",
+    "mean": "Mean transit time",
+    "task": "Move one marker from late to early exit. How much does the mean fall?",
+    "solution": "One marker saves 48 − 12 = 36 hours. Across ten markers the mean falls by 3.6 hours, from 28.8 to 25.2. Five markers still exit at 24 hours."
+  },
+  "arrival": {
+    "marker": "Marker per litre",
+    "residue": "Residue per litre",
+    "volume": "Volume flow",
+    "flow": "Residue per day",
+    "task": "Halve both concentrations. How can the same amount of residue arrive in twice the volume?",
+    "solution": "100 marker units per day divided by 20 E/L gives 5 L/d. At 3 g/L that is still 15 g/d. This requires complete recovery and steady flow."
+  },
+  "partnership": {
+    "used": "Taken up by B",
+    "left": "Lactate left",
+    "fraction": "Fraction taken up",
+    "task": "Adjust uptake until no lactate remains. What does that tell you about production?",
+    "solution": "With uptake of 12 units the pool returns to zero. A still produced 12 units. Without knowing uptake, much lower production would also be possible."
+  },
+  "competition": {
+    "first": "Taken up by A",
+    "share": "B’s share of remainder",
+    "available": "Available to B",
+    "second": "Taken up by B",
+    "rest": "Unused",
+    "task": "Could B get less than A even at a share of 100%? Find the boundary.",
+    "solution": "B can take at most what is left. Once A takes more than 50 of the 100 carbon units, even complete use of the remainder gives B less."
+  },
+  "abundance": {
+    "other": "Group B cells",
+    "total": "All cells",
+    "percent": "Share of A",
+    "task": "Set B to 80 and then 180. Describe what happens to A in each row.",
+    "solution": "At the top the 20 cells keep their length on the fixed scale. Below, first 100 and then 200 cells fill the width. A falls from 20 to 10% of the total."
+  },
+  "richness": {
+    "draws": "Draws",
+    "miss": "No hit",
+    "detect": "At least one hit",
+    "task": "Find the smallest setting with at least a 95% chance of detecting a group present at 1%.",
+    "solution": "At 295 draws the probability is still below 95%. At 300 it is just above. About five out of a hundred such samples can still miss the group."
+  },
+  "entropy": {
+    "dominant": "Share of A",
+    "each": "Each other group",
+    "entropy": "Shannon index H",
+    "effective": "Effective group count",
+    "task": "Compare 25, 70 and 100%. When is the effective count smaller than the number of groups present?",
+    "solution": "At 25% four groups are equally common. At 70% all four remain but the effective number is about 2.56. At 100% only one remains and exp(0) = 1."
+  },
+  "distance": {
+    "moved": "Redistributed from group 1",
+    "first": "Group 1 in B",
+    "second": "Group 2 in B",
+    "third": "Group 3 in B",
+    "distance": "Bray–Curtis distance",
+    "task": "Redistribute 20 observations equally between the other groups. Why do the absolute differences add up to 40?",
+    "solution": "The first group loses 20 and the other two gain 10 each. This gives 20 + 10 + 10 = 40. Dividing by the combined sample totals gives 40/200 = 0.2."
+  },
+  "fermentation": {
+    "glucose": "Glucose molecules",
+    "lactate": "Lactate ions",
+    "carbon": "C atoms on each side",
+    "task": "Choose five glucose molecules. How can the particle count double without adding carbon?",
+    "solution": "Five sets of six and ten sets of three contain the same 30 carbon atoms. The drawing tracks only these atoms on the path to lactate."
+  },
+  "acids": {
+    "acetate": "Acetate",
+    "propionate": "Propionate",
+    "butyrate": "Butyrate",
+    "total": "Total anions",
+    "carbon": "Total C atoms",
+    "task": "Replace 2 mmol of acetate with 2 mmol of butyrate. Which total changes?",
+    "solution": "The amount of anions stays at 10 mmol. Each exchange adds two carbon atoms per particle. Carbon rises from 26 to 30 mmol."
+  },
+  "carbon": {
+    "acid": "C in fatty acids",
+    "rest": "C still to assign",
+    "recovered": "Fraction assigned",
+    "task": "The fatty acid measurement yields just 35 mmol of carbon. How much carbon do you still need to locate?",
+    "solution": "35 + 15 + 20 = 70 mmol of carbon are accounted for. The other 30 could be in residual substrate or other products. A gap does not identify a substance."
+  },
+  "gases": {
+    "hydrogen": "H₂ molecules",
+    "dioxide": "CO₂ molecules",
+    "methane": "CH₄ formed",
+    "water": "H₂O formed",
+    "unused": "H₂ left",
+    "remaining": "CO₂ left",
+    "task": "Keep four CO₂ molecules and increase H₂ from 14 to 20. When does extra H₂ stop yielding methane?",
+    "solution": "At 16 H₂ all four CO₂ molecules have been used. More H₂ alone cannot complete a fifth reaction. That would take another CO₂."
+  },
+  "acidity": {
+    "ph": "pH",
+    "ratio": "Acetate / acetic acid",
+    "anion": "Acetate",
+    "acid": "Acetic acid",
+    "task": "Compare pH 3.8 and 5.8. Why does the ratio increase a hundredfold but the acetate fraction only tenfold?",
+    "solution": "The ratio rises from 0.1 to 10. For the fraction you divide by the sum of both forms. One out of eleven becomes ten out of eleven."
+  },
+  "uptake": {
+    "entered": "Entering gut cells",
+    "used": "Local use limit",
+    "local": "Used locally",
+    "onward": "On to portal vein",
+    "left": "In gut contents",
+    "task": "Reduce entry to 45 units. What happens if cells could use up to 60?",
+    "solution": "This model gives local use priority. Only the 45 units that enter can be used. The other 55 stay in the gut and none pass on. This is a chosen allocation rule."
+  },
+  "sample": {
+    "mass": "Fresh mass per day",
+    "concentration": "Acetate concentration",
+    "task": "Double the mass from 0.2 to 0.4 kg. How much less acetate do you excrete?",
+    "solution": "The concentration drops from 60 to 30 mmol/kg. Multiplying each concentration by its mass gives 12 mmol. The amount excreted stays the same."
+  },
+  "measurement": {
+    "reads": "Total reads",
+    "fraction": "Marker share",
+    "factor": "Multiple of sample 1",
+    "task": "How could the relative share double if exactly 100 reads match the marker in each sample?",
+    "solution": "With 500 instead of 1,000 reads the proportion rises from 10 to 20%. Without an independent scale this cannot establish that gene copies in the gut doubled."
+  },
+  "label": {
+    "mass": "Serving",
+    "fibre": "Fibre",
+    "energy": "Contribution in kilojoules",
+    "calories": "Contribution in kilocalories",
+    "task": "Which serving size would provide 6 g of fibre according to the label?",
+    "solution": "75 g × 8/100 = 6 g. Applying the two EU factors to this fibre gives 48 kJ or 12 kcal. Other ingredients contribute additional energy."
+  },
+  "causality": {
+    "active": "Active in both groups",
+    "high": "Discomfort with more fibre",
+    "low": "Discomfort with less fibre",
+    "task": "Set the common share of active people to 80%, then 20%. How large is the gap between diets?",
+    "solution": "At 80% active, 14% in each group report discomfort. At 20% active, 26% in each group do. The gap stays zero because rates match within each activity stratum. Other factors could still matter."
+  },
+  "apple": {
+    "acid": "C in fatty acids",
+    "share": "Share taken up",
+    "rest": "Unfermented residue",
+    "absorbed": "In the body",
+    "remaining": "In acids in the gut",
+    "total": "Total carbon units",
+    "task": "Find two combinations in which 40 carbon units enter the body. Can that result alone identify acid production?",
+    "solution": "Both 50 × 0.8 and 40 × 1 give 40. In the first case 10 carbon units remain in acids in the gut, in the second none do. Measuring this remaining pool could distinguish the explanations."
+  }
+}

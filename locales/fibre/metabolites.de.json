@@ -1,0 +1,406 @@
+[
+  {
+    "id": "fermentation",
+    "short": "Gärung",
+    "title": "Wie gewinnt ein Darmbakterium Energie aus einem Stück Apfel?",
+    "lead": "Unsere Verdauungsenzyme können die Cellulose im Apfel nicht zerlegen. Manche Mikroben können Teile davon in kleinere Zucker spalten. Sobald eine Bakterienzelle einen solchen Zucker aufgenommen hat, stellt sich für sie eine zweite Aufgabe. Wie gewinnt sie daraus Energie, wenn kaum Sauerstoff verfügbar ist?",
+    "body": "Bei der Gärung, auch Fermentation genannt, gewinnt eine Zelle Energie aus dem Abbau eines Stoffes und überträgt dabei Elektronen auf eine organische Verbindung, also einen Stoff mit einem Kohlenstoffgerüst. Im folgenden Beispiel liefert der Zucker selbst den Empfänger für diese Elektronen.",
+    "steps": [
+      [
+        "Was aus sechs Kohlenstoffatomen wird",
+        "Ein möglicher Baustein aus der Cellulose ist Glukose. Sie enthält sechs Kohlenstoffatome, kurz C-Atome. Eine Folge von Reaktionen zerlegt eine Glukose in zwei Moleküle Pyruvat mit je drei C-Atomen. Diese Reaktionsfolge heißt Glykolyse. Die Zelle investiert zunächst zwei Moleküle des Energieträgers ATP (Adenosintriphosphat) und bildet später vier. Es bleiben 4 − 2 = 2 ATP für andere Aufgaben."
+      ],
+      [
+        "Warum der Abbau anhalten könnte",
+        "Während der Glykolyse nimmt ein Hilfsmolekül namens Nicotinamid-Adenin-Dinukleotid (kurz NAD⁺) zwei Elektronen und einen Wasserstoffkern auf. Diese beladene Form heißt NADH. Pro Glukose werden zwei NAD⁺ zu zwei NADH. Ohne Rückgewinnung wären irgendwann alle Träger beladen. Dann käme die Glykolyse trotz reichlich Glukose zum Stillstand."
+      ],
+      [
+        "Wie die Träger wieder frei werden",
+        "Bei der Milchsäuregärung übernimmt jedes Pyruvat die Elektronen eines NADH und wird zu Laktat. Die zwei NAD⁺ stehen damit für die nächste Glukose bereit. Alle sechs C-Atome stecken jetzt in zwei Laktatteilchen. Dieser letzte Schritt bringt selbst kein weiteres ATP. Er ermöglicht die nächste Runde der Glykolyse."
+      ],
+      [
+        "Wo die Rechnung endet",
+        "Andere Mikroben können Laktat aufnehmen und daraus unter anderem Butyrat bilden. Damit wechselt der Kohlenstoff erneut die Verbindung und die Zelle. Der beschriebene Weg ist eine Möglichkeit unter vielen. Auch die Bausteine des Apfelpektins unterscheiden sich von denen der Cellulose."
+      ]
+    ],
+    "example": [
+      "Drei Glukosemoleküle",
+      "Bleibt die Zelle bei diesem einen Weg, entstehen sechs Laktatteilchen und netto sechs ATP. Dabei werden sechsmal Träger beladen und sechsmal entladen. Dieselben zwei Träger könnten bei drei aufeinanderfolgenden Durchläufen alle sechs Übertragungen übernehmen."
+    ],
+    "check": [
+      "Vier NAD⁺ sind frei. Die Rückgewinnung fällt aus und es gibt keinen anderen Weg, NADH wieder in NAD⁺ umzuwandeln. Für wie viele vollständige Glykolysen reicht der Vorrat?",
+      "Für zwei. Jede Glykolyse braucht zwei freie NAD⁺. Nach zwei Durchläufen liegen alle vier als NADH vor. Der Engpass ist jetzt die Zahl der freien Träger."
+    ],
+    "related": [
+      [
+        "Chemie · Redoxreaktionen",
+        "Ein Stoff gibt Elektronen ab, ein anderer nimmt sie auf. Mit dieser Bilanz kannst du erklären, weshalb ein Weg ohne Sauerstoff trotzdem einen Elektronenempfänger braucht."
+      ]
+    ],
+    "sources": [
+      [
+        "Biochemie · Glykolyse und Rückgewinnung von NAD⁺",
+        "https://www.ncbi.nlm.nih.gov/books/NBK546695/"
+      ],
+      [
+        "Ballaststoffe · Wie Mikroben Kohlenhydratketten aufschließen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9787832/"
+      ],
+      [
+        "Dickdarm · Laktat als Zwischenprodukt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4756104/"
+      ]
+    ]
+  },
+  {
+    "id": "acids",
+    "short": "Kurzkettige Fettsäuren",
+    "title": "Was unterscheidet Acetat, Propionat und Butyrat?",
+    "lead": "Ein Teil des Kohlenstoffs aus einer Apfelzellwand findet sich nach der Gärung in kleinen Säuren wieder. Drei davon kommen im Dickdarm besonders häufig vor. Es sind Essigsäure, Propionsäure und Buttersäure.",
+    "body": "Sie gehören zu den kurzkettigen Fettsäuren. Die englische Bezeichnung short-chain fatty acids wird meist mit SCFA abgekürzt. Alle drei haben an einem Ende dieselbe Atomgruppe. Die Länge der Kohlenstoffkette ist verschieden.",
+    "steps": [
+      [
+        "Welches Ende die Säure ausmacht",
+        "In den folgenden Formeln steht C für Kohlenstoff, O für Sauerstoff und H für Wasserstoff. Die Schreibweise –COOH steht für eine Carboxylgruppe. Ihr Kohlenstoffatom trägt zwei Sauerstoffatome. An einem davon sitzt ein Wasserstoffatom. Die Gruppe kann einen positiv geladenen Wasserstoffkern (H⁺) abgeben. Zurück bleibt –COO⁻. Das Minuszeichen zeigt eine negative Ladung an. Ein solches negativ geladenes Teilchen heißt Anion."
+      ],
+      [
+        "Drei Namenpaare",
+        "Bei Essigsäure (CH₃–COOH) entsteht durch Abgabe von H⁺ das Acetat (C₂H₃O₂⁻). Aus Propionsäure (CH₃–CH₂–COOH) wird Propionat (C₃H₅O₂⁻), aus Buttersäure (CH₃–CH₂–CH₂–COOH) wird Butyrat (C₄H₇O₂⁻). Die tiefgestellten Zahlen zählen Atome. Das C der Carboxylgruppe gehört zur Kette. Die Abgabe von H⁺ ändert ihre Länge nicht."
+      ],
+      [
+        "Warum drei C-Atome noch kein Propionat ergeben",
+        "Laktat besitzt ebenfalls drei C-Atome. An seinem mittleren C sitzt eine zusätzliche OH-Gruppe. Seine Formel lautet C₃H₅O₃⁻. Milchsäure zählt wegen dieser zusätzlichen OH-Gruppe zu den Hydroxysäuren. Laktat ist ihr Anion. In der üblichen Auswertung der drei häufigsten SCFA wird es getrennt erfasst."
+      ]
+    ],
+    "example": [
+      "Zehn Teile, aber wie viel Kohlenstoff?",
+      "Ein Millimol (mmol) zählt rund 6,022 × 10²⁰ Teilchen. Ein mmol Acetat enthält zwei mmol C-Atome. In einer erfundenen Mischung aus 6 mmol Acetat, 2 mmol Propionat und 2 mmol Butyrat stecken also 6 × 2 + 2 × 3 + 2 × 4 = 26 mmol C. Die Mischung ist ein Rechenbeispiel. Die Anteile können je nach Nahrung und Mikrobengemeinschaft variieren."
+    ],
+    "check": [
+      "Du ersetzt 2 mmol Acetat durch 2 mmol Butyrat. Was geschieht mit der Zahl der Teilchen und der Menge an Kohlenstoff?",
+      "Es bleiben 10 mmol Säureanionen. Die ausgetauschten Teilchen tragen jetzt je zwei C-Atome mehr. Die Menge an Kohlenstoff steigt um 2 × 2 = 4 mmol C auf 30 mmol C."
+    ],
+    "related": [
+      [
+        "Organische Chemie · Funktionelle Gruppen",
+        "Wiederkehrende Atomgruppen helfen dir, chemische Eigenschaften vorherzusagen. Suche in den Formeln nach der Carboxylgruppe und der zusätzlichen OH-Gruppe im Laktat."
+      ]
+    ],
+    "sources": [
+      [
+        "Strukturformeln · Tabelle 1 der Übersicht zu kurzkettigen Fettsäuren",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10609902/"
+      ],
+      [
+        "Dickdarm · Die drei Hauptprodukte und die Rolle von Laktat",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4756104/"
+      ]
+    ]
+  },
+  {
+    "id": "carbon",
+    "short": "Kohlenstoffbilanz",
+    "title": "Wo bleibt der übrige Kohlenstoff aus dem Apfel?",
+    "lead": "Wenn ein Stück einer Apfelzellwand verschwindet, sind seine Kohlenstoffatome noch da. Ein Teil steckt in kurzkettigen Fettsäuren. Andere Atome können inzwischen zu einer Bakterienzelle gehören oder als Gas weiterwandern.",
+    "body": "Um die Wege zu vergleichen, zählen wir in jeder Verbindung dieselbe Größe, nämlich die Stoffmenge der Kohlenstoffatome in mmol C. Bei einer Kohlenstoffbilanz muss jedes verfolgte Atom genau einmal auf der Ergebnisseite vorkommen.",
+    "steps": [
+      [
+        "Was die Bilanz einschließt",
+        "Wir verfolgen im Gedankenmodell nur den Kohlenstoff einer bestimmten Faserportion vom Eintritt in den Dickdarm bis zu einem gewählten Zeitpunkt. Auch Atome, die den Darm inzwischen verlassen haben, müssen wir mitzählen. Andere Nahrung und Schleim liefern ebenfalls Kohlenstoff. Diesen lassen wir bei der Rechnung außen vor."
+      ],
+      [
+        "Wie eine Zelle zum Ziel wird",
+        "Bakterien nutzen einen Teil der aufgenommenen Bausteine, um eigene Zellbestandteile aufzubauen, etwa Membranen und Proteine. Die Masse der Mikroben bezeichnet man als mikrobielle Biomasse. Für unsere Rechnung zählt nur der darin enthaltene Kohlenstoff aus der verfolgten Portion. Wasser und Stickstoff in den Zellen tragen nichts zu dieser Zahl bei."
+      ],
+      [
+        "Welche Produkte du addieren darfst",
+        "Wird ein Laktatteilchen weiterverarbeitet, können seine drei C-Atome später in anderen Produkten stecken. Würdest du sowohl das frühere Laktat als auch diese Endprodukte zählen, kämen dieselben Atome zweimal vor. Ein Ausweg ist eine Momentaufnahme. Ordne jedes Atom danach zu, wo es am Ende des gewählten Zeitraums ist."
+      ]
+    ],
+    "example": [
+      "Eine Portion mit 100 mmol C",
+      "Von 100 mmol C entfallen im Modell 50 auf kurzkettige Fettsäuren, 15 auf Gase und 20 auf mikrobielle Biomasse. Das sind 50 + 15 + 20 = 85 mmol C, also 85 % des Eingangs. Die übrigen 15 mmol C stecken im ungenutzten Rest der Faser. Wir nehmen hier an, dass keine weiteren Wege vorkommen. 50 mmol C in den Säuren entsprächen 25 mmol Acetat, falls nur Acetat vorläge."
+    ],
+    "check": [
+      "Du weist bei gleichem Eingang 50 mmol C in Säuren, 15 mmol C in Gasen und 15 mmol C im Rest nach. Belegt die Differenz, dass die Mikroben 20 mmol C eingebaut haben?",
+      "Nur wenn du alle anderen Wege sicher ausgeschlossen hast. Zunächst fehlen 100 − 50 − 15 − 15 = 20 mmol C. Auch ein übersehenes Zwischenprodukt oder ein Messfehler könnte einen Teil der Lücke erklären."
+    ],
+    "related": [
+      [
+        "Physik · Bilanzgrenzen",
+        "Eine Bilanz verknüpft Anfangsbestand, Zuflüsse, Abflüsse und Endbestand. Die Grenze entscheidet, ob ein Vorgang ein Abfluss oder eine Umverteilung im Inneren ist."
+      ]
+    ],
+    "sources": [
+      [
+        "Dickdarm · Modell zu Wasserfluss, Substraten und mikrobiellem Wachstum",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5488924/"
+      ],
+      [
+        "Stoffbilanzen · Modell der mikrobiellen Biomasse und Gärprodukte",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8318292/"
+      ],
+      [
+        "Ernährung · Ballaststoffe und mikrobielle Stoffwechselprodukte",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698720/"
+      ]
+    ]
+  },
+  {
+    "id": "gases",
+    "short": "Gase im Dickdarm",
+    "title": "Wie kann bei der Verarbeitung von Gas neues Gas entstehen?",
+    "lead": "Bei manchen Gärungswegen entstehen Kohlendioxid (CO₂) und Wasserstoff (H₂). Beide können aus einer Zelle austreten. Für andere Mikroben sind diese Gase Ausgangsstoffe.",
+    "body": "Ein Beispiel für diese Arbeitsteilung liefern bestimmte Archaeen. Das sind einzellige Lebewesen mit einer eigenen Entwicklungsgeschichte. Einige von ihnen können aus CO₂ und H₂ Methan (CH₄) bilden. Solche Mikroben heißen Methanbildner oder Methanogene.",
+    "steps": [
+      [
+        "Was die beiden Gase beitragen",
+        "Das Kohlenstoffatom im Methan kommt aus dem CO₂. Wasserstoff stellt die Elektronen für die Umwandlung bereit. Die beiden Sauerstoffatome des CO₂ finden sich in zwei Wassermolekülen wieder. Für ein CH₄ und zwei H₂O brauchst du zusammen acht Wasserstoffatome. Das sind vier H₂."
+      ],
+      [
+        "Wie die Mengen zusammenpassen",
+        "Die Gesamtgleichung für diesen Weg lautet 4 H₂ + CO₂ → CH₄ + 2 H₂O. Für jedes neu gebildete Methanmolekül verschwinden fünf Moleküle der beiden Ausgangsgase. Zählen wir das Wasser zur Flüssigkeit, verringert sich die Zahl der Gasteilchen pro Durchlauf um vier. Wie viel Gas tatsächlich als Blase vorliegt, hängt auch davon ab, wie viel sich in der Flüssigkeit löst."
+      ],
+      [
+        "Warum die Rechnung keine Beschwerden vorhersagt",
+        "Andere Mikroben können H₂ für andere Reaktionen verwenden. Ein Teil des Gases kann durch die Darmwand ins Blut gelangen oder weitertransportiert werden. Dazu kommt geschluckte Luft. Wie stark jemand eine Dehnung bemerkt, hängt auch von der Empfindlichkeit des Darms ab. Die Menge des gebildeten Methans allein reicht daher für eine Vorhersage nicht aus."
+      ]
+    ],
+    "example": [
+      "Vierzehn H₂ und vier CO₂",
+      "Im Teilchenmodell lassen sich aus 14 H₂ nur drei vollständige Vierergruppen bilden. Die vier CO₂ würden für vier Durchläufe reichen. Wasserstoff begrenzt also die Umsetzung. Drei Durchläufe ergeben drei CH₄ und sechs H₂O. Übrig bleiben zwei H₂ und ein CO₂. Die vier C-Atome verteilen sich jetzt auf drei CH₄ und ein CO₂."
+    ],
+    "check": [
+      "Was ändert sich, wenn zu den anfänglichen 14 H₂ und vier CO₂ zwei H₂ hinzukommen? Wie viele Gasteilchen bleiben im Modell insgesamt?",
+      "Jetzt sind vier vollständige Durchläufe möglich. Alle 16 H₂ und vier CO₂ werden umgesetzt. Es bleiben vier CH₄ als Gas und acht H₂O als Flüssigkeit. Trotz mehr Ausgangsgas sind es am Ende zwei Gasteilchen weniger als zuvor."
+    ],
+    "related": [
+      [
+        "Chemie · Limitierender Reaktand",
+        "Teile die verfügbare Teilchenzahl jedes Ausgangsstoffs durch seinen Faktor in der Reaktionsgleichung. Der kleinere Quotient begrenzt die Zahl der Durchläufe."
+      ]
+    ],
+    "sources": [
+      [
+        "Wasserstoff im Darm · Nutzung durch Archaeen und Bakterien",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6546324/"
+      ],
+      [
+        "NIDDK · Entstehung, Weitertransport und Wahrnehmung von Darmgasen",
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes"
+      ],
+      [
+        "Europäischer Konsens · Wege der Gase im Verdauungstrakt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12606050/"
+      ]
+    ]
+  },
+  {
+    "id": "acidity",
+    "short": "Säuren und pH-Wert",
+    "title": "Wie viel Essigsäure liegt im Dickdarm als Acetat vor?",
+    "lead": "Aus einem Molekül Essigsäure kann ein Acetat-Ion entstehen. Es genügt, dass die Säure einen Wasserstoffkern (H⁺) abgibt. Ein Acetat-Ion kann auch wieder ein H⁺ aufnehmen. In welche Richtung verschiebt sich das Gleichgewicht, wenn die Umgebung saurer wird?",
+    "body": "Wir schreiben HA für die ungeladene Säure und A⁻ für ihr Anion, die deprotonierte Form. Der Doppelpfeil in HA ⇌ H⁺ + A⁻ zeigt beide Richtungen. Gibt es mehr H⁺, kann sich mehr HA bilden. Die Zahl der Kohlenstoffatome bleibt dabei gleich.",
+    "steps": [
+      [
+        "Was eine pH-Stufe bedeutet",
+        "Der pH-Wert beschreibt, wie wirksam die H⁺ in einer Lösung sind. In einer verdünnten Lösung lässt sich das näherungsweise aus ihrer Konzentration ablesen. Ein um eins niedrigerer pH-Wert bedeutet dann die zehnfache H⁺-Konzentration. Bei pH 5 sind es also rund hundertmal so viele H⁺ pro Liter wie bei pH 7."
+      ],
+      [
+        "Wo beide Formen gleich häufig sind",
+        "Jede Säure hat einen charakteristischen Wert, den pKₐ. Bei pH = pKₐ liegen im vereinfachten Modell gleich viel HA und A⁻ vor. Wir verwenden pKₐ = 4,8 als Näherung für Essigsäure. Eine pH-Stufe darüber gibt es zehnmal so viel A⁻ wie HA, eine Stufe darunter nur ein Zehntel so viel."
+      ],
+      [
+        "Vom Verhältnis zum Anteil",
+        "Eckige Klammern stehen für Konzentrationen. Nach der Henderson-Hasselbalch-Gleichung gilt näherungsweise R = [A⁻] ÷ [HA] = 10^(pH − pKₐ). Das Zeichen ^ bedeutet „hoch“. Auf einen Teil HA kommen R Teile A⁻. Insgesamt sind es 1 + R Teile. Der Anteil der geladenen Form beträgt daher R ÷ (1 + R)."
+      ],
+      [
+        "Warum die Säuremenge den pH-Wert nicht festlegt",
+        "Ein Puffer kann H⁺ aufnehmen oder abgeben und damit pH-Änderungen abschwächen. Auch Hydrogencarbonat im Darm kann H⁺ binden. Wie stark der pH-Wert sinkt, hängt daher unter anderem davon ab, wie viel Puffer zur Verfügung steht."
+      ]
+    ],
+    "example": [
+      "Bei pH 5,8",
+      "Die Differenz 5,8 − 4,8 beträgt 1. Das Verhältnis ist 10¹ = 10. Bei insgesamt 11 mmol liegen also 10 mmol als Acetat und 1 mmol als Essigsäure vor. Der Acetatanteil beträgt 10 ÷ 11 ≈ 90,9 %."
+    ],
+    "check": [
+      "Wie viel Acetat bleibt bei pH 3,8 in einem Modell mit denselben 11 mmol?",
+      "Jetzt ist R = 10⁻¹ = 0,1. Auf zehn Teile HA kommt ein Teil A⁻. Von 11 mmol liegt also 1 mmol als Acetat vor."
+    ],
+    "related": [
+      [
+        "Mathematik · Dekadischer Logarithmus",
+        "Der Logarithmus zur Basis zehn gibt den Exponenten einer Zehnerpotenz an. Deshalb wird aus dem Faktor zehn bei der Konzentration ein Schritt auf der pH-Skala."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Puffer und Henderson-Hasselbalch-Gleichung",
+        "https://openstax.org/books/chemistry-2e/pages/14-6-buffers"
+      ],
+      [
+        "Kurzkettige Fettsäuren · pKₐ und Ladungszustand im Dickdarm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8281717/"
+      ],
+      [
+        "Dickdarm · Wechselspiel von Säure, Puffer und Aufnahme",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5488924/"
+      ]
+    ]
+  },
+  {
+    "id": "uptake",
+    "short": "Aufnahme in die Zelle",
+    "title": "Wie gelangt Butyrat aus dem Darm in eine menschliche Zelle?",
+    "lead": "Bisher haben wir die Produkte der Gärung im Darminhalt verfolgt. Zwischen dem Butyrat dort und dem Blut liegt eine Schicht dicht benachbarter Zellen. Die aufnehmenden Zellen im Dickdarm heißen Kolonozyten.",
+    "body": "Die Zellmembran trennt das Zellinnere vom Darminhalt. Ihr Inneres besteht aus den wasserabweisenden Teilen von Fettmolekülen. Für ein geladenes Teilchen ist das eine Hürde. Bei den pH-Werten im Dickdarm liegt Buttersäure überwiegend als geladenes Butyrat vor.",
+    "steps": [
+      [
+        "Ein Weg für die ungeladene Form",
+        "Ein kleiner Teil liegt als ungeladene Buttersäure vor. Diese kann durch die Membran diffundieren. Gibt es auf der Darmseite mehr freie Buttersäure als auf der Zellseite, gelangen auf diesem Weg insgesamt mehr Moleküle hinein als hinaus. Nimmt die Menge außen ab, kann aus Butyrat und H⁺ wieder Buttersäure entstehen."
+      ],
+      [
+        "Transport mit einem Partner",
+        "Bestimmte Proteine in der Membran können Anionen mit einer einzigen Carboxylgruppe befördern. Ein solcher Monocarboxylattransporter, kurz MCT1, nimmt bei der Aufnahme von Butyrat ein H⁺ mit. Ein anderer Transporter, SMCT1, koppelt die Aufnahme an den Einstrom von Natriumionen (Na⁺). Dafür hält die Zelle mit einer energieverbrauchenden Pumpe die Natriumkonzentration in ihrem Inneren niedrig."
+      ],
+      [
+        "Zwei Grenzen, zwei verschiedene Mengen",
+        "Ein Kolonozyt kann aufgenommenes Butyrat selbst abbauen. Ein anderer Teil kann die gegenüberliegende Zellseite verlassen und ins Blut gelangen. Das Blut aus dem Dickdarm fließt überwiegend durch die Pfortader zur Leber. Je mehr Butyrat die Zellen bei gleicher Aufnahme verbrauchen, desto weniger bleibt für die Pfortader übrig."
+      ]
+    ],
+    "example": [
+      "Von 100 Einheiten bis zur Pfortader",
+      "In einer Beispielstunde kommen 100 Einheiten Butyrat an. 90 gelangen in Zellen, 10 bleiben im Darm. Von den 90 verbrauchen die Zellen 60. Wenn sie nichts speichern, erreichen 90 − 60 = 30 Einheiten die Pfortader. Die Aufnahme beträgt 90 Einheiten pro Stunde. Ein solcher Stofffluss zählt Menge pro Zeit. Eine Konzentration zählt dagegen Menge pro Volumen."
+    ],
+    "check": [
+      "In einer zweiten Stunde gelangen wieder 90 Einheiten in die Zellen, aber nur 20 in die Pfortader. Wie viele nutzen die Zellen selbst, wenn sie nichts speichern und es keinen weiteren Weg gibt?",
+      "Die Zellen nutzen 90 − 20 = 70 Einheiten. Ein geringerer Abtransport kann hier allein durch höheren Eigenverbrauch entstehen."
+    ],
+    "related": [
+      [
+        "Biophysik · Gekoppelter Transport",
+        "Wenn zwei Teilchen gemeinsam durch ein Protein wandern, kann das Konzentrationsgefälle des einen den Transport des anderen antreiben. Bei Ionen spielt auch die elektrische Spannung eine Rolle."
+      ]
+    ],
+    "sources": [
+      [
+        "Darmpassage · Diffusion, MCT1 und SMCT1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9079705/"
+      ],
+      [
+        "Stoffwechsel · Kurzkettige Fettsäuren auf dem Weg ins Blut",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8281717/"
+      ],
+      [
+        "Cummings und Team · Vergleich von Darm, Pfortader und Lebervene",
+        "https://pubmed.ncbi.nlm.nih.gov/3678950/"
+      ]
+    ]
+  },
+  {
+    "id": "barrier",
+    "short": "Darmbarriere",
+    "title": "Was hat der Abbau von Butyrat mit der Darmbarriere zu tun?",
+    "lead": "Ein Kolonozyt kann Butyrat als Brennstoff nutzen. Dabei verbraucht er Sauerstoff. Das hat Folgen für seine Umgebung, weil der Sauerstoff, den die Zelle verbraucht, nicht mehr in Richtung Darminhalt weiterwandern kann.",
+    "body": "Die Darmbarriere regelt, was aus dem Darminhalt ins Gewebe gelangt. Sie lässt Nährstoffe passieren und begrenzt zugleich den Kontakt der Mikroben mit dem Gewebe. Dazu tragen mehrere Strukturen bei.",
+    "steps": [
+      [
+        "Über den Zellen und zwischen ihnen",
+        "Spezialisierte Zellen, die Becherzellen, geben Stoffe für eine wasserreiche Schleimschicht ab. Die innere Schicht hält im gesunden Dickdarm viele Mikroben auf Abstand. Darunter bilden die Zellen eine zusammenhängende Lage, das Epithel. Proteine an ihren seitlichen Rändern bilden enge Kontakte, die Tight Junctions. Sie regulieren, welche Teilchen zwischen benachbarten Zellen hindurchtreten können."
+      ],
+      [
+        "Wie Sauerstoff ins Spiel kommt",
+        "Das Blut versorgt das Epithel von der Gewebeseite mit Sauerstoff. Viele ausgereifte Kolonozyten bauen Butyrat in ihren Mitochondrien ab. Das sind Zellbestandteile, in denen Elektronen aus dem Abbau schließlich auf Sauerstoff übergehen und die Zelle ATP gewinnt. Bleibt die Zufuhr gleich, kann ein höherer Verbrauch das Sauerstoffgefälle zum Darminhalt hin verstärken."
+      ],
+      [
+        "Wie eine Zelle darauf reagiert",
+        "Bei wenig Sauerstoff wird in der Zelle ein bestimmtes Steuereiweiß langsamer abgebaut. Es heißt hypoxieinduzierbarer Faktor (HIF). Es beeinflusst, welche Gene abgelesen werden. Dazu gehören Gene, die zur Barrierefunktion beitragen. In Zellmodellen und bei Mäusen untersuchten Kelly und sein Team, wie Butyrat, Sauerstoffverbrauch und HIF zusammenhängen."
+      ],
+      [
+        "Wie Butyrat auch ein Signal geben kann",
+        "Ein Rezeptor ist ein Protein, das beim Binden eines passenden Moleküls ein Signal weitergibt. Butyrat kann beispielsweise an den Rezeptor GPR109A auf Darmzellen binden. Dafür muss die Zelle das gebundene Molekül nicht zuerst abbauen. Ein beobachteter Effekt von Butyrat kann also auf verschiedenen Wegen entstehen."
+      ]
+    ],
+    "example": [
+      "Zwei mögliche Erklärungen",
+      "In einem Gedankenmodell reagiert ein Rezeptor auf Butyrat, während der Sauerstoffverbrauch gleich bleibt. Das passt zu einer direkten Signalwirkung. Für die Erklärung über einen erhöhten Sauerstoffverbrauch fehlt hier der entscheidende Zwischenschritt."
+    ],
+    "check": [
+      "Eine Untersuchung zeigt mehr HIF in einem Zellmodell. Belegt das, dass ein Apfel beim Menschen die Darmbarriere verbessert?",
+      "Nein. Dazu müsste man unter anderem zeigen, wie sich die Barrierefunktion beim Menschen nach dem Verzehr tatsächlich verändert. Die Menge eines Steuereiweißes im Zellmodell beantwortet diese Frage allein nicht."
+    ],
+    "related": [
+      [
+        "Physiologie · Sauerstoffgradienten",
+        "Das räumliche Gefälle hängt davon ab, wie schnell Sauerstoff nachgeliefert, durch das Gewebe verteilt und in den Zellen verbraucht wird."
+      ]
+    ],
+    "sources": [
+      [
+        "Darmbarriere · Schleim, Epithel und Zellkontakte",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9246825/"
+      ],
+      [
+        "Kelly und Team · Butyrat, Sauerstoff und HIF in Modellen",
+        "https://pubmed.ncbi.nlm.nih.gov/25865369/"
+      ],
+      [
+        "Rezeptoren · Bindung von Butyrat an GPR109A im Dickdarm",
+        "https://pubmed.ncbi.nlm.nih.gov/19276343/"
+      ]
+    ]
+  },
+  {
+    "id": "circulation",
+    "short": "Pfortader und Leber",
+    "title": "Wie viel einer im Dickdarm freigesetzten Säure erreicht den Körperkreislauf?",
+    "lead": "Ein Butyratteilchen hat die Darmwand passiert und ist in der Pfortader angekommen. Auf dem Weg zum Herzen durchquert es zunächst die Leber. Auch dort können Zellen es aufnehmen und umbauen.",
+    "body": "Welcher Anteil der im Dickdarm freigesetzten Menge erreicht den übrigen Blutkreislauf noch als dieselbe Verbindung? Diesen Anteil nennt man systemische Verfügbarkeit. Gelangt im Modell die Hälfte in die Pfortader und passiert davon die Hälfte die Leber unverändert, bleiben ½ × ½ = ¼ der Ausgangsmenge.",
+    "steps": [
+      [
+        "Den Kohlenstoff wiedererkennen",
+        "Kohlenstoffatome haben sechs Protonen im Kern. Die Zahl der elektrisch neutralen Neutronen kann variieren. Solche Varianten desselben Elements heißen Isotope. ¹²C hat sechs Neutronen, ¹³C hat sieben. Beide sind stabil. Der schwerere Kohlenstoff lässt sich von der häufigeren leichten Variante unterscheiden und dient deshalb als Markierung."
+      ],
+      [
+        "Was die Studie verfolgte",
+        "Das Team um Eef Boets untersuchte zwölf gesunde Erwachsene. Im Dickdarm wurden bekannte Mengen von ¹³C-markiertem Acetat, Propionat und Butyrat freigesetzt. Die Forschenden verfolgten jede markierte Verbindung über die Zeit im Blut. Auch eine Verbindung, die das Blut rasch wieder verlässt, kann in größerer Menge dort angekommen sein. Deshalb berücksichtigte die Auswertung zusätzlich, wie schnell der Körper die jeweilige Säure aus dem Blut entfernt."
+      ],
+      [
+        "Drei Werte mit drei Bezugsgrößen",
+        "Im Mittel erreichten rund 36 % des Acetats, 9 % des Propionats und 2 % des Butyrats den Körperkreislauf als jeweilige Ausgangsverbindung. Jeder Anteil bezieht sich auf die freigesetzte Menge genau dieser Säure. Die Werte schwankten zwischen den Teilnehmenden. Wie viel die Mikroben aus einem Apfel bilden, wurde hier nicht gemessen."
+      ],
+      [
+        "Was mit der übrigen Markierung geschieht",
+        "Mikroben können eine Säure in eine andere umwandeln. Darmwand und Leber können die Stoffe ebenfalls nutzen. Ein Teil des markierten Kohlenstoffs erschien zum Beispiel als ¹³CO₂ in der Atemluft. Aus dem niedrigen Wert für Butyrat lässt sich daher nicht ablesen, wie viel davon im Darm zurückblieb."
+      ]
+    ],
+    "example": [
+      "Gleiche Ausgangsmengen als Rechenhilfe",
+      "Mit den gerundeten Mittelwerten ergeben sich aus je 10 mmol etwa 3,6 mmol Acetat, 0,9 mmol Propionat und 0,2 mmol Butyrat. Die gleichen Ausgangsmengen sind frei gewählt. Welche Anteile vor und welche in der Leber umgesetzt wurden, lässt sich daraus allein nicht bestimmen."
+    ],
+    "check": [
+      "Kann trotz des kleineren Anteils mehr Propionat als Acetat im Kreislauf ankommen? Vergleiche 10 mmol Propionat mit 2 mmol Acetat anhand der gerundeten Mittelwerte.",
+      "Ja. 10 × 0,09 = 0,9 mmol Propionat gegenüber 2 × 0,36 = 0,72 mmol Acetat. Für die absolute Menge brauchst du jeweils den Anteil und seine Bezugsgröße."
+    ],
+    "related": [
+      [
+        "Pharmakokinetik · Fläche unter der Konzentrationskurve",
+        "Die Fläche fasst die Konzentration über die Zeit zusammen. Multipliziert mit der Clearance, einem Maß für die Entfernung aus dem Blut in Volumen pro Zeit, ergibt sie im passenden Modell eine Stoffmenge."
+      ]
+    ],
+    "sources": [
+      [
+        "Boets und Team · Originalstudie, Ergebnisse und Streuung in Abbildung 2",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233652/"
+      ],
+      [
+        "Boets und Team · Zusammenfassung mit gerundeten Werten",
+        "https://pubmed.ncbi.nlm.nih.gov/27510655/"
+      ],
+      [
+        "Cummings und Team · Messwerte vor und nach der Leber",
+        "https://pubmed.ncbi.nlm.nih.gov/3678950/"
+      ]
+    ]
+  }
+]

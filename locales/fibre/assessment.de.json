@@ -1,0 +1,506 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Verfolge einen Apfel vom ersten Bissen bis in den Dickdarm. Erkläre in eigenen Worten, was mit seinen Bestandteilen geschieht. Alle Mengen und Beobachtungen in diesem Test sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "fibre",
+        "prompt": "In einem Apfel findest du gelöste Glukose und lange Ketten aus Glukose, die Cellulose. Ein Kind denkt, beides müsse im Dünndarm gleich schnell ins Blut gelangen. Welchen Unterschied übersieht es? Was kann mit der Cellulose im Dickdarm passieren?",
+        "solution": "Einzelne Glukosemoleküle können die Zellen des Dünndarms aufnehmen und ins Blut weitergeben. Bei Cellulose müsste der Körper vorher die Ketten spalten. Dazu fehlen ihm die passenden Verdauungsenzyme. Im Dickdarm können manche Mikroorganismen einen Teil der Cellulose abbauen. Ein Rest kann den Darm wieder verlassen.",
+        "rubric": [
+          "Ich erkläre, warum die gelöste Glukose und die Cellulose im Dünndarm verschiedene Wege nehmen.",
+          "Ich nenne eine mögliche Wirkung der Mikroorganismen auf die Cellulose im Dickdarm."
+        ]
+      },
+      {
+        "chapter": "wall",
+        "prompt": "Ein Apfel ist geschält. Du beißt in sein saftiges Fruchtfleisch. Sind darin noch Ballaststoffe enthalten?",
+        "options": [
+          "Nein, nur die Schale besteht aus Zellen mit Zellwänden.",
+          "Ja, auch die Zellen im Fruchtfleisch besitzen Wände mit Cellulose und Pektin.",
+          "Nein, beim Schälen lösen sich alle Zellwände im Saft auf.",
+          "Ja, denn jeder gelöste Zucker im Saft zählt als Ballaststoff."
+        ],
+        "correct": 1,
+        "solution": "Auch das Fruchtfleisch besteht aus vielen Pflanzenzellen. Ihre Wände enthalten Ballaststoffe. Beim Schälen entfernst du die Wände der abgetrennten Zellen. Die Wände im übrigen Apfel bleiben erhalten."
+      },
+      {
+        "chapter": "chains",
+        "prompt": "Eine offene Kette besteht aus 18 Zuckerbausteinen in einer Reihe. Immer zwei Nachbarn sind durch eine Bindung verbunden. Fünf verschiedene Bindungen werden getrennt. Wie viele Bindungen zwischen den Bausteinen sind in allen Stücken zusammen noch vorhanden?",
+        "answer": 12,
+        "tolerance": 0,
+        "unit": "Bindungen",
+        "solution": "Zwischen 18 Bausteinen liegen 17 Verbindungen. Nach dem Trennen bleiben 17 − 5 = 12 Bindungen übrig. Du kannst auch die sechs entstandenen Stücke zählen. In jedem Stück gibt es eine Bindung weniger als Bausteine. Also bleiben 18 − 6 = 12."
+      },
+      {
+        "chapter": "starch",
+        "prompt": "In einer Kartoffelportion stecken 32 g Stärke. Im Modell werden davon 28 g im Dünndarm verdaut. Was bedeuten die übrigen 4 g?",
+        "options": [
+          "Sie haben sich im Dünndarm vollständig in Cellulose verwandelt.",
+          "Sie sind als ganze Stärkeketten ins Blut gelangt.",
+          "Sie haben die Verdauung im Dünndarm überstanden. Im Dickdarm können Mikroorganismen noch davon leben.",
+          "Sie müssen unverändert wieder ausgeschieden werden, weil kein Lebewesen sie spalten kann."
+        ],
+        "correct": 2,
+        "solution": "Stärke, die der Verdauung im Dünndarm entgeht, heißt resistente Stärke. Im Dickdarm können Mikroorganismen andere Enzyme einsetzen. Wie viel sie tatsächlich abbauen, geht aus der Rechnung allein nicht hervor."
+      },
+      {
+        "chapter": "matrix",
+        "prompt": "Zwei gleich große Apfelportionen enthalten jeweils 9 g Ballaststoffe. Aus der ersten wird Mus, und alles bleibt in der Schüssel. Bei der zweiten werden feste Teile mit 7 g Ballaststoffen vom Saft getrennt. Sonst geht nichts verloren. Wie viel steckt jeweils im Mus und im Saft? Warum ist das Mus trotz gleicher Ballaststoffmenge anders als der ganze Apfel?",
+        "solution": "Im Mus bleiben alle 9 g. Im Saft bleiben 9 − 7 = 2 g. Beim Zerkleinern reißen viele Zellwände auf und die Stücke werden kleiner. Die Form des Gewebes ändert sich, auch wenn seine gesamte Ballaststoffmenge im Mus bleibt.",
+        "rubric": [
+          "Ich bestimme die Ballaststoffmenge im Mus und im Saft.",
+          "Ich erkläre, wie sich das Pflanzengewebe beim Zerkleinern verändert."
+        ]
+      },
+      {
+        "chapter": "hydration",
+        "prompt": "Eine trockene Ballaststoffprobe wiegt 6 g. Im Modell hält jedes Gramm der trockenen Probe 4 g Wasser fest. Wie viel wiegt die feuchte Probe mit dem festgehaltenen Wasser insgesamt?",
+        "answer": 30,
+        "tolerance": 0,
+        "unit": "g",
+        "solution": "Die Probe hält 6 × 4 = 24 g Wasser fest. Die 6 g Trockenmasse gehören weiterhin dazu. Die feuchte Probe wiegt also 24 + 6 = 30 g."
+      },
+      {
+        "chapter": "habitat",
+        "prompt": "Ein Schaubild zeigt, welche Mikroorganismen in einer Stuhlprobe gefunden wurden. Warum kann es an der Darmwand anders aussehen?",
+        "options": [
+          "An der Darmwand können andere Mengen an Sauerstoff und Nahrung verfügbar sein als im Darminhalt.",
+          "Die Darmwand besteht nur aus Wasser und bietet keinen Lebensraum.",
+          "Mikroorganismen im Darm sind immer gleichmäßig verteilt. Unterschiede entstehen nur beim Zeichnen.",
+          "Alle Mikroorganismen sitzen an der Wand. Die Probe enthält deshalb nur Nahrungsreste."
+        ],
+        "correct": 0,
+        "solution": "Zwischen der Schleimschicht an der Wand und dem Inneren des Darms unterscheiden sich die Bedingungen. In der Stuhlprobe siehst du vor allem, was mit dem Darminhalt den Körper verlassen hat. Sie erfasst die Lebensräume an der Wand nur zum Teil."
+      },
+      {
+        "chapter": "partnership",
+        "prompt": "Im Modell gibt eine Gruppe von Darmbakterien beim Abbau von Zucker 16 Einheiten Laktat ab. Eine andere Gruppe verbraucht 11 davon. Vorher war kein Laktat da. Sonst kommt nichts hinzu und nichts geht verloren. Wie viel bleibt übrig? Woran erkennst du, dass die erste Gruppe auch der zweiten Nahrung liefern kann?",
+        "solution": "Es bleiben 16 − 11 = 5 Einheiten Laktat übrig. Was die erste Gruppe abgibt, kann die zweite als Nahrung nutzen. Die zweite Gruppe muss dafür den ursprünglichen Zucker gar nicht selbst abbauen können.",
+        "rubric": [
+          "Ich rechne aus, wie viel Laktat am Ende übrig bleibt.",
+          "Ich erkläre die Verbindung zwischen der ersten und der zweiten Gruppe."
+        ]
+      },
+      {
+        "chapter": "abundance",
+        "prompt": "Du zählst in zwei gleich großen Modellproben die Bakterien. In der ersten gehören 12 von 48 zur Gruppe A. In der zweiten sind es 12 von 96. Jemand sagt, jetzt gebe es nur noch halb so viele A. Was hat sich tatsächlich halbiert und was ist gleich geblieben?",
+        "solution": "In beiden Proben sind es zwölf Bakterien der Gruppe A. In der ersten gehört jedes vierte dazu, in der zweiten jedes achte. Der Anteil hat sich halbiert, weil die Gesamtzahl doppelt so groß geworden ist.",
+        "rubric": [
+          "Ich vergleiche die Anzahl der Bakterien der Gruppe A.",
+          "Ich bestimme beide Anteile und erkläre die Änderung über die Gesamtzahl."
+        ]
+      },
+      {
+        "chapter": "prebiotic",
+        "prompt": "Eine Werbung nennt einen Ballaststoff ein Präbiotikum. Bestimmte Darmbakterien nutzen ihn bevorzugt. Was müsste noch gezeigt werden, damit die Bezeichnung begründet ist?",
+        "options": [
+          "Der Ballaststoff muss süß schmecken.",
+          "Der Ballaststoff muss selbst aus lebenden Bakterien bestehen.",
+          "Jede Art von Darmbakterien muss ihn gleich gut verwerten können.",
+          "Die bevorzugte Nutzung muss dem Menschen nachweislich gesundheitlich zugutekommen."
+        ],
+        "correct": 3,
+        "solution": "Die Bezeichnung Präbiotikum setzt beides voraus. Bestimmte Mikroorganismen des Menschen nutzen den Stoff gezielt, und daraus ergibt sich ein belegter gesundheitlicher Nutzen für den Menschen. Bisher ist nur die Nutzung durch diese Bakterien belegt."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Verknüpfe den Aufbau der Ballaststoffe mit ihren Eigenschaften und den Vorgängen im Darm. Zeige bei offenen Rechnungen den Rechenweg mit Einheiten. Alle Messwerte und Produktangaben sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "geometry",
+        "prompt": "Eine unverzweigte Stärkekette und eine Cellulosekette bestehen beide aus Glukose. In beiden ist jeweils das erste Kohlenstoffatom eines Bausteins über Sauerstoff mit dem vierten des nächsten verbunden. Warum kann menschliche α-Amylase trotzdem nur eine der beiden Ketten spalten? Prüfe die Vermutung, Menschen könnten grundsätzlich keine β-Bindungen spalten, am Beispiel der Laktose.",
+        "solution": "Die Stärkekette hat α(1→4)-Bindungen, Cellulose hat β(1→4)-Bindungen. Der Unterschied liegt in der räumlichen Ausrichtung der Bindung am ersten Kohlenstoffatom. Im aktiven Zentrum der α-Amylase können die α(1→4)-Bindungen der Stärke passend für die Spaltung ausgerichtet werden. Die Bindungen der Cellulose passen dafür nicht. Menschen mit ausreichender Laktaseaktivität können die β(1→4)-Bindung in Laktose spalten. Das Enzym erkennt den jeweiligen Zucker samt seiner Bindung.",
+        "rubric": [
+          "Ich benenne die beiden Bindungsarten und den räumlichen Unterschied.",
+          "Ich verbinde die räumliche Anordnung mit der Wirkung der α-Amylase.",
+          "Ich prüfe die Vermutung mit Laktose und dem dazu passenden Enzym."
+        ]
+      },
+      {
+        "chapter": "pectin",
+        "prompt": "Ein Pektinabschnitt besitzt 24 Carboxylgruppen, von denen zunächst 19 mit Methanol verestert sind. Vier dieser Ester werden gespalten. Die Kette bleibt vollständig erhalten. Wie viel Prozent der Carboxylgruppen sind danach noch mit Methanol verestert?",
+        "answer": 62.5,
+        "tolerance": 0,
+        "unit": "%",
+        "solution": "Von den 19 veresterten Gruppen bleiben 19 − 4 = 15 übrig. Alle 24 Carboxylgruppen zählen weiterhin zur Gesamtzahl. Der Anteil beträgt daher 15 ÷ 24 × 100 = 62,5 %. Der Anteil geladener Gruppen hängt zusätzlich vom pH-Wert ab."
+      },
+      {
+        "chapter": "solution",
+        "prompt": "Von 10 g Ballaststoffen einer Modellmischung werden 7 g im Löslichkeitstest als löslich eingestuft. Insgesamt werden im Verdauungsmodell 8 g der ursprünglichen 10 g fermentiert. Welche Aussage muss gelten, wenn beide Angaben dieselbe Ausgangsmenge beschreiben?",
+        "options": [
+          "Genau 7 g der löslichen Fraktion werden fermentiert.",
+          "Mindestens 1 g der als unlöslich eingestuften Fraktion wird fermentiert.",
+          "Alle 3 g der unlöslichen Fraktion bleiben unverändert.",
+          "Genau 1 g der löslichen Fraktion bleibt unverändert."
+        ],
+        "correct": 1,
+        "solution": "Selbst wenn alle 7 g der löslichen Fraktion fermentiert werden, fehlt noch 1 g bis zu den insgesamt 8 g. Auch ein größerer Beitrag der unlöslichen Fraktion wäre möglich. Löslichkeit und mikrobielle Verwertung beschreiben verschiedene Eigenschaften."
+      },
+      {
+        "chapter": "viscosity",
+        "prompt": "Eine Flüssigkeit mit Hafer-β-Glucan zeigt bei einer Scherrate von 12 s⁻¹ eine Schubspannung von 3 Pa. Wie groß ist ihre scheinbare Viskosität bei genau dieser Scherrate?",
+        "answer": 0.25,
+        "tolerance": 0,
+        "unit": "Pa·s",
+        "solution": "Die scheinbare Viskosität ist die Schubspannung geteilt durch die Scherrate. Hier sind das 3 Pa ÷ 12 s⁻¹ = 0,25 Pa·s. Bei einer anderen Scherrate kann sich der Quotient ändern."
+      },
+      {
+        "chapter": "diffusion",
+        "prompt": "Im ersten stationären Modell gelangen durch eine ruhende Flüssigkeitsschicht 24 µmol eines Stoffes pro Minute. Im zweiten stationären Modell beträgt der Diffusionskoeffizient D drei Viertel des Ausgangswerts. Die Schicht ist jetzt dreimal so dick. Fläche und Konzentrationsunterschied zwischen beiden Seiten bleiben gleich. Wie groß ist die neue Rate? Weshalb lässt sich daraus die tatsächliche Aufnahme im Dünndarm nicht direkt berechnen?",
+        "solution": "Bei gleicher Fläche und gleichem Konzentrationsunterschied ist die Rate proportional zu D geteilt durch die Schichtdicke. Der Faktor beträgt (3 ÷ 4) ÷ 3 = 1 ÷ 4. Die neue Rate liegt bei 24 ÷ 4 = 6 µmol pro Minute. Im Dünndarm verändert Durchmischung die Schicht. Außerdem muss der Stoff die Darmwand passieren, wo zum Beispiel die Zahl verfügbarer Transporter die Aufnahme begrenzen kann.",
+        "rubric": [
+          "Ich zeige, wie D und die Schichtdicke gemeinsam die Rate bestimmen.",
+          "Ich berechne den Änderungsfaktor und die Rate mit Einheit.",
+          "Ich benenne eine weitere Einflussgröße und erkläre, weshalb sie für die Aufnahme wichtig ist."
+        ]
+      },
+      {
+        "chapter": "transit",
+        "prompt": "Im Modell verlassen zwölf gleichzeitig gestartete Markerteilchen den Darm zu drei Zeitpunkten. Die Tabelle zeigt, wie viele jeweils genau dann austreten. Wie lang ist die mittlere Passagezeit aller zwölf Teilchen?",
+        "table": [
+          [
+            "Zeit in Stunden",
+            "Austretende Teilchen"
+          ],
+          [
+            "8",
+            "3"
+          ],
+          [
+            "20",
+            "4"
+          ],
+          [
+            "32",
+            "5"
+          ]
+        ],
+        "answer": 22,
+        "tolerance": 0,
+        "unit": "h",
+        "solution": "Die Teilchen tragen zusammen 3 × 8 + 4 × 20 + 5 × 32 = 264 Stunden bei. Das ergibt 264 ÷ 12 = 22 Stunden pro Teilchen. Ein einfaches Mittel der drei Zeitpunkte würde die unterschiedlich großen Gruppen übergehen."
+      },
+      {
+        "chapter": "functions",
+        "prompt": "Die Häufigkeit einer Bakterienart im Darm sinkt. Trotzdem wird pro Stunde unverändert viel von einem bestimmten Bestandteil der Apfelzellwand zerlegt. Welche Erklärung passt zur funktionellen Redundanz?",
+        "options": [
+          "Die Anzahl der Bakterienarten muss unverändert sein, damit die Abbaurate gleich bleiben kann.",
+          "Jedes nachgewiesene Gen liefert immer dieselbe Menge an aktivem Enzym.",
+          "Die menschliche Darmwand übernimmt automatisch jede fehlende mikrobielle Funktion.",
+          "Eine andere Art mit einem passenden Enzym kann einen größeren Teil des Abbaus übernehmen."
+        ],
+        "correct": 3,
+        "solution": "Verschiedene Arten können dieselbe Aufgabe erfüllen. Verschiebt sich ihr jeweiliger Beitrag, kann die gemeinsame Abbaurate gleich bleiben. Die Beobachtung allein zeigt noch nicht, welche Art welchen Beitrag geleistet hat."
+      },
+      {
+        "chapter": "fermentation",
+        "prompt": "Ein vereinfachtes Modell führt Glukose über Pyruvat zu Laktat. Die Glykolyse überträgt Elektronen auf NAD⁺. Welche Folge hätte es, wenn die Zelle kein Pyruvat mehr zu Laktat umsetzen könnte und kein anderer Weg NAD⁺ zurückgewinnt?",
+        "options": [
+          "Der Vorrat an NAD⁺ würde knapp. Dadurch käme auch die Glykolyse zum Stillstand.",
+          "Die Glykolyse könnte unbegrenzt weiterlaufen, solange Glukose vorhanden ist.",
+          "NADH würde sich von selbst vollständig in NAD⁺ umwandeln, sobald Pyruvat vorliegt.",
+          "Die Glukose würde nun ohne weiteren Reaktionsweg vollständig zu CO₂ abgebaut."
+        ],
+        "correct": 0,
+        "solution": "Bei der Umsetzung von Pyruvat zu Laktat gibt NADH Elektronen ab und NAD⁺ entsteht erneut. Fällt diese Rückgewinnung aus, fehlt bei endlichem Vorrat bald der Elektronenempfänger für einen Schritt der Glykolyse."
+      },
+      {
+        "chapter": "acids",
+        "prompt": "In zwei Proben untersuchen wir drei kurzkettige Fettsäuren in ihrer einfach negativ geladenen Form. Vergleiche die Summe der Stoffmengen dieser Ionen und die darin enthaltenen Stoffmengen an Kohlenstoffatomen. Erkläre den Unterschied.",
+        "table": [
+          [
+            "Ion",
+            "A in mmol",
+            "B in mmol"
+          ],
+          [
+            "Acetat",
+            "5",
+            "1"
+          ],
+          [
+            "Propionat",
+            "3",
+            "3"
+          ],
+          [
+            "Butyrat",
+            "1",
+            "5"
+          ]
+        ],
+        "solution": "Beide Proben enthalten 9 mmol dieser Ionen. Acetat enthält zwei, Propionat drei und Butyrat vier C-Atome pro Ion. In A sind das 5 × 2 + 3 × 3 + 1 × 4 = 23 mmol C, in B sind es 1 × 2 + 3 × 3 + 5 × 4 = 31 mmol C. In B treten 4 mmol Butyrat an die Stelle von 4 mmol Acetat. Jedes dieser Ionen bringt zwei C-Atome mehr mit. Daher steigt die Menge um 8 mmol C.",
+        "rubric": [
+          "Ich bestimme die Gesamtstoffmenge der drei Ionen in beiden Proben.",
+          "Ich berechne die Kohlenstoffmenge je Probe mit den passenden Faktoren.",
+          "Ich erkläre die Differenz über die Kettenlängen."
+        ]
+      },
+      {
+        "chapter": "label",
+        "prompt": "Die EU-Nährwerttabelle eines Haferprodukts nennt 12 g Ballaststoffe je 100 g. Eine Portion wiegt 75 g. Welchen Beitrag zum deklarierten Brennwert liefert der Ballaststoffanteil der Portion in kJ und in kcal? Weshalb verrät die Angabe nicht, wie viel Energie eine bestimmte Person daraus gewinnt?",
+        "solution": "Die Portion enthält 75 ÷ 100 × 12 = 9 g Ballaststoffe. Mit den EU-Faktoren ergeben sich 9 × 8 = 72 kJ beziehungsweise 9 × 2 = 18 kcal. Beide Angaben beschreiben denselben Beitrag mit den jeweils vorgeschriebenen gerundeten Faktoren. Wie viel der Darmgemeinschaft zur Fermentation zugänglich ist und welche Produkte der Körper verwertet, kann sich unterscheiden.",
+        "rubric": [
+          "Ich rechne den Ballaststoffgehalt auf die Portion um und verwende beide Brennwertfaktoren korrekt.",
+          "Ich erkläre, wie die individuelle Verwertung von der Etikettberechnung abweichen kann."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Verwende einen Taschenrechner und erläutere bei offenen Aufgaben, welche Annahmen du brauchst. Unterscheide Messungen, Modellrechnungen und zulässige Schlüsse. Alle Datensätze in diesem Test sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "arrival",
+        "prompt": "In einem stationären Modell passieren täglich 144 Einheiten eines unveränderten Markers das Ende des Dünndarms. Der Marker ist vollständig und gleichmäßig im vorbeiströmenden Inhalt verteilt. Eine repräsentative Probe enthält 30 Markereinheiten je Liter und 5 g Kohlenhydratreste je Liter. Wie viele Gramm dieser Reste gelangen pro Tag in den Dickdarm?",
+        "answer": 24,
+        "tolerance": 0,
+        "unit": "g/d",
+        "solution": "Der Volumenstrom beträgt 144 Einheiten pro Tag geteilt durch 30 Einheiten pro Liter, also 4,8 L pro Tag. Daraus folgen 4,8 × 5 = 24 g pro Tag. Die Herkunft der Reste lässt sich mit dem Volumenstrom allein nicht bestimmen."
+      },
+      {
+        "chapter": "richness",
+        "prompt": "In einem Modell gehört jeder unabhängig gezogene DNA-Abschnitt mit 2 % Wahrscheinlichkeit zur Gruppe X. Unter 50 gezogenen Abschnitten fehlt X vollständig. Welche Aussage über diese Beobachtung ist begründet?",
+        "options": [
+          "Da im Mittel ein Treffer zu erwarten ist, widerlegt die Beobachtung das Modell.",
+          "Die Chance auf keinen Treffer ist 0,02⁵⁰. X muss daher fast vollständig verschwunden sein.",
+          "Die Chance auf keinen Treffer beträgt 0,98⁵⁰ ≈ 36 %. Der beobachtete Gruppenreichtum kann zu klein ausfallen.",
+          "Die Chance auf keinen Treffer bleibt unabhängig von der Anzahl der Ziehungen bei 98 %."
+        ],
+        "correct": 2,
+        "solution": "Bei jeder Ziehung beträgt die Wahrscheinlichkeit für eine andere Gruppe 0,98. Für 50 unabhängige Ziehungen werden diese Wahrscheinlichkeiten multipliziert. Auch bei vorhandener Gruppe X ergibt sich in rund 36 % solcher Stichproben kein Treffer. Die Wahrscheinlichkeit für einen DNA-Abschnitt lässt sich zudem nur unter weiteren Annahmen auf den Anteil der Zellen übertragen."
+      },
+      {
+        "chapter": "entropy",
+        "prompt": "Die Tabelle enthält die Zahl gelesener DNA-Abschnitte für dieselben drei Gruppen in zwei Proben. Berechne den Shannon-Index H mit dem natürlichen Logarithmus und die effektive Gruppenzahl exp(H) für beide. Bestimme anschließend die Bray-Curtis-Unähnlichkeit. Ein Team erklärt, bei gleichem H habe sich die Zusammensetzung nicht verändert. Prüfe den Schluss. Welche Information fehlt, um eine Verdopplung der absoluten Zellzahl von Y pro Gramm nachzuweisen?",
+        "table": [
+          [
+            "Gruppe",
+            "Probe A",
+            "Probe B"
+          ],
+          [
+            "X",
+            "50",
+            "25"
+          ],
+          [
+            "Y",
+            "25",
+            "50"
+          ],
+          [
+            "Z",
+            "25",
+            "25"
+          ]
+        ],
+        "solution": "Die Anteile sind in beiden Fällen 0,50, 0,25 und 0,25 in anderer Reihenfolge. Damit ist H = −(0,50 × ln 0,50 + 2 × 0,25 × ln 0,25) ≈ 1,040 und exp(H) ≈ 2,83. Bray-Curtis ergibt (25 + 25 + 0) ÷ (100 + 100) = 0,25. H bleibt beim Tausch der Anteile von X und Y gleich, während Bray-Curtis die Gruppen einzeln vergleicht. Gleich viele gezählte Abschnitte pro Probe garantieren keine gleiche Zelldichte. Für die absolute Änderung bräuchte man zum Beispiel unabhängige Zellzahlen von Y je Gramm in beiden Proben.",
+        "rubric": [
+          "Ich berechne H und die effektive Gruppenzahl für beide Proben.",
+          "Ich berechne die Bray-Curtis-Unähnlichkeit mit passendem Nenner.",
+          "Ich erkläre, weshalb beide Maße zu unterschiedlichen Aussagen führen.",
+          "Ich benenne die zusätzliche Information für einen absoluten Vergleich."
+        ]
+      },
+      {
+        "chapter": "acidity",
+        "prompt": "Eine Probe enthält zusammen 202 µmol einer schwachen Säure HA und ihrer deprotonierten Form A⁻. Für diese Modellrechnung gilt pKₐ = 4,8, der pH-Wert liegt bei 6,8. Wie viele Mikromol liegen als ungeladene Säure HA vor?",
+        "answer": 2,
+        "tolerance": 0,
+        "unit": "µmol",
+        "solution": "Das Verhältnis der Konzentrationen von A⁻ und HA beträgt 10^(6,8 − 4,8) = 100. Da beide Formen im selben Volumen vorliegen, kommen auf einen Teil HA genau 100 Teile A⁻. Daher liegen 202 ÷ 101 = 2 µmol als HA vor. Die übrigen 200 µmol ergeben das geforderte Verhältnis."
+      },
+      {
+        "chapter": "circulation",
+        "prompt": "Im Modell entstehen im Dickdarm 80 mmol markiertes Acetat und 40 mmol markiertes Butyrat. Die Tabelle gibt für jede Stufe den Anteil an, der die jeweilige Stufe unverändert passiert. Der Leberanteil bezieht sich nur auf das, was die Leber über die Pfortader erreicht. Berechne für beide Stoffe die Ankunft in der Pfortader und im Körperkreislauf sowie den systemisch verfügbaren Anteil der Ausgangsmenge. Warum wäre es problematisch, aus dem Verhältnis im Körperkreislauf auf das Produktionsverhältnis zu schließen?",
+        "table": [
+          [
+            "Stoff",
+            "Bis zur Pfortader",
+            "Durch die Leber"
+          ],
+          [
+            "Acetat",
+            "75 %",
+            "40 %"
+          ],
+          [
+            "Butyrat",
+            "20 %",
+            "25 %"
+          ]
+        ],
+        "solution": "Von den 80 mmol Acetat erreichen 80 × 0,75 = 60 mmol die Pfortader und 60 × 0,40 = 24 mmol den Körperkreislauf. Das sind 30 % der Ausgangsmenge. Beim Butyrat sind es 40 × 0,20 = 8 mmol, dann 8 × 0,25 = 2 mmol, also 5 %. Im Körperkreislauf kommt zwölfmal so viel unverändertes Acetat wie Butyrat an, obwohl nur doppelt so viel entstand. Schon die Darmwand kann einen erheblichen Teil des Butyrats als Brennstoff nutzen. Die Leber verändert das Verhältnis zusätzlich. Markierter Kohlenstoff kann in anderen Molekülen weiterreisen.",
+        "rubric": [
+          "Ich berechne die Mengen beider Stoffe an der Pfortader.",
+          "Ich verwende für den Leberdurchgang den richtigen Ausgangswert und berechne beide systemischen Anteile.",
+          "Ich vergleiche die beiden Mengenverhältnisse und erkläre die Abweichung durch den Stoffwechsel auf dem Weg."
+        ]
+      },
+      {
+        "chapter": "sample",
+        "prompt": "In zwei gleich langen Zeiträumen bleibt jeweils gleich viel Butyrat im Dickdarm zurück wie zu Beginn. Außer den genannten Wegen gibt es keinen Zu- oder Abfluss. Die Tabelle gibt die insgesamt ausgeschiedene Stuhlmasse und die mittlere Konzentration je Kilogramm feuchten Stuhls an. Andere Messungen liefern die mikrobielle Weiterverwertung und die Aufnahme durch die Darmwand in mmol pro Zeitraum. Berechne die ausgeschiedene Menge und die gesamte Neubildung in beiden Zeiträumen. Beurteile die Behauptung, die halbierte Konzentration beweise eine halbierte Neubildung. Welche Größe bliebe ohne Messung der Aufnahme unbestimmt?",
+        "table": [
+          [
+            "Größe",
+            "A",
+            "B"
+          ],
+          [
+            "Masse in kg",
+            "0,15",
+            "0,30"
+          ],
+          [
+            "Konzentration in mmol/kg",
+            "40",
+            "20"
+          ],
+          [
+            "Weiterverwertung in mmol",
+            "4",
+            "7"
+          ],
+          [
+            "Aufnahme in mmol",
+            "30",
+            "37"
+          ]
+        ],
+        "solution": "Ausgeschieden werden in A 0,15 × 40 = 6 mmol und in B 0,30 × 20 = 6 mmol. Bei unverändertem Vorrat muss die Neubildung alle Abgänge ersetzen. Das ergibt in A 6 + 4 + 30 = 40 mmol, in B 6 + 7 + 37 = 50 mmol. Die doppelte Stuhlmasse verteilt dieselbe ausgeschiedene Menge auf mehr Masse. Zugleich stieg die Neubildung um 25 %. Ohne Messung der Aufnahme ließe sich nur die Differenz zwischen Neubildung und Aufnahme bestimmen, hier 10 und 13 mmol. Die Neubildung allein bliebe offen.",
+        "rubric": [
+          "Ich berechne beide ausgeschiedenen Mengen mit den jeweiligen Massen.",
+          "Ich leite die Neubildung aus den drei Abgängen und der Vorratsannahme ab.",
+          "Ich prüfe die Behauptung anhand der Konzentrationen, Massen und Neubildung.",
+          "Ich erkläre, welche Größen ohne Aufnahmemessung nicht mehr getrennt bestimmbar sind."
+        ]
+      },
+      {
+        "chapter": "measurement",
+        "prompt": "Für ein Enzym zum Pektinabbau verdoppelt sich in einer Untersuchung der Anteil der zugehörigen DNA-Abschnitte an allen gelesenen DNA-Abschnitten. Die Gesamtzahl der gelesenen Abschnitte ändert sich ebenfalls. Eine unabhängige Messung ergibt in beiden Proben gleich viele RNA-Abschriften dieses Gens je Gramm. Berechne die Zahl passender DNA-Abschnitte pro Probe. Beurteile die Schlussfolgerung „Doppelte Enzymmenge und doppelt so schneller Pektinabbau“. Welche zwei Messgrößen würden die beiden Teile der Behauptung direkter prüfen?",
+        "table": [
+          [
+            "Probe",
+            "Abschnitte gesamt",
+            "Anteil des Gens"
+          ],
+          [
+            "A",
+            "80 000",
+            "0,5 %"
+          ],
+          [
+            "B",
+            "40 000",
+            "1,0 %"
+          ]
+        ],
+        "solution": "In A entfallen 80 000 × 0,005 = 400 Abschnitte auf das Gen, in B 40 000 × 0,01 = 400. Der kleinere Nenner verdoppelt den Anteil. Gleich viele gelesene Abschnitte belegen keine gleiche absolute Genmenge je Gramm. Die DNA zeigt eine mögliche Funktion. Die RNA erfasst Abschriften, aus denen unterschiedlich viel aktives Protein hervorgehen kann. Zu prüfen wären die Menge des betreffenden Enzyms je Gramm und die pro Gramm und Zeiteinheit umgesetzte Pektinmenge bei vergleichbarem Angebot. Auch andere Enzyme können zum Gesamtumsatz beitragen.",
+        "rubric": [
+          "Ich berechne beide Zählwerte und erkläre den Einfluss des Nenners.",
+          "Ich unterscheide genetisches Potenzial und RNA-Abschriften von Enzymmenge und Umsatz.",
+          "Ich nenne eine passende quantitative Messgröße für das Enzym.",
+          "Ich nenne eine Umsatzmessung mit Zeitbezug und vergleichbarem Substratangebot."
+        ]
+      },
+      {
+        "chapter": "causality",
+        "prompt": "In einer Beobachtungsstudie wird erfasst, wer im letzten Monat ein bestimmtes Verdauungsproblem gemeldet hat. In der Tabelle steht jeweils die Anzahl der Meldenden von allen Personen der Gruppe. Vergleiche die Anteile bei höherer und niedrigerer Ballaststoffzufuhr zuerst innerhalb jeder Altersgruppe und dann über beide Altersgruppen zusammen. Wie entsteht der Unterschied? Nenne zusätzlich eine plausible umgekehrte Wirkungsrichtung und eine Verbesserung des Studiendesigns.",
+        "table": [
+          [
+            "Alter",
+            "Höhere Zufuhr",
+            "Niedrigere Zufuhr"
+          ],
+          [
+            "Jünger",
+            "3 von 60",
+            "1 von 20"
+          ],
+          [
+            "Älter",
+            "7 von 20",
+            "21 von 60"
+          ]
+        ],
+        "solution": "Bei den Jüngeren sind es jeweils 5 %, bei den Älteren jeweils 35 %. Zusammen ergeben sich bei höherer Zufuhr 10 von 80 = 12,5 % und bei niedrigerer 22 von 80 = 27,5 %. Bei höherer Zufuhr sind viel mehr Jüngere vertreten, die in diesen Daten seltener Beschwerden melden. Bei gleicher Gewichtung beider Altersgruppen ergäben sich zweimal 20 %. Beschwerden könnten auch die Wahl der Lebensmittel verändert haben. Eine zufällige Zuteilung vergleichbarer Ernährungsweisen mit unterschiedlicher Ballaststoffmenge und eine anschließende Erfassung neuer Beschwerden könnten die Wirkungsrichtung besser prüfen.",
+        "rubric": [
+          "Ich berechne die Anteile innerhalb beider Altersgruppen.",
+          "Ich berechne die zusammengefassten Anteile und erkläre die Rolle der Altersverteilung.",
+          "Ich formuliere eine mögliche umgekehrte Wirkungsrichtung.",
+          "Ich begründe eine Verbesserung des Vergleichs oder der zeitlichen Zuordnung."
+        ]
+      },
+      {
+        "chapter": "oats",
+        "prompt": "In einer randomisierten Modellstudie enthalten zwei Haferprodukte gleich viel β-Glucan, unterscheiden sich aber in der Viskosität und in der Verarbeitung. Die Tabelle zeigt mittlere Änderungen des LDL-Cholesterins in mmol/L. Berechne die Änderungen beider Produkte gegenüber der Kontrollgruppe und die direkte Differenz zwischen A und B. Das 95-%-Konfidenzintervall für A minus B reicht von −0,19 bis +0,03 mmol/L. Was lässt sich über den Unterschied, seine Ursache und die Behauptung „Produkt A verhindert Herzinfarkte“ sagen?",
+        "table": [
+          [
+            "Gruppe",
+            "Änderung in mmol/L"
+          ],
+          [
+            "Kontrolle",
+            "−0,04"
+          ],
+          [
+            "A, höhere Viskosität",
+            "−0,22"
+          ],
+          [
+            "B, niedrigere Viskosität",
+            "−0,14"
+          ]
+        ],
+        "solution": "Gegenüber der Kontrolle ergibt sich für A −0,22 − (−0,04) = −0,18 mmol/L und für B −0,14 − (−0,04) = −0,10 mmol/L. A minus B beträgt −0,08 mmol/L. Das Intervall für diese Differenz umfasst null. Der Schätzwert spricht für eine stärkere Senkung unter A, doch ein Unterschied ist damit statistisch nicht eindeutig belegt. Beide Produkte unterscheiden sich auch in der Verarbeitung. Die zufällige Zuteilung trennt die einzelnen Produkteigenschaften nicht voneinander. Gemessen wurde ein Blutwert. Für die Behauptung müsste man tatsächliche Herzinfarkte zwischen Gruppen vergleichen.",
+        "rubric": [
+          "Ich berechne beide Unterschiede zur Kontrolle.",
+          "Ich berechne die direkte Differenz und deute ihr Konfidenzintervall mit dem passenden Nullwert.",
+          "Ich erkläre, warum die Studie die Wirkung der Viskosität allein nicht isoliert.",
+          "Ich unterscheide den gemessenen Blutwert von der behaupteten Wirkung auf Herzinfarkte."
+        ]
+      },
+      {
+        "chapter": "apple",
+        "prompt": "120 Einheiten markierter Kohlenstoff aus Apfelfasern gelangen im Modell in den Dickdarm. Die Tabelle beschreibt den Verbleib am Ende eines Zeitraums. Von den als Säuren erfassten Einheiten sind 30 in den Körper gelangt und dort noch in diesen Säuren gebunden. Die vier Tabellenzeilen überschneiden sich nicht. Ein Team addiert die 30 zu den vier Zeilen. Korrigiere die Bilanz und teile die Säuren nach ihrem Ort auf. Belegt die Lücke, dass ausschließlich mehr Gas entstanden ist? Formuliere eine alternative Erklärung und eine Messung mit einer Vorhersage, die beide Erklärungen unterscheiden könnte.",
+        "table": [
+          [
+            "Verbleib der Markierung",
+            "C-Einheiten"
+          ],
+          [
+            "Unveränderte Fasern",
+            "30"
+          ],
+          [
+            "Mikrobielle Zellmasse",
+            "24"
+          ],
+          [
+            "Erfasste Gase",
+            "12"
+          ],
+          [
+            "Kurzkettige Fettsäuren insgesamt",
+            "42"
+          ]
+        ],
+        "solution": "Die vier Zeilen erfassen 30 + 24 + 12 + 42 = 108 Einheiten. Von den 42 in Säuren liegen 30 im Körper und 12 im Darminhalt. Der Transport verschiebt markierten Kohlenstoff, eine erneute Addition würde ihn doppelt zählen. Von 120 Einheiten fehlen 12. Diese könnten etwa in anderen, bisher nicht erfassten Stoffwechselprodukten liegen. Würde man die Markierung in diesen Produkten gesondert erfassen, wären bei einer ausschließlichen Verlagerung dorthin zwölf zusätzliche Einheiten zu erwarten. Bei ausschließlich unerfasstem Gas wären dort keine zusätzlichen Einheiten zu finden. Auch mehrere Wege gleichzeitig sind denkbar.",
+        "rubric": [
+          "Ich bilde die Summe der vier getrennten Gruppen und bestimme die Lücke.",
+          "Ich teile die Säuren auf beide Orte auf und vermeide die Doppelzählung.",
+          "Ich erkläre, warum die Bilanz das fehlende Ziel offenlässt, und nenne eine Alternative.",
+          "Ich schlage eine passende Messgröße vor und sage für beide Erklärungen unterschiedliche Ergebnisse voraus."
+        ]
+      }
+    ]
+  }
+]

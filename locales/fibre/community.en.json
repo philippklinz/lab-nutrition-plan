@@ -1,0 +1,382 @@
+[
+  {
+    "id": "habitat",
+    "short": "Life in the colon",
+    "title": "What does a piece of apple encounter in the colon?",
+    "lead": "A fragment of plant cell wall passes from the small intestine into the colon. Conditions on its surface may already differ from those at the gut wall just a few millimetres away. This affects which organisms can find food there.",
+    "body": "Microorganisms, or microbes, are living things that are usually too small to see individually without a microscope. The community of microorganisms in a particular place is called its microbiota. The exact location matters whenever we describe the gut microbiota.",
+    "steps": [
+      [
+        "Who lives there",
+        "Bacteria and archaea are two distinct groups of single-celled organisms. Neither has a nucleus, a separate compartment enclosed by a membrane that holds the genetic material. Fungi also live in the gut, including single-celled yeasts that do have a nucleus. The ecosystem includes viruses too. Viruses have no cellular structure and need host cells to reproduce. Viruses that infect bacteria are called bacteriophages."
+      ],
+      [
+        "From the centre of the gut to its wall",
+        "The space inside the gut is called the lumen. Cells lining the gut produce a protective layer of mucus. In the outer part of this layer, some microbes find nutrients different from those on the apple fragment in the lumen. These include sugar chains attached to proteins in the mucus."
+      ],
+      [
+        "Why oxygen is scarce",
+        "Blood supplies the gut wall with oxygen. Cells in the wall use much of it themselves. Microbes can also consume oxygen. As a result, the oxygen concentration falls from the wall towards the lumen. Very little oxygen often remains in the contents of the colon. Many bacteria there obtain their energy anaerobically, meaning without oxygen."
+      ]
+    ],
+    "example": [
+      "Two places along the same journey",
+      "The contents of the upper small intestine move relatively quickly. In the colon there is more time for plant material to break down. A fragment of apple also typically encounters many more bacterial cells per gram of gut contents there."
+    ],
+    "check": [
+      "One group is barely represented in a stool sample. What does that tell you about its abundance in the mucus of the small intestine?",
+      "Very little. Stool mainly contains material from the lumen of the lower digestive tract. The sample represents a different region of the gut and a different habitat within that region."
+    ],
+    "related": [
+      [
+        "Ecology · Microhabitats",
+        "Nutrient availability and oxygen concentration can change over short distances. Such differences help explain where organisms are found."
+      ]
+    ],
+    "sources": [
+      [
+        "The gut microbiome · Bacteria, archaea, fungi and viruses",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6391518/"
+      ],
+      [
+        "Biogeography · Gut regions, mucus and lumen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4837114/"
+      ],
+      [
+        "Intestinal lining · Oxygen consumption and spatial distribution",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11482044/"
+      ]
+    ]
+  },
+  {
+    "id": "functions",
+    "short": "Genes and enzymes",
+    "title": "What does a bacterial cell need to use apple pectin?",
+    "lead": "A long pectin molecule is too large to pass intact through the usual sugar transport proteins. Some bacteria can cut the chain into pieces outside their cells. Others only gain access once smaller pieces are available.",
+    "body": "An individual bacterial cell is a living organism. Many closely related cells with similar genetic material are grouped into a species. Cells of the same species can still differ in the sugar chains they can break down.",
+    "steps": [
+      [
+        "The first cut",
+        "An enzyme speeds up a chemical reaction. The substance it acts on is called its substrate. Part of the pectin chain must fit against the enzyme so that the bond to be broken reaches just the right place, the active site. An enzyme that breaks a particular bond in the main chain may therefore be unable to act on a side branch."
+      ],
+      [
+        "From fragment to cell",
+        "Some of these enzymes sit on the outside of the bacterial cell. Their action allows the initial breakdown of the long chain. Suitable transport proteins bring short fragments into the cell. Other enzymes can break them down further inside. Fragments left outside may also be accessible to other microbes."
+      ],
+      [
+        "What genetic material tells us",
+        "DNA is the molecule that stores genetic information. A gene is a section of DNA. If it contains instructions for an enzyme, the cell can make a working copy in the form of RNA and use it to build the protein. Using the genetic information is called gene expression. Finding the gene alone leaves open how much active enzyme is present at that moment."
+      ]
+    ],
+    "example": [
+      "Two species with the same ability",
+      "Imagine two species that can both break the same bond in pectin. If one disappears, the community still has that ability. This is called functional redundancy. Whether the remaining species can break just as many bonds in the same time is a separate question."
+    ],
+    "check": [
+      "A cell uses short pieces of pectin. Does that prove it can also make the first cut in the long chain?",
+      "No. The cell might have the right transport proteins and enzymes inside it while another species releases the first fragments."
+    ],
+    "related": [
+      [
+        "Molecular biology · Gene expression",
+        "Between a section of DNA and a measurable reaction lie the production of RNA and protein and the activity of the finished enzyme."
+      ]
+    ],
+    "sources": [
+      [
+        "Nutrient acquisition by gut microbes · Access to complex carbohydrates",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11178278/"
+      ],
+      [
+        "The human gut · Comparing community DNA and RNA",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4050606/"
+      ],
+      [
+        "Microbial ecology · Functional redundancy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9323970/"
+      ]
+    ]
+  },
+  {
+    "id": "partnership",
+    "short": "Cross-feeding",
+    "title": "How can a second species live off the breakdown of apple fibre?",
+    "lead": "As one bacterium breaks down a sugar chain, it releases short fragments into its surroundings. Another takes up some of them. When one microorganism uses a substance supplied by another, this is called cross-feeding.",
+    "body": "There are two ways this can happen. A substance such as the pectin fragment may be released outside the first cell. Alternatively, it may form through chemical reactions inside the first cell and then pass out of it.",
+    "steps": [
+      [
+        "A product becomes a substrate",
+        "As they use sugars, some gut bacteria release small organic molecules. These include lactate and acetate, the negatively charged forms of lactic acid and acetic acid. Certain other bacteria can use lactate together with acetate to form butyrate, the negatively charged form of butyric acid."
+      ],
+      [
+        "Why we call it an intermediate",
+        "For the first cell, lactate may be the final product of sugar metabolism. If we consider both cells together, the same lactate undergoes further reactions. At this level it is an intermediate. The transfer alone tells us little about whether the first cell benefits."
+      ],
+      [
+        "What remains at the end",
+        "We count only lactate outside the cells. Adding the amount released to the starting amount and subtracting the amount taken up gives the final amount. The model excludes all other inputs and outputs. In particular, we assume nothing leaves this section with the gut contents during the interval we consider."
+      ]
+    ],
+    "example": [
+      "A small remainder after a large transfer",
+      "At the start there is no lactate. Within one hour, group A releases twelve arbitrary units of it. Group B takes up nine of these. That leaves 0 + 12 − 9 = 3 units. This alone cannot tell us how much butyrate forms. To work that out, we would also need to know the other reactants and the proportions in which they react."
+    ],
+    "check": [
+      "Could the same three units remain after an hour if group B used no lactate at all?",
+      "Yes. With the same starting amount, A would have to release just three units. One measurement at the end cannot distinguish the two processes."
+    ],
+    "related": [
+      [
+        "Systems science · Stocks and flows",
+        "An amount at one instant and an amount per hour answer different questions. Large flows can occur even when the stock stays constant."
+      ]
+    ],
+    "sources": [
+      [
+        "Gut ecology · Exchanges between microorganisms",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10125260/"
+      ],
+      [
+        "Metabolism · Lactate, acetate and butyrate formation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4756104/"
+      ]
+    ]
+  },
+  {
+    "id": "competition",
+    "short": "Competition",
+    "title": "Who gets the sugar fragments?",
+    "lead": "Two groups of gut bacteria can take up the same short sugar fragments. Once a fragment enters one cell, it is no longer immediately available to another. If supplies are limited, the two groups can compete for this food.",
+    "body": "The conditions and resources under which a group can persist make up its ecological niche. These include the sugars available and the local oxygen concentration.",
+    "steps": [
+      [
+        "When niches overlap",
+        "When both groups use the same scarce fragments in the same place at the same time, their niches overlap in this respect. If one group mainly uses fragments of the pectin backbone and the other uses its side branches, their abilities complement one another. They could still compete for another scarce resource."
+      ],
+      [
+        "Carbon as a common unit",
+        "Short and long fragments contain different numbers of carbon atoms. We therefore compare the amount of carbon in them. The chemical symbol for carbon is C. In the model each C unit represents the same number of carbon atoms. We follow only the first uptake of the released fragments and count each atom at most once."
+      ],
+      [
+        "Separating uptake from growth",
+        "Some of the carbon taken up can become part of new cell structures. The cell can release another fraction as small molecules. How much new cellular material forms therefore also depends on the proportion of carbon the cell incorporates. To work out how many new cells this represents, we would also need to know how much carbon a new cell contains."
+      ]
+    ],
+    "example": [
+      "Half of what?",
+      "There are 100 C units available in the model. We let A take up 60 first. B takes half of the 40 remaining, giving it 20. Another 20 stay outside. The sum 60 + 20 + 20 gives us back the original 100. The order is an assumption of the calculation. In the gut both groups can take up nutrients at the same time."
+    ],
+    "check": [
+      "A now takes up only 40 C units. B again gets half of what remains. By how much does uptake by B change?",
+      "B receives (100 − 40) ÷ 2 = 30 C units. That is ten more than before, even though B still takes the same fraction of what is left."
+    ],
+    "related": [
+      [
+        "Ecology · Resource partitioning",
+        "Differences in where, when or how a shared resource is used can reduce competition for it."
+      ]
+    ],
+    "sources": [
+      [
+        "Gut ecology · Niches and competition for nutrients",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4253298/"
+      ],
+      [
+        "Nutrient acquisition by gut microbes · Different routes of uptake",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11178278/"
+      ]
+    ]
+  },
+  {
+    "id": "abundance",
+    "short": "Counts and shares",
+    "title": "Can a group’s share fall even if all its cells are still there?",
+    "lead": "Suppose you want to count the bacteria that can break down apple pectin. You compare two samples of equal size. Both contain the same number of cells in this group. Yet the group can make up a smaller share of the second sample.",
+    "body": "To separate the calculation from the measurement, we start with fictional data. Every cell belongs to exactly one of two groups. In this model, group A can split the long pectin chain. Group B includes all the other cells.",
+    "steps": [
+      [
+        "What the count refers to",
+        "The absolute abundance of A is the number of cells of A in the sample. For samples of different sizes, it helps to use a common basis such as cells per gram. When comparing moist material, water content can also influence this value."
+      ],
+      [
+        "The share depends on everyone",
+        "To obtain relative abundance, we divide the number of cells of A by the total number of cells. Multiplying the resulting fraction by 100 gives the percentage. All the percentages together always add up to 100%. The share of one group therefore also depends on what happens to the others."
+      ],
+      [
+        "When the count comes from DNA",
+        "Many studies read short stretches of DNA that help identify groups of bacteria. These often come from the 16S rRNA gene. It contains instructions for part of the ribosomes, the structures where cells make proteins. Each section of DNA read out in this way is called a read. Some bacteria have more copies of this gene than others. This alone can make the proportion of reads differ from the proportion of cells."
+      ]
+    ],
+    "example": [
+      "The same count for A, half the share",
+      "The first sample contains 20 cells of A and 80 of B. A accounts for 20 ÷ 100 = 20%. The second contains 20 cells of A and 180 of B. The total has doubled. A now accounts for just 20 ÷ 200 = 10%."
+    ],
+    "check": [
+      "Could A’s share fall to 10% even if the number of cells of A rose from 20 to 30?",
+      "Yes. Out of 300 cells in total, 30 cells of A would make up exactly 10%. The other 270 would belong to B. The share alone leaves the direction of the absolute change open."
+    ],
+    "related": [
+      [
+        "Statistics · Compositional data",
+        "When all the fractions add up to one, changes in them are mathematically linked. Two shares moving in opposite directions are therefore insufficient evidence of competition."
+      ]
+    ],
+    "sources": [
+      [
+        "Nutrition research · Quantities and proportions in the gut microbiome",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255073/"
+      ],
+      [
+        "Data analysis · Dependencies among proportions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146706/"
+      ],
+      [
+        "Measurement limits · Variation in 16S rRNA gene copy number",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5861821/"
+      ]
+    ]
+  },
+  {
+    "id": "richness",
+    "short": "Rare groups",
+    "title": "How easy is it to miss a rare group?",
+    "lead": "We observe four groups of bacteria in each of two samples. In one, all four are equally common. In the other, almost all observations belong to one group. In which case would we be more likely to miss a group in a smaller sample?",
+    "body": "Ecologists call the number of different groups observed the richness, or species richness when counting species. Evenness describes how evenly observations are distributed among those groups. These are two distinct properties of the same distribution.",
+    "steps": [
+      [
+        "What a sample captures",
+        "Imagine a very large community in which a particular group accounts for 1% of all cells. In a thought experiment we draw a cell at random and replace it. Each cell has the same chance of being drawn. On each draw the probability of finding a member of our group is p = 0.01."
+      ],
+      [
+        "No hits at all",
+        "The probability of missing the group is 1 − p = 0.99. The outcome of one draw does not change the probability on the next. With independent draws like these, we multiply probabilities for a sequence of events. For two misses this gives 0.99 × 0.99 = 0.9801. For n misses it gives (1 − p)ⁿ. The raised letter n tells us how many times the factor occurs."
+      ],
+      [
+        "What the model assumes",
+        "In the gut, cells may cluster on the same fragment of apple. They may therefore enter the sample together. DNA reads need not represent all cells with equal probability either. For independent reads, p would have to describe the fraction among all possible reads."
+      ]
+    ],
+    "example": [
+      "A hundred chances to find a rare group",
+      "With 100 independent draws, the probability of no hits is 0.99¹⁰⁰ ≈ 0.366. The group would go undetected in about 37 out of every 100 such samples. The probability of at least one hit is the complement, 1 − 0.366 = 0.634, or about 63%."
+    ],
+    "check": [
+      "If we take two independent samples of 100 draws each, how likely are we to miss the group both times?",
+      "Both samples must miss the group. The probability is about 0.366 × 0.366 ≈ 0.134, or 13.4%. Even two negative findings leave open the possibility that the group is present."
+    ],
+    "related": [
+      [
+        "Probability · Binomial distribution",
+        "This distribution describes the possible numbers of hits in a fixed number of independent trials with the same probability of a hit."
+      ]
+    ],
+    "sources": [
+      [
+        "Gut microbiota · Sampling probability and rare groups",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4331571/"
+      ],
+      [
+        "Microbial diversity · Richness and evenness",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11698868/"
+      ]
+    ]
+  },
+  {
+    "id": "entropy",
+    "short": "Shannon index",
+    "title": "How can we express diversity as a number of equally common groups?",
+    "lead": "With four equally common groups, it is harder to predict which group a randomly drawn cell will belong to than when almost all cells belong to one group. The Shannon index H measures this uncertainty.",
+    "body": "We use relative abundances as probabilities. Each group has a number i. Its share pᵢ is the probability that the next cell belongs to it. Here we write the shares as numbers between 0 and 1.",
+    "steps": [
+      [
+        "How surprising is a hit?",
+        "For a hit with probability p, we measure surprise as −ln(p). The natural logarithm ln(p) tells us the power to which we must raise the number e ≈ 2.718 to obtain p. For instance, ln(1) = 0. A certain outcome holds no surprise. As probabilities get smaller, ln(p) becomes more negative, making the surprise larger."
+      ],
+      [
+        "From one group to an average",
+        "We weight each surprise by the probability of experiencing it. Adding across all groups gives H = −Σ pᵢ × ln(pᵢ). The symbol Σ tells us to sum the contributions of the groups. We count the contribution for pᵢ = 0 as zero. Zero has no logarithm, but the product approaches zero as positive proportions get smaller and smaller."
+      ],
+      [
+        "Back to a number of groups",
+        "For k equally common groups, each has pᵢ = 1/k. Since ln(1/k) = −ln(k), the two minus signs cancel. This gives H = −k × (1/k) × ln(1/k) = ln(k). The inverse of the logarithm gives k = exp(H), or e raised to the power H. Even for unequal shares, exp(H) tells us how many equally common groups would give the same diversity. This is the effective number of groups."
+      ]
+    ],
+    "example": [
+      "Four observed groups, two distributions",
+      "With 25 of the 100 cells in each group, H = ln(4) ≈ 1.386 and exp(H) = 4. With 70, 10, 10 and 10 cells, H = −(0.7 × ln(0.7) + 3 × 0.1 × ln(0.1)) ≈ 0.940. This is equivalent to about 2.56 equally common groups. It leaves their functions open."
+    ],
+    "check": [
+      "All 100 cells belong to one group. What are H and the effective number of groups?",
+      "We get H = −1 × ln(1) = 0 and exp(0) = 1. Zero uncertainty corresponds to exactly one group. This value alone cannot tell us about health."
+    ],
+    "related": [
+      [
+        "Information theory · Self-information",
+        "The logarithm turns a product of independent probabilities into a sum. This allows us to add up the surprise of several independent hits."
+      ]
+    ],
+    "sources": [
+      [
+        "scikit-bio · Shannon index and effective number of species",
+        "https://scikit.bio/docs/latest/generated/skbio.diversity.alpha.shannon.html"
+      ],
+      [
+        "Microbial diversity · Interpreting different measures",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11698868/"
+      ],
+      [
+        "Gut ecology · Limits of interpretation in terms of health",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7017827/"
+      ]
+    ]
+  },
+  {
+    "id": "distance",
+    "short": "Bray–Curtis",
+    "title": "Can two equally diverse samples contain entirely different groups?",
+    "lead": "Two samples with four equally common groups each have an effective number of four. Yet all four groups in the second sample might differ from those in the first. To compare the samples, we need to keep track of the identities of the groups.",
+    "body": "Diversity within a sample is called alpha diversity. Differences in composition between samples are part of beta diversity. One measure of how dissimilar two samples are is the Bray–Curtis dissimilarity.",
+    "steps": [
+      [
+        "Match the groups",
+        "We put the groups in the same order in both samples. If a group is absent from one sample, we assign it zero there. We find the difference between the two abundances of each group. We use its absolute value, the size of the difference regardless of sign. Otherwise increases and decreases could cancel out."
+      ],
+      [
+        "Relate the difference to the total",
+        "We add all the absolute differences and divide by the sum of the abundances in both samples combined. Identical sets of counts in the same order give zero. If the samples share no groups, every observation counts towards the difference. Numerator and denominator are then equal and the result is one. For two empty samples, a zero denominator would prevent us from computing this measure."
+      ],
+      [
+        "What the comparison describes",
+        "Here we compare 100 observations in each sample. When totals differ, we can first convert counts to proportions. That compares composition independently of total count. Whether a group increased in absolute numbers remains open. Differences between individuals can also influence comparisons between dietary groups."
+      ]
+    ],
+    "example": [
+      "Three groups in two samples",
+      "Sample A contains 60, 30 and 10 observations. Sample B contains 20, 50 and 30. The absolute differences are 40, 20 and 20. The Bray–Curtis dissimilarity is (40 + 20 + 20) ÷ (100 + 100) = 0.4. The decrease of 40 observations in the first group is matched by a combined increase of 40 in the other two."
+    ],
+    "check": [
+      "A third sample C contains 120, 60 and 20 observations. How does it differ from A when you compare counts first and then proportions?",
+      "The counts give (60 + 30 + 10) ÷ 300 = 1/3. The proportions in both samples are 0.6, 0.3 and 0.1. These give zero. Neither result alone tells us how much apple fibre was actually broken down."
+    ],
+    "related": [
+      [
+        "Mathematics · Absolute value and normalisation",
+        "Taking absolute values stops opposite differences from cancelling out. The choice of denominator determines whether sample size contributes to the result."
+      ]
+    ],
+    "sources": [
+      [
+        "Microbiome research · Alpha and beta diversity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8928147/"
+      ],
+      [
+        "SciPy · Calculating Bray–Curtis dissimilarity",
+        "https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.braycurtis.html"
+      ],
+      [
+        "Diet and the microbiome · Interpreting proportions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146706/"
+      ]
+    ]
+  }
+]

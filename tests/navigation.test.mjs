@@ -4,10 +4,10 @@ import { readFileSync } from 'node:fs';
 
 const read = file => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const pages = [
-  ['index.html', '01_verdauung.html', '02_stoffwechsel.html', '03_energiehaushalt.html', '04_kohlenhydrate.html', '05_fette.html', '06_proteine.html', '07_vitamine.html', '08_mineralstoffe.html'],
-  ['en.html', '01_digestion.html', '02_metabolism.html', '03_energy.html', '04_carbohydrates.html', '05_fats.html', '06_proteins.html', '07_vitamins.html', '08_minerals.html']
+  ['index.html', '01_verdauung.html', '02_stoffwechsel.html', '03_energiehaushalt.html', '04_kohlenhydrate.html', '05_fette.html', '06_proteine.html', '07_vitamine.html', '08_mineralstoffe.html', '09_ballaststoffe.html'],
+  ['en.html', '01_digestion.html', '02_metabolism.html', '03_energy.html', '04_carbohydrates.html', '05_fats.html', '06_proteins.html', '07_vitamins.html', '08_minerals.html', '09_fibre.html']
 ];
-const topics = ['', 'digestion', 'metabolism', 'energy', 'carbohydrates', 'fats', 'protein', 'vitamins', 'minerals'];
+const topics = ['', 'digestion', 'metabolism', 'energy', 'carbohydrates', 'fats', 'protein', 'vitamins', 'minerals', 'fibre'];
 
 for (const edition of pages) {
   test(`${edition[0]} · the overview and all labs share the Learning Labs footer`, () => {
@@ -40,12 +40,14 @@ for (const edition of pages) {
     test(`${file} · menu and text share every chapter in reading order`, () => {
       const chapters = [...main.matchAll(/<section class="chapter" id="([^"]+)"[^>]*>\s*<div class="chapter-text">\s*<p class="label">(\d+) \/ ([^<]+)<\/p>/g)];
       const entries = [...header.matchAll(/<a href="#([^"]+)"><b>(\d+)<\/b> <span>([^<]+)<\/span>/g)];
-      assert.equal(chapters.length, ({ digestion: 33, metabolism: 33, energy: 33, carbohydrates: 33, fats: 31, protein: 33, vitamins: 37, minerals: 41 })[topics[lab]]);
+      assert.equal(chapters.length, ({ digestion: 33, metabolism: 33, energy: 33, carbohydrates: 33, fats: 31, protein: 33, vitamins: 37, minerals: 41, fibre: 41 })[topics[lab]]);
       assert.deepEqual(entries.map(row => row.slice(1)), chapters.map(row => row.slice(1)));
       // In-page shortcuts can skip ahead or go back, but must not duplicate the next heading.
       for (const [i, chapter] of chapters.entries()) {
         const previous = chapters[i - 1]?.index ?? 0;
-        assert.ok(!main.slice(previous, chapter.index).includes(`href="#${chapter[1]}"`), chapter[1]);
+        // An in-chapter subject index can include every entry, even an adjacent one.
+        const body = main.slice(previous, chapter.index).replace(/<nav class="fibre-index"[\s\S]*?<\/nav>/g, '');
+        assert.ok(!body.includes(`href="#${chapter[1]}"`), chapter[1]);
       }
     });
   }

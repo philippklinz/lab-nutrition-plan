@@ -1,0 +1,218 @@
+{
+  "chains": {
+    "cuts": "Gespaltene Bindungen",
+    "pieces": "Getrennte Stücke",
+    "intact": "Bindungen übrig",
+    "task": "Wie viele Schnitte brauchst du für vier Dreierstücke? Prüfe anschließend, wann nur noch einzelne Bausteine übrig sind.",
+    "solution": "Drei Schnitte nach den Positionen 3, 6 und 9 ergeben vier Dreierstücke. Erst nach elf Schnitten sind alle zwölf Bausteine frei. Die Zahl der Schnitte legt die Stücklängen allein noch nicht fest."
+  },
+  "cellulose": {
+    "strands": "Ketten im Bündel",
+    "units": "Glukosebausteine",
+    "bonds": "Bindungen in den Ketten",
+    "task": "Vergleiche ein Bündel aus sechs Ketten mit einer einzigen Kette aus 72 Bausteinen. Woher kommt der Unterschied bei den Bindungen?",
+    "solution": "Das Bündel hat sechs getrennte Ketten mit je elf Bindungen, zusammen 66. Eine durchgehende Kette hätte 71. Es fehlen genau die fünf Verknüpfungen zwischen den sechs Stücken."
+  },
+  "pectin": {
+    "ester": "Methylester",
+    "degree": "Veresterungsgrad",
+    "free": "Unveresterte Gruppen",
+    "task": "Steigere den Veresterungsgrad von 40 auf 75 %. Wie viele Gruppen bleiben für eine mögliche Bindung an Calcium?",
+    "solution": "Bei 15 Estern bleiben 5 von 20 Gruppen unverestert. Bei 8 Estern waren es 12. Ob die verbleibenden Gruppen geladen und räumlich passend angeordnet sind, ist damit noch offen."
+  },
+  "starch": {
+    "digested": "Im Dünndarm verdaut",
+    "left": "Resistente Stärke",
+    "fraction": "Anteil an der Stärke",
+    "task": "Senke die verdaute Menge von 35 auf 30 g. Was verdoppelt sich?",
+    "solution": "Von 40 g bleiben zuerst 5 g, dann 10 g übrig. Damit verdoppelt sich auch der resistente Anteil von 12,5 auf 25 %. Die gesamte Stärkemenge bleibt gleich."
+  },
+  "matrix": {
+    "removed": "Mit dem Rückstand entfernt",
+    "passed": "Im Produkt verblieben",
+    "yield": "Erhaltener Anteil",
+    "task": "Beginne ohne Abtrennung. Wie viel darf im Rückstand landen, wenn drei Viertel der Fasern im Produkt bleiben sollen?",
+    "solution": "Ein Viertel von 5 g sind 1,25 g. Bei dieser Abtrennung bleiben 3,75 g im Produkt. Wie viel das je 100 ml ist, hängt vom Volumen ab."
+  },
+  "solution": {
+    "soluble": "Löslich",
+    "fermented": "Fermentiert",
+    "minimum": "Beides mindestens",
+    "maximum": "Beides höchstens",
+    "task": "Halte 3 g fermentiert fest. Wann könnten alle 3 g aus der unlöslichen Fraktion stammen? Wann müssen sie vollständig aus der löslichen stammen?",
+    "solution": "Bis 3 g löslich bleiben mindestens 3 g unlöslich. Erst bei 6 g löslich fehlt die unlösliche Fraktion ganz. Dazwischen lässt sich die Überschneidung nur eingrenzen."
+  },
+  "hydration": {
+    "dry": "Trockenmasse",
+    "retention": "Wasser je Gramm",
+    "water": "Gehaltenes Wasser",
+    "wet": "Feuchtmasse",
+    "task": "Halbiere die Trockenmasse bei gleicher Wasserbindung. Erreichst du dieselbe Feuchtmasse auch mit 4 g Trockenmasse?",
+    "solution": "2 g halten bei 3 g/g weitere 6 g, zusammen 8 g. Auch 4 g bei 1 g/g ergeben 8 g. Die feuchte Probe allein verrät ihre Zusammensetzung nicht."
+  },
+  "viscosity": {
+    "stress": "Schubspannung τ",
+    "rate": "Scherrate γ̇",
+    "eta": "Viskosität τ / γ̇",
+    "ratio": "Faktor gegenüber B",
+    "task": "Verdopple zuerst die Schubspannung und dann auch die Scherrate. Vergleiche den Quotienten mit dem Ausgangswert.",
+    "solution": "4 Pa bei 10 s⁻¹ ergeben 0,4 Pa·s. Bei 20 s⁻¹ sind es wieder 0,2 Pa·s. Du kombinierst Messwerte frei. Für das Fließverhalten einer echten Probe bräuchtest du zusammengehörige Messpaare."
+  },
+  "diffusion": {
+    "mobility": "Relatives D",
+    "thickness": "Relative Dicke L",
+    "flux": "Rate gegenüber Beginn",
+    "task": "Finde zwei Kombinationen, die genau ein Viertel der anfänglichen Rate ergeben. Was sieht man am Gefälle allein nicht?",
+    "solution": "Bei D = 1 und L = 4 fällt die Konzentration flach ab. D = 0,5 und L = 2 ergibt dasselbe D/L bei steilerem Gefälle. Die Beweglichkeit des Zuckers steckt in D."
+  },
+  "transit": {
+    "early": "Nach 12 h ausgeschieden",
+    "late": "Nach 48 h ausgeschieden",
+    "mean": "Mittlere Passagezeit",
+    "task": "Verschiebe genau einen Marker von der späten zur frühen Gruppe. Um wie viel sinkt der Mittelwert?",
+    "solution": "Ein Marker spart 48 − 12 = 36 Stunden. Verteilt auf zehn Marker sinkt der Mittelwert um 3,6 Stunden, von 28,8 auf 25,2. Fünf Marker bleiben bei 24 Stunden."
+  },
+  "arrival": {
+    "marker": "Marker je Liter",
+    "residue": "Reststoff je Liter",
+    "volume": "Volumenstrom",
+    "flow": "Reststoff pro Tag",
+    "task": "Halbiere beide Konzentrationen. Wie kann die gleiche Reststoffmenge bei doppeltem Volumen ankommen?",
+    "solution": "100 Markereinheiten pro Tag geteilt durch 20 E/L ergeben 5 L/d. Mit 3 g/L sind es wieder 15 g/d. Voraussetzung sind vollständige Wiederfindung und ein gleichmäßiger Strom."
+  },
+  "partnership": {
+    "used": "Von B aufgenommen",
+    "left": "Laktat übrig",
+    "fraction": "Weitergenutzter Anteil",
+    "task": "Stelle die Aufnahme so ein, dass am Ende kein Laktat übrig bleibt. Was lässt sich dann noch über die Bildung sagen?",
+    "solution": "Bei 12 Einheiten Aufnahme ist der Bestand wieder null. A hat trotzdem 12 Einheiten gebildet. Ohne Kenntnis der Aufnahme wäre auch eine viel kleinere Produktion denkbar."
+  },
+  "competition": {
+    "first": "Aufnahme durch A",
+    "share": "Anteil von B am Rest",
+    "available": "Für B verfügbar",
+    "second": "Aufnahme durch B",
+    "rest": "Nicht aufgenommen",
+    "task": "Kann B trotz eines Anteils von 100 % weniger als A bekommen? Finde die Grenze.",
+    "solution": "B kann höchstens den Rest aufnehmen. Sobald A mehr als 50 von 100 C-Einheiten bekommt, liegt B selbst bei vollständiger Nutzung des Restes darunter."
+  },
+  "abundance": {
+    "other": "Zellen der Gruppe B",
+    "total": "Zellen insgesamt",
+    "percent": "Anteil von A",
+    "task": "Stelle B auf 80 und dann auf 180. Beschreibe, was in der oberen und in der unteren Reihe mit A geschieht.",
+    "solution": "Oben behalten die 20 Zellen ihre Länge auf der festen Skala. Unten füllen 100 und dann 200 Zellen die ganze Breite. Der Anteil von A sinkt von 20 auf 10 %."
+  },
+  "richness": {
+    "draws": "Ziehungen",
+    "miss": "Kein Treffer",
+    "detect": "Mindestens ein Treffer",
+    "task": "Ab welcher einstellbaren Stichprobe entdeckst du eine Gruppe mit 1 % Anteil mit mindestens 95 % Wahrscheinlichkeit?",
+    "solution": "Bei 295 Ziehungen liegt die Chance noch unter 95 %, bei 300 knapp darüber. Auch dann können rund fünf von hundert solchen Stichproben die Gruppe verfehlen."
+  },
+  "entropy": {
+    "dominant": "Anteil von A",
+    "each": "Je weitere Gruppe",
+    "entropy": "Shannon-Index H",
+    "effective": "Effektive Gruppenzahl",
+    "task": "Vergleiche 25, 70 und 100 %. Wann ist die effektive Zahl kleiner als die Zahl der vertretenen Gruppen?",
+    "solution": "Bei 25 % sind vier Gruppen gleich häufig. Bei 70 % sind noch alle vier vertreten, aber die effektive Zahl liegt bei etwa 2,56. Bei 100 % ist nur noch eine Gruppe vertreten und exp(0) = 1."
+  },
+  "distance": {
+    "moved": "Aus Gruppe 1 umverteilt",
+    "first": "Gruppe 1 in B",
+    "second": "Gruppe 2 in B",
+    "third": "Gruppe 3 in B",
+    "distance": "Bray-Curtis-Distanz",
+    "task": "Verteile 20 Beobachtungen gleichmäßig auf die beiden anderen Gruppen. Warum wächst die Summe der absoluten Differenzen um 40?",
+    "solution": "Die erste Gruppe verliert 20, die anderen gewinnen je 10. Das ergibt 20 + 10 + 10 = 40. Geteilt durch die beiden Probensummen zusammen ergibt das 40/200 = 0,2."
+  },
+  "fermentation": {
+    "glucose": "Glukosemoleküle",
+    "lactate": "Laktat-Ionen",
+    "carbon": "C-Atome je Seite",
+    "task": "Wähle fünf Moleküle Glukose. Wie kann sich die Teilchenzahl verdoppeln, wenn kein Kohlenstoff hinzukommt?",
+    "solution": "Fünf Sechsergruppen und zehn Dreiergruppen enthalten dieselben 30 Kohlenstoffatome. Das Bild verfolgt nur diese Atome auf dem Weg zum Laktat."
+  },
+  "acids": {
+    "acetate": "Acetat",
+    "propionate": "Propionat",
+    "butyrate": "Butyrat",
+    "total": "Anionen zusammen",
+    "carbon": "C-Atome zusammen",
+    "task": "Tausche 2 mmol Acetat gegen 2 mmol Butyrat aus. Welche Summe ändert sich?",
+    "solution": "Die Stoffmenge der Anionen bleibt bei 10 mmol. Mit jedem Tausch kommen zwei C-Atome pro Teilchen hinzu. Damit steigt die Menge an Kohlenstoff von 26 auf 30 mmol."
+  },
+  "carbon": {
+    "acid": "C in Fettsäuren",
+    "rest": "Noch zuzuordnendes C",
+    "recovered": "Zugeordneter Anteil",
+    "task": "Die Messung der Fettsäuren liefert nur 35 mmol C. Wie viel Kohlenstoff musst du noch suchen?",
+    "solution": "35 + 15 + 20 = 70 mmol C sind erfasst. Die übrigen 30 könnten in Restsubstrat oder weiteren Produkten stecken. Eine Lücke benennt noch keinen Stoff."
+  },
+  "gases": {
+    "hydrogen": "H₂-Moleküle",
+    "dioxide": "CO₂-Moleküle",
+    "methane": "CH₄ gebildet",
+    "water": "H₂O gebildet",
+    "unused": "H₂ übrig",
+    "remaining": "CO₂ übrig",
+    "task": "Erhöhe bei vier CO₂ die Zahl der H₂ von 14 auf 20. Ab wann bringt zusätzliches H₂ kein weiteres Methan?",
+    "solution": "Bei 16 H₂ sind die vier CO₂ verbraucht. Mehr H₂ allein ermöglicht keine fünfte Reaktion. Dafür fehlt ein weiteres CO₂."
+  },
+  "acidity": {
+    "ph": "pH",
+    "ratio": "Acetat / Essigsäure",
+    "anion": "Acetat",
+    "acid": "Essigsäure",
+    "task": "Vergleiche pH 3,8 und 5,8. Wieso wächst das Verhältnis um das Hundertfache, der Acetatanteil aber nur um das Zehnfache?",
+    "solution": "Das Verhältnis steigt von 0,1 auf 10. Beim Anteil teilst du durch die Summe beider Formen. Aus 1 von 11 werden 10 von 11."
+  },
+  "uptake": {
+    "entered": "Eintritt in Darmzellen",
+    "used": "Lokale Nutzung höchstens",
+    "local": "Lokal genutzt",
+    "onward": "Weiter zur Pfortader",
+    "left": "Im Darminhalt",
+    "task": "Senke den Eintritt auf 45 Einheiten. Was geschieht, wenn die Zellen bis zu 60 Einheiten verwerten könnten?",
+    "solution": "Im Modell hat die lokale Nutzung Vorrang. Nur die 45 eingetretenen Einheiten können genutzt werden. 55 bleiben im Darm und keine gelangt weiter. Das ist eine gewählte Verteilungsregel."
+  },
+  "sample": {
+    "mass": "Frischmasse pro Tag",
+    "concentration": "Acetatkonzentration",
+    "task": "Verdopple die Masse von 0,2 auf 0,4 kg. Wie viel weniger Acetat scheidest du aus?",
+    "solution": "Die Konzentration sinkt von 60 auf 30 mmol/kg. Beide Produkte aus Konzentration und Masse ergeben 12 mmol. Die ausgeschiedene Menge bleibt gleich."
+  },
+  "measurement": {
+    "reads": "Reads insgesamt",
+    "fraction": "Anteil des Markers",
+    "factor": "Faktor gegenüber Probe 1",
+    "task": "Wie kann sich der relative Anteil verdoppeln, obwohl in beiden Proben genau 100 Reads zum Marker passen?",
+    "solution": "Bei insgesamt 500 statt 1 000 Reads steigt der Anteil von 10 auf 20 %. Ohne unabhängigen Maßstab folgt daraus keine Verdopplung der Genkopien im Darm."
+  },
+  "label": {
+    "mass": "Portion",
+    "fibre": "Ballaststoffe",
+    "energy": "Beitrag in Kilojoule",
+    "calories": "Beitrag in Kilokalorien",
+    "task": "Wie groß muss die Portion sein, damit auf dem Etikett rechnerisch 6 g Ballaststoffe auf sie entfallen?",
+    "solution": "75 g × 8/100 = 6 g. Auf diese Fasern entfallen nach den beiden EU-Faktoren 48 kJ bzw. 12 kcal. Die übrigen Zutaten liefern weitere Energie."
+  },
+  "causality": {
+    "active": "Aktive in beiden Gruppen",
+    "high": "Beschwerden bei mehr Ballaststoffen",
+    "low": "Beschwerden bei weniger Ballaststoffen",
+    "task": "Bringe den gemeinsamen Anteil Aktiver auf 80 %, danach auf 20 %. Wie groß bleibt der Abstand zwischen den Ernährungsgruppen?",
+    "solution": "Bei 80 % Aktiven melden in beiden Gruppen 14 % Beschwerden, bei 20 % jeweils 26 %. Der Abstand bleibt null, weil die Raten innerhalb jeder Aktivitätsstufe gleich sind. Andere Einflussgrößen könnten weiterhin eine Rolle spielen."
+  },
+  "apple": {
+    "acid": "C in Fettsäuren",
+    "share": "Davon aufgenommen",
+    "rest": "Unvergorener Rest",
+    "absorbed": "Im Körper",
+    "remaining": "In Säuren im Darm",
+    "total": "C-Einheiten insgesamt",
+    "task": "Finde zwei Kombinationen, bei denen 40 C-Einheiten in den Körper gelangen. Kannst du die Säurebildung allein aus diesem Ergebnis bestimmen?",
+    "solution": "50 × 0,8 und 40 × 1 ergeben beide 40. Im ersten Fall bleiben 10 C-Einheiten in Säuren im Darm, im zweiten keine. Um die beiden Erklärungen zu unterscheiden, könntest du diesen Rest zusätzlich messen."
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "title": "Ballaststoffe und Darmmikrobiom – Labor 09 – Ernährung",
+  "label": "Labor 09 / Ballaststoffe und Darmmikrobiom",
+  "back": "Zur Übersicht",
+  "headline": "Was sind",
+  "accent": "Ballaststoffe?",
+  "intro": "In einem Apfel steckt Glukose frei im Zellsaft und fest eingebaut in die Zellwände. Warum kannst du die eine direkt aufnehmen, während die andere bis zu den Mikroben im Dickdarm gelangt?",
+  "descriptionArt": "Ein aufgeschnittener Apfel und eine vergrößerte Zellwand mit gebündelten Celluloseketten und Pektin.",
+  "path": "40 Kapitel · 3 Abschlusstests",
+  "jump": "Zum Ballaststoffverzeichnis",
+  "interpret": "Versuch auflösen",
+  "parts": [
+    "Die Zellwand des Apfels",
+    "Vom Bissen zum Dickdarm",
+    "Die Gemeinschaft im Darm",
+    "Vom Zucker zur Fettsäure",
+    "Messungen und Studien"
+  ],
+  "testTitle": "Wie gut verstehst du Ballaststoffe und Darmmikrobiom?",
+  "directory": {
+    "wall": [
+      [
+        "cellulose",
+        "Cellulose"
+      ],
+      [
+        "pectin",
+        "Pektin"
+      ],
+      [
+        "diversity",
+        "Arabinoxylan und β-Glucan"
+      ]
+    ],
+    "stores": [
+      [
+        "diversity",
+        "Inulin"
+      ],
+      [
+        "starch",
+        "Resistente Stärke"
+      ]
+    ]
+  },
+  "connections": {
+    "wall": [
+      [
+        "Labor 04 · Die Pflanzenzelle",
+        "04_kohlenhydrate.html#stores"
+      ]
+    ],
+    "chains": [
+      [
+        "Labor 04 · Spaltung mit Wasser",
+        "04_kohlenhydrate.html#hydrolysis"
+      ]
+    ],
+    "geometry": [
+      [
+        "Labor 04 · Die Bindung zwischen zwei Zuckern",
+        "04_kohlenhydrate.html#linkage"
+      ]
+    ],
+    "cellulose": [
+      [
+        "Labor 04 · Ketten aus Glukose",
+        "04_kohlenhydrate.html#polymers"
+      ]
+    ],
+    "pectin": [
+      [
+        "Labor 08 · Freie und gebundene Calciumionen",
+        "08_mineralstoffe.html#calcium"
+      ]
+    ],
+    "starch": [
+      [
+        "Labor 04 · Was beim Kochen mit Stärke passiert",
+        "04_kohlenhydrate.html#cooking"
+      ]
+    ],
+    "diffusion": [
+      [
+        "Labor 01 · Diffusion",
+        "01_verdauung.html#diffusion"
+      ]
+    ],
+    "transit": [
+      [
+        "Labor 01 · Darmpassage",
+        "01_verdauung.html#passage"
+      ]
+    ],
+    "arrival": [
+      [
+        "Labor 01 · Einen Marker verfolgen",
+        "01_verdauung.html#marker"
+      ]
+    ],
+    "habitat": [
+      [
+        "Labor 01 · Mikroben im Dickdarm",
+        "01_verdauung.html#microbes"
+      ]
+    ],
+    "functions": [
+      [
+        "Labor 06 · Bindung an Proteine",
+        "06_proteine.html#binding"
+      ]
+    ],
+    "fermentation": [
+      [
+        "Labor 02 · Elektronenübertragung",
+        "02_stoffwechsel.html#redox"
+      ]
+    ],
+    "acids": [
+      [
+        "Labor 08 · Teilchen zählen",
+        "08_mineralstoffe.html#mole"
+      ]
+    ],
+    "carbon": [
+      [
+        "Labor 02 · Markierte Atome",
+        "02_stoffwechsel.html#tracer"
+      ]
+    ],
+    "uptake": [
+      [
+        "Labor 01 · Kurzkettige Fettsäuren",
+        "01_verdauung.html#acids"
+      ]
+    ],
+    "barrier": [
+      [
+        "Labor 01 · Die Darmwand",
+        "01_verdauung.html#layers"
+      ]
+    ],
+    "circulation": [
+      [
+        "Labor 02 · Stoffwechsel mit Markierungen verfolgen",
+        "02_stoffwechsel.html#tracer"
+      ]
+    ],
+    "label": [
+      [
+        "Labor 04 · Nährwertangaben",
+        "04_kohlenhydrate.html#labels"
+      ]
+    ],
+    "oats": [
+      [
+        "Labor 07 · Studienergebnisse einordnen",
+        "07_vitamine.html#evidence"
+      ]
+    ]
+  },
+  "fruit": "Apfel",
+  "structure": "Zellwand"
+}
