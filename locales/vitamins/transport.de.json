@@ -1,0 +1,353 @@
+[
+  {
+    "id": "release",
+    "short": "Freisetzung",
+    "title": "Was muss geschehen, damit der Darm β-Carotin aus einer Karotte aufnehmen kann?",
+    "lead": "Die orange Farbe der Karotte stammt unter anderem von β-Carotin. Aus diesem Farbstoff kann der Körper Vitamin A bilden. Dafür muss das β-Carotin zuerst aus dem Inneren der Pflanzenzellen bis an die Oberfläche einer Darmzelle gelangen.",
+    "body": "Stell dir zwei Portionen mit genau gleich viel β-Carotin vor. Eine besteht aus groben Karottenstücken, die andere ist fein püriert. Schon vor der ersten Darmzelle können sich die Wege des Farbstoffs unterscheiden.",
+    "steps": [
+      [
+        "Was den Farbstoff festhält",
+        "In der Karotte ist β-Carotin zum Teil in winzigen Kristallen angeordnet. Um diese liegen weitere Zellbestandteile und schließlich die feste Zellwand. Die räumliche Anordnung und das Zusammenspiel der Bestandteile eines Lebensmittels heißen Lebensmittelmatrix. Zerkleinern kann Zellwände öffnen. Erhitzen kann das Gewebe erweichen. Beides kann es dem Farbstoff erleichtern, aus der Matrix herauszugelangen."
+      ],
+      [
+        "Wie man die Freisetzung prüft",
+        "Hedrén und ihr Team stellten im Labor die Verdauung in Magen und Dünndarm nach. Aus rohen Karottenstücken wurden 3 % des enthaltenen β-Carotins freigesetzt, aus rohem Püree 21 % und aus gekochtem Püree 27 %. Diese Werte gehören zu den untersuchten Proben und zum verwendeten Verfahren. Es gab in diesem Versuch keine Darmwand, die den Farbstoff hätte aufnehmen können."
+      ],
+      [
+        "Drei verschiedene Fragen",
+        "Welcher Anteil liegt nach der Verdauung so vor, dass Darmzellen ihn aufnehmen können? Das beschreibt die Biozugänglichkeit. Für β-Carotin muss der freigesetzte Farbstoff dafür auch durch die wässrige Umgebung bis zur Zelloberfläche gelangen. Den tatsächlichen Übertritt durch die Darmwand nennt man Resorption. Die Bioverfügbarkeit beschreibt, welcher Anteil dem Körper schließlich zur Nutzung oder Speicherung zur Verfügung steht."
+      ]
+    ],
+    "example": [
+      "Zwei Anteile hintereinander",
+      "Wir starten in einer Modellrechnung mit 100 Einheiten β-Carotin. Davon werden 60 % freigesetzt. Von diesen 60 Einheiten gelangen 50 % in die Darmzellen. Das ergibt 100 × 0,60 × 0,50 = 30 Einheiten. Die Hälfte des freigesetzten Farbstoffs entspricht hier 30 % der Ausgangsmenge."
+    ],
+    "check": [
+      "Eine zweite Probe setzt bei gleicher Ausgangsmenge 80 % frei. Ein Viertel davon gelangt in die Zellen. Welche Probe liefert mehr an die Darmzellen?",
+      "Die zweite liefert 80 × 1/4 = 20 Einheiten. Die erste liefert trotz geringerer Freisetzung 30. Für den Vergleich brauchst du beide Schritte."
+    ],
+    "related": [
+      [
+        "Wahrscheinlichkeitsrechnung · Bedingte Anteile",
+        "Für den zweiten Anteil zählen nur Moleküle, die den ersten Schritt geschafft haben. Weil die Bezugsgruppe wechselt, multiplizierst du die Anteile der aufeinanderfolgenden Schritte."
+      ]
+    ],
+    "sources": [
+      [
+        "Hedrén et al. · Freisetzung von Carotin aus Karotten im Verdauungsmodell",
+        "https://pubmed.ncbi.nlm.nih.gov/12001013/"
+      ],
+      [
+        "Carotinoide in Pflanzenzellen · Biozugänglichkeit und Bioverfügbarkeit",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860184/"
+      ],
+      [
+        "NIH · Von Carotinoiden zu Vitamin A",
+        "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "micelles",
+    "short": "Mizellen und Lymphe",
+    "title": "Wie überwindet ein fettlösliches Vitamin die wässrige Strecke zur Darmwand?",
+    "lead": "Ein Molekül β-Carotin kann die Pflanzenzelle verlassen haben und immer noch in einem Fetttröpfchen stecken. Zwischen dem Tröpfchen und der Darmwand liegt eine dünne, wenig durchmischte Flüssigkeitsschicht. In ihrem Wasser löst sich der Farbstoff schlecht.",
+    "body": "Auch die fettlöslichen Vitamine A, D, E und K stehen vor diesem Problem. Für viele ihrer Formen beginnt der gemeinsame Weg mit der Galle, einer Flüssigkeit, die die Leber bildet und in den Dünndarm abgibt.",
+    "steps": [
+      [
+        "Wie Gallensalze die Verteilung verändern",
+        "Gallensalze sind Bestandteile der Galle. Sie haben eine Seite, die gut mit Wasser wechselwirkt, und eine, die sich gut an Fett anlagert. Bei der Fettverdauung entstehen unter anderem Fettsäuren. Mit ihnen und weiteren Fettbestandteilen bilden Gallensalze winzige, bewegliche Verbände, die gemischten Mizellen. An ihrer Außenseite liegen wasserfreundliche Bereiche. Fettlösliche Moleküle lagern sich dort an, wo sie wenig Kontakt zu Wasser haben."
+      ],
+      [
+        "Was in die Darmzelle gelangt",
+        "Die Mizellen bewegen sich durch die Flüssigkeit bis nahe an die Zellmembran. Einzelne Moleküle lösen sich aus dem Verband und können in die aufnehmende Darmzelle, den Enterozyten, übertreten. Dabei können Proteine in der Zellmembran helfen. Die Mizelle selbst bleibt im Darm. Schon im Enterozyten kann ein Teil des β-Carotins in Vitamin-A-Verbindungen umgewandelt werden."
+      ],
+      [
+        "Wie es auf der anderen Seite weitergeht",
+        "Im Enterozyten entstehen aus Fettbausteinen erneut Fette. Zusammen mit Proteinen und fettlöslichen Vitaminen bildet die Zelle daraus größere Transportteilchen, die Chylomikronen. Sie gibt sie auf der dem Darminneren abgewandten Seite ab. Dort nehmen feine Lymphgefäße sie auf. Die darin fließende Flüssigkeit heißt Lymphe. Sie gelangt über größere Gefäße schließlich in den Blutkreislauf."
+      ]
+    ],
+    "example": [
+      "Drei Mengen in derselben Probe",
+      "In einem neuen Modellversuch verfolgen wir 80 bereits freigesetzte Einheiten β-Carotin. Davon gelangen 60 in Mizellen. Das sind 60/80 = 75 %. Von den 60 gelangen 42 in die Zellen. Das sind 42/60 = 70 %. Bezogen auf alle freigesetzten Einheiten ergeben sich 42/80 = 52,5 %."
+    ],
+    "check": [
+      "Warum darfst du die 42 Einheiten in den Darmzellen noch nicht als 42 Einheiten unverändertes β-Carotin in der Lymphe verbuchen?",
+      "Die Messung endet beim Eintritt in die Zelle. Dort kann sich der Stoff verändern oder zunächst verbleiben. Um den Weitertransport zu erfassen, müsstest du die abgegebenen Verbindungen getrennt bestimmen."
+    ],
+    "related": [
+      [
+        "Kolloidchemie",
+        "Eine trübe Verteilung von Fetttröpfchen und eine klare Lösung können gleich viel Farbstoff enthalten. Wie stark die enthaltenen Teilchen Licht streuen, hängt unter anderem von ihrer Größe ab."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Mizellen, Chylomikronen und Lymphweg",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "StatPearls · Aufnahme und Transport der fettlöslichen Vitamine",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK534869/"
+      ],
+      [
+        "NIH · Von Carotinoiden zu Vitamin A",
+        "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "saturation",
+    "short": "Vitamin C und SVCT1",
+    "title": "Warum braucht wasserlösliches Vitamin C einen Transporter?",
+    "lead": "Aus einem Stück Paprika gelangt Vitamin C leicht in die wässrige Flüssigkeit des Dünndarms. Dort liegt es überwiegend als Ascorbat vor, eine negativ geladene Form. Der nächste Schritt führt durch die Zellmembran. Deren unpolares Inneres ist für geladene Teilchen schwer zu durchqueren.",
+    "body": "In der Membran sitzt ein Protein, das Ascorbat zusammen mit positiv geladenen Natriumionen (Na⁺) in die Zelle bringt. Es heißt natriumabhängiger Vitamin-C-Transporter 1, kurz SVCT1.",
+    "steps": [
+      [
+        "Woher der Antrieb kommt",
+        "In der Darmzelle ist die Natriumkonzentration niedrig, das Zellinnere außerdem elektrisch negativ. Beides begünstigt den Eintritt von Na⁺. SVCT1 koppelt daran die Aufnahme von Ascorbat. So kann Ascorbat auch dann einströmen, wenn seine Konzentration innen schon höher ist. Eine Pumpe verbraucht ATP, um Natrium wieder hinauszubefördern. Ein Protein kann auch einfach einen Durchgang öffnen, durch den ein Stoff seinem eigenen Gefälle folgt. Diese Art des Transports heißt erleichterte Diffusion."
+      ],
+      [
+        "Warum die Rate eine Grenze hat",
+        "Nach dem Binden der Teilchen muss der Transporter seine Form ändern, die Teilchen freigeben und in die Ausgangslage zurückkehren. Bei wenig Ascorbat wartet er oft auf ein Molekül. Bei viel Ascorbat arbeiten fast alle Transporter ohne Pause. Das heißt Sättigung. Die pro Minute beförderte Menge, die Transportrate J, nähert sich einem Höchstwert."
+      ],
+      [
+        "Wie das Modell die Sättigung beschreibt",
+        "Ein Mol zählt rund 6,022 × 10²³ Teilchen. Ein Mikromol (µmol) ist ein Millionstel Mol und enthält 1 000 Nanomol (nmol). Die Konzentration c gibt hier die Mikromol Ascorbat pro Liter an. Wir setzen J = Jmax × c/(K + c). Wir wählen die maximale Rate Jmax = 12 nmol/min und eine Vergleichskonzentration K = 3 µmol/L. Beide Werte sind erfunden. K hat hier eine andere Bedeutung als beim Öl-Wasser-Versuch. Bei c = K wird der Bruch zu K/(2K) = 1/2. Dann erreicht die Rate die Hälfte des Höchstwerts."
+      ],
+      [
+        "Warum die Reihenfolge der Rechnung zählt",
+        "Steigt die Konzentration um einen festen Betrag, nimmt die Rate bei wenigen besetzten Transportern stärker zu als kurz vor der Sättigung. Bei wechselnder Konzentration musst du daher zuerst für jeden Zeitabschnitt die Rate bestimmen. Wer zuerst die Konzentrationen mittelt und daraus eine einzige Rate berechnet, kann die Aufnahme überschätzen."
+      ]
+    ],
+    "example": [
+      "Zwei Konzentrationen im Wechsel",
+      "Bei 3 µmol/L ergibt sich J = 12 × 3/(3 + 3) = 6 nmol/min. Bei 9 µmol/L erhältst du 12 × 9/(3 + 9) = 9 nmol/min. Die Konzentration hat sich verdreifacht, die Rate ist um die Hälfte gestiegen. Bei gleich langen Abschnitten liegt die mittlere Rate bei (6 + 9)/2 = 7,5 nmol/min. Die mittlere Konzentration von 6 µmol/L würde dagegen 12 × 6/9 = 8 nmol/min ergeben."
+    ],
+    "check": [
+      "Bei welcher Messung gelangt mehr Ascorbat in die Zellen, bei 6 nmol/min über vier Minuten oder bei 9 nmol/min über zwei Minuten?",
+      "Bei gleichbleibenden Raten ergeben sich 6 × 4 = 24 nmol und 9 × 2 = 18 nmol. Die niedrigere Rate wirkt länger. Eine einzelne Rate verrät dir also noch nicht die gesamte aufgenommene Menge."
+    ],
+    "related": [
+      [
+        "Mathematik · Messkurven",
+        "Bei wechselnder Rate kannst du die Zeit in kurze Abschnitte zerlegen. Multipliziere für jeden Abschnitt die mittlere Rate mit seiner Dauer und addiere die Mengen. Das entspricht der Fläche unter der Kurve von J über der Zeit."
+      ]
+    ],
+    "sources": [
+      [
+        "Lykkesfeldt und Tveden-Nyborg · Aufnahme und Rückgewinnung von Vitamin C",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6835439/"
+      ],
+      [
+        "OpenStax · Natriumpumpe und gekoppelter Transport",
+        "https://openstax.org/books/biology-2e/pages/5-3-active-transport"
+      ],
+      [
+        "OpenStax · Erleichterte Diffusion",
+        "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      ]
+    ]
+  },
+  {
+    "id": "ileum",
+    "short": "B₁₂ im Ileum",
+    "title": "Warum braucht Vitamin B₁₂ auf dem Weg durch den Darm mehrere Partner?",
+    "lead": "Im Ei ist Vitamin B₁₂ an Proteine gebunden. Bis eine Darmzelle das Vitamin aufnehmen kann, wechseln seine Bindungspartner. Einer schützt es auf dem Weg durch den Magen. Ein anderer ermöglicht die Erkennung am Ende des Dünndarms.",
+    "body": "Die Reihenfolge hängt davon ab, wo die beteiligten Proteine entstehen, wo Verdauungsenzyme sie zerlegen und welche Darmzellen die passende Bindungsstelle besitzen.",
+    "steps": [
+      [
+        "Vom Nahrungsprotein zum ersten Begleiter",
+        "Beim Kauen vermischt sich das Ei mit Speichel. Die Magensäure und eiweißspaltende Enzyme helfen anschließend, B₁₂ aus den Nahrungsproteinen zu lösen. Freigesetztes B₁₂ bindet an Haptocorrin, ein Protein aus dem Speichel, das es im sauren Magen schützt. Spezielle Zellen der Magenwand, die Belegzellen, geben außerdem ein zweites Bindungsprotein ab, den Intrinsic Factor."
+      ],
+      [
+        "Wie das Vitamin den Partner wechselt",
+        "Im ersten Abschnitt des Dünndarms zerlegen Enzyme der Bauchspeicheldrüse das Haptocorrin. Das freigewordene B₁₂ kann sich jetzt an den Intrinsic Factor binden. Dieses Paar wandert bis in den letzten Abschnitt des Dünndarms, den Krummdarm oder das Ileum."
+      ],
+      [
+        "Was die Zelle erkennt",
+        "Am Ende des Ileums sitzt in der Zellmembran ein Rezeptor, eine Bindungsstelle für bestimmte Moleküle. Sein Bestandteil Cubilin erkennt den Verbund aus Intrinsic Factor und B₁₂. Die Membran stülpt sich ein und schnürt ein Bläschen mit dem gebundenen Paar ab. Diese Aufnahme heißt Endozytose. In der Zelle wird der Intrinsic Factor zerlegt. Nach der Abgabe ins Blut bringt ein weiteres Protein, Transcobalamin, B₁₂ zu den Geweben."
+      ],
+      [
+        "Zwei Wege mit unterschiedlichen Grenzen",
+        "Die Zahl der Rezeptoren und die Zeit für ihre Wiederverwendung begrenzen die Aufnahme auf diesem Weg. Ein kleiner Anteil kann die Darmwand auch passiv ohne Intrinsic Factor passieren. Unser Rechenmodell trennt die Wege künstlich in zwei Schritte. Die Zahlen sind erfunden und lassen sich nicht in Einnahmemengen umrechnen."
+      ]
+    ],
+    "example": [
+      "Ein begrenzter Weg und ein kleiner Anteil vom Rest",
+      "Im Modell nimmt der Rezeptorweg höchstens 2 Einheiten auf. Von 10 Einheiten bleiben dann 8. Für den passiven Weg setzen wir 1 % dieses Restes an, also 8 × 0,01 = 0,08 Einheiten. Zusammen sind das 2,08 Einheiten."
+    ],
+    "check": [
+      "Was ändert sich, wenn das Angebot im selben Zeitraum von 10 auf 20 Einheiten steigt?",
+      "Der Rezeptorweg bleibt bei 2. Von den übrigen 18 gelangen 18 × 0,01 = 0,18 Einheiten passiv hindurch. Die Aufnahme steigt von 2,08 auf 2,18 Einheiten. Bei doppeltem Angebot wächst die aufgenommene Menge also nur um 0,10 Einheiten."
+    ],
+    "related": [
+      [
+        "Zellbiologie · Rezeptortransport",
+        "Nach der Aufnahme kann eine Zelle Rezeptor und gebundene Fracht in verschiedene Bläschen sortieren. Kehrt der Rezeptor zur Oberfläche zurück, kann er dort erneut Moleküle binden."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin B₁₂ aus Lebensmitteln",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ],
+      [
+        "Aufnahme von Vitamin B₁₂ · Bindungsproteine und Rezeptoren",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867132/"
+      ],
+      [
+        "Nordic Nutrition Recommendations · Aufnahme und Kreislauf von Vitamin B₁₂",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710864/"
+      ]
+    ]
+  },
+  {
+    "id": "pools",
+    "short": "Blut und Gewebe",
+    "title": "Wie viel verrät ein Blutwert über den Vorrat im Körper?",
+    "lead": "Stell dir vor, im Blut befinden sich heute doppelt so viele Moleküle eines Vitamins wie gestern. Sie könnten gerade aus einer Mahlzeit angekommen sein. Sie könnten aber auch aus einem Speicher der Leber stammen. Nur im ersten Fall sind sie neu im Körper.",
+    "body": "Um die beiden Möglichkeiten auseinanderzuhalten, teilen wir den Körper für eine Rechnung in zwei Bereiche. Der eine umfasst die Flüssigkeit des Blutes, das Blutplasma. Der andere fasst alle übrigen Gewebe zusammen. Die Menge eines bestimmten Stoffes in einem solchen Bereich heißt Pool.",
+    "steps": [
+      [
+        "Menge und Konzentration",
+        "In einer Blutprobe misst du meistens eine Konzentration. Sie gibt an, wie viel von einem Stoff in einem bestimmten Volumen enthalten ist. Bei gleichmäßiger Verteilung erhältst du die Menge im gesamten Plasma, indem du die gemessene Konzentration mit dem Plasmavolumen multiplizierst. Über die Menge in den übrigen Geweben fehlt dann noch jede Angabe."
+      ],
+      [
+        "Wie Proteine den Transport verändern",
+        "Im Plasma können Moleküle frei gelöst oder an Proteine gebunden sein. Die Leber wandelt Vitamin D in eine Form um, die 25-Hydroxyvitamin D heißt. Im Blut bindet der größte Teil davon an ein spezialisiertes Vitamin-D-Bindungsprotein. Einen weiteren Teil trägt Albumin, ein häufiges Plasmaprotein, das auch viele andere Stoffe bindet. Ein Messwert für die Gesamtkonzentration dieser Vitaminform zählt freie und gebundene Moleküle zusammen."
+      ],
+      [
+        "Welche Vorräte außerhalb des Blutes liegen",
+        "Die Leber speichert einen großen Teil des Vitamins A. Bei Bedarf kann sie Retinol, eine Form von Vitamin A, an ein Transportprotein gebunden ins Blut abgeben. Dadurch kann die Retinolkonzentration über einen weiten Bereich unterschiedlicher Lebervorräte ähnlich bleiben. Auch Fettgewebe kann Vitamine speichern, etwa Vitamin E."
+      ]
+    ],
+    "example": [
+      "100 µg auf zwei Bereiche verteilt",
+      "Von 100 Mikrogramm (µg) im Modell liegen 10 µg in 2 Litern Plasma und 90 µg im Gewebe. Die Konzentration beträgt 10 µg / 2 L = 5 µg/L. Wechseln 10 µg aus dem Gewebe ins Plasma, sind es dort 20 µg / 2 L = 10 µg/L. Die Gesamtmenge ist mit 20 + 80 = 100 µg gleich geblieben."
+    ],
+    "check": [
+      "In einer weiteren Probe liegen 5 µg/L vor. Wie viel befindet sich bei 3 L Plasmavolumen im Plasma? Kennst du damit die Gesamtmenge im Körper?",
+      "5 µg/L × 3 L = 15 µg. Für den Gesamtvorrat musst du die Menge im Gewebe hinzuzählen. Nur im Modell ist die Summe von 100 µg vorgegeben."
+    ],
+    "related": [
+      [
+        "Analytische Chemie · Messgröße",
+        "Bevor du Messreihen vergleichst, prüfe, welche Molekülform das Verfahren erfasst und ob es gebundene Moleküle mitzählt. Dieselbe Einheit kann bei unterschiedlichen Messgrößen stehen."
+      ]
+    ],
+    "sources": [
+      [
+        "BOND · Retinol im Blut und Vitamin-A-Vorräte in der Leber",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4997277/"
+      ],
+      [
+        "Vitamin D im Blut · Bindungsprotein und Albumin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405507/"
+      ],
+      [
+        "Vitamin E · Messung von Tocopherolen im menschlichen Fettgewebe",
+        "https://pubmed.ncbi.nlm.nih.gov/8172086/"
+      ]
+    ]
+  },
+  {
+    "id": "balance",
+    "short": "Verlust und Rückkehr",
+    "title": "Wann hat der Körper ein Vitamin wirklich verloren?",
+    "lead": "Ein Molekül Vitamin C gelangt aus dem Blut in den Filter der Niere. Ein Molekül B₁₂ gelangt aus der Leber mit der Galle in den Darm. Beide Moleküle können noch ins Blut zurückkehren.",
+    "body": "Für eine Tagesbilanz zählen wir den Vorrat in Blut und Gewebe zusammen. Wir fragen, wie viel aus der Nahrung neu hinzukommt und wie viel endgültig verloren geht. Dafür müssen wir bei beiden Wegen die Rückgewinnung mitverfolgen.",
+    "steps": [
+      [
+        "Warum Filtration und Ausscheidung verschieden sind",
+        "In der Niere gelangt ein Teil der Blutflüssigkeit durch eine feine Filterwand. Wasser und kleine gelöste Stoffe wie Ascorbat treten hindurch, während Blutzellen und die meisten Proteine zurückbleiben. Die gefilterte Flüssigkeit fließt durch feine Nierenkanälchen. Deren Zellen können Ascorbat mit dem bereits aus dem Darm bekannten Transporter SVCT1 zurückholen. Erst was nach dieser Rückresorption mit dem Urin abgeht, zählt auf diesem Weg als Verlust."
+      ],
+      [
+        "Wie B₁₂ einen Kreis beschreibt",
+        "Die Leber gibt B₁₂ mit der Galle in den Dünndarm ab. Dort kann es erneut an den Intrinsic Factor binden und im Ileum wieder aufgenommen werden. Diesen Weg von der Leber über den Darm zurück in den Körper nennt man enterohepatischen Kreislauf. Der Anteil, der zurückkehrt, hat schon vorher zum Vorrat gehört."
+      ],
+      [
+        "Welche Bewegungen sich aufheben",
+        "Gibt die Leber 10 Einheiten ab und erhält der Körper 7 zurück, verliert er auf diesem Weg 10 − 7 = 3 Einheiten. Du kannst beide Bewegungen einzeln eintragen oder nur den verbleibenden Verlust abziehen, den Nettoverlust. Ein Wechsel zwischen Blut und Gewebe hebt sich vollständig auf, weil derselbe Betrag beim einen Pool abgeht und beim anderen hinzukommt."
+      ]
+    ],
+    "example": [
+      "Ein Tag mit gleichbleibendem Vorrat",
+      "In einem frei gewählten Modell beginnen wir mit 100 Einheiten. Aus der Nahrung werden 8 aufgenommen. Von 10 über die Galle abgegebenen Einheiten kehren 70 %, also 7, zurück. Dazu kommen 5 Einheiten sonstige Verluste. Am Ende sind es 100 + 8 − 10 + 7 − 5 = 100. Die Bilanz ist null, obwohl laufend Moleküle unterwegs waren."
+    ],
+    "check": [
+      "Was geschieht, wenn nur noch 40 % zurückkehren und sonst alles gleich bleibt?",
+      "Von 10 kehren 4 zurück. Der Verlust über die Galle beträgt 6, der gesamte Verlust 6 + 5 = 11 Einheiten. Bei 8 neu aufgenommenen Einheiten sinkt der Vorrat um 3 auf 97."
+    ],
+    "related": [
+      [
+        "Systemanalyse · Bilanzgrenze",
+        "Bei einer Bilanz des Plasmas allein ist die Aufnahme ins Gewebe ein Abgang. Ziehst du die Grenze um Plasma und Gewebe gemeinsam, verschwindet derselbe Transport aus der Rechnung."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Wie die Niere Flüssigkeit aus dem Blut filtert",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+      ],
+      [
+        "Lykkesfeldt und Tveden-Nyborg · Aufnahme und Rückgewinnung von Vitamin C",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6835439/"
+      ],
+      [
+        "Nordic Nutrition Recommendations · Aufnahme und Kreislauf von Vitamin B₁₂",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710864/"
+      ]
+    ]
+  },
+  {
+    "id": "turnover",
+    "short": "Halbwertszeit",
+    "title": "Wie schnell werden die Moleküle in einem gleich großen Vorrat ersetzt?",
+    "lead": "Wenn ein Vorrat morgens und abends gleich groß ist, können noch genau dieselben Moleküle darin sein. Es könnten aber auch viele den Vorrat verlassen haben und durch neue ersetzt worden sein. Um das zu unterscheiden, müssen wir die ursprünglichen Moleküle wiedererkennen.",
+    "body": "Dazu kann man einzelne Atome in einem Molekül durch schwerere Varianten desselben Elements ersetzen. Solche Varianten heißen Isotope. Eine so markierte Verbindung, deren Weg man verfolgt, nennt man Tracer.",
+    "steps": [
+      [
+        "Was die Markierung sichtbar macht",
+        "Jones und sein Team markierten zwei Formen von 25-Hydroxyvitamin D mit schwerem Wasserstoff und untersuchten über 33 Tage Blutproben von 36 Männern. So konnten sie verfolgen, wie schnell die markierten Verbindungen aus dem Plasma verschwanden. Ein Molekül kann das Plasma bereits verlassen haben und noch im Gewebe sein."
+      ],
+      [
+        "Wann sich der Rest jeweils halbiert",
+        "Für ein eigenes Modell betrachten wir einen gut durchmischten Pool. Jedes markierte Molekül hat in gleich langen Zeitabschnitten dieselbe Chance, ihn zu verlassen. Es kommt keine neue Markierung hinzu, auch keine aus anderen Geweben zurück. Dann verschwindet in jedem gleich langen Abschnitt derselbe Anteil der jeweils verbliebenen Markierung. Die Zeit, in der die Hälfte verschwindet, heißt Halbwertszeit h."
+      ],
+      [
+        "Vom Halbieren zur Formel",
+        "Die markierte Anfangsmenge heißt S₀. Nach der Zeit t ist noch die Menge S(t) markiert. Teile t durch h, jeweils in Tagen. Das Ergebnis zählt, wie viele Halbwertszeiten verstrichen sind. Pro Halbwertszeit multiplizierst du mit 1/2. Dafür schreibt man S(t) = S₀ × (1/2)^(t/h). Das Zeichen ^ bedeutet „hoch“. Die Formel beschreibt eine exponentielle Abnahme und gilt im Modell auch für Bruchteile einer Halbwertszeit."
+      ],
+      [
+        "Was man beim Menschen beobachtet hat",
+        "Für die markierte Verbindung aus Vitamin D₂ fand das Team im Mittel 13,9 Tage Halbwertszeit im Plasma, für die aus Vitamin D₃ waren es 15,1 Tage. Das sind Mittelwerte der untersuchten Gruppen. Sie beschreiben weder die gesamte Vitamin-D-Menge noch die Dauer, für die ein persönlicher Vorrat reicht."
+      ]
+    ],
+    "example": [
+      "Drei Halbierungen in zwölf Tagen",
+      "Wir wählen S₀ = 80 Einheiten und h = 4 Tage. Nach 4 Tagen sind 40 übrig, nach 8 Tagen 20 und nach 12 Tagen 10. Das ergibt auch 80 × (1/2)³ = 10. In den drei Abschnitten sind nacheinander 40, 20 und 10 markierte Einheiten verschwunden. Die Halbwertszeit von vier Tagen ist für die Rechnung frei gewählt."
+    ],
+    "check": [
+      "Nach acht Tagen sind noch 20 der 80 ursprünglich markierten Einheiten im Pool. Kann seine Gesamtmenge trotzdem weiterhin 80 Einheiten betragen?",
+      "Ja. Die 60 verschwundenen markierten Einheiten können durch 60 unmarkierte ersetzt worden sein. Die Halbwertszeit der Markierung allein gibt daher keine Zeit bis zur Erschöpfung des Vorrats an."
+    ],
+    "related": [
+      [
+        "Mathematik · Exponentieller und linearer Verlauf",
+        "Bei einem festen Abgang von 10 Einheiten pro Tag würden aus 80 nach vier Tagen ebenfalls 40. Nach acht Tagen bliebe dann nichts mehr übrig. Erst die spätere Messung trennt hier die beiden Modelle."
+      ]
+    ],
+    "sources": [
+      [
+        "Jones et al. · Halbwertszeiten zweier markierter Vitamin-D-Verbindungen im Plasma",
+        "https://pubmed.ncbi.nlm.nih.gov/24885631/"
+      ],
+      [
+        "StatPearls · Halbwertszeit und Abnahme um feste Anteile oder Mengen",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK557744/"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "units": {
+    "grams": "Portionsgewicht",
+    "mg": "In Milligramm",
+    "ug": "In Mikrogramm",
+    "g": "In Gramm",
+    "task": "Finde die Portionsgröße, die genau 0,08 g Vitamin C liefert. Wie viele Mikrogramm sind das?",
+    "solution": "0,08 g sind 80 mg oder 80 000 µg. Bei 8 mg je Feld brauchst du zehn Felder. Sie wiegen zusammen 100 g."
+  },
+  "partition": {
+    "ratio": "Verteilungskoeffizient K",
+    "oil": "Im Öl",
+    "water": "Im Wasser",
+    "task": "Vergleiche K = 4 mit K = 0,25. Welche Menge wechselt dabei die Seite?",
+    "solution": "Die Mengen kehren sich um. Bei K = 4 liegen 80 µg im Öl und 20 µg im Wasser. Bei K = 0,25 sind es 20 und 80 µg. Der Unterschied beträgt je 60 µg."
+  },
+  "enzymes": {
+    "helpers": "Angebotene Cofaktoren",
+    "bound": "Besetzte Stellen",
+    "vacant": "Freie Stellen",
+    "left": "Ungebundene Cofaktoren",
+    "task": "Erhöhe die Zahl von acht auf sechzehn. Wie viele zusätzliche Enzyme können nun einen Cofaktor binden?",
+    "solution": "Zunächst bleiben vier der zwölf Stellen frei. Nur vier der acht zusätzlichen Cofaktoren finden Platz. Die übrigen vier bleiben ungebunden."
+  },
+  "carriers": {
+    "rounds": "Vollständige Runden",
+    "pairs": "Übertragene Paare",
+    "electrons": "Übertragene Elektronen",
+    "ready": "Erneut bereite Träger",
+    "task": "Wie viele Runden benötigen vier Träger, um 40 Elektronen zu übertragen?",
+    "solution": "Vier Träger übertragen pro Runde vier Paare, also acht Elektronen. Nach fünf Runden sind es 40. Voraussetzung ist, dass jeder Träger sein Paar vor dem nächsten Einsatz wieder abgibt."
+  },
+  "release": {
+    "freed": "Anteil freigesetzt",
+    "fraction": "Davon in die Zellen",
+    "available": "Freie Einheiten vor Eintritt",
+    "entered": "In den Darmzellen",
+    "left": "Außerhalb der Zellen",
+    "task": "Vertausche 60 % und 50 %. Bleibt die Menge in den Zellen gleich? Was unterscheidet die beiden Fälle?",
+    "solution": "60 × 0,5 und 50 × 0,6 ergeben beide 30 Einheiten. Im ersten Fall wurden zehn Einheiten mehr freigesetzt. Die Endmenge allein verrät nicht, welcher Schritt begrenzt war."
+  },
+  "micelles": {
+    "packed": "Einheiten in Mizellen",
+    "fraction": "Davon in die Zellen",
+    "entered": "Aufgenommene Einheiten",
+    "share": "Anteil an den freigesetzten 80",
+    "outside": "Übrige Einheiten",
+    "task": "Lass 60 Einheiten in Mizellen gelangen. Welcher Anteil der anfangs 80 Einheiten erreicht die Zellen, wenn die Hälfte davon eintritt?",
+    "solution": "Die Hälfte von 60 sind 30 Einheiten. Bezogen auf alle 80 sind das 30 ÷ 80 = 37,5 %. Der Unterschied liegt im Nenner."
+  },
+  "saturation": {
+    "concentration": "Konzentration",
+    "rate": "Aufnahmerate",
+    "fraction": "Anteil der Maximalrate",
+    "task": "Erhöhe die Konzentration von 3 auf 9 µmol/L. Wie stark steigt die Rate?",
+    "solution": "Bei 3 µmol/L beträgt die Rate 6 nmol/min, bei 9 µmol/L sind es 9 nmol/min. Die dreifache Konzentration erhöht die Rate um 50 %. Für eine aufgenommene Menge brauchst du zusätzlich den zeitlichen Verlauf."
+  },
+  "ileum": {
+    "load": "Angebot in Modelleinheiten",
+    "specific": "Über Rezeptoren",
+    "other": "Passiv",
+    "total": "Zusammen aufgenommen",
+    "remaining": "Übrig",
+    "task": "Erhöhe das Angebot von 10 auf 20. Der erste Weg fasst zwei Einheiten, vom Rest tritt 1 % passiv ein. Wie viel kommt zusätzlich an?",
+    "solution": "Aus 2 + 0,01 × 8 = 2,08 werden 2 + 0,01 × 18 = 2,18. Die zusätzlichen zehn Einheiten erhöhen die Aufnahme nur um 0,1. Der Rezeptorweg war bereits ausgelastet."
+  },
+  "pools": {
+    "blood": "Menge im Blut",
+    "volume": "Blutvolumen im Modell",
+    "tissue": "Menge im Gewebe",
+    "concentration": "Konzentration im Blut",
+    "task": "Vergleiche 10 µg in 2 L mit 20 µg in 4 L. Sind bei gleicher Konzentration auch die Mengen im Gewebe gleich?",
+    "solution": "Beide Proben ergeben 5 µg/L. Von den insgesamt 100 µg bleiben im ersten Fall 90 µg im Gewebe und im zweiten 80 µg."
+  },
+  "balance": {
+    "returned": "Rückkehr aus der Galle",
+    "input": "Aufnahme aus Nahrung pro Tag",
+    "recycled": "Zurückgekehrt",
+    "loss": "Gesamtverlust",
+    "change": "Änderung",
+    "final": "Vorrat nach einem Tag",
+    "task": "Der Körper gibt zehn Einheiten über die Galle ab und verliert fünf auf anderen Wegen. Stelle die Rückkehr auf 40 %. Welche Aufnahme hält den Vorrat konstant?",
+    "solution": "Vier Einheiten kehren zurück. Sechs gehen mit der Galle verloren. Mit den fünf weiteren Verlusten müssen elf Einheiten aufgenommen werden, um bei 100 zu bleiben."
+  },
+  "turnover": {
+    "time": "Vergangene Tage",
+    "half": "Halbwertszeit in Tagen",
+    "elapsed": "Halbwertszeiten vergangen",
+    "remaining": "Markierte Einheiten übrig",
+    "lost": "Markierte Einheiten verloren",
+    "task": "Stelle zwölf Tage ein. Verdopple die Halbwertszeit von vier auf acht Tage. Verdoppelt sich die verbleibende Menge?",
+    "solution": "Bei vier Tagen Halbwertszeit bleiben nach zwölf Tagen 10 Einheiten übrig. Bei acht Tagen Halbwertszeit sind erst 12 ÷ 8 = 1,5 Halbwertszeiten vergangen. Dann bleiben 80 × (1/2)^(1,5) ≈ 28,3 Einheiten."
+  },
+  "thiamin": {
+    "molecules": "Pyruvatmoleküle",
+    "input": "C-Atome am Anfang",
+    "retained": "In Acetylgruppen",
+    "co2": "Freigesetzte Moleküle",
+    "task": "Zwei Glukosemoleküle liefern vier Pyruvat. Wie viele der zwölf C-Atome verlassen bei diesem Schritt den Enzymkomplex als CO₂?",
+    "solution": "Jedes Pyruvat liefert eine Acetylgruppe und ein CO₂. Bei vier Pyruvat entfallen acht C-Atome auf die Acetylgruppen und vier auf CO₂. Der weitere Abbau der Acetylgruppen ist hier noch offen."
+  },
+  "niacin": {
+    "regenerated": "Einmal zurückgewonnene NAD⁺",
+    "glucose": "Verarbeitete Glukosemoleküle",
+    "transfers": "Einsätze von NAD⁺",
+    "left": "NADH am Ende",
+    "task": "Sechs NAD⁺ stehen anfangs bereit. Wie viele musst du einmal zurückgewinnen, damit fünf Glukosemoleküle die Glykolyse durchlaufen?",
+    "solution": "Pro Glukose sind zwei Einsätze nötig. Zehn Einsätze erfordern bei sechs vorhandenen Trägern vier rechtzeitige Rückgewinnungen. Für einen weiteren Durchlauf fehlt nun NAD⁺."
+  },
+  "pyridoxine": {
+    "donors": "Alanin",
+    "acceptors": "α-Ketoglutarat",
+    "converted": "Gebildete Glutamatmoleküle",
+    "alanine": "Alanin übrig",
+    "remaining": "α-Ketoglutarat übrig",
+    "task": "Starte mit sechs Alanin und vier Empfängern. Erhöhe zuerst das Alanin auf acht, dann die Empfänger auf sieben. Wann steigt der Umsatz?",
+    "solution": "Mit vier Empfängern können nur vier Gruppen übertragen werden. Erst mit sieben Empfängern entstehen bei acht Alanin bis zu sieben Glutamat. Ein Alanin bleibt übrig."
+  },
+  "biotin": {
+    "bicarbonate": "Hydrogencarbonationen",
+    "atp": "ATP-Moleküle",
+    "converted": "Oxalacetatmoleküle",
+    "carbon": "Darin enthaltene C-Atome",
+    "left": "Übrig",
+    "task": "Erhöhe ATP und Hydrogencarbonat auf jeweils acht. Wieso endet die Reaktion bei sechs Produkten?",
+    "solution": "Ein Produkt erfordert ein Pyruvat, ein Hydrogencarbonat und ein ATP. Nur sechs Pyruvat liegen vor. Die Produkte enthalten 18 C-Atome aus Pyruvat und sechs aus Hydrogencarbonat."
+  },
+  "folate": {
+    "bases": "dUMP-Moleküle",
+    "donors": "Beladene Folatträger",
+    "product": "dTMP-Moleküle",
+    "remaining": "dUMP übrig",
+    "used": "Übertragene C-Atome",
+    "task": "Wie viele zusätzliche beladene Träger brauchst du, damit alle acht Ausgangsmoleküle bei fünf vorhandenen Trägern umgesetzt werden?",
+    "solution": "Jeder Träger liefert in dieser Runde ein C-Atom. Drei zusätzliche Träger schließen die Lücke. Ein neunter Träger würde für sich genommen die Ausbeute nicht weiter erhöhen."
+  },
+  "calciferol": {
+    "amount": "Vitamin D",
+    "ng": "In Nanogramm",
+    "iu": "In Internationalen Einheiten (IE)",
+    "task": "Finde die Masse für 600 IE. Ändert sich beim Wechsel der Einheit die Menge an Vitamin D?",
+    "solution": "600 ÷ 40 ergibt 15 µg. Dieselbe Menge lässt sich mit 15 000 ng beschreiben. Das Beispiel dient nur zur Umrechnung."
+  },
+  "quinone": {
+    "proteins": "Zahl der Proteine",
+    "sites": "Veränderte Stellen",
+    "co2": "Eingebaute Moleküle",
+    "cycles": "Einsätze von Vitamin K",
+    "task": "Stelle vier Proteine ein. Wie viele Einsätze sind nötig? Müssen so viele Vitaminmoleküle gleichzeitig verfügbar sein?",
+    "solution": "Viermal fünf ergibt 20 Einsätze. Wenn die Rückgewinnung nach jeder Reaktion vollständig und rechtzeitig gelingt, könnte theoretisch dasselbe Molekül alle 20 Einsätze nacheinander übernehmen."
+  },
+  "reserves": {
+    "lossA": "Verlust A pro Tag",
+    "lossB": "Verlust B pro Tag",
+    "timeA": "A bis zur Grenze",
+    "timeB": "B bis zur Grenze",
+    "task": "Stelle den täglichen Verlust von A auf drei Einheiten. Welcher Verlust lässt B genau halb so lange reichen?",
+    "solution": "Bis zur Grenze können beide 60 Einheiten verlieren. A erreicht sie nach 60 ÷ 3 = 20 Tagen. B braucht bei sechs Einheiten Verlust nur zehn Tage. Die Linie ist keine Vorhersage für Mangelsymptome."
+  },
+  "retention": {
+    "cooked": "Gewicht gegart",
+    "density": "Gehalt nach dem Garen",
+    "before": "Menge vor dem Garen",
+    "after": "Menge nach dem Garen",
+    "retained": "Erhaltener Anteil",
+    "missing": "Differenz",
+    "task": "Stelle 125 g und 60 mg pro 100 g ein. Vergleiche den Gehalt pro 100 g und die Menge in der ganzen Portion mit dem Rohzustand.",
+    "solution": "Pro 100 g steigt der Gehalt von 50 auf 60 mg. Die Portion enthält 125 ÷ 100 × 60 = 75 mg. Von den ursprünglichen 100 mg fehlen 25 mg. Wo sie geblieben sind, zeigt die Rechnung allein nicht."
+  },
+  "label": {
+    "volume": "Getränkevolumen",
+    "amount": "Vitamin C im Getränk",
+    "reference": "Anteil am EU-Referenzwert",
+    "task": "Das Modellgetränk enthält 24 mg je 100 mL. Welcher Anteil des Referenzwerts von 80 mg steckt in 250 mL?",
+    "solution": "2,5 × 24 = 60 mg. Das sind 60 ÷ 80 = 75 %. Das Etikett gibt weder die tatsächlich aufgenommene Menge noch den individuellen Bedarf an."
+  },
+  "equivalents": {
+    "retinol": "Retinol",
+    "beta": "β-Carotin im Essen",
+    "alpha": "α-Carotin im Essen",
+    "fromBeta": "Beitrag β-Carotin",
+    "fromAlpha": "Beitrag α-Carotin",
+    "total": "Gesamtaktivität",
+    "task": "Ersetze 100 µg Retinol durch zusätzliches β-Carotin aus Lebensmitteln. Die Summe soll 225 µg RAE bleiben. Lass α-Carotin bei 600 µg.",
+    "solution": "Zusätzliche 1 200 µg β-Carotin liefern rechnerisch 100 µg RAE. Bei 0 µg Retinol, 2 400 µg β-Carotin und 600 µg α-Carotin ergibt sich 0 + 200 + 25 = 225 µg RAE."
+  },
+  "reference": {
+    "amount": "Gleiche Zufuhr für alle",
+    "z": "Abstand in Standardabweichungen",
+    "covered": "Bedarf gedeckt",
+    "above": "Bedarf höher als Zufuhr",
+    "task": "Vergleiche 50 und 60 mg pro Tag. Warum deckt der Mittelwert den Bedarf nur bei der Hälfte der Modellgruppe?",
+    "solution": "Die Normalverteilung ist symmetrisch. Bei 50 mg liegen 50 % auf jeder Seite. 60 mg liegen zwei Standardabweichungen darüber. Die Fläche bis dorthin umfasst rund 97,7 % der Gruppe."
+  },
+  "biomarkers": {
+    "prevalence": "Prävalenz",
+    "truePos": "Richtig positiv",
+    "falsePos": "Falsch positiv",
+    "falseNeg": "Falsch negativ",
+    "trueNeg": "Richtig negativ",
+    "predictive": "Positiver Vorhersagewert",
+    "task": "Senke die Prävalenz von 10 % auf 1 %. Wie viele der positiven Ergebnisse zeigen den gesuchten Zustand tatsächlich an?",
+    "solution": "Von zehn Betroffenen werden neun erkannt. Von 990 anderen erhalten 99 ein falsch positives Ergebnis. Von den 108 positiven Ergebnissen sind also 9 ÷ 108 ≈ 8,3 % richtig. Das Verfahren selbst hat sich nicht geändert."
+  },
+  "limits": {
+    "first": "Produkt A",
+    "second": "Produkt B",
+    "total": "Gesamte Zufuhr",
+    "delta": "Differenz zum UL",
+    "task": "Vergleiche jedes Produkt einzeln mit der Kombination aus 6 und 5 mg täglich. Berücksichtige jedes Mal die 2 mg aus Lebensmitteln.",
+    "solution": "Einzeln ergeben sich 8 und 7 mg pro Tag. Zusammen sind es 13 mg, also 1 mg über dem UL. Eine Überschreitung allein belegt keinen eingetretenen Schaden."
+  }
+}

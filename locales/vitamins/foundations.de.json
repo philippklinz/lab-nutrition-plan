@@ -1,0 +1,361 @@
+[
+  {
+    "id": "vitamin",
+    "short": "Was ist ein Vitamin?",
+    "title": "Was macht einen Stoff zum Vitamin?",
+    "lead": "Ein Vitamin ist ein lebenswichtiger Nährstoff, den der Körper in kleinen Mengen braucht und oft nicht ausreichend selbst herstellen kann. Rote Paprika liefert zum Beispiel Vitamin C.",
+    "body": "Eine Zelle ist die kleinste lebende Einheit des Körpers. Alle chemischen Reaktionen in den Zellen zusammen gehören zum Stoffwechsel. In der Haut stellen Zellen ein Eiweiß namens Kollagen her. Ohne genügend Vitamin C können sie einige Bausteine dieses Eiweißes nicht richtig verarbeiten. Dadurch verlieren die Kollagenfasern an Stabilität.",
+    "steps": [
+      [
+        "Was für ein Stoff ist Vitamin C?",
+        "Stoffe bestehen aus winzigen Bausteinen, den Atomen. Verschiedene Atomsorten heißen chemische Elemente. Durch chemische Bindungen können sich Atome zu einem Molekül verbinden. Im Vitamin C bilden Kohlenstoffatome ein Gerüst, an dem Wasserstoff und Sauerstoff sitzen. Stoffe mit einem solchen Kohlenstoffgerüst nennt man organische Verbindungen. Alle Vitamine gehören dazu."
+      ],
+      [
+        "Welche Rolle die Menge spielt",
+        "Vitamine und Mineralstoffe braucht der Körper in viel kleineren Mengen als Eiweiß. Daher heißen beide Mikronährstoffe. Bei Eisen braucht er das Element selbst. Bei Vitamin C zählt die Verbindung der Atome. Auch Zucker besteht aus Kohlenstoff, Wasserstoff und Sauerstoff. Menschlichen Zellen fehlt aber der vollständige Weg von Zucker zu Vitamin C."
+      ],
+      [
+        "Was die Energie liefert",
+        "Die Verdauung zerlegt Stärke aus Brot zu einem Zucker namens Glukose. Beim Abbau der Glukose gewinnen Zellen Energie. Einen Schritt beschleunigt ein Eiweiß, ein sogenanntes Enzym. Ohne einen Helfer aus Vitamin B₁ stockt dieser Schritt. Das Vitamin selbst liefert keine Nahrungsenergie."
+      ],
+      [
+        "Was die Karotte liefert",
+        "Der orange Farbstoff Beta-Carotin (β-Carotin) in Karotten ist eine Vorstufe von Vitamin A. Darmzellen können das längliche Molekül spalten und aus den Teilen Vitamin A bilden. Eine seiner Formen heißt Retinal. Ohne Retinal kann das Auge bestimmte lichtempfindliche Moleküle nicht bilden."
+      ]
+    ],
+    "example": [
+      "Wie die Haut zur Versorgung beiträgt",
+      "Ein Teil des Sonnenlichts, die UV-B-Strahlung, kann in der Haut die Bildung von Vitamin D₃ aus einer Vorstufe auslösen. Bei geringer UV-B-Strahlung trägt dieser Weg weniger bei. Die Nahrung ist also nur eine mögliche Quelle für Vitamin D."
+    ],
+    "check": [
+      "Warum reichen die richtigen Atome allein nicht aus, um Zucker als Vorstufe von Vitamin C zu nutzen?",
+      "Die Zelle müsste die Bindungen zwischen den Atomen in einer Folge von Reaktionen ändern. Beim Menschen ist dieser Weg unvollständig."
+    ],
+    "related": [
+      [
+        "Chemie · Strukturformeln",
+        "Eine Strukturformel zeigt, welche Atome miteinander verbunden sind. Damit kannst du Moleküle unterscheiden, die aus den gleichen Elementen bestehen."
+      ]
+    ],
+    "sources": [
+      [
+        "DGE · Vitamin C in Lebensmitteln und beim Aufbau von Bindegewebe",
+        "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-c/"
+      ],
+      [
+        "NIH · Vitamin A aus pflanzlichen Vorstufen",
+        "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+      ],
+      [
+        "NIH · Bildung von Vitamin D in der Haut",
+        "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "families",
+    "short": "Die 13 Vitamine",
+    "title": "Warum zählen wir 13 Vitamine, obwohl mehr als 13 Stoffe dazugehören?",
+    "lead": "Unter dem Namen Vitamin B₆ findest du gleich sechs verschiedene Verbindungen. In einer Liste der Vitamine belegen sie gemeinsam einen Platz. Was wird da gezählt?",
+    "body": "Die Zahl 13 steht für die Vitamine, die der Mensch braucht. Zu einem Vitamin können mehrere chemisch verwandte Moleküle beitragen. Solche Formen mit der Wirkung desselben Vitamins heißen Vitamere. Die Form, die du isst, kann sich dabei von der Form unterscheiden, mit der eine Zelle arbeitet.",
+    "steps": [
+      [
+        "Eine Familie am Beispiel B₆",
+        "Kartoffeln enthalten Vitamin B₆. Zu den sechs B₆-Formen gehören Pyridoxin und Pyridoxal. Sie unterscheiden sich an einer kleinen Gruppe von Atomen. Der Körper kann beide zu Pyridoxalphosphat umbauen. Diese Form hilft Enzymen, die Bausteine von Eiweißen zu verändern. Die Anteile, die der Körper aufnimmt und weiterverarbeitet, können je nach Ausgangsform verschieden sein."
+      ],
+      [
+        "Was eine Vorstufe kennzeichnet",
+        "Die Bezeichnung Provitamin sagt dir, dass erst ein Umbau die betreffende Vitaminwirkung ermöglicht. Beta-Carotin heißt deshalb Provitamin A. „Vitamer“ beschreibt die Zugehörigkeit zu einer Vitaminfamilie, „Vorstufe“ den Weg zu einer anderen Form. Auch ein Vitamer kann noch eine Vorstufe der Form sein, die in der Zelle wirkt."
+      ],
+      [
+        "Zwei Gruppen nach der Löslichkeit",
+        "Die Vitamine A, D, E und K lösen sich besser in Fetten als in Wasser. Sie heißen fettlöslich. Zur wasserlöslichen Gruppe gehören Vitamin C und acht B-Vitamine. Bei B₁ und B₂ begegnen dir auch die Namen Thiamin und Riboflavin. B₃ heißt Niacin, B₅ Pantothensäure. Nach B₆ folgen B₇ oder Biotin, B₉ oder Folat und B₁₂, die Cobalamine. Die Nummern sind Namen innerhalb der B-Gruppe."
+      ]
+    ],
+    "example": [
+      "Von 14 Einträgen zu 13 Vitaminen",
+      "Eine Tabelle führt alle Vitamine auf, nennt aber für B₆ Pyridoxin und Pyridoxal in zwei getrennten Zeilen. Du findest daher 14 Zeilen. Fasst du die beiden unter B₆ zusammen, bleiben vier fettlösliche und neun wasserlösliche Vitamine. Das ergibt 4 + 9 = 13."
+    ],
+    "check": [
+      "Auf zwei Zutatenlisten liest du einmal „Biotin, Folat, Niacin“ und einmal „B₃, B₇, B₉“. Wie viele verschiedene Vitamine sind genannt? Gehört eines zur fettlöslichen Gruppe?",
+      "Es sind drei. Biotin ist B₇, Folat ist B₉ und Niacin ist B₃. Die beiden Listen unterscheiden sich in Namen und Reihenfolge. Alle drei Vitamine sind wasserlöslich."
+    ],
+    "related": [
+      [
+        "Nomenklatur · Synonyme",
+        "Zwei Namen können denselben Stoff bezeichnen. Umgekehrt kann ein Sammelname für mehrere Stoffe stehen. Diese Unterscheidung hilft beim Vergleich von Lebensmitteltabellen."
+      ]
+    ],
+    "sources": [
+      [
+        "MedlinePlus · Die 13 Vitamine und ihre Löslichkeit",
+        "https://medlineplus.gov/ency/article/002399.htm"
+      ],
+      [
+        "NIH · Die sechs Formen von Vitamin B₆",
+        "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/"
+      ],
+      [
+        "Gesundheitsportal Österreich · Vitamine und Mineralstoffe",
+        "https://www.gesundheit.gv.at/leben/ernaehrung/vitamine-mineralstoffe.html"
+      ]
+    ]
+  },
+  {
+    "id": "units",
+    "short": "Mengen und Einheiten",
+    "title": "Wie viel Vitamin steckt in einer Portion?",
+    "lead": "In einer Nährwerttabelle steht beim Vitamin C die Zahl 80. Zwei Angaben fehlen noch. In welcher Einheit wurde die Menge gemessen? Und auf wie viel Lebensmittel bezieht sie sich?",
+    "body": "Wir rechnen mit einem erfundenen Lebensmittel, das 80 Milligramm Vitamin C je 100 Gramm enthält. Die erste Masse beschreibt das Vitamin, die zweite das gesamte Lebensmittel einschließlich des Vitamins. Für die Rechnung nehmen wir an, dass das Vitamin gleichmäßig verteilt ist.",
+    "steps": [
+      [
+        "Drei Einheiten für dieselbe Masse",
+        "Das Gramm kürzen wir mit g ab. Ein Milligramm (mg) ist ein Tausendstel Gramm. Ein Mikrogramm (µg) ist ein Tausendstel Milligramm. Das Zeichen µ steht für Mikro. Ein Mikrogramm ist also ein Millionstel Gramm. Daher gilt 1 g = 1 000 mg = 1 000 000 µg. Für dieselbe Masse brauchst du bei der kleineren Einheit eine größere Zahl."
+      ],
+      [
+        "Vom Tabellenwert zu einem Gramm",
+        "Die Angabe 80 mg je 100 g lässt sich als Bruch schreiben. Teile 80 mg durch 100 g. Das ergibt 0,8 mg pro Gramm Lebensmittel, kurz 0,8 mg/g. Der Schrägstrich steht für „pro“. Jedes zusätzliche Gramm desselben Lebensmittels trägt in unserem Modell weitere 0,8 mg Vitamin C bei."
+      ],
+      [
+        "Zwei Rechenwege für eine Portion",
+        "Eine Portion von 150 g enthält 0,8 mg/g × 150 g = 120 mg. Die Einheit g kürzt sich heraus. Du kannst auch zuerst die Portion mit der Bezugsmenge vergleichen. 150 g ÷ 100 g = 1,5. Die Portion ist also eineinhalbmal so groß. Damit erhältst du wieder 1,5 × 80 mg = 120 mg. Dieselbe Vitaminmenge lässt sich auch als 120 000 µg oder 0,12 g schreiben."
+      ]
+    ],
+    "example": [
+      "Zwei Portionen auf derselben Skala",
+      "Eine Portion von 20 g liefert im Modell 20 × 0,8 mg = 16 mg. Eine zweite Portion enthält laut Tabelle 8 000 µg. Das sind 8 mg. Beide zusammen enthalten 24 mg. Wie viel davon die Darmwand passiert, ist eine eigene Frage."
+    ],
+    "check": [
+      "Auf einer zweiten Packung steht 0,06 g Vitamin C je 100 g. Wie viel wiegt eine Portion, die ebenfalls 120 mg enthält?",
+      "0,06 g sind 60 mg. Du brauchst also zweimal die Bezugsmenge von 100 g, insgesamt 200 g. Die größere Portion gleicht den geringeren Gehalt pro Gramm aus."
+    ],
+    "related": [
+      [
+        "Mathematik · Proportionalität",
+        "Verdoppelt sich die Portion bei gleichbleibendem Gehalt pro Gramm, verdoppelt sich die Vitaminmenge. Wechselt die Zusammensetzung, musst du den Gehalt für jede Zutat einzeln berücksichtigen."
+      ]
+    ],
+    "sources": [
+      [
+        "NIST · Vorsilben für Maßeinheiten",
+        "https://www.nist.gov/pml/owm/metric-si-prefixes"
+      ],
+      [
+        "EU · Nährwertangaben je 100 g und je Portion, Artikel 32 und 33",
+        "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?from=EN&uri=CELEX%3A32011R1169"
+      ],
+      [
+        "NIH · Ein Beispiel für Mengen pro Portion, Tabelle 2",
+        "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "polarity",
+    "short": "Polarität",
+    "title": "Warum löst sich Vitamin C in Wasser und Vitamin E besser in Öl?",
+    "lead": "Löst sich ein Stoff in Wasser, verteilen sich seine Teilchen zwischen den Wassermolekülen. Ob das leicht gelingt, hängt unter anderem davon ab, wie die Moleküle einander anziehen. Dafür lohnt sich ein Blick auf eine einzelne chemische Bindung.",
+    "body": "Ein Atom hat einen positiv geladenen Kern und negativ geladene Teilchen, die Elektronen. Zwei Atome können ein Paar Elektronen gemeinsam nutzen. Beide Kerne ziehen dieses Paar an. So entsteht eine chemische Bindung. Ein Strich zwischen den Zeichen zweier Atome steht für ein solches Paar.",
+    "steps": [
+      [
+        "Warum Wasser zwei verschiedene Seiten hat",
+        "Im Wasser ist ein Sauerstoffatom (O) an zwei Wasserstoffatome (H) gebunden. In jeder O–H-Bindung zieht der Sauerstoff das gemeinsame Elektronenpaar stärker an. Am O entsteht ein kleiner Überschuss an negativer Ladung, am H ein entsprechend positiver Bereich. Eine Bindung mit ungleich verteilter Ladung heißt polar. Weil die beiden Bindungen im Wasser einen Winkel bilden, hat das ganze Molekül eine negative und eine positive Seite."
+      ],
+      [
+        "Wie Wasser an Vitamin C bindet",
+        "Ein O mit einem daran gebundenen H bildet eine Hydroxygruppe, kurz OH-Gruppe. Das teilweise positive H einer solchen Gruppe kann vom O eines Wassermoleküls angezogen werden. Dieser Kontakt heißt Wasserstoffbrücke. Auch Wasser kann sein H einem O des Vitamins zuwenden. Ascorbinsäure, eine Form von Vitamin C, hat in der ungeladenen Form vier OH-Gruppen an einem Gerüst mit sechs Kohlenstoffatomen. So sind viele Kontakte auf kleinem Raum möglich."
+      ],
+      [
+        "Was bei Vitamin E überwiegt",
+        "Kohlenstoff kürzen wir mit C ab. Bei C–C teilen sich beide Partner das Elektronenpaar gleichmäßig, bei C–H annähernd gleichmäßig. Ein langer Abschnitt aus solchen Bindungen ist weitgehend unpolar. Eine Form von Vitamin E heißt Alpha-Tocopherol, kurz α-Tocopherol. Sie hat eine OH-Gruppe und einen großen unpolaren Bereich. Dieser passt gut zwischen die ebenfalls überwiegend unpolaren Molekülabschnitte im Öl."
+      ]
+    ],
+    "example": [
+      "Eine OH-Gruppe reicht als Hinweis nicht aus",
+      "Auf sechs C-Atome kommen in ungeladener Ascorbinsäure vier OH-Gruppen, beim α-Tocopherol auf 29 C-Atome nur eine. Die Zahlen erklären, warum die einzelne OH-Gruppe die Eigenschaften des großen Vitamin-E-Moleküls nur zum Teil bestimmt. Die genaue Löslichkeit kannst du aus dem Verhältnis allein nicht berechnen."
+    ],
+    "check": [
+      "Zwei sonst ähnliche ungeladene Moleküle tragen je eine OH-Gruppe. Eines hat eine viel längere Kette aus C–C- und C–H-Bindungen. Welches dürfte sich besser in Wasser lösen und warum?",
+      "Vermutlich das kürzere. Beide können über die OH-Gruppe Wasserstoffbrücken bilden. Beim längeren Molekül muss Wasser einen größeren unpolaren Abschnitt umgeben. Das macht die Verteilung in Wasser weniger günstig."
+    ],
+    "related": [
+      [
+        "Physik · Elektrische Kräfte",
+        "Entgegengesetzte Ladungen ziehen sich an. Ein insgesamt neutrales Molekül kann andere Moleküle anziehen, wenn seine Ladung räumlich ungleich verteilt ist."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Polarität und Wasserstoffbrücken",
+        "https://openstax.org/books/biology-2e/pages/2-2-water"
+      ],
+      [
+        "ChEBI · Struktur der Ascorbinsäure",
+        "https://www.ebi.ac.uk/chebi/CHEBI%3A29073"
+      ],
+      [
+        "ChEBI · Struktur von α-Tocopherol",
+        "https://www.ebi.ac.uk/chebi/CHEBI%3A22470"
+      ]
+    ]
+  },
+  {
+    "id": "partition",
+    "short": "Öl und Wasser",
+    "title": "Wie viel eines Stoffes landet im Öl, wie viel im Wasser?",
+    "lead": "In einem Glas stehen Öl und Wasser in zwei getrennten Schichten. Jede in sich einheitliche Schicht heißt Phase. Ein Stoff kann sich in beiden Phasen lösen und trotzdem in einer von ihnen viel häufiger zu finden sein.",
+    "body": "Für ein Modell nehmen wir je 100 Milliliter (mL) Öl und Wasser. Ein Milliliter ist ein Tausendstel Liter. Wir geben 100 µg eines erfundenen Stoffes dazu, mischen und lassen die Phasen wieder auseinanderlaufen. Alles bleibt gelöst. Der Stoff reagiert im Modell mit keiner der Flüssigkeiten.",
+    "steps": [
+      [
+        "Was im Gleichgewicht gleich ist",
+        "An der Grenze wechseln ständig einzelne Moleküle vom Wasser ins Öl und zurück. Sobald im Mittel pro Sekunde genauso viele in die eine wie in die andere Richtung wechseln, bleiben die Mengen in beiden Schichten konstant. Diesen Zustand nennt man dynamisches Gleichgewicht. Die beiden Schichten können dabei ganz unterschiedliche Mengen enthalten."
+      ],
+      [
+        "Wie wir die Verteilung messen",
+        "Die Masse pro Volumen heißt Massenkonzentration. Hier teilen wir Mikrogramm durch Milliliter. Den Wert im Öl teilen wir dann durch den Wert im Wasser. Das Verhältnis im Gleichgewicht nennen wir K. Die Einheit µg/mL kürzt sich heraus. Bei K = 4 ist in einem Milliliter Öl viermal so viel Stoff gelöst wie in einem Milliliter Wasser."
+      ],
+      [
+        "Von der Konzentration zur Masse",
+        "Weil beide Schichten dasselbe Volumen haben, gilt das Verhältnis auch für die gesamten Massen. Auf einen Teil im Wasser kommen K Teile im Öl. Zusammen sind das 1 + K Teile. Die Masse im Wasser beträgt daher 100 µg ÷ (1 + K). Der Rest befindet sich im Öl."
+      ],
+      [
+        "Was sich bei einer Säure ändern kann",
+        "Der pH-Wert beschreibt, wie sauer eine wässrige Lösung ist. Bei höherem pH-Wert gibt ein größerer Anteil der Moleküle einer schwachen Säure einen positiv geladenen Wasserstoffkern ab. Es entstehen negativ geladene Teilchen. Diese Umwandlung heißt Ionisierung. Die geladene Form bleibt meist im Wasser. Zählst du beide Formen zusammen, kann ihr gemessenes Verteilungsverhältnis daher vom pH-Wert abhängen. Unser K beschreibt eine einzige unveränderte Form."
+      ]
+    ],
+    "example": [
+      "Vier Teile im Öl und einer im Wasser",
+      "Für K = 4 teilen wir 100 µg durch 5. Im Wasser bleiben 20 µg, im Öl sind 80 µg. Zur Kontrolle berechnest du 0,2 µg/mL im Wasser und 0,8 µg/mL im Öl. Der Quotient 0,8 ÷ 0,2 ergibt wieder 4."
+    ],
+    "check": [
+      "Beide Schichten enthalten je 100 mL. Du findest 80 µg im Wasser und 20 µg im Öl. Welchen Wert hat K?",
+      "Die Konzentrationen betragen 0,8 µg/mL im Wasser und 0,2 µg/mL im Öl. Öl steht im Zähler. Also ist K = 0,2 ÷ 0,8 = 0,25."
+    ],
+    "related": [
+      [
+        "Analytische Chemie · Extraktion",
+        "Durch Abtrennen einer Phase kannst du einen Teil des gelösten Stoffes gewinnen. Die zurückbleibende Menge erklärt, warum eine zweite Extraktion mit frischem Lösungsmittel noch etwas liefern kann."
+      ]
+    ],
+    "sources": [
+      [
+        "Harvey · Verteilung zwischen Flüssigkeiten und Einfluss des pH-Wertes",
+        "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)/07%3A_Obtaining_and_Preparing_Samples_for_Analysis/7.07%3A_Liquid-Liquid_Extractions"
+      ],
+      [
+        "OpenStax · Löslichkeit und Gleichgewicht",
+        "https://openstax.org/books/chemistry-2e/pages/11-3-solubility"
+      ],
+      [
+        "OpenStax · Was der pH-Wert beschreibt",
+        "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+      ]
+    ]
+  },
+  {
+    "id": "enzymes",
+    "short": "Enzyme und Cofaktoren",
+    "title": "Wie kann ein Enzym vorhanden sein und trotzdem kaum arbeiten?",
+    "lead": "Vollkorngetreide liefert Thiamin, also Vitamin B₁. Die Zelle verbindet Thiamin mit zwei phosphorhaltigen Gruppen. So entsteht Thiamindiphosphat, auch Thiaminpyrophosphat genannt. Ohne diesen kleinen Helfer können bestimmte viel größere Moleküle ihre Aufgabe nicht erfüllen.",
+    "body": "Diese großen Moleküle sind Eiweiße oder Proteine. Ein Protein besteht aus einer oder mehreren Ketten von Bausteinen, den Aminosäuren. Ihre Reihenfolge beeinflusst, wie sich die Kette faltet. Dabei können Vertiefungen entstehen, in die bestimmte andere Moleküle passen.",
+    "steps": [
+      [
+        "Was ein Enzym leistet",
+        "Ein Enzym beschleunigt eine chemische Reaktion und steht danach wieder zur Verfügung. Die meisten Enzyme sind Proteine. Das Molekül, das sie umsetzen, heißt Substrat. Es bindet an einer Stelle namens aktives Zentrum. Dort kann das Enzym zum Beispiel zwei Ausgangsstoffe so ausrichten, dass sie leichter miteinander reagieren. Die entstehenden Stoffe heißen Produkte."
+      ],
+      [
+        "Was der Helfer beiträgt",
+        "Ein zusätzlicher Stoff, den ein Enzym für seine Arbeit benötigt und der selbst kein Protein ist, heißt Cofaktor. Das kann ein elektrisch geladenes Metallatom oder ein organisches Molekül sein. Einen organischen Cofaktor nennt man auch Coenzym. So hilft Thiamindiphosphat dem Enzym Transketolase, eine Gruppe mit zwei Kohlenstoffatomen von einem Zucker auf einen anderen zu übertragen. Fehlt der Helfer, fällt dieser Schritt aus, obwohl das Protein vorhanden ist."
+      ],
+      [
+        "Wie viele Stellen gleichzeitig arbeiten können",
+        "Im vereinfachten Modell betrachten wir zwölf gleiche Bindungsstellen für einen Cofaktor. Jede braucht genau ein Helfermolekül. Wie stark ein Stoff an eine Stelle bindet, beschreibt seine Affinität. Wir nehmen eine so hohe Affinität an, dass alle verfügbaren Helfer gebunden sind, solange es freie Plätze gibt. Bei acht Helfern können dann acht Stellen arbeiten. Vier bleiben unbesetzt."
+      ],
+      [
+        "Was für eine Geschwindigkeit noch fehlt",
+        "Eine Reaktionsgeschwindigkeit gibt an, wie viel sich pro Zeit umsetzt. Die Zahl der besetzten Stellen sagt noch nichts darüber, wie oft an jeder Stelle ein Substrat reagiert. Selbst bei vollständiger Besetzung kann die Reaktion stocken, wenn Substrat fehlt."
+      ]
+    ],
+    "example": [
+      "Von acht auf zwölf besetzte Stellen",
+      "Angenommen, jede besetzte Stelle setzt bei reichlich Substrat drei Moleküle pro Sekunde um. Bei acht Stellen sind das 8 × 3 = 24 Moleküle pro Sekunde. Mit vier zusätzlichen Helfern sind alle zwölf Stellen besetzt. Unter denselben Annahmen steigt der Umsatz auf 12 × 3 = 36 Moleküle pro Sekunde."
+    ],
+    "check": [
+      "Auf zwölf Stellen kommen jetzt 15 Helfer. Wie viele bleiben frei? Was geschieht mit der Reaktionsgeschwindigkeit, wenn kein Substrat mehr nachkommt und der Rest umgesetzt ist?",
+      "Zwölf Helfer sind gebunden, drei bleiben frei. Ohne Substrat entstehen keine weiteren Produkte. Auch zwölf besetzte Stellen ergeben dann einen Umsatz von null."
+    ],
+    "related": [
+      [
+        "Experimentelle Biochemie · Kontrollansatz",
+        "Teilt man eine Enzymprobe und gibt nur zu einer Hälfte Thiamindiphosphat, kann ein Anstieg der Aktivität in dieser Hälfte auf zuvor unbesetzte Stellen hinweisen. Die übrigen Bedingungen müssen vergleichbar sein."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Cofaktoren und Coenzyme",
+        "https://openstax.org/books/organic-chemistry/pages/26-10-enzymes-and-coenzymes"
+      ],
+      [
+        "EMBL-EBI · So überträgt die Transketolase zwei Kohlenstoffatome",
+        "https://www.ebi.ac.uk/thornton-srv/m-csa/entry/219/"
+      ],
+      [
+        "NIH · Vitamin B₁ und die Aktivität der Transketolase",
+        "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "carriers",
+    "short": "Elektronentransport",
+    "title": "Wie kann derselbe Träger immer wieder Elektronen übertragen?",
+    "lead": "Erdnüsse enthalten Niacin, das Vitamin B₃. Die Zelle baut einen Teil davon in ein Coenzym ein, das Elektronen zwischen zwei Reaktionen überträgt. Sein Name ist Nicotinamidadenindinukleotid, abgekürzt NAD.",
+    "body": "Bei der ersten Reaktion nimmt der Träger etwas auf. Bei der zweiten gibt er es weiter und steht wieder zur Verfügung. Um zu verstehen, warum vier Trägermoleküle mehr als vier Übertragungen schaffen, verfolgen wir eine vollständige Runde.",
+    "steps": [
+      [
+        "Was der Träger aufnimmt",
+        "Elektronen sind negativ geladene Teilchen. Der Kern eines gewöhnlichen Wasserstoffatoms trägt eine positive Ladung. Wir schreiben dafür H⁺. Die aufnahmebereite Form des Trägers heißt NAD⁺. Das Plus bezieht sich auf den reagierenden Teil des Moleküls. Dieser nimmt von einem anderen Molekül zwei Elektronen zusammen mit einem Wasserstoffkern auf. Der Träger heißt jetzt NADH."
+      ],
+      [
+        "Wie der Träger wieder frei wird",
+        "Die Aufnahme von Elektronen heißt Reduktion, ihre Abgabe Oxidation. Weil ein Stoff die Elektronen abgibt, die ein anderer aufnimmt, gehören beide Vorgänge zu einer Redoxreaktion. NADH kann sein Elektronenpaar an einen weiteren Reaktionspartner abgeben. Auch der zusätzliche Wasserstoffkern wird abgegeben. So entsteht wieder NAD⁺. Diese Wiederherstellung der Ausgangsform heißt Regeneration."
+      ],
+      [
+        "Was dabei mit Energie geschieht",
+        "Bei der Weitergabe von Elektronen über mehrere Proteine kann Energie frei werden. Damit kann die Zelle unter anderem Adenosintriphosphat bilden, kurz ATP. Dieses Molekül kann eine phosphorhaltige Gruppe auf ein anderes Molekül übertragen und so eine Reaktion antreiben. Elektronenübertragung durch NADH und Gruppenübertragung durch ATP sind verschiedene Aufgaben."
+      ],
+      [
+        "Übertragung oder Signal",
+        "Die aktive Form von Vitamin D bindet an ein Empfängerprotein, einen Rezeptor. Dadurch kann sich ändern, welche Abschnitte der Erbinformation eine Zelle abliest. Hier wirkt die Bindung als Signal. Bei NAD dagegen lässt sich für jeden einzelnen Umsatz angeben, wie viele Elektronen von einem Reaktionspartner zum nächsten gelangen."
+      ]
+    ],
+    "example": [
+      "Vier Träger in drei vollständigen Runden",
+      "Pro Runde nehmen vier NAD⁺ jeweils ein Elektronenpaar auf. Die vier entstandenen NADH geben ihre Paare weiter. In drei Runden sind das 4 × 3 = 12 Paare oder 24 Elektronen. Am Ende stehen wieder vier NAD⁺ bereit. Dauerhaft verlorene oder abgebaute Träger muss die Zelle trotzdem ersetzen. Dafür braucht sie erneut Bausteine wie Niacin."
+    ],
+    "check": [
+      "Vier NAD⁺ stehen bereit. Es gibt genug Moleküle, die Elektronen abgeben, aber keinen Partner, der sie von NADH übernimmt. Wie viele Elektronen können die vier NAD⁺ zusammen noch aufnehmen?",
+      "Jedes NAD⁺ nimmt einmal zwei Elektronen auf. Nach 4 × 2 = 8 Elektronen liegen alle vier Träger als NADH vor. Ohne Regeneration fehlt NAD⁺ für die nächste Übertragung."
+    ],
+    "related": [
+      [
+        "Bilanzrechnung · Bestand und Umsatz",
+        "Der Bestand zählt die Trägermoleküle zu einem Zeitpunkt. Der Umsatz zählt, wie oft sie in einem Zeitraum eingesetzt wurden. Ein gleichbleibender Bestand ist mit einem hohen Umsatz vereinbar."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Wie Niacin zum Bestandteil von NAD wird",
+        "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+      ],
+      [
+        "NCBI Bookshelf · Elektronenübertragung durch NAD⁺ und NADH",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK526105/"
+      ],
+      [
+        "Alberts et al. · Trägermoleküle und ATP in der Zelle",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26838/"
+      ]
+    ]
+  }
+]

@@ -1,4 +1,4 @@
-// Lab 01 and 02 use the same presentation for numeric investigations.
+// Shared presentation for numeric investigations.
 // Keep the default values, units and solutions available without a script.
 export function experiment(c,id,prefix,model,draw) {
   const format = model.formatter(c.lang);

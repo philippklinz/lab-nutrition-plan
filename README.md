@@ -17,12 +17,13 @@ work without JavaScript.
 | 04 | [Kohlenhydrate](04_kohlenhydrate.html) | [Carbohydrates](04_carbohydrates.html) |
 | 05 | [Fette](05_fette.html) | [Fats](05_fats.html) |
 | 06 | [Proteine](06_proteine.html) | [Proteins](06_proteins.html) |
+| 07 | [Vitamine](07_vitamine.html) | [Vitamins](07_vitamins.html) |
 
-The five remaining science topics, food explorer and meal planner are planned.
+The four remaining science topics, food explorer and meal planner are planned.
 The site uses no analytics, accounts, browser storage or personal profiles.
 
 The nutrition mark returns to the current lab’s entry in the overview.
-Labs 01 through 06 share a chapter menu in the masthead. The menu follows the
+Labs 01 through 07 share a chapter menu in the masthead. The menu follows the
 current chapter while scrolling and shows the full list on demand. The
 content keeps the full page width. On smaller screens the button keeps
 the chapter number and the menu still lists every title.
@@ -235,6 +236,38 @@ written explanations with criteria and worked solutions. Separate scores show
 both contributions. No answers or marks are stored by the lab. Static examples,
 questions and solutions remain readable when JavaScript is disabled.
 
+## Lab 07 · Vitamins
+
+What does a pepper have to do with the stability of collagen? The 36 chapters
+follow a vitamin from the food that contains it to the reactions it supports.
+The [directory in chapter 02](07_vitamins.html#families) links all 13 vitamin
+families to their individual chapters.
+
+| Chapters | Question to investigate |
+| --- | --- |
+| [01–07](07_vitamins.html#vitamin) | What makes a substance a vitamin, and how can a small amount support many reactions? |
+| [08–14](07_vitamins.html#release) | How much reaches a cell, and what can a blood concentration tell us about the amount stored? |
+| [15–22](07_vitamins.html#thiamin) | Which atoms or electrons change hands in reactions that depend on the eight B vitamins? |
+| [23–28](07_vitamins.html#ascorbate) | What do C, A, D, E and K do in tissues, and how do several of them contribute to bone? |
+| [29–36](07_vitamins.html#reserves) | What can we infer from storage, food composition, labels, blood tests and trial results? |
+
+Compare [B₁](07_vitamins.html#thiamin) and [B₇](07_vitamins.html#biotin) by
+following the same three carbons of pyruvate into different products. Then
+compare B₁₂ and K to see why solubility alone cannot predict how long a reserve
+will last. Each lesson includes a worked example, an independent question,
+related knowledge and sources.
+
+The 25 adjustable models use explicit assumptions and give no individual
+dosing advice. Five sets of alternate views and five fixed illustrations
+support close reading. The last [pair of views](07_vitamins.html#evidence)
+separates the observed fracture proportions in VITAL from the published
+time-to-event estimate and its confidence interval.
+
+The [three final tests](07_vitamins.html#assessment) each contain ten tasks.
+Readers can check calculations and choices locally, assess their own written
+reasoning against individual criteria and return to the relevant chapters.
+The independent trial exercise uses fictional data. No answers or marks are stored.
+
 ## How we build a learning lab
 
 Two foods each provide 8 g of protein. Do they contain the same proteins?
@@ -416,8 +449,9 @@ breaks down, find the earliest missing step and improve the teaching there.
 
 - The [overview](templates/overview.html), [digestion](templates/digestion.html),
   [metabolism](templates/metabolism.html), [energy](templates/energy.html),
-  [carbohydrates](templates/carbohydrates.html), [fats](templates/fats.html)
-  and [proteins](templates/protein.html) templates share a [page shell](templates/page.html).
+  [carbohydrates](templates/carbohydrates.html), [fats](templates/fats.html),
+  [proteins](templates/protein.html) and [vitamins](templates/vitamins.html)
+  templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
   chapter openings from the same IDs and short titles. Shared presentation
@@ -433,7 +467,6 @@ breaks down, find the earliest missing step and improve the teaching there.
   and [other illustrations](tools/digestion-plates.mjs) use the same course layout.
   [Calculations](digestion-model.js) and [chart geometry](digestion-charts.js)
   are shared between the renderer and [browser](digestion.js).
-  Labs 01 and 02 share the [numeric exercise renderer](tools/experiment.mjs).
   Run `node --test tests/digestion.test.mjs` to check the atlas, lessons,
   model settings, conservation rules and assessment keys.
 - Edit metabolism lessons, figures, tasks and tests in [locales/metabolism](locales/metabolism/).
@@ -464,14 +497,21 @@ breaks down, find the earliest missing step and improve the teaching there.
   [tools/fat-figures.mjs](tools/fat-figures.mjs) draws the illustrations.
   Both language editions use [fats-model.js](fats-model.js).
   Run `node --test tests/fats.test.cjs` to check the models and assessment keys.
-- Labs 01–06 share the [course layout](tools/course.mjs),
+- Labs 01, 02 and 07 share the [numeric exercise renderer](tools/experiment.mjs)
+  and [interactive controls](experiments.js).
+- Labs 01–07 share the [course layout](tools/course.mjs),
   [styles](course.css), [test renderer](tools/assessment.mjs) and
   [browser scoring](assessment.js). Each lab has its own chapters and tasks.
 - Protein chapter texts, figure labels and tests are in [locales/proteins](locales/proteins/).
   [tools/protein.mjs](tools/protein.mjs) assembles the sections from that content.
   The renderer and browser share [protein-model.js](protein-model.js).
   Run `node --test tests/protein.test.cjs` for the model and assessment checks.
-- Run `node tools/render-overview.mjs` to refresh all fourteen HTML files and
+- Edit the vitamin lessons, labels, experiments and tests in [locales/vitamins](locales/vitamins/).
+  [tools/vitamins.mjs](tools/vitamins.mjs) renders the directory, diagrams
+  and trial results. The renderer and browser share the [calculations](vitamins-model.js)
+  and [chart geometry](vitamins-charts.js). Run `node --test tests/vitamins.test.mjs`
+  to check the directory, models, figures, study results and assessment keys.
+- Run `node tools/render-overview.mjs` to refresh all sixteen HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 

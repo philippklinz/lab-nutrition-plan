@@ -1,0 +1,373 @@
+[
+  {
+    "id": "ascorbate",
+    "short": "C · Ascorbate",
+    "title": "How does vitamin C from a pepper help build collagen?",
+    "lead": "Collagen is a protein whose fibres help tendons withstand tension. Cells build it from amino acids and then modify certain units. One of these steps depends on keeping an iron atom in an enzyme ready for repeated use.",
+    "body": "This is where the ascorbic acid in a pepper comes in. Inside a cell it has usually given up a positively charged hydrogen ion. This form of vitamin C is called ascorbate. It can donate electrons.",
+    "steps": [
+      [
+        "Three chains form a triple helix",
+        "During collagen formation, three long protein chains wind around each other. This shape is called a triple helix. To keep it stable at body temperature, cells need to modify individual amino acids at many sites before the chains wind together. One of these amino acids is proline."
+      ],
+      [
+        "Where the new OH group comes from",
+        "An enzyme called prolyl 4-hydroxylase replaces a hydrogen atom (H) on a particular carbon of proline with an OH group. This reaction is called hydroxylation. The new oxygen atom comes from molecular oxygen (O₂). The resulting unit, hydroxyproline, favours the shape collagen needs to form its triple helix."
+      ],
+      [
+        "Why the enzyme needs ascorbate",
+        "The iron in the enzyme starts a reaction cycle as Fe²⁺. A side reaction can leave it as Fe³⁺. The raised symbols indicate electric charge. Fe³⁺ needs one electron to return to Fe²⁺. Ascorbate can supply it. When ascorbate is scarce, more of the enzymes remain inactive. Newly formed collagen may then contain too little hydroxyproline and lose stability."
+      ],
+      [
+        "The same electron transfer in the gut",
+        "Some proteins hold iron in a ring structure called haem. Iron in lentils lacks this structure and is called non-haem iron. Here too, ascorbate can reduce Fe³⁺ to Fe²⁺ and help keep iron in solution. A transport protein in the small intestine can take up Fe²⁺. How much iron actually enters also depends on the other components of the meal."
+      ]
+    ],
+    "example": [
+      "Counting sites on three model chains",
+      "Each of the three chains in this example has ten proline sites under investigation. You find hydroxyproline at 24 of the 30 sites. The fraction is 24 / 30 = 0.8 or 80%. This measurement records the change in the protein."
+    ],
+    "check": [
+      "Did modifying the 24 sites use up exactly 24 ascorbate molecules?",
+      "The number of modified sites alone cannot tell you the amount used. The enzyme can complete several regular cycles before a side reaction leaves its iron needing another electron from ascorbate."
+    ],
+    "related": [
+      [
+        "Redox chemistry",
+        "Fe³⁺ + e⁻ → Fe²⁺ represents the uptake of one electron. The charges on the left add up to +2. A complete reaction must also account for the substance that gives up the electron."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin C in food and connective tissue",
+        "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+      ],
+      [
+        "Prolyl 4-hydroxylase and its iron atom",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6344319/"
+      ],
+      [
+        "Dietary iron and absorption in the intestine",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9398995/"
+      ]
+    ]
+  },
+  {
+    "id": "retinol",
+    "short": "A · Retinol and retinal",
+    "title": "How can a substance from a carrot respond to light?",
+    "lead": "Carrots owe some of their orange colour to β-carotene. An intestinal cell can split this molecule down the middle to produce two molecules of retinal. One particular shape of this vitamin A molecule makes the rods in your eye sensitive to light.",
+    "body": "Rods are sensory cells in the retina, the light-sensitive layer of the eye. They allow us to see in dim light. To detect light a rod must translate a tiny change in molecular shape into an electrical signal.",
+    "steps": [
+      [
+        "Three forms with different jobs",
+        "Retinol and retinal differ at the end of their carbon chains. Retinol ends in –CH₂OH and retinal in –CHO. Enzymes can convert one to the other in either direction. Vitamin A travels through blood as retinol bound to a protein. The liver can store retinol attached to fatty acids. Another pathway takes retinal to retinoic acid. This binds to specific proteins called receptors in the cell nucleus. They influence how actively cells read individual genes. The body cannot reverse this pathway to turn retinoic acid back into retinal."
+      ],
+      [
+        "A bend at a particular position",
+        "A double bond between two carbon atoms prevents free rotation at that point in a chain. In 11-cis-retinal the two stretches of chain extending from the double bond between C11 and C12 are on the same side. The chain bends there. In this form retinal binds to a protein called opsin inside a rod. Together they form the visual pigment rhodopsin."
+      ],
+      [
+        "What a particle of light triggers",
+        "When retinal absorbs a particle of light, a photon, the chain can change its arrangement at this bond. The stretches of chain now lie on opposite sides. The straighter form is called all-trans-retinal. Opsin changes shape too. A series of reactions closes channels for charged particles in the cell membrane. This changes the voltage across the membrane."
+      ],
+      [
+        "Renewing the visual pigment",
+        "The altered retinal leaves opsin. The rod and a neighbouring layer of cells called the pigment epithelium work together to regenerate 11-cis-retinal in several steps. This visual cycle helps sensitivity to light increase gradually in darkness. When vitamin A is scarce, too little rhodopsin may form again. Seeing at dusk becomes harder."
+      ]
+    ],
+    "example": [
+      "Two shapes of the same molecule",
+      "Compare 11-cis-retinal just before it absorbs light with all-trans-retinal afterwards. Both contain the same 20 carbon atoms. A change in the arrangement at a single double bond is enough to change the shape of the attached protein."
+    ],
+    "check": [
+      "A model cell has no 11-cis-retinal. It has plenty of opsin and retinoic acid. Can it make rhodopsin from them?",
+      "It needs 11-cis-retinal. Retinoic acid can influence receptors in the nucleus, but the body cannot turn it back into the required retinal. Extra opsin cannot fill that gap either."
+    ],
+    "related": [
+      [
+        "Stereochemistry",
+        "Molecules with the same atoms connected in the same way can differ in their arrangement in space. A molecular formula alone therefore cannot distinguish the two forms in a cis–trans conversion."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin A and carotenoids",
+        "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+      ],
+      [
+        "From β-carotene cleavage to the visual cycle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172435/"
+      ],
+      [
+        "Retinol, retinal and signalling by retinoic acid",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7565286/"
+      ]
+    ]
+  },
+  {
+    "id": "calciferol",
+    "short": "D · Calciferols",
+    "title": "How does vitamin D become a signal for calcium absorption?",
+    "lead": "Vitamin D₃ can enter the body in egg yolk or form in the skin. In both cases the body must modify the molecule at two positions before it reaches the intestine as a hormone.",
+    "body": "A hormone is a messenger that travels through the blood to other cells and triggers a response there. The active hormonal form of vitamin D₃ is called calcitriol. It helps the body regulate how much of the mineral calcium it absorbs.",
+    "steps": [
+      [
+        "Two sources",
+        "One part of the ultraviolet radiation in sunlight is called UVB. When it strikes a precursor related to cholesterol in the skin, a ring in the molecule opens. A further rearrangement at body temperature produces vitamin D₃. In mushrooms, light can trigger the formation of vitamin D₂ from a different precursor. The body processes the two forms in similar steps."
+      ],
+      [
+        "Two additional OH groups",
+        "Follow D₃. In the liver an enzyme adds an OH group at carbon 25. This form, 25(OH)D₃, is called calcidiol and circulates in the blood. A further OH group is added at C1, mainly in the kidneys. The result is 1,25(OH)₂D₃, or calcitriol. The numbers before the brackets give the positions. The small 2 after them counts the groups added there."
+      ],
+      [
+        "How an intestinal cell responds",
+        "Calcitriol binds to the vitamin D receptor in an intestinal cell. Together with a second protein, this receptor influences how often the cell makes working copies of certain stretches of genetic information. This copying process is called transcription. The cell can then make more proteins that move calcium across the intestinal lining. Insufficient vitamin D activity can reduce active calcium absorption."
+      ],
+      [
+        "Why two blood measurements tell different stories",
+        "When free calcium ion concentration falls in the blood, the parathyroid glands release more parathyroid hormone. This stimulates the kidneys to produce calcitriol. Calcitriol levels can initially hold steady even as less precursor becomes available. That is why vitamin D status is usually assessed using 25(OH)D, the sum of the corresponding forms of D₂ and D₃."
+      ]
+    ],
+    "example": [
+      "Three units for the same amount",
+      "One microgram (µg) is 1,000 nanograms (ng). For vitamin D₂ and D₃ one microgram also equals 40 international units (IU). A fictional food sample containing 4 µg of vitamin D therefore contains 4 × 1,000 = 4,000 ng or 4 × 40 = 160 IU. The factor of 40 is specific to vitamin D."
+    ],
+    "check": [
+      "A second sample contains 200 IU of vitamin D₃ according to its label. How many micrograms is that? Can you calculate how much calcitriol will form?",
+      "200 / 40 = 5 µg of vitamin D₃. Calculating the amount of calcitriol would also require information about absorption and the hormonal regulation of conversion in the kidneys."
+    ],
+    "related": [
+      [
+        "Control theory",
+        "Falling calcium triggers a response that counteracts the fall. In this kind of negative feedback, a stable measurement can hide how much the controlling signal has changed."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin D, foods, units and blood measurements",
+        "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+      ],
+      [
+        "Endotext · Calcitriol production and action",
+        "https://www.ncbi.nlm.nih.gov/books/NBK278935/"
+      ],
+      [
+        "Endotext · Regulation of calcium and phosphate",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279023/"
+      ]
+    ]
+  },
+  {
+    "id": "tocopherol",
+    "short": "E · α-Tocopherol",
+    "title": "How does vitamin E interrupt a chain reaction in the cell membrane?",
+    "lead": "Almonds and sunflower seeds contain vitamin E. This family includes several similar substances. A transport protein in the liver preferentially binds α-tocopherol, pronounced alpha-tocopherol. This makes it the main form that the liver releases back into the blood to reach other tissues.",
+    "body": "The long fat-soluble part of α-tocopherol anchors it in the cell membrane. Its other end has an OH group. This end can interrupt a reaction that would otherwise spread from one fat molecule to the next.",
+    "steps": [
+      [
+        "How the reaction starts",
+        "Fat-like molecules are called lipids. Many membrane lipids contain fatty acid chains with several double bonds. At particular sites along these chains a reactive particle can remove a whole hydrogen atom. This leaves an electron without a partner. A particle with an unpaired electron is called a radical. A dot marks it in formulas. If LH represents the lipid with that hydrogen atom, removing the atom leaves the lipid radical L•."
+      ],
+      [
+        "How one radical produces the next",
+        "L• reacts with oxygen (O₂) to form LOO•, a peroxyl radical. This can take a hydrogen atom from the next lipid. The reaction LOO• + LH → LOOH + L• produces a lipid hydroperoxide (LOOH) and another lipid radical. The sequence can now begin again. This chain reaction is called lipid peroxidation."
+      ],
+      [
+        "Where vitamin E intervenes",
+        "α-Tocopherol can donate the hydrogen atom of its OH group to LOO•. This again produces LOOH. This time a tocopheroxyl radical remains. Its unpaired electron is spread over several atoms of a ring. As a result this radical attacks neighbouring lipids much less readily. The chain can end here. Because vitamin E slows oxidation in this way, it is called an antioxidant. When vitamin E is scarce, oxidation spreads more easily under otherwise identical conditions."
+      ],
+      [
+        "What still needs to happen",
+        "The LOOH that formed can react further. Other enzymes can convert it to a less reactive substance. At the interface with water, ascorbate can reduce the tocopheroxyl radical back to α-tocopherol. How much is recovered in this way depends in part on the local availability of the reactants."
+      ]
+    ],
+    "example": [
+      "A hydrogen atom from two possible sources",
+      "In a model, ten peroxyl radicals encounter their reaction partners. Seven receive a hydrogen atom from α-tocopherol and three from neighbouring lipids. This gives ten LOOH but only three new lipid radicals that can directly keep the chain going."
+    ],
+    "check": [
+      "After this step you measure ten LOOH. Can you tell from this result alone how many times vitamin E intervened?",
+      "Both reactions produce LOOH. To distinguish the two routes in this single step, you could also measure the newly formed tocopheroxyl radicals before they react further."
+    ],
+    "related": [
+      [
+        "Physical chemistry · Delocalisation",
+        "In some molecules electrons can be shared across several atoms. This distribution is called delocalisation. It can stabilise a radical and change which reaction is likely to occur next."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Forms and food sources of vitamin E",
+        "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/"
+      ],
+      [
+        "Why the liver favours α-tocopherol",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5654212/"
+      ],
+      [
+        "Lipid peroxidation and the interplay of vitamins E and C",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10526874/"
+      ]
+    ]
+  },
+  {
+    "id": "quinone",
+    "short": "K · Carboxylation",
+    "title": "How does vitamin K prepare a protein for blood clotting?",
+    "lead": "Spinach contains mainly phylloquinone, also called vitamin K₁. Some cheeses also contain menaquinones, members of the vitamin K₂ group. Both forms can help an enzyme modify proteins after the cell has made them.",
+    "body": "One example is prothrombin. Liver cells make it as the precursor of a blood-clotting enzyme. To help prothrombin attach to the right surface later, a liver cell first modifies several of its amino acids.",
+    "steps": [
+      [
+        "An extra binding site for calcium",
+        "The amino acid glutamate has a side chain with a group made of one carbon and two oxygen atoms. This group usually carries a negative charge in the body (–COO⁻). An enzyme can add another such group. This is called carboxylation. Several modified units can work together to bind positively charged calcium ions (Ca²⁺)."
+      ],
+      [
+        "What the enzyme incorporates",
+        "The extra group goes onto a particular position in the side chain, the γ-carbon. The letter γ is pronounced gamma. The enzyme is therefore called γ-glutamyl carboxylase, or GGCX. For each new group it incorporates one molecule of carbon dioxide (CO₂). It also needs oxygen and a form of vitamin K that has accepted electrons. This reduced form is called vitamin K hydroquinone."
+      ],
+      [
+        "Getting vitamin K ready to use again",
+        "The reaction oxidises the hydroquinone to vitamin K epoxide. Enzymes convert this intermediate back to the reduced form in several steps. This vitamin K cycle lets the same vitamin molecule support many modifications. The carbon from each incorporated CO₂ stays in the protein."
+      ],
+      [
+        "Why the modification matters",
+        "Calcium helps modified prothrombin bind to certain membrane surfaces, for example on activated blood platelets. This brings together the proteins that activate prothrombin to form the enzyme thrombin. When too little vitamin K is available, too many glutamate sites may remain unchanged. The protein then binds less well to the membrane and clotting can be impaired."
+      ]
+    ],
+    "example": [
+      "Five sites on a model protein",
+      "An imaginary protein has five sites to modify. Complete carboxylation of three such proteins takes 3 × 5 = 15 CO₂ and 15 uses of reduced vitamin K. With enough time for recycling after each use, a single vitamin molecule could ideally support all 15 reactions in sequence."
+    ],
+    "check": [
+      "Two model proteins each have five sites. Four molecules of vitamin K hydroquinone are available. Recycling stops. What is the greatest number of sites that can be modified in the ideally coupled model?",
+      "Each of the four available vitamin molecules can react only once. Even with ample CO₂ and oxygen, at most four of the ten sites can be modified. Six remain unchanged."
+    ],
+    "related": [
+      [
+        "Electrostatics",
+        "Opposite charges attract. Whether several charged groups can bind a calcium ion together also depends on the distances between them and their orientation in space."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Forms and food sources of vitamin K",
+        "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+      ],
+      [
+        "EFSA · Carboxylation and the vitamin K cycle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010012/"
+      ],
+      [
+        "Vitamin K-dependent modification of clotting proteins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7395276/"
+      ]
+    ]
+  },
+  {
+    "id": "network",
+    "short": "C, D and K in bone",
+    "title": "What do three different vitamins contribute to a piece of bone?",
+    "lead": "Bone is constantly remodelled. Bone-forming cells are called osteoblasts. They release collagen and other substances into their surroundings. Small mineral crystals form between and within the developing fibres.",
+    "body": "The material outside these cells is called the bone matrix. It gives us a way to follow how a stable protein framework forms, where the minerals come from and how another protein can bind to the crystals.",
+    "steps": [
+      [
+        "Vitamin C and the fibres",
+        "One type of collagen, type I, makes up most of the protein framework. Inside the osteoblast, ascorbate helps keep the iron in prolyl 4-hydroxylase ready for use. This allows enough hydroxyproline units to form. Outside the cell the stable triple helices of collagen assemble into fibres that withstand tension."
+      ],
+      [
+        "Vitamin D and the mineral",
+        "The crystals contain mainly calcium and phosphate. Phosphate consists of phosphorus and oxygen. Their structure resembles that of a mineral called hydroxyapatite. They help bone withstand compression. Calcitriol promotes intestinal absorption of calcium and phosphate. Vitamin D thereby influences the supply of building materials. Whether these are deposited at a particular site in bone also depends on local conditions."
+      ],
+      [
+        "Vitamin K and binding to crystals",
+        "Osteoblasts also make osteocalcin. In humans three glutamate sites on this protein can undergo carboxylation with the help of vitamin K. This allows the protein to bind to bone mineral through calcium. In the blood we can measure the fraction of osteocalcin that is incompletely carboxylated."
+      ],
+      [
+        "From one protein to a whole bone",
+        "A lower fraction of incompletely carboxylated molecules suggests that processing of the protein has changed. A common bone density measurement reports mineral mass per unit area in an X-ray image. Whether a bone breaks also depends on factors such as its internal structure and the force applied to it."
+      ]
+    ],
+    "example": [
+      "Two measurements in the same study",
+      "Booth and colleagues randomly assigned 452 older adults to two groups. Both received calcium and vitamin D. One group also received vitamin K₁. In total 401 people completed the three-year study. The extra K₁ group had a lower fraction of incompletely carboxylated osteocalcin. The researchers found no detectable difference between the groups in the change in measured bone density."
+    ],
+    "check": [
+      "Does the difference in osteocalcin show that fewer fractures occurred in the group receiving extra K₁?",
+      "To answer that question you would have to count actual fractures in both groups over comparable observation periods and report the uncertainty of the comparison. The protein fraction answers a different question."
+    ],
+    "related": [
+      [
+        "Materials science · Composites",
+        "A composite can respond differently to tension and compression from either of its components alone. The direction of its fibres and their attachment to the mineral phase also influence its strength."
+      ]
+    ],
+    "sources": [
+      [
+        "Endotext · Bone matrix, cells and mineral",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279149/"
+      ],
+      [
+        "Vitamin K and the three glutamate sites in osteocalcin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907489/"
+      ],
+      [
+        "Booth et al. (2008) · Osteocalcin and bone density over three years",
+        "https://pubmed.ncbi.nlm.nih.gov/18252784/"
+      ]
+    ]
+  },
+  {
+    "id": "reserves",
+    "short": "B₁₂ and K reserves",
+    "title": "Why can a water-soluble vitamin last longer than a fat-soluble one?",
+    "lead": "Vitamin B₁₂ is water-soluble. Yet the body can hold a large reserve relative to its daily losses. For fat-soluble vitamin K₁ this ratio can be much smaller.",
+    "body": "Consider how long a reserve will last before it reaches a specified lower limit. How much is available at the start? How much does the body lose each day after allowing for all returns and new inputs?",
+    "steps": [
+      [
+        "Why B₁₂ stays in the body",
+        "B₁₂ travels in the blood bound to proteins such as transcobalamin and haptocorrin. The liver has receptors that allow it to take up B₁₂ bound to haptocorrin. It holds a large share of the body’s reserve. Even some B₁₂ entering the intestine in bile can bind to intrinsic factor and return via the ileum. Only permanent loss reduces the reserve."
+      ],
+      [
+        "How vitamin K differs",
+        "The vitamin K cycle inside cells restores the active form. Some of the vitamin also undergoes breakdown. The products leave the body in bile or urine. Phylloquinone in particular turns over relatively quickly and tissues hold only limited reserves. Different menaquinones can have different residence times."
+      ],
+      [
+        "How long a molecule stays",
+        "Mean residence time describes how long a newly arrived molecule stays in the pool on average. For a constant pool with steady exchange you can estimate it by dividing pool size by daily outflow. If a model pool holds 100 units and five leave each day, this gives 100 / 5 = 20 days. If five enter each day too, the pool stays the same size."
+      ],
+      [
+        "When a reserve reaches a threshold",
+        "With constant net loss, subtract the desired remainder from the starting amount and divide the difference by the loss per day. The model in chapter 14 tracks labelled molecules. It loses the same fraction of the remaining label in equal periods. The amount disappearing per day therefore gets smaller over time."
+      ]
+    ],
+    "example": [
+      "Two imaginary reserves",
+      "Reserves A and B start at 100 units each. The threshold for comparison is 40. They can each lose 60 units before reaching it. A loses two units net per day and reaches the threshold after 60 / 2 = 30 days. B loses six per day and takes 60 / 6 = 10 days. These model numbers do not predict when symptoms would appear."
+    ],
+    "check": [
+      "A third reserve also holds 100 units. Eight enter each day and ten leave permanently. When will the reserve reach 40 if both rates stay constant?",
+      "The net loss is 10 − 8 = 2 units per day. This again gives 60 / 2 = 30 days. Looking only at the large daily outflow and overlooking the input would make the reserve appear to run out sooner."
+    ],
+    "related": [
+      [
+        "Mass balance",
+        "The boundary you choose determines which paths you count. A molecule in bile has left the liver pool. For a balance covering the liver and intestine together, it has so far only changed location."
+      ]
+    ],
+    "sources": [
+      [
+        "Vitamin B₁₂ · Transport proteins, liver and reabsorption from bile",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710864/"
+      ],
+      [
+        "NIH · Distribution and loss of vitamin K",
+        "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+      ],
+      [
+        "EFSA · Metabolism of phylloquinone and menaquinones",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010012/"
+      ]
+    ]
+  }
+]

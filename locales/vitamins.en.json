@@ -1,0 +1,164 @@
+{
+  "title": "Vitamins – Lab 07 – Nutrition",
+  "label": "Lab 07 / Vitamins",
+  "back": "Lab overview",
+  "headline": "What is a",
+  "accent": "vitamin?",
+  "intro": "A red pepper contains vitamin C. How does it get from the flesh into a cell, and what does it do there? Meet all 13 vitamins and investigate why the body can store some longer than others.",
+  "descriptionArt": "A red pepper and the structural formula of ascorbic acid, a form of vitamin C. Spatial arrangement is omitted.",
+  "food": "Red pepper",
+  "path": "36 chapters · 3 final tests",
+  "jump": "Find a vitamin",
+  "interpret": "Explain the result",
+  "parts": [
+    "What makes a vitamin",
+    "From food to cells",
+    "The eight B vitamins",
+    "C, A, D, E and K",
+    "Food and evidence"
+  ],
+  "testTitle": "How well do you understand vitamins?",
+  "directory": {
+    "water": [
+      [
+        "thiamin",
+        "B₁",
+        "Thiamin"
+      ],
+      [
+        "riboflavin",
+        "B₂",
+        "Riboflavin"
+      ],
+      [
+        "niacin",
+        "B₃",
+        "Niacin"
+      ],
+      [
+        "pantothenate",
+        "B₅",
+        "Pantothenic acid"
+      ],
+      [
+        "pyridoxine",
+        "B₆",
+        "Pyridoxine and related forms"
+      ],
+      [
+        "biotin",
+        "B₇",
+        "Biotin"
+      ],
+      [
+        "folate",
+        "B₉",
+        "Folate"
+      ],
+      [
+        "cobalamin",
+        "B₁₂",
+        "Cobalamins"
+      ],
+      [
+        "ascorbate",
+        "C",
+        "Ascorbic acid"
+      ]
+    ],
+    "fat": [
+      [
+        "retinol",
+        "A",
+        "Retinol and related forms"
+      ],
+      [
+        "calciferol",
+        "D",
+        "Calciferols"
+      ],
+      [
+        "tocopherol",
+        "E",
+        "α-Tocopherol and related forms"
+      ],
+      [
+        "quinone",
+        "K",
+        "Phylloquinone and menaquinones"
+      ]
+    ]
+  },
+  "connections": {
+    "polarity": [
+      [
+        "PubChem · Structure of L-ascorbic acid",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/54670067"
+      ],
+      [
+        "Lab 05 · Polarity and water",
+        "05_fats.html#water"
+      ]
+    ],
+    "enzymes": [
+      [
+        "Lab 06 · Enzyme catalysis",
+        "06_proteins.html#catalysis"
+      ]
+    ],
+    "carriers": [
+      [
+        "Lab 02 · Electron transfer",
+        "02_metabolism.html#redox"
+      ]
+    ],
+    "micelles": [
+      [
+        "Lab 01 · From lymph to blood",
+        "01_digestion.html#lymph"
+      ]
+    ],
+    "saturation": [
+      [
+        "Lab 01 · Sodium gradients and transport",
+        "01_digestion.html#sodium"
+      ]
+    ],
+    "ileum": [
+      [
+        "Lab 01 · Absorption in the small intestine",
+        "01_digestion.html#vitamins"
+      ]
+    ],
+    "turnover": [
+      [
+        "Lab 02 · Tracing labelled compounds",
+        "02_metabolism.html#tracer"
+      ]
+    ],
+    "niacin": [
+      [
+        "Lab 02 · Glycolysis",
+        "02_metabolism.html#glycolytic"
+      ]
+    ],
+    "pantothenate": [
+      [
+        "Lab 02 · The citric acid cycle",
+        "02_metabolism.html#cycle"
+      ]
+    ],
+    "tocopherol": [
+      [
+        "Lab 05 · Lipids in cell membranes",
+        "05_fats.html#membrane"
+      ]
+    ],
+    "biomarkers": [
+      [
+        "Lab 01 · What blood measurements show",
+        "01_digestion.html#evidence"
+      ]
+    ]
+  }
+}

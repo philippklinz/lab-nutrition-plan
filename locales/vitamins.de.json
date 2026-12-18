@@ -1,0 +1,164 @@
+{
+  "title": "Vitamine – Labor 07 – Ernährung",
+  "label": "Labor 07 / Vitamine",
+  "back": "Zur Übersicht",
+  "headline": "Was ist ein",
+  "accent": "Vitamin?",
+  "intro": "In einer Paprika steckt Vitamin C. Wie kommt es aus dem Fruchtfleisch in eine Zelle, und was macht es dort? Lerne die 13 Vitamine kennen und untersuche, warum der Körper manche länger speichern kann als andere.",
+  "descriptionArt": "Eine rote Paprika und die vereinfachte Strukturformel der Ascorbinsäure, einer Form von Vitamin C. Die räumliche Anordnung ist weggelassen.",
+  "food": "Paprika",
+  "path": "36 Kapitel · 3 Abschlusstests",
+  "jump": "Zu den 13 Vitaminen",
+  "interpret": "Versuch auflösen",
+  "parts": [
+    "Was ein Vitamin ausmacht",
+    "Vom Essen in die Zelle",
+    "Die acht B-Vitamine",
+    "C, A, D, E und K",
+    "Lebensmittel und Messdaten"
+  ],
+  "testTitle": "Wie gut verstehst du Vitamine?",
+  "directory": {
+    "water": [
+      [
+        "thiamin",
+        "B₁",
+        "Thiamin"
+      ],
+      [
+        "riboflavin",
+        "B₂",
+        "Riboflavin"
+      ],
+      [
+        "niacin",
+        "B₃",
+        "Niacin"
+      ],
+      [
+        "pantothenate",
+        "B₅",
+        "Pantothensäure"
+      ],
+      [
+        "pyridoxine",
+        "B₆",
+        "Pyridoxin und verwandte Formen"
+      ],
+      [
+        "biotin",
+        "B₇",
+        "Biotin"
+      ],
+      [
+        "folate",
+        "B₉",
+        "Folat"
+      ],
+      [
+        "cobalamin",
+        "B₁₂",
+        "Cobalamine"
+      ],
+      [
+        "ascorbate",
+        "C",
+        "Ascorbinsäure"
+      ]
+    ],
+    "fat": [
+      [
+        "retinol",
+        "A",
+        "Retinol und verwandte Formen"
+      ],
+      [
+        "calciferol",
+        "D",
+        "Calciferole"
+      ],
+      [
+        "tocopherol",
+        "E",
+        "α-Tocopherol und Verwandte"
+      ],
+      [
+        "quinone",
+        "K",
+        "Phyllochinon und Menachinone"
+      ]
+    ]
+  },
+  "connections": {
+    "polarity": [
+      [
+        "PubChem · Struktur der L-Ascorbinsäure",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/54670067"
+      ],
+      [
+        "Labor 05 · Polarität und Wasser",
+        "05_fette.html#water"
+      ]
+    ],
+    "enzymes": [
+      [
+        "Labor 06 · Wie Enzyme arbeiten",
+        "06_proteine.html#catalysis"
+      ]
+    ],
+    "carriers": [
+      [
+        "Labor 02 · Elektronen übertragen",
+        "02_stoffwechsel.html#redox"
+      ]
+    ],
+    "micelles": [
+      [
+        "Labor 01 · Über die Lymphe ins Blut",
+        "01_verdauung.html#lymph"
+      ]
+    ],
+    "saturation": [
+      [
+        "Labor 01 · Wie Natrium den Transport antreibt",
+        "01_verdauung.html#sodium"
+      ]
+    ],
+    "ileum": [
+      [
+        "Labor 01 · Aufnahme im Dünndarm",
+        "01_verdauung.html#vitamins"
+      ]
+    ],
+    "turnover": [
+      [
+        "Labor 02 · Markierte Stoffe verfolgen",
+        "02_stoffwechsel.html#tracer"
+      ]
+    ],
+    "niacin": [
+      [
+        "Labor 02 · Die Glykolyse",
+        "02_stoffwechsel.html#glycolytic"
+      ]
+    ],
+    "pantothenate": [
+      [
+        "Labor 02 · Der Citratzyklus",
+        "02_stoffwechsel.html#cycle"
+      ]
+    ],
+    "tocopherol": [
+      [
+        "Labor 05 · Fette in Zellmembranen",
+        "05_fette.html#membrane"
+      ]
+    ],
+    "biomarkers": [
+      [
+        "Labor 01 · Was Blutwerte zeigen",
+        "01_verdauung.html#evidence"
+      ]
+    ]
+  }
+}

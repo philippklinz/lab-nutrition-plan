@@ -1,0 +1,365 @@
+[
+  {
+    "id": "retention",
+    "short": "Vitamins and cooking",
+    "title": "How can cooked vegetables contain more vitamin C per 100 grams than raw vegetables?",
+    "lead": "In this example, 100 g of raw sweet pepper contains 50 mg of vitamin C. After cooking, the figure rises to 60 mg per 100 g. Has the pepper gained vitamin C during cooking?",
+    "body": "The pepper can lose water as it cooks. A 100 g serving of cooked pepper then contains more of the original vegetable. To compare vitamin amounts we need to weigh the same batch before and after cooking.",
+    "steps": [
+      [
+        "Follow the entire batch",
+        "Start with 200 g of the edible part of a raw pepper. It contains 200 ÷ 100 × 50 = 100 mg of vitamin C. After cooking, the entire batch weighs just 150 g. With the new concentration of 60 mg per 100 g, the total is 150 ÷ 100 × 60 = 90 mg. The cooked pepper has therefore lost 10 mg."
+      ],
+      [
+        "Calculate the fraction retained",
+        "The fraction of the original amount of a vitamin that remains in the food after cooking is called true retention. Divide the amount of vitamin after cooking by the amount before. Here the result is 90 mg ÷ 100 mg = 0.90 or 90%. Comparing only the amounts per 100 g gives 60 ÷ 50 = 1.20, an increase of 20%. The two results describe different quantities."
+      ],
+      [
+        "Where the missing 10 mg might be",
+        "Vitamin C dissolves in water. During boiling, some may pass from the vegetable tissue into the cooking water. Heat and oxygen can also promote chemical breakdown. The two measurements of the pepper alone cannot tell you how much vitamin C is still present in the water. That takes another measurement."
+      ]
+    ],
+    "example": [
+      "The cooking water is part of the soup",
+      "Suppose the liquid contains a total of 6 mg of vitamin C after cooking. The soup made from pepper and liquid contains 90 + 6 = 96 mg. With an initial 100 mg, retention is 96%. The other 4 mg may have broken down. Material left behind and measurement error could also contribute."
+    ],
+    "check": [
+      "A second batch also contains 100 mg of vitamin C before cooking. Afterwards it weighs 125 g and contains 60 mg per 100 g. Is retention as high as in the first batch of pepper without the cooking water?",
+      "The second batch retains 125 ÷ 100 × 60 = 75 mg or 75%. Both batches have the same concentration per 100 g, but the second weighs less after cooking."
+    ],
+    "related": [
+      [
+        "Mass balance",
+        "The fraction of the original weight remaining is 150 ÷ 200 = 0.75. Multiply it by the ratio of the concentrations per 100 g. This gives another way to calculate retention, 0.75 × 1.20 = 0.90."
+      ]
+    ],
+    "sources": [
+      [
+        "USDA · Calculating true nutrient retention",
+        "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/retn06.pdf#page=3"
+      ],
+      [
+        "Lee et al. · Vitamin retention in vegetables after different cooking methods",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6049644/"
+      ],
+      [
+        "NIH · Vitamin C in foods and the effects of cooking",
+        "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "label",
+    "short": "The EU label",
+    "title": "What does 30% vitamin C on a drink label mean?",
+    "lead": "A bottle lists 24 mg of vitamin C per 100 mL. Beside that figure you see 30%. To make sense of the percentage you need two reference quantities. What volume of drink does it refer to? How much vitamin C counts as 100%?",
+    "body": "The EU uses a common adult reference value for nutrition labelling. For vitamin C this is 80 mg. The abbreviation NRV stands for nutrient reference value.",
+    "steps": [
+      [
+        "Read the percentage",
+        "Divide the vitamin content of 100 mL by the reference value. This gives 24 mg ÷ 80 mg = 0.30. Multiply by 100 to get 30%. That is the share of the reference value. It cannot tell you how much vitamin C a particular person needs."
+      ],
+      [
+        "Scale up to a glass",
+        "A 250 mL glass contains 250 ÷ 100 = 2.5 times the listed amount. The vitamin content is 2.5 × 24 = 60 mg. As a percentage of the reference value, this is 60 ÷ 80 × 100 = 75%. As a check, you can work directly with the label percentage. Multiplying 2.5 × 30% also gives 75%."
+      ],
+      [
+        "Content, intake and absorption",
+        "Some of the vitamin may come from the ingredients. If the manufacturer adds vitamin C to fortify the drink, the nutrition declaration gives the total content. Intake depends on how much of the drink is consumed. The fraction that subsequently crosses the intestinal wall depends in part on the limited transport capacity of intestinal cells."
+      ]
+    ],
+    "example": [
+      "Two drinks with the same declaration",
+      "Drink A naturally contains 24 mg of vitamin C per 100 mL. In this example, drink B contains 8 mg from the ingredients and 16 mg from fortification. Both provide 24 mg per 100 mL. Adding the 16 mg to the value on the nutrition label of B would count the added vitamin twice."
+    ],
+    "check": [
+      "You mix 125 mL of the drink with 125 mL of water containing no vitamin C. What percentage of the reference value does the whole glass contain? What percentage is now in 100 mL?",
+      "The 125 mL of drink supplies 1.25 × 24 = 30 mg or 37.5% of the reference value. Distributed over 250 mL, this gives 30 ÷ 2.5 = 12 mg per 100 mL. That is 15% per 100 mL."
+    ],
+    "related": [
+      [
+        "Dilution",
+        "Doubling the volume by adding water halves the concentration in a uniformly mixed solution. The total amount of dissolved substance stays the same as long as none is lost."
+      ]
+    ],
+    "sources": [
+      [
+        "Regulation (EU) No 1169/2011 · Articles 30–33 and Annex XIII",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ],
+      [
+        "Regulation (EC) No 1925/2006 · Article 7 on labelling fortified foods",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02006R1925-20251126"
+      ],
+      [
+        "NIH · Intestinal absorption of vitamin C",
+        "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "equivalents",
+    "short": "Vitamin A equivalents",
+    "title": "How can we add vitamin A from an egg to precursors from a carrot?",
+    "lead": "An egg provides preformed vitamin A. A carrot contains β-carotene, which the body must first convert to vitamin A. A microgram of one therefore contributes a different amount of vitamin A activity from a microgram of the other.",
+    "body": "To compare the substances, we express the estimated contribution of each as an amount of retinol. An amount of equal estimated activity is called an equivalent. You may encounter two ways to calculate vitamin A equivalents.",
+    "steps": [
+      [
+        "Retinol as the common unit",
+        "The German Nutrition Society uses retinol activity equivalents, abbreviated RAE. One µg of retinol counts as 1 µg RAE. For β-carotene from food, 12 µg contribute an estimated 1 µg RAE. For α-carotene or β-cryptoxanthin from food, the calculation uses 24 µg of either precursor for 1 µg RAE."
+      ],
+      [
+        "Why the factors differ",
+        "Splitting a β-carotene molecule in the middle can yield two molecules of retinal. For α-carotene and β-cryptoxanthin only one half can do so. The precursors also need to be released from food, absorbed and converted. The factors account for these steps approximately. They cannot tell you how much retinol a particular person will make after this meal."
+      ],
+      [
+        "A second scale on labels",
+        "European food labels may use retinol equivalents, abbreviated RE. The European Food Safety Authority (EFSA) equates 1 µg RE with 1 µg of retinol, 6 µg of β-carotene or 12 µg of other precursors such as α-carotene. The Finnish Food Authority, for example, recommends these factors for labelling. Check which convention a table uses before adding figures from different sources."
+      ]
+    ],
+    "example": [
+      "The same meal on two scales",
+      "Our fictional serving supplies 100 µg of retinol, 1,200 µg of β-carotene and 600 µg of α-carotene. On the RAE scale this gives 100 + 1,200 ÷ 12 + 600 ÷ 24 = 100 + 100 + 25 = 225 µg RAE. On the RE scale the same serving gives 100 + 1,200 ÷ 6 + 600 ÷ 12 = 350 µg RE. Only the weighting of the precursors has changed."
+    ],
+    "check": [
+      "A table gives 200 µg RE. Can you always halve the figure to convert it to µg RAE? Consider pure retinol and dietary β-carotene separately.",
+      "An amount of 200 µg of retinol gives 200 on either scale. If all the activity comes from 1,200 µg of dietary β-carotene, the results are 200 µg RE and 100 µg RAE. For a mixture you need to know how much comes from retinol and how much from precursors."
+    ],
+    "related": [
+      [
+        "Molecular symmetry",
+        "The two ends of β-carotene have the same ring structure. In α-carotene the position of a double bond differs in one ring. This helps explain why the two halves differ in vitamin A activity after cleavage."
+      ]
+    ],
+    "sources": [
+      [
+        "German Nutrition Society · Retinol and its precursors (in German)",
+        "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-vitamin-a"
+      ],
+      [
+        "NIH · Expressing vitamin A activity in RAE",
+        "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+      ],
+      [
+        "Finnish Food Authority · Retinol equivalents in nutrition labelling",
+        "https://www.ruokavirasto.fi/en/foodstuffs/food-sector/food-information/labelling/nutrition-labelling/vitamin-a-reporting/"
+      ]
+    ]
+  },
+  {
+    "id": "reference",
+    "short": "Nutrient requirements",
+    "title": "Why can a reference intake be higher than the average requirement?",
+    "lead": "Imagine ten people with different requirements for a vitamin. An amount that is enough for exactly five of them falls short for the other five. How would you choose an amount that covers almost everyone?",
+    "body": "Here the requirement is the daily intake needed over time to meet a specified criterion. An example might be sufficient activity of a particular vitamin-dependent enzyme. The requirement, the amount actually eaten and the reference value on a label answer different questions.",
+    "steps": [
+      [
+        "The halfway point",
+        "EFSA calls the amount that meets the needs of half a defined group of healthy people the average requirement, or AR. Consider a fictional vitamin with a mean requirement of 50 mg a day. We assume requirements are distributed symmetrically around 50, with the most frequent values close to the middle."
+      ],
+      [
+        "The spread of requirements",
+        "For this calculation we use a bell-shaped normal distribution. Its standard deviation, or SD, describes how widely individual requirements vary around the mean. Here the SD is 5 mg a day. An intake of 60 mg a day is therefore (60 − 50) ÷ 5 = 2 standard deviations above the mean. The distance from the mean in standard deviations is called a z-score. It is negative below the mean."
+      ],
+      [
+        "An amount for almost everyone",
+        "The population reference intake is abbreviated PRI. When requirements follow a normal distribution, EFSA estimates the PRI as AR + 2 × SD. In this example the result is 50 + 2 × 5 = 60 mg a day. The aim is to cover about 97.5% of the group. At exactly two standard deviations, the mathematical curve gives roughly 97.7%."
+      ],
+      [
+        "When evidence is limited",
+        "Sometimes the average requirement cannot be reliably determined. EFSA may then set an adequate intake, or AI. This can be based on the observed intake of a group whose nutrient status is judged adequate. An AI does not tell us what percentage of people have their needs met at that intake."
+      ]
+    ],
+    "example": [
+      "An intake between the AR and the PRI",
+      "For 55 mg a day the result is z = (55 − 50) ÷ 5 = 1. About 84% of the area under the normal curve lies to the left of this point. In the model, around 84 of every 100 people would therefore require at most 55 mg a day. We still cannot identify the requirement of a particular person."
+    ],
+    "check": [
+      "A second group also has an AR of 50 mg a day. Its SD is 7 mg a day. What PRI does this give and why?",
+      "50 + 2 × 7 = 64 mg a day. Despite the same mean, more people in the second group have requirements far above the midpoint. This raises the PRI."
+    ],
+    "related": [
+      [
+        "Statistics · Area under the normal curve",
+        "The whole area counts as 100%. About 34.1% lies between z = 0 and z = 1. Add the 50% to the left of the midpoint and you get roughly 84.1% up to z = 1."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · From average requirement to population reference intake",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "EFSA · Adequate intake",
+        "https://www.efsa.europa.eu/en/glossary/adequate-intake"
+      ],
+      [
+        "NIST · Areas under the standard normal curve",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "biomarkers",
+    "short": "Biomarkers and B₁₂",
+    "title": "What does an unusual test result tell us about vitamin B₁₂ status?",
+    "lead": "A food diary describes what someone ate. A blood measurement can show how much vitamin B₁₂ is circulating. To check how well a reaction inside cells is working, a different substance can provide valuable information.",
+    "body": "A measurable biological feature that indicates a process in the body is called a biomarker. How informative it is depends on the reaction, other influences on the measurement and the group being studied.",
+    "steps": [
+      [
+        "Intake and vitamin status",
+        "Recalling yesterday’s meals gives an estimate for one day. Usual intake may differ. Even if intake is known precisely, intestinal absorption and existing stores matter. We can measure B₁₂ concentration in blood. From that alone it is hard to tell whether all B₁₂-dependent reactions have enough active vitamin available."
+      ],
+      [
+        "A sign of enzyme activity",
+        "A cell needs vitamin B₁₂ to convert methylmalonyl-CoA. When this step slows, more methylmalonic acid, or MMA, may form. This makes MMA a functional marker. Reduced kidney function can also raise MMA. In the second B₁₂-dependent pathway, homocysteine may rise. Low folate or reduced kidney function can also explain this finding."
+      ],
+      [
+        "How to evaluate a marker",
+        "Consider a fictional procedure that classifies results as positive or negative. Suppose an independent method tells us who actually has the condition. Sensitivity is the proportion of people with the condition who test positive. Specificity is the proportion of people without it who test negative. Both are 90% in this model. These are invented figures, unrelated to the performance of any particular B₁₂ test."
+      ],
+      [
+        "The question after a positive result",
+        "Now we want the proportion of people who actually have the condition among everyone who tested positive. This is called the positive predictive value. To calculate it we also need the proportion of the group who have the condition. This proportion is called prevalence."
+      ]
+    ],
+    "example": [
+      "1,000 people, 10% with the condition",
+      "Of 100 people with the condition, the procedure identifies 90 and misses 10. Of 900 without it, 90% test negative. The remaining 10% give 0.10 × 900 = 90 false positives. Of the 90 + 90 = 180 people with positive results, 90 actually have the condition. The positive predictive value is 90 ÷ 180 = 50%."
+    ],
+    "check": [
+      "What happens to the positive predictive value at 1% prevalence with sensitivity and specificity still at 90%?",
+      "Of 1,000 people, 10 have the condition. The procedure identifies 9 of them. Of the other 990 people, 99 have false positive results. The fraction with the condition among all those who test positive falls to 9 ÷ (9 + 99) ≈ 8.3%."
+    ],
+    "related": [
+      [
+        "Conditional probability",
+        "“Positive among those affected” and “affected among those testing positive” count the same true positives in the numerator. The first denominator includes everyone with the condition. The second includes everyone with a positive result."
+      ]
+    ],
+    "sources": [
+      [
+        "National Cancer Institute · Why one day may poorly reflect usual intake",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/approach/principles.html"
+      ],
+      [
+        "NIH · Vitamin B₁₂, methylmalonic acid and homocysteine",
+        "https://ods.od.nih.gov/factsheets/Vitaminb12-HealthProfessional/"
+      ],
+      [
+        "Sensitivity, specificity and predictive values",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8156826/"
+      ]
+    ]
+  },
+  {
+    "id": "limits",
+    "short": "Upper intake levels",
+    "title": "Why does vitamin B₆ intake from different sources add up?",
+    "lead": "Potatoes are one source of vitamin B₆. A fortified drink and several food supplements might also contain it. To assess a high intake we need to combine the contributions for the same period.",
+    "body": "So far we have often asked how much is enough to meet a requirement. EFSA also investigates the upper end of long-term intake at which adverse effects are unlikely.",
+    "steps": [
+      [
+        "What the upper level describes",
+        "The highest daily intake that is unlikely to pose a health risk over the long term for a particular population group is called the tolerable upper intake level, or UL. Its purpose is to assess the possibility of excessive intake. It sets no target for intake. The amount the body needs to carry out its functions may be far lower."
+      ],
+      [
+        "The evidence for B₆",
+        "High vitamin B₆ intake over an extended period can damage nerves outside the brain and spinal cord. This damage is called peripheral neuropathy. EFSA considered the duration of exposure and uncertainties in the evidence among other factors. In 2023 it set an adult UL of 12 mg of vitamin B₆ a day. This covers all forms of the vitamin and all dietary sources, including fortified foods and food supplements."
+      ],
+      [
+        "Which forms count together",
+        "For vitamin A, the EFSA adult upper level of 3,000 µg RE a day applies to preformed vitamin A. This includes retinol and compounds in which retinol is linked to a fatty acid, called retinyl esters. β-Carotene is a precursor. Its estimated contribution towards meeting requirements falls outside this particular limit. The evidence was insufficient to establish a UL for β-carotene itself."
+      ],
+      [
+        "What exceeding a level means",
+        "A long-term intake above the UL warrants closer investigation of potential risk. Both the amount and the duration matter. One day gives little information about usual intake. A value above the UL also cannot establish by itself that harm has occurred."
+      ]
+    ],
+    "example": [
+      "Three contributions to a daily total",
+      "In a fictional example, food provides an average of 2 mg of B₆ a day. Two other products regularly supply 6 and 5 mg a day. The sum is 2 + 6 + 5 = 13 mg a day. Each individual contribution is below 12 mg. The total is 1 mg a day above the UL."
+    ],
+    "check": [
+      "A table lists 900 µg RE from preformed vitamin A and 500 µg RE from β-carotene. Which total counts for vitamin A activity on the RE scale and which counts towards the UL for preformed vitamin A?",
+      "Vitamin A activity is 900 + 500 = 1,400 µg RE. Of the amounts in this table, 900 µg RE count towards the UL for preformed vitamin A. What matters is which chemical forms the limit covers."
+    ],
+    "related": [
+      [
+        "Risk assessment · Uncertainty factors",
+        "A dose observed in studies rarely translates directly into an upper level for everyone. Uncertainty factors account for issues such as differences in susceptibility and gaps in the evidence on long-term effects."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Establishing and applying tolerable upper intake levels",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11538927/"
+      ],
+      [
+        "EFSA · Vitamin B₆ and the risk of nerve damage",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10189633/"
+      ],
+      [
+        "EFSA · Preformed vitamin A and β-carotene",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11154838/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "The VITAL trial",
+    "title": "Does a higher blood vitamin D level lead to fewer fractures?",
+    "lead": "Vitamin D helps the intestine absorb calcium. This explains one step in bone metabolism. Whether extra vitamin D prevents fractures in a particular group of people is a separate question.",
+    "body": "A fracture is an event that affects people directly. In a study, this type of outcome is called a clinical endpoint. A blood measurement may serve as a substitute, or surrogate, for it. To find out how reliably it reflects the outcome, we need to study both.",
+    "steps": [
+      [
+        "Why comparing blood levels can mislead",
+        "People who exercise outdoors may produce more vitamin D through exposure to sunlight. Physical activity can also affect muscle strength and the chance of falling. So it could help explain an association between vitamin D levels and fractures. A third influence of this kind is called a confounder."
+      ],
+      [
+        "What random assignment achieved in VITAL",
+        "In the US VITAL trial, chance determined who received an extra 2,000 IU of vitamin D₃ daily and who received a matching preparation without the active ingredient, a placebo. Random assignment, or randomisation, balances confounders between groups on average. The 25,871 middle-aged and older participants were not specifically selected for vitamin D deficiency."
+      ],
+      [
+        "A blood measurement and an event",
+        "In the subgroup who provided blood samples after two years, mean 25-hydroxyvitamin D rose in the vitamin D group and fell slightly in the placebo group. Across the whole trial, 1,551 people had a total of 1,991 new fractures. Each person counts only once when calculating the proportion with at least one fracture. Median follow-up was 5.3 years. Half the observation periods lasted at least that long."
+      ],
+      [
+        "When the first fracture occurred",
+        "The published analysis also accounts for time to first fracture and different lengths of follow-up. It compares instantaneous event rates among those still being followed who have yet to experience a fracture in the trial. The ratio of these rates is called the hazard ratio. It was 0.98. The 95% confidence interval gives a range of values compatible with the data. It ran from 0.89 to 1.08 and included 1, corresponding to equal rates. The study found no statistically significant reduction in fractures."
+      ]
+    ],
+    "example": [
+      "Calculating proportions from the participant counts",
+      "With vitamin D₃, 769 of 12,927 people experienced at least one fracture, giving 769 ÷ 12,927 × 100 ≈ 5.949%. With placebo, 782 of 12,944 did so, about 6.041%. Subtracting the placebo proportion from the vitamin D₃ proportion before rounding gives about −0.093 percentage points. Dividing the first proportion by the second gives a crude risk ratio of about 0.985. This calculation leaves out the timing of the fractures."
+    ],
+    "check": [
+      "Does this result prove that vitamin D has no role in bone health in people with a confirmed deficiency?",
+      "The trial compared supplementation with placebo in a broader population. The interval allows for small differences in either direction. A study focused on people with confirmed deficiency would be needed to address that group specifically. Vitamin D still plays its part in calcium absorption. The role of calcium itself in bone leads to the minerals in Lab 08."
+    ],
+    "related": [
+      [
+        "Statistics · Confidence intervals",
+        "Imagine repeating comparable studies many times and calculating the intervals in the same way. Under the model assumptions, about 95% of the intervals would contain the true value. This percentage describes the reliability of the procedure."
+      ],
+      [
+        "Statistics · Median",
+        "Sort the observation periods by length. The median is the middle of this ordered set. One very long observation typically shifts the median less than it shifts the arithmetic mean."
+      ]
+    ],
+    "sources": [
+      [
+        "LeBoff et al. · Vitamin D and incident fractures in VITAL",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9716639/"
+      ],
+      [
+        "Cochrane · Risks and time-to-event outcomes",
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06"
+      ],
+      [
+        "Cochrane · Confidence intervals and interpreting study results",
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15"
+      ]
+    ]
+  }
+]
