@@ -33,7 +33,7 @@
   "status": "In Planung",
   "partTwo": "02 / Anwendung",
   "tools": "Vom Lebensmittel zum Plan",
-  "toolsNote": "Vergleiche Nährwerte von 7.140 Lebensmitteln. Die Planung von Mahlzeiten und Einkäufen folgt in Labor 13.",
+  "toolsNote": "Vergleiche 7.140 Lebensmittel und stelle einen Warenkorb zusammen. Prüfe, welche Nährstoffe er liefert und wie viel bis zu deinen Planwerten fehlt.",
   "footerLinks": "Weiterführende Links",
   "allLabs": "Alle Learning Labs",
   "allLabsUrl": "https://philipp-klinz.net/learning-labs/",
@@ -88,7 +88,7 @@
     ],
     [
       "Nahrungsplanung",
-      "Wie decken verschiedene Gerichte über mehrere Tage den Energie- und Nährstoffbedarf? Welche Zutaten und Mengen gehören für diesen Zeitraum auf die Einkaufsliste?"
+      "Was liefert dein Warenkorb für einen Tag oder eine Woche? Welche Lebensmittel ergänzen deinen Plan und was kommt auf die Einkaufsliste?"
     ]
   ],
   "available": "Interaktiv",

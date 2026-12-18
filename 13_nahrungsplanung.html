@@ -1,0 +1,247 @@
+<!doctype html>
+<!-- Generated from templates/ and locales/. Edit the sources, then run node tools/render-overview.mjs. -->
+<html lang="de" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stelle deinen Warenkorb zusammen und sieh, wie viel er zu deinen Tageszielen beiträgt.">
+  <meta name="theme-color" content="#0b1d23">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Nahrungsplanung – Labor 13 – Ernährung</title>
+  <link rel="alternate" hreflang="de" href="13_nahrungsplanung.html">
+  <link rel="alternate" hreflang="en" href="13_planning.html">
+  <link rel="icon" type="image/svg+xml" href="assets/nutrition-mark.svg">
+  <script src="overview.js"></script>
+  <link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="planning.css">
+  <script defer src="data/bls/catalog.js"></script>
+  <script defer src="data/bls/bcde.js"></script>
+  <script defer src="data/bls/fgh.js"></script>
+  <script defer src="data/bls/kmnp.js"></script>
+  <script defer src="data/bls/qrst.js"></script>
+  <script defer src="data/bls/uvw.js"></script>
+  <script defer src="data/bls/x.js"></script>
+  <script defer src="data/bls/y.js"></script>
+  <script defer src="explorer-model.js"></script>
+  <script defer src="planning-model.js"></script>
+  <script defer src="planning.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="masthead">
+    <div class="wrap toolbar">
+      <a class="brand" data-theme="dark" href="index.html#planning" data-local aria-label="Ernährung · Zur Übersicht">
+        <img src="assets/nutrition-mark.svg" width="44" height="44" alt="">
+        <strong>Ernährung</strong>
+      </a>
+      <details class="language" name="masthead" data-theme="dark">
+        <summary class="mo-btn"><span class="mo-sr-only">Sprache wählen</span><span class="language-name">Deutsch</span><span class="language-code">de</span></summary>
+        <nav aria-label="Sprache wählen">
+          <a href="13_nahrungsplanung.html" lang="de" hreflang="de" aria-current="page">Deutsch</a>
+          <a href="13_planning.html" lang="en" hreflang="en">English</a>
+        </nav>
+      </details>
+      <button class="mo-btn theme" data-theme="dark" type="button" aria-label="Dunkle Darstellung" title="Dunkle Darstellung" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="wrap planning" tabindex="-1">
+    <div class="plan-head">
+      <div class="lab-intro">
+        <p class="label">Labor 13 / Anwendung</p>
+        <h1>Nahrungsplanung</h1>
+        <p>Stelle deinen Warenkorb zusammen und sieh, wie viel er zu deinen Tageszielen beiträgt.</p>
+      </div>
+      <div class="file-actions" id="files" hidden>
+        <input id="file" type="file" accept=".json,application/json" hidden aria-label="JSON importieren">
+        <button id="import" class="mo-btn">JSON importieren</button>
+        <button id="export" class="mo-btn mo-btn-primary">JSON exportieren</button>
+      </div>
+    </div>
+    <noscript><p>Die Berechnung braucht JavaScript. Die Methode und die Datenquellen stehen unten.</p></noscript>
+    <p id="status" role="status" hidden>BLS 4.0 wird geöffnet …</p>
+    <div id="planner" hidden>
+      <button class="mo-btn" type="button" id="toggle-setup" aria-expanded="false" aria-controls="setup">
+        <span>Plan ändern</span><span id="setup-summary"></span>
+      </button>
+      <section id="setup" class="setup" aria-label="Referenzprofil anpassen">
+        <label>Planname<input class="mo-input" type="text" id="plan-name" maxlength="80" placeholder="Mein Wochenplan" autocomplete="off"></label>
+        <label>Tage (1–365)<input class="mo-input" type="number" inputmode="numeric" id="days" required min="1" max="365"></label>
+        <div class="basis">
+          <span>Referenzprofil · 1 Person</span>
+          <button type="button" class="mo-btn" id="settings"><span id="basis-summary"></span><span>Ändern →</span></button>
+        </div>
+        <button class="mo-btn" id="new">Neuer Plan</button>
+      </section>
+      <p class="local-note">Nur in diesem Tab. Zum Speichern vor dem Schließen oder Sprachwechsel als JSON exportieren.</p>
+      <div class="nav-plan" aria-label="Nahrungsplanung" role="group">
+        <button aria-pressed="true" data-view="basket" aria-controls="basket">Warenkorb</button>
+        <button aria-pressed="false" data-view="balance" aria-controls="balance">Bilanz</button>
+        <button aria-pressed="false" data-view="shopping" aria-controls="shopping">Einkaufsliste</button>
+      </div>
+      <div id="workspace" data-view="basket">
+        <section id="basket" aria-labelledby="basket-title">
+          <div class="section-head">
+            <h2 id="basket-title">Warenkorb <span id="item-count"></span></h2>
+            <button type="button" class="mo-btn" id="list-button">Einkaufsliste →</button>
+          </div>
+          <p class="help" id="mass-note">Trage die essbare Menge für den gesamten Zeitraum in Gramm ein. Achte auf „roh“, „gekocht“ und „abgetropft“.</p>
+          <div class="search-panel" role="search" aria-label="Lebensmittel suchen">
+            <label>Lebensmittel suchen<input id="food-query" type="search" class="mo-input" placeholder="Erdäpfel, Linsen, Tofu …" maxlength="100" autocomplete="off"></label>
+            <button type="button" class="mo-btn" id="browse" aria-controls="food-results" aria-expanded="false">Auswahl</button>
+          </div>
+          <div id="food-results" hidden>
+            <div class="line"><small id="found" role="status"></small><button class="plain" id="hide-results">Schließen ×</button></div>
+            <div id="matches"></div>
+            <button id="more" class="mo-btn">Weitere anzeigen</button>
+          </div>
+          <div id="basket-items"></div>
+          <div id="empty-basket">
+            <p>Wähle ein Lebensmittel für den Anfang.</p>
+            <div id="starters"></div>
+            <button id="example" class="plain">Beispiel mit fünf Lebensmitteln laden →</button>
+          </div>
+          <p class="help" id="basket-help" hidden>Ändere die Grammzahl direkt im Warenkorb. Weitere Mengen desselben Eintrags werden addiert.</p>
+          <p class="notice" role="status" id="basket-status"></p>
+          <button id="jump" class="mo-btn mo-btn-primary"></button>
+        </section>
+        <section id="balance" aria-labelledby="balance-title">
+          <div class="summary" data-theme="dark">
+            <div class="section-head">
+              <h2 id="balance-title">Bilanz</h2>
+              <div id="period" role="group" aria-label="Anzeigezeitraum">
+                <button data-daily="false">Gesamt</button>
+                <button data-daily="true">Ø pro Tag</button>
+              </div>
+            </div>
+            <p id="summary-period"></p>
+            <div id="energy"></div>
+            <div id="summary-counts"></div>
+          </div>
+          <div class="balance-filters">
+            <label>Nährstoff suchen<input class="mo-input" type="search" id="nutrient-query" maxlength="60" placeholder="z. B. B1, Calcium"></label>
+            <label>Anzeigen
+              <select id="group" class="mo-select">
+                <option value="all">Alle Werte</option>
+                <option value="open">Offene Ziele</option>
+                <option value="attention">Auffällige Werte</option>
+                <option value="main">Energie und Nährstoffe</option>
+                <option value="vitamins">Vitamine</option>
+                <option value="minerals">Mineralstoffe</option>
+                <option value="limits">Grenzen und weitere Werte</option>
+                <option value="unavailable">Ohne BLS-Daten</option>
+              </select>
+            </label>
+          </div>
+          <p class="help">Wähle einen Wert, um seine Quellen im Warenkorb und passende Ergänzungen zu sehen.</p>
+          <div id="totals"></div>
+        </section>
+      </div>
+      <section id="shopping" hidden aria-labelledby="shop-title">
+        <div class="section-head">
+          <h2 id="shop-title">Einkaufsliste</h2>
+          <div class="line">
+            <button class="mo-btn" id="return">Zum Plan</button>
+            <button class="mo-btn mo-btn-primary" id="print">Drucken</button>
+          </div>
+        </div>
+        <p id="shop-name"></p>
+        <p class="help">Die Grammangaben beziehen sich auf die geplante Zubereitung. Notiere bei Bedarf die Einkaufsmenge, etwa „2 Dosen“. Abhaken ändert die Nährwerte nicht.</p>
+        <p class="label" id="shop-count" role="status"></p>
+        <div id="shop-items"></div>
+      </section>
+    </div>
+
+    <dialog id="profile-dialog" aria-labelledby="profile-title">
+      <form id="profile-form">
+        <div class="section-head"><h2 id="profile-title">Referenzprofil anpassen</h2><button class="mo-btn" type="button" data-close>Abbrechen</button></div>
+        <p class="help">Die Vorgabe ist ein Beispiel für eine gesunde erwachsene Person. Die EFSA-Gruppenwerte gelten hier für 18 bis 79 Jahre, außerhalb von Schwangerschaft und Stillzeit.</p>
+        <div class="profile-fields">
+          <label>Referenzgruppe
+            <select id="person" class="mo-select">
+              <option value="men">Männer</option>
+              <option value="pre">Frauen vor der Menopause</option>
+              <option value="post">Frauen nach der Menopause</option>
+            </select>
+          </label>
+          <label>Alter (Jahre)
+            <select id="age" class="mo-select">
+              <option value="18">18–24</option><option value="25">25–29</option>
+              <option value="30">30–39</option><option value="40">40–49</option>
+              <option value="50">50–59</option><option value="60">60–69</option>
+              <option value="70">70–79</option>
+            </select>
+          </label>
+          <label>Bezugsgewicht für Protein (kg)<input class="mo-input" id="kg" type="number" min="1" max="500" step="any" inputmode="decimal" required></label>
+          <label>Phytat für Zink (mg/Tag)
+            <select class="mo-select" id="phytate">
+              <option>300</option><option>600</option><option>900</option><option>1200</option>
+            </select>
+          </label>
+          <label>Aktivität (PAL)
+            <select class="mo-select" id="pal">
+              <option value="1.4">1,4 · wenig aktiv</option><option value="1.6">1,6 · mäßig aktiv</option>
+              <option value="1.8">1,8 · aktiv</option><option value="2">2,0 · sehr aktiv</option>
+            </select>
+          </label>
+          <label>Eigene Energie (kcal/Tag)<input id="kcal" class="mo-input" type="number" inputmode="numeric" min="1" max="20000" placeholder="Automatisch"></label>
+        </div>
+        <p class="help">Die Energietabelle verwendet Alter, Gruppe und Aktivität. Ein eigener Wert ersetzt diese Schätzung. Das Gewicht fließt nur in die Proteinrechnung ein.</p>
+        <p class="help">Phytat aus Vollkorn, Hülsenfrüchten und Samen kann die Zinkaufnahme verringern. Vergleiche die vier EFSA-Szenarien. Der BLS erfasst die Phytatzufuhr nicht.</p>
+        <div class="line"><strong id="preview-energy"></strong><button type="submit" class="mo-btn mo-btn-primary">Übernehmen</button></div>
+      </form>
+    </dialog>
+    <dialog id="detail" aria-labelledby="nutrient-title">
+      <div class="section-head"><h2 id="nutrient-title"></h2><button type="button" class="mo-btn" data-close>Schließen ×</button></div>
+      <div id="detail-body"></div>
+    </dialog>
+    <dialog id="confirm" aria-labelledby="confirm-title">
+      <h2 id="confirm-title">Aktuellen Plan ersetzen?</h2><p id="confirm-copy"></p>
+      <div class="line"><button class="mo-btn" type="button" data-close autofocus>Abbrechen</button><button type="button" class="mo-btn mo-btn-primary" id="accept">Ersetzen</button></div>
+    </dialog>
+    <div class="method">
+      <details>
+        <summary>Wie lese ich die Bilanz?</summary>
+        <h3>Was bedeutet 100 %?</h3>
+        <p>Du vergleichst eine geplante Zufuhr mit einem Gruppenwert. 100 % bedeutet, dass der rechnerische Planwert erreicht ist. Ob dein Körper ausreichend versorgt ist, lässt sich daraus allein nicht ableiten. Bei Bereichen beziehen sich die Prozente auf das untere Ende. Bei Grenzen zeigt der Balken, wie weit du die Grenze ausschöpfst.</p><p>Ein „≥“ markiert die bekannte Teilsumme. Bei Spuren, Messgrenzen und fehlenden Daten bleibt die genaue Menge offen. Tagesmittel können einzelne Spitzen verdecken. Präparate sind nicht erfasst. Eine Obergrenze ist kein Ziel. Für manche Nährstoffe gibt es keine passende Obergrenze für Lebensmittel.</p>
+        <h3>Wie wird gerechnet?</h3>
+        <p>Die Werte pro 100 g werden mit der essbaren Menge in Gramm multipliziert und durch 100 geteilt. Der Plan summiert die Beiträge über alle Tage. Bei 200 g gekochten Linsen ergeben 9,083 g Protein pro 100 g zum Beispiel 18,166 g. Bei sieben Tagen sind das im Mittel etwa 2,60 g Protein pro Tag.</p><p>Die Planmengen für Fett und Kohlenhydrate beziehen sich auf die Zielenergie. Die Einkaufsliste führt dieselben Lebensmittel und Gewichte wie der Warenkorb. Umrechnungen in Rohgewicht, Packungen oder Milliliter hängen vom Produkt ab. Ergänzungen zeigen rechnerische Mengen für die ganze Laufzeit. Teile die Lücke auf mehrere Lebensmittel auf.</p>
+        <h3>Was speichert die JSON-Datei?</h3>
+        <p>Die Datei enthält Name, Tage, Referenzprofil, Tageswerte, Rechenbasis, Einstellungen, BLS-Codes, Mengen, Einkaufsnotizen und Häkchen. Beim Import berechnet das Labor die Tageswerte und die Bilanz aus den Eingaben neu. Die Datei bleibt bei dir. Wer sie erhält, kann auch die Profilangaben lesen.</p>
+        <a href="11_naehrstoffbedarf.html#planning" data-local target="_blank" rel="noopener">Labor 11 · Nährstoffbedarf ↗</a>
+        <a href="12_lebensmittel.html" data-local target="_blank" rel="noopener">Labor 12 · Lebensmittel-Explorer ↗</a>
+      </details>
+      <details>
+        <summary>Quellen und Rechenbasis</summary>
+        <p lang="de">Max Rubner-Institut (2025): <a href="https://doi.org/10.25826/Data20251217-134202-0" target="_blank" rel="noopener">Bundeslebensmittelschlüssel (BLS), Version 4.0 — Deutsche Nährstoffdatenbank</a>. Karlsruhe. DOI: 10.25826/Data20251217-134202-0 · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener">CC BY 4.0</a></p>
+        <p>Die BLS-Tabellen sind für die lokale Suche komprimiert. Auswahl, Suchbegriffe, Umrechnungen und Summen stammen aus dem Labor. Jod beruht auf dem BLS-Eintrag für Iodid. Vitamin K wird mit K1 verglichen. Selen und Cholin fehlen im BLS 4.0.</p>
+        <p>Die EFSA-Tabellen liefern Gruppenmittel, Referenzbereiche, empfohlene und angemessene Zufuhrmengen. Für Salz, Natrium und gesättigte Fettsäuren gelten die WHO-Vorgaben. Der Vergleich prüft ausgewählte Grenzen der längerfristigen Gesamtzufuhr. Er deckt keine individuellen medizinischen Anforderungen ab.</p>
+        <ul>
+          <li><a href="https://www.efsa.europa.eu/sites/default/files/assets/DRV_Summary_tables_jan_17.pdf" target="_blank" rel="noopener">EFSA · Referenzwerte für die EU, Tabellen 1–3, 5, 7, 9 und 11 (2017)</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7009052/" target="_blank" rel="noopener">EFSA · Chlorid (2019)</a></li>
+          <li><a href="https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf" target="_blank" rel="noopener">EFSA · Tolerierbare Höchstmengen und sichere Zufuhrmengen (2025)</a></li>
+          <li><a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener">WHO · Gesunde Ernährung</a></li>
+        </ul>
+      </details>
+    </div>
+    <script type="application/json" id="plan-copy">{"error":"Die Daten konnten nicht geladen werden. Öffne die vollständige Seite in einem aktuellen Browser.","preset":"Beispiel","day":"Tag","days":"Tage","kcalDay":"kcal/Tag","grams":"Menge (g)","add":"Hinzufügen","remove":"Entfernen","addSuccess":"Hinzugefügt","showing":"Angezeigt","of":"von","none":"Keine Treffer","note":"Einkaufsnotiz","noteExample":"z. B. 2 Dosen","checked":"abgehakt","empty":"Der Warenkorb ist leer.","saved":"JSON-Datei erstellt. Bewahre sie für den nächsten Import auf.","ask":"Ungespeicherte Eingaben gehen verloren. Exportiere den bisherigen Plan bei Bedarf zuerst.","loaded":"Plan importiert und neu berechnet.","invalid":"Prüfe die markierten Eingabefelder.","sampleNote":"Beispielmengen für den Einstieg. Ergänze weitere Lebensmittel für den Zeitraum.","period":"Gesamt für","average":"Tagesmittel über","left":"offen","unknown":"unvollständig","alerts":"prüfen","perDay":"pro Tag","details":"Darin enthalten","suggest":"Ergänzungen vergleichen","gapNote":"Rechnerische Zusatzmenge für die gesamte Lücke. Du kannst einen Teil übernehmen. Die Mengen sind keine Verzehrempfehlungen.","unknownNote":"Mindestens eine Angabe fehlt oder ist nicht beziffert. Deshalb lässt sich keine genaue Restmenge berechnen.","unavailableNote":"Der BLS 4.0 liefert dafür keine Werte. Eine Deckung lässt sich aus dieser Datenbank nicht ermitteln.","plant":"Pflanzliche Auswahl","basket":"Nur im Warenkorb","sort":"Sortieren nach","density":"Viel pro 100 g","energy":"Wenig zusätzliche kcal","several":"Mehrere Ziele","scope":"Standardmäßig aus den 87 Alltagslebensmitteln. „Pflanzlich“ beschränkt die Auswahl auf redaktionell ausgewählte Einträge. „Mehrere Ziele“ zählt weitere offene Werte, zu denen 100 g mindestens 10 % eines Tagesziels beitragen.","noMatch":"Keine passende Ergänzung in dieser Auswahl. Ändere die Filter oder suche direkt im Warenkorb.","fullGap":"Für die gesamte Lücke","portion":"Davon hinzufügen (g)","also":"Weitere Ziele","overEnergy":"Über dem Energieplan","check":"Grenzen prüfen","remaining":"Verbleibend","atMax":"Keine weitere Menge möglich.","known":"Bekannt","missingValue":"Keine Menge angegeben","trace":"Spuren","ul":"UL · Tolerierbare Höchstmenge","safe":"Sichere Zufuhrmenge (kein UL)","threshold":"Der Grenzvergleich gilt für das Tagesmittel. Einzelne Tage und weitere Quellen können davon abweichen.","errors":{"format":"Keine gültige Plan-JSON. Der aktuelle Plan bleibt erhalten.","version":"Planformat, Rechenbasis oder BLS-Version passen nicht zu diesem Labor.","settings":"Ungültige Planeinstellungen. Der aktuelle Plan bleibt erhalten.","items":"Unbekanntes oder doppeltes Lebensmittel, ungültige Menge oder Einkaufsnotiz.","size":"Die JSON-Datei darf höchstens 2 MB groß sein.","quantity":"Die Gesamtmenge muss zwischen 1 und 1.000.000 ganzen Gramm liegen."},"groups":{"main":"Energie und Nährstoffe","vitamins":"Vitamine","minerals":"Mineralstoffe","limits":"Grenzen und weitere Werte","unavailable":"Ohne BLS-Daten"},"status":{"open":"Offen","met":"Erreicht","surplus":"Über Plan","unknown":"Unvollständig","ul":"Über UL","safe":"Über sicherer Zufuhr","aboveLimit":"Grenze prüfen","aboveRange":"Über Bereich","within":"Innerhalb","info":"Ohne Ziel"},"types":{"energy":"Planenergie","ai":"Angemessene Zufuhr (AI)","pri":"Referenzzufuhr für die Bevölkerung (PRI)","range":"Referenzbereich für die Zufuhr","limit":"Orientierungsgrenze","adequate":"Sichere und angemessene Zufuhr","info":"Nur zur Information"},"names":{"ENERCC":"Energie","PROT625":"Protein","FAT":"Fett","CHO":"Kohlenhydrate","FIBT":"Ballaststoffe","WATER":"Gesamtwasser","F18:2CN6":"Linolsäure","F18:3CN3":"α-Linolensäure","EPA_DHA":"EPA + DHA","VITA":"Vitamin A · RE","THIA":"B1 · Thiamin","RIBF":"B2 · Riboflavin","NIAEQ":"B3 · Niacin-Äquivalente","PANTAC":"B5 · Pantothensäure","VITB6":"Vitamin B6","BIOT":"B7 · Biotin","FOL":"B9 · Folat-Äquivalente","VITB12":"Vitamin B12","VITC":"Vitamin C","VITD":"Vitamin D","VITE":"Vitamin E","VITK1":"Vitamin K1","CA":"Calcium","FE":"Eisen","MG":"Magnesium","K":"Kalium","P":"Phosphor","ZN":"Zink","ID":"Jod · Iodid","CU":"Kupfer","MN":"Mangan","MO":"Molybdän","CLD":"Chlorid","NACL":"Salz","NA":"Natrium","FASAT":"Gesättigte Fettsäuren","RETOL":"Retinol","FD":"Fluorid","SUGAR":"Gesamtzucker","ALC":"Alkohol","SELENIUM":"Selen","CHOLINE":"Cholin"},"notes":{"ENERCC":"EFSA-Gruppenmittel nach Alter, Referenzgruppe und PAL oder dein eigener Planwert. Die Zahlen sind Schätzungen.","PROT625":"0,83 g pro kg Bezugsgewicht und Tag. Der BLS berechnet Protein aus dem Stickstoffgehalt.","CHO":"45–60 % der Planenergie, umgerechnet mit 4 kcal/g. Verfügbare Kohlenhydrate ohne Ballaststoffe.","FAT":"20–35 % der Planenergie, umgerechnet mit 9 kcal/g.","WATER":"Wasser aus Lebensmitteln und Getränken zusammen. 1.000 g Wasser entsprechen ungefähr einem Liter.","F18:2CN6":"4 % der Planenergie bei 9 kcal/g.","F18:3CN3":"0,5 % der Planenergie bei 9 kcal/g.","EPA_DHA":"Summe aus Eicosapentaensäure und Docosahexaensäure. Pflanzliche α-Linolensäure wird separat erfasst.","THIA":"0,1 mg pro Megajoule Planenergie.","NIAEQ":"1,6 mg Niacin-Äquivalente pro Megajoule Planenergie.","VITD":"Der Schätzwert setzt eine minimale körpereigene Bildung in der Haut voraus.","VITA":"Retinol-Äquivalente umfassen auch Provitamin A. Für die Obergrenze zählt vorgebildetes Vitamin A, siehe Retinol.","VITK1":"Die EFSA stützt den Vergleich auf Phyllochinon (K1).","ZN":"Der Referenzwert hängt von der gewählten Phytatmenge ab.","CLD":"Chlorid stammt oft aus Salz. Ergänze Salz nicht allein aufgrund dieser Anzeige.","NACL":"Die WHO empfiehlt weniger als 5 g Salz am Tag. Salz und Natrium beschreiben denselben Anteil aus zwei Blickwinkeln.","NA":"Die WHO empfiehlt weniger als 2.000 mg Natrium am Tag. Der BLS berechnet das Salzäquivalent aus Natrium.","FASAT":"Höchstens 10 % der Energie. Die Anzeige rechnet mit der geplanten Energiemenge und 9 kcal/g.","FD":"Die sichere Zufuhr bezieht sich auf alle Quellen, einschließlich verschluckter Zahnpflegeprodukte.","SUGAR":"Der BLS weist Gesamtzucker aus. Daraus lässt sich die Menge freier Zucker nicht zuverlässig bestimmen.","ALC":"Angezeigt wird die Menge Ethanol. Es gibt kein Zufuhrziel."},"useAmount":"Menge einsetzen"}</script>
+  </main>
+  <footer data-theme="dark">
+    <div class="wrap footer-inner">
+      <p class="footer-signature" lang="en">STATIC BY DESIGN · OPEN ACCESS · OPEN SOURCE<br>NO ACCOUNTS · NO TRACKING</p>
+      <nav class="footer-links" aria-label="Weiterführende Links">
+        <a href="https://philipp-klinz.net/learning-labs/">Alle Learning Labs <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/philippklinz/lab-nutrition-plan" lang="en">Source <span aria-hidden="true">↗</span></a>
+        <a href="https://philipp-klinz.net/modern-objectivity-style/" lang="en">Modern Objectivity <span aria-hidden="true">↗</span></a>
+        <a href="LICENSE" rel="license">GPL v2.0</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
