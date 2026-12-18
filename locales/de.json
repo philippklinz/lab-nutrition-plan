@@ -34,9 +34,9 @@
   "partTwo": "02 / Anwendung",
   "tools": "Vom Lebensmittel zum Plan",
   "toolsNote": "Zwei weitere Unterlabore verbinden die Nährwerte einzelner Lebensmittel mit dem Bedarf über mehrere Tage.",
-  "source": "Quellcode",
-  "top": "Nach oben",
-  "footer": "Ernährung / Laborübersicht",
+  "footerLinks": "Weiterführende Links",
+  "allLabs": "Alle Learning Labs",
+  "allLabsUrl": "https://philipp-klinz.net/learning-labs/",
   "topics": [
     [
       "Verdauung",

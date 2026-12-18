@@ -34,9 +34,9 @@
   "partTwo": "02 / Application",
   "tools": "From food to a meal plan",
   "toolsNote": "Two further labs will relate the nutrients in individual foods to nutritional needs over several days.",
-  "source": "Source",
-  "top": "Back to top",
-  "footer": "Nutrition / Lab overview",
+  "footerLinks": "Further links",
+  "allLabs": "All Learning Labs",
+  "allLabsUrl": "https://philipp-klinz.net/learning-labs/en.html",
   "topics": [
     [
       "Digestion",

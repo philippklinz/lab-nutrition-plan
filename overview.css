@@ -71,7 +71,7 @@ main:focus { outline-offset: -3px !important; }
   background: var(--mo-surface);
 }
 .language nav { min-width: 100%; }
-.language a, footer a {
+.language a {
   display: flex;
   align-items: center;
   min-height: var(--mo-control-height);
@@ -80,7 +80,7 @@ main:focus { outline-offset: -3px !important; }
   color: var(--mo-rail-text);
   text-decoration: none;
 }
-.language a:is(:hover, :focus-visible), footer a:hover { background: var(--mo-surface-2); text-decoration: underline; }
+.language a:is(:hover, :focus-visible) { background: var(--mo-surface-2); text-decoration: underline; }
 .language [aria-current] { color: var(--mo-accent-active); box-shadow: inset 3px 0 currentColor; }
 .chapter-menu summary { justify-content: space-between; width: 20rem; }
 .chapter-menu[open] summary { border-color: var(--mo-accent); }
@@ -124,7 +124,7 @@ main:focus { outline-offset: -3px !important; }
   gap: clamp(2rem, 5vw, 4.5rem);
   padding-block: clamp(3rem, 5vw, 4.75rem);
 }
-.label, .meta, .figure-legend, footer span {
+.label, .meta, .figure-legend {
   font: 700 .75rem/1.5 var(--mo-mono);
   letter-spacing: .08em;
   text-transform: uppercase;
@@ -220,8 +220,31 @@ h3 { font-size: 1.5rem; margin-bottom: .65rem; hyphens: auto; }
 .compact .blurb { padding: 0; display: grid; gap: 1.5rem; grid-template-columns: 1fr 2fr; }
 .compact h3 { font-size: 1.1875rem; margin: 0; }
 footer { border-top: 1px solid var(--mo-border); }
-footer .toolbar { flex-wrap: wrap; }
-footer span { color: var(--mo-rail-muted); margin-inline-end: auto; }
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  padding-block: 1rem;
+}
+.footer-signature {
+  flex: 1 1 34ch;
+  margin: 0;
+  color: var(--mo-rail-muted);
+  font: .6875rem/1.8 var(--mo-mono);
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-inline-start: auto; }
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: var(--mo-control-height);
+  padding-inline: .5rem;
+  text-decoration: none;
+  font: 700 .875rem/1.3 var(--mo-font);
+  color: var(--mo-rail-text);
+}
+.footer-links a:is(:hover, :focus-visible) { text-decoration: underline; color: var(--mo-accent-active); }
 
 @media (min-width: 68rem) {
   .learning .catalog:not(.compact) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
@@ -258,8 +281,7 @@ footer span { color: var(--mo-rail-muted); margin-inline-end: auto; }
   .brand { gap: .4rem; font-size: 1rem; }
   .masthead summary { padding-inline: .5rem; }
   .plate text { font-size: clamp(16px, calc(40px - 4.7vw), 22px); }
-  footer span { flex-basis: 100%; }
-  footer a { padding-inline: 0 1rem; }
+  .footer-links { margin-inline-start: 0; }
 }
 @media (max-width: 30rem) {
   .toolbar:has(.chapter-menu) .brand { min-width: var(--mo-control-height); }
