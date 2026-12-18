@@ -1,0 +1,498 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Eine Klasse prüft die Angaben auf Getränkeflaschen. Welche Fragen kann ein Etikett beantworten? Die Produkte sind erfunden. X steht für einen ausgedachten Nährstoff. Erkläre bei den offenen Aufgaben, wie du auf deine Antwort kommst.",
+    "tasks": [
+      {
+        "chapter": "need",
+        "prompt": "Mira sagt nach dem Frühstück, sie habe 6 mg X gegessen. Leo antwortet, dann brauche ihr Körper wohl 6 mg. Was weiß Mira über ihr Frühstück? Was müsste man für Leos Aussage wissen?",
+        "rubric": [
+          "Ich benenne die 6 mg als Menge im verzehrten Essen.",
+          "Ich erkläre, was mit Bedarf gemeint ist und warum die Angabe zum Frühstück dafür nicht reicht."
+        ],
+        "solution": "Mira kennt die Zufuhr bei dieser Mahlzeit. Für den Bedarf müsste man wissen, wie viel X ihr Körper auf Dauer braucht, um eine bestimmte Aufgabe zu erfüllen. Das kann man an einem Frühstück allein nicht ablesen."
+      },
+      {
+        "chapter": "units",
+        "prompt": "Zwei Gruppen schreiben die Menge X im selben Glas in verschiedenen Einheiten auf. Die erste nennt 3 mg. Welche Angabe der zweiten Gruppe passt dazu?",
+        "options": [
+          "30 µg",
+          "300 µg",
+          "3 000 µg",
+          "30 000 µg"
+        ],
+        "correct": 2,
+        "solution": "Ein Milligramm sind 1 000 Mikrogramm. In der kleineren Einheit braucht man für die gleiche Menge eine größere Zahl. 3 × 1 000 µg ergeben 3 000 µg."
+      },
+      {
+        "chapter": "portion",
+        "prompt": "Auf einer Flasche steht „18 mg Vitamin C je 100 mL“. Wie viele Milligramm Vitamin C stecken in einem Glas mit 300 mL dieses Getränks?",
+        "answer": 54,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "Das Glas enthält dreimal 100 mL. Deshalb enthält es 3 × 18 mg = 54 mg Vitamin C."
+      },
+      {
+        "chapter": "absorption",
+        "prompt": "Zwei Mahlzeiten liefern je 8 mg X. Bei A gelangt die Hälfte davon durch die Darmwand, bei B ein Viertel. Was lässt sich daraus schließen?",
+        "options": [
+          "Bei A gelangen 4 mg hindurch, bei B 2 mg.",
+          "Bei beiden gelangen 8 mg hindurch.",
+          "Bei A gelangen 2 mg hindurch, bei B 4 mg.",
+          "Bei B muss der Körper doppelt so viel X brauchen."
+        ],
+        "correct": 0,
+        "solution": "Die Hälfte von 8 mg sind 4 mg, ein Viertel sind 2 mg. Bei gleicher Menge im Essen gelangt hier unterschiedlich viel X in den Körper. Wie viel der Körper benötigt, bleibt offen."
+      },
+      {
+        "chapter": "stores",
+        "prompt": "Ein Speicher enthält morgens 12 mg X. Die Tabelle zeigt, wie viel in den nächsten zwei Tagen hinzukommt und wie viel den Speicher verlässt. Wie viel enthält er am ersten und am zweiten Abend? Erkläre, wohin der Überschuss des zweiten Tages geht.",
+        "table": [
+          [
+            "Tag",
+            "Zugang",
+            "Abgang"
+          ],
+          [
+            "1",
+            "2 mg",
+            "4 mg"
+          ],
+          [
+            "2",
+            "6 mg",
+            "4 mg"
+          ]
+        ],
+        "rubric": [
+          "Ich berechne den Vorrat am ersten Abend.",
+          "Ich rechne mit diesem Vorrat weiter und erkläre, was die zusätzlichen 2 mg ausgleichen."
+        ],
+        "solution": "Am ersten Abend bleiben 12 + 2 − 4 = 10 mg. Der zweite Tag beginnt daher mit 10 mg. Abends sind es 10 + 6 − 4 = 12 mg. Die 2 mg Überschuss am zweiten Tag füllen genau die Lücke vom ersten Tag."
+      },
+      {
+        "chapter": "stages",
+        "prompt": "Ein wachsendes Kind und ein Erwachsener essen vom selben Brot. Was erklärt, weshalb man für beide in unterschiedlichen Zeilen einer Tabelle zum Bedarf nachschaut?",
+        "options": [
+          "Das Brot enthält je nach Alter der Person verschieden viele Nährstoffe.",
+          "Für Kinder gilt immer genau die Hälfte des Werts für Erwachsene.",
+          "Nur Erwachsene müssen Stoffe ersetzen, die ihr Körper verliert.",
+          "Beim Wachsen braucht der Körper auch Baustoffe für neues Gewebe."
+        ],
+        "correct": 3,
+        "solution": "Beide Körper müssen Verluste ersetzen. Beim Wachsen kommt der Aufbau von neuem Gewebe hinzu. Die passende Altersgruppe hilft, solche Unterschiede zu berücksichtigen."
+      },
+      {
+        "chapter": "usual",
+        "prompt": "In einem Heft stehen für drei Tage 4, 10 und 4 mg X. Welcher Tagesdurchschnitt ergibt sich? Weshalb könnte der Durchschnitt über das ganze Jahr anders ausfallen?",
+        "rubric": [
+          "Ich berechne den Durchschnitt für die drei Tage.",
+          "Ich nenne einen Grund, weshalb diese Tage das Jahr schlecht vertreten könnten."
+        ],
+        "solution": "Zusammen sind es 18 mg, verteilt auf drei Tage also 6 mg pro Tag. Vielleicht stammen die Einträge von einer Klassenfahrt mit anderem Essen als zu Hause. Für das Jahr fehlen dann viele typische Tage."
+      },
+      {
+        "chapter": "records",
+        "prompt": "Die Klasse möchte herausfinden, an wie vielen Tagen die Kinder in den letzten vier Wochen Bohnen gegessen haben. Welche Frage liefert dafür die passendste Angabe?",
+        "options": [
+          "Wie groß war gestern deine Portion Bohnen?",
+          "An wie vielen Tagen der letzten vier Wochen hast du Bohnen gegessen?",
+          "Wie oft möchtest du nächste Woche Bohnen essen?",
+          "Welche Bohnensorte magst du am liebsten?"
+        ],
+        "correct": 1,
+        "solution": "Die zweite Frage erfasst die Tage mit Bohnen im gesuchten Zeitraum. Die Antworten hängen davon ab, wie gut sich alle erinnern. Wie groß die Portionen waren, erfährt die Klasse damit noch nicht."
+      },
+      {
+        "chapter": "sources",
+        "prompt": "Auf dem Zettel steht die Summe aus allen Speisen des Tages mit 11 mg X. Darin stecken schon die 3 mg aus dem Brot. Die Getränke liefern zusätzlich 4 mg X. Wie viele Milligramm X sind es an diesem Tag insgesamt?",
+        "answer": 15,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "Zu den 11 mg aus den Speisen kommen 4 mg aus den Getränken. Das ergibt 15 mg. Wer die 3 mg aus dem Brot noch einmal dazurechnet, zählt das Brot doppelt."
+      },
+      {
+        "chapter": "label",
+        "prompt": "Auf dem Etikett steht für ein Glas „100 %“ bei Vitamin C. Die Vergleichsmenge auf EU-Etiketten für Erwachsene beträgt 80 mg. Zwei Kinder teilen sich das Glas genau zur Hälfte. Wie viel bekommt jedes Kind? Ist das genau die Hälfte dessen, was jedes Kind braucht?",
+        "rubric": [
+          "Ich berechne die Vitaminmenge pro halbem Glas.",
+          "Ich unterscheide die Vergleichsmenge auf dem Etikett vom Bedarf eines Kindes."
+        ],
+        "solution": "Das ganze Glas enthält 80 mg Vitamin C, jedes halbe Glas also 40 mg. Das sind 50 % der Vergleichsmenge für Erwachsene. Wie viel jedes Kind selbst braucht, kann das Etikett nicht verraten."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Leite aus Messwerten ab, welche Zufuhr eine bestimmte Aufgabe erfüllt. Entscheide, welche Vergleiche für Gruppen sinnvoll sind. Zeige bei offenen Rechnungen den Rechenweg mit Einheiten. Die Daten zu X sind erfunden und gehören zu getrennten Modellen.",
+    "tasks": [
+      {
+        "chapter": "factorial",
+        "prompt": "Im Wachstumsmodell gehen täglich 2,4 mg X aus dem Körper verloren. Hinzu kommen 0,6 mg X pro Tag, die in neuem Gewebe verbleiben sollen. Von der gegessenen Menge gelangen 25 % durch die Darmwand. Welche tägliche Zufuhr deckt im Modell beide Posten genau?",
+        "answer": 12,
+        "tolerance": 0,
+        "unit": "mg/d",
+        "solution": "Im Körper müssen täglich 2,4 + 0,6 = 3,0 mg ankommen. Wenn das ein Viertel der Zufuhr ist, muss diese 3,0 ÷ 0,25 = 12 mg/d betragen. Der Anteil, der im Darm bleibt, ist damit bereits berücksichtigt."
+      },
+      {
+        "chapter": "balance",
+        "prompt": "Ein Team meldet für einen Tag eine Stickstoffbilanz von null. In der ersten Auswertung fehlen die Verluste über die Haut. Rekonstruiere beide Bilanzen. Was lässt sich aus dem Ergebnis über den langfristigen Proteinbedarf ableiten?",
+        "table": [
+          [
+            "Posten",
+            "Stickstoff"
+          ],
+          [
+            "Zufuhr",
+            "12 g"
+          ],
+          [
+            "Urin",
+            "10,5 g"
+          ],
+          [
+            "Stuhl",
+            "1,5 g"
+          ],
+          [
+            "Haut",
+            "0,4 g"
+          ]
+        ],
+        "rubric": [
+          "Ich rechne die Bilanz ohne den fehlenden Posten nach.",
+          "Ich gebe Vorzeichen, Betrag und Einheit der vollständigen Bilanz an.",
+          "Ich begründe, warum daraus kein genauer langfristiger Proteinbedarf folgt."
+        ],
+        "solution": "Ohne die Hautverluste ergeben sich 12 − 10,5 − 1,5 = 0 g Stickstoff. Mit dem zusätzlichen Verlust beträgt die Bilanz −0,4 g Stickstoff an diesem Tag. Weglassen eines Verlusts verschiebt die Bilanz nach oben. Ein einziger Tag bei einer einzigen Zufuhr zeigt weder den Verlauf nach Anpassung noch die Zufuhr, bei der sich die Bilanz langfristig ausgleicht."
+      },
+      {
+        "chapter": "adequate",
+        "prompt": "Für X gibt es nur einen Schätzwert für eine angemessene Zufuhr (AI). Die übliche Zufuhr von 35 % einer Gruppe liegt darunter. Welche Aussage ist durch die Daten gedeckt?",
+        "options": [
+          "Bei genau 35 % ist der Bedarf nicht gedeckt.",
+          "Der AI entspricht dem mittleren Bedarf der Gruppe.",
+          "Der Anteil unter dem AI ist bekannt. Wie viele ihren Bedarf verfehlen, bleibt offen.",
+          "Die anderen 65 % liegen über der sicheren Obergrenze."
+        ],
+        "correct": 2,
+        "solution": "Ein AI beruht etwa auf beobachteten Zufuhrmengen offenbar gesunder Gruppen. Für die Schätzung des Anteils mit unzureichender Zufuhr fehlt hier eine geeignete Bedarfsverteilung. Der AI ist auch keine Obergrenze."
+      },
+      {
+        "chapter": "coverage",
+        "prompt": "Der Bedarf an X sei normalverteilt. Der mittlere Bedarf (AR) liegt bei 15 mg/d, der Variationskoeffizient bei 10 %. Leite mit der Regel für zwei Standardabweichungen die Referenzzufuhr für die Bevölkerung (PRI) ab. Was bedeutet die Fläche rechts von diesem Wert?",
+        "rubric": [
+          "Ich berechne die Standardabweichung aus Mittelwert und Variationskoeffizient.",
+          "Ich leite den PRI mit Einheit her.",
+          "Ich deute die rechte Fläche als Anteil der Bedarfswerte und grenze ihn von einem beobachteten Mangel ab."
+        ],
+        "solution": "Die Standardabweichung ist 0,10 × 15 = 1,5 mg/d. Damit ergibt sich ein PRI von 15 + 2 × 1,5 = 18 mg/d. Unter der Normalverteilung liegen rund 2,3 % der Bedarfswerte darüber. Wer tatsächlich zu wenig erhält, hängt auch von der jeweiligen Zufuhr ab. Einen klinischen Mangel erfasst diese Kurve nicht."
+      },
+      {
+        "chapter": "range",
+        "prompt": "Ein fiktiver Tagesplan liefert 2 400 kcal. Davon stammen 55 % aus verdaulichen Kohlenhydraten. Rechne mit 4 kcal pro Gramm. Wie viele Gramm verdauliche Kohlenhydrate enthält der Plan?",
+        "answer": 330,
+        "tolerance": 0,
+        "unit": "g",
+        "solution": "Die 55 % beziehen sich auf die Energie. 0,55 × 2 400 kcal = 1 320 kcal. Teilt man durch 4 kcal/g, ergeben sich 330 g. Bei anderer Gesamtenergie entspräche derselbe Prozentsatz einer anderen Masse."
+      },
+      {
+        "chapter": "upper",
+        "prompt": "Für X gilt im Beispiel eine tolerierbare obere Zufuhrmenge (UL) von 9 mg/d ausschließlich für zugesetztes X aus angereicherten Lebensmitteln und Ergänzungsmitteln. Eine Person nimmt täglich im Mittel 12 mg natürlich enthaltenes und 4 mg zugesetztes X mit Lebensmitteln auf. Weitere 3 mg stammen aus einem Ergänzungsmittel. Welche Menge vergleichst du mit dem UL?",
+        "options": [
+          "7 mg/d",
+          "19 mg/d",
+          "3 mg/d",
+          "12 mg/d"
+        ],
+        "correct": 0,
+        "solution": "Der Geltungsbereich umfasst hier 4 + 3 = 7 mg/d. Die Gesamtzufuhr beträgt 19 mg/d. Bei einem anderen Stoff kann der UL für die gesamte Zufuhr gelten. Die Obergrenze ist kein Zielwert."
+      },
+      {
+        "chapter": "population",
+        "prompt": "Die Tabelle zeigt die übliche Zufuhr von je fünf Personen in zwei Gruppen. Alle Angaben gelten in mg X pro Tag. Berechne die Gruppenmittel und die Anteile unter 11 mg/d. Wie kann ein Bericht, der nur Mittelwerte nennt, einen wichtigen Unterschied verdecken?",
+        "table": [
+          [
+            "Gruppe",
+            "Zufuhr je Person"
+          ],
+          [
+            "A",
+            "11, 11, 12, 13, 13"
+          ],
+          [
+            "B",
+            "5, 9, 12, 16, 18"
+          ]
+        ],
+        "rubric": [
+          "Ich berechne beide Mittelwerte.",
+          "Ich nenne für beide Gruppen den Anteil unter 11 mg/d.",
+          "Ich begründe anhand der Verteilung, warum der Mittelwert dafür nicht genügt."
+        ],
+        "solution": "In A und B ergeben sich je 60 mg/d für fünf Personen, im Mittel also 12 mg/d. In A liegen 0 von 5 Personen unter 11 mg/d, in B sind es 2 von 5 oder 40 %. In B gleichen hohe Werte die niedrigen rechnerisch aus. Die Zahl der Personen unter der Schwelle kann man aus dem Mittelwert allein nicht ablesen."
+      },
+      {
+        "chapter": "bias",
+        "prompt": "Ein Programm verbucht für jede Mahlzeit die ganze servierte Portion. Tatsächlich bleibt immer ein Viertel jeder gleichmäßig gemischten Portion übrig. Was bewirkt ein längeres Protokoll mit derselben Methode?",
+        "options": [
+          "Die Abweichung wechselt täglich das Vorzeichen.",
+          "Nach vier Tagen gleicht sich das fehlende Viertel aus.",
+          "Der Mittelwert bleibt um ein Viertel der gegessenen Menge zu hoch.",
+          "Die erfasste Menge bleibt um ein Drittel der gegessenen Menge zu hoch."
+        ],
+        "correct": 3,
+        "solution": "Von vier Teilen werden drei gegessen, das Programm zählt vier. Der Fehler ist ein Teil von drei gegessenen Teilen, also ein Drittel. Bezogen auf die servierte Menge wäre es ein Viertel. Durch Wiederholen verschwindet dieser systematische Fehler nicht."
+      },
+      {
+        "chapter": "protein",
+        "prompt": "Für die Proteinzufuhr gesunder Erwachsener nennt die EFSA (2012) einen mittleren Bedarf von 0,66 g und eine Referenzzufuhr für die Bevölkerung (PRI) von 0,83 g je kg Körpergewicht und Tag. Welchem Tageswert entspricht der PRI bei einer fiktiven Körpermasse von 80 kg?",
+        "answer": 66.4,
+        "tolerance": 0,
+        "unit": "g/d",
+        "solution": "Der höhere der beiden Werte ergibt 0,83 g/(kg · d) × 80 kg = 66,4 g/d. Mit dem mittleren Bedarf ergäben sich 52,8 g/d. Beide Rechnungen skalieren Gruppenwerte auf eine Körpermasse. Der genaue Bedarf einer einzelnen Person ist damit noch unbekannt."
+      },
+      {
+        "chapter": "response",
+        "prompt": "Ein Team vergleicht die mittlere Aktivität eines Enzyms bei vier Zufuhrmengen. Bei welcher kleinsten getesteten Menge wird das höchste beobachtete Mittel erreicht? Belegt das den genauen Bedarf jeder Person in der Gruppe?",
+        "table": [
+          [
+            "X in mg/d",
+            "Aktivität in Einheiten"
+          ],
+          [
+            "4",
+            "10"
+          ],
+          [
+            "8",
+            "19"
+          ],
+          [
+            "12",
+            "23"
+          ],
+          [
+            "16",
+            "23"
+          ]
+        ],
+        "rubric": [
+          "Ich bestimme die erste getestete Menge auf dem beobachteten Plateau.",
+          "Ich erkläre, welche Information über einzelne Personen oder Zwischenwerte fehlt."
+        ],
+        "solution": "Bei 12 mg/d erreicht die mittlere Aktivität erstmals 23 Einheiten und steigt bis 16 mg/d nicht weiter an. Es fehlen Messungen zwischen 8 und 12 mg/d. Zudem können die Verläufe einzelner Personen hinter demselben Mittelwert verschieden sein. Das beobachtete Plateau hängt auch davon ab, welche Funktion gemessen wird."
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Prüfe, welche Schlüsse ein Datensatz zulässt. Lege Rechenwege, Annahmen und Grenzen offen. Jede Aufgabe verwendet ein eigenes Modell. Die Studien und Daten zu X sind erfunden. Die letzte Aufgabe kehrt zu den tatsächlichen Bezugswerten für Vitamin C zurück.",
+    "tasks": [
+      {
+        "chapter": "confidence",
+        "prompt": "Vier unabhängige Protokolltage einer Person ergeben im Mittel 15 mg X pro Tag. Der geschätzte mittlere Bedarf (EAR) beträgt 12 mg/d. Die Standardabweichung des Bedarfs liegt bei 2 mg/d, die der Tagesschwankungen bei 3 mg/d. Nimm unabhängige, normalverteilte Abweichungen an. Behandle den EAR als bekannten Mittelwert der Gruppe. Berechne den standardisierten Abstand der beobachteten Zufuhr vom EAR. Gegen welchen Wert strebt er bei gleichbleibendem Mittel und immer mehr Tagen? Was ändert sich für die vier Tage, wenn die Datenbank jeden Tag genau 2 mg zu viel verbucht hat?",
+        "rubric": [
+          "Ich berechne den Standardfehler des Zufuhrmittels aus vier Tagen.",
+          "Ich kombiniere beide Varianzen und berechne den standardisierten Abstand.",
+          "Ich berechne den Grenzwert und benenne die verbleibende Unsicherheit.",
+          "Ich korrigiere den systematischen Fehler und berechne den neuen Abstand."
+        ],
+        "solution": "Für vier Tage beträgt der Standardfehler 3 ÷ √4 = 1,5 mg/d. Zur Bedarfsvarianz kommt die Varianz des Mittelwerts hinzu. Die gemeinsame Standardabweichung ist √(2² + 1,5²) = 2,5 mg/d. Der Abstand ergibt sich zu (15 − 12) ÷ 2,5 = 1,2. Bei immer mehr Tagen verschwindet der Beitrag der Tagesschwankungen. Die Streuung des unbekannten Bedarfs bleibt. Der Abstand nähert sich 3 ÷ 2 = 1,5. Bei vier korrigierten Tagen erhält man (13 − 12) ÷ 2,5 = 0,4. Wiederholungen allein beseitigen den Datenbankfehler nicht."
+      },
+      {
+        "chapter": "adjustment",
+        "prompt": "In derselben Population beträgt die Varianz der einzelnen Tageswerte 20 (mg/d)² und die Varianz der Mittelwerte aus je zwei Tagen 12 (mg/d)². Behandle beide Werte als exakt. Die zufälligen Tagesschwankungen sind unabhängig voneinander und von der üblichen Zufuhr. Ihre Varianz ist an beiden Tagen gleich. Welche Standardabweichung hat die übliche Zufuhr zwischen den Personen?",
+        "answer": 2,
+        "tolerance": 0,
+        "unit": "mg/d",
+        "solution": "Nenne die Varianz zwischen Personen B und die der Tagesschwankungen W. Dann gelten B + W = 20 und B + W/2 = 12. Durch Subtraktion erhält man W/2 = 8, also W = 16 und B = 4, jeweils in (mg/d)². Gesucht ist die Standardabweichung √4 = 2 mg/d."
+      },
+      {
+        "chapter": "skew",
+        "prompt": "In einem Modell kennen wir den Bedarf von zehn Personen. Die Werte in mg/d lauten 4, 5, 6, 6, 7, 7, 8, 8, 9 und 20. Bestimme Mittelwert und Median sowie die kleinste Zufuhr, die für mindestens 90 % dieser zehn Personen reicht. Ein Team will daraus einen genauen Wert für 97,5 % der gesamten Bevölkerung ableiten. Beurteile das Vorhaben.",
+        "rubric": [
+          "Ich berechne Mittelwert und Median und erkläre ihren Unterschied.",
+          "Ich bestimme die kleinste Zufuhr für mindestens neun der zehn Personen.",
+          "Ich erläutere, warum das obere Ende der Bevölkerungsverteilung hier nur unsicher geschätzt werden kann."
+        ],
+        "solution": "Die Summe ist 80 mg/d, der Mittelwert also 8 mg/d. In der Mitte stehen zweimal 7 mg/d. Der große Wert von 20 zieht das Mittel über den Median. Bei 8 mg/d wären acht Personen abgedeckt, bei 9 mg/d neun. Die gesuchte Menge ist 9 mg/d. In dieser Gruppe ändert jede weitere Person den Anteil um zehn Prozentpunkte. Für mindestens 97,5 % müsste man hier alle zehn abdecken. Der größte beobachtete Wert ist eine sehr unsichere Grundlage für das 97,5. Perzentil einer Bevölkerung."
+      },
+      {
+        "chapter": "probability",
+        "prompt": "Für vier Klassen der üblichen Zufuhr ist jeweils die Wahrscheinlichkeit angegeben, dass der Bedarf die Zufuhr übersteigt. Nutze die Tabellenwerte als exakt. Wie hoch ist der erwartete Anteil mit unzureichender Zufuhr unter allen 100 Personen? Gib das Ergebnis in Prozent an.",
+        "table": [
+          [
+            "mg/d",
+            "Personen",
+            "Risiko"
+          ],
+          [
+            "8",
+            "10",
+            "84 %"
+          ],
+          [
+            "10",
+            "30",
+            "50 %"
+          ],
+          [
+            "12",
+            "40",
+            "16 %"
+          ],
+          [
+            "14",
+            "20",
+            "2 %"
+          ]
+        ],
+        "answer": 30.2,
+        "tolerance": 0,
+        "unit": "%",
+        "solution": "Die erste Klasse trägt 10 × 0,84 = 8,4 zum Erwartungswert bei. Für die anderen Klassen ergeben sich 30 × 0,50 = 15, 40 × 0,16 = 6,4 und 20 × 0,02 = 0,4. Zusammen sind das 30,2 von 100, also 30,2 %. Die Dezimalzahl beschreibt den Erwartungswert über viele mögliche Gruppen. Ein einfaches Mittel der vier Prozentsätze würde die verschiedenen Klassengrößen ignorieren."
+      },
+      {
+        "chapter": "cutpoint",
+        "prompt": "Ein Team möchte den Anteil mit unzureichender Zufuhr über den Anteil unter dem EAR schätzen. Welche Konstellation stützt diese Näherung am besten?",
+        "options": [
+          "Für die übliche Zufuhr liegen gute Daten vor. Als Schwelle dient der PRI, der fast alle Bedarfswerte einschließt.",
+          "Die übliche Zufuhr streut stärker als der Bedarf. Beide sind unabhängig und der Bedarf ist symmetrisch um den EAR verteilt.",
+          "Zufuhr und Bedarf steigen gemeinsam stark an. Die Bedarfsverteilung ist symmetrisch und die Stichprobe groß.",
+          "Die Zufuhr ist an einem einzigen Tag erfasst. Ihre Streuung wird fast vollständig durch Tagesschwankungen erklärt."
+        ],
+        "correct": 1,
+        "solution": "Bei unabhängigen Größen, symmetrischer Bedarfsverteilung und hinreichend breiter Verteilung der üblichen Zufuhr können sich Fehlzuordnungen beiderseits des EAR annähernd ausgleichen. Eine größere Stichprobe löst das Problem einer Abhängigkeit nicht. Einzelne Tage enthalten zusätzliche Streuung, und der PRI wäre eine zu hohe Schwelle."
+      },
+      {
+        "chapter": "correlation",
+        "prompt": "Eine Datei enthält vier übliche Zufuhrwerte und vier tatsächliche Bedarfswerte in mg/d. Die Kennungen der Personen gingen verloren. Lies die Zuordnung A und die alternative Zuordnung B aus der Tabelle ab. Berechne jeweils den Anteil mit unzureichender Zufuhr. Wie viele liegen in beiden Auswertungen unter dem mittleren Bedarf? Welche Information fehlt, wenn nur die beiden getrennten Verteilungen vorliegen?",
+        "table": [
+          [
+            "Zufuhr",
+            "Bedarf A",
+            "Bedarf B"
+          ],
+          [
+            "7",
+            "6",
+            "12"
+          ],
+          [
+            "9",
+            "8",
+            "10"
+          ],
+          [
+            "11",
+            "10",
+            "8"
+          ],
+          [
+            "13",
+            "12",
+            "6"
+          ]
+        ],
+        "rubric": [
+          "Ich berechne den Anteil für Zuordnung A.",
+          "Ich berechne den Anteil für Zuordnung B.",
+          "Ich bestimme die gemeinsame Schwelle und den Anteil darunter.",
+          "Ich erkläre den Einfluss der Zuordnung und die Rolle der Unabhängigkeitsannahme."
+        ],
+        "solution": "In A übersteigt jede Zufuhr den zugehörigen Bedarf um 1 mg/d. Der Anteil beträgt 0 %. In B reichen 7 und 9 mg/d für die zugeordneten 12 und 10 mg/d nicht aus, die anderen beiden Werte reichen. Das sind 2 von 4 oder 50 %. Der mittlere Bedarf beträgt in beiden Fällen 9 mg/d. Strikt darunter liegt nur die Zufuhr von 7 mg/d, also 25 %. Aus den getrennten Verteilungen geht nicht hervor, wie Bedarf und Zufuhr bei denselben Menschen zusammenhängen. Sie als unabhängig zu behandeln wäre eine zusätzliche Annahme."
+      },
+      {
+        "chapter": "study",
+        "prompt": "Eine freiwillige Befragung vergleicht Menschen mit und ohne Einnahme eines Ergänzungsmittels. Die Tabelle zeigt, wie viele am Befragungstag mit ihrer Gesamtzufuhr unter dem EAR lagen. Ein Artikel behauptet, die Einnahme halbiere den Anteil mit langfristig unzureichender Zufuhr. Berechne den absoluten und relativen Unterschied gegenüber der Gruppe ohne Einnahme. Prüfe die Aussage und schlage eine Verbesserung der Erhebung vor.",
+        "table": [
+          [
+            "Einnahme",
+            "Gesamt",
+            "Unter EAR"
+          ],
+          [
+            "Ohne",
+            "200",
+            "60"
+          ],
+          [
+            "Mit",
+            "80",
+            "12"
+          ]
+        ],
+        "rubric": [
+          "Ich berechne die Anteile mit den jeweils richtigen Nennern.",
+          "Ich unterscheide Prozentpunkte und relativen Unterschied.",
+          "Ich erkläre, welche Information über den längerfristigen Verlauf fehlt und wie sie sich erheben ließe.",
+          "Ich benenne eine mögliche Ursache für den Gruppenunterschied unabhängig von der Einnahme."
+        ],
+        "solution": "Ohne Einnahme liegen 60 von 200, also 30 %, unter dem EAR. Mit Einnahme sind es 12 von 80 oder 15 %. Der Anteil ist um 15 Prozentpunkte und relativ um (30 − 15) ÷ 30 = 50 % niedriger. Das gilt für die beobachteten Tageswerte. Wiederholte Erhebungen an unterschiedlichen Tagen könnten helfen, die Verteilung der üblichen Zufuhr zu schätzen. Die Gruppen haben die Einnahme selbst gewählt. Unterschiede bei der übrigen Ernährung könnten den Vergleich beeinflussen. Die Zahlen allein belegen keine ursächliche Halbierung."
+      },
+      {
+        "chapter": "planning",
+        "prompt": "Für X gelten im Modell ein EAR von 10 mg/d und ein UL von 20 mg/d aus allen Quellen. Vergleiche die Verteilungen der üblichen Zufuhr vor und nach einer Anreicherung. Jede Zeile steht für gleich viele Personen. Berechne jeweils die Anteile strikt unter dem EAR und strikt über dem UL. Finde eine einheitliche Erhöhung um eine ganze Zahl von mg/d, die ausgehend von den alten Werten beide Anteile auf null bringt, oder belege, weshalb das unmöglich ist. Was würden selbst zwei Anteile von null noch offenlassen?",
+        "table": [
+          [
+            "Vorher in mg/d",
+            "Nachher in mg/d"
+          ],
+          [
+            "7",
+            "10"
+          ],
+          [
+            "9",
+            "12"
+          ],
+          [
+            "13",
+            "16"
+          ],
+          [
+            "18",
+            "21"
+          ],
+          [
+            "19",
+            "22"
+          ]
+        ],
+        "rubric": [
+          "Ich berechne die Anteile unter dem EAR vor und nach der Änderung.",
+          "Ich berechne die Anteile über dem UL vor und nach der Änderung.",
+          "Ich leite aus beiden Randwerten die Bedingungen für eine einheitliche Erhöhung ab.",
+          "Ich erkläre die Grenzen beider Schwellen als Aussagen über einzelne Personen."
+        ],
+        "solution": "Vorher liegen zwei von fünf Gruppen unter 10 mg/d, also 40 %, und keine über 20 mg/d. Nachher liegen 0 % darunter und 40 % oberhalb des UL. Um 7 auf 10 zu heben, wären mindestens 3 mg/d nötig. Damit 19 höchstens auf 20 steigt, dürfte die Erhöhung höchstens 1 mg/d betragen. Beide Bedingungen sind unvereinbar. Auch eine Zufuhr über dem EAR kann bei hohem persönlichem Bedarf zu gering sein. Ein UL beschreibt ein geringes erwartetes Risiko bei dauerhafter Zufuhr bis zu diesem Wert. Eine Überschreitung allein belegt keinen Schaden."
+      },
+      {
+        "chapter": "status",
+        "prompt": "Zwei Gruppen berichten eine ähnliche Eisenzufuhr. In Gruppe A liegt das mittlere Ferritin im Blut höher. In derselben Gruppe treten Entzündungen häufiger auf. Ein Bericht führt den höheren Wert auf eine bessere Eisenaufnahme aus dem Darm zurück. Entwickle zwei Erklärungen für die Beobachtung und beschreibe, wie eine zusätzliche Auswertung sie besser unterscheiden könnte. Welche Aussage bleibt auch danach unsicher?",
+        "rubric": [
+          "Ich unterscheide die berichtete Zufuhr von der tatsächlich aufgenommenen Eisenmenge.",
+          "Ich erkläre eine mögliche Rolle der Eisenspeicher.",
+          "Ich beschreibe, wie Entzündungen den Vergleich der Ferritinwerte beeinflussen können.",
+          "Ich skizziere eine geeignete zusätzliche Auswertung und benenne eine verbleibende Grenze."
+        ],
+        "solution": "Bei gleicher berichteter Zufuhr kann die Darmaufnahme verschieden sein, etwa durch die Zusammensetzung der Mahlzeiten. Auch frühere Verluste können sich unterscheiden. Größere Eisenspeicher in A könnten das höhere Ferritin erklären. Ferritin kann aber auch im Zuge einer Entzündung steigen, ohne dass mehr Eisen gespeichert wurde. Man könnte die Gruppen getrennt nach vergleichbaren Entzündungswerten auswerten. Schrumpft der Unterschied, wäre das mit einem Einfluss der Entzündung vereinbar. Selbst ein verbleibender Unterschied misst die Aufnahme aus dem Darm nicht direkt."
+      },
+      {
+        "chapter": "verdict",
+        "prompt": "Eine Werbung verspricht, ein Glas decke den Vitamin-C-Bedarf jedes erwachsenen Mannes. Ein Glas enthält 250 mL mit 32 mg je 100 mL. Der EU-Bezugswert für die Kennzeichnung beträgt 80 mg. Für gesunde erwachsene Männer nennt die EFSA (2013) einen AR von 90 mg/d und einen PRI von 110 mg/d. In einer Modellgruppe gesunder erwachsener Männer, die nicht rauchen, trinkt jeder täglich ein Glas. Andere Quellen liefern im Gruppenmittel 25 mg/d zusätzlich. Vergleiche die drei Bezugsgrößen und berechne das Gruppenmittel der Gesamtzufuhr. Konstruiere zwei mögliche Verteilungen der üblichen Zufuhr mit diesem Mittel, aber unterschiedlichen Anteilen unter dem AR. Formuliere eine belegbare Aussage für das Glas.",
+        "rubric": [
+          "Ich rechne den Glasinhalt in mg und Prozent des EU-Bezugswerts um.",
+          "Ich berechne die mittlere Gesamtzufuhr und ordne sie gegenüber AR und PRI ein.",
+          "Ich konstruiere zwei mit den Angaben vereinbare Verteilungen und nenne die jeweiligen Anteile unter dem AR.",
+          "Ich formuliere eine zutreffende Etikettaussage und begründe, warum eine Garantie für jede Person zu weit geht."
+        ],
+        "solution": "Das Glas liefert 2,5 × 32 = 80 mg Vitamin C, also 100 % des EU-Bezugswerts für Erwachsene. Mit den übrigen Quellen sind es im Mittel 105 mg/d, oberhalb des mittleren Bedarfs von 90 und unterhalb des für fast alle Bedarfswerte ausgelegten PRI von 110 mg/d. Bei 105 mg/d für alle läge niemand unter dem AR. Erhält eine Hälfte 85 und die andere 125 mg/d, bleibt das Mittel 105 mg/d, aber 50 % liegen unter dem AR. Beide Verteilungen erlauben ein tägliches Glas. Die Aussage „Ein Glas liefert 100 % des EU-Bezugswerts für Vitamin C“ ist rechnerisch richtig. Die individuellen Bedarfswerte kennt man damit nicht."
+      }
+    ]
+  }
+]

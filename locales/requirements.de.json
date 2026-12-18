@@ -1,0 +1,218 @@
+{
+  "title": "Nährstoffbedarf – Labor 11 – Ernährung",
+  "label": "Labor 11 / Nährstoffbedarf",
+  "back": "Zur Übersicht",
+  "headline": "Was bedeuten",
+  "accent": "100 %?",
+  "intro": "Ein Glas deckt 100 % des Referenzwerts für Vitamin C. Wie kommt diese Zahl auf die Packung? Und wie lässt sich beurteilen, ob die Menge für einen bestimmten Menschen ausreicht?",
+  "descriptionArt": "Ein Glas eines fiktiven Getränks. Das Etikett zeigt 40 mg Vitamin C je 100 mL und 80 mg je 200 mL. Ein Glas entspricht damit 100 % des EU-Referenzwerts.",
+  "path": "40 Kapitel · 3 Abschlusstests",
+  "jump": "Zur Verteilung des Bedarfs",
+  "interpret": "Versuch auflösen",
+  "parts": [
+    "Zufuhr und Bedarf",
+    "Referenzwerte herleiten",
+    "Den passenden Wert finden",
+    "Eine Person beurteilen",
+    "Gruppen untersuchen"
+  ],
+  "testTitle": "Wie gut kannst du die Nährstoffzufuhr beurteilen?",
+  "coverTitle": "Vitamin C",
+  "coverKey": "EU-Referenzwert",
+  "connections": {
+    "need": [
+      [
+        "Labor 02 · Nährstoffe im Stoffwechsel",
+        "02_stoffwechsel.html#nutrients"
+      ]
+    ],
+    "units": [
+      [
+        "Labor 07 · Einheiten von Vitaminen",
+        "07_vitamine.html#units"
+      ]
+    ],
+    "portion": [
+      [
+        "Labor 04 · Von der Packung zur Portion",
+        "04_kohlenhydrate.html#portions"
+      ]
+    ],
+    "label": [
+      [
+        "Labor 07 · Angaben auf dem Etikett",
+        "07_vitamine.html#label"
+      ]
+    ],
+    "absorption": [
+      [
+        "Labor 01 · Aufnahme von Vitaminen",
+        "01_verdauung.html#vitamins"
+      ],
+      [
+        "Labor 08 · Bioverfügbarkeit",
+        "08_mineralstoffe.html#availability"
+      ]
+    ],
+    "losses": [
+      [
+        "Labor 08 · Aufnahme und Verluste",
+        "08_mineralstoffe.html#balance"
+      ]
+    ],
+    "stores": [
+      [
+        "Labor 07 · Vitaminspeicher",
+        "07_vitamine.html#pools"
+      ]
+    ],
+    "criterion": [
+      [
+        "Labor 07 · Vitamin C und seine Aufgaben",
+        "07_vitamine.html#ascorbate"
+      ]
+    ],
+    "balance": [
+      [
+        "Labor 06 · Stickstoff im Körper",
+        "06_proteine.html#nitrogen"
+      ]
+    ],
+    "protein": [
+      [
+        "Labor 06 · Proteinbilanz",
+        "06_proteine.html#balance"
+      ]
+    ],
+    "factorial": [
+      [
+        "Labor 08 · Calcium",
+        "08_mineralstoffe.html#calcium"
+      ]
+    ],
+    "response": [
+      [
+        "Labor 07 · Sättigung von Transportern",
+        "07_vitamine.html#saturation"
+      ]
+    ],
+    "skew": [
+      [
+        "Labor 08 · Wiederverwertung von Eisen",
+        "08_mineralstoffe.html#recycling"
+      ]
+    ],
+    "adequate": [
+      [
+        "Labor 10 · Wasser in Speisen und Getränken",
+        "10_wasser.html#reference"
+      ]
+    ],
+    "range": [
+      [
+        "Labor 03 · Energie aus der Nahrung",
+        "03_energiehaushalt.html#food"
+      ],
+      [
+        "Labor 05 · Austausch von Energieträgern",
+        "05_fette.html#exchange"
+      ]
+    ],
+    "energy": [
+      [
+        "Labor 03 · Aktivitätsfaktoren",
+        "03_energiehaushalt.html#factors"
+      ],
+      [
+        "Labor 03 · Energiebilanz",
+        "03_energiehaushalt.html#balance"
+      ]
+    ],
+    "stages": [
+      [
+        "Labor 06 · Auf- und Abbau von Proteinen",
+        "06_proteine.html#turnover"
+      ]
+    ],
+    "zinc": [
+      [
+        "Labor 08 · Zink",
+        "08_mineralstoffe.html#zinc"
+      ]
+    ],
+    "upper": [
+      [
+        "Labor 08 · Magnesium",
+        "08_mineralstoffe.html#magnesium"
+      ]
+    ],
+    "uncertainty": [
+      [
+        "Labor 07 · Obergrenzen",
+        "07_vitamine.html#limits"
+      ]
+    ],
+    "authorities": [
+      [
+        "Labor 07 · Referenzwerte für Vitamine",
+        "07_vitamine.html#reference"
+      ]
+    ],
+    "usual": [
+      [
+        "Labor 10 · Die Tagesbilanz",
+        "10_wasser.html#day"
+      ]
+    ],
+    "bias": [
+      [
+        "Labor 03 · Messunsicherheit",
+        "03_energiehaushalt.html#uncertainty"
+      ]
+    ],
+    "status": [
+      [
+        "Labor 08 · Eisenspeicher und Ferritin",
+        "08_mineralstoffe.html#ferritin"
+      ]
+    ],
+    "sources": [
+      [
+        "Labor 07 · Nährstoffäquivalente",
+        "07_vitamine.html#equivalents"
+      ]
+    ],
+    "population": [
+      [
+        "Labor 08 · Gruppen vergleichen",
+        "08_mineralstoffe.html#population"
+      ]
+    ],
+    "correlation": [
+      [
+        "Labor 03 · Energieverbrauch im Alltag",
+        "03_energiehaushalt.html#field"
+      ]
+    ],
+    "study": [
+      [
+        "Labor 09 · Ursache und Wirkung",
+        "09_ballaststoffe.html#causality"
+      ]
+    ],
+    "verdict": [
+      [
+        "Labor 07 · Biomarker",
+        "07_vitamine.html#biomarkers"
+      ]
+    ]
+  },
+  "normalTable": [
+    "Die Glockenkurve in Zahlen",
+    "Lass die Standardabweichung bei 2 mg/d. Für jeden z-Wert ergibt sich die Zufuhr aus 10 + z × 2. Die letzten beiden Spalten teilen die gesamte Fläche an dieser Stelle. Vergleiche die Zeilen für 1,96 und 2. Das Aufrunden verschiebt die Grenze um 0,08 mg/d und erhöht die Abdeckung um rund 0,225 Prozentpunkte.",
+    "z",
+    "Zufuhr in mg/d",
+    "Bis zur Grenze",
+    "Darüber"
+  ]
+}

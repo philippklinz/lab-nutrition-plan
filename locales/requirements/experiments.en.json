@@ -1,0 +1,242 @@
+{
+  "units": {
+    "mass": "Mass in milligrams",
+    "grams": "In grams",
+    "micrograms": "In micrograms",
+    "task": "Select 120 mg. How many micrograms is that? How do you get back to grams in one step?",
+    "solution": "120 mg is 120,000 µg. A thousand micrograms make a milligram and a thousand milligrams make a gram. Dividing 120,000 by a million gives 0.12 g."
+  },
+  "portion": {
+    "volume": "Serving volume",
+    "amount": "Vitamin C in the serving",
+    "left": "Vitamin C remaining",
+    "task": "Split the bottle into equal servings. How much vitamin C is in each? What stays constant for every split?",
+    "solution": "250 mL equals 2.5 lots of 100 mL. Each half contains 2.5 × 40 = 100 mg. The two amounts always add up to 200 mg."
+  },
+  "label": {
+    "content": "Vitamin C per serving",
+    "share": "Share of EU value",
+    "task": "Find the amounts corresponding to 75% and 150%. Which denominator do you use both times?",
+    "solution": "75% of 80 mg is 60 mg. 150% is 120 mg. The denominator remains the EU labelling value of 80 mg."
+  },
+  "absorption": {
+    "eaten": "Amount eaten",
+    "fraction": "Absorption fraction",
+    "absorbed": "Absorbed",
+    "remainder": "Left in the gut",
+    "task": "How can you halve intake from 10 to 5 mg and still absorb 3 mg?",
+    "solution": "Increase the fraction from 30% to 60%. Both products give 3 mg. The fraction is an assumption for X in this model."
+  },
+  "losses": {
+    "loss": "Daily loss",
+    "fraction": "Absorption fraction",
+    "needed": "Required intake",
+    "unabsorbed": "Unabsorbed",
+    "task": "Halve absorption from 30% to 15% with a daily loss of 3 mg. Why does the required intake double?",
+    "solution": "3 ÷ 0.30 = 10 and 3 ÷ 0.15 = 20 mg/day. Each milligram supplies half as much to the body while the loss stays the same."
+  },
+  "stores": {
+    "middle": "Absorbed on day 2",
+    "first": "Store after day 1",
+    "second": "After day 2",
+    "last": "After day 3",
+    "change": "Change over three days",
+    "task": "How much must be absorbed on day 2 for stores to finish 2 mg above the starting value?",
+    "solution": "Total losses are 9 mg. Gaining 2 mg requires absorption of 11 mg. Days 1 and 3 account for 4 mg together, leaving 7 mg for day 2."
+  },
+  "balance": {
+    "urine": "Urinary nitrogen",
+    "other": "Other losses",
+    "lost": "Total losses",
+    "net": "Nitrogen balance",
+    "task": "Set other losses to zero. With 8 g of urinary nitrogen, how does this bias the balance if other routes actually account for 1 g?",
+    "solution": "Only 8 + 1 = 9 g/day is recorded. The apparent balance is +1 g/day. Accounting for the missing 1 g/day brings it back to zero."
+  },
+  "protein": {
+    "mass": "Illustrative body weight",
+    "ar": "Average requirement",
+    "pri": "Reference intake",
+    "task": "How much does the gap between the daily values grow as weight rises from 60 to 80 kg?",
+    "solution": "The coefficients differ by 0.17 g per kilogram per day. The gap rises from 10.2 to 13.6 g/day, an increase of 3.4 g/day."
+  },
+  "factorial": {
+    "growth": "For new tissue",
+    "fraction": "Absorption fraction",
+    "retained": "Loss plus growth",
+    "needed": "Required intake",
+    "task": "Select 0.6 mg/day for growth. How much extra intake is needed at 30% and at 60% absorption?",
+    "solution": "Compare each with zero growth. The difference is 0.6 ÷ 0.30 = 2 mg/day or 0.6 ÷ 0.60 = 1 mg/day. The loss of 3 mg/day stays the same."
+  },
+  "response": {
+    "dose": "Intake",
+    "signal": "Response in units",
+    "gain": "Gain for 1 mg/day more",
+    "task": "Compare 9, 9.5 and 10 mg/day. What does an extra milligram per day do in each case?",
+    "solution": "From 9 to 10 the signal gains 2 units. From 9.5 it gains only one unit before reaching the plateau. From 10 onwards the gain is zero."
+  },
+  "spread": {
+    "gap": "Distance from the mean",
+    "low": "Lower requirement",
+    "high": "Higher requirement",
+    "sd": "Standard deviation",
+    "cv": "Coefficient of variation",
+    "task": "Set a distance of 3 mg/day. Why is the standard deviation exactly that distance here?",
+    "solution": "Each deviation is +3 or −3, so all four squares are 9. The square root of their mean is 3 mg/day. We use the entire model population."
+  },
+  "average": {
+    "threshold": "Intake for everyone",
+    "covered": "Requirement met",
+    "shortfall": "Higher requirement",
+    "task": "Find two different intakes that cover exactly half of these four people. When are all four covered?",
+    "solution": "Both 8 and 11 mg/day cover the two people with the lower requirement. Only at 12 mg/day is the higher requirement also met. Four people do not produce a smooth distribution."
+  },
+  "coverage": {
+    "sd": "Standard deviation",
+    "steps": "Standard deviations above the mean",
+    "reference": "Comparison value",
+    "covered": "At or below this value",
+    "shortfall": "Above this value",
+    "task": "Keep a distance of two standard deviations. Increase the standard deviation from 1 to 3 mg/day. Why does the line move while coverage stays the same?",
+    "solution": "The value rises from 10 + 2 × 1 = 12 to 10 + 2 × 3 = 16 mg/day. About 97.7% of the area lies to the left in both cases. The reference intake depends on the assumed spread."
+  },
+  "skew": {
+    "target": "Desired coverage",
+    "rank": "Rank",
+    "value": "Value at that rank",
+    "covered": "Actual coverage",
+    "task": "Compare 50 and 60% with 90 and 95%. Why are the jumps so different?",
+    "solution": "Ranks 5 and 6 are both 10 mg/day. Rank 9 at 15 mg/day covers 90%. To reach more than nine in ten we need rank 10 at 22 mg/day."
+  },
+  "range": {
+    "energy": "Daily energy",
+    "share": "Carbohydrate share",
+    "carbEnergy": "Energy from carbohydrate",
+    "mass": "Carbohydrate",
+    "task": "At 50%, compare amounts for 1,600 and 2,400 kcal/day. Why does the mass change?",
+    "solution": "Half gives 800 and 1,200 kcal. At 4 kcal per gram that gives 200 and 300 g. The same share refers to two different energy totals."
+  },
+  "energy": {
+    "basal": "Basal metabolic rate",
+    "pal": "Physical activity level",
+    "total": "Total expenditure",
+    "difference": "Above basal metabolism",
+    "task": "Find two combinations giving 2,400 kcal/day. Can total expenditure alone tell you the PAL?",
+    "solution": "1,500 × 1.6 and 1,200 × 2 both give 2,400. Without the basal rate we cannot calculate the ratio of total expenditure to basal metabolism."
+  },
+  "zinc": {
+    "phytate": "Phytate",
+    "women": "Zinc PRI for women",
+    "men": "Zinc PRI for men",
+    "task": "Compare 600 and 900 mg of phytate per day. Does the zinc PRI change by the same amount in both groups?",
+    "solution": "For women it rises from 9.3 to 11.0 mg/day and for men from 11.7 to 14.0 mg/day. The increases are 1.7 and 2.3 mg/day. Only published table entries can be selected."
+  },
+  "upper": {
+    "natural": "Naturally present",
+    "added": "From the supplement",
+    "total": "Total intake",
+    "counted": "Within scope",
+    "difference": "Counted amount minus UL",
+    "task": "Compare 300 + 200 with 200 + 300 mg/day. Which result changes despite the identical sum?",
+    "solution": "The amount in scope changes from 200 to 300 mg/day. The difference from the UL rises from −50 to +50 mg/day. Exceeding the UL alone does not demonstrate harm."
+  },
+  "uncertainty": {
+    "factor": "Uncertainty factor",
+    "limit": "Upper level for X",
+    "task": "Double the factor from 3 to 6. What changes in the underlying observation?",
+    "solution": "90 ÷ 3 gives 30 mg/day and 90 ÷ 6 gives 15 mg/day. The reference point stays at 90 mg/day. The choice of how to address uncertainty changes the margin."
+  },
+  "usual": {
+    "days": "Days included",
+    "sum": "Sum",
+    "average": "Mean so far",
+    "task": "When does the running mean first equal the four-day mean? Does it stay there?",
+    "solution": "After two days (6 + 14) ÷ 2 gives 10 mg/day. After three days the mean is 28 ÷ 3 ≈ 9.33 mg/day. Early agreement does not guarantee a stable estimate."
+  },
+  "bias": {
+    "reported": "Fraction reported",
+    "database": "Database concentration",
+    "mass": "Recorded mass",
+    "estimate": "Estimated intake",
+    "error": "Estimate minus true value",
+    "task": "Select 80% and 10 mg per 100 g. How can two errors produce the right result?",
+    "solution": "120 g at 10 mg per 100 g gives 12 mg. Mass is one fifth too low and concentration one quarter too high. The factors 0.8 and 1.25 multiply to 1."
+  },
+  "variance": {
+    "days": "Recorded days",
+    "within": "Within one person",
+    "overall": "Overall in the group",
+    "task": "How many days does the model need to reduce the within-person spread of means from 4 to 1 mg/day?",
+    "solution": "From 4 ÷ √n = 1 we obtain √n = 4, so n = 16. Differences between people keep the overall standard deviation at √(4 + 1) ≈ 2.24 mg/day."
+  },
+  "individual": {
+    "amount": "Usual intake",
+    "z": "Standardised distance",
+    "risk": "Risk of inadequate intake",
+    "task": "Compare 10 and 14 mg/day. What would intake exactly at the average requirement mean in the model?",
+    "solution": "At 10, half of possible requirements are higher. At 14, about 2.3% are higher. The individual’s actual requirement remains unknown."
+  },
+  "confidence": {
+    "observed": "Observed mean",
+    "days": "Independent days",
+    "gap": "Difference from AR",
+    "sd": "Combined standard deviation",
+    "z": "Standardised distance",
+    "confidence": "Confidence in adequacy",
+    "task": "First select 12 mg/day and then 8 mg/day. What do extra days do on either side of the AR?",
+    "solution": "More days reduce the spread of measurement error. A positive gap then gives stronger support for adequacy and a negative gap gives stronger evidence against it. Requirements still vary."
+  },
+  "sources": {
+    "product": "Total in fortified product",
+    "supplement": "Supplement",
+    "total": "Total intake",
+    "added": "Of which added",
+    "task": "The product supplies 4 mg in total and the supplement 6 mg. What is the error if you add fortification again?",
+    "solution": "Of the product’s 4 mg, 3 mg were added. They are already in 8 + 4 + 6 = 18 mg/day. Counting them twice gives 21 mg/day."
+  },
+  "population": {
+    "gap": "Largest distance from the mean",
+    "mean": "Group mean",
+    "low": "Below 10 mg/day",
+    "task": "Find the first setting with two people below the line. What happens at exactly 10 mg/day?",
+    "solution": "At a distance of 3 mg/day the first two values are 9 and 10. Only 9 counts. At 4 mg/day both fall below 10. The group mean stays the same."
+  },
+  "cutpoint": {
+    "cut": "Cut-off",
+    "count": "People below",
+    "below": "Proportion below",
+    "task": "Move the line from the average requirement of 10 to the reference intake of 14. How many more people does the second rule count?",
+    "solution": "The count rises from 3 to 7 out of 10. Intakes of 11, 12, 12 and 13 mg/day meet some requirements. Classifying all four people as deficient would be unwarranted."
+  },
+  "probability": {
+    "low": "People at 8 mg/day",
+    "high": "People at 14 mg/day",
+    "risk": "Mean risk",
+    "task": "Move one person from 8 to 14 mg/day. How much does average risk among all 16 people fall?",
+    "solution": "Risk at 8 mg/day is about 84.1% and at 14 mg/day about 2.3%. Spread the 81.8 percentage point difference across 16 people. Mean risk falls by about 5.1 percentage points."
+  },
+  "adjustment": {
+    "days": "Independent days per person",
+    "sd": "Spread of recorded means",
+    "observed": "Recorded mean below 10",
+    "usual": "Usual intake below 10",
+    "task": "Compare one day with 16. Why does the teal curve stay in place?",
+    "solution": "Overall spread is √20 for one day and √5 mg/day for 16 days. The standard deviation of usual intake stays at 2 mg/day. Extra days change measurement precision."
+  },
+  "planning": {
+    "mean": "Mean usual intake",
+    "low": "Below AR",
+    "high": "Above UL",
+    "shortfall": "Below own requirement",
+    "task": "Compare means of 12 and 28 mg/day. Which fractions swap roles? Why does inadequacy risk follow a different curve?",
+    "solution": "At 12 about 15.9% are below 10. At 28 the same fraction is above 30. When comparing with each person’s own requirement both quantities vary independently in this normal model. The relevant standard deviation is √8 instead of 2."
+  },
+  "verdict": {
+    "other": "Other vitamin C sources",
+    "label": "Label for one glass",
+    "total": "Overall daily mean",
+    "ar": "Share of AR",
+    "pri": "Share of PRI",
+    "task": "The model includes one glass daily. When does the daily mean equal the PRI? What does the label say then?",
+    "solution": "Another 30 mg/day gives 80 + 30 = 110 mg/day. The labelled serving still supplies 100% of the EU value. Whether that serving alone meets a particular person’s requirement remains open."
+  }
+}

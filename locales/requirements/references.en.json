@@ -1,0 +1,382 @@
+[
+  {
+    "id": "adequate",
+    "short": "Adequate intake",
+    "title": "How can we set a value without knowing the average requirement?",
+    "lead": "A group of healthy people takes in an average of two litres of water per day. How much less could each person have consumed before their supply became inadequate?",
+    "body": "Observing intake alone cannot tell us this, even if everyone in the group is well supplied. What people usually consume and the least they need are two different quantities.",
+    "steps": [
+      [
+        "What the evidence can still tell us",
+        "If the European Food Safety Authority (EFSA) lacks the data for an Average Requirement (AR), it cannot derive a Population Reference Intake (PRI) from it either. It can still examine the intakes at which healthy groups appear to be well supplied. An estimate of this kind is called an Adequate Intake, or AI."
+      ],
+      [
+        "What counts as evidence for water",
+        "The amount of water lost through the skin varies with temperature and physical effort. In 2010 EFSA considered both observed water intakes and the concentrations of urine that particular amounts of water would allow. The kidneys need water to excrete dissolved substances."
+      ],
+      [
+        "How far the comparison takes us",
+        "At moderate temperatures and activity levels, the AI for total water intake is 2.0 L per day for adult women outside pregnancy and lactation and 2.5 L for men. A usual intake at or above the relevant AI suggests an adequate supply. Below it, the question remains open. We lack the distribution of requirements needed to assign a probability."
+      ]
+    ],
+    "example": [
+      "The water in food",
+      "In a fictional one-day record, all drinks combined provide 1.4 L of water and solid foods contribute another 0.6 L. The total of 2.0 L matches the first AI. Water formed by metabolism inside the body falls outside the definition of intake. A single day also tells us little about long-term habits."
+    ],
+    "check": [
+      "Of 100 comparable adults, 30 have a usual intake below the AI. What can you say about those 30?",
+      "You can report that 30% are below the reference value. How many fall short of their requirements is unknown. An intake below the AI can still meet an individual’s needs."
+    ],
+    "related": [
+      [
+        "Statistics · Identifiability",
+        "Two groups could consume exactly the same amounts yet require very different minimum intakes. If several explanations fit the same observations perfectly, those observations alone cannot determine the quantity of interest."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Types of dietary reference values",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "EFSA · Deriving total water intake",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=20"
+      ],
+      [
+        "Institute of Medicine · Interpreting a comparison with the AI",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222891/"
+      ]
+    ]
+  },
+  {
+    "id": "range",
+    "short": "Energy shares",
+    "title": "When carbohydrates account for 45 to 60 per cent, what is the total?",
+    "lead": "Adding water to mashed potatoes makes them heavier. Carbohydrate now accounts for a smaller fraction of the weight. Its share of the energy stays the same.",
+    "body": "Carbohydrate, fat and protein supply energy. A kilocalorie, abbreviated kcal, is a unit of energy. One per cent of energy, written 1 E%, is one hundredth of the total energy from food and drink.",
+    "steps": [
+      [
+        "Calculating the share",
+        "Divide the energy from carbohydrate by the total energy consumed over the same period and multiply by 100. If carbohydrate supplies 1,000 out of 2,000 kcal, its share is 50 E%. At a fixed energy intake, this share can only rise if the share from other energy sources falls."
+      ],
+      [
+        "What the two limits mean",
+        "In 2010 EFSA set a Reference Intake Range (RI) of 45 to 60 E% for carbohydrate in adults. Among other factors, EFSA considered how different proportions of carbohydrate in combination with fat intake affect measures of metabolic health. The ends of this range do not represent percentiles of individual requirements."
+      ],
+      [
+        "Why another table looks different",
+        "The German Nutrition Society (DGE) gives a guideline value, or Richtwert, of more than 50 E% from carbohydrate for a balanced mixed diet. A guideline value offers guidance on dietary composition. This one sets a lower mark and gives no second boundary at 60 E%."
+      ]
+    ],
+    "example": [
+      "Converting energy to grams",
+      "For an illustrative intake of 2,000 kcal per day, 45 E% works out to 0.45 × 2,000 = 900 kcal and 60 E% to 1,200 kcal. For starch and sugars we use 4 kcal per gram. This gives a range from 900 ÷ 4 = 225 g to 1,200 ÷ 4 = 300 g per day. Fibre and sugar alcohols have different conversion factors."
+    ],
+    "check": [
+      "A second calculation gives 300 g of starch and sugars in a total of 2,400 kcal. Is this still at the top of the EFSA range?",
+      "300 g × 4 kcal/g = 1,200 kcal. That is 1,200 ÷ 2,400 × 100 = 50 E%. With the larger denominator the same mass now falls well within the range."
+    ],
+    "related": [
+      [
+        "Mathematics · Compositional data",
+        "When all the shares add up to 100%, they cannot vary independently. When comparing two diets, it matters which energy source replaces which other source."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Derivation of the carbohydrate reference intake range",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=13"
+      ],
+      [
+        "DGE · Guideline value for carbohydrate intake",
+        "https://www.dge.de/wissenschaft/referenzwerte/kohlenhydrate/"
+      ],
+      [
+        "EU Regulation 1169/2011 · Conversion factors in Annex XIV",
+        "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?from=EN&uri=CELEX%3A32011R1169"
+      ]
+    ]
+  },
+  {
+    "id": "energy",
+    "short": "Energy requirement",
+    "title": "Why avoid an energy allowance large enough to cover almost everyone?",
+    "lead": "For many nutrients the PRI exceeds the average requirement. Imagine everyone in a group consistently taking in as much energy as only its most active members expend.",
+    "body": "Anyone expending less would initially have a surplus. The body can store that energy. For adults whose energy stores remain stable, we therefore look for the intake that balances expenditure over time.",
+    "steps": [
+      [
+        "Energy use at rest",
+        "Even without movement, the heart, brain and other organs need energy. Energy expenditure at complete rest, awake, fasting and at a comfortable temperature is called the basal metabolic rate. Here we express it over a full day. Actual daily expenditure also includes physical activity and the processing of food."
+      ],
+      [
+        "What the activity factor includes",
+        "Under the definition used by the Food and Agriculture Organization (FAO), divide total daily expenditure by basal expenditure over the same period. This gives the Physical Activity Level, or PAL. The units cancel. Multiplying basal expenditure by this factor gives total expenditure again. It already accounts for all activities included in the factor."
+      ],
+      [
+        "Which value appears in the table",
+        "In 2013 EFSA published average energy requirements by age, sex and activity. A value near the upper end would exceed most people’s needs. Even the group mean may be too high or too low for an individual. Body composition is one source of variation. EFSA relates its PAL to resting energy expenditure, measured under less strict conditions. Check which base a factor uses."
+      ]
+    ],
+    "example": [
+      "A factor for the entire day",
+      "For an illustrative basal metabolic rate of 1,500 kcal per day and a PAL of 1.6, total expenditure is 1,500 × 1.6 = 2,400 kcal per day. Everything above basal expenditure accounts for 900 kcal. Adding the cost of a walk already included in the PAL would count it twice."
+    ],
+    "check": [
+      "Two people in a model have the same PAL of 1.6. One has a basal metabolic rate 100 kcal per day higher. How much do their total expenditures differ?",
+      "With the same factor, the difference also gets multiplied by 1.6. The gap of 100 kcal per day becomes 160 kcal per day. Equal PAL values can therefore accompany different energy expenditures."
+    ],
+    "related": [
+      [
+        "Physics · Balance equations",
+        "The change in stored energy equals usable energy intake minus expenditure. To predict the longer-term course you would also need to account for changes in expenditure."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO and UNU · Basal metabolic rate and PAL in adults",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "EFSA · Average energy requirements by population group",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=11"
+      ],
+      [
+        "National Academies · Energy balance and the special case of energy requirements",
+        "https://www.ncbi.nlm.nih.gov/books/NBK591034/"
+      ]
+    ]
+  },
+  {
+    "id": "stages",
+    "short": "Life stages",
+    "title": "When does replacing daily losses fall short?",
+    "lead": "As children grow, they build new muscle and organ tissue. They must be able to use some of their dietary protein to do so. What would we miss by considering only maintenance of the existing body?",
+    "body": "The building blocks of protein contain nitrogen. The comparison of nitrogen intake and losses in chapter 09 helps us distinguish the different life stages.",
+    "steps": [
+      [
+        "Maintenance and growth",
+        "A healthy adult with a stable body protein pool can release as much nitrogen as they take in over time. When a child’s protein pool grows, the body must retain some nitrogen. The requirement then includes maintenance and the cost of growth."
+      ],
+      [
+        "Building tissue and producing milk",
+        "During pregnancy both the fetus and the placenta grow. The placenta is the organ through which the mother and fetus exchange substances. During lactation, protein leaves the body in milk. Adding new tissue and transferring protein into milk are different reasons for a higher requirement."
+      ],
+      [
+        "Finding the right row",
+        "In 2012 EFSA set the protein PRI for adults at 0.83 g per kilogram of body weight per day. For the three trimesters of pregnancy, the additional amounts are 1, 9 and 28 g per day respectively. The increment is 19 g per day for the first six months of lactation and 13 g per day thereafter. Each figure applies to the period specified."
+      ]
+    ],
+    "example": [
+      "Two units in one calculation",
+      "Take 60 kg as an example weight before pregnancy. Multiplying 0.83 g per kilogram per day by 60 kg gives 49.8 g per day. The second-trimester increment is already a daily amount. Adding it gives 49.8 + 9 = 58.8 g per day in this example."
+    ],
+    "check": [
+      "How does the result change from the second to the third trimester if the baseline stays the same?",
+      "The 28 g replaces the 9 g. The difference is 28 − 9 = 19 g per day. The increments from earlier periods do not accumulate."
+    ],
+    "related": [
+      [
+        "Physics · Stocks and flows",
+        "A protein pool is measured in grams and its rate of change in grams per day. A constant pool can coexist with a large inflow and an equally large outflow."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Protein for maintenance, growth, pregnancy and lactation",
+        "https://www.efsa.europa.eu/en/press/news/120209"
+      ]
+    ]
+  },
+  {
+    "id": "zinc",
+    "short": "Zinc and phytate",
+    "title": "Why does the table give four zinc values for the same group?",
+    "lead": "Two meals containing the same amount of zinc can deliver different amounts to the bloodstream. One reason lies in the seeds that go into foods such as wholegrain bread or lentil dishes.",
+    "body": "Seeds store some of their phosphorus as phytate. This molecule carries several negative charges. In the digestive tract it can bind positively charged zinc particles, leaving less zinc available for transport across the intestinal wall.",
+    "steps": [
+      [
+        "Working back from losses to food",
+        "EFSA first estimated how much previously absorbed zinc the body loses each day. The intestine needs to supply that amount. The second step was to calculate how much zinc the food must contain to achieve this. In the model the fraction absorbed depends on both zinc and phytate intake."
+      ],
+      [
+        "Which quantities EFSA connects",
+        "Losses depend in part on body weight. In 2014 EFSA used the 97.5th percentile of the reference weights in each group to derive the zinc PRI. This is a weight near the upper end of the distribution. Variation in body weight therefore enters the calculation. A fixed percentage added to the AR would miss this step."
+      ],
+      [
+        "Reading the four levels",
+        "For adults aged 18 and over, EFSA considers four daily phytate intakes of 300, 600, 900 and 1,200 mg. In that order the zinc PRIs for women outside pregnancy and lactation are 7.5, 9.3, 11.0 and 12.7 mg per day. For men they are 9.4, 11.7, 14.0 and 16.3 mg per day."
+      ]
+    ],
+    "example": [
+      "Same body, different absorption",
+      "Compare 600 with 900 mg of phytate per day for men. The zinc PRI rises from 11.7 to 14.0 mg per day, an increase of 2.3 mg per day. The body loses no additional zinc in this calculation. With more phytate, a smaller fraction of dietary zinc crosses the intestinal wall."
+    ],
+    "check": [
+      "The table entries of 9.4 and 9.3 mg of zinc per day are almost identical. Can you infer similar phytate intakes?",
+      "No. For men, 9.4 mg of zinc per day corresponds to 300 mg of phytate. The very similar 9.3 mg of zinc for women corresponds to 600 mg of phytate. Both the group and the phytate intake matter."
+    ],
+    "related": [
+      [
+        "Chemistry · Complex formation",
+        "A molecule with several binding sites can hold a metal ion at several points. The strength of binding depends in part on the acidity of the surroundings."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Modelling zinc losses and absorption",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13136992/"
+      ],
+      [
+        "RIVM · Table of EFSA values by phytate intake",
+        "https://www.rivm.nl/sites/default/files/2018-11/Memo_habitualmicronutintakeVCP0710_vs1.pdf#page=34"
+      ],
+      [
+        "DGE · How phytate affects zinc absorption",
+        "https://www.dge.de/wissenschaft/referenzwerte/zink/"
+      ]
+    ]
+  },
+  {
+    "id": "upper",
+    "short": "Upper levels",
+    "title": "When do we compare only part of an intake with an upper level?",
+    "lead": "A record lists 500 mg of magnesium per day. Alongside it is an upper level of 250 mg. Has the person reached twice the upper level? To answer we need to know where the magnesium came from.",
+    "body": "The Tolerable Upper Intake Level, or UL, is the highest daily intake that is expected to pose no risk of adverse health effects over the long term for the population under consideration.",
+    "steps": [
+      [
+        "Which risk was studied",
+        "For many nutrients the entire intake counts. For magnesium, the EU Scientific Committee on Food (SCF) examined in 2001 how much extra magnesium was associated with mild diarrhoea. Studies had not measured the magnesium naturally present in the usual diet. This left no basis for deriving an upper level covering all sources."
+      ],
+      [
+        "Which sources to add",
+        "The UL of 250 mg of magnesium per day covers salts that readily separate into ions, such as magnesium chloride, and compounds such as magnesium oxide in supplements, in water or added to food and drinks. The comparison excludes magnesium normally present in food and drinks. For each salt we count the mass of magnesium it contains."
+      ],
+      [
+        "Who and what period it covers",
+        "The value applies from age four onwards, including pregnancy and lactation. Most of the underlying data concern amounts spread across the day. The UL is neither a recommended intake nor a threshold beyond which a single excess inevitably causes symptoms."
+      ]
+    ],
+    "example": [
+      "Two sums for one record",
+      "In a fictional example, 300 mg of magnesium per day comes from the natural content of foods and 200 mg from a magnesium chloride supplement taken in divided amounts over the day. Total intake is 500 mg per day. The relevant amount for comparison with the UL is 200 mg."
+    ],
+    "check": [
+      "How does the comparison change if 80 mg of the same 500 mg now comes from magnesium chloride added to a drink and the natural contribution falls to 220 mg?",
+      "Add 80 mg to the contribution from the supplement. The relevant intake of 200 + 80 = 280 mg per day exceeds the UL by 30 mg. A sustained excess warrants a closer look at risk."
+    ],
+    "related": [
+      [
+        "Study design · Scope of inference",
+        "When a study records only the extra amount given, it cannot reconstruct total intake at the observed effect. This limits the conclusion that can later be drawn from the data."
+      ]
+    ],
+    "sources": [
+      [
+        "SCF · Derivation and scope of the upper level for magnesium",
+        "https://www.efsa.europa.eu/sites/default/files/efsa_rep/blobserver_assets/ndatolerableuil.pdf#page=114"
+      ],
+      [
+        "EFSA · Upper levels by age and nutrient",
+        "https://www.efsa.europa.eu/sites/default/files/assets/UL_Summary_tables.pdf#page=2"
+      ],
+      [
+        "EFSA · Interpreting upper levels",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11538927/"
+      ]
+    ]
+  },
+  {
+    "id": "uncertainty",
+    "short": "Uncertainty",
+    "title": "How can a few tested amounts yield an upper level?",
+    "lead": "In a fictional study of nutrient X, the groups consumed 30, 60, 90 or 120 mg per day. Only the last group showed a detectable increase in a particular adverse effect. What do we know about 100 mg?",
+    "body": "That amount was never studied. Even at 90 mg a rare effect could have escaped detection. Deriving an upper level therefore takes both a starting point in the data and a reasoned assessment of uncertainty.",
+    "steps": [
+      [
+        "Two observed levels",
+        "The highest tested intake without a detectable adverse effect is called the No Observed Adverse Effect Level, or NOAEL. Here it is 90 mg per day. The lowest tested intake with an observed adverse effect is the Lowest Observed Adverse Effect Level, or LOAEL. Here it is 120 mg per day. Both depend on the levels selected for study."
+      ],
+      [
+        "A different approach using a curve",
+        "With enough data, a curve can be fitted to estimate the frequency of the effect at each intake. A particular increase in risk is chosen in advance. The corresponding amount is called the benchmark dose. The lower bound of a statistical interval around this estimate can serve as a cautious starting point."
+      ],
+      [
+        "Why divide?",
+        "To account for differences in sensitivity between people, for instance, a panel can divide the chosen reference point by an uncertainty factor. The larger the factor, the lower the resulting UL. The reasoning depends on the evidence and the effect being studied. If the evidence cannot support a UL, the risk of high intakes remains an open question."
+      ]
+    ],
+    "example": [
+      "Nutrient X in the model",
+      "We use the NOAEL of 90 mg per day as our reference point and assume a factor of 3 purely for illustration. The UL for X is then 90 ÷ 3 = 30 mg per day. The calculation does not depend on 30 mg also being one of the tested amounts."
+    ],
+    "check": [
+      "A second panel uses the same reference point with a factor of 2 and arrives at 45 mg per day. Did it find an adverse effect at 45 mg?",
+      "No. The new value follows from 90 ÷ 2. The difference here comes entirely from the treatment of uncertainty. To compare the assessments we would need to examine the reasons for the factors."
+    ],
+    "related": [
+      [
+        "Statistics · Statistical power",
+        "With few observations, a small difference between groups can be difficult to detect. Two studies testing the same intake levels can therefore arrive at different NOAELs."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Methods for deriving upper levels, especially section 6.4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11538927/"
+      ],
+      [
+        "EFSA · Uncertainty factors",
+        "https://www.efsa.europa.eu/en/glossary/safety-uncertainty-factor-also-known-assessment-factor"
+      ]
+    ]
+  },
+  {
+    "id": "authorities",
+    "short": "Comparing values",
+    "title": "Why are there figures of 80, 90, 95 and 110 mg for vitamin C?",
+    "lead": "The glass from the opening chapter contains 80 mg of vitamin C. That is 100% on the label. We can now examine why the same 80 mg has a different meaning in a scientific table.",
+    "body": "We compare healthy adults who do not smoke, outside pregnancy and lactation. For food labelling the EU uses a single adult nutrient reference value of 80 mg for vitamin C.",
+    "steps": [
+      [
+        "How EFSA accounts for losses",
+        "In 2013 EFSA assumed that metabolism uses up 50 mg of vitamin C per day in men with body stores considered adequate. At these intakes the model assumes that 80% of ingested vitamin C crosses the intestinal wall. Urinary losses account for 25% of the ingested amount. Both percentages share the same denominator."
+      ],
+      [
+        "How two values emerge",
+        "That leaves 80% − 25% = 55% of intake to replace metabolic losses. The equation is 0.55 × intake = 50 mg per day. Dividing gives about 91 mg per day, rounded to an AR of 90 mg. With an assumed standard deviation of 10% of the AR, we get 90 + 2 × 9 = 108 mg, rounded to a PRI of 110 mg per day."
+      ],
+      [
+        "Reading the other rows",
+        "For women, EFSA scaled the calculation by body weight, obtaining an AR of 80 and a PRI of 95 mg per day. For people in this group aged 19 and over, the German Nutrition Society (DGE) and the Austrian Nutrition Society (ÖGE) also give recommended intakes of 95 mg per day for women and 110 mg for men. The derivation for vitamin C dates from 2015."
+      ]
+    ],
+    "example": [
+      "One serving against three reference values",
+      "Against the EU value the glass provides 80 ÷ 80 × 100 = 100%. Against the PRI for women it provides about 84%, and against that for men about 73%. All three calculations start with the same 80 mg."
+    ],
+    "check": [
+      "Can we infer from the 73% figure that a man falls 27% short of his requirement?",
+      "No. The serving is only part of his diet. We would need the other sources and his usual intake over many days. Even then his exact requirement would remain unknown."
+    ],
+    "related": [
+      [
+        "Algebra · Percentage bases",
+        "If the 25% lost in urine referred to the 80% already absorbed, this would leave 0.80 × 0.75 = 0.60 of intake. The difference from 0.55 shows why every percentage needs its denominator."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Requirement model for vitamin C and rounding of values",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=63"
+      ],
+      [
+        "DGE and ÖGE · Vitamin C reference values by age group",
+        "https://www.dge.de/wissenschaft/referenzwerte/vitamin-c/"
+      ],
+      [
+        "EU Regulation 1169/2011 · Vitamin C in Annex XIII",
+        "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?from=EN&uri=CELEX%3A32011R1169"
+      ]
+    ]
+  }
+]

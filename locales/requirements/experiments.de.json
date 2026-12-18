@@ -1,0 +1,242 @@
+{
+  "units": {
+    "mass": "Masse in Milligramm",
+    "grams": "In Gramm",
+    "micrograms": "In Mikrogramm",
+    "task": "Stelle 120 mg ein. Wie viele Mikrogramm sind das? Wie rechnest du von dort direkt in Gramm zurück?",
+    "solution": "120 mg sind 120 000 µg. Tausend Mikrogramm ergeben ein Milligramm, tausend Milligramm ein Gramm. 120 000 durch eine Million ergibt also 0,12 g."
+  },
+  "portion": {
+    "volume": "Portionsvolumen",
+    "amount": "Vitamin C in der Portion",
+    "left": "Vitamin C im Rest",
+    "task": "Teile die Flasche in zwei gleiche Portionen. Wie viel Vitamin C enthält jede? Was bleibt bei jeder Aufteilung gleich?",
+    "solution": "250 mL entsprechen 2,5 Einheiten zu je 100 mL. Jede Hälfte enthält 2,5 × 40 = 100 mg. Die Summe beider Mengen bleibt bei 200 mg."
+  },
+  "label": {
+    "content": "Vitamin C pro Portion",
+    "share": "Anteil am EU-Wert",
+    "task": "Finde die Mengen für 75 % und 150 %. Welche Zahl im Nenner verwendest du beide Male?",
+    "solution": "75 % von 80 mg sind 60 mg. 150 % sind 120 mg. Der Nenner bleibt der EU-Kennzeichnungswert von 80 mg."
+  },
+  "absorption": {
+    "eaten": "Verzehrt",
+    "fraction": "Aufnahmequote",
+    "absorbed": "Aufgenommen",
+    "remainder": "Im Darm geblieben",
+    "task": "Wie kannst du die Zufuhr von 10 auf 5 mg halbieren und trotzdem 3 mg aufnehmen?",
+    "solution": "Erhöhe die Quote von 30 auf 60 %. Beide Produkte ergeben 3 mg. Die Quote ist hier eine frei gewählte Annahme für X."
+  },
+  "losses": {
+    "loss": "Täglicher Verlust",
+    "fraction": "Aufnahmequote",
+    "needed": "Nötige Zufuhr",
+    "unabsorbed": "Nicht aufgenommen",
+    "task": "Halbiere die Aufnahmequote bei 3 mg täglichem Verlust von 30 auf 15 %. Warum verdoppelt sich die nötige Zufuhr?",
+    "solution": "3 ÷ 0,30 = 10 und 3 ÷ 0,15 = 20 mg/d. Aus jedem Milligramm gelangt nur halb so viel in den Körper. Der Verlust bleibt gleich."
+  },
+  "stores": {
+    "middle": "Aufgenommen an Tag 2",
+    "first": "Vorrat nach Tag 1",
+    "second": "Nach Tag 2",
+    "last": "Nach Tag 3",
+    "change": "Änderung in drei Tagen",
+    "task": "Wie groß muss die Aufnahme am zweiten Tag sein, damit nach drei Tagen 2 mg mehr als zu Beginn vorhanden sind?",
+    "solution": "Insgesamt gehen 9 mg verloren. Für einen Zuwachs von 2 mg müssen 11 mg ankommen. An Tag 1 und 3 sind es zusammen 4 mg, an Tag 2 fehlen also 7 mg."
+  },
+  "balance": {
+    "urine": "Stickstoff im Urin",
+    "other": "Sonstige Verluste",
+    "lost": "Alle Verluste",
+    "net": "Stickstoffbilanz",
+    "task": "Setze die sonstigen Verluste auf null. Wie verfälscht das die Bilanz bei 8 g Stickstoff im Urin, wenn tatsächlich 1 g über andere Wege verloren geht?",
+    "solution": "Erfasst sind nur 8 + 1 = 9 g/d. Die Bilanz erscheint mit +1 g/d positiv. Der fehlende Verlust von 1 g/d würde sie auf null bringen."
+  },
+  "protein": {
+    "mass": "Körpermasse im Beispiel",
+    "ar": "Mittlerer Bedarf",
+    "pri": "Referenzzufuhr",
+    "task": "Wie stark wächst der Abstand der beiden Tageswerte, wenn die Masse von 60 auf 80 kg steigt?",
+    "solution": "Die Koeffizienten unterscheiden sich um 0,17 g je Kilogramm und Tag. Der Abstand wächst von 10,2 auf 13,6 g/d, also um 3,4 g/d."
+  },
+  "factorial": {
+    "growth": "Für neues Gewebe",
+    "fraction": "Aufnahmequote",
+    "retained": "Verlust plus Wachstum",
+    "needed": "Nötige Zufuhr",
+    "task": "Stelle 0,6 mg/d Wachstum ein. Wie viel zusätzliche Zufuhr erfordert das bei 30 % und bei 60 % Aufnahme?",
+    "solution": "Vergleiche jedes Mal mit null Wachstum. Die Differenz beträgt 0,6 ÷ 0,30 = 2 mg/d oder 0,6 ÷ 0,60 = 1 mg/d. Der Verlust von 3 mg/d ist in beiden Vergleichen gleich."
+  },
+  "response": {
+    "dose": "Zufuhr",
+    "signal": "Messwert in Punkten",
+    "gain": "Zuwachs bei 1 mg/d mehr",
+    "task": "Vergleiche 9, 9,5 und 10 mg/d. Was bewirkt jeweils ein weiteres Milligramm pro Tag?",
+    "solution": "Von 9 auf 10 steigt das Signal um 2 Punkte. Von 9,5 aus steigt es nur noch um einen Punkt bis zum Plateau. Ab 10 bleibt der Zuwachs null."
+  },
+  "spread": {
+    "gap": "Abstand zum Mittelwert",
+    "low": "Niedrigerer Bedarf",
+    "high": "Höherer Bedarf",
+    "sd": "Standardabweichung",
+    "cv": "Variationskoeffizient",
+    "task": "Stelle 3 mg/d Abstand ein. Warum entspricht die Standardabweichung hier genau diesem Abstand?",
+    "solution": "Jede Abweichung ist +3 oder −3. Alle vier Quadrate sind 9. Die Wurzel aus ihrem Mittelwert 9 beträgt 3 mg/d. Wir rechnen mit der gesamten Modellgruppe."
+  },
+  "average": {
+    "threshold": "Zufuhr für alle",
+    "covered": "Bedarf gedeckt",
+    "shortfall": "Höherer Bedarf",
+    "task": "Finde zwei unterschiedliche Zufuhren, die für genau die Hälfte der vier Personen reichen. Wann sind alle versorgt?",
+    "solution": "Sowohl 8 als auch 11 mg/d reichen für die beiden Personen mit dem niedrigeren Bedarf. Erst bei 12 mg/d ist auch der höhere Bedarf gedeckt. Aus vier Personen ergibt sich keine glatte Verteilung."
+  },
+  "coverage": {
+    "sd": "Standardabweichung",
+    "steps": "Zahl der Abweichungen über dem Mittel",
+    "reference": "Vergleichswert",
+    "covered": "Bedarf bis zum Wert",
+    "shortfall": "Bedarf darüber",
+    "task": "Halte den Abstand bei zwei Standardabweichungen. Erhöhe die Streuung von 1 auf 3 mg/d. Warum wandert die Linie bei gleicher Abdeckung?",
+    "solution": "Der Wert steigt von 10 + 2 × 1 = 12 auf 10 + 2 × 3 = 16 mg/d. In beiden Fällen liegen rund 97,7 % der Fläche links davon. Zur Referenzzufuhr gehört die Annahme über die Streuung."
+  },
+  "skew": {
+    "target": "Gewünschter Anteil",
+    "rank": "Rang",
+    "value": "Wert an diesem Rang",
+    "covered": "Tatsächlich abgedeckt",
+    "task": "Vergleiche 50 und 60 % mit 90 und 95 %. Weshalb sind die Sprünge so unterschiedlich?",
+    "solution": "Rang 5 und 6 liegen beide bei 10 mg/d. Bei 90 % genügt Rang 9 mit 15 mg/d. Mehr als neun von zehn erreicht erst Rang 10 mit 22 mg/d."
+  },
+  "range": {
+    "energy": "Tagesenergie",
+    "share": "Anteil aus Kohlenhydraten",
+    "carbEnergy": "Energie aus Kohlenhydraten",
+    "mass": "Kohlenhydrate",
+    "task": "Vergleiche bei 50 % die Mengen für 1 600 und 2 400 kcal/d. Warum bleibt die Masse nicht gleich?",
+    "solution": "Die Hälfte sind 800 und 1 200 kcal. Bei 4 kcal je Gramm ergeben sich 200 und 300 g. Der Anteil bezieht sich auf zwei verschiedene Energiemengen."
+  },
+  "energy": {
+    "basal": "Grundumsatz",
+    "pal": "Aktivitätsfaktor PAL",
+    "total": "Gesamtumsatz",
+    "difference": "Über dem Grundumsatz",
+    "task": "Finde zwei Kombinationen, die beide 2 400 kcal/d ergeben. Lässt sich aus dem Gesamtumsatz allein der PAL bestimmen?",
+    "solution": "1 500 × 1,6 und 1 200 × 2 ergeben beide 2 400. Ohne den Grundumsatz ist der Quotient aus Gesamtumsatz und Grundumsatz unbekannt."
+  },
+  "zinc": {
+    "phytate": "Phytat",
+    "women": "Zink-PRI für Frauen",
+    "men": "Zink-PRI für Männer",
+    "task": "Vergleiche 600 und 900 mg Phytat am Tag. Ändert sich der Zink-PRI in beiden Gruppen um dieselbe Menge?",
+    "solution": "Bei Frauen steigt er von 9,3 auf 11,0 mg/d, bei Männern von 11,7 auf 14,0 mg/d. Das sind 1,7 und 2,3 mg/d. Der Regler wählt nur veröffentlichte Tabellenwerte."
+  },
+  "upper": {
+    "natural": "Natürlich enthalten",
+    "added": "Aus dem Präparat",
+    "total": "Gesamtzufuhr",
+    "counted": "Im Geltungsbereich",
+    "difference": "Gezählte Menge minus UL",
+    "task": "Vergleiche 300 + 200 mit 200 + 300 mg/d. Welche Rechnung ändert sich, obwohl die Summe gleich bleibt?",
+    "solution": "Die gezählte Menge wechselt von 200 auf 300 mg/d. Die Differenz zum UL steigt von −50 auf +50 mg/d. Eine Überschreitung allein belegt keinen Schaden."
+  },
+  "uncertainty": {
+    "factor": "Unsicherheitsfaktor",
+    "limit": "Obergrenze für X",
+    "task": "Verdopple den Faktor von 3 auf 6. Was ändert sich an der zugrunde liegenden Beobachtung?",
+    "solution": "90 ÷ 3 ergibt 30 mg/d, 90 ÷ 6 nur 15 mg/d. Der Ausgangswert bleibt 90 mg/d. Die Entscheidung über den Umgang mit Unsicherheit verändert den Abstand."
+  },
+  "usual": {
+    "days": "Erfasste Tage",
+    "sum": "Summe",
+    "average": "Bisheriges Tagesmittel",
+    "task": "Nach wie vielen Tagen stimmen das laufende Mittel und das Viertagesmittel erstmals überein? Bleibt es dabei?",
+    "solution": "Schon nach zwei Tagen ergeben (6 + 14) ÷ 2 = 10 mg/d. Nach drei Tagen sind es 28 ÷ 3 ≈ 9,33 mg/d. Eine frühe Übereinstimmung garantiert keine stabile Schätzung."
+  },
+  "bias": {
+    "reported": "Angegebener Anteil",
+    "database": "Gehalt in der Datenbank",
+    "mass": "Protokollierte Menge",
+    "estimate": "Geschätzte Zufuhr",
+    "error": "Schätzung minus wahrer Wert",
+    "task": "Stelle 80 % und 10 mg je 100 g ein. Wie entsteht trotz zweier Fehler das richtige Ergebnis?",
+    "solution": "120 g × 10 mg je 100 g ergeben 12 mg. Die Menge ist um ein Fünftel zu niedrig, der Gehalt um ein Viertel zu hoch. Die Faktoren 0,8 und 1,25 multiplizieren sich zu 1."
+  },
+  "variance": {
+    "days": "Erhebungstage",
+    "within": "Innerhalb einer Person",
+    "overall": "In der Gruppe insgesamt",
+    "task": "Wie viele Tage braucht das Modell, um die Streuung der Mittelwerte innerhalb einer Person von 4 auf 1 mg/d zu senken?",
+    "solution": "Aus 4 ÷ √n = 1 folgt √n = 4, also n = 16. Die Gesamtstreuung bleibt wegen der Unterschiede zwischen Menschen bei √(4 + 1) ≈ 2,24 mg/d."
+  },
+  "individual": {
+    "amount": "Übliche Zufuhr",
+    "z": "Standardisierter Abstand",
+    "risk": "Risiko einer Unterdeckung",
+    "task": "Vergleiche 10 und 14 mg/d. Was würde eine Zufuhr genau am mittleren Bedarf im Modell bedeuten?",
+    "solution": "Bei 10 liegen 50 % der möglichen Bedarfswerte darüber, bei 14 noch rund 2,3 %. Für die einzelne Person bleibt der tatsächliche Bedarf unbekannt."
+  },
+  "confidence": {
+    "observed": "Beobachtetes Mittel",
+    "days": "Unabhängige Tage",
+    "gap": "Differenz zum AR",
+    "sd": "Kombinierte Streuung",
+    "z": "Standardisierter Abstand",
+    "confidence": "Vertrauen in ausreichende Zufuhr",
+    "task": "Stelle zuerst 12 mg/d und dann 8 mg/d ein. Was bewirken mehr Beobachtungstage auf beiden Seiten des AR?",
+    "solution": "Mit mehr Tagen fällt die Streuung des Messfehlers. Eine positive Differenz spricht dann stärker für ausreichende Zufuhr, eine negative stärker dagegen. Die Bedarfsstreuung bleibt bestehen."
+  },
+  "sources": {
+    "product": "Im angereicherten Produkt insgesamt",
+    "supplement": "Im Präparat",
+    "total": "Gesamtzufuhr",
+    "added": "Davon zugesetzt",
+    "task": "Das Produkt liefert insgesamt 4 mg, das Präparat 6 mg. Wie groß wäre der Fehler, wenn du die Anreicherung noch einmal addierst?",
+    "solution": "Von den 4 mg im Produkt sind 3 mg zugesetzt. Diese stecken bereits in 8 + 4 + 6 = 18 mg/d. Durch doppeltes Zählen käme man auf 21 mg/d."
+  },
+  "population": {
+    "gap": "Größter Abstand vom Mittelwert",
+    "mean": "Gruppenmittel",
+    "low": "Unter 10 mg/d",
+    "task": "Finde die erste Einstellung mit zwei Personen unter der Linie. Was passiert bei genau 10 mg/d?",
+    "solution": "Bei 3 mg/d Abstand liegen die ersten beiden Werte bei 9 und 10. Nur 9 zählt. Bei 4 mg/d Abstand liegen beide unter 10. Das Gruppenmittel bleibt unverändert."
+  },
+  "cutpoint": {
+    "cut": "Schwellenwert",
+    "count": "Personen darunter",
+    "below": "Anteil darunter",
+    "task": "Verschiebe die Linie vom mittleren Bedarf 10 zur Referenzzufuhr 14. Wie viele zusätzliche Personen zählt die zweite Regel?",
+    "solution": "Aus 3 von 10 werden 7 von 10. Bei 11, 12, 12 und 13 mg/d reicht die Zufuhr für manche Bedarfswerte aus. Alle vier pauschal als unterversorgt einzustufen wäre unbegründet."
+  },
+  "probability": {
+    "low": "Personen mit 8 mg/d",
+    "high": "Personen mit 14 mg/d",
+    "risk": "Mittleres Risiko",
+    "task": "Verschiebe eine Person von 8 auf 14 mg/d. Wie stark sinkt das mittlere Risiko unter den 16 Personen?",
+    "solution": "Bei 8 mg/d beträgt das Risiko rund 84,1 %, bei 14 mg/d rund 2,3 %. Die Differenz von 81,8 Prozentpunkten wird auf 16 Personen verteilt. Das Mittel sinkt um rund 5,1 Prozentpunkte."
+  },
+  "adjustment": {
+    "days": "Unabhängige Tage je Person",
+    "sd": "Streuung der Erhebungsmittel",
+    "observed": "Erhebungsmittel unter 10",
+    "usual": "Übliche Zufuhr unter 10",
+    "task": "Vergleiche einen mit 16 Tagen. Warum bleibt die türkise Kurve stehen?",
+    "solution": "Bei einem Tag beträgt die Gesamtstreuung √20, bei 16 Tagen √5 mg/d. Die Streuung der üblichen Zufuhr bleibt bei 2 mg/d. Mehr Tage verändern die Messgenauigkeit."
+  },
+  "planning": {
+    "mean": "Mittlere übliche Zufuhr",
+    "low": "Unter dem AR",
+    "high": "Über dem UL",
+    "shortfall": "Unter dem eigenen Bedarf",
+    "task": "Vergleiche die Mittelwerte 12 und 28 mg/d. Welche beiden Anteile tauschen ihre Rollen? Warum folgt das Risiko einer Unterdeckung einer anderen Kurve?",
+    "solution": "Bei 12 liegen rund 15,9 % unter 10, bei 28 ebenso viele über 30. Für den Vergleich mit dem eigenen Bedarf variieren bei unabhängigen Normalverteilungen beide Größen. Daher zählt die Streuung √8 statt 2."
+  },
+  "verdict": {
+    "other": "Weitere Vitamin-C-Quellen",
+    "label": "Etikett für ein Glas",
+    "total": "Tagesmittel insgesamt",
+    "ar": "Anteil am AR",
+    "pri": "Anteil am PRI",
+    "task": "Im Modell kommt täglich ein Glas hinzu. Wann erreicht das Tagesmittel genau den PRI? Was steht dann auf der Packung?",
+    "solution": "Mit weiteren 30 mg/d ergibt sich 80 + 30 = 110 mg/d. Die Portion auf der Packung liefert unverändert 100 % des EU-Werts. Ob sie allein den Bedarf einer bestimmten Person deckt, bleibt offen."
+  }
+}

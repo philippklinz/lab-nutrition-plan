@@ -1,0 +1,382 @@
+[
+  {
+    "id": "balance",
+    "short": "Nitrogen balance",
+    "title": "How can we tell whether the body is losing protein?",
+    "lead": "The body can break down large amounts of protein every day without its protein stores shrinking. It just has to make as much as it breaks down. How can we investigate this balance from outside the body?",
+    "body": "Proteins are built from amino acids. Every amino acid contains the chemical element nitrogen, abbreviated N. We can follow nitrogen even as the body takes these building blocks apart and puts them back together.",
+    "steps": [
+      [
+        "What enters and what leaves",
+        "We count the nitrogen in the food eaten. When the body breaks down amino acids, it converts much of the nitrogen released into urea. This leaves in urine. Other losses occur in faeces and sweat and through skin and hair. Because we start with the amount eaten, undigested residues in faeces count towards total output too."
+      ],
+      [
+        "What the difference tells us",
+        "Nitrogen intake minus total nitrogen output over the same period gives nitrogen balance. A negative balance means a net loss. If other nitrogen-containing substances in the body remain roughly constant, we can infer a loss of body protein. A balance of zero tells us little about how quickly individual tissues are making or breaking down protein."
+      ],
+      [
+        "From balance to requirement",
+        "For maintenance in healthy adults, researchers look for the lowest sustained intake that keeps nitrogen in balance after a period of adjustment. Energy intake matters here. An energy shortfall can lead to more amino acids being used as fuel. Nitrogen balance alone cannot establish whether muscle strength has reached its highest possible level either."
+      ]
+    ],
+    "example": [
+      "The missing loss",
+      "Suppose food supplies 10 g N per day. Each day 8 g leave in urine, 1 g in faeces and 1 g by other routes. This leaves 10 − (8 + 1 + 1) = 0 g N per day. Omitting that last item creates an apparent gain of 1 g every day."
+    ],
+    "check": [
+      "What apparent gain would accumulate over seven days if the same loss of 1 g N went unrecorded every day? Would taking the daily average help?",
+      "The apparent gain adds up to 7 g N. Dividing by seven still leaves an error of +1 g per day. The omission biases each day in the same direction."
+    ],
+    "related": [
+      [
+        "Measurement · Systematic error",
+        "If a set of scales has a zero error, every reading is off in the same direction. Averaging repeated measurements can reduce random fluctuations while leaving the zero error intact."
+      ]
+    ],
+    "sources": [
+      [
+        "Nordic Nutrition Recommendations · Protein turnover and nitrogen losses",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770649/"
+      ],
+      [
+        "EFSA · Nitrogen equilibrium as the criterion for maintenance",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/2557"
+      ]
+    ]
+  },
+  {
+    "id": "protein",
+    "short": "Protein requirements",
+    "title": "How does nitrogen balance translate into grams of protein?",
+    "lead": "A balance of zero at a particular intake leaves open whether a little less would also suffice. We need to know how balance changes with intake.",
+    "body": "In 2003 Rand and colleagues combined data from 19 studies covering 235 people. This joint analysis of several studies is called a meta-analysis. Each participant had been studied at three or more levels of intake.",
+    "steps": [
+      [
+        "Where the line crosses zero",
+        "Plot nitrogen intake horizontally and balance vertically. A straight line fitted to the points for one person approximates the relationship. Its crossing with the zero-balance line estimates that person’s maintenance requirement. The middle of the ordered estimates is called the median. It was 105 mg N per kilogram of body mass per day."
+      ],
+      [
+        "From nitrogen to protein",
+        "The usual conversion assumes that nitrogen accounts for 16% of protein by mass. Each gram of nitrogen then corresponds to 1 ÷ 0.16 = 6.25 g protein. So 105 mg N corresponds to 105 × 6.25 = 656.25 mg protein, or about 0.66 g. This is an approximation. Proteins vary in nitrogen content and food contains other compounds that supply nitrogen too."
+      ],
+      [
+        "Two questions for the same data",
+        "In 2012 the European Food Safety Authority (EFSA) set the average requirement for maintenance in healthy adults at 0.66 g protein per kilogram per day. The higher population reference intake of 0.83 g aims to meet the requirements of about 97.5% of the group. Both apply to typical mixed diets in Europe with adequate energy intake. Pregnancy and lactation are considered separately."
+      ]
+    ],
+    "example": [
+      "How kilograms cancel at 60 kg",
+      "Using the published values and an example body mass of 60 kg gives 0.66 × 60 = 39.6 g and 0.83 × 60 = 49.8 g protein per day. The kilogram in the denominator cancels against the kilogram of body mass. The true requirement of any particular person remains unknown."
+    ],
+    "check": [
+      "A protein contains exactly 20% nitrogen. Which factor would fit this protein if it supplied all the nitrogen measured?",
+      "1 ÷ 0.20 = 5. There is 1 g N in 5 g of this protein. The usual factor of 6.25 would overestimate the protein content here."
+    ],
+    "related": [
+      [
+        "Statistics · Linear regression",
+        "A fitted line summarises scattered points. Measurements on both sides of the zero-balance line allow us to estimate the crossing within the range studied."
+      ]
+    ],
+    "sources": [
+      [
+        "Rand, Pellett and Young · Meta-analysis of nitrogen balance in 235 participants",
+        "https://pubmed.ncbi.nlm.nih.gov/12499330/"
+      ],
+      [
+        "FAO · Derivation and limitations of the conversion factor 6.25",
+        "https://www.fao.org/4/y5022e/y5022e03.htm"
+      ],
+      [
+        "EFSA 2012 · Average requirement and population reference intake for protein",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/2557"
+      ]
+    ]
+  },
+  {
+    "id": "factorial",
+    "short": "Growth and losses",
+    "title": "Why does a growing body need more than replacement of its losses?",
+    "lead": "As a bone grows, it retains a little extra calcium each day. If the body as a whole lost exactly as much calcium as it took in, that extra calcium would have to come from somewhere else in the body.",
+    "body": "Building new tissue can therefore require an increase in total body stores. The factorial method estimates a nutrient requirement by working out how much the body needs for each purpose.",
+    "steps": [
+      [
+        "Separate maintenance from growth",
+        "First we estimate the daily losses the body cannot avoid. Then we add the amount to be retained in new tissue. Consider our fictional nutrient X. With a loss of 3 mg and a gain of 0.6 mg per day, 3.6 mg must enter the body from the gut each day."
+      ],
+      [
+        "Work back to the food",
+        "In our model, 30% of what is eaten enters the body. The intake we are looking for multiplied by 0.30 must equal 3.6 mg per day. To undo the multiplication, divide by 0.30. This gives 12 mg per day. The 70% that escapes absorption is already accounted for."
+      ],
+      [
+        "What evidence do real nutrients require?",
+        "In 2015 EFSA used estimates of calcium deposited in bone, losses and the fraction absorbed from the gut to derive calcium requirements for children aged 1 to 17 years. The fraction absorbed can change with age. The fixed 30% for X is an assumption for this calculation."
+      ]
+    ],
+    "example": [
+      "Check by working forwards",
+      "Of 12 mg X, 12 × 0.30 = 3.6 mg enter the body. Of these, 3 mg replace losses and an extra 0.6 mg remain in tissue. Without growth, an intake of 3 ÷ 0.30 = 10 mg would suffice in this model. Retaining an extra 0.6 mg therefore requires 2 mg more in food."
+    ],
+    "check": [
+      "How much X would food need to supply for the same losses and growth if 40% entered the body?",
+      "(3 + 0.6) ÷ 0.40 = 9 mg per day. The body still needs 3.6 mg. A larger fraction of the amount eaten reaches it."
+    ],
+    "related": [
+      [
+        "Physics · Efficiency",
+        "The useful energy delivered by a motor is a fraction of the energy supplied. To find the required input, divide the desired output by this fraction."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA 2015 · Factorial derivation of calcium requirements during growth",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/4101"
+      ],
+      [
+        "EFSA 2012 · Separate contributions for maintenance and protein deposition",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/2557"
+      ]
+    ]
+  },
+  {
+    "id": "response",
+    "short": "Dose and response",
+    "title": "What does it mean when a measurement barely rises as intake increases?",
+    "lead": "For the vitamin C in our drink, researchers can track how the concentration in plasma, the liquid part of blood, changes with intake. The rise levels off at high intakes.",
+    "body": "A measurable feature of the body that provides information about a biological process is called a biomarker. A dose–response curve describes how such a measurement varies with the amount supplied.",
+    "steps": [
+      [
+        "A curve made of two straight lines",
+        "For X, imagine a response that starts at zero when intake is zero. Each extra milligram of daily intake raises the reading by two units until it reaches 20. It then stays constant. This flat section is called a plateau. It might arise if all available binding sites for X were occupied."
+      ],
+      [
+        "Finding the breakpoint",
+        "The rising line meets the plateau at 20 ÷ 2 = 10 mg per day. This breakpoint estimates the lowest intake at which the chosen response reaches its maximum. Whether a particular body function requires this maximum is a separate question. Real curves can level off very gradually."
+      ],
+      [
+        "A second cause",
+        "Suppose people who consume more X also eat more of another substance that increases the reading. The observed difference may then reflect both effects. This second factor can distort the curve, a problem known as confounding. To interpret the curve, we need to know what else differs between the groups."
+      ]
+    ],
+    "example": [
+      "What a group average can hide",
+      "Two people both reach 20 units, one at 8 mg daily and the other at 12 mg. Suppose both responses rise in a straight line from zero until then. At 9 mg the first person shows 20 units and the second 20 × 9 ÷ 12 = 15. The average is 17.5. One person has already reached the plateau."
+    ],
+    "check": [
+      "At what intake does the original model for X reach 90% of its maximum response?",
+      "90% of 20 is 18 units. An intake of 18 ÷ 2 = 9 mg per day suffices for this criterion. The breakpoint remains at 10 mg."
+    ],
+    "related": [
+      [
+        "Mathematics · Piecewise linear functions",
+        "Each section has its own slope. At the point where they meet, both rules give the same function value even though the slope changes abruptly."
+      ]
+    ],
+    "sources": [
+      [
+        "Levine and colleagues · Vitamin C intake and plasma concentrations in seven healthy volunteers",
+        "https://pubmed.ncbi.nlm.nih.gov/8623000/"
+      ],
+      [
+        "Nutritional biomarkers · Interpretation and confounding factors",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4188242/"
+      ],
+      [
+        "Robbins and colleagues · Comparing broken lines and smooth curves using animal data",
+        "https://pubmed.ncbi.nlm.nih.gov/490209/"
+      ]
+    ]
+  },
+  {
+    "id": "spread",
+    "short": "Variation",
+    "title": "How much can requirements differ if the average is the same?",
+    "lead": "In our model, four people each need 10 mg X per day. In a second group, two need 8 mg each and two need 12 mg each. Each group needs a total of 40 mg per day.",
+    "body": "An equal division gives everyone 10 mg. That covers all four in the first group and two people in the second. To distinguish these groups, we need a measure of spread alongside the centre.",
+    "steps": [
+      [
+        "Two ways to find the centre",
+        "The arithmetic mean, or simply the mean, is the sum divided by the number of people. Here it is 40 ÷ 4 = 10 mg per day. The median comes from the order of the values. With four observations we take the mean of the two middle ones. For 8, 8, 12, 12 this also gives (8 + 12) ÷ 2 = 10."
+      ],
+      [
+        "Keeping deviations from cancelling",
+        "Subtract the mean from each requirement and we get −2, −2, +2 and +2 mg per day. They add up to zero. So we multiply each deviation by itself. All four squares are 4. The mean of these squares is called the variance. For our entire model population it is (4 + 4 + 4 + 4) ÷ 4 = 4 (mg/day)²."
+      ],
+      [
+        "Back to the original unit",
+        "The square root gives the standard deviation, or SD. Here √4 = 2 mg per day. The SD for the first group is zero. Dividing the SD by the positive mean gives the coefficient of variation, or CV. For the second group this is 2 ÷ 10 = 0.20 or 20%."
+      ]
+    ],
+    "example": [
+      "Twice the amounts, same relative spread",
+      "Double 8, 8, 12, 12 to get 16, 16, 24, 24. The mean rises to 20, and each value now lies 4 mg per day above or below it. The SD doubles to 4 mg per day. The CV stays at 4 ÷ 20 = 20%."
+    ],
+    "check": [
+      "What are the mean and SD for a complete population with requirements of 9, 9, 11 and 11 mg per day?",
+      "The mean stays at 10 mg per day. Each squared deviation is 1. Taking the square root of their mean gives an SD of 1 mg per day."
+    ],
+    "related": [
+      [
+        "Statistics · Sample variance",
+        "If these four people were a random sample from a much larger population, the usual unbiased estimate of its variance would use 4 − 1 as the divisor. Here we describe all four members of the model population."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Variance and standard deviation of a population and a sample",
+        "https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf#page=121"
+      ],
+      [
+        "NIST · Definition and use of the coefficient of variation",
+        "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm"
+      ]
+    ]
+  },
+  {
+    "id": "average",
+    "short": "Average requirement",
+    "title": "Whose needs does the average requirement meet?",
+    "lead": "Imagine a large group of healthy adults. Everyone has the same long-term average intake of X. In this thought experiment we increase the amount until it is enough for half of them.",
+    "body": "EFSA calls this daily intake the Average Requirement, or AR. The corresponding term in the North American system is Estimated Average Requirement, or EAR. The word estimated makes clear that experts have to infer this value from evidence.",
+    "steps": [
+      [
+        "Who belongs to the group?",
+        "The criterion for adequacy and the reference group must be clear before we start. Depending on the nutrient, factors such as age, sex or growth can affect requirements. A value for maintenance in adults may therefore be inappropriate for growing children."
+      ],
+      [
+        "What does half mean?",
+        "If a person’s long-term average daily intake is at least as high as their requirement, we count their intake as adequate in this model. In a continuous distribution with no ties at the centre, the median divides the group into equal halves. If the distribution is also symmetrical around its centre, the median and arithmetic mean coincide."
+      ],
+      [
+        "What remains unknown",
+        "The AR describes the distribution of requirements. It leaves open how much people actually eat. Differences between people would remain even if the AR were known exactly. A separate issue is the uncertainty in estimating the centre from limited study data."
+      ]
+    ],
+    "example": [
+      "Same midpoint, three possible outcomes",
+      "For our four people with requirements of 8, 8, 12 and 12 mg X per day, the midpoint is 10 mg. If all receive 10 mg per day, two have enough. At 13 mg all four have enough. At 7 mg no one does. Their requirements stay the same in all three cases."
+    ],
+    "check": [
+      "The AR for X in a large group is 10 mg per day. Can you infer that half these people consume less than 10 mg per day?",
+      "No. The half refers to requirements. To draw a conclusion about what people eat we also need data on usual intakes."
+    ],
+    "related": [
+      [
+        "Statistics · Frequency distributions",
+        "Rank people once by requirement and again by intake. Different people may come first. Each ordering answers a different question."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · What the different reference values mean",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "Institute of Medicine · The estimated average requirement in North America",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222871/"
+      ],
+      [
+        "EFSA · Choosing the reference group and criterion",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/1458"
+      ]
+    ]
+  },
+  {
+    "id": "coverage",
+    "short": "Covering most needs",
+    "title": "Why do we often add two standard deviations to the average requirement?",
+    "lead": "We want to know what intake would suffice for almost everyone in the reference group. We therefore also need information about people whose requirements lie well above the centre.",
+    "body": "For X, we now consider a large model population with a mean requirement of 10 mg per day and a standard deviation of 2 mg per day. We also assume that requirements follow a symmetrical bell-shaped curve called the normal distribution.",
+    "steps": [
+      [
+        "Areas represent people",
+        "The horizontal axis gives the daily requirement. The curve rises high where many values fall in a narrow interval. The whole area under the curve represents 100% of the group. The area to the left of a particular intake gives the proportion of people whose requirement is at most that intake."
+      ],
+      [
+        "Measuring distance in equal steps",
+        "The z-score counts how many standard deviations an intake lies above or below the mean. For 14 mg per day we get z = (14 − 10) ÷ 2 = 2. A standard normal table gives about 47.725% for the area between the centre and z = 2. Add the 50% to the left of the centre to obtain about 97.7%."
+      ],
+      [
+        "From an area to a reference value",
+        "For exactly 97.5% the rounded z-score is 1.96. For normally distributed requirements EFSA uses AR + 2 × SD as an approximation for the Population Reference Intake, or PRI. In Germany and Austria the nutrition societies DGE and ÖGE have a similar aim for their recommended intake. The precise derivation depends on the nutrient."
+      ]
+    ],
+    "example": [
+      "How much the assumed spread matters",
+      "If the SD is unknown and we assume a CV of 10% for X, the same AR gives an SD of 0.10 × 10 = 1 mg per day. The approximation now yields 10 + 2 × 1 = 12 mg per day. If the true SD is actually 2, then 12 is just one SD above the mean. In the normal model that would cover about 84% of the group."
+    ],
+    "check": [
+      "Another model nutrient has an AR of 20 mg per day and a CV of 15%. What PRI does the approximation give if requirements follow a normal distribution?",
+      "The SD is 0.15 × 20 = 3 mg per day. The PRI is 20 + 2 × 3 = 26 mg per day."
+    ],
+    "related": [
+      [
+        "Calculus · Areas under curves",
+        "Adding very narrow strips under the bell curve gives an approximate area. In the limit this sum gives an integral. A table saves you the numerical calculation."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Deriving the PRI from the AR and the spread of requirements",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "DGE and ÖGE · Derivation of a recommended intake",
+        "https://www.dge.de/gesunde-ernaehrung/faq/referenzwerte/"
+      ],
+      [
+        "NIST · Areas between the centre and a z-score",
+        "https://itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "skew",
+    "short": "Skewed distributions",
+    "title": "What changes when a few people need much more?",
+    "lead": "One factor in iron requirements is the amount of iron lost through menstruation. Some people experience much greater losses than most others.",
+    "body": "The distribution stretches further towards high values. This is called a right skew. In 2015 EFSA chose 95% coverage for its iron reference intake for premenopausal women because of the pronounced skew in losses.",
+    "steps": [
+      [
+        "What happens to the centre",
+        "Back to X. In order, the ten fictional requirements are 6, 7, 8, 9, 10, 10, 11, 12, 15 and 22 mg per day. They add up to 110, giving a mean of 11 mg per day. The fifth and sixth values are both 10. The median is therefore 10 mg per day. The high final value pulls up the mean."
+      ],
+      [
+        "Count the proportion directly",
+        "A percentile gives a value at or below which a specified percentage of observations falls. Here we choose the lowest observed value that reaches or exceeds the required proportion. At 12 mg per day we reach eight out of ten people. The 80th percentile is therefore 12 mg per day."
+      ],
+      [
+        "Why the bell shape matters",
+        "The SD for these ten values is about 4.4 mg per day. Adding twice that SD to the mean gives 11 + 8.8 = 19.8 mg per day. That covers nine out of ten people. The figure of 97.7% relied on a normal distribution. With only ten people each individual accounts for ten percentage points."
+      ]
+    ],
+    "example": [
+      "The jump from the 90th to the 95th percentile",
+      "At 15 mg per day we cover nine people, or 90%. To reach at least 95% would require at least 9.5 out of ten. We have to include the tenth person and arrive at 22 mg per day. We would need many more observations to draw reliable conclusions about rare high requirements in a larger population."
+    ],
+    "check": [
+      "The highest value is corrected from 22 to 32 mg per day. What happens to the mean, median and 90th percentile?",
+      "The sum increases by 10, so the mean rises by 1 to 12 mg per day. Ranks five, six and nine are unchanged. The median and 90th percentile remain at 10 and 15 mg per day."
+    ],
+    "related": [
+      [
+        "Statistics · Empirical cumulative distribution function",
+        "The function steps up at each observed value by the proportion of the group with that value. Two equal values here give a step of 20 percentage points. Other methods of calculating percentiles can interpolate between ranks."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA 2015 · Menstrual iron losses and choice of population coverage",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/4254"
+      ],
+      [
+        "EFSA · What percentiles tell us about proportions of a group",
+        "https://www.efsa.europa.eu/en/glossary/percentile"
+      ],
+      [
+        "Institute of Medicine · Consequences of a skewed requirement distribution",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222873/"
+      ]
+    ]
+  }
+]

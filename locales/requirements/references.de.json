@@ -1,0 +1,382 @@
+[
+  {
+    "id": "adequate",
+    "short": "Angemessene Zufuhr",
+    "title": "Wie kommt ein Wert zustande, wenn der mittlere Bedarf unbekannt ist?",
+    "lead": "Eine Gruppe gesunder Menschen nimmt im Mittel zwei Liter Wasser am Tag auf. Wie viel weniger hätte jede Person aufnehmen können, bevor die Versorgung knapp geworden wäre?",
+    "body": "Die beobachtete Zufuhr verrät uns das selbst dann nicht, wenn alle gut versorgt sind. Was jemand üblicherweise zu sich nimmt und was diese Person mindestens braucht, sind zwei verschiedene Größen.",
+    "steps": [
+      [
+        "Was sich trotzdem schätzen lässt",
+        "Fehlen der Europäischen Behörde für Lebensmittelsicherheit (EFSA) die Daten für einen durchschnittlichen Bedarf (AR), kann sie auch keinen Referenzwert für fast alle in der Gruppe (PRI) berechnen. Sie kann aber untersuchen, bei welcher Zufuhr gesunde Gruppen ausreichend versorgt erscheinen. Eine so als angemessen eingeschätzte Zufuhr heißt Adequate Intake, kurz AI."
+      ],
+      [
+        "Welche Beobachtungen für Wasser zählen",
+        "Je nach Wärme und körperlicher Arbeit geht unterschiedlich viel Wasser über die Haut verloren. Die EFSA bezog 2010 neben beobachteten Zufuhrmengen ein, wie konzentriert der Urin bei einer bestimmten Wassermenge ausfällt. Denn über die Nieren müssen gelöste Stoffe mit Wasser ausgeschieden werden."
+      ],
+      [
+        "Wie weit der Vergleich reicht",
+        "Bei gemäßigten Temperaturen und mäßiger Aktivität liegt der AI für die Gesamtwasserzufuhr erwachsener Frauen außerhalb von Schwangerschaft und Stillzeit bei 2,0 L pro Tag, für Männer bei 2,5 L. Eine übliche Zufuhr ab dem passenden AI spricht für eine ausreichende Versorgung. Darunter bleibt die Frage offen. Uns fehlt die Bedarfsverteilung, um eine Wahrscheinlichkeit anzugeben."
+      ]
+    ],
+    "example": [
+      "Das Wasser in den Speisen",
+      "In einem erfundenen Tagesprotokoll liefern alle Getränke zusammen 1,4 L Wasser und feste Speisen weitere 0,6 L. Die Summe von 2,0 L entspricht dem ersten AI. Wasser, das der Körper im Stoffwechsel selbst bildet, gehört nicht zur Zufuhr. Ein einziger Tag verrät zudem wenig über die Gewohnheiten."
+    ],
+    "check": [
+      "Von 100 vergleichbaren Erwachsenen liegen 30 mit ihrer üblichen Zufuhr unter dem AI. Was kannst du über diese 30 aussagen?",
+      "Du kannst die 30 % unter dem Vergleichswert beschreiben. Wie viele von ihnen ihren Bedarf verfehlen, ist unbekannt. Auch unterhalb des AI kann die Zufuhr für einzelne Menschen ausreichen."
+    ],
+    "related": [
+      [
+        "Statistik · Identifizierbarkeit",
+        "Zwei Gruppen können dieselben Mengen konsumieren und trotzdem sehr verschiedene Mindestmengen brauchen. Wenn mehrere Erklärungen exakt zu denselben Beobachtungen passen, lässt sich die gesuchte Größe daraus nicht eindeutig bestimmen."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Arten von Referenzwerten",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "EFSA · Herleitung der Gesamtwasserzufuhr",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=20"
+      ],
+      [
+        "Institute of Medicine · Was der Vergleich mit dem AI zulässt",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222891/"
+      ]
+    ]
+  },
+  {
+    "id": "range",
+    "short": "Energieanteile",
+    "title": "Wovon sind 45 bis 60 Prozent Kohlenhydrate ein Anteil?",
+    "lead": "Gibst du Wasser zu zerdrückten Kartoffeln, wird der Brei schwerer. Seine Kohlenhydrate machen jetzt einen kleineren Anteil am Gewicht aus. Ihr Anteil an der Energie bleibt gleich.",
+    "body": "Kohlenhydrate, Fett und Eiweiß liefern Energie. Eine Kilokalorie, abgekürzt kcal, ist eine Einheit dafür. Ein Energieprozent, geschrieben E%, ist ein Hundertstel der gesamten Energie aus dem Essen und Trinken.",
+    "steps": [
+      [
+        "Wie sich der Anteil berechnet",
+        "Teile die Energie aus Kohlenhydraten durch die gesamte zugeführte Energie desselben Zeitraums und multipliziere mit 100. Liefern Kohlenhydrate 1 000 von 2 000 kcal, sind das 50 E%. Bleibt die Gesamtenergie gleich, kann dieser Anteil nur steigen, wenn der Anteil anderer Energieträger sinkt."
+      ],
+      [
+        "Wofür die beiden Grenzen stehen",
+        "Die EFSA gab 2010 für Kohlenhydrate bei Erwachsenen einen Referenzbereich von 45 bis 60 E% an. Das englische Kürzel RI steht hier für Reference Intake Range. Die EFSA betrachtete unter anderem, wie sich unterschiedliche Anteile zusammen mit der Fettzufuhr auf Stoffwechselwerte auswirken. Die Grenzen beschreiben keine Perzentile des individuellen Bedarfs."
+      ],
+      [
+        "Warum eine zweite Tabelle anders aussieht",
+        "Die Deutsche Gesellschaft für Ernährung (DGE) nennt für eine vollwertige Mischkost einen Richtwert von mehr als 50 E% aus Kohlenhydraten. Ein Richtwert gibt eine Orientierung für die Zusammensetzung der Ernährung. Diese Angabe setzt eine untere Marke und enthält keine zweite Grenze bei 60 E%."
+      ]
+    ],
+    "example": [
+      "Wie aus Energie Gramm werden",
+      "Bei beispielhaften 2 000 kcal pro Tag entsprechen 45 E% genau 0,45 × 2 000 = 900 kcal, 60 E% ergeben 1 200 kcal. Für Stärke und Zucker rechnen wir mit 4 kcal je Gramm. Das ergibt 900 ÷ 4 = 225 g bis 1 200 ÷ 4 = 300 g pro Tag. Ballaststoffe und Zuckeralkohole haben andere Umrechnungsfaktoren."
+    ],
+    "check": [
+      "Eine zweite Rechnung ergibt 300 g Stärke und Zucker bei insgesamt 2 400 kcal. Liegt der Anteil wieder am oberen Rand des EFSA-Bereichs?",
+      "300 g × 4 kcal/g = 1 200 kcal. Das sind 1 200 ÷ 2 400 × 100 = 50 E%. Mit der größeren Bezugsmenge rückt dieselbe Masse in das Innere des Bereichs."
+    ],
+    "related": [
+      [
+        "Mathematik · Zusammensetzungen",
+        "Wenn alle Anteile zusammen 100 % ergeben, kann man sie nicht unabhängig voneinander verändern. Bei einem Vergleich zweier Ernährungsweisen lohnt sich deshalb die Frage, welcher Energieträger einen anderen ersetzt."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Herleitung des Referenzbereichs für Kohlenhydrate",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=13"
+      ],
+      [
+        "DGE · Richtwert für die Kohlenhydratzufuhr",
+        "https://www.dge.de/wissenschaft/referenzwerte/kohlenhydrate/"
+      ],
+      [
+        "EU-Verordnung 1169/2011 · Umrechnungsfaktoren in Anhang XIV",
+        "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?from=EN&uri=CELEX%3A32011R1169"
+      ]
+    ]
+  },
+  {
+    "id": "energy",
+    "short": "Energiebedarf",
+    "title": "Warum plant man bei Energie keinen Zuschlag für fast alle ein?",
+    "lead": "Für viele Nährstoffe liegt der PRI über dem durchschnittlichen Bedarf. Stell dir vor, eine ganze Gruppe würde auf Dauer so viel Energie aufnehmen, wie nur die aktivsten Mitglieder verbrauchen.",
+    "body": "Wer weniger verbraucht, hätte zunächst einen Überschuss. Der Körper kann diese Energie speichern. Für Erwachsene mit gleichbleibenden Energiespeichern suchen wir deshalb die Zufuhr, die den Verbrauch über längere Zeit ausgleicht.",
+    "steps": [
+      [
+        "Was der Körper in Ruhe verbraucht",
+        "Auch ohne Bewegung benötigen Herz, Gehirn und andere Organe Energie. Den Verbrauch in völliger Ruhe, wach, nüchtern und bei angenehmer Temperatur nennt man Grundumsatz. Wir geben ihn hier für einen ganzen Tag an. Der tatsächliche Tagesverbrauch umfasst auch körperliche Aktivität und die Verarbeitung der Nahrung."
+      ],
+      [
+        "Was der Aktivitätsfaktor enthält",
+        "In der Definition der Welternährungsorganisation FAO teilst du den gesamten Tagesverbrauch durch den Grundumsatz desselben Zeitraums. Das Ergebnis heißt Physical Activity Level, kurz PAL. Die Einheiten kürzen sich weg. Multiplizierst du den Grundumsatz wieder mit diesem Faktor, erhältst du den Gesamtverbrauch. Alle darin enthaltenen Tätigkeiten sind bereits erfasst."
+      ],
+      [
+        "Welche Zahl die Tabelle angibt",
+        "Die EFSA veröffentlichte 2013 durchschnittliche Energiebedarfe für Gruppen nach Alter, Geschlecht und Aktivität. Ein Wert am oberen Rand würde bei den meisten über dem Bedarf liegen. Auch der Gruppenmittelwert kann für eine einzelne Person zu hoch oder zu niedrig ausfallen. Die Schätzung hängt unter anderem von der Körperzusammensetzung ab. Die EFSA bezieht ihren PAL auf den Ruheenergieverbrauch, für den weniger strenge Messbedingungen gelten. Prüfe deshalb, zu welcher Basis ein Faktor gehört."
+      ]
+    ],
+    "example": [
+      "Der Faktor für den ganzen Tag",
+      "Für einen erfundenen Grundumsatz von 1 500 kcal pro Tag und einen PAL von 1,6 ergeben sich 1 500 × 1,6 = 2 400 kcal pro Tag. Davon entfallen 900 kcal auf alles über den Grundumsatz hinaus. Wer den im PAL berücksichtigten Spaziergang noch einmal hinzurechnet, zählt ihn doppelt."
+    ],
+    "check": [
+      "Zwei Modellpersonen haben den gleichen PAL von 1,6. Eine hat einen um 100 kcal pro Tag höheren Grundumsatz. Wie groß ist der Unterschied im Gesamtverbrauch?",
+      "Bei gleichem Faktor wird auch die Differenz mit 1,6 multipliziert. Aus 100 kcal pro Tag werden 160 kcal pro Tag. Gleicher PAL bedeutet also nicht gleicher Energieverbrauch."
+    ],
+    "related": [
+      [
+        "Physik · Bilanzgleichung",
+        "Die Änderung der gespeicherten Energie ist die Differenz zwischen nutzbarer Energiezufuhr und Verbrauch. Um daraus einen längerfristigen Verlauf zu berechnen, müsste man auch Veränderungen des Verbrauchs berücksichtigen."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, WHO und UNU · Grundumsatz und PAL bei Erwachsenen",
+        "https://www.fao.org/4/y5686e/y5686e07.htm"
+      ],
+      [
+        "EFSA · Durchschnittlicher Energiebedarf von Bevölkerungsgruppen",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=11"
+      ],
+      [
+        "National Academies · Energiegleichgewicht und Besonderheiten des Energiebedarfs",
+        "https://www.ncbi.nlm.nih.gov/books/NBK591034/"
+      ]
+    ]
+  },
+  {
+    "id": "stages",
+    "short": "Lebensphasen",
+    "title": "Wann reicht es nicht, nur die täglichen Verluste zu ersetzen?",
+    "lead": "Beim Wachstum entstehen neue Muskeln und Organe. Ein Kind muss daher einen Teil des zugeführten Eiweißes für den Aufbau von Gewebe nutzen können. Was würde eine Rechnung übersehen, die nur den Erhalt des bisherigen Körpers betrachtet?",
+    "body": "Die Bausteine von Eiweiß enthalten Stickstoff. Der Vergleich zwischen aufgenommenem und abgegebenem Stickstoff aus Kapitel 09 hilft, die verschiedenen Lebensphasen auseinanderzuhalten.",
+    "steps": [
+      [
+        "Erhalten und wachsen",
+        "Ein gesunder Erwachsener mit gleichbleibendem Bestand an Körpereiweiß kann über längere Zeit ebenso viel Stickstoff abgeben wie aufnehmen. Wächst der Eiweißbestand eines Kindes, muss dagegen Stickstoff im Körper bleiben. Der Bedarf ergibt sich dann aus dem Erhaltungsbedarf und dem Aufwand für das Wachstum."
+      ],
+      [
+        "Gewebe aufbauen und Milch bilden",
+        "In der Schwangerschaft wachsen unter anderem das Kind und die Plazenta, das Organ für den Stoffaustausch zwischen Mutter und Kind. In der Stillzeit verlassen Eiweiße den Körper mit der Milch. Neuer Bestand und Abgabe über die Milch sind verschiedene Gründe für einen höheren Bedarf."
+      ],
+      [
+        "Die richtige Zeile finden",
+        "Im Jahr 2012 gab die EFSA den Protein-PRI für Erwachsene mit 0,83 g pro Kilogramm Körpergewicht und Tag an. Für die drei Schwangerschaftsdrittel nennt sie der Reihe nach Zuschläge von 1, 9 und 28 g pro Tag. Für die ersten sechs Stillmonate beträgt der Zuschlag 19 g pro Tag, danach 13 g. Jede Angabe gehört zu genau dem genannten Zeitraum."
+      ]
+    ],
+    "example": [
+      "Zwei Einheiten in einer Rechnung",
+      "Nimm als Rechenbasis vor der Schwangerschaft 60 kg an. 0,83 g je Kilogramm und Tag × 60 kg ergeben 49,8 g pro Tag. Der Zuschlag für das zweite Drittel ist bereits eine Tagesmenge. Mit ihm ergibt das Rechenbeispiel 49,8 + 9 = 58,8 g pro Tag."
+    ],
+    "check": [
+      "Wie ändert sich das Ergebnis beim Wechsel vom zweiten zum dritten Schwangerschaftsdrittel, wenn die Basis gleich bleibt?",
+      "Die 28 g treten an die Stelle der 9 g. Die Differenz beträgt 28 − 9 = 19 g pro Tag. Die Zuschläge aus früheren Abschnitten werden nicht angesammelt."
+    ],
+    "related": [
+      [
+        "Physik · Bestandsgrößen und Ströme",
+        "Ein Eiweißbestand wird in Gramm angegeben, seine Änderung pro Zeit in Gramm pro Tag. Ein konstanter Bestand kann mit einem großen Zustrom und einem ebenso großen Abstrom vereinbar sein."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Proteinbedarf für Erhalt, Wachstum, Schwangerschaft und Stillzeit",
+        "https://www.efsa.europa.eu/en/press/news/120209"
+      ]
+    ]
+  },
+  {
+    "id": "zinc",
+    "short": "Zink und Phytat",
+    "title": "Warum stehen für dieselbe Gruppe vier Zinkwerte in der Tabelle?",
+    "lead": "Aus zwei Mahlzeiten mit gleich viel Zink kann unterschiedlich viel Zink ins Blut gelangen. Ein Grund dafür steckt in den Getreidekörnern und Hülsenfrüchten, aus denen etwa Vollkornbrot und Linsensuppe entstehen. Beides sind Pflanzensamen.",
+    "body": "Samen speichern Phosphor unter anderem als Phytat. Dieses Molekül trägt mehrere negative Ladungen. Es kann im Verdauungstrakt positiv geladene Zinkteilchen binden. Dann steht weniger Zink für den Transport durch die Darmwand zur Verfügung.",
+    "steps": [
+      [
+        "Vom Verlust zurück zum Essen",
+        "Zuerst schätzte die EFSA, wie viel bereits aufgenommenes Zink der Körper täglich verliert. Diese Menge muss aus dem Darm nachgeliefert werden. Erst im zweiten Schritt berechnete sie, wie viel Zink dafür im Essen stecken muss. Im Modell hängt der aufgenommene Anteil sowohl von der Zinkmenge als auch von der Phytatmenge ab."
+      ],
+      [
+        "Welche Größen die EFSA verknüpft",
+        "Die Verluste hängen unter anderem vom Körpergewicht ab. Für den Zink-PRI verwendete die EFSA 2014 das 97,5. Perzentil der jeweiligen Referenzgewichte. Das ist ein Gewicht am oberen Ende der Verteilung. Hier geht also die Streuung des Körpergewichts in die Rechnung ein. Ein pauschaler Zuschlag auf den AR würde dieses Vorgehen verfehlen."
+      ],
+      [
+        "Wie du die Reihen liest",
+        "Für Erwachsene ab 18 Jahren unterscheidet die EFSA vier tägliche Phytatmengen von 300, 600, 900 und 1 200 mg. In dieser Reihenfolge betragen die Zink-PRI für Frauen außerhalb von Schwangerschaft und Stillzeit 7,5, 9,3, 11,0 und 12,7 mg pro Tag. Für Männer sind es 9,4, 11,7, 14,0 und 16,3 mg pro Tag."
+      ]
+    ],
+    "example": [
+      "Gleicher Körper, andere Aufnahme",
+      "Vergleiche bei den Männern 600 mit 900 mg Phytat pro Tag. Der Zink-PRI steigt von 11,7 auf 14,0 mg pro Tag, also um 2,3 mg pro Tag. Der Körper verliert in dieser Rechnung kein zusätzliches Zink. Bei höherer Phytatzufuhr gelangt ein kleinerer Anteil durch die Darmwand."
+    ],
+    "check": [
+      "Die Tabellenwerte 9,4 und 9,3 mg Zink pro Tag liegen fast gleichauf. Kannst du daraus auf eine ähnliche Phytatzufuhr schließen?",
+      "Nein. 9,4 mg Zink pro Tag gehören bei Männern zu 300 mg Phytat. Die fast gleichen 9,3 mg Zink bei Frauen gehören zu 600 mg Phytat. Die Zuordnung braucht beide Angaben."
+    ],
+    "related": [
+      [
+        "Chemie · Komplexbildung",
+        "Ein Molekül mit mehreren Bindungsstellen kann ein Metallion an mehreren Stellen festhalten. Wie gut das gelingt, hängt auch vom Säuregrad der Umgebung ab."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Modell für Zinkverluste und Aufnahme",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13136992/"
+      ],
+      [
+        "RIVM · Tabelle der EFSA-Werte nach Phytatzufuhr",
+        "https://www.rivm.nl/sites/default/files/2018-11/Memo_habitualmicronutintakeVCP0710_vs1.pdf#page=34"
+      ],
+      [
+        "DGE · Wie Phytat die Zinkaufnahme beeinflusst",
+        "https://www.dge.de/wissenschaft/referenzwerte/zink/"
+      ]
+    ]
+  },
+  {
+    "id": "upper",
+    "short": "Obergrenzen",
+    "title": "Wann vergleichen wir nur einen Teil der Zufuhr mit einer Obergrenze?",
+    "lead": "Ein Protokoll enthält 500 mg Magnesium pro Tag. Daneben steht eine Obergrenze von 250 mg. Erreicht die Person damit das Doppelte der Obergrenze? Dazu müssen wir wissen, woher das Magnesium stammt.",
+    "body": "Der Tolerable Upper Intake Level, kurz UL, ist die höchste tägliche Zufuhr, bei der langfristig für die betrachtete Bevölkerungsgruppe keine gesundheitsschädliche Wirkung zu erwarten ist. Man nennt ihn die tolerierbare obere Zufuhrmenge.",
+    "steps": [
+      [
+        "Welches Risiko untersucht wurde",
+        "Bei vielen Nährstoffen zählt die gesamte Zufuhr. Bei Magnesium untersuchte der Wissenschaftliche Lebensmittelausschuss der EU, kurz SCF, 2001 vor allem, bei welchen zusätzlichen Mengen leichter Durchfall auftrat. Den natürlichen Magnesiumgehalt der normalen Kost hatten die Studien nicht miterfasst. Damit fehlte die Grundlage für eine Obergrenze über alle Quellen."
+      ],
+      [
+        "Was in die Summe gehört",
+        "Der UL von 250 mg Magnesium pro Tag betrifft leicht in Ionen zerfallende Salze wie Magnesiumchlorid und Verbindungen wie Magnesiumoxid in Nahrungsergänzungsmitteln, in Wasser oder als Zusätze zu Speisen und Getränken. Natürlich in Lebensmitteln und Getränken enthaltenes Magnesium bleibt bei diesem Vergleich außen vor. Gezählt wird die Masse des Magnesiums im Salz."
+      ],
+      [
+        "Für wen und für welchen Zeitraum",
+        "Der Wert gilt ab vier Jahren, einschließlich Schwangerschaft und Stillzeit. Die zugrunde liegenden Daten beziehen sich überwiegend auf über den Tag verteilte Mengen. Der UL ist weder eine Empfehlung für die Zufuhr noch eine Schwelle, ab der ein einzelnes Überschreiten zwangsläufig Beschwerden auslöst."
+      ]
+    ],
+    "example": [
+      "Zwei Summen für ein Protokoll",
+      "In einem fiktiven Beispiel stammen 300 mg Magnesium täglich aus dem natürlichen Gehalt von Lebensmitteln und 200 mg aus einem Ergänzungsmittel mit Magnesiumchlorid, das über den Tag verteilt eingenommen wird. Die Gesamtzufuhr beträgt 500 mg pro Tag. Mit dem UL sind hier 200 mg zu vergleichen."
+    ],
+    "check": [
+      "Wie fällt der Vergleich aus, wenn von denselben 500 mg nun 80 mg aus einem Magnesiumchlorid-Zusatz im Getränk stammen und die natürliche Menge auf 220 mg sinkt?",
+      "Zum Ergänzungsmittel kommen 80 mg hinzu. Die erfassten 200 + 80 = 280 mg pro Tag liegen 30 mg über dem UL. Eine anhaltende Überschreitung gibt Anlass, das Risiko genauer zu prüfen."
+    ],
+    "related": [
+      [
+        "Studienmethodik · Geltungsbereich",
+        "Wenn eine Studie nur die zusätzlich verabreichte Menge kennt, kann sie die Gesamtzufuhr bei der beobachteten Wirkung nicht rekonstruieren. Das begrenzt die Aussage, die sich später aus den Daten ableiten lässt."
+      ]
+    ],
+    "sources": [
+      [
+        "SCF · Herleitung und Geltungsbereich der Obergrenze für Magnesium",
+        "https://www.efsa.europa.eu/sites/default/files/efsa_rep/blobserver_assets/ndatolerableuil.pdf#page=114"
+      ],
+      [
+        "EFSA · Obergrenzen nach Alter und Nährstoff",
+        "https://www.efsa.europa.eu/sites/default/files/assets/UL_Summary_tables.pdf#page=2"
+      ],
+      [
+        "EFSA · Auslegung von Obergrenzen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11538927/"
+      ]
+    ]
+  },
+  {
+    "id": "uncertainty",
+    "short": "Unsicherheit",
+    "title": "Wie wird aus wenigen untersuchten Mengen eine Obergrenze?",
+    "lead": "In einer erfundenen Studie zu Nährstoff X wurden täglich 30, 60, 90 oder 120 mg aufgenommen. Nur in der letzten Gruppe trat eine bestimmte schädliche Wirkung nachweisbar häufiger auf. Was wissen wir über 100 mg?",
+    "body": "Diese Menge wurde gar nicht untersucht. Selbst bei 90 mg könnte eine seltene Wirkung unentdeckt geblieben sein. Für eine Obergrenze braucht man deshalb einen Ausgangspunkt aus den Daten und eine begründete Einschätzung der Unsicherheit.",
+    "steps": [
+      [
+        "Zwei beobachtete Stufen",
+        "Die höchste geprüfte Zufuhr ohne nachweisbare schädliche Wirkung heißt No Observed Adverse Effect Level, kurz NOAEL. Hier sind es 90 mg pro Tag. Die niedrigste geprüfte Zufuhr mit beobachteter schädlicher Wirkung heißt Lowest Observed Adverse Effect Level, kurz LOAEL. Hier sind es 120 mg pro Tag. Beide hängen von der Auswahl der Stufen ab."
+      ],
+      [
+        "Ein anderer Weg über die Kurve",
+        "Bei genügend Daten lässt sich eine Kurve anpassen, die für jede Zufuhr die Häufigkeit der Wirkung schätzt. Man wählt vorher einen bestimmten Anstieg des Risikos. Die dazugehörige Menge heißt Benchmark-Dosis. Ein statistischer Unsicherheitsbereich um diese Schätzung liefert mit seiner unteren Grenze einen möglichen vorsichtigen Ausgangspunkt."
+      ],
+      [
+        "Warum geteilt wird",
+        "Um etwa Unterschiede in der Empfindlichkeit von Menschen zu berücksichtigen, kann ein Fachgremium den gewählten Ausgangswert durch einen Unsicherheitsfaktor teilen. Je größer der Faktor, desto niedriger der abgeleitete UL. Die Begründung hängt von der Datenlage und der untersuchten Wirkung ab. Fehlen tragfähige Daten für einen UL, bleibt das Risiko hoher Mengen offen."
+      ]
+    ],
+    "example": [
+      "Nährstoff X im Rechenmodell",
+      "Wir wählen den NOAEL von 90 mg pro Tag als Ausgangswert und nehmen rein zur Veranschaulichung einen Faktor von 3 an. Der UL für X beträgt dann 90 ÷ 3 = 30 mg pro Tag. Dass 30 mg auch eine der geprüften Mengen waren, ist für die Rechnung unerheblich."
+    ],
+    "check": [
+      "Ein zweites Gremium kommt bei gleichem Ausgangswert mit einem Faktor von 2 auf 45 mg pro Tag. Hat es bei 45 mg eine schädliche Wirkung gefunden?",
+      "Nein. Die neue Zahl folgt aus 90 ÷ 2. Der Unterschied liegt hier ausschließlich im Umgang mit der Unsicherheit. Für einen Vergleich der beiden Bewertungen müsste man die Begründungen für die Faktoren prüfen."
+    ],
+    "related": [
+      [
+        "Statistik · Teststärke",
+        "Mit wenigen Beobachtungen ist ein kleiner Unterschied zwischen Gruppen schwer zu erkennen. Zwei Studien mit denselben Zufuhrstufen können deshalb unterschiedliche NOAEL ermitteln."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Methoden für Obergrenzen, insbesondere Abschnitt 6.4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11538927/"
+      ],
+      [
+        "EFSA · Unsicherheitsfaktoren",
+        "https://www.efsa.europa.eu/en/glossary/safety-uncertainty-factor-also-known-assessment-factor"
+      ]
+    ]
+  },
+  {
+    "id": "authorities",
+    "short": "Werte vergleichen",
+    "title": "Wieso ergeben sich für Vitamin C 80, 90, 95 und 110 mg?",
+    "lead": "Das Glas vom Anfang enthält 80 mg Vitamin C. Diese Menge entspricht 100 % auf dem Etikett. Jetzt können wir prüfen, warum dieselben 80 mg in einer wissenschaftlichen Tabelle eine andere Bedeutung haben.",
+    "body": "Wir vergleichen die Angaben für gesunde Erwachsene, die nicht rauchen, außerhalb von Schwangerschaft und Stillzeit. Die EU verwendet für die Kennzeichnung von Lebensmitteln einen einheitlichen Nährstoffbezugswert von 80 mg Vitamin C für Erwachsene.",
+    "steps": [
+      [
+        "Wie die EFSA den Verlust ausgleicht",
+        "Für Männer ging die EFSA 2013 bei einem als ausreichend bewerteten Körpervorrat von 50 mg Vitamin C pro Tag aus, die der Stoffwechsel abbaut. In diesem Zufuhrbereich gelangen im Modell 80 % der gegessenen Menge durch die Darmwand. Über den Urin gehen 25 % der gegessenen Menge verloren. Beide Prozente beziehen sich auf dieselbe Ausgangsmenge."
+      ],
+      [
+        "Wie daraus zwei Werte entstehen",
+        "Für den Ausgleich des Abbaus bleiben 80 % − 25 % = 55 % der Zufuhr. Damit gilt die Gleichung 0,55 × Zufuhr = 50 mg pro Tag. Teilen ergibt rund 91 mg pro Tag, gerundet einen AR von 90 mg. Bei angenommener Standardabweichung von 10 % des AR ergeben sich 90 + 2 × 9 = 108 mg, gerundet ein PRI von 110 mg pro Tag."
+      ],
+      [
+        "Was die anderen Zeilen bedeuten",
+        "Für Frauen übertrug die EFSA die Rechnung anhand des Körpergewichts und erhielt einen AR von 80 und einen PRI von 95 mg pro Tag. Die Deutsche Gesellschaft für Ernährung (DGE) und die Österreichische Gesellschaft für Ernährung (ÖGE) nennen für die betrachteten Erwachsenen ab 19 Jahren als empfohlene Zufuhr ebenfalls 95 mg für Frauen und 110 mg für Männer pro Tag. Die Ableitung für Vitamin C stammt von 2015."
+      ]
+    ],
+    "example": [
+      "Dieselbe Portion mit drei Bezugswerten",
+      "Gemessen am EU-Wert liefert das Glas 80 ÷ 80 × 100 = 100 %. Gegenüber dem PRI für Frauen sind es rund 84 %, gegenüber dem für Männer rund 73 %. Alle drei Rechnungen gehen von denselben 80 mg aus."
+    ],
+    "check": [
+      "Kann man aus den 73 % schließen, dass einem Mann 27 % seines Bedarfs fehlen?",
+      "Nein. Die Portion ist nur ein Teil seiner Ernährung. Für den Vergleich fehlen die übrigen Quellen und die übliche Zufuhr über viele Tage. Auch dann bliebe sein genauer Bedarf unbekannt."
+    ],
+    "related": [
+      [
+        "Algebra · Bezugsgrößen",
+        "Wären die 25 % im Urin auf die bereits aufgenommenen 80 % bezogen, blieben 0,80 × 0,75 = 0,60 der Zufuhr. Der Unterschied zu 0,55 zeigt, warum bei jedem Prozentwert die Bezugsgröße mitgelesen werden muss."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Bedarfsmodell für Vitamin C und Rundung der Werte",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf#page=63"
+      ],
+      [
+        "DGE und ÖGE · Referenzwerte für Vitamin C nach Altersgruppe",
+        "https://www.dge.de/wissenschaft/referenzwerte/vitamin-c/"
+      ],
+      [
+        "EU-Verordnung 1169/2011 · Vitamin C in Anhang XIII",
+        "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?from=EN&uri=CELEX%3A32011R1169"
+      ]
+    ]
+  }
+]

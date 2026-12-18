@@ -1,0 +1,7 @@
+.requirements-cover text { fill:#e4f6fb; font-size:25px; text-anchor:middle; }
+.requirements-cover .nutrient { font-size:34px; }
+.requirements-cover .key { font-size:23px; fill:#bed4db; }
+.requirements-cover .mint { fill:var(--mint); }
+@media (max-width:34rem) {
+  .requirements-cover text, .requirements-cover .key { font-size:28px; }
+}

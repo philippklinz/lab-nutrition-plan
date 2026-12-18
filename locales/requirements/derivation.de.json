@@ -1,0 +1,382 @@
+[
+  {
+    "id": "balance",
+    "short": "Stickstoffbilanz",
+    "title": "Wie lässt sich erkennen, ob der Körper Protein verliert?",
+    "lead": "Ein Mensch kann jeden Tag große Mengen Protein abbauen, ohne dass sein Proteinbestand schrumpft. Dazu muss er ebenso viel neu bilden. Wie lässt sich dieser Ausgleich von außen untersuchen?",
+    "body": "Proteine bestehen aus Bausteinen, den Aminosäuren. Jede Aminosäure enthält das chemische Element Stickstoff, kurz N. Wir können dessen Weg verfolgen, auch wenn der Körper die Bausteine zerlegt und neu zusammensetzt.",
+    "steps": [
+      [
+        "Was hinein- und hinausgeht",
+        "Wir zählen den Stickstoff im Essen. Beim Abbau von Aminosäuren wandelt der Körper einen Großteil des frei werdenden Stickstoffs in Harnstoff um. Dieser verlässt den Körper mit dem Urin. Weitere Anteile gehen über Stuhl, Schweiß, Haut und Haare verloren. Weil wir mit der verzehrten Menge beginnen, zählen auch unverdaute Reste im Stuhl zur Abgabe."
+      ],
+      [
+        "Was die Differenz bedeutet",
+        "Zufuhr minus gesamte Abgabe im selben Zeitraum ergibt die Stickstoffbilanz. Eine negative Bilanz bedeutet einen Nettoverlust. Bleiben die übrigen stickstoffhaltigen Stoffe im Körper ungefähr konstant, lässt sich daraus auf einen Verlust an Körperprotein schließen. Eine Nullbilanz lässt offen, wie schnell einzelne Gewebe Protein aufbauen oder abbauen."
+      ],
+      [
+        "Wie daraus eine Bedarfsfrage wird",
+        "Für die Erhaltung bei gesunden Erwachsenen suchen Forschende die niedrigste dauerhafte Zufuhr, bei der nach einer Anpassungszeit die Bilanz ausgeglichen bleibt. Die Energiezufuhr muss dabei passen. Fehlt Energie, können mehr Aminosäuren als Brennstoff dienen. Aus einer ausgeglichenen Bilanz allein folgt auch nicht, dass die Muskelkraft ihren höchstmöglichen Wert erreicht."
+      ]
+    ],
+    "example": [
+      "Der übersehene Verlust",
+      "Im Rechenbeispiel stehen 10 g N pro Tag aus der Nahrung den Abgaben von 8 g im Urin, 1 g im Stuhl und 1 g über andere Wege gegenüber. Es bleiben 10 − (8 + 1 + 1) = 0 g N pro Tag. Fehlt der letzte Posten, entsteht ein scheinbarer Gewinn von 1 g täglich."
+    ],
+    "check": [
+      "Wie groß wäre der scheinbare Gewinn nach sieben Tagen, wenn jeden Tag dieselbe Abgabe von 1 g N fehlt? Hilft es, den täglichen Durchschnitt zu bilden?",
+      "Es summieren sich 7 g N. Geteilt durch sieben bleibt ein Fehler von +1 g pro Tag. Das Weglassen verzerrt jeden Tag in dieselbe Richtung."
+    ],
+    "related": [
+      [
+        "Messtechnik · Systematischer Fehler",
+        "Bei einer Waage mit verschobenem Nullpunkt weichen alle Wägungen in dieselbe Richtung ab. Wiederholungen können zufällige Schwankungen ausgleichen, der Nullpunktfehler bleibt."
+      ]
+    ],
+    "sources": [
+      [
+        "Nordic Nutrition Recommendations · Proteinumsatz und Stickstoffverluste",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770649/"
+      ],
+      [
+        "EFSA · Stickstoffgleichgewicht als Kriterium für die Erhaltung",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/2557"
+      ]
+    ]
+  },
+  {
+    "id": "protein",
+    "short": "Proteinbedarf",
+    "title": "Wie wird aus einer Stickstoffbilanz ein Wert in Gramm Protein?",
+    "lead": "Eine Bilanz von null bei einer bestimmten Zufuhr verrät noch nicht, ob auch etwas weniger reichen würde. Dazu muss man wissen, wie sich die Bilanz bei anderer Zufuhr verändert.",
+    "body": "Rand und sein Team werteten 2003 in einer Metaanalyse, also einer gemeinsamen Auswertung mehrerer Studien, die Daten von 235 Personen aus 19 Studien aus. Für jede Person lagen mindestens drei verschiedene Zufuhrmengen vor.",
+    "steps": [
+      [
+        "Der Schnittpunkt mit der Nulllinie",
+        "Trägt man die Stickstoffzufuhr waagrecht und die Bilanz senkrecht auf, lässt sich durch die Messpunkte einer Person eine Gerade legen, die den Verlauf annähert. Wo sie die Nulllinie schneidet, liegt der geschätzte Erhaltungsbedarf. Der mittlere Wert der sortierten Schätzungen heißt Median. Er lag bei 105 mg N je Kilogramm Körpermasse und Tag."
+      ],
+      [
+        "Vom Stickstoff zum Protein",
+        "Die übliche Umrechnung setzt für Protein einen Stickstoffanteil von 16 % der Masse an. Dann entspricht 1 g N einer Proteinmasse von 1 ÷ 0,16 = 6,25 g. Aus 105 mg N werden rechnerisch 105 × 6,25 = 656,25 mg Protein, rund 0,66 g. Die Näherung hat Grenzen. Proteine enthalten unterschiedlich viel Stickstoff und auch andere Stoffe in Lebensmitteln enthalten ihn."
+      ],
+      [
+        "Zwei Fragen an dieselben Daten",
+        "Die Europäische Behörde für Lebensmittelsicherheit (EFSA) gab 2012 für die Erhaltung bei gesunden Erwachsenen 0,66 g Protein pro Kilogramm und Tag als durchschnittlichen Bedarf an. Der höhere Bevölkerungsreferenzwert von 0,83 g soll den Bedarf von etwa 97,5 % der Gruppe decken. Beides gilt auch für übliche europäische Mischkost bei ausreichender Energiezufuhr. Schwangerschaft und Stillzeit werden gesondert betrachtet."
+      ]
+    ],
+    "example": [
+      "Was sich bei 60 kg herauskürzt",
+      "Mit den veröffentlichten Werten ergibt die Rechnung für eine Beispielmasse von 60 kg einmal 0,66 × 60 = 39,6 g und einmal 0,83 × 60 = 49,8 g Protein pro Tag. Das Kilogramm im Nenner kürzt sich gegen das Kilogramm der Körpermasse. Der tatsächliche Bedarf einer bestimmten Person bleibt unbekannt."
+    ],
+    "check": [
+      "Ein Protein enthält genau 20 % Stickstoff. Welcher Faktor passt zu diesem Protein, wenn der gesamte gemessene Stickstoff daraus stammt?",
+      "1 ÷ 0,20 = 5. Aus 5 g dieses Proteins stammt 1 g N. Der übliche Faktor 6,25 würde die Proteinmenge hier überschätzen."
+    ],
+    "related": [
+      [
+        "Statistik · Lineare Regression",
+        "Eine Ausgleichsgerade fasst streuende Punkte zusammen. Gibt es Messungen auf beiden Seiten der Nulllinie, kann man den Schnittpunkt innerhalb des untersuchten Bereichs schätzen."
+      ]
+    ],
+    "sources": [
+      [
+        "Rand, Pellett und Young · Metaanalyse der Stickstoffbilanzen von 235 Personen",
+        "https://pubmed.ncbi.nlm.nih.gov/12499330/"
+      ],
+      [
+        "FAO · Herleitung und Grenzen des Umrechnungsfaktors 6,25",
+        "https://www.fao.org/4/y5022e/y5022e03.htm"
+      ],
+      [
+        "EFSA 2012 · Durchschnittlicher Bedarf und Referenzwert für Protein",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/2557"
+      ]
+    ]
+  },
+  {
+    "id": "factorial",
+    "short": "Wachstum und Verluste",
+    "title": "Warum braucht ein wachsender Körper mehr als den Ersatz seiner Verluste?",
+    "lead": "Ein Knochen wächst. Jeden Tag bleibt etwas zusätzliches Calcium in ihm gebunden. Würde der Körper insgesamt genauso viel Calcium abgeben, wie er aufnimmt, müsste dieses Calcium an anderer Stelle fehlen.",
+    "body": "Für den Aufbau von neuem Gewebe kann also ein Zuwachs des gesamten Bestands erforderlich sein. Die faktorielle Methode berechnet den Bedarf aus den einzelnen Aufgaben, für die der Körper einen Nährstoff benötigt.",
+    "steps": [
+      [
+        "Erhaltung und Aufbau trennen",
+        "Zuerst schätzen wir, wie viel der Körper täglich unvermeidlich verliert. Hinzu kommt die Menge, die im neu gebildeten Gewebe verbleiben soll. Überlegen wir das für den erfundenen Nährstoff X. Bei 3 mg Verlust und 0,6 mg Zuwachs pro Tag müssen täglich 3,6 mg aus dem Darm im Körper ankommen."
+      ],
+      [
+        "Vom Körper zum Teller zurückrechnen",
+        "Im Modell gelangen 30 % der verzehrten Menge in den Körper. Die gesuchte Zufuhr mal 0,30 muss also 3,6 mg pro Tag ergeben. Um die Multiplikation rückgängig zu machen, teilen wir durch 0,30. Das ergibt 12 mg pro Tag. Die nicht aufgenommenen 70 % sind dabei schon berücksichtigt."
+      ],
+      [
+        "Welche Zahlen man für echte Nährstoffe braucht",
+        "Die EFSA nutzte 2015 für Calcium bei Kindern von 1 bis 17 Jahren unter anderem Schätzungen zum Einbau in Knochen, zu den Verlusten und zum Anteil, der aus dem Darm aufgenommen wird. Dieser Anteil kann sich mit dem Alter ändern. Die festen 30 % für X sind eine Annahme für die Rechnung."
+      ]
+    ],
+    "example": [
+      "Die Rechnung in Gegenrichtung",
+      "Von 12 mg X gelangen 12 × 0,30 = 3,6 mg in den Körper. Davon ersetzen 3 mg die Verluste und 0,6 mg bleiben zusätzlich im Gewebe. Ohne Wachstum genügten im selben Modell 3 ÷ 0,30 = 10 mg Zufuhr. Für den Einbau von 0,6 mg braucht es also 2 mg mehr im Essen."
+    ],
+    "check": [
+      "Wie viel X müsste das Essen bei denselben Verlusten und demselben Zuwachs enthalten, wenn 40 % ins Körperinnere gelangen?",
+      "(3 + 0,6) ÷ 0,40 = 9 mg pro Tag. Der Körper benötigt weiterhin 3,6 mg. Ein größerer Anteil der Nahrung erreicht ihn."
+    ],
+    "related": [
+      [
+        "Physik · Wirkungsgrad",
+        "Bei einem Motor ist die nutzbare Energie ein Anteil der zugeführten Energie. Willst du die erforderliche Zufuhr ermitteln, teilst du auch dort die gewünschte Ausbeute durch den Anteil."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA 2015 · Faktorielle Ableitung des Calciumbedarfs im Wachstum",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/4101"
+      ],
+      [
+        "EFSA 2012 · Getrennte Beiträge für Erhaltung und Proteinaufbau",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/2557"
+      ]
+    ]
+  },
+  {
+    "id": "response",
+    "short": "Dosis und Wirkung",
+    "title": "Was sagt ein Messwert, der trotz höherer Zufuhr kaum noch steigt?",
+    "lead": "Beim Vitamin C aus unserem Getränk lässt sich verfolgen, wie sich die Konzentration im flüssigen Teil des Blutes, dem Plasma, mit der Zufuhr verändert. Bei hoher Zufuhr flacht der Anstieg ab.",
+    "body": "Eine messbare körperliche Größe, die Hinweise auf einen biologischen Vorgang gibt, heißt Biomarker. Wie sich ein solcher Wert mit der zugeführten Menge verändert, beschreibt eine Dosis-Wirkungs-Kurve.",
+    "steps": [
+      [
+        "Eine Kurve aus zwei Geraden",
+        "Für X erfinden wir eine Reaktion, die ohne X bei null beginnt. Mit jedem zusätzlichen Milligramm täglicher Zufuhr steigt der Messwert um zwei Einheiten, bis er 20 erreicht. Dann bleibt er konstant. Diesen flachen Abschnitt nennt man Plateau. Er könnte entstehen, wenn alle verfügbaren Bindungsstellen für X besetzt sind."
+      ],
+      [
+        "Den Knick bestimmen",
+        "Der ansteigende Abschnitt trifft das Plateau bei 20 ÷ 2 = 10 mg pro Tag. Dieser Knickpunkt schätzt die kleinste Zufuhr, bei der die gewählte Reaktion ihr Maximum erreicht. Ob wir für eine bestimmte Körperfunktion dieses Maximum überhaupt brauchen, ist eine eigene Frage. Reale Messkurven können ganz allmählich abflachen."
+      ],
+      [
+        "Eine zweite Ursache",
+        "Angenommen, die Personen mit hoher X-Zufuhr essen auch mehr von einem zweiten Stoff, der den Messwert erhöht. Dann enthält der beobachtete Unterschied womöglich beide Wirkungen. Ein solcher Störfaktor kann die Kurve verzerren. Für die Deutung brauchen wir Informationen darüber, was sich außer der X-Zufuhr zwischen den Gruppen unterscheidet."
+      ]
+    ],
+    "example": [
+      "Was im Gruppenmittel verschwindet",
+      "Zwei Personen erreichen beide 20 Einheiten, die eine bereits bei 8 mg täglich, die andere erst bei 12 mg. Steigt der Wert bei beiden bis dahin jeweils geradlinig von null an, ergeben 9 mg bei der ersten 20 Einheiten und bei der zweiten 20 × 9 ÷ 12 = 15. Im Mittel sind es 17,5. Eine Person hat das Plateau bereits erreicht."
+    ],
+    "check": [
+      "Bei welcher Zufuhr erreicht der Messwert im ursprünglichen X-Modell 90 % seines Maximums?",
+      "90 % von 20 sind 18 Einheiten. Schon 18 ÷ 2 = 9 mg pro Tag reichen für dieses Kriterium. Der Knick der Kurve liegt weiterhin bei 10 mg."
+    ],
+    "related": [
+      [
+        "Mathematik · Stückweise lineare Funktionen",
+        "Jeder Abschnitt hat seine eigene Steigung. An der gemeinsamen Grenze liefern beide Rechenregeln denselben Funktionswert, auch wenn sich die Steigung abrupt ändert."
+      ]
+    ],
+    "sources": [
+      [
+        "Levine und Team · Vitamin-C-Zufuhr und Plasmakonzentration bei sieben gesunden Freiwilligen",
+        "https://pubmed.ncbi.nlm.nih.gov/8623000/"
+      ],
+      [
+        "Biomarker in der Ernährungsforschung · Aussagekraft und Störfaktoren",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4188242/"
+      ],
+      [
+        "Robbins und Team · Knickpunkt und glatte Kurven im Vergleich anhand von Tierdaten",
+        "https://pubmed.ncbi.nlm.nih.gov/490209/"
+      ]
+    ]
+  },
+  {
+    "id": "spread",
+    "short": "Streuung",
+    "title": "Wie unterschiedlich kann der Bedarf bei gleichem Durchschnitt sein?",
+    "lead": "Vier Menschen brauchen im Modell jeweils 10 mg X pro Tag. In einer zweiten Gruppe brauchen zwei jeweils 8 mg und zwei jeweils 12 mg. Beide Gruppen kommen zusammen auf je 40 mg pro Tag.",
+    "body": "Bei gleichmäßiger Verteilung erhält jede Person 10 mg. In der ersten Gruppe reicht das für alle, in der zweiten für zwei Personen. Um diese Gruppen auseinanderzuhalten, brauchen wir neben der Mitte ein Maß für die Streuung.",
+    "steps": [
+      [
+        "Zwei Arten, die Mitte zu finden",
+        "Das arithmetische Mittel, kurz Mittelwert, ist die Summe geteilt durch die Anzahl. Hier sind das 40 ÷ 4 = 10 mg pro Tag. Der Median folgt aus der Rangfolge. Bei vier Werten bilden wir ihn aus dem Mittel der beiden mittleren Werte. Für 8, 8, 12, 12 ergibt auch das (8 + 12) ÷ 2 = 10."
+      ],
+      [
+        "Damit sich die Abweichungen nicht aufheben",
+        "Ziehen wir vom Bedarf jeder Person den Mittelwert ab, erhalten wir −2, −2, +2 und +2 mg pro Tag. Zusammen ergibt das null. Deshalb multiplizieren wir jede Abweichung mit sich selbst. Alle vier Quadrate sind 4. Der Mittelwert dieser Quadrate heißt Varianz. Für unsere vollständige Modellgruppe beträgt er (4 + 4 + 4 + 4) ÷ 4 = 4 (mg/Tag)²."
+      ],
+      [
+        "Zurück zur ursprünglichen Einheit",
+        "Die Quadratwurzel liefert die Standardabweichung, kurz SD für standard deviation. Hier gilt √4 = 2 mg pro Tag. Die erste Gruppe hat dagegen die SD null. Teilt man die SD durch den positiven Mittelwert, erhält man den Variationskoeffizienten, kurz CV. Für die zweite Gruppe ergibt das 2 ÷ 10 = 0,20 oder 20 %."
+      ]
+    ],
+    "example": [
+      "Doppelte Mengen, gleiche relative Streuung",
+      "Aus 8, 8, 12, 12 werden 16, 16, 24, 24. Der Mittelwert steigt auf 20, die Abweichungen betragen jetzt jeweils 4 mg pro Tag nach oben oder unten. Die SD verdoppelt sich auf 4 mg pro Tag. Der CV bleibt bei 4 ÷ 20 = 20 %."
+    ],
+    "check": [
+      "Wie groß sind Mittelwert und SD für eine vollständige Gruppe mit 9, 9, 11 und 11 mg pro Tag?",
+      "Der Mittelwert bleibt bei 10 mg pro Tag. Jede quadrierte Abweichung ist 1. Die Wurzel aus deren Mittelwert ergibt eine SD von 1 mg pro Tag."
+    ],
+    "related": [
+      [
+        "Statistik · Stichprobenvarianz",
+        "Wenn die vier Personen eine zufällige Stichprobe aus einer viel größeren Gruppe wären, würde man für die übliche unverzerrte Schätzung der Varianz durch 4 − 1 teilen. Hier beschreiben wir alle vier Mitglieder der Modellgruppe."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Varianz und Standardabweichung einer Grundgesamtheit und einer Stichprobe",
+        "https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf#page=121"
+      ],
+      [
+        "NIST · Definition und Einsatz des Variationskoeffizienten",
+        "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm"
+      ]
+    ]
+  },
+  {
+    "id": "average",
+    "short": "Mittlerer Bedarf",
+    "title": "Für wen reicht der durchschnittliche Bedarf?",
+    "lead": "Stell dir eine große Gruppe gesunder Erwachsener vor. Alle erhalten langfristig im Mittel dieselbe Menge X. Wir erhöhen diese Menge gedanklich so lange, bis sie für die Hälfte der Menschen ausreicht.",
+    "body": "Diese tägliche Zufuhr bezeichnet die EFSA als Average Requirement, kurz AR. Die entsprechende Größe im nordamerikanischen System heißt Estimated Average Requirement, kurz EAR. Das Wort estimated macht deutlich, dass die Fachleute diesen Wert schätzen.",
+    "steps": [
+      [
+        "Wer gehört zur Gruppe?",
+        "Vor der Rechnung müssen das Kriterium für eine ausreichende Versorgung und die Bezugsgruppe feststehen. Je nach Nährstoff können sich etwa Alter, Geschlecht oder Wachstum auf den Bedarf auswirken. Der Wert für die Erhaltung bei Erwachsenen lässt sich daher nicht ohne Weiteres auf wachsende Kinder übertragen."
+      ],
+      [
+        "Welche Hälfte gemeint ist",
+        "Wenn die tägliche Zufuhr langfristig mindestens so groß ist wie der Bedarf einer Person, zählt diese Person im Modell als versorgt. Bei einer Verteilung ohne Häufung genau auf dem Median teilt der Median die Gruppe genau in zwei Hälften. Ist die Verteilung zudem spiegelbildlich um ihre Mitte, fallen Median und arithmetisches Mittel zusammen."
+      ],
+      [
+        "Was der Wert offenlässt",
+        "Der AR beschreibt die Verteilung des Bedarfs. Wie viel die Menschen tatsächlich essen, bleibt dabei offen. Selbst wenn der AR exakt bekannt wäre, blieben Unterschiede zwischen Menschen bestehen. Davon zu trennen ist die Unsicherheit, mit der wir die Lage der Mitte aus begrenzten Studiendaten schätzen."
+      ]
+    ],
+    "example": [
+      "Gleiche Mitte, drei mögliche Ergebnisse",
+      "Für die vier Personen mit einem Bedarf von 8, 8, 12 und 12 mg X pro Tag liegt die Mitte bei 10 mg. Erhalten alle 10 mg täglich, sind zwei versorgt. Erhalten alle 13 mg, sind es vier. Erhalten alle 7 mg, ist es niemand. Der Bedarf der vier bleibt in allen drei Fällen gleich."
+    ],
+    "check": [
+      "Für X beträgt der AR in einer großen Gruppe 10 mg pro Tag. Kannst du daraus ableiten, dass die Hälfte dieser Menschen weniger als 10 mg täglich isst?",
+      "Nein. Die Hälfte bezieht sich auf den Bedarf. Für eine Aussage über das Essen brauchen wir zusätzlich Daten zur üblichen Zufuhr."
+    ],
+    "related": [
+      [
+        "Statistik · Häufigkeitsverteilung",
+        "Sortiert man Menschen einmal nach ihrem Bedarf und einmal nach ihrer Zufuhr, können unterschiedliche Personen ganz vorne stehen. Jede Sortierung beantwortet eine eigene Frage."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Was die verschiedenen Referenzwerte aussagen",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "Institute of Medicine · Der geschätzte mittlere Bedarf im nordamerikanischen System",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222871/"
+      ],
+      [
+        "EFSA · Auswahl der Bezugsgruppe und des Kriteriums",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/1458"
+      ]
+    ]
+  },
+  {
+    "id": "coverage",
+    "short": "Bedarf fast aller",
+    "title": "Warum kommen zum mittleren Bedarf oft zwei Standardabweichungen hinzu?",
+    "lead": "Wir wollen wissen, welche Zufuhr für fast alle in der Bezugsgruppe reichen würde. Dazu brauchen wir auch Informationen über die Menschen, deren Bedarf weit oberhalb der Mitte liegt.",
+    "body": "Für X betrachten wir jetzt eine große Modellgruppe mit einem mittleren Bedarf von 10 mg pro Tag und einer Standardabweichung von 2 mg pro Tag. Zusätzlich nehmen wir für die Verteilung des Bedarfs die Form einer symmetrischen Glocke an, die Normalverteilung.",
+    "steps": [
+      [
+        "Flächen zählen Menschen",
+        "Waagrecht steht der tägliche Bedarf. Wo sich viele Werte auf engem Raum häufen, verläuft die Kurve hoch. Die gesamte Fläche darunter entspricht 100 % der Gruppe. Die Fläche links von einer bestimmten Zufuhr gibt den Anteil der Menschen an, deren Bedarf höchstens so groß ist wie diese Zufuhr."
+      ],
+      [
+        "Den Abstand in gleichen Schritten messen",
+        "Der z-Wert zählt, wie viele Standardabweichungen eine Zufuhr über oder unter dem Mittelwert liegt. Für 14 mg pro Tag ergibt sich z = (14 − 10) ÷ 2 = 2. Die Tabelle der Standardnormalverteilung gibt für den Bereich zwischen der Mitte und z = 2 rund 47,725 % an. Zusammen mit den 50 % links der Mitte ergeben sich rund 97,7 %."
+      ],
+      [
+        "Wie daraus ein Referenzwert wird",
+        "Für genau 97,5 % gilt gerundet z = 1,96. Bei normalverteiltem Bedarf nutzt die EFSA näherungsweise AR + 2 × SD für den Bevölkerungsreferenzwert, englisch Population Reference Intake (PRI). In Deutschland und Österreich verfolgen die Gesellschaften für Ernährung (DGE und ÖGE) mit der empfohlenen Zufuhr ein ähnliches Ziel. Die konkrete Herleitung hängt vom Nährstoff ab."
+      ]
+    ],
+    "example": [
+      "Wie stark die angenommene Streuung zählt",
+      "Wenn die SD unbekannt ist und man für X einen CV von 10 % annimmt, ergibt sich bei demselben AR eine SD von 0,10 × 10 = 1 mg pro Tag. Die Näherung liefert nun 10 + 2 × 1 = 12 mg pro Tag. Falls die tatsächliche SD doch 2 beträgt, liegt 12 nur eine SD über der Mitte. Dann reicht es im Normalmodell für rund 84 % der Gruppe."
+    ],
+    "check": [
+      "Ein anderer Modellnährstoff hat einen AR von 20 mg pro Tag und einen CV von 15 %. Welchen PRI ergibt die Näherung bei normalverteiltem Bedarf?",
+      "Die SD beträgt 0,15 × 20 = 3 mg pro Tag. Der PRI liegt bei 20 + 2 × 3 = 26 mg pro Tag."
+    ],
+    "related": [
+      [
+        "Analysis · Flächen unter Kurven",
+        "Sehr schmale Streifen unter der Glocke lassen sich zu einer Fläche addieren. Im Grenzfall ergibt diese Summe ein Integral. Eine Tabelle erspart dir die numerische Berechnung."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Berechnung des PRI aus dem AR und der Streuung",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "DGE und ÖGE · Wie eine empfohlene Zufuhr entsteht",
+        "https://www.dge.de/gesunde-ernaehrung/faq/referenzwerte/"
+      ],
+      [
+        "NIST · Flächen zwischen der Mitte und einem z-Wert",
+        "https://itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "skew",
+    "short": "Schiefe Verteilungen",
+    "title": "Was ändert sich, wenn einige Menschen deutlich mehr brauchen?",
+    "lead": "Bei Eisen hängt der Bedarf unter anderem davon ab, wie viel Eisen mit der Menstruation verloren geht. Bei einem Teil der Menschen sind diese Verluste viel höher als bei den meisten anderen.",
+    "body": "Die Verteilung reicht auf der Seite großer Werte weiter hinaus. Man nennt das rechtsschief. Die EFSA wählte 2015 für ihren Eisenreferenzwert für Frauen vor der Menopause wegen der stark schiefen Verteilung der Verluste eine Abdeckung von 95 %.",
+    "steps": [
+      [
+        "Was mit der Mitte passiert",
+        "Zurück zu X. Die zehn erfundenen Bedarfswerte lauten geordnet 6, 7, 8, 9, 10, 10, 11, 12, 15 und 22 mg pro Tag. Die Summe ist 110, der Mittelwert also 11 mg pro Tag. An fünfter und sechster Stelle steht 10. Der Median ist deshalb 10 mg pro Tag. Der hohe letzte Wert zieht den Mittelwert nach oben."
+      ],
+      [
+        "Den Anteil direkt abzählen",
+        "Ein Perzentil gibt einen Wert an, bis zu dem ein bestimmter Prozentsatz der Beobachtungen reicht. Hier wählen wir jeweils den kleinsten beobachteten Wert, bei dem der gewünschte Anteil erreicht oder überschritten wird. Bei 12 mg pro Tag erreichen wir acht von zehn Personen. Das 80. Perzentil liegt also bei 12 mg pro Tag."
+      ],
+      [
+        "Warum die Glockenform einen Unterschied macht",
+        "Für die zehn Werte beträgt die SD rund 4,4 mg pro Tag. Mit dem Mittelwert plus zweimal dieser SD kommen wir auf 11 + 8,8 = 19,8 mg pro Tag. Damit sind neun der zehn Menschen erfasst. Die Aussage über 97,7 % beruhte auf der Normalverteilung. Bei nur zehn Personen zählt zudem jede einzelne zehn Prozentpunkte."
+      ]
+    ],
+    "example": [
+      "Der Sprung vom 90. zum 95. Perzentil",
+      "Bei 15 mg pro Tag sind neun Personen erfasst, also 90 %. Für mindestens 95 % müssten es mindestens 9,5 von zehn sein. Wir müssen die zehnte Person mitzählen und landen bei 22 mg pro Tag. Für eine verlässliche Aussage über die seltenen hohen Werte einer größeren Bevölkerung wären viel mehr Daten nötig."
+    ],
+    "check": [
+      "Der höchste Wert wird von 22 auf 32 mg pro Tag korrigiert. Was geschieht mit Mittelwert, Median und 90. Perzentil?",
+      "Die Summe steigt um 10 und der Mittelwert damit um 1 auf 12 mg pro Tag. Die Ränge fünf, sechs und neun ändern sich nicht. Median und 90. Perzentil bleiben bei 10 und 15 mg pro Tag."
+    ],
+    "related": [
+      [
+        "Statistik · Empirische Verteilungsfunktion",
+        "Die Funktion steigt bei jedem beobachteten Wert um dessen Anteil an der Gruppe. Bei zwei gleichen Werten steigt sie hier um 20 Prozentpunkte. Andere Verfahren zur Perzentilberechnung können zwischen zwei Rängen interpolieren."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA 2015 · Menstruelle Eisenverluste und Wahl des abgedeckten Anteils",
+        "https://www.efsa.europa.eu/en/efsajournal/pub/4254"
+      ],
+      [
+        "EFSA · Perzentile als Grenzen für Anteile einer Gruppe",
+        "https://www.efsa.europa.eu/en/glossary/percentile"
+      ],
+      [
+        "Institute of Medicine · Folgen einer schiefen Bedarfsverteilung",
+        "https://www.ncbi.nlm.nih.gov/books/NBK222873/"
+      ]
+    ]
+  }
+]
