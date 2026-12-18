@@ -1,0 +1,448 @@
+[
+  {
+    "id": "basic",
+    "title": "5. Klasse",
+    "intro": "Erkläre die Beobachtungen in eigenen Worten. Für die Rechnungen genügen die vier Grundrechenarten. Die Lebensmittelangaben und Versuche sind Beispiele für diesen Test.",
+    "tasks": [
+      {
+        "chapter": "vitamin",
+        "prompt": "In einer Scheibe Vollkornbrot stecken Stärke und kleine Mengen Vitamin B₁. Beides spielt eine Rolle, wenn Zellen die Bausteine der Stärke vollständig abbauen. Ein Kind schließt daraus, dass Vitamin B₁ selbst ein Brennstoff ist. Welcher Brennstoff entsteht aus der Stärke und wie hilft B₁ bei seinem Abbau?",
+        "solution": "Die Verdauung zerlegt Stärke in Glukose. Beim Abbau dieser Glukose können Zellen Energie gewinnen. Aus Vitamin B₁ stellt der Körper einen Helfer für Enzyme her. Eines dieser Enzyme verarbeitet ein Zwischenprodukt des Glukoseabbaus. B₁ ermöglicht also einen Arbeitsschritt, während die Energie aus dem Brennstoff stammt.",
+        "rubric": [
+          "Ich erkläre, welcher Stoff aus der Stärke als Brennstoff dient.",
+          "Ich erkläre, wie Vitamin B₁ einem Enzym beim Abbau hilft."
+        ]
+      },
+      {
+        "chapter": "families",
+        "prompt": "Eine Karotte enthält Beta-Carotin. Warum heißt es Provitamin A?",
+        "options": [
+          "Es ist bereits die Form von Vitamin A, die im Auge auf Licht reagiert.",
+          "Es sorgt dafür, dass sich Vitamin A in Wasser löst.",
+          "Der Körper kann daraus Vitamin A bilden."
+        ],
+        "correct": 2,
+        "solution": "Ein Provitamin ist eine Vorstufe. Der Körper kann Beta-Carotin spalten und die Produkte zu Formen von Vitamin A verarbeiten. Im Auge übernimmt eine dieser Formen die Aufgabe, auf Licht zu reagieren."
+      },
+      {
+        "chapter": "units",
+        "prompt": "In einer Beispieltabelle enthält ein Gemüse 48 mg Vitamin C je 100 g. Eine Portion wiegt 150 g. Wie viele Milligramm Vitamin C enthält diese Portion, wenn das Vitamin gleichmäßig verteilt ist?",
+        "answer": 72,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "Die ersten 100 g enthalten 48 mg. Dazu kommen weitere 50 g, also die halbe Menge mit 24 mg. Für die ganze Portion ergibt das 48 + 24 = 72 mg Vitamin C."
+      },
+      {
+        "chapter": "polarity",
+        "prompt": "Zwei gleich große Modellmoleküle unterscheiden sich an ihrer Oberfläche. Molekül A hat viele frei zugängliche OH-Gruppen. Molekül B besteht außen fast nur aus Kohlenstoff und Wasserstoff. Welches lässt sich voraussichtlich besser in Wasser lösen und warum?",
+        "options": [
+          "A, weil seine OH-Gruppen mit Wasser Wasserstoffbrücken bilden können.",
+          "B, weil der Wasserstoff in jeder Verbindung gleich stark von Wasser angezogen wird.",
+          "Beide gleich gut, weil nur die Größe zählt."
+        ],
+        "correct": 0,
+        "solution": "In einer OH-Gruppe zieht Sauerstoff die gemeinsamen Elektronen stärker zu sich als Wasserstoff. So entstehen unterschiedlich geladene Bereiche, an die sich Wasser gut anlagern kann. Bei langen Ketten aus Kohlenstoff und Wasserstoff ist dieser Effekt viel schwächer."
+      },
+      {
+        "chapter": "enzymes",
+        "prompt": "In einem Modell hat jedes der 16 Enzyme genau einen Platz für ein Helfermolekül. Nur besetzte Enzyme können arbeiten. Zehn passende Helfer binden gleichzeitig, jeder an ein anderes Enzym. Wie viele Enzyme bleiben ohne Helfer?",
+        "answer": 6,
+        "tolerance": 0,
+        "unit": "Enzyme",
+        "solution": "Zehn Helfer besetzen zehn Plätze. 16 − 10 = 6 Enzyme bleiben unbesetzt. Wie schnell die anderen zehn tatsächlich arbeiten, hängt auch davon ab, wie viel von dem Stoff vorliegt, den sie umsetzen."
+      },
+      {
+        "chapter": "release",
+        "prompt": "Zwei gleich große Karottenproben enthalten gleich viel Beta-Carotin. Eine wird grob geschnitten, die andere fein püriert. Im Verdauungsmodell wird aus dem Püree mehr Beta-Carotin freigesetzt. Wie kann das sein? Weißt du damit schon, wie viel ins Blut gelangt?",
+        "solution": "Beim Pürieren brechen viele pflanzliche Zellwände auf. Dadurch wird das Beta-Carotin im Inneren leichter zugänglich. Der Versuch erfasst zunächst nur, was aus dem Gewebe herauskommt. Das freigesetzte Beta-Carotin muss zum Beispiel noch bis zur Darmwand gelangen und von Darmzellen aufgenommen werden.",
+        "rubric": [
+          "Ich erkläre, wie das Pürieren den Zugang zum Zellinneren verändert.",
+          "Ich nenne einen nötigen Schritt zwischen Freisetzung und Ankunft im Blut."
+        ]
+      },
+      {
+        "chapter": "micelles",
+        "prompt": "Im Dünndarm ist Vitamin E aus der Nahrung freigesetzt. Was hilft ihm durch die wässrige Schicht bis zur Oberfläche der Darmzellen?",
+        "options": [
+          "Das Protein Intrinsic Factor, das sonst Vitamin B₁₂ bindet",
+          "Kleine Verbände aus Gallensalzen und Fettbestandteilen, die Mizellen heißen",
+          "Ein Glukosetransporter aus einer Muskelzelle"
+        ],
+        "correct": 1,
+        "solution": "Vitamin E löst sich gut in Fett. In einer gemischten Mizelle findet es einen Platz im fettfreundlichen Inneren. Die Außenseite der Mizelle verträgt sich mit Wasser. An der Darmzelle kann Vitamin E den Verband verlassen und in die Zelle gelangen."
+      },
+      {
+        "chapter": "retinol",
+        "prompt": "Ein Lichtteilchen trifft im Auge auf den Sehfarbstoff eines Stäbchens. Welche Form von Vitamin A ändert dabei direkt ihre Gestalt?",
+        "options": [
+          "11-cis-Retinal",
+          "Retinsäure",
+          "Retinol"
+        ],
+        "correct": 0,
+        "solution": "Der geknickte Teil des 11-cis-Retinals streckt sich. Dabei entsteht all-trans-Retinal. Diese Formänderung setzt das Sehsignal in Gang. Retinol kann Material für den Nachschub liefern. Retinsäure hilft Zellen dabei, die Aktivität von Genen zu steuern."
+      },
+      {
+        "chapter": "calciferol",
+        "prompt": "Zwei Zeichnungen zeigen den Weg von Vitamin D₃. Die eine beginnt in der Haut, die andere mit einem Lebensmittel. Können beide stimmen? Nenne die beiden Organe, die Vitamin D₃ auf dem üblichen Weg schrittweise in seine aktive Hormonform umwandeln.",
+        "solution": "Beide Wege sind möglich. UV-B-Licht kann in der Haut die Bildung von Vitamin D₃ anstoßen. Vitamin D₃ kann auch aus Nahrung stammen, zum Beispiel aus Fisch. Auf dem gemeinsamen Weg verändert zuerst die Leber das Molekül. Vor allem in der Niere entsteht daraus das aktive Hormon Calcitriol.",
+        "rubric": [
+          "Ich erkläre beide möglichen Ausgangspunkte.",
+          "Ich nenne die beiden Organe in der richtigen Reihenfolge."
+        ]
+      },
+      {
+        "chapter": "label",
+        "prompt": "Ein Getränk enthält laut Etikett 20 mg Vitamin C je 100 ml. Der EU-Referenzwert für das Etikett beträgt 80 mg. Welchen Anteil davon liefert ein Glas mit 200 ml? Mia sagt, dieser Anteil zeige genau, wie viel von ihrem eigenen Bedarf im Körper angekommen sei. Was übersieht sie?",
+        "solution": "Das Glas liefert 2 × 20 = 40 mg. Das ist die Hälfte von 80 mg, also 50 %. Der Referenzwert dient zum Vergleichen von Lebensmitteln. Mias persönlicher Bedarf kann davon abweichen. Wie viel Vitamin C ihr Darm tatsächlich aufnimmt, verrät das Etikett ebenfalls nicht.",
+        "rubric": [
+          "Ich bestimme die Menge im Glas und ihren Anteil am Referenzwert.",
+          "Ich erkläre eine Grenze der Aussage über Mia selbst."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Verfolge, was ein Vitamin in einer Reaktion ermöglicht und wie sich das messen lässt. Zeige bei offenen Rechnungen den Rechenweg. Die Versuchsdaten sind für diesen Test erfunden.",
+    "tasks": [
+      {
+        "chapter": "partition",
+        "prompt": "In einem geschlossenen Modell verteilen sich 120 µg einer Vitaminform auf je 100 ml Öl und Wasser. Im Gleichgewicht ist die Konzentration im Öl fünfmal so hoch wie im Wasser. Es bleibt nichts am Gefäß haften. Welche Menge befindet sich in der Wasserphase?",
+        "answer": 20,
+        "tolerance": 0,
+        "unit": "µg",
+        "solution": "Die beiden Volumina sind gleich. Das Konzentrationsverhältnis von fünf zu eins gilt deshalb auch für die Mengen. Von sechs gleich großen Anteilen liegt einer im Wasser. Das sind 120 ÷ 6 = 20 µg. Die übrigen 100 µg sind im Öl."
+      },
+      {
+        "chapter": "saturation",
+        "prompt": "Ein Modell für die Aufnahme von Vitamin C hat die Rate J = 15 × c ÷ (4 + c) in nmol/min, wenn c in µmol/L eingesetzt wird. Die Tabelle zeigt zwei aufeinanderfolgende Abschnitte mit jeweils konstanter Konzentration. Berechne die insgesamt aufgenommene Menge. Prüfe die Abkürzung, mit der mittleren Konzentration von 5 µmol/L für die gesamte Zeit zu rechnen. Warum unterscheiden sich die Ergebnisse?",
+        "table": [
+          [
+            "Abschnitt",
+            "Dauer",
+            "c in µmol/L"
+          ],
+          [
+            "A",
+            "3 min",
+            "2"
+          ],
+          [
+            "B",
+            "3 min",
+            "8"
+          ]
+        ],
+        "solution": "Bei c = 2 beträgt die Rate 15 × 2 ÷ 6 = 5 nmol/min. Bei c = 8 sind es 15 × 8 ÷ 12 = 10 nmol/min. Zusammen ergeben sich 3 × 5 + 3 × 10 = 45 nmol. Die Abkürzung ergibt 6 × 15 × 5 ÷ 9 = 50 nmol. Bei höherer Konzentration sind mehr Transporter belegt. Deshalb erhöht ein Schritt von 5 auf 8 die Rate weniger, als ein Schritt von 5 auf 2 sie senkt. Die Abkürzung überschätzt die Aufnahme um 5 nmol.",
+        "rubric": [
+          "Ich bestimme die beiden Raten und addiere die aufgenommenen Mengen.",
+          "Ich rechne zum Vergleich mit der mittleren Konzentration.",
+          "Ich erkläre die Abweichung anhand der Sättigung."
+        ]
+      },
+      {
+        "chapter": "turnover",
+        "prompt": "Ein abgegrenzter Speicher enthält anfangs 96 Einheiten markiertes Vitamin. Die Halbwertszeit der Markierung beträgt drei Tage. Unmarkiertes Vitamin kann nachkommen, markiertes kommt weder neu hinzu noch zurück. Wie viele markierte Einheiten bleiben nach neun Tagen?",
+        "answer": 12,
+        "tolerance": 0,
+        "unit": "Einheiten",
+        "solution": "Neun Tage entsprechen drei Halbwertszeiten. Die markierte Menge sinkt von 96 auf 48, dann auf 24 und zuletzt auf 12 Einheiten. Die Gesamtmenge an Vitamin könnte dabei gleich bleiben, wenn unmarkierte Moleküle die verlorenen ersetzen."
+      },
+      {
+        "chapter": "thiamin",
+        "prompt": "Eine Zelle verteilt 10 µmol Pyruvat auf zwei Wege. 7 µmol gehen über die Pyruvatdehydrogenase, 3 µmol über die Pyruvatcarboxylase. Ordne den Wegen Vitamin B₁ und B₇ zu. Welches Kohlenstoffprodukt entsteht jeweils, wie viel CO₂ wird frei und wie viel Kohlenstoff kommt über Hydrogencarbonat hinzu? Prüfe die Gesamtbilanz. Zähle bei Acetyl-CoA nur die neu angehängte Gruppe.",
+        "solution": "Die Pyruvatdehydrogenase nutzt Thiaminpyrophosphat aus B₁. Die 7 µmol Pyruvat liefern 7 µmol Acetylgruppen mit je zwei C und 7 µmol CO₂. Die Pyruvatcarboxylase nutzt Biotin (B₇) und ATP. Sie ergänzt 3 µmol C aus Hydrogencarbonat und bildet 3 µmol Oxalacetat mit je vier C. Hinein gehen 10 × 3 + 3 = 33 µmol C. Heraus kommen 7 × 2 + 7 + 3 × 4 = 33 µmol C.",
+        "rubric": [
+          "Ich ordne B₁ zu und bilanziere Acetylgruppen und CO₂.",
+          "Ich ordne B₇ zu und bilanziere Oxalacetat und den zusätzlichen Kohlenstoff.",
+          "Ich vergleiche die Gesamtzahl der C-Atome auf beiden Seiten."
+        ]
+      },
+      {
+        "chapter": "riboflavin",
+        "prompt": "Bei der Umwandlung von Succinat zu Fumarat in Komplex II werden Elektronen übertragen. Welche Beobachtung passt zur Rolle des aus Vitamin B₂ gebildeten FAD?",
+        "options": [
+          "Nach jeder Reaktion erscheint ein frei bewegliches FADH₂ im Blut.",
+          "FAD bleibt am Enzym gebunden und kann nach der Abgabe der Elektronen erneut welche aufnehmen.",
+          "FAD gibt bei jeder Reaktion eine Acetylgruppe an Fumarat ab.",
+          "Für jedes Succinat wird ein neues Molekül Riboflavin eingebaut."
+        ],
+        "correct": 1,
+        "solution": "Das gebundene FAD nimmt beim Abbau von Succinat zwei Elektronen auf. Es reicht sie im Komplex weiter und liegt dann erneut in der oxidierten Form vor. Die Elektronen wandern durch den Komplex, während das FAD an seinem Platz bleibt."
+      },
+      {
+        "chapter": "niacin",
+        "prompt": "Eine Modellzelle verarbeitet 9 µmol Glukose durch die Glykolyse. Pro µmol Glukose werden 2 µmol NAD⁺ zu NADH reduziert. Zu Beginn stehen 7 µmol NAD⁺ bereit. Es wird kein neuer Träger aufgebaut. Wie viele µmol NADH müssen während des Ablaufs mindestens wieder zu NAD⁺ oxidiert werden, damit die Glykolyse die ganze Menge verarbeiten kann?",
+        "answer": 11,
+        "tolerance": 0,
+        "unit": "µmol",
+        "solution": "Insgesamt werden 9 × 2 = 18 µmol NAD⁺ umgesetzt. Der Anfangsvorrat deckt davon 7 µmol. Für mindestens 18 − 7 = 11 µmol muss NAD⁺ rechtzeitig zurückgewonnen werden, etwa durch Laktatbildung. Für eine unveränderte Menge NAD⁺ am Ende wären dagegen 18 µmol zurückzugewinnen."
+      },
+      {
+        "chapter": "pantothenate",
+        "prompt": "Markiert sind nur die beiden C-Atome der Acetylgruppe von Acetyl-CoA. Diese reagiert mit unmarkiertem Oxalacetat zu Citrat. Wo liegen die beiden Markierungen unmittelbar danach, und was wird aus dem Träger mit dem Bestandteil aus Vitamin B₅?",
+        "options": [
+          "Beide Markierungen bleiben am Coenzym A gebunden.",
+          "Beide werden sofort als CO₂ abgegeben.",
+          "Eine geht ins Citrat, die andere ins freie Coenzym A.",
+          "Beide stecken im Citrat. Coenzym A wird wieder frei."
+        ],
+        "correct": 3,
+        "solution": "Die Acetylgruppe bringt zwei C-Atome mit, Oxalacetat vier. Alle sechs stehen im Citrat. Coenzym A hat die Gruppe übertragen und kann wieder eine neue aufnehmen. Der aus Pantothensäure gebildete Teil gehört zum Träger."
+      },
+      {
+        "chapter": "pyridoxine",
+        "prompt": "In einem Modell reagieren 9 µmol Alanin mit 5 µmol α-Ketoglutarat. Nur der Stickstoff des Alanins ist markiert. Nimm an, dass die Übertragung in Richtung Pyruvat und Glutamat läuft, bis ein Ausgangsstoff aufgebraucht ist. Rückreaktion und andere Wege entfallen. Welche Produktmengen entstehen? Wo bleibt die gesamte Markierung, und welche Aufgabe hat die aktive Form von B₆?",
+        "solution": "Auf ein Alanin kommt ein α-Ketoglutarat. Der Vorrat an α-Ketoglutarat begrenzt die Reaktion auf je 5 µmol Pyruvat und Glutamat. 5 µmol markierter Stickstoff sind nun im Glutamat, 4 µmol bleiben im übrigen Alanin. Pyruvat enthält keinen Stickstoff. Pyridoxalphosphat aus B₆ übernimmt am Enzym vorübergehend die Aminogruppe des Alanins und reicht sie an α-Ketoglutarat weiter.",
+        "rubric": [
+          "Ich bestimme den begrenzenden Stoff und beide Produktmengen.",
+          "Ich verteile die Markierung auf Produkt und Restmenge.",
+          "Ich erkläre, welche Gruppe der B₆-Helfer vorübergehend übernimmt."
+        ]
+      },
+      {
+        "chapter": "tocopherol",
+        "prompt": "Ein Lipidradikal kann eine Kettenreaktion in einer Membran fortsetzen. Im Versuch gibt α-Tocopherol ein Wasserstoffatom an ein Lipidperoxylradikal ab. Warum bremst das die Kette, obwohl dabei ein neues Radikal entsteht? Wie könnte Vitamin C zur Rückgewinnung von α-Tocopherol beitragen?",
+        "solution": "Das Lipidperoxylradikal erhält den Wasserstoff vom Tocopherol. Damit bleibt dem nächsten Membranlipid die Abgabe eines Wasserstoffatoms erspart. Das entstehende Tocopherolradikal ist vergleichsweise stabil und greift das nächste Lipid weniger leicht an. An der Grenze zum Wasser kann Ascorbat das Tocopherolradikal wieder reduzieren. Dabei wird Ascorbat selbst oxidiert.",
+        "rubric": [
+          "Ich erkläre, warum das entstehende Tocopherolradikal die Kette weniger leicht fortsetzt.",
+          "Ich beschreibe eine mögliche Rolle von Vitamin C bei der Rückgewinnung."
+        ]
+      },
+      {
+        "chapter": "quinone",
+        "prompt": "Drei gleiche Proteine erhalten mithilfe von Vitamin K an jeweils vier Stellen eine zusätzliche Carboxylgruppe. Welche Bilanz folgt für die eingebauten C-Atome und die Zufuhr von Vitamin K?",
+        "options": [
+          "Zwölf C-Atome stammen aus CO₂. Vitamin K kann im Kreislauf erneut genutzt werden.",
+          "Zwölf C-Atome stammen aus zwölf verbrauchten Vitamin-K-Molekülen.",
+          "Drei C-Atome genügen, weil es drei Proteine sind.",
+          "Die zwölf Stellen binden nur Calcium. Es kommt kein Kohlenstoff hinzu."
+        ],
+        "correct": 0,
+        "solution": "Jede der 3 × 4 = 12 Stellen erhält ein C-Atom aus CO₂. Die aktive Form von Vitamin K wird bei der Reaktion verändert und kann durch weitere Enzyme zurückgewonnen werden. Aus zwölf Reaktionen lässt sich deshalb keine Zufuhr von zwölf Vitaminmolekülen ableiten."
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor-Niveau",
+    "intro": "Verwende einen Taschenrechner und erläutere bei offenen Aufgaben deine Annahmen, Rechnungen und Schlüsse. Alle Versuchs- und Studiendaten in diesem Test sind erfunden.",
+    "tasks": [
+      {
+        "chapter": "ileum",
+        "prompt": "Ein Rechenmodell beginnt mit 206 Einheiten Vitamin B₁₂ in einem Lebensmittel. Die Verdauung setzt die Hälfte davon frei. Nur diese Menge steht zur Aufnahme bereit. Der Weg über den Intrinsic Factor und Rezeptoren im Ileum übernimmt zuerst bis zu drei Einheiten. Anschließend passiert 1 % des verbleibenden B₁₂ die Darmwand unabhängig von diesem Weg. Wie viele Einheiten werden insgesamt aufgenommen? Die Modellzahlen beschreiben keine reale Dosis.",
+        "answer": 4,
+        "tolerance": 0,
+        "unit": "Einheiten",
+        "solution": "Von 206 Einheiten werden 103 freigesetzt. Der erste Weg ist mit drei Einheiten ausgelastet. Es bleiben 103 − 3 = 100 Einheiten. Davon gelangt eine weitere Einheit durch die Darmwand. Die Summe ist 3 + 0,01 × 100 = 4 Einheiten. Mit 1 % der freigesetzten Menge würdest du auch bereits aufgenommene Moleküle nochmals einbeziehen."
+      },
+      {
+        "chapter": "balance",
+        "prompt": "Ein Modellkörper enthält insgesamt 150 µg einer Vitaminform. Pro Tag gelangen 7 µg aus der Nahrung ins Gewebe und 12 µg mit der Galle in den Darm, wovon 75 % zurückkehren. Weitere 6 µg gehen täglich über die Niere verloren. Die Raten bleiben konstant. Berechne die Tagesbilanz und die Zeit bis zur Modellgrenze von 90 µg. In einem Blutraum von 2 L bleibt die Konzentration während der ersten zehn Tage bei 5 µg/L. Widerspricht das deiner Rechnung? Zeige, was im übrigen Körper geschieht.",
+        "solution": "Von 12 µg kehren 9 µg zurück, also gehen über die Galle netto 3 µg verloren. Die Tagesbilanz beträgt 7 − 3 − 6 = −2 µg. Bis zur Grenze dauert es (150 − 90) ÷ 2 = 30 Tage. Der Blutraum enthält an beiden Messpunkten 2 × 5 = 10 µg. Für das übrige Gewebe bleiben anfangs 140 µg und nach zehn Tagen 150 − 20 − 10 = 120 µg. Das Gewebe kann den Verlust tragen und den Blutraum durch Austausch versorgen. Die Konzentration in einem Raum zeigt die Gesamtmenge nur bei bekannter Verteilung.",
+        "rubric": [
+          "Ich bestimme den endgültigen Verlust über die Galle.",
+          "Ich berechne die Tagesbilanz und die Zeit bis zur Grenze.",
+          "Ich berechne die Menge im Blut und die übrigen Vorräte zu Beginn und nach zehn Tagen.",
+          "Ich erkläre, wie die Blutkonzentration trotz veränderter Gesamtmenge gleich bleiben kann."
+        ]
+      },
+      {
+        "chapter": "cobalamin",
+        "prompt": "In zwei Zellmodellen ist jeweils nur eine B₁₂-abhängige Reaktion stark verlangsamt. Modell A sammelt trotz gleicher Gesamtfolatmenge 5-Methyl-THF an und bildet weniger Methionin. In B ist der Umsatz von Methylmalonyl-CoA zu Succinyl-CoA vermindert. Ordne jedem Modell das Enzym und seine B₁₂-Form zu. Erkläre, wie in A die Bildung des DNA-Bausteins dTMP leiden kann und warum dieser Schluss für B allein nicht folgt.",
+        "solution": "A betrifft die Methioninsynthase mit Methylcobalamin. Über dieses B₁₂ gelangt eine Methylgruppe von 5-Methyl-THF auf Homocystein. Dabei entstehen Methionin und freies THF. Stockt der Schritt, bleibt mehr Folat als 5-Methyl-THF gebunden. Aus weniger verfügbarem THF kann die Zelle weniger 5,10-Methylen-THF bereitstellen, das den zusätzlichen Kohlenstoff für dUMP → dTMP liefert. In B benötigt die Methylmalonyl-CoA-Mutase Adenosylcobalamin für eine Umlagerung des Kohlenstoffgerüsts. Die Messung an diesem Weg sagt für sich genommen nichts über die Rückgewinnung von THF aus.",
+        "rubric": [
+          "Ich ordne A das Enzym und die passende B₁₂-Form zu.",
+          "Ich erkläre, wie weniger THF aus 5-Methyl-THF zurückgewonnen wird.",
+          "Ich verbinde die veränderte Folatverteilung mit der Bildung von dTMP.",
+          "Ich ordne B Enzym und Cofaktor zu und grenze die Aufgabe von A ab."
+        ]
+      },
+      {
+        "chapter": "network",
+        "prompt": "Drei getrennte Modelle untersuchen Schritte beim Knochenaufbau. Jeweils eine vitaminabhängige Funktion wurde abgeschwächt. Ordne den Beobachtungen Vitamin C, D oder K zu und erkläre die jeweilige molekulare Verbindung. Ein Team behauptet, die Normalisierung aller drei Messwerte beweise, dass künftig weniger Knochenbrüche auftreten. Welche Beobachtung fehlt dafür?",
+        "table": [
+          [
+            "Modell",
+            "Beobachtung"
+          ],
+          [
+            "I",
+            "Weniger Hydroxyprolin im Kollagen"
+          ],
+          [
+            "II",
+            "Schwächere Aktivierung von Genen für den Calciumtransport im Darm"
+          ],
+          [
+            "III",
+            "Mehr unvollständig carboxyliertes Osteocalcin"
+          ]
+        ],
+        "solution": "In Modell I hilft Ascorbat aus Vitamin C, das Eisen der Hydroxylase in die aktive Fe²⁺-Form zurückzuführen. So können Prolinreste im Kollagen verändert werden. In Modell II reguliert Calcitriol aus Vitamin D über einen Rezeptor die Bildung von Proteinen für die Calciumaufnahme im Darm. In Modell III ermöglicht Vitamin K das Anfügen zusätzlicher Carboxylgruppen an Osteocalcin. Diese helfen bei der Bindung von Calcium. Die drei Messungen betreffen einzelne Schritte. Für die Behauptung müsste man tatsächliche Brüche über einen vergleichbaren Zeitraum in geeigneten Vergleichsgruppen erfassen.",
+        "rubric": [
+          "Ich erkläre die Rolle des Eisens bei der Kollagenbildung in Modell I.",
+          "Ich erkläre den Befund in Modell II mit dem aktiven Vitamin-D-Signal.",
+          "Ich verbinde den Befund in Modell III mit der Carboxylierung und Calciumbindung.",
+          "Ich unterscheide die Messgrößen von einer vergleichenden Beobachtung tatsächlicher Brüche."
+        ]
+      },
+      {
+        "chapter": "retention",
+        "prompt": "Eine Küche untersucht eine Gemüseportion vor und nach dem Garen. Im getrennt aufgefangenen Kochwasser finden sich zusätzlich 12 mg Vitamin C. Berechne die Erhaltung im Gemüse und den Anteil der Ausgangsmenge, der insgesamt wiedergefunden wurde. Beurteile die beiden Behauptungen, im Gemüse sei Vitamin C entstanden und die gesamte fehlende Menge sei durch Hitze zerstört worden.",
+        "table": [
+          [
+            "Zustand",
+            "Masse",
+            "Vitamin C je 100 g"
+          ],
+          [
+            "Roh",
+            "300 g",
+            "40 mg"
+          ],
+          [
+            "Gegart",
+            "200 g",
+            "48 mg"
+          ]
+        ],
+        "solution": "Anfangs enthält die Portion 3 × 40 = 120 mg, danach 2 × 48 = 96 mg. Im Gemüse bleiben also 96 ÷ 120 = 80 %. Die Masse des Gemüses sank stärker als die Vitaminmenge. Deshalb steigt der Gehalt pro 100 g. Mit Kochwasser sind 96 + 12 = 108 mg oder 90 % erfasst. Von den im Gemüse fehlenden 24 mg sind 12 mg ins Wasser übergegangen. Bei den übrigen 12 mg lässt die Bilanz allein offen, wie viel chemisch abgebaut wurde oder etwa beim Umfüllen verloren ging.",
+        "rubric": [
+          "Ich rechne beide Gehalte auf die gesamte Portion um und berechne die Erhaltung im Gemüse.",
+          "Ich beziehe das Kochwasser ein und berechne den wiedergefundenen Anteil.",
+          "Ich erkläre die höhere Konzentration und nenne eine Grenze für die Zuordnung des Verlusts."
+        ]
+      },
+      {
+        "chapter": "equivalents",
+        "prompt": "Die Tabelle enthält die Mengen in einer ganzen Mahlzeit. Die Carotinoide stammen aus gewöhnlichen Lebensmitteln. Welche Vitamin-A-Aktivität ergibt sich insgesamt in Mikrogramm Retinolaktivitätsäquivalenten (RAE)? Verwende für jede Form den passenden Faktor des RAE-Systems.",
+        "table": [
+          [
+            "Form",
+            "Menge in µg"
+          ],
+          [
+            "Retinol",
+            "130"
+          ],
+          [
+            "Beta-Carotin",
+            "1 440"
+          ],
+          [
+            "Alpha-Carotin",
+            "720"
+          ],
+          [
+            "Beta-Cryptoxanthin",
+            "360"
+          ]
+        ],
+        "answer": 295,
+        "tolerance": 0,
+        "unit": "µg RAE",
+        "solution": "Retinol trägt direkt 130 µg RAE bei. Beta-Carotin aus Lebensmitteln ergibt 1 440 ÷ 12 = 120 µg RAE. Für Alpha-Carotin und Beta-Cryptoxanthin gilt derselbe Faktor. Zusammen liefern sie (720 + 360) ÷ 24 = 45 µg RAE. Die Summe ist 130 + 120 + 45 = 295 µg RAE. Die Rechnung vergleicht die Aktivität der Formen in einem gemeinsamen System."
+      },
+      {
+        "chapter": "reference",
+        "prompt": "Für zwei Modellgruppen ist der Bedarf an einem erfundenen Vitamin normalverteilt. Beide haben einen Durchschnittsbedarf von 40 mg pro Tag. Die Standardabweichung beträgt bei A 3 mg, bei B 6 mg pro Tag. Welche Aussage passt zur Näherung für die Referenzaufnahmemenge der Bevölkerung (PRI)?",
+        "options": [
+          "Die PRI beträgt für beide 40 mg pro Tag, weil die Mittelwerte übereinstimmen.",
+          "Für B genügt eine niedrigere PRI, weil dort mehr Menschen unter dem Mittelwert liegen.",
+          "Für A ergeben sich 46 mg und für B 52 mg pro Tag. Die größere Streuung in B erhöht den Abstand zum Mittelwert.",
+          "Die beiden PRI-Werte geben den genauen Bedarf jeder Person in ihrer Gruppe an."
+        ],
+        "correct": 2,
+        "solution": "Zum Durchschnittsbedarf kommen zweimal die jeweilige Standardabweichung. Das ergibt 40 + 2 × 3 = 46 und 40 + 2 × 6 = 52 mg pro Tag. In beiden Gruppen liegen jeweils rund 97,7 % der modellierten Bedarfe bis zu dieser Grenze. Wo eine einzelne Person in der Verteilung liegt, ist damit offen."
+      },
+      {
+        "chapter": "biomarkers",
+        "prompt": "Ein fiktives Verfahren hat in beiden Gruppen 80 % Sensitivität und 95 % Spezifität. Der untersuchte Zustand ist unabhängig festgestellt. Berechne für jede Gruppe die richtig und falsch auffälligen Ergebnisse sowie den Anteil tatsächlich Betroffener unter allen Auffälligen. Erkläre den Unterschied. Nenne außerdem einen Grund, weshalb erhöhte Methylmalonsäure allein eine unzureichende B₁₂-Zufuhr nicht beweist. Die Kennzahlen stammen aus keiner B₁₂-Untersuchung.",
+        "table": [
+          [
+            "Gruppe",
+            "Personen",
+            "Davon betroffen"
+          ],
+          [
+            "A",
+            "2 000",
+            "100"
+          ],
+          [
+            "B",
+            "2 000",
+            "400"
+          ]
+        ],
+        "solution": "In A ergeben 0,80 × 100 = 80 richtig und 0,05 × 1 900 = 95 falsch auffällige Ergebnisse. Der positive Vorhersagewert ist 80 ÷ 175 ≈ 45,7 %. In B sind es 0,80 × 400 = 320 und 0,05 × 1 600 = 80. Das ergibt 320 ÷ 400 = 80 %. Bei niedrigerer Häufigkeit in A treffen die 5 % Fehlalarme auf viel mehr nicht Betroffene im Verhältnis zu den Betroffenen. Methylmalonsäure kann beispielsweise auch bei verminderter Nierenfunktion ansteigen.",
+        "rubric": [
+          "Ich bestimme die richtig und falsch auffälligen Ergebnisse in A.",
+          "Ich bestimme die richtig und falsch auffälligen Ergebnisse in B.",
+          "Ich berechne beide positiven Vorhersagewerte und erkläre die Rolle der Häufigkeit.",
+          "Ich nenne eine passende alternative Erklärung für die erhöhte Methylmalonsäure."
+        ]
+      },
+      {
+        "chapter": "limits",
+        "prompt": "Eine Untersuchung schätzt die langfristige tägliche Zufuhr in einem fiktiven Erwachsenenmodell. Die drei Quellen in der Tabelle überschneiden sich nicht. Die 3,5 mg im angereicherten Getränk enthalten bereits den Zusatz von 2 mg. Für Vitamin A sind 2 600 µg RE vorgebildetes Vitamin und 900 µg RE aus β-Carotin angegeben. Prüfe getrennt die EFSA-Obergrenzen für B₆ und vorgebildetes A. Was lässt sich aus einem Überschreiten ableiten? Wie würde sich die Aussage ändern, wenn die Daten nur einen Tag beträfen?",
+        "table": [
+          [
+            "Quelle",
+            "B₆ in mg pro Tag"
+          ],
+          [
+            "Übrige Lebensmittel",
+            "2,0"
+          ],
+          [
+            "Angereichertes Getränk",
+            "3,5"
+          ],
+          [
+            "Ergänzungsmittel",
+            "8,0"
+          ]
+        ],
+        "solution": "Für B₆ sind es 2 + 3,5 + 8 = 13,5 mg pro Tag. Der Zusatz steckt bereits in den 3,5 mg. Die Summe liegt 1,5 mg über dem UL der EFSA von 12 mg pro Tag für Erwachsene. Beim UL für vorgebildetes Vitamin A zählen nur die 2 600 µg RE, also 400 µg RE weniger als 3 000 µg RE pro Tag. Der Beitrag aus β-Carotin gehört zu einer anderen Stoffgruppe. Eine längerfristige Überschreitung weist auf ein mögliches Risiko hin. Sie belegt keinen eingetretenen Schaden. Ein einzelner Tag würde die übliche Zufuhr nicht hinreichend beschreiben.",
+        "rubric": [
+          "Ich addiere die B₆-Quellen ohne Doppelzählung und vergleiche mit dem UL.",
+          "Ich grenze vorgebildetes A von β-Carotin ab und vergleiche die passende Menge mit dem UL.",
+          "Ich unterscheide einen möglichen Risikohinweis von einem nachgewiesenen Schaden.",
+          "Ich erkläre die Bedeutung der Zeitspanne."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "In einer erfundenen randomisierten Studie steigt der mittlere Blutwert von 25-Hydroxyvitamin D in der Vitamin-D-Gruppe. Die Tabelle zählt Personen mit mindestens einem Knochenbruch. Die Analyse der Zeit bis zum ersten Bruch ergibt eine Hazard Ratio von 0,94 mit einem 95-%-Konfidenzintervall von 0,68 bis 1,31. Berechne die rohen Anteile, ihre Differenz in Prozentpunkten und das Risikoverhältnis, jeweils Vitamin D gegenüber Placebo. Warum kann die Hazard Ratio abweichen? Beurteile die Schlagzeile „Besserer Blutwert beweist Schutz vor Brüchen“.",
+        "table": [
+          [
+            "Gruppe",
+            "Personen",
+            "Mit Bruch"
+          ],
+          [
+            "Vitamin D",
+            "1 200",
+            "72"
+          ],
+          [
+            "Placebo",
+            "1 000",
+            "66"
+          ]
+        ],
+        "solution": "In der Vitamin-D-Gruppe sind es 72 ÷ 1 200 = 6,0 %, unter Placebo 66 ÷ 1 000 = 6,6 %. Die Differenz beträgt −0,6 Prozentpunkte und das Risikoverhältnis 0,060 ÷ 0,066 ≈ 0,91. Die Hazard Ratio berücksichtigt, wann ein erster Bruch auftrat und wer bis dahin noch unter Beobachtung und ohne Bruch war. Ihr Intervall enthält 1 und damit auch gleiche Ereignisraten. Die Daten lassen sowohl niedrigere als auch höhere Raten zu. Der gestiegene Blutwert allein belegt keinen Schutz vor Brüchen.",
+        "rubric": [
+          "Ich bestimme beide Anteile mit den jeweiligen Gruppengrößen.",
+          "Ich berechne die Differenz in Prozentpunkten und das Risikoverhältnis in der gefragten Richtung.",
+          "Ich erkläre, welche Zeitinformation die Hazard Ratio zusätzlich nutzt.",
+          "Ich beurteile die Schlagzeile anhand des klinischen Ereignisses und des Konfidenzintervalls."
+        ]
+      }
+    ]
+  }
+]

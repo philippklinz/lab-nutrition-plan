@@ -1,0 +1,283 @@
+{
+  "vitamin": [
+    "β-Carotene",
+    "The pepper is a food that contains vitamin C. In the lower row the second arrow represents a chemical conversion. The body can make vitamin A from β-carotene in a carrot."
+  ],
+  "families": [
+    "Each entry links to the chapter on that vitamin. The number on the right is its chapter number. Names refer to individual forms or families.",
+    "Water-soluble",
+    "Fat-soluble"
+  ],
+  "units": [
+    "10 g per square",
+    "80 mg of vitamin C per 100 g",
+    "Each yellow block counts 10 g of a fictional food containing 8 mg of vitamin C per block. The three readings below describe the same amount of vitamin."
+  ],
+  "polarity": [
+    "Four OH groups",
+    "Ascorbic acid · C₆H₈O₆",
+    "A line represents a bond. Parallel lines show a double bond. Count the four turquoise OH groups and the other two oxygen atoms. The drawing shows the neutral form and omits spatial detail."
+  ],
+  "partition": [
+    "Oil · 100 mL",
+    "Water · 100 mL",
+    "One full block represents 10 µg",
+    "Colour indicates solute mass in two equal volumes. The partition coefficient K is the concentration in oil divided by that in water. The model compound does not change charge."
+  ],
+  "enzymes": [
+    "Twelve binding sites",
+    "Spare cofactors",
+    "Each bracket represents an enzyme with one binding site. The yellow cofactors bind tightly enough to ignore dissociation in this example. An occupied site alone does not guarantee a reaction."
+  ],
+  "carriers": [
+    "Four carriers before and after the rounds",
+    "One yellow pair per transfer",
+    "Follow each row from left to right. One carrier accepts and releases two electrons per round. Pairs count completed transfers. The same four carriers are ready to accept electrons at the start and end."
+  ],
+  "release": [
+    "In food",
+    "Released",
+    "Entered intestinal cells",
+    "Full width · 100 units",
+    "All bars refer to the starting amount. The second control applies only to the released fraction. These are illustrative values."
+  ],
+  "micelles": [
+    "Released",
+    "In mixed micelles",
+    "Entered the cells",
+    "Full width · 80 units",
+    "Here we start with 80 released units. The vitamin leaves the micelle before entering the cell. The three bars show successive stages for the same starting material."
+  ],
+  "saturation": [
+    "Rate in nmol/min",
+    "Concentration in µmol/L",
+    "The dot follows the calculated uptake rate. The pale guides mark half the maximum rate. The example uses assumed values for one simplified transport pathway."
+  ],
+  "ileum": [
+    "Available · scale to 20",
+    "Receptor route · scale to 2",
+    "Passive route · scale to 0.2",
+    "Notice the different scales",
+    "Each bar has its own maximum to make the small passive fraction visible. The example uses arbitrary units and cannot be used to calculate a dose."
+  ],
+  "pools": [
+    "Blood",
+    "Tissues",
+    "One dot represents 5 µg",
+    "Five ticks on the left mark a volume of up to 5 L. The right side counts only the amount in tissues. Each dot moved into blood leaves the tissues. Dot size has no effect on the calculation."
+  ],
+  "balance": [
+    "Absorbed from food",
+    "Biliary and other losses",
+    "Change · zero in the middle",
+    "Top bars 0 to 15 · bottom −15 to +15",
+    "Yellow is the part secreted into bile that does not return. Purple counts five other units lost. A gain lies to the right of zero on the bottom scale and a loss to the left."
+  ],
+  "turnover": [
+    "Labelled units",
+    "Time in days",
+    "The curve follows only molecules labelled at the start. No new label enters this model. Unlabelled molecules could replenish the pool at the same time."
+  ],
+  "thiamin": [
+    "Pyruvate",
+    "Acetyl",
+    "One circle per carbon atom",
+    "Each row balances carbon in one reaction. Two pyruvate carbons remain in the acetyl group. The third leaves the complex in CO₂. Oxygen and other reactants are omitted."
+  ],
+  "riboflavin": [
+    "Follow the four carbon atoms in succinate and the state of bound FAD.",
+    [
+      "Succinate",
+      "Fumarate",
+      "Electrons to ubiquinone",
+      "FAD stays on the enzyme"
+    ],
+    [
+      "Before",
+      "Four light circles stand for carbon atoms. The two hydrogens removed in the next step are the only ones shown in yellow."
+    ],
+    [
+      "Accept",
+      "A double bond forms between the central carbons. FAD accepts two electrons and two protons to form FADH₂."
+    ],
+    [
+      "Release",
+      "Electrons reach ubiquinone through further centres in the enzyme. FAD can accept electrons again."
+    ]
+  ],
+  "niacin": [
+    "Initial NAD⁺",
+    "NAD⁺ made available again",
+    "Glucose molecules processed",
+    "Each row has six spaces",
+    "Each regenerated NAD⁺ comes from one of the initial six carriers. Each may be regenerated once at most. All six end up reduced to NADH."
+  ],
+  "pantothenate": [
+    "Carbon balance",
+    "Acetyl group",
+    "Oxaloacetate",
+    "Citrate · six carbon atoms",
+    "Acetyl-CoA brings in the two turquoise carbons. Coenzyme A is released. The dots count carbon atoms by origin and do not show molecular structure."
+  ],
+  "pyridoxine": [
+    "Alanine donates an amino group",
+    "α-Ketoglutarate accepts it",
+    "Yellow · amino group",
+    "Read each column from top to bottom. A yellow dot before and after the arrow shows the same group. We count the maximum forward conversion, ignoring the reverse reaction."
+  ],
+  "biotin": [
+    "Pyruvate",
+    "Oxaloacetate",
+    "Each reaction uses one ATP",
+    "Six pyruvate molecules are available. Each conversion adds a carbon atom from bicarbonate to the three yellow carbons. Dark triplets remain unchanged."
+  ],
+  "folate": [
+    "dUMP",
+    "Loaded folate carriers",
+    "dTMP formed",
+    "Yellow · transferable carbon",
+    "Each column allows one building block to gain one carbon. We count a single round without reloading carriers. Other atoms are omitted."
+  ],
+  "cobalamin": [
+    "Compare the fate of carbon in the two B₁₂-dependent reactions.",
+    [
+      [
+        "5-Methyl-THF donates CH₃",
+        "B₁₂ carries the methyl group",
+        "Homocysteine accepts CH₃",
+        "Methionine forms"
+      ],
+      [
+        "Methylmalonyl-CoA",
+        "Adenosylcobalamin assists",
+        "Carbon skeleton rearranges",
+        "Succinyl-CoA forms"
+      ]
+    ],
+    [
+      "Transfer",
+      "A methyl group moves from a folate via B₁₂ to homocysteine. The folate can accept other carbon units again as THF."
+    ],
+    [
+      "Rearrange",
+      "The carbons in the attached group remain present. Their connections change. No methyl group from folate is needed here."
+    ]
+  ],
+  "ascorbate": [
+    "Segment of a collagen chain",
+    "Ascorbate",
+    "The yellow site represents a proline residue. An enzyme adds an OH group. Ascorbate can restore iron in the enzyme to the required Fe²⁺ state. The oxygen in the OH group comes from O₂."
+  ],
+  "retinol": [
+    "Compare the chain segments on either side of the double bond.",
+    [
+      "11-cis-retinal",
+      "all-trans-retinal",
+      "Segment around C11 and C12"
+    ],
+    [
+      "Before light",
+      "The adjacent segments lie on the same side of the double bond. Their colours let you follow them between views."
+    ],
+    [
+      "After light",
+      "The segments now lie on opposite sides. The drawing highlights only the crucial change. The atoms are the same."
+    ]
+  ],
+  "calciferol": [
+    "Mass · scale to 25 µg",
+    "Activity · scale to 1,000 IU",
+    "1 µg of vitamin D equals 40 IU",
+    "The two scales show the same amount of vitamin D in different units. Their endpoints match. The conversion factor is specific to vitamin D."
+  ],
+  "tocopherol": [
+    "The peroxyl radical LOO• receives a hydrogen atom. Where does the unpaired electron end up?",
+    [
+      "New lipid radical",
+      "Tocopheroxyl radical"
+    ],
+    [
+      "From lipid",
+      "A neighbouring lipid LH donates a hydrogen atom. The resulting L• can react with oxygen and propagate the chain."
+    ],
+    [
+      "From vitamin E",
+      "α-Tocopherol, here TocOH, donates the hydrogen atom. Its radical TocO• is more stable and much less likely to propagate the chain."
+    ]
+  ],
+  "quinone": [
+    "Five sites per model protein",
+    "Yellow · additional carbon",
+    "Each row represents one protein. Each marked site gains a carbon from CO₂. Recycling allows fewer vitamin K molecules to provide the required number of reactions."
+  ],
+  "network": [
+    "Three roles in bone",
+    "Modify collagen",
+    "Promote calcium uptake",
+    "Modify osteocalcin",
+    "Which outcome did a study measure?",
+    "Each arrow shows one mechanism. A change in an osteocalcin marker, bone density and fracture counts are three different outcomes."
+  ],
+  "reserves": [
+    "Units in reserve",
+    "Time to threshold in days",
+    "Both pools start at 100. A is yellow with a square, B turquoise with a circle. The lines stop at 40 units. These hypothetical fixed daily losses do not represent particular vitamins."
+  ],
+  "retention": [
+    "Cooked mass · up to 200 g",
+    "Content · up to 80 mg per 100 g",
+    "Whole cooked portion · up to 100 mg",
+    "Start · 200 g at 50 mg per 100 g",
+    "You are measuring only the cooked food. Losing water can increase the value per 100 g while the amount of vitamin in the portion falls."
+  ],
+  "label": [
+    "Drink",
+    "Share of NRV",
+    "The left side shows drink volume, the right side the proportion of the EU nutrient reference value for vitamin C. The turquoise line marks 100 %. Numbers below the bars indicate scale maxima."
+  ],
+  "equivalents": [
+    "Vitamin A activity",
+    "One interval · 100 µg RAE",
+    "Light blue · retinol",
+    "Yellow · dietary β-carotene",
+    "Turquoise · dietary α-carotene",
+    "The three contributions are added only after conversion. Both carotenes come from foods here. Each bar segment shows calculated activity."
+  ],
+  "reference": [
+    "Distribution of requirements",
+    "Requirement in mg per day",
+    "The shaded area to the left of the yellow boundary represents the fraction whose requirement is met by the selected intake. This model group has a mean requirement of 50 mg per day and a standard deviation of 5 mg per day."
+  ],
+  "biomarkers": [
+    "Entire group · 1,000 people",
+    "Positive results only · 100 %",
+    "Turquoise · true positive",
+    "Yellow · false positive",
+    "The top bar also shows false negatives in purple and true negatives in dark blue. Only positive results enter the denominator below. Sensitivity and specificity are both 90 % in this fictional example."
+  ],
+  "limits": [
+    "Vitamin B₆ from all sources in mg/day",
+    "Light blue · 2 mg from food",
+    "Yellow · product A",
+    "Turquoise · product B",
+    "The line marks EFSA’s tolerable upper intake level for adults. This calculation compares habitual daily intake with that limit. It does not determine requirements or individual effects."
+  ],
+  "evidence": [
+    "Compare the participant counts with the published analysis of time to first fracture.",
+    [
+      "Vitamin D₃",
+      "Placebo",
+      "Both bars run from 0 to 10 %",
+      "Hazard ratio · 95% confidence interval",
+      "0.98 · interval from 0.89 to 1.08"
+    ],
+    [
+      "Participants",
+      "Each person with at least one new fracture counts once. These proportions ignore individual follow-up times and the timing of the first fracture."
+    ],
+    [
+      "Time to fracture",
+      "The point shows the estimated hazard ratio. The interval includes 1. The trial does not establish a statistically clear difference. This does not prove identical effects."
+    ]
+  ]
+}

@@ -1,0 +1,365 @@
+[
+  {
+    "id": "retention",
+    "short": "Vitamine beim Garen",
+    "title": "Wie kann gegartes Gemüse pro 100 Gramm mehr Vitamin C enthalten als rohes?",
+    "lead": "In einem Rechenbeispiel enthalten 100 g rohe Paprika 50 mg Vitamin C. Nach dem Garen sind es 60 mg pro 100 g. Hat die Paprika beim Garen Vitamin C hinzugewonnen?",
+    "body": "Die Paprika kann beim Garen Wasser verlieren. In 100 g des gegarten Gemüses steckt dann mehr von der ursprünglichen Paprika. Um die Vitaminmenge zu vergleichen, müssen wir dieselbe Portion vor und nach dem Garen wiegen.",
+    "steps": [
+      [
+        "Die ganze Portion verfolgen",
+        "Ausgangsmenge sind 200 g essbare rohe Paprika. Sie enthalten 200 ÷ 100 × 50 = 100 mg Vitamin C. Nach dem Garen wiegt das gesamte Gemüse noch 150 g. Mit dem neuen Gehalt von 60 mg pro 100 g ergeben sich 150 ÷ 100 × 60 = 90 mg. In der gegarten Portion fehlen also 10 mg."
+      ],
+      [
+        "Den erhaltenen Anteil berechnen",
+        "Den Anteil der ursprünglichen Vitaminmenge, der nach dem Garen im untersuchten Lebensmittel bleibt, nennt man wahre Retention. Teile die Vitaminmenge nach dem Garen durch die davor. Hier ergibt das 90 mg ÷ 100 mg = 0,90 oder 90 %. Wer nur die Gehalte je 100 g vergleicht, erhält 60 ÷ 50 = 1,20 und damit einen Anstieg um 20 %. Beide Ergebnisse beschreiben unterschiedliche Größen."
+      ],
+      [
+        "Wo die fehlenden 10 mg sein können",
+        "Vitamin C löst sich in Wasser. Beim Kochen kann es aus dem Gewebe ins Kochwasser übergehen. Hitze und Sauerstoff können auch den chemischen Abbau fördern. An den beiden Messwerten der Paprika allein lässt sich nicht erkennen, wie viel Vitamin C noch im Kochwasser vorhanden ist. Dafür bräuchtest du eine weitere Messung."
+      ]
+    ],
+    "example": [
+      "Das Kochwasser gehört zur Suppe",
+      "Angenommen, die gesamte Flüssigkeit enthält nach dem Garen noch 6 mg Vitamin C. Für die Suppe aus Paprika und Flüssigkeit ergeben sich 90 + 6 = 96 mg. Bei ursprünglich 100 mg entspricht das einer Retention von 96 %. Die übrigen 4 mg könnten abgebaut worden sein. Auch unvollständig erfasste Reste und Messfehler kämen infrage."
+    ],
+    "check": [
+      "Eine zweite Portion enthält vor dem Garen ebenfalls 100 mg Vitamin C. Danach wiegt sie 125 g und enthält 60 mg pro 100 g. Ist ihre Retention genauso hoch wie die der ersten Paprika ohne Kochwasser?",
+      "Es bleiben 125 ÷ 100 × 60 = 75 mg und damit 75 % erhalten. Bei gleichem Gehalt je 100 g hat die zweite Portion ein geringeres Endgewicht."
+    ],
+    "related": [
+      [
+        "Massenbilanz",
+        "Der Anteil des erhaltenen Gewichts beträgt 150 ÷ 200 = 0,75. Multipliziere ihn mit dem Verhältnis der Gehalte je 100 g. Auch 0,75 × 1,20 = 0,90 liefert die Retention."
+      ]
+    ],
+    "sources": [
+      [
+        "USDA · Die tatsächlich erhaltene Nährstoffmenge berechnen",
+        "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/retn06.pdf#page=3"
+      ],
+      [
+        "Lee et al. · Vitaminverluste bei unterschiedlichen Garmethoden",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6049644/"
+      ],
+      [
+        "NIH · Vitamin C in Lebensmitteln und sein Verhalten beim Garen",
+        "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "label",
+    "short": "Das EU-Etikett",
+    "title": "Was bedeuten 30 % Vitamin C auf einem Getränk?",
+    "lead": "Auf der Flasche stehen 24 mg Vitamin C je 100 mL. Daneben liest du 30 %. Um diese Angabe zu verstehen, brauchst du zwei Bezugsgrößen. Für wie viel Getränk gilt die Angabe? Und welche Vitaminmenge entspricht 100 %?",
+    "body": "In der EU ist für die Nährwertkennzeichnung ein gemeinsamer Bezugswert für Erwachsene festgelegt. Bei Vitamin C beträgt er 80 mg. Die Abkürzung NRV steht für Nutrient Reference Value, auf Deutsch Nährstoffbezugswert.",
+    "steps": [
+      [
+        "Den Prozentsatz lesen",
+        "Teile die Vitaminmenge in 100 mL durch den Bezugswert. Das ergibt 24 mg ÷ 80 mg = 0,30. Multipliziert mit 100 erhältst du 30 %. Das ist der Anteil am Bezugswert. Wie viel Vitamin C eine bestimmte Person braucht, kannst du aus dieser Zahl nicht ablesen."
+      ],
+      [
+        "Auf ein Glas umrechnen",
+        "Ein Glas mit 250 mL enthält das 250 ÷ 100 = 2,5-Fache der angegebenen Menge. Für die Vitaminmenge ergibt das 2,5 × 24 = 60 mg. Als Anteil am Bezugswert sind es 60 ÷ 80 × 100 = 75 %. Zur Kontrolle kannst du auch direkt mit der Prozentangabe rechnen. 2,5 × 30 % ergibt ebenfalls 75 %."
+      ],
+      [
+        "Enthalten, getrunken, aufgenommen",
+        "Ein Teil des Vitamins kann aus den Zutaten stammen. Setzt der Hersteller zusätzlich Vitamin C zur Anreicherung zu, umfasst die Angabe in der Nährwerttabelle den gesamten Gehalt. Wie viel davon du zu dir nimmst, hängt von der getrunkenen Menge ab. Welcher Anteil anschließend die Darmwand passiert, hängt unter anderem von der begrenzten Transportkapazität der Darmzellen ab."
+      ]
+    ],
+    "example": [
+      "Zwei Getränke mit derselben Angabe",
+      "Getränk A enthält von Natur aus 24 mg Vitamin C je 100 mL. In Getränk B stammen im Rechenbeispiel 8 mg aus den Zutaten und 16 mg aus der Anreicherung. Beide liefern 24 mg pro 100 mL. Wer bei B die 16 mg noch einmal zur Tabellenangabe addiert, zählt den Zusatz doppelt."
+    ],
+    "check": [
+      "Du füllst 125 mL des Getränks mit 125 mL Wasser ohne Vitamin C auf. Wie viel Prozent des Bezugswerts enthält das ganze Glas, wie viel enthalten jetzt 100 mL?",
+      "Die 125 mL Getränk liefern 1,25 × 24 = 30 mg oder 37,5 % des Bezugswerts. Verteilt auf 250 mL ergeben sich 30 ÷ 2,5 = 12 mg je 100 mL. Das entspricht 15 % je 100 mL."
+    ],
+    "related": [
+      [
+        "Verdünnung",
+        "Verdoppelst du das Volumen durch Zugabe von Wasser, halbiert sich bei gleichmäßiger Mischung die Konzentration. Die Gesamtmenge des gelösten Stoffs bleibt gleich, sofern nichts davon verloren geht."
+      ]
+    ],
+    "sources": [
+      [
+        "Verordnung (EU) Nr. 1169/2011 · Artikel 30–33 und Anhang XIII",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02011R1169-20250401"
+      ],
+      [
+        "Verordnung (EG) Nr. 1925/2006 · Artikel 7 zur Kennzeichnung angereicherter Lebensmittel",
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02006R1925-20251126"
+      ],
+      [
+        "NIH · Aufnahme von Vitamin C im Darm",
+        "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "equivalents",
+    "short": "Vitamin A umrechnen",
+    "title": "Wie lassen sich Vitamin A aus einem Ei und Vorstufen aus einer Karotte zusammenzählen?",
+    "lead": "Ein Ei liefert bereits vorgebildetes Vitamin A. Eine Karotte enthält unter anderem β-Carotin, aus dem der Körper erst Vitamin A bilden muss. Ein Mikrogramm des einen trägt deshalb anders zur Versorgung bei als ein Mikrogramm des anderen.",
+    "body": "Für einen gemeinsamen Vergleich drücken wir den geschätzten Beitrag jedes Stoffs als Menge an Retinol aus. Eine solche rechnerisch gleichwertige Menge heißt Äquivalent. Bei Vitamin A begegnen dir zwei verschiedene Rechenweisen.",
+    "steps": [
+      [
+        "Retinol als gemeinsame Einheit",
+        "Die Deutsche Gesellschaft für Ernährung verwendet Retinolaktivitätsäquivalente, kurz RAE nach dem englischen Ausdruck Retinol Activity Equivalents. 1 µg Retinol zählt als 1 µg RAE. Bei β-Carotin aus Lebensmitteln entsprechen im Mittel 12 µg einem Beitrag von 1 µg RAE. Für α-Carotin oder β-Cryptoxanthin aus Lebensmitteln setzt man jeweils 24 µg für 1 µg RAE an."
+      ],
+      [
+        "Warum die Faktoren verschieden sind",
+        "Ein β-Carotinmolekül kann bei mittiger Spaltung zwei Moleküle Retinal liefern. Bei α-Carotin und β-Cryptoxanthin eignet sich dafür jeweils nur eine Hälfte. Außerdem müssen die Vorstufen erst aus dem Lebensmittel freigesetzt, aufgenommen und umgewandelt werden. Die Faktoren berücksichtigen diese Schritte näherungsweise. Sie sagen dir nicht, wie viel Retinol eine bestimmte Person nach dieser Mahlzeit bildet."
+      ],
+      [
+        "Die zweite Skala auf Etiketten",
+        "Auf europäischen Etiketten kann Vitamin A in Retinoläquivalenten, kurz RE, berechnet sein. Die Europäische Behörde für Lebensmittelsicherheit (EFSA) setzt 1 µg RE mit 1 µg Retinol, 6 µg β-Carotin oder 12 µg anderer Vorstufen wie α-Carotin gleich. Diese Faktoren empfiehlt etwa die finnische Lebensmittelbehörde für die Kennzeichnung. Prüfe deshalb, auf welcher Grundlage eine Tabelle rechnet, bevor du Werte aus verschiedenen Quellen addierst."
+      ]
+    ],
+    "example": [
+      "Dieselbe Mahlzeit auf zwei Skalen",
+      "Die erfundene Portion liefert 100 µg Retinol, 1 200 µg β-Carotin und 600 µg α-Carotin. Auf der RAE-Skala erhältst du 100 + 1 200 ÷ 12 + 600 ÷ 24 = 100 + 100 + 25 = 225 µg RAE. Auf der RE-Skala ergibt dieselbe Portion 100 + 1 200 ÷ 6 + 600 ÷ 12 = 350 µg RE. Geändert hat sich nur die Bewertung der Vorstufen."
+    ],
+    "check": [
+      "Eine Tabelle nennt 200 µg RE. Kannst du den Wert zur Umrechnung in µg RAE immer halbieren? Prüfe reines Retinol und β-Carotin aus Lebensmitteln getrennt.",
+      "200 µg Retinol ergeben auf beiden Skalen 200 µg. Bei rein pflanzlicher Herkunft aus 1 200 µg β-Carotin ergeben sich 200 µg RE und 100 µg RAE. Für eine Mischung musst du wissen, wie viel jeweils auf Retinol und Vorstufen entfällt."
+    ],
+    "related": [
+      [
+        "Molekülsymmetrie",
+        "Die beiden Enden von β-Carotin besitzen dieselbe Ringstruktur. Bei α-Carotin unterscheidet sich die Lage einer Doppelbindung in einem der Ringe. Das erklärt, warum sich die beiden Hälften nach der Spaltung in ihrer Vitamin-A-Wirkung unterscheiden."
+      ]
+    ],
+    "sources": [
+      [
+        "Deutsche Gesellschaft für Ernährung · Retinol und seine Vorstufen",
+        "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-vitamin-a"
+      ],
+      [
+        "NIH · Umrechnung der Vitamin-A-Aktivität in RAE",
+        "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+      ],
+      [
+        "Finnische Lebensmittelbehörde · Retinoläquivalente bei der Kennzeichnung",
+        "https://www.ruokavirasto.fi/en/foodstuffs/food-sector/food-information/labelling/nutrition-labelling/vitamin-a-reporting/"
+      ]
+    ]
+  },
+  {
+    "id": "reference",
+    "short": "Bedarf und Referenz",
+    "title": "Warum kann eine Referenzzufuhr höher sein als der durchschnittliche Bedarf?",
+    "lead": "Stell dir zehn Menschen mit unterschiedlichem Vitaminbedarf vor. Eine Menge, die genau fünf von ihnen ausreicht, liegt für die anderen fünf unter ihrem Bedarf. Wie müsste man eine Menge wählen, die fast allen reicht?",
+    "body": "Der Bedarf bezeichnet hier die längerfristig nötige tägliche Zufuhr, um ein festgelegtes Kriterium zu erfüllen. Ein Beispiel wäre, dass ein bestimmtes vitaminabhängiges Enzym ausreichend arbeitet. Bedarf, tatsächlich gegessene Menge und Bezugswert auf dem Etikett beantworten verschiedene Fragen.",
+    "steps": [
+      [
+        "Wo die Hälfte liegt",
+        "Der Durchschnittsbedarf heißt bei der EFSA Average Requirement, kurz AR. Er deckt den Bedarf der Hälfte einer definierten Gruppe gesunder Menschen. Nimm als Rechenbeispiel ein erfundenes Vitamin mit einem mittleren Bedarf von 50 mg pro Tag. Wir nehmen an, dass die Bedarfswerte symmetrisch um 50 verteilt sind und Werte nahe der Mitte am häufigsten vorkommen."
+      ],
+      [
+        "Wie breit die Verteilung ist",
+        "Für die Rechnung verwenden wir eine glockenförmige Normalverteilung. Ihre Standardabweichung, kurz SD, beschreibt die Streuung der einzelnen Bedarfswerte um den Mittelwert. Hier beträgt sie 5 mg pro Tag. Eine Zufuhr von 60 mg pro Tag liegt also (60 − 50) ÷ 5 = 2 Standardabweichungen über dem Mittel. Diesen Abstand in Einheiten der Standardabweichung nennt man z-Wert. Unterhalb des Mittelwerts ist er negativ."
+      ],
+      [
+        "Eine Menge für fast alle",
+        "Die Referenzaufnahmemenge für die Bevölkerung heißt Population Reference Intake, kurz PRI. Bei normalverteiltem Bedarf nutzt die EFSA als Näherung AR + 2 × SD. Im Beispiel sind das 50 + 2 × 5 = 60 mg pro Tag. Ziel ist eine Abdeckung von rund 97,5 %. Bei genau zwei Standardabweichungen ergibt die mathematische Kurve rund 97,7 %."
+      ],
+      [
+        "Was bei unzureichenden Daten möglich ist",
+        "Manchmal lässt sich der Durchschnittsbedarf nicht zuverlässig bestimmen. Dann kann die EFSA eine angemessene Aufnahmemenge angeben, auf Englisch Adequate Intake oder AI. Sie orientiert sich zum Beispiel an der beobachteten Zufuhr einer Gruppe, deren Versorgung als ausreichend gilt. Aus einem AI lässt sich kein bestimmter Prozentsatz gedeckter Bedarfe ablesen."
+      ]
+    ],
+    "example": [
+      "Eine Zufuhr zwischen AR und PRI",
+      "Bei 55 mg pro Tag erhältst du z = (55 − 50) ÷ 5 = 1. Unter der Normalkurve liegen links von diesem Wert rund 84 % der Fläche. Entsprechend hätten rund 84 von 100 Personen im Modell einen Bedarf von höchstens 55 mg pro Tag. Für eine bestimmte Person kennen wir ihn damit noch nicht."
+    ],
+    "check": [
+      "Bei einer zweiten Gruppe liegt der AR ebenfalls bei 50 mg pro Tag. Ihre SD beträgt 7 mg pro Tag. Welche PRI ergibt sich und warum?",
+      "50 + 2 × 7 = 64 mg pro Tag. Bei gleichem Mittelwert liegen in der zweiten Gruppe mehr Bedarfswerte weit oberhalb der Mitte. Deshalb liegt die PRI höher."
+    ],
+    "related": [
+      [
+        "Statistik · Flächen unter der Normalverteilung",
+        "Die gesamte Fläche zählt als 100 %. Zwischen z = 0 und z = 1 liegen rund 34,1 %. Zusammen mit den 50 % links der Mitte ergeben sich rund 84,1 % bis z = 1."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Vom Durchschnittsbedarf zur Referenzzufuhr",
+        "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values"
+      ],
+      [
+        "EFSA · Angemessene Aufnahmemenge",
+        "https://www.efsa.europa.eu/de/glossary/adequate-intake"
+      ],
+      [
+        "NIST · Flächen unter der Standardnormalverteilung",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm"
+      ]
+    ]
+  },
+  {
+    "id": "biomarkers",
+    "short": "Biomarker und B₁₂",
+    "title": "Wie viel verrät ein auffälliger Messwert über die Versorgung mit Vitamin B₁₂?",
+    "lead": "Ein Ernährungsprotokoll beschreibt, was jemand gegessen hat. Ein Blutwert kann zeigen, wie viel Vitamin B₁₂ im Blut zirkuliert. Um zu prüfen, ob eine Reaktion in den Zellen funktioniert, kann ein ganz anderer Stoff aufschlussreich sein.",
+    "body": "Ein messbares biologisches Merkmal, das auf einen Vorgang im Körper hinweist, heißt Biomarker. Wie gut ein solcher Hinweis ist, hängt von der Reaktion, von anderen Einflüssen auf den Messwert und von der untersuchten Gruppe ab.",
+    "steps": [
+      [
+        "Zufuhr und Versorgung",
+        "Die Erinnerung an die Mahlzeiten von gestern ergibt eine Schätzung für einen Tag. Die übliche Zufuhr kann davon abweichen. Selbst bei genau bekannter Zufuhr spielen die Aufnahme im Darm und die vorhandenen Speicher eine Rolle. Im Blut lässt sich die Konzentration von B₁₂ messen. Ob alle B₁₂-abhängigen Reaktionen genügend aktives Vitamin erhalten, lässt sich daraus allein schwer beurteilen."
+      ],
+      [
+        "Eine Spur der Enzymaktivität",
+        "Für den Umbau von Methylmalonyl-CoA braucht eine Zelle Vitamin B₁₂. Läuft dieser Schritt langsamer, kann sich mehr Methylmalonsäure bilden, kurz MMA. Das macht MMA zu einem funktionellen Marker. Eine eingeschränkte Nierenfunktion kann MMA ebenfalls erhöhen. Beim zweiten B₁₂-abhängigen Weg kann Homocystein ansteigen. Auch wenig Folat oder eine verminderte Nierenfunktion kommen dafür als Erklärung infrage."
+      ],
+      [
+        "Wie wir einen Marker prüfen",
+        "Nimm ein erfundenes Verfahren, das einen Wert als auffällig oder unauffällig einstuft. Welche Personen tatsächlich betroffen sind, sei unabhängig davon bekannt. Den Anteil der Betroffenen mit auffälligem Ergebnis nennt man Sensitivität. Der Anteil der nicht Betroffenen mit unauffälligem Ergebnis heißt Spezifität. Beide betragen im Modell 90 %. Diese Zahlen sind keine Leistungsdaten eines B₁₂-Tests."
+      ],
+      [
+        "Welche Frage die Person mit einem auffälligen Wert stellt",
+        "Gesucht ist jetzt der Anteil der tatsächlich Betroffenen unter allen Personen mit auffälligem Ergebnis. Das ist der positive Vorhersagewert. Dafür musst du auch wissen, wie häufig der untersuchte Zustand in der Gruppe vorkommt. Diesen Anteil nennt man Prävalenz."
+      ]
+    ],
+    "example": [
+      "1 000 Personen, davon 10 % betroffen",
+      "Von 100 Betroffenen erkennt das Verfahren 90 und übersieht 10. Bei 900 nicht Betroffenen bleiben 90 % unauffällig. Die übrigen 10 % ergeben 0,10 × 900 = 90 falsch positive Ergebnisse. Von insgesamt 90 + 90 = 180 Personen mit auffälligem Ergebnis sind also 90 tatsächlich betroffen. Der positive Vorhersagewert beträgt 90 ÷ 180 = 50 %."
+    ],
+    "check": [
+      "Wie ändert sich der positive Vorhersagewert bei 1 % Prävalenz und denselben 90 % Sensitivität und Spezifität?",
+      "Von 1 000 Personen sind 10 betroffen. Davon erkennt das Verfahren 9. Von den übrigen 990 haben 99 ein falsch positives Ergebnis. Der Anteil tatsächlich Betroffener unter allen Personen mit auffälligem Ergebnis sinkt auf 9 ÷ (9 + 99) ≈ 8,3 %."
+    ],
+    "related": [
+      [
+        "Bedingte Wahrscheinlichkeit",
+        "„Auffällig unter Betroffenen“ und „betroffen unter Auffälligen“ zählen dieselben richtig erkannten Personen im Zähler. Im Nenner stehen beim ersten Anteil alle Betroffenen und beim zweiten alle Auffälligen."
+      ]
+    ],
+    "sources": [
+      [
+        "National Cancer Institute · Warum ein einzelner Tag die übliche Zufuhr schlecht beschreibt",
+        "https://epi.grants.cancer.gov/dietary-assessment-primer/approach/principles.html"
+      ],
+      [
+        "NIH · Vitamin B₁₂, Methylmalonsäure und Homocystein",
+        "https://ods.od.nih.gov/factsheets/Vitaminb12-HealthProfessional/"
+      ],
+      [
+        "Sensitivität, Spezifität und Vorhersagewerte",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8156826/"
+      ]
+    ]
+  },
+  {
+    "id": "limits",
+    "short": "Obere Zufuhrgrenzen",
+    "title": "Warum zählt bei Vitamin B₆ die Summe aus mehreren Quellen?",
+    "lead": "Vitamin B₆ steckt zum Beispiel in Kartoffeln. Es kann auch einem Getränk zugesetzt werden und in mehreren Nahrungsergänzungsmitteln enthalten sein. Um eine hohe Zufuhr zu beurteilen, müssen wir die Beiträge für denselben Zeitraum zusammenführen.",
+    "body": "Bisher ging es oft darum, wie viel zur Deckung des Bedarfs ausreicht. Für die andere Seite der Frage untersucht die EFSA, bei welcher längerfristigen Zufuhr unerwünschte Wirkungen unwahrscheinlich sind.",
+    "steps": [
+      [
+        "Was eine Obergrenze beschreibt",
+        "Die höchste tägliche Zufuhr, bei der über längere Zeit für die jeweilige Bevölkerungsgruppe voraussichtlich kein gesundheitliches Risiko besteht, heißt Tolerable Upper Intake Level, kurz UL. Der UL dient zur Beurteilung einer möglichen Überversorgung. Er ist kein Zufuhrziel. Die Menge, die der Körper für seine Aufgaben benötigt, kann weit darunter liegen."
+      ],
+      [
+        "Welche Beobachtungen bei B₆ zählen",
+        "Eine längerfristig hohe Zufuhr von Vitamin B₆ kann Nerven außerhalb von Gehirn und Rückenmark schädigen. Diese Schädigung heißt periphere Neuropathie. Die EFSA berücksichtigte bei ihrer Bewertung unter anderem die Dauer der Zufuhr und Unsicherheiten in den Daten. Für Erwachsene legte sie 2023 einen UL von 12 mg Vitamin B₆ pro Tag fest. Er umfasst alle Formen des Vitamins und alle Nahrungsquellen einschließlich angereicherter Lebensmittel und Nahrungsergänzungsmittel."
+      ],
+      [
+        "Welche Stoffe man zusammenzählt",
+        "Bei Vitamin A gilt die EFSA-Obergrenze für Erwachsene von 3 000 µg RE pro Tag für vorgebildetes Vitamin A. Dazu gehören Retinol und Verbindungen, in denen Retinol an eine Fettsäure gebunden ist, die Retinylester. β-Carotin gehört zu den Vorstufen. Sein rechnerischer Beitrag zur Bedarfsdeckung geht in diese spezielle Obergrenze nicht ein. Für β-Carotin selbst reichten die Daten zur Ableitung eines UL nicht aus."
+      ],
+      [
+        "Was eine Überschreitung bedeutet",
+        "Eine längerfristige Überschreitung gibt Anlass, ein mögliches Risiko genauer zu untersuchen. Für die Bewertung zählen Höhe und Dauer. Aus einem einzelnen Tag lässt sich die übliche Zufuhr kaum ableiten. Auch ein Wert oberhalb des UL belegt für sich noch keinen eingetretenen Schaden."
+      ]
+    ],
+    "example": [
+      "Drei Beiträge zu einer Tagesmenge",
+      "In einem erfundenen Beispiel liefert das Essen im Mittel 2 mg B₆ pro Tag. Zwei weitere Produkte liefern regelmäßig 6 und 5 mg pro Tag. Die Summe ist 2 + 6 + 5 = 13 mg pro Tag. Jeder einzelne Beitrag liegt unter 12 mg. Die Summe liegt 1 mg pro Tag darüber."
+    ],
+    "check": [
+      "Eine Tabelle nennt 900 µg RE aus vorgebildetem Vitamin A und 500 µg RE aus β-Carotin. Welche Summe zählt für die Vitamin-A-Aktivität auf der RE-Skala und welche für den UL des vorgebildeten Vitamins?",
+      "Die Vitamin-A-Aktivität beträgt 900 + 500 = 1 400 µg RE. Für den UL des vorgebildeten Vitamins zählen aus dieser Tabelle 900 µg RE. Entscheidend ist, für welche chemischen Formen die Grenze abgeleitet wurde."
+    ],
+    "related": [
+      [
+        "Risikobewertung · Unsicherheitsfaktoren",
+        "Aus einer in Studien beobachteten Dosis lässt sich selten direkt eine Obergrenze für alle ableiten. Unsicherheitsfaktoren berücksichtigen zum Beispiel Unterschiede in der Empfindlichkeit von Menschen und Lücken in den Daten zur langfristigen Wirkung."
+      ]
+    ],
+    "sources": [
+      [
+        "EFSA · Wie tolerierbare Höchstzufuhrmengen ermittelt und angewendet werden",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11538927/"
+      ],
+      [
+        "EFSA · Vitamin B₆ und das Risiko für Nervenschäden",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10189633/"
+      ],
+      [
+        "EFSA · Vorgebildetes Vitamin A und β-Carotin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11154838/"
+      ]
+    ]
+  },
+  {
+    "id": "evidence",
+    "short": "Die VITAL-Studie",
+    "title": "Führt ein höherer Vitamin-D-Wert im Blut zu weniger Knochenbrüchen?",
+    "lead": "Vitamin D hilft dem Darm, Calcium aufzunehmen. Das erklärt einen Schritt im Knochenstoffwechsel. Ob zusätzliches Vitamin D bei einer bestimmten Gruppe von Menschen Knochenbrüche verhindert, ist eine zweite Frage.",
+    "body": "Ein Knochenbruch ist ein Ereignis, das Menschen unmittelbar betrifft. In Studien heißt ein solches Ergebnis klinischer Endpunkt. Ein Blutwert kann auf dem Weg dorthin als Ersatzgröße dienen. Um zu wissen, ob er das Ergebnis zuverlässig abbildet, müssen wir beide untersuchen.",
+    "steps": [
+      [
+        "Warum ein Vergleich von Blutwerten täuschen kann",
+        "Menschen, die sich viel im Freien bewegen, können durch Sonnenlicht mehr Vitamin D bilden. Bewegung kann zugleich die Muskelkraft und damit die Sturzgefahr beeinflussen. Sie könnte also einen Zusammenhang zwischen Vitamin-D-Wert und Knochenbrüchen mitverursachen. Eine solche dritte Einflussgröße heißt Störfaktor."
+      ],
+      [
+        "Was der Zufall in VITAL leistete",
+        "In der US-Studie VITAL entschied das Los, wer täglich zusätzlich 2 000 IE Vitamin D₃ und wer ein gleich aussehendes Präparat ohne diesen Wirkstoff erhielt, ein Placebo. Die zufällige Zuteilung heißt Randomisierung. Sie verteilt Störfaktoren im Mittel gleichmäßig auf beide Gruppen. Die 25 871 Teilnehmenden im mittleren und höheren Alter waren nicht gezielt wegen eines Vitamin-D-Mangels ausgewählt worden."
+      ],
+      [
+        "Ein Blutwert und ein Ereignis",
+        "In der Teilgruppe mit Blutproben nach zwei Jahren stieg der mittlere Wert von 25-Hydroxyvitamin D in der Vitamin-D-Gruppe, während er in der Placebogruppe leicht sank. In der gesamten Studie erlitten 1 551 Personen zusammen 1 991 neue Knochenbrüche. Für den Anteil der Personen mit mindestens einem Bruch zählt jede Person nur einmal. Der Median der Beobachtungszeiten betrug 5,3 Jahre. Die Hälfte der Zeiten war mindestens so lang."
+      ],
+      [
+        "Wann der erste Bruch auftrat",
+        "Die veröffentlichte Analyse berücksichtigt auch die Zeit bis zum ersten Bruch und die unterschiedliche Beobachtungsdauer. Sie vergleicht die momentanen Ereignisraten unter den jeweils noch beobachteten Personen ohne bisherigen Bruch im Versuch. Das Verhältnis dieser Raten heißt Hazard Ratio. Es betrug 0,98. Das 95-%-Konfidenzintervall gibt einen Bereich mit den Daten vereinbarer Werte an. Es reichte von 0,89 bis 1,08 und schloss damit 1 ein, also gleiche Raten. Ein Rückgang der Frakturen ließ sich statistisch nicht nachweisen."
+      ]
+    ],
+    "example": [
+      "Die Anteile aus den Personenzahlen berechnen",
+      "Mit Vitamin D₃ erlitten 769 von 12 927 Personen mindestens einen Bruch, also 769 ÷ 12 927 × 100 ≈ 5,949 %. Mit Placebo waren es 782 von 12 944 oder rund 6,041 %. Vitamin D₃ minus Placebo ergibt mit den ungerundeten Anteilen rund −0,093 Prozentpunkte. Teilt man den ersten Anteil durch den zweiten, ergibt sich ein rohes Risikoverhältnis von etwa 0,985. Die Zeitpunkte der Brüche gehen in diesen Quotienten nicht ein."
+    ],
+    "check": [
+      "Belegt das Ergebnis, dass Vitamin D bei nachgewiesenem Mangel keine Rolle für Knochen spielt?",
+      "Die Studie verglich die zusätzliche Gabe in einer breiter ausgewählten Gruppe. Das Intervall lässt kleinere Unterschiede in beide Richtungen zu. Für Menschen mit nachgewiesenem Mangel wäre eine gezielte Untersuchung nötig. Die Rolle von Vitamin D bei der Calciumaufnahme bleibt bestehen. Was Calcium selbst im Knochen leistet, führt zu den Mineralstoffen in Labor 08."
+    ],
+    "related": [
+      [
+        "Statistik · Konfidenzintervall",
+        "Würde man vergleichbare Studien oft wiederholen und die Intervalle jeweils auf dieselbe Weise berechnen, enthielten unter den Modellannahmen etwa 95 % der Intervalle den wahren Wert. Die Angabe beschreibt die Zuverlässigkeit des Verfahrens."
+      ],
+      [
+        "Statistik · Median",
+        "Sortiere die Beobachtungszeiten nach ihrer Länge. Der Median liegt in der Mitte dieser Reihenfolge. Eine einzelne sehr lange Beobachtung verschiebt den Median meist weniger als das arithmetische Mittel."
+      ]
+    ],
+    "sources": [
+      [
+        "LeBoff et al. · Vitamin D und neue Knochenbrüche in der VITAL-Studie",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9716639/"
+      ],
+      [
+        "Cochrane · Anteile, Risiken und zeitabhängige Ereignisraten",
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06"
+      ],
+      [
+        "Cochrane · Konfidenzintervalle und die Interpretation von Studienergebnissen",
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15"
+      ]
+    ]
+  }
+]

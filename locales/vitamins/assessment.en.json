@@ -1,0 +1,448 @@
+[
+  {
+    "id": "basic",
+    "title": "Grade 5",
+    "intro": "Explain the observations in your own words. All calculations use basic arithmetic. The food examples and experiments were created for this test.",
+    "tasks": [
+      {
+        "chapter": "vitamin",
+        "prompt": "A slice of wholemeal bread contains starch and small amounts of vitamin B₁. Both play a part in getting energy from the starch. A child concludes that vitamin B₁ must itself be a fuel. What fuel does starch supply and how does B₁ help break it down?",
+        "solution": "Digestion splits starch into glucose. Cells can obtain energy by breaking down that glucose. The body uses vitamin B₁ to make a helper for enzymes. One of these enzymes processes an intermediate in glucose breakdown. B₁ helps a step take place while the fuel supplies the energy.",
+        "rubric": [
+          "I explain which substance from starch supplies fuel.",
+          "I explain how vitamin B₁ helps an enzyme during breakdown."
+        ]
+      },
+      {
+        "chapter": "families",
+        "prompt": "A carrot contains beta-carotene. Why is it called provitamin A?",
+        "options": [
+          "It is already the form of vitamin A that responds to light in the eye.",
+          "It makes vitamin A dissolve in water.",
+          "The body can make vitamin A from it."
+        ],
+        "correct": 2,
+        "solution": "A provitamin is a precursor. The body can split beta-carotene and process the products into forms of vitamin A. One of those forms responds to light in the eye."
+      },
+      {
+        "chapter": "units",
+        "prompt": "In a sample table, a vegetable contains 48 mg of vitamin C per 100 g. A portion weighs 150 g. How many milligrams of vitamin C does it contain if the vitamin is evenly distributed?",
+        "answer": 72,
+        "tolerance": 0,
+        "unit": "mg",
+        "solution": "The first 100 g contains 48 mg. The other 50 g is half that amount of food and adds 24 mg. The whole portion therefore contains 48 + 24 = 72 mg of vitamin C."
+      },
+      {
+        "chapter": "polarity",
+        "prompt": "Two model molecules of the same size have different surfaces. Molecule A has many exposed OH groups. Most of the surface of molecule B consists of carbon and hydrogen. Which is likely to dissolve better in water, and why?",
+        "options": [
+          "A, because its OH groups can form hydrogen bonds with water.",
+          "B, because hydrogen in every compound is equally strongly attracted to water.",
+          "Both equally well, because size is all that matters."
+        ],
+        "correct": 0,
+        "solution": "In an OH group, oxygen draws the shared electrons closer than hydrogen does. This creates regions of different partial charge that interact well with water. The effect is much weaker along chains of carbon and hydrogen."
+      },
+      {
+        "chapter": "enzymes",
+        "prompt": "Each of 16 enzymes in a model has just one site for a helper molecule. Only occupied enzymes can work. Ten matching helpers bind at the same time, each to a different enzyme. How many enzymes are left without a helper?",
+        "answer": 6,
+        "tolerance": 0,
+        "unit": "enzymes",
+        "solution": "Ten helpers fill ten sites, leaving 16 − 10 = 6 enzymes unoccupied. How fast the other ten actually work also depends on how much of the substance they process is available."
+      },
+      {
+        "chapter": "release",
+        "prompt": "Two equal carrot samples contain the same amount of beta-carotene. One is roughly chopped and the other finely blended. A digestion model releases more beta-carotene from the purée. How is that possible? Does it tell you how much enters the blood?",
+        "solution": "Blending breaks many plant cell walls, making the beta-carotene inside more accessible. The experiment measures only what leaves the plant tissue. The released beta-carotene still has to reach the gut lining and enter intestinal cells, for example.",
+        "rubric": [
+          "I explain how blending changes access to the inside of plant cells.",
+          "I identify a necessary step between release and arrival in the blood."
+        ]
+      },
+      {
+        "chapter": "micelles",
+        "prompt": "Vitamin E has been released from food in the small intestine. What helps it cross the watery layer to the surface of intestinal cells?",
+        "options": [
+          "Intrinsic factor, the protein that binds vitamin B₁₂",
+          "Small assemblies of bile salts and fat components called micelles",
+          "A glucose transporter from a muscle cell"
+        ],
+        "correct": 1,
+        "solution": "Vitamin E dissolves well in fat. It can sit inside a mixed micelle in a region that accommodates fats. The outside of the micelle interacts well with water. At the intestinal cell, vitamin E can leave the micelle and enter the cell."
+      },
+      {
+        "chapter": "retinol",
+        "prompt": "A particle of light strikes the visual pigment in a rod cell in the eye. Which form of vitamin A changes shape in response?",
+        "options": [
+          "11-cis-retinal",
+          "Retinoic acid",
+          "Retinol"
+        ],
+        "correct": 0,
+        "solution": "The bent region of 11-cis-retinal straightens, forming all-trans-retinal. This change starts the visual signal. Retinol can help replenish the supply. Retinoic acid helps cells control gene activity."
+      },
+      {
+        "chapter": "calciferol",
+        "prompt": "Two drawings trace vitamin D₃. One starts in the skin and the other with food. Can both be right? Name the two organs that normally convert vitamin D₃ step by step into its active hormone form.",
+        "solution": "Both routes are possible. UVB light can start vitamin D₃ production in the skin. Food such as fish can also supply vitamin D₃. On the shared pathway the liver changes the molecule first. The next step, mainly in the kidneys, produces the active hormone calcitriol.",
+        "rubric": [
+          "I explain both possible starting points.",
+          "I name the two organs in the correct order."
+        ]
+      },
+      {
+        "chapter": "label",
+        "prompt": "A drink lists 20 mg of vitamin C per 100 mL. The EU reference value for labelling is 80 mg. What fraction does a 200 mL glass supply? Mia thinks this tells her exactly how much of her own requirement has reached her body. What has she overlooked?",
+        "solution": "The glass supplies 2 × 20 = 40 mg. That is half of 80 mg, or 50%. The reference value helps people compare foods. Mia’s own requirement may differ. The label also cannot tell us how much vitamin C her intestine actually absorbs.",
+        "rubric": [
+          "I calculate the amount in the glass and its share of the reference value.",
+          "I explain one limit to what the label tells us about Mia."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Matura / Abitur",
+    "intro": "Trace what a vitamin enables in a reaction and how you could measure that. Show your working in open calculations. All experimental data were invented for this test.",
+    "tasks": [
+      {
+        "chapter": "partition",
+        "prompt": "In a closed model, 120 µg of a vitamin form distributes between 100 mL of oil and 100 mL of water. At equilibrium its concentration in oil is five times its concentration in water. None sticks to the container. What amount is in the water phase?",
+        "answer": 20,
+        "tolerance": 0,
+        "unit": "µg",
+        "solution": "Both volumes are equal, so the five-to-one concentration ratio also applies to the amounts. One of six equal shares is in the water. This gives 120 ÷ 6 = 20 µg, leaving 100 µg in the oil."
+      },
+      {
+        "chapter": "saturation",
+        "prompt": "A model of vitamin C uptake gives a rate J = 15 × c ÷ (4 + c) in nmol/min when c is in µmol/L. The table shows two successive intervals, each at a constant concentration. Calculate total uptake. Check the shortcut of using the mean concentration of 5 µmol/L throughout. Why do the results differ?",
+        "table": [
+          [
+            "Interval",
+            "Time",
+            "c in µmol/L"
+          ],
+          [
+            "A",
+            "3 min",
+            "2"
+          ],
+          [
+            "B",
+            "3 min",
+            "8"
+          ]
+        ],
+        "solution": "At c = 2 the rate is 15 × 2 ÷ 6 = 5 nmol/min. At c = 8 it is 15 × 8 ÷ 12 = 10 nmol/min. Total uptake is 3 × 5 + 3 × 10 = 45 nmol. The shortcut gives 6 × 15 × 5 ÷ 9 = 50 nmol. At higher concentrations more transporters are occupied. A rise from 5 to 8 therefore adds less to the rate than a fall from 5 to 2 takes away. The shortcut overestimates uptake by 5 nmol.",
+        "rubric": [
+          "I calculate both rates and add the amounts taken up.",
+          "I calculate the result using the mean concentration for comparison.",
+          "I explain the discrepancy in terms of saturation."
+        ]
+      },
+      {
+        "chapter": "turnover",
+        "prompt": "A compartment initially contains 96 units of labelled vitamin. The label has a half-life of three days. Unlabelled vitamin can enter, but no new or returning label enters. How many labelled units remain after nine days?",
+        "answer": 12,
+        "tolerance": 0,
+        "unit": "units",
+        "solution": "Nine days is three half-lives. The labelled amount falls from 96 to 48, then to 24 and finally to 12 units. The total amount of vitamin could stay constant if unlabelled molecules replace those lost."
+      },
+      {
+        "chapter": "thiamin",
+        "prompt": "A cell splits 10 µmol of pyruvate between two routes. Pyruvate dehydrogenase processes 7 µmol and pyruvate carboxylase processes 3 µmol. Assign vitamins B₁ and B₇ to the routes. Identify their carbon products, the CO₂ released and the carbon added from bicarbonate. Check the overall carbon balance. For acetyl-CoA count only the group newly attached.",
+        "solution": "Pyruvate dehydrogenase uses thiamin pyrophosphate from B₁. The 7 µmol of pyruvate yields 7 µmol of two-carbon acetyl groups and 7 µmol of CO₂. Pyruvate carboxylase uses biotin (B₇) and ATP. It adds 3 µmol of carbon from bicarbonate, producing 3 µmol of four-carbon oxaloacetate. Carbon entering is 10 × 3 + 3 = 33 µmol. Carbon leaving is 7 × 2 + 7 + 3 × 4 = 33 µmol.",
+        "rubric": [
+          "I assign B₁ and account for the acetyl groups and CO₂.",
+          "I assign B₇ and account for oxaloacetate and the added carbon.",
+          "I compare the total carbon count on both sides."
+        ]
+      },
+      {
+        "chapter": "riboflavin",
+        "prompt": "Electrons are transferred when complex II converts succinate to fumarate. Which observation fits the role of FAD made from vitamin B₂?",
+        "options": [
+          "Each reaction releases a freely circulating FADH₂ into the blood.",
+          "FAD stays bound to the enzyme and can accept more electrons after passing them on.",
+          "FAD donates an acetyl group to fumarate at every turnover.",
+          "A fresh riboflavin molecule is incorporated for each succinate."
+        ],
+        "correct": 1,
+        "solution": "Bound FAD accepts two electrons as succinate is oxidised. It passes them on within the complex, returning to its oxidised form. The electrons move through the complex while FAD stays in place."
+      },
+      {
+        "chapter": "niacin",
+        "prompt": "A model cell processes 9 µmol of glucose by glycolysis. Each µmol of glucose reduces 2 µmol of NAD⁺ to NADH. Initially 7 µmol of NAD⁺ is available. No new carrier is made. What is the minimum amount of NADH that must be oxidised back to NAD⁺ during this process for glycolysis to handle all the glucose?",
+        "answer": 11,
+        "tolerance": 0,
+        "unit": "µmol",
+        "solution": "Glycolysis reduces a total of 9 × 2 = 18 µmol of NAD⁺. The initial pool covers 7 µmol. At least 18 − 7 = 11 µmol of NAD⁺ must be regenerated in time, for example by lactate formation. Restoring the starting NAD⁺ pool by the end would require regenerating all 18 µmol."
+      },
+      {
+        "chapter": "pantothenate",
+        "prompt": "Only the two carbons in the acetyl group of acetyl-CoA are labelled. It reacts with unlabelled oxaloacetate to form citrate. Where are the labels immediately afterwards, and what happens to the carrier containing a component derived from vitamin B₅?",
+        "options": [
+          "Both labels remain attached to coenzyme A.",
+          "Both are immediately released as CO₂.",
+          "One enters citrate and the other enters free coenzyme A.",
+          "Both are in citrate. Coenzyme A is released."
+        ],
+        "correct": 3,
+        "solution": "The acetyl group supplies two carbons and oxaloacetate supplies four. All six are in citrate. Coenzyme A has transferred its group and can accept a new one. The part derived from pantothenic acid belongs to the carrier."
+      },
+      {
+        "chapter": "pyridoxine",
+        "prompt": "In a model, 9 µmol of alanine reacts with 5 µmol of α-ketoglutarate. Only the nitrogen of alanine is labelled. Assume transfer towards pyruvate and glutamate continues until one starting material runs out. Ignore the reverse reaction and other routes. How much of each product forms? Account for all the label and explain the role of the active form of B₆.",
+        "solution": "One alanine reacts with one α-ketoglutarate. The available α-ketoglutarate limits production to 5 µmol each of pyruvate and glutamate. Glutamate now contains 5 µmol of labelled nitrogen and the remaining alanine contains 4 µmol. Pyruvate contains no nitrogen. Enzyme-bound pyridoxal phosphate from B₆ temporarily accepts the amino group from alanine and transfers it to α-ketoglutarate.",
+        "rubric": [
+          "I identify the limiting reactant and both product amounts.",
+          "I divide the label between product and remaining reactant.",
+          "I explain which group the B₆ cofactor temporarily accepts."
+        ]
+      },
+      {
+        "chapter": "tocopherol",
+        "prompt": "A lipid radical can propagate a chain reaction in a membrane. In an experiment α-tocopherol gives a hydrogen atom to a lipid peroxyl radical. Why does this slow the chain even though another radical forms? How could vitamin C help restore α-tocopherol?",
+        "solution": "The lipid peroxyl radical takes hydrogen from tocopherol, sparing the next membrane lipid. The resulting tocopherol radical is relatively stable and less likely to attack the next lipid. At the interface with water, ascorbate can reduce the tocopherol radical, becoming oxidised itself.",
+        "rubric": [
+          "I explain why the tocopherol radical is less likely to continue the chain.",
+          "I describe how vitamin C can contribute to regeneration."
+        ]
+      },
+      {
+        "chapter": "quinone",
+        "prompt": "Three identical proteins each gain an additional carboxyl group at four sites with the help of vitamin K. What follows about the carbon atoms incorporated and the intake of vitamin K?",
+        "options": [
+          "Twelve carbons come from CO₂. Vitamin K can be recycled.",
+          "Twelve carbons come from twelve vitamin K molecules consumed.",
+          "Three carbons suffice because there are three proteins.",
+          "The twelve sites only bind calcium. No carbon is added."
+        ],
+        "correct": 0,
+        "solution": "Each of the 3 × 4 = 12 sites gains a carbon from CO₂. The active form of vitamin K changes during the reaction and can be restored by other enzymes. Twelve reactions therefore do not imply a dietary requirement of twelve vitamin molecules."
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "title": "Bachelor’s level",
+    "intro": "Use a calculator and explain your assumptions, calculations and conclusions in open responses. All experimental and study data in this test are fictional.",
+    "tasks": [
+      {
+        "chapter": "ileum",
+        "prompt": "A model starts with 206 units of vitamin B₁₂ in a food. Digestion releases half of them. Only this amount is available for uptake. The route involving intrinsic factor and receptors in the ileum takes up to three units first. Then 1% of the remaining B₁₂ crosses the gut wall independently of that route. How many units are absorbed in total? These model quantities do not represent a real dose.",
+        "answer": 4,
+        "tolerance": 0,
+        "unit": "units",
+        "solution": "Of 206 units, 103 are released. The first route reaches capacity at three units. This leaves 103 − 3 = 100 units. One further unit crosses the gut wall, giving 3 + 0.01 × 100 = 4 units. Applying 1% to all 103 units would include molecules already taken up."
+      },
+      {
+        "chapter": "balance",
+        "prompt": "A model body contains 150 µg of a vitamin form. Each day 7 µg enters tissue from food and 12 µg enters the gut in bile, of which 75% returns. A further 6 µg is lost daily through the kidneys. Rates stay constant. Find the daily balance and the time to a model threshold of 90 µg. In a 2 L blood compartment, concentration stays at 5 µg/L for the first ten days. Does this contradict your calculation? Show what happens in the rest of the body.",
+        "solution": "Of 12 µg, 9 µg returns, leaving a net biliary loss of 3 µg. Daily balance is 7 − 3 − 6 = −2 µg. Time to the threshold is (150 − 90) ÷ 2 = 30 days. Blood contains 2 × 5 = 10 µg at both measurements. Other tissues contain 140 µg initially and 150 − 20 − 10 = 120 µg after ten days. Tissues can bear the loss and maintain the blood pool through exchange. Inferring the total from one compartment requires knowing the distribution.",
+        "rubric": [
+          "I calculate the final loss through bile.",
+          "I calculate the daily balance and time to the threshold.",
+          "I calculate the amount in blood and the remaining stores initially and after ten days.",
+          "I explain how blood concentration can stay constant while total amount changes."
+        ]
+      },
+      {
+        "chapter": "cobalamin",
+        "prompt": "In each of two cell models only one B₁₂-dependent reaction is greatly slowed. Model A accumulates 5-methyl-THF despite unchanged total folate and makes less methionine. B has reduced conversion of methylmalonyl-CoA to succinyl-CoA. Identify the enzyme and B₁₂ form involved in each model. Explain why production of the DNA building block dTMP could suffer in A and why this does not follow from the finding in B alone.",
+        "solution": "A involves methionine synthase with methylcobalamin. This form of B₁₂ transfers a methyl group from 5-methyl-THF to homocysteine, producing methionine and free THF. Slowing this step traps more folate as 5-methyl-THF. Less available THF can limit the supply of 5,10-methylene-THF, which provides the extra carbon for dUMP → dTMP. In B, methylmalonyl-CoA mutase requires adenosylcobalamin to rearrange the carbon skeleton. A measurement of this pathway alone tells us nothing about THF regeneration.",
+        "rubric": [
+          "I identify the enzyme and B₁₂ form in A.",
+          "I explain why less THF is recovered from 5-methyl-THF.",
+          "I connect the change in folate distribution to dTMP formation.",
+          "I identify the enzyme and cofactor in B and distinguish its role from A."
+        ]
+      },
+      {
+        "chapter": "network",
+        "prompt": "Three separate models examine steps in bone formation. One vitamin-dependent function has been weakened in each. Match vitamins C, D and K to the observations and explain the molecular link in each case. A team claims that returning all three measurements to normal proves there will be fewer future fractures. What observation is missing?",
+        "table": [
+          [
+            "Model",
+            "Observation"
+          ],
+          [
+            "I",
+            "Less hydroxyproline in collagen"
+          ],
+          [
+            "II",
+            "Weaker activation of genes for intestinal calcium transport"
+          ],
+          [
+            "III",
+            "More incompletely carboxylated osteocalcin"
+          ]
+        ],
+        "solution": "In model I, ascorbate from vitamin C helps restore hydroxylase iron to the active Fe²⁺ state, enabling modification of proline residues in collagen. In model II, calcitriol derived from vitamin D acts through a receptor to regulate production of proteins for intestinal calcium absorption. In model III, vitamin K enables extra carboxyl groups to be added to osteocalcin. These groups help bind calcium. Each measurement covers one step. The fracture claim requires measuring actual fractures over comparable periods in suitable comparison groups.",
+        "rubric": [
+          "I explain the role of iron in collagen synthesis in model I.",
+          "I explain the result in model II through active vitamin D signalling.",
+          "I connect the finding in model III to carboxylation and calcium binding.",
+          "I distinguish the measurements from a comparison of actual fractures."
+        ]
+      },
+      {
+        "chapter": "retention",
+        "prompt": "A kitchen examines the same vegetable portion before and after cooking. The cooking water, collected separately, contains a further 12 mg of vitamin C. Calculate retention in the vegetables and the fraction of the starting amount recovered overall. Assess two claims, that cooking created vitamin C in the vegetables and that heat destroyed the entire missing amount.",
+        "table": [
+          [
+            "State",
+            "Mass",
+            "Vitamin C per 100 g"
+          ],
+          [
+            "Raw",
+            "300 g",
+            "40 mg"
+          ],
+          [
+            "Cooked",
+            "200 g",
+            "48 mg"
+          ]
+        ],
+        "solution": "Initially the portion contains 3 × 40 = 120 mg and afterwards 2 × 48 = 96 mg. Retention in the vegetables is 96 ÷ 120 = 80%. Vegetable mass fell more steeply than vitamin amount, raising the content per 100 g. Including the water gives 96 + 12 = 108 mg or 90% recovery. Of the 24 mg lost from the vegetables, 12 mg passed into the water. The balance alone cannot say how much of the remaining 12 mg was degraded chemically or lost during transfer, for example.",
+        "rubric": [
+          "I convert both concentrations to whole-portion amounts and calculate retention in the vegetables.",
+          "I include the cooking water and calculate the fraction recovered.",
+          "I explain the higher concentration and one limit on attributing the loss."
+        ]
+      },
+      {
+        "chapter": "equivalents",
+        "prompt": "The table gives amounts in one whole meal. All carotenoids come from ordinary foods. What is the total vitamin A activity in micrograms of retinol activity equivalents (RAE)? Apply the appropriate RAE factor for each form.",
+        "table": [
+          [
+            "Form",
+            "Amount in µg"
+          ],
+          [
+            "Retinol",
+            "130"
+          ],
+          [
+            "Beta-carotene",
+            "1,440"
+          ],
+          [
+            "Alpha-carotene",
+            "720"
+          ],
+          [
+            "Beta-cryptoxanthin",
+            "360"
+          ]
+        ],
+        "answer": 295,
+        "tolerance": 0,
+        "unit": "µg RAE",
+        "solution": "Retinol contributes 130 µg RAE directly. Dietary beta-carotene gives 1,440 ÷ 12 = 120 µg RAE. Alpha-carotene and beta-cryptoxanthin share the same factor. Together they supply (720 + 360) ÷ 24 = 45 µg RAE. The total is 130 + 120 + 45 = 295 µg RAE. The calculation compares the activity of the forms using a common system."
+      },
+      {
+        "chapter": "reference",
+        "prompt": "Requirements for a fictional vitamin are normally distributed in two model groups. Both have an average requirement of 40 mg per day. The standard deviation is 3 mg per day in A and 6 mg per day in B. Which statement fits the approximation for the population reference intake (PRI)?",
+        "options": [
+          "The PRI is 40 mg per day for both because the means match.",
+          "A lower PRI suffices for B because more people there fall below the mean.",
+          "A gives 46 mg and B gives 52 mg per day. Greater variation in B widens the gap above the mean.",
+          "Each PRI gives the exact requirement of every person in that group."
+        ],
+        "correct": 2,
+        "solution": "Add twice the relevant standard deviation to the average requirement. This gives 40 + 2 × 3 = 46 and 40 + 2 × 6 = 52 mg per day. In each model group about 97.7% of requirements fall at or below its threshold. An individual’s position in the distribution remains unknown."
+      },
+      {
+        "chapter": "biomarkers",
+        "prompt": "A fictional method has 80% sensitivity and 95% specificity in both groups. The condition has been established independently. For each group, find the true and false positives and the fraction of all positive results that are true positives. Explain the difference. Also give a reason why elevated methylmalonic acid by itself cannot establish inadequate B₁₂ intake. The performance figures are unrelated to any actual B₁₂ test.",
+        "table": [
+          [
+            "Group",
+            "People",
+            "With condition"
+          ],
+          [
+            "A",
+            "2,000",
+            "100"
+          ],
+          [
+            "B",
+            "2,000",
+            "400"
+          ]
+        ],
+        "solution": "In A there are 0.80 × 100 = 80 true and 0.05 × 1,900 = 95 false positives. Positive predictive value is 80 ÷ 175 ≈ 45.7%. In B the counts are 0.80 × 400 = 320 and 0.05 × 1,600 = 80, giving 320 ÷ 400 = 80%. With lower prevalence in A, the 5% false positive rate applies to many more unaffected people relative to those with the condition. Reduced kidney function, for example, can also raise methylmalonic acid.",
+        "rubric": [
+          "I calculate true and false positives in A.",
+          "I calculate true and false positives in B.",
+          "I calculate both positive predictive values and explain the role of prevalence.",
+          "I give a relevant alternative explanation for elevated methylmalonic acid."
+        ]
+      },
+      {
+        "chapter": "limits",
+        "prompt": "A study estimates long-term daily intake in a fictional adult model. The three sources in the table do not overlap. The fortified drink’s 3.5 mg already includes 2 mg added during fortification. Vitamin A intake is 2,600 µg RE of preformed vitamin A plus 900 µg RE from β-carotene. Assess the EFSA upper levels for B₆ and preformed A separately. What does exceeding a limit imply? How would interpretation change if the data covered just one day?",
+        "table": [
+          [
+            "Source",
+            "B₆ in mg per day"
+          ],
+          [
+            "Other foods",
+            "2.0"
+          ],
+          [
+            "Fortified drink",
+            "3.5"
+          ],
+          [
+            "Supplement",
+            "8.0"
+          ]
+        ],
+        "solution": "B₆ totals 2 + 3.5 + 8 = 13.5 mg per day. The added amount is already included in the 3.5 mg. This exceeds the EFSA adult UL of 12 mg per day by 1.5 mg. For preformed vitamin A the relevant intake is 2,600 µg RE per day. That is 400 µg RE below the limit of 3,000 µg RE per day. β-carotene belongs to a different group of compounds. A sustained excess raises a potential risk signal without establishing that harm has occurred. A single day would be insufficient to establish habitual intake.",
+        "rubric": [
+          "I add B₆ sources without double counting and compare with the UL.",
+          "I separate preformed A from β-carotene and compare the applicable amount with the UL.",
+          "I distinguish a potential risk signal from demonstrated harm.",
+          "I explain why the time window matters."
+        ]
+      },
+      {
+        "chapter": "evidence",
+        "prompt": "In a fictional randomised trial, mean blood 25-hydroxyvitamin D rises in the vitamin D group. The table counts participants with at least one fracture. Analysis of time to first fracture gives a hazard ratio of 0.94 with a 95% confidence interval of 0.68 to 1.31. Calculate the crude proportions, the difference in percentage points and the risk ratio, comparing vitamin D with placebo. Why can the hazard ratio differ? Assess the headline “Improved blood level proves protection against fractures”.",
+        "table": [
+          [
+            "Group",
+            "People",
+            "With fracture"
+          ],
+          [
+            "Vitamin D",
+            "1,200",
+            "72"
+          ],
+          [
+            "Placebo",
+            "1,000",
+            "66"
+          ]
+        ],
+        "solution": "The proportions are 72 ÷ 1,200 = 6.0% with vitamin D and 66 ÷ 1,000 = 6.6% with placebo. The difference is −0.6 percentage points and the risk ratio is 0.060 ÷ 0.066 ≈ 0.91. The hazard ratio takes account of when each first fracture occurred and who was still under observation and fracture-free at that point. Its interval includes 1, compatible with equal event rates. Both lower and higher rates remain compatible with the data. A higher blood level alone cannot establish fracture protection.",
+        "rubric": [
+          "I calculate both proportions using the respective group sizes.",
+          "I calculate the percentage-point difference and risk ratio in the requested direction.",
+          "I explain the additional time information used by the hazard ratio.",
+          "I assess the headline using the clinical outcome and confidence interval."
+        ]
+      }
+    ]
+  }
+]

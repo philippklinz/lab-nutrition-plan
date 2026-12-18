@@ -1,0 +1,361 @@
+[
+  {
+    "id": "vitamin",
+    "short": "What is a vitamin?",
+    "title": "What makes a substance a vitamin?",
+    "lead": "A vitamin is an essential nutrient that the body needs in small amounts and often cannot make in sufficient quantities. Red peppers, for example, supply vitamin C.",
+    "body": "A cell is the smallest living unit in the body. All the chemical reactions in cells are part of metabolism. Cells in the skin make a protein called collagen. Without enough vitamin C they cannot process some of its building blocks properly. This leaves the fibres less stable.",
+    "steps": [
+      [
+        "What kind of substance is vitamin C?",
+        "Substances consist of tiny building blocks called atoms. Different kinds of atoms are called chemical elements. Chemical bonds can join atoms into a molecule. In vitamin C, carbon atoms form a framework with hydrogen and oxygen attached. Substances with such a carbon framework are called organic compounds. All vitamins belong to this group."
+      ],
+      [
+        "Why the amount matters",
+        "The body needs vitamins and minerals in much smaller amounts than protein. Both are therefore called micronutrients. For iron it needs the element itself. For vitamin C the way the atoms are joined matters. Sugar also consists of carbon, hydrogen and oxygen. Human cells lack the complete pathway from sugar to vitamin C."
+      ],
+      [
+        "What supplies the energy",
+        "Digestion breaks starch in bread down into a sugar called glucose. Cells obtain energy by breaking down glucose. A protein called an enzyme speeds up one of the steps. Without a helper made from vitamin B₁ this step stalls. The vitamin itself supplies no food energy."
+      ],
+      [
+        "What a carrot supplies",
+        "The orange pigment beta-carotene (β-carotene) in carrots is a precursor of vitamin A. Intestinal cells can split this long molecule and use its fragments to make vitamin A. One form is called retinal. Without retinal the eye cannot make certain light-sensitive molecules."
+      ]
+    ],
+    "example": [
+      "How the skin contributes",
+      "One part of sunlight, UVB radiation, can trigger the formation of vitamin D₃ from a precursor in the skin. When UVB radiation is low, this route contributes less. Food is therefore only one possible source of vitamin D."
+    ],
+    "check": [
+      "Why is having the right atoms not enough to use sugar as a precursor of vitamin C?",
+      "The cell would have to change the bonds between the atoms in a series of reactions. In humans that pathway is incomplete."
+    ],
+    "related": [
+      [
+        "Chemistry · Structural formulas",
+        "A structural formula shows which atoms are connected to one another. It can help you distinguish molecules made of the same elements."
+      ]
+    ],
+    "sources": [
+      [
+        "German Nutrition Society · Vitamin C in foods and connective tissue (in German)",
+        "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-c/"
+      ],
+      [
+        "NIH · Vitamin A from plant precursors",
+        "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+      ],
+      [
+        "NIH · Vitamin D synthesis in the skin",
+        "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "families",
+    "short": "The 13 vitamins",
+    "title": "Why do we count 13 vitamins when more than 13 substances qualify?",
+    "lead": "The name vitamin B₆ covers six different compounds. In a list of vitamins they share a single entry. What are we actually counting?",
+    "body": "The number 13 refers to the vitamins humans need. Several chemically related molecules can contribute to one vitamin function. Forms with the activity of the same vitamin are called vitamers. The form you eat may differ from the one a cell uses.",
+    "steps": [
+      [
+        "One family illustrated by B₆",
+        "Potatoes contain vitamin B₆. Two of the six B₆ forms are pyridoxine and pyridoxal. They differ in a small group of atoms. The body can convert both to pyridoxal phosphate. This form helps enzymes modify the building blocks of proteins. The proportions absorbed and converted can vary with the starting form."
+      ],
+      [
+        "What makes something a precursor",
+        "The term provitamin tells you that a substance must first undergo a change to provide the vitamin activity in question. This is why beta-carotene is called provitamin A. “Vitamer” describes membership of a vitamin family. “Precursor” describes the route to another form. A vitamer can itself be a precursor of the form active in the cell."
+      ],
+      [
+        "Two groups based on solubility",
+        "Vitamins A, D, E and K dissolve better in fats than in water. They are fat-soluble. The water-soluble group includes vitamin C and eight B vitamins. You will also see B₁ and B₂ called thiamin and riboflavin. B₃ is niacin and B₅ is pantothenic acid. After B₆ come B₇ or biotin, B₉ or folate and B₁₂, the cobalamins. The numbers are names within the B group."
+      ]
+    ],
+    "example": [
+      "From 14 entries to 13 vitamins",
+      "A table lists all the vitamins but gives pyridoxine and pyridoxal separate rows for B₆. It therefore has 14 rows. Group the two under B₆ and four fat-soluble and nine water-soluble vitamins remain. That gives 4 + 9 = 13."
+    ],
+    "check": [
+      "One ingredient list reads “biotin, folate, niacin” and another reads “B₃, B₇, B₉”. How many different vitamins are named? Are any of them fat-soluble?",
+      "There are three. Biotin is B₇, folate is B₉ and niacin is B₃. The lists differ in names and order. All three vitamins are water-soluble."
+    ],
+    "related": [
+      [
+        "Nomenclature · Synonyms",
+        "Two names may refer to the same substance. Conversely, a group name can cover several substances. This distinction helps when comparing food composition tables."
+      ]
+    ],
+    "sources": [
+      [
+        "MedlinePlus · The 13 vitamins and their solubility",
+        "https://medlineplus.gov/ency/article/002399.htm"
+      ],
+      [
+        "NIH · The six forms of vitamin B₆",
+        "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/"
+      ],
+      [
+        "Austrian Health Portal · Vitamins and minerals (in German)",
+        "https://www.gesundheit.gv.at/leben/ernaehrung/vitamine-mineralstoffe.html"
+      ]
+    ]
+  },
+  {
+    "id": "units",
+    "short": "Amounts and units",
+    "title": "How much vitamin is in a portion?",
+    "lead": "A nutrition table shows the number 80 for vitamin C. Two details are missing. Which unit measures the vitamin? How much food does the figure refer to?",
+    "body": "Our fictitious food contains 80 milligrams of vitamin C per 100 grams. The first mass refers to the vitamin, the second to the whole food including the vitamin. For this calculation we assume the vitamin is evenly distributed.",
+    "steps": [
+      [
+        "Three units for the same mass",
+        "The abbreviation for a gram is g. One milligram (mg) is a thousandth of a gram. One microgram (µg) is a thousandth of a milligram. The symbol µ stands for micro. A microgram is therefore one millionth of a gram. So 1 g = 1,000 mg = 1,000,000 µg. To express the same mass in a smaller unit, you need a larger number."
+      ],
+      [
+        "From the table to one gram",
+        "You can write 80 mg per 100 g as a fraction. Divide 80 mg by 100 g. This gives 0.8 mg per gram of food, or 0.8 mg/g. The slash means “per”. In our model each additional gram of the same food contributes another 0.8 mg of vitamin C."
+      ],
+      [
+        "Two ways to calculate one portion",
+        "A 150 g portion contains 0.8 mg/g × 150 g = 120 mg. The unit g cancels. You can also start by comparing the portion with the reference amount. Dividing 150 g by 100 g gives 1.5. The portion is one and a half times as large. Again you obtain 1.5 × 80 mg = 120 mg. You can also write the same vitamin content as 120,000 µg or 0.12 g."
+      ]
+    ],
+    "example": [
+      "Two portions on the same scale",
+      "A 20 g portion supplies 20 × 0.8 mg = 16 mg in the model. A second portion contains 8,000 µg according to the table. That is 8 mg. Together they contain 24 mg. How much crosses the intestinal wall is a separate question."
+    ],
+    "check": [
+      "A second pack lists 0.06 g of vitamin C per 100 g. What mass of this food would also contain 120 mg?",
+      "0.06 g is 60 mg. So you need twice the reference amount of 100 g, a total of 200 g. The larger portion makes up for the lower content per gram."
+    ],
+    "related": [
+      [
+        "Mathematics · Proportionality",
+        "Double a portion while keeping the content per gram constant and the amount of vitamin doubles. If the composition changes, you have to account for each ingredient separately."
+      ]
+    ],
+    "sources": [
+      [
+        "NIST · Prefixes for units of measurement",
+        "https://www.nist.gov/pml/owm/metric-si-prefixes"
+      ],
+      [
+        "EU · Nutrient declarations per 100 g and per portion, Articles 32 and 33",
+        "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?from=EN&uri=CELEX%3A32011R1169"
+      ],
+      [
+        "NIH · Examples of amounts per serving, Table 2",
+        "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "polarity",
+    "short": "Polarity",
+    "title": "Why does vitamin C dissolve in water and vitamin E better in oil?",
+    "lead": "When a substance dissolves in water, its particles spread out among water molecules. How easily this happens depends in part on how the molecules attract one another. To understand why, consider a single chemical bond.",
+    "body": "An atom has a positively charged nucleus and negatively charged particles called electrons. Two atoms can share a pair of electrons. Both nuclei attract the pair. This forms a chemical bond. A line between the symbols for two atoms represents one such pair.",
+    "steps": [
+      [
+        "Why water has two different sides",
+        "In water an oxygen atom (O) bonds to two hydrogen atoms (H). In each O–H bond oxygen attracts the shared electron pair more strongly. This gives O a small excess of negative charge and leaves a slightly positive region at H. A bond with unevenly distributed charge is called polar. Because the two bonds in water meet at an angle, the whole molecule has a negative and a positive side."
+      ],
+      [
+        "How water interacts with vitamin C",
+        "An O with an H attached forms a hydroxyl group, or OH group. The slightly positive H of such a group can be attracted to the O of a water molecule. This contact is called a hydrogen bond. Water can also turn its H towards an O of the vitamin. Uncharged ascorbic acid, a form of vitamin C, has four OH groups on a framework of six carbon atoms. This allows many contacts in a small area."
+      ],
+      [
+        "Which part dominates in vitamin E?",
+        "The symbol for carbon is C. In C–C bonds the two partners share the electron pair equally and in C–H bonds they share it almost equally. A long region of such bonds is largely non-polar. One form of vitamin E is called alpha-tocopherol, written α-tocopherol. It has one OH group and a large non-polar region. This region fits well among the mostly non-polar regions of molecules in oil."
+      ]
+    ],
+    "example": [
+      "An OH group alone is only one clue",
+      "Uncharged ascorbic acid has four OH groups for six carbon atoms. In α-tocopherol there is just one for 29 carbon atoms. The numbers help explain why a single OH group only partly determines the properties of the large vitamin E molecule. The ratio alone cannot give you an exact solubility."
+    ],
+    "check": [
+      "Two otherwise similar uncharged molecules each have one OH group. One has a much longer chain of C–C and C–H bonds. Which would you expect to dissolve better in water, and why?",
+      "Probably the shorter one. Both can form hydrogen bonds through the OH group. With the longer molecule, water has to surround a larger non-polar region. This makes dispersal in water less favourable."
+    ],
+    "related": [
+      [
+        "Physics · Electric forces",
+        "Opposite charges attract. A molecule that is neutral overall can attract others when its charge is unevenly distributed in space."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Polarity and hydrogen bonds",
+        "https://openstax.org/books/biology-2e/pages/2-2-water"
+      ],
+      [
+        "ChEBI · Structure of ascorbic acid",
+        "https://www.ebi.ac.uk/chebi/CHEBI%3A29073"
+      ],
+      [
+        "ChEBI · Structure of α-tocopherol",
+        "https://www.ebi.ac.uk/chebi/CHEBI%3A22470"
+      ]
+    ]
+  },
+  {
+    "id": "partition",
+    "short": "Oil and water",
+    "title": "How much of a substance ends up in the oil and how much in the water?",
+    "lead": "Oil and water in a glass form two separate layers. Each uniform layer is called a phase. A substance may dissolve in both phases yet be much more abundant in one of them.",
+    "body": "Our model uses 100 millilitres (mL) each of oil and water. One millilitre is a thousandth of a litre. We add 100 µg of a fictitious substance, mix and let the phases separate again. All of the substance stays dissolved. In this model it reacts with neither liquid.",
+    "steps": [
+      [
+        "What is equal at equilibrium?",
+        "Individual molecules keep crossing the boundary from water to oil and back. When the same number per second cross in each direction on average, the amounts in the two layers stay constant. This is called dynamic equilibrium. The layers can still contain very different amounts."
+      ],
+      [
+        "How to measure the distribution",
+        "Mass per volume is called mass concentration. Here we divide micrograms by millilitres. We then divide the value in oil by the value in water. We call this ratio at equilibrium K. The units of µg/mL cancel. At K = 4, a millilitre of oil contains four times as much dissolved substance as a millilitre of water."
+      ],
+      [
+        "From concentration to mass",
+        "Because the layers have the same volume, the ratio also applies to the total masses. For each part in water there are K parts in oil. Together that makes 1 + K parts. The mass in water is therefore 100 µg ÷ (1 + K). The rest is in the oil."
+      ],
+      [
+        "What can change with an acid",
+        "The pH tells us how acidic an aqueous solution is. At a higher pH a larger fraction of the molecules of a weak acid lose a positively charged hydrogen nucleus. This produces negatively charged particles. The change is called ionisation. The charged form tends to stay in water. If you count both forms together, their measured distribution ratio can therefore depend on pH. Our K describes a single unchanged form."
+      ]
+    ],
+    "example": [
+      "Four parts in oil and one in water",
+      "For K = 4 divide 100 µg by 5. This leaves 20 µg in water and 80 µg in oil. To check, calculate the concentrations of 0.2 µg/mL in water and 0.8 µg/mL in oil. The ratio 0.8 ÷ 0.2 gives 4 again."
+    ],
+    "check": [
+      "Each layer contains 100 mL. You find 80 µg in water and 20 µg in oil. What is K?",
+      "The concentrations are 0.8 µg/mL in water and 0.2 µg/mL in oil. Oil goes in the numerator. So K = 0.2 ÷ 0.8 = 0.25."
+    ],
+    "related": [
+      [
+        "Analytical chemistry · Extraction",
+        "Removing one phase lets you recover part of the dissolved substance. The amount left behind explains why a second extraction with fresh solvent can recover more."
+      ]
+    ],
+    "sources": [
+      [
+        "Harvey · Partition between liquids and the effect of pH",
+        "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)/07%3A_Obtaining_and_Preparing_Samples_for_Analysis/7.07%3A_Liquid-Liquid_Extractions"
+      ],
+      [
+        "OpenStax · Solubility and equilibrium",
+        "https://openstax.org/books/chemistry-2e/pages/11-3-solubility"
+      ],
+      [
+        "OpenStax · What pH measures",
+        "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+      ]
+    ]
+  },
+  {
+    "id": "enzymes",
+    "short": "Enzymes and cofactors",
+    "title": "How can an enzyme be present but barely work?",
+    "lead": "Whole grains supply thiamin, or vitamin B₁. The cell attaches two phosphorus-containing groups to thiamin. This produces thiamin diphosphate, also called thiamin pyrophosphate. Without this small helper certain much larger molecules cannot do their job.",
+    "body": "These large molecules are proteins. A protein consists of one or more chains of building blocks called amino acids. Their sequence influences how the chain folds. This can create pockets that fit particular molecules.",
+    "steps": [
+      [
+        "What an enzyme does",
+        "An enzyme speeds up a chemical reaction and is available to do so again afterwards. Most enzymes are proteins. The molecule an enzyme acts on is called a substrate. It binds at a site called the active site. There the enzyme can, for example, align two starting substances so that they react more easily. The substances formed are called products."
+      ],
+      [
+        "What the helper contributes",
+        "An extra substance that an enzyme needs to work and that is not itself a protein is called a cofactor. This can be an electrically charged metal atom or an organic molecule. An organic cofactor is also called a coenzyme. For example, thiamin diphosphate helps the enzyme transketolase transfer a group of two carbon atoms from one sugar to another. Without the helper this step fails even though the protein is present."
+      ],
+      [
+        "How many sites can work at once?",
+        "In a simplified model we consider twelve identical binding sites for a cofactor. Each needs exactly one helper molecule. The strength of binding to a site is called affinity. We assume such high affinity that all available helpers bind as long as there are vacant sites. With eight helpers, eight sites can then work. Four stay vacant."
+      ],
+      [
+        "What else determines the rate?",
+        "A reaction rate tells us how much is converted per unit time. The number of occupied sites alone cannot tell us how often a substrate reacts at each site. Even with full occupancy the reaction can stall if there is no substrate."
+      ]
+    ],
+    "example": [
+      "From eight occupied sites to twelve",
+      "Suppose each occupied site converts three molecules per second when substrate is plentiful. Eight sites give 8 × 3 = 24 molecules per second. Four extra helpers fill all twelve sites. Under the same assumptions the rate rises to 12 × 3 = 36 molecules per second."
+    ],
+    "check": [
+      "There are now 15 helpers for twelve sites. How many remain free? What happens to the reaction rate if no new substrate arrives and the rest has been used up?",
+      "Twelve helpers are bound and three remain free. Without substrate no further products form. Even twelve occupied sites then give a rate of zero."
+    ],
+    "related": [
+      [
+        "Experimental biochemistry · Controls",
+        "Divide an enzyme sample and add thiamin diphosphate to only one half. A rise in activity in that half can indicate previously vacant sites. The other conditions must be comparable."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Cofactors and coenzymes",
+        "https://openstax.org/books/organic-chemistry/pages/26-10-enzymes-and-coenzymes"
+      ],
+      [
+        "EMBL-EBI · How transketolase transfers two carbon atoms",
+        "https://www.ebi.ac.uk/thornton-srv/m-csa/entry/219/"
+      ],
+      [
+        "NIH · Vitamin B₁ and transketolase activity",
+        "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "carriers",
+    "short": "Electron transfer",
+    "title": "How can the same carrier transfer electrons repeatedly?",
+    "lead": "Peanuts contain niacin, vitamin B₃. Cells incorporate some of it into a coenzyme that transfers electrons between two reactions. Its name is nicotinamide adenine dinucleotide, abbreviated to NAD.",
+    "body": "In the first reaction the carrier picks something up. In the second it passes it on and becomes available again. To understand why four carrier molecules can make more than four transfers, follow one complete round.",
+    "steps": [
+      [
+        "What the carrier takes up",
+        "Electrons are negatively charged particles. The nucleus of an ordinary hydrogen atom carries one positive charge. We write it as H⁺. The form of the carrier ready to accept electrons is called NAD⁺. The plus refers to the part of the molecule that reacts. This part takes up two electrons together with one hydrogen nucleus from another molecule. The carrier is now called NADH."
+      ],
+      [
+        "How the carrier becomes available again",
+        "Gaining electrons is called reduction and losing them is oxidation. One substance gives up the electrons the other receives, so both processes belong to a redox reaction. NADH can pass its electron pair to another reaction partner. It also gives up the extra hydrogen nucleus. This restores NAD⁺. Restoring the starting form is called regeneration."
+      ],
+      [
+        "What happens to energy",
+        "Passing electrons along a series of proteins can release energy. Cells can use it to make adenosine triphosphate, or ATP. This molecule can transfer a phosphorus-containing group to another molecule and thereby drive a reaction. Electron transfer by NADH and group transfer by ATP are different tasks."
+      ],
+      [
+        "Transfer or signal?",
+        "The active form of vitamin D binds to a protein that receives signals, a receptor. This can change which sections of the cell’s genetic information it reads. Here the binding acts as a signal. For NAD we can count how many electrons pass from one reaction partner to another in each cycle."
+      ]
+    ],
+    "example": [
+      "Four carriers in three complete rounds",
+      "In each round four NAD⁺ molecules each take up an electron pair. The four resulting NADH molecules pass the pairs on. Three rounds give 4 × 3 = 12 pairs, or 24 electrons. All four NAD⁺ molecules are ready again at the end. The cell must still replace carriers permanently lost or broken down. This requires new building blocks such as niacin."
+    ],
+    "check": [
+      "Four NAD⁺ molecules are ready. There are plenty of molecules that donate electrons but no partner that takes them from NADH. How many electrons can the four NAD⁺ molecules still accept altogether?",
+      "Each NAD⁺ accepts two electrons once. After 4 × 2 = 8 electrons all four carriers are NADH. Without regeneration there is no NAD⁺ for the next transfer."
+    ],
+    "related": [
+      [
+        "Mass balance · Stock and turnover",
+        "The stock counts carrier molecules at one instant. Turnover counts their uses during an interval. An unchanged stock is compatible with high turnover."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · How niacin becomes part of NAD",
+        "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+      ],
+      [
+        "NCBI Bookshelf · Electron transfer by NAD⁺ and NADH",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK526105/"
+      ],
+      [
+        "Alberts et al. · Carrier molecules and ATP in cells",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26838/"
+      ]
+    ]
+  }
+]

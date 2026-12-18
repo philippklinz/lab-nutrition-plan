@@ -1,0 +1,213 @@
+{
+  "units": {
+    "grams": "Portion mass",
+    "mg": "In milligrams",
+    "ug": "In micrograms",
+    "g": "In grams",
+    "task": "Find a portion containing 0.08 g of vitamin C. How many micrograms is that?",
+    "solution": "0.08 g is 80 mg or 80,000 µg. At 8 mg per block it takes ten blocks with a total mass of 100 g."
+  },
+  "partition": {
+    "ratio": "Partition coefficient K",
+    "oil": "In oil",
+    "water": "In water",
+    "task": "Compare K = 4 with K = 0.25. How much does the amount in each phase change?",
+    "solution": "The amounts switch. At K = 4 the oil contains 80 µg and the water 20 µg. At K = 0.25 the amounts are 20 and 80 µg. Each changes by 60 µg."
+  },
+  "enzymes": {
+    "helpers": "Cofactors supplied",
+    "bound": "Occupied sites",
+    "vacant": "Vacant sites",
+    "left": "Unbound cofactors",
+    "task": "Increase the count from eight to sixteen. How many additional enzymes can bind a cofactor?",
+    "solution": "At first four of the twelve sites are empty. Only four of the eight additional cofactors find sites. The remaining four stay unbound."
+  },
+  "carriers": {
+    "rounds": "Complete rounds",
+    "pairs": "Pairs transferred",
+    "electrons": "Electrons transferred",
+    "ready": "Carriers ready again",
+    "task": "How many rounds do four carriers need to transfer 40 electrons?",
+    "solution": "Four carriers transfer four pairs, or eight electrons, per round. Five rounds transfer 40. Each carrier has to pass on its pair before it can be used again."
+  },
+  "release": {
+    "freed": "Fraction released",
+    "fraction": "Of that, entering cells",
+    "available": "Free units before entry",
+    "entered": "Inside intestinal cells",
+    "left": "Outside the cells",
+    "task": "Swap 60 % and 50 %. Does the amount inside the cells change? How do the cases differ?",
+    "solution": "Both 60 × 0.5 and 50 × 0.6 give 30 units. The first case released ten more units. The final amount alone cannot identify the limiting step."
+  },
+  "micelles": {
+    "packed": "Units in micelles",
+    "fraction": "Of that, entering cells",
+    "entered": "Units taken up",
+    "share": "Share of the 80 released",
+    "outside": "Units left outside",
+    "task": "Let 60 units enter micelles. What fraction of the original 80 enters the cells if half the micellar amount gets through?",
+    "solution": "Half of 60 is 30 units. Relative to all 80 this is 30 ÷ 80 = 37.5 %. The difference is the denominator."
+  },
+  "saturation": {
+    "concentration": "Concentration",
+    "rate": "Uptake rate",
+    "fraction": "Fraction of maximum",
+    "task": "Raise the concentration from 3 to 9 µmol/L. How much does the rate increase?",
+    "solution": "At 3 µmol/L the rate is 6 nmol/min. At 9 µmol/L it is 9 nmol/min. Tripling concentration increases the rate by 50 %. Calculating the amount taken up also requires the time course."
+  },
+  "ileum": {
+    "load": "Supply in model units",
+    "specific": "Via receptors",
+    "other": "Passive",
+    "total": "Total taken up",
+    "remaining": "Remaining",
+    "task": "Increase supply from 10 to 20. The first route takes two units, then 1 % of the remainder crosses passively. How much extra gets through?",
+    "solution": "2 + 0.01 × 8 = 2.08 becomes 2 + 0.01 × 18 = 2.18. Ten extra units raise uptake by just 0.1. The receptor route was already at capacity."
+  },
+  "pools": {
+    "blood": "Amount in blood",
+    "volume": "Model blood volume",
+    "tissue": "Amount in tissues",
+    "concentration": "Concentration in blood",
+    "task": "Compare 10 µg in 2 L with 20 µg in 4 L. Does the same concentration imply the same tissue amount?",
+    "solution": "Both cases give 5 µg/L. Of the 100 µg in total, the tissues hold 90 µg in the first case and 80 µg in the second."
+  },
+  "balance": {
+    "returned": "Biliary return fraction",
+    "input": "Absorbed from food per day",
+    "recycled": "Returned",
+    "loss": "Total loss",
+    "change": "Change",
+    "final": "Store after one day",
+    "task": "Ten units enter bile and five are lost by other routes. Set the return fraction to 40 %. What uptake keeps the store constant?",
+    "solution": "Four units return. Six are lost through bile. Adding five other losses gives an uptake of eleven units to maintain 100."
+  },
+  "turnover": {
+    "time": "Days elapsed",
+    "half": "Half-life in days",
+    "elapsed": "Half-lives elapsed",
+    "remaining": "Labelled units remaining",
+    "lost": "Labelled units lost",
+    "task": "Set twelve days. Double the half-life from four to eight days. Does the remaining amount double?",
+    "solution": "A four-day half-life leaves 10 units after three halvings. With eight days only 1.5 half-lives have elapsed. Multiplying 80 by one half raised to the power 1.5 gives about 28.3 units."
+  },
+  "thiamin": {
+    "molecules": "Pyruvate molecules",
+    "input": "Initial carbon atoms",
+    "retained": "In acetyl groups",
+    "co2": "Molecules released",
+    "task": "Two glucose molecules yield four pyruvate molecules. How many of their twelve carbons leave the enzyme complex as CO₂ at this step?",
+    "solution": "Each pyruvate gives an acetyl group and one CO₂. Four pyruvates leave eight carbons in acetyl groups and four in CO₂. The fate of the acetyl groups is still open."
+  },
+  "niacin": {
+    "regenerated": "NAD⁺ regenerated once",
+    "glucose": "Glucose molecules processed",
+    "transfers": "NAD⁺ uses",
+    "left": "Final NADH",
+    "task": "Start with six NAD⁺. How many must be regenerated once for five glucose molecules to pass through glycolysis?",
+    "solution": "Each glucose requires two uses. Ten uses with six carriers require four timely regenerations. No NAD⁺ is left for another round."
+  },
+  "pyridoxine": {
+    "donors": "Alanine",
+    "acceptors": "α-Ketoglutarate",
+    "converted": "Glutamate formed",
+    "alanine": "Alanine left",
+    "remaining": "α-Ketoglutarate left",
+    "task": "Start with six alanines and four acceptors. Increase alanine to eight, then acceptors to seven. When does conversion increase?",
+    "solution": "Four acceptors can take just four groups. With seven acceptors and eight alanines, up to seven glutamates form. One alanine remains."
+  },
+  "biotin": {
+    "bicarbonate": "Bicarbonate ions",
+    "atp": "ATP molecules",
+    "converted": "Oxaloacetate molecules",
+    "carbon": "Carbon atoms in products",
+    "left": "Left",
+    "task": "Increase ATP and bicarbonate to eight each. Why does the reaction stop at six products?",
+    "solution": "Each product requires one pyruvate, one bicarbonate and one ATP. Only six pyruvates are available. The products contain 18 carbons from pyruvate and six from bicarbonate."
+  },
+  "folate": {
+    "bases": "dUMP molecules",
+    "donors": "Loaded folate carriers",
+    "product": "dTMP molecules",
+    "remaining": "dUMP left",
+    "used": "Carbon atoms transferred",
+    "task": "How many extra loaded carriers are needed to convert all eight starting molecules when five carriers are available?",
+    "solution": "Each carrier supplies one carbon in this round. Three more close the gap. A ninth carrier alone would add no further yield."
+  },
+  "calciferol": {
+    "amount": "Vitamin D",
+    "ng": "In nanograms",
+    "iu": "In international units (IU)",
+    "task": "Find the mass corresponding to 600 IU. Does the amount of vitamin D change with the unit?",
+    "solution": "600 divided by 40 gives 15 µg. The same amount can be expressed as 15,000 ng. This is a unit conversion only."
+  },
+  "quinone": {
+    "proteins": "Protein count",
+    "sites": "Sites modified",
+    "co2": "Molecules incorporated",
+    "cycles": "Uses of vitamin K",
+    "task": "Set four proteins. How many uses are needed? Must that many vitamin molecules be available at once?",
+    "solution": "Four times five gives 20 uses. With complete recycling in time for each next reaction, the same molecule could theoretically serve all 20 uses in sequence."
+  },
+  "reserves": {
+    "lossA": "Loss A per day",
+    "lossB": "Loss B per day",
+    "timeA": "A to threshold",
+    "timeB": "B to threshold",
+    "task": "Set A to lose three units per day. Which loss makes B last exactly half as long?",
+    "solution": "Both can lose 60 units before reaching the threshold. A takes 60 ÷ 3 = 20 days. B takes ten days if it loses six units per day. The line does not predict deficiency symptoms."
+  },
+  "retention": {
+    "cooked": "Cooked mass",
+    "density": "Content after cooking",
+    "before": "Amount before cooking",
+    "after": "Amount after cooking",
+    "retained": "Retained",
+    "missing": "Difference",
+    "task": "Set 125 g and 60 mg per 100 g. Compare content per 100 g and total portion amount with the raw food.",
+    "solution": "Content per 100 g rises from 50 to 60 mg. The portion contains 125 ÷ 100 × 60 = 75 mg. Of the original 100 mg, 25 mg are missing. The calculation cannot tell where they went."
+  },
+  "label": {
+    "volume": "Drink volume",
+    "amount": "Vitamin C in drink",
+    "reference": "Share of EU reference",
+    "task": "The model drink contains 24 mg in 100 mL. What share of the 80 mg reference value is in 250 mL?",
+    "solution": "2.5 × 24 = 60 mg. This gives 60 ÷ 80 = 75 %. The label gives neither actual absorption nor individual requirements."
+  },
+  "equivalents": {
+    "retinol": "Retinol",
+    "beta": "Dietary β-carotene",
+    "alpha": "Dietary α-carotene",
+    "fromBeta": "From β-carotene",
+    "fromAlpha": "From α-carotene",
+    "total": "Total activity",
+    "task": "Replace 100 µg retinol with extra dietary β-carotene while maintaining 225 µg RAE. Leave α-carotene at 600 µg.",
+    "solution": "An extra 1,200 µg of dietary β-carotene contributes 100 µg RAE. With 0 µg retinol, 2,400 µg β-carotene and 600 µg α-carotene the total is 0 + 200 + 25 = 225 µg RAE."
+  },
+  "reference": {
+    "amount": "Common intake for everyone",
+    "z": "Distance in standard deviations",
+    "covered": "Requirement met",
+    "above": "Requirement exceeds intake",
+    "task": "Compare 50 with 60 mg per day. Why does the mean cover only half the model group?",
+    "solution": "A normal distribution is symmetric. At 50 mg there is 50 % on each side. The value 60 mg is two standard deviations higher. About 97.7 % of the group lies below it."
+  },
+  "biomarkers": {
+    "prevalence": "Prevalence",
+    "truePos": "True positives",
+    "falsePos": "False positives",
+    "falseNeg": "False negatives",
+    "trueNeg": "True negatives",
+    "predictive": "Positive predictive value",
+    "task": "Lower prevalence from 10 % to 1 %. How many positive results correctly identify the condition?",
+    "solution": "Nine of ten affected people are detected. Among the other 990 people, 99 have a false positive result. Of the 108 positives, 9 ÷ 108 ≈ 8.3 % are correct. Test performance itself has not changed."
+  },
+  "limits": {
+    "first": "Product A",
+    "second": "Product B",
+    "total": "Total intake",
+    "delta": "Total minus UL",
+    "task": "Compare each product alone with the combination of 6 and 5 mg daily. Include the 2 mg from food each time.",
+    "solution": "Separately the totals are 8 and 7 mg per day. Together they make 13 mg, which is 1 mg above the UL. Exceeding it alone does not demonstrate harm."
+  }
+}

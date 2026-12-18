@@ -1,0 +1,426 @@
+[
+  {
+    "id": "thiamin",
+    "short": "B₁ · Thiamin",
+    "title": "Wie hilft Thiamin, ein Kohlenstoffatom aus Pyruvat abzuspalten?",
+    "lead": "Eine Scheibe Vollkornbrot liefert Stärke und Vitamin B₁, auch Thiamin genannt. Bei der Verdauung wird aus der Stärke unter anderem Glukose frei. Erst in der Zelle begegnen sich ein Abbauprodukt der Glukose und die wirksame Form des Vitamins.",
+    "body": "Ein Molekül Glukose hat sechs Kohlenstoffatome. Ihr chemisches Zeichen ist C. Eine Folge von Reaktionen, die Glykolyse, macht aus einer Glukose zwei Moleküle Pyruvat mit je drei C-Atomen. Noch ist kein Kohlenstoff verloren gegangen.",
+    "steps": [
+      [
+        "Aus Thiamin wird ein Coenzym",
+        "Die Zelle ergänzt das Thiamin um zwei miteinander verbundene Phosphatgruppen. So entsteht Thiamindiphosphat, auch Thiaminpyrophosphat (TPP) genannt. Ein Arbeitsort dieses Coenzyms liegt in den Mitochondrien. Das sind von zwei Membranen umschlossene Bereiche der Zelle, in denen viele Nährstoffe weiter abgebaut werden."
+      ],
+      [
+        "Wie ein C-Atom die Kette verlässt",
+        "Im Mitochondrium arbeiten mehrere Enzyme im Pyruvatdehydrogenase-Komplex zusammen. Das erste bindet Pyruvat vorübergehend an TPP. An einem Ende des Pyruvats sitzt ein C-Atom mit zwei Sauerstoffatomen. Es löst sich mit ihnen als Kohlendioxid (CO₂). Eine solche Abspaltung heißt Decarboxylierung. Ein Ring aus mehreren Atomen im TPP verteilt die dabei entstehende negative Ladung über mehrere Atome. Das stabilisiert die gebundene Zweiergruppe."
+      ],
+      [
+        "Wie TPP wieder frei wird",
+        "Ein beweglicher Teil des nächsten Enzyms übernimmt die Zweiergruppe. Dabei gibt sie Elektronen ab. Schließlich wird sie als Acetylgruppe auf das Trägermolekül Coenzym A (CoA) übertragen. Das Produkt heißt Acetyl-CoA. TPP bleibt am ersten Enzym und kann erneut Pyruvat binden."
+      ],
+      [
+        "Wenn TPP fehlt",
+        "Ohne gebundenes TPP kann das erste Enzym diesen Schritt nicht ausführen. Bei einem ausgeprägten Thiaminmangel kann deshalb weniger Pyruvat auf diesem Weg zu Acetyl-CoA werden. Kommt weiter Pyruvat aus der Glykolyse nach, kann die Zelle mehr davon in Laktat umwandeln. Auch dieses Molekül enthält drei C-Atome."
+      ]
+    ],
+    "example": [
+      "Sechs C-Atome aus einem Glukosemolekül",
+      "Durchlaufen beide Pyruvatmoleküle den Enzymkomplex, entstehen zwei CO₂ und zwei Acetylgruppen. Im CO₂ stecken 2 × 1 = 2 C-Atome und in den Acetylgruppen 2 × 2 = 4. Das Coenzym A selbst enthält ebenfalls Kohlenstoff. Er war bereits vor der Reaktion im Träger vorhanden."
+    ],
+    "check": [
+      "Von vier Pyruvatmolekülen durchlaufen drei den Komplex. Eines wird zu Laktat. Wo befinden sich die zwölf ursprünglichen C-Atome?",
+      "Drei CO₂ enthalten drei C-Atome, drei Acetylgruppen enthalten sechs und das Laktat enthält drei. Zusammen sind das 3 + 6 + 3 = 12. Zwei verschiedene Reaktionswege können dieselbe Kohlenstoffbilanz erfüllen."
+    ],
+    "related": [
+      [
+        "Organische Chemie · Ladungsverteilung",
+        "Ein Elektronenpaar kann über mehrere benachbarte Atome verteilt sein. Dadurch kann ein Zwischenprodukt energetisch günstiger sein, als wenn die überschüssige Ladung an einem einzigen Atom bliebe."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Thiamin in Lebensmitteln und seine aktive Form",
+        "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+      ],
+      [
+        "OpenStax · Die Reaktionen von Pyruvat bis Acetyl-CoA",
+        "https://openstax.org/books/organic-chemistry/pages/29-6-conversion-of-pyruvate-to-acetyl-coa"
+      ],
+      [
+        "Struktur und Funktion des Pyruvatdehydrogenase-Komplexes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059105/"
+      ]
+    ]
+  },
+  {
+    "id": "riboflavin",
+    "short": "B₂ · Riboflavin",
+    "title": "Wie kann ein Enzym zwei Elektronen aufnehmen und einzeln weitergeben?",
+    "lead": "Milch und Eier enthalten Riboflavin, das Vitamin B₂. Die Zelle stellt daraus zwei Coenzyme her, Flavinmononukleotid (FMN) und Flavinadenindinukleotid (FAD). Beide besitzen denselben ringförmigen Teil aus dem Riboflavin.",
+    "body": "Dieser Teil heißt Flavin und kann insgesamt zwei zusätzliche Elektronen aufnehmen. Auch der Zwischenzustand mit nur einem zusätzlichen Elektron ist möglich. Deshalb kann ein Flavin ein ganzes Elektronenpaar von einem Partner übernehmen und es in zwei Schritten an den nächsten weiterreichen.",
+    "steps": [
+      [
+        "Zwei Elektronen von Succinat übernehmen",
+        "Beim Abbau der Acetylgruppen in Mitochondrien entsteht unter anderem Succinat, eine Verbindung mit vier C-Atomen. Das Enzym Succinatdehydrogenase entzieht ihm zwei Wasserstoffatome. Die beiden betroffenen C-Atome teilen sich jetzt zwei Elektronenpaare. Das nennt man eine Doppelbindung. Das Produkt heißt Fumarat und hat weiterhin vier C-Atome. Das gebundene FAD nimmt zwei Elektronen und zwei positiv geladene Wasserstoffionen (H⁺) auf. Wir schreiben diese Form FADH₂."
+      ],
+      [
+        "Ein Elektron nach dem anderen weiterreichen",
+        "Im selben Enzym sitzen kleine Gruppen aus Eisen- und Schwefelatomen. Jede kann jeweils ein Elektron aufnehmen und weitergeben. Das Flavin gibt seine zwei Elektronen nacheinander an diese Gruppen ab. Im Enzym entsteht wieder FAD. Ein beweglicher Träger in der Membran, das Coenzym Q, nimmt schließlich beide Elektronen und zwei H⁺ auf."
+      ],
+      [
+        "Wo FMN arbeitet",
+        "Die innere Mitochondrienmembran enthält eine Reihe von Proteinen, die Elektronen schließlich auf Sauerstoff übertragen. Diese Reihe heißt Atmungskette. Zwei Einstiege führen zu Q. Am ersten, Komplex I, nimmt FMN Elektronen vom Träger NADH auf. Der zweite, Komplex II, ist die Succinatdehydrogenase mit ihrem fest gebundenen FAD."
+      ],
+      [
+        "Welche Verbindung bei B₂-Mangel fehlt",
+        "Steht zu wenig Riboflavin für die Bildung von FMN und FAD bereit, können weniger Enzyme mit funktionsfähigen Coenzymen ausgestattet werden. Ein Komplex II ohne sein FAD kann die Elektronen von Succinat nicht übernehmen. Mehr Succinat allein behebt diese Unterbrechung nicht."
+      ]
+    ],
+    "example": [
+      "Drei Umsätze desselben Enzyms",
+      "Ein Komplex II wandelt nacheinander drei Succinatmoleküle in Fumarat um. Dafür übernimmt sein FAD dreimal je zwei Elektronen. Insgesamt fließen sechs Elektronen weiter zu Q. Für die Rechnung genügt ein einziges gebundenes FAD, wenn es nach jedem Umsatz seine Elektronen wieder abgibt."
+    ],
+    "check": [
+      "Die Weitergabe an die Eisen-Schwefel-Gruppen ist im Modell blockiert. Das FAD trägt schon zwei zusätzliche Elektronen. Kann das nächste Succinat regulär umgesetzt werden?",
+      "Das FAD müsste zunächst die beiden Elektronen abgeben, um erneut ein Paar aufnehmen zu können. Bleiben sie am Flavin, kommt dieser Reaktionsweg trotz vorhandenen Vitamins zum Stillstand."
+    ],
+    "related": [
+      [
+        "Redoxchemie · Einzelelektronen",
+        "Die Zwischenstufe mit einem zusätzlichen Elektron heißt Semichinon. Ob sie lange genug für eine Übertragung bestehen kann, hängt auch von den benachbarten Gruppen im Protein ab."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Riboflavin, FMN und FAD",
+        "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/"
+      ],
+      [
+        "Flavine zwischen Ein- und Zweielektronenreaktionen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5831524/"
+      ],
+      [
+        "Eisen-Schwefel-Gruppen und die beiden Einstiege der Atmungskette",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4002152/"
+      ]
+    ]
+  },
+  {
+    "id": "niacin",
+    "short": "B₃ · Niacin",
+    "title": "Für wie viel Glukose reichen sechs Moleküle NAD⁺?",
+    "lead": "Erdnüsse und Kartoffeln liefern Niacin, das Vitamin B₃. Dazu gehören die beiden Formen Nicotinsäure und Nicotinamid. Das Nicotinamid steckt in dem Molekül, das an Komplex I der Atmungskette Elektronen abgibt.",
+    "body": "Der vollständige Name dieses Trägers ist Nicotinamidadenindinukleotid, kurz NAD. In der Form NAD⁺ kann er zwei Elektronen und ein H⁺ aufnehmen. Dann heißt er NADH. Durch Abgabe dieser Teilchen lässt sich NAD⁺ zurückgewinnen.",
+    "steps": [
+      [
+        "Zwei Träger pro Glukose beladen",
+        "Die Glykolyse läuft in der wässrigen Flüssigkeit der Zelle, dem Zytosol. Aus einem Glukosemolekül entstehen zunächst zwei Zwischenprodukte mit je drei C-Atomen. Beim weiteren Abbau gibt jedes ein Elektronenpaar an NAD⁺ ab. Bis beide Stücke zu Pyruvat geworden sind, sind deshalb zwei NADH entstanden."
+      ],
+      [
+        "Wie Laktat die nächste Runde ermöglicht",
+        "Im Zytosol kann Pyruvat das Elektronenpaar von NADH aufnehmen. Die Bilanz lautet Pyruvat + NADH + H⁺ → Laktat + NAD⁺. Werden beide Pyruvatmoleküle einer Glukose zu Laktat, stehen genau die zwei verbrauchten NAD⁺ wieder bereit. Alternativ können gekoppelte Reaktionen die Elektronen aus dem Zytosol an die Atmungskette weiterreichen. Das NADH selbst passiert die innere Mitochondrienmembran dabei nicht."
+      ],
+      [
+        "Warum ein zweiter Träger ein P im Namen hat",
+        "Ein zusätzliches Phosphat am NAD ergibt Nicotinamidadenindinukleotidphosphat, kurz NADP. Die Formen NADP⁺ und NADPH übertragen ebenfalls Elektronenpaare. Über das Phosphat können Enzyme die Träger unterscheiden. Beim Nährstoffabbau nimmt häufig NAD⁺ Elektronen auf. Beim Aufbau von Fettsäuren liefert häufig NADPH die benötigten Elektronen."
+      ],
+      [
+        "Zwei Ursachen für fehlendes NAD⁺",
+        "Ist fast alles NAD in NADH umgewandelt, kann die Zelle NAD⁺ durch Weitergabe der Elektronen zurückgewinnen. Fehlen über längere Zeit die Ausgangsstoffe für die Neubildung von NAD, kann dagegen der gesamte Bestand schrumpfen. Bei ausgeprägtem Niacinmangel können dann weniger Trägermoleküle zugleich Elektronen übernehmen."
+      ]
+    ],
+    "example": [
+      "Ein begrenzter Vorrat",
+      "Im Modell sind anfangs sechs NAD⁺ und kein NADH vorhanden. Ohne jede Rückgewinnung reichen sie für 6 ÷ 2 = 3 vollständige Durchläufe der Glykolyse. Danach liegen sechs NADH vor. Die sechs Träger sind noch da, aber keiner kann ein weiteres Elektronenpaar aufnehmen."
+    ],
+    "check": [
+      "Nach den drei Durchläufen werden vier der sechs Pyruvatmoleküle zu Laktat. Für wie viele weitere Glukosemoleküle reicht das zurückgewonnene NAD⁺ ohne weitere Rückgewinnung?",
+      "Viermal Laktatbildung liefert vier NAD⁺. Damit lassen sich 4 ÷ 2 = 2 weitere Glukosemoleküle abbauen. Insgesamt hat die Zelle also fünf Glukosemoleküle mit denselben sechs Trägern umgesetzt."
+    ],
+    "related": [
+      [
+        "Ernährungswissenschaft · Niacinäquivalente",
+        "Aus der Aminosäure Tryptophan kann der Körper ebenfalls NAD bilden. Für Nährwertrechnungen entsprechen 60 mg Tryptophan oder 1 mg Niacin jeweils 1 mg Niacinäquivalent. Wie viel Tryptophan tatsächlich in diesen Weg gelangt, ist variabel."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Niacin, Tryptophan und Niacinäquivalente",
+        "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+      ],
+      [
+        "Chandel · NAD⁺, Pyruvat und Laktat in der Glykolyse",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8091952/"
+      ],
+      [
+        "Wie sich die Aufgaben von NAD und NADP unterscheiden",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9236553/"
+      ]
+    ]
+  },
+  {
+    "id": "pantothenate",
+    "short": "B₅ · Pantothensäure",
+    "title": "Wie gelangt die Zweiergruppe aus Pyruvat zum nächsten Molekül?",
+    "lead": "Eine Kartoffel liefert neben Stärke auch Pantothensäure, das Vitamin B₅. Die Zelle verwendet es beim Bau von Coenzym A, kurz CoA. Beim Abbau von Pyruvat übernimmt dieser Träger die Gruppe mit den beiden verbliebenen C-Atomen.",
+    "body": "Was ein Träger befördert, erkennst du daran, welche Teile vorübergehend an ihm hängen. NAD⁺ nimmt ein Elektronenpaar mit einem H⁺ auf. CoA kann ganze Gruppen von Atomen aufnehmen, die ein Kohlenstoffgerüst besitzen.",
+    "steps": [
+      [
+        "Wo die Gruppe befestigt wird",
+        "Ein beweglicher Teil des Coenzyms enthält Pantothensäure und endet in einer Schwefel-Wasserstoff-Gruppe. S steht für Schwefel, H für Wasserstoff. Wir schreiben den freien Träger als CoA–SH. Stell dir eine organische Säure mit einer Endgruppe –COOH vor. Denkst du dir davon das OH weg, bleibt eine sogenannte Acylgruppe. Eine solche Gruppe kann anstelle des H am Schwefel binden."
+      ],
+      [
+        "Eine Acetylgruppe ist ein Beispiel",
+        "Die Acetylgruppe CH₃–CO– enthält zwei Kohlenstoffatome. Am CoA entsteht die Verbindung CH₃–CO–S–CoA, kurz Acetyl-CoA. Die Bindung zwischen dem zweiten C und dem Schwefel gehört zu einer Gruppe, die man Thioester nennt. Beim Pyruvatabbau gehen die beiden abgegebenen Elektronen über das FAD eines Enzyms an NAD⁺. Die Acetylgruppe dagegen geht an CoA. Hier wirken also B₁, B₂, B₃ und B₅ in derselben Reaktionsfolge zusammen."
+      ],
+      [
+        "Vier C-Atome nehmen zwei auf",
+        "Im Mitochondrium trifft Acetyl-CoA auf Oxalacetat, einen Stoff mit vier C-Atomen. Das Enzym Citratsynthase verbindet die Acetylgruppe mit dem Oxalacetat. Unter Beteiligung von Wasser wird CoA wieder frei. Es entsteht Citrat mit sechs C-Atomen. Weitere Reaktionen bilden schließlich Oxalacetat zurück. Diese Folge heißt Citratzyklus."
+      ],
+      [
+        "Warum der freie Träger zählt",
+        "Solange ein CoA eine Gruppe trägt, kann sein Schwefel keine weitere aufnehmen. Auch der Pyruvatabbau ist daher auf die Freisetzung von CoA angewiesen. Fehlt Pantothensäure für die Neubildung von CoA, kann der Vorrat an Trägern kleiner werden. Dann kann schon die Übernahme der Acetylgruppe aus Pyruvat begrenzt sein."
+      ]
+    ],
+    "example": [
+      "Zwei Träger für sechs Übertragungen",
+      "Im Modell übertragen zwei CoA-Moleküle je dreimal eine Acetylgruppe. Für sechs Citratbildungen werden sechs Oxalacetatmoleküle eingesetzt. Sie liefern 6 × 4 = 24 C-Atome, die Acetylgruppen 6 × 2 = 12 weitere. In den sechs Citratmolekülen findest du alle 36 wieder. Die Kohlenstoffatome des CoA bleiben beim Träger."
+    ],
+    "check": [
+      "Ein Modell enthält fünf CoA-Moleküle. Drei tragen bereits eine Acylgruppe. Wie viele zusätzliche Acetylgruppen können gleichzeitig gebunden werden, solange keine Gruppe abgegeben wird?",
+      "Es sind noch 5 − 3 = 2 Bindungsstellen am Schwefel frei. Erst nach der Abgabe einer Gruppe kann das betreffende CoA erneut beladen werden."
+    ],
+    "related": [
+      [
+        "Fettsäuresynthese · Acylträgerprotein",
+        "Auch beim Aufbau von Fettsäuren hilft ein beweglicher Molekülteil mit Pantothensäure und einer endständigen Schwefelgruppe. Hier ist er an ein Protein gebunden. Er trägt die wachsende Kohlenstoffkette zwischen den aktiven Zentren."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Pantothensäure, Coenzym A und Acylträgerprotein",
+        "https://ods.od.nih.gov/factsheets/PantothenicAcid-HealthProfessional/"
+      ],
+      [
+        "Die Übertragung auf CoA und der Weg der Elektronen über FAD zu NAD⁺",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059105/"
+      ],
+      [
+        "Alberts et al. · Eintritt der Acetylgruppe in den Citratzyklus",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26882/"
+      ]
+    ]
+  },
+  {
+    "id": "pyridoxine",
+    "short": "B₆ · Aminogruppen",
+    "title": "Wie wandert der Stickstoff von einer Aminosäure zur nächsten?",
+    "lead": "Kichererbsen liefern Eiweiß und Vitamin B₆. Aus dem Eiweiß werden bei der Verdauung einzelne Bausteine frei, die Aminosäuren. Jede hat ein Gerüst aus Kohlenstoffatomen und eine stickstoffhaltige Gruppe, die Aminogruppe.",
+    "body": "Eine Zelle kann die Aminogruppe auf ein anderes Kohlenstoffgerüst übertragen. Dadurch entsteht eine andere Aminosäure. Diese Übertragung heißt Transaminierung. Wo bleibt der Stickstoff zwischen der Abgabe und der Aufnahme?",
+    "steps": [
+      [
+        "Die aktive Form von B₆",
+        "Vitamin B₆ umfasst sechs verwandte Formen. Dazu gehören Pyridoxin, Pyridoxal und Pyridoxamin sowie jeweils eine Form mit einer Phosphatgruppe. Für die Übertragung brauchen wir zunächst Pyridoxal-5′-phosphat, kurz PLP. Die Zahl bezeichnet die Stelle, an der die Phosphatgruppe sitzt. Das PLP ist an ein Enzym gebunden."
+      ],
+      [
+        "Alanin gibt die Aminogruppe ab",
+        "Das Enzym Alanin-Aminotransferase bindet die Aminosäure Alanin. Sie hat drei C-Atome. In der ersten Hälfte der Reaktion übernimmt PLP ihre Aminogruppe. Dadurch wird aus PLP eine zweite aktive B₆-Form, Pyridoxamin-5′-phosphat (PMP). Die drei C-Atome des Alanins verlassen das Enzym zusammen als Pyruvat."
+      ],
+      [
+        "Ein anderes Gerüst nimmt sie auf",
+        "Nun bindet ein Molekül mit fünf C-Atomen, das α-Ketoglutarat. Es übernimmt die Aminogruppe vom PMP und wird zur Aminosäure Glutamat. Am Enzym liegt wieder PLP vor. Das Stickstoffatom hat also das Kohlenstoffgerüst gewechselt, ohne zwischendurch als freies Ammoniak abgegeben zu werden."
+      ],
+      [
+        "Was in beide Richtungen möglich ist",
+        "Die Gesamtreaktion lautet Alanin + α-Ketoglutarat ⇌ Pyruvat + Glutamat. Der Doppelpfeil bedeutet, dass auch Glutamat seine Aminogruppe an Pyruvat abgeben kann. Wie viel in welche Richtung umgesetzt wird, hängt unter anderem von den Mengen der vier Stoffe im selben Volumen ab. Fehlt PLP, können weniger Enzyme diesen Austausch ausführen."
+      ]
+    ],
+    "example": [
+      "Sechs Alaninmoleküle, vier Empfänger",
+      "Für eine Modellrechnung lassen wir nur die Richtung von links nach rechts zu. Sechs Alaninmoleküle treffen auf vier α-Ketoglutaratmoleküle. Jedes Paar kann eine Aminogruppe übertragen. Höchstens vier vollständige Übertragungen sind möglich. Danach liegen je vier Moleküle Pyruvat und Glutamat sowie zwei unveränderte Alaninmoleküle vor."
+    ],
+    "check": [
+      "Wo findest du nach den vier Übertragungen die sechs Stickstoffatome der Aminogruppen und die 38 C-Atome der Ausgangsstoffe?",
+      "Vier Stickstoffatome stecken im Glutamat und zwei im übrigen Alanin. Pyruvat liefert 4 × 3 = 12 C-Atome, Glutamat 4 × 5 = 20 und Alanin 2 × 3 = 6. Zusammen sind das 38. PLP hat am Ende wieder seinen Ausgangszustand."
+    ],
+    "related": [
+      [
+        "Reaktionsrechnung · Begrenzender Stoff",
+        "Jeder vollständige Durchgang braucht ein Molekül jeder Ausgangssorte. Deshalb begrenzt die kleinere Anzahl die Zahl der möglichen Durchgänge. Wie weit eine umkehrbare Reaktion tatsächlich läuft, ist eine zweite Frage."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Die sechs Formen von Vitamin B₆ und ihre Aufgaben",
+        "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/"
+      ],
+      [
+        "Die Alanin-Aminotransferase im menschlichen Pyruvatstoffwechsel",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059968/"
+      ],
+      [
+        "Die zwei Halbreaktionen mit PLP und PMP am Beispiel eines bakteriellen Enzyms",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4094517/"
+      ]
+    ]
+  },
+  {
+    "id": "biotin",
+    "short": "B₇ · Biotin",
+    "title": "Wie kann Pyruvat ein C-Atom dazugewinnen?",
+    "lead": "Ein gekochtes Ei oder Sonnenblumenkerne liefern Biotin, das Vitamin B₇. In einer Leberzelle hilft Biotin, aus Pyruvat mit drei C-Atomen Oxalacetat mit vier zu bilden. Genau dieses Molekül kann am Beginn des Citratzyklus eine Acetylgruppe aufnehmen.",
+    "body": "Bei Vitamin B₁ haben wir gesehen, wie ein C-Atom aus Pyruvat als CO₂ abgeht. Hier kommt eines hinzu. Das Enzym, das diese andere Reaktion im Mitochondrium ausführt, heißt Pyruvatcarboxylase.",
+    "steps": [
+      [
+        "Die Herkunft des zusätzlichen Kohlenstoffs",
+        "Im Wasser der Zelle kann Kohlendioxid mit Wasser reagieren. Dabei entstehen über Kohlensäure auch Hydrogencarbonat (HCO₃⁻) und H⁺. Jedes Hydrogencarbonation enthält ein C-Atom. Dieses C-Atom nutzt das Enzym zum Aufbau einer neuen Carboxylgruppe. Das ist eine Gruppe aus einem C-Atom und zwei Sauerstoffatomen, die hier eine negative Ladung trägt."
+      ],
+      [
+        "Ein fest gebundener, beweglicher Träger",
+        "Das Biotin ist chemisch an einen Aminosäurebaustein des Enzyms gebunden. Der Teil des Proteins mit dem Biotin kann sich zwischen zwei Reaktionsstellen bewegen. An der ersten Stelle überträgt ATP eine Phosphatgruppe auf Hydrogencarbonat. Das kurzlebige Zwischenprodukt zerfällt wieder. Biotin übernimmt den zusätzlichen Kohlenstoff in Form einer gebundenen CO₂-Gruppe."
+      ],
+      [
+        "Die zweite Reaktionsstelle",
+        "An der zweiten Stelle gelangt der Kohlenstoff vom beladenen Biotin auf das Pyruvat. Es entsteht Oxalacetat. Das Biotin bleibt am Enzym und kann zur ersten Stelle zurückkehren. Pro neu gebildetem Oxalacetat setzt das Enzym ein Adenosintriphosphat (ATP) zu Adenosindiphosphat (ADP) und freiem Phosphat um. Für einen weiteren Durchgang braucht es wieder ATP und Hydrogencarbonat."
+      ],
+      [
+        "Warum der Zyklus Nachschub braucht",
+        "Eine vollständige Runde des Citratzyklus bildet das eingesetzte Oxalacetat zurück. Verwendet die Zelle Zwischenprodukte zum Aufbau anderer Stoffe, kann der Vorrat jedoch sinken. Die Pyruvatcarboxylase füllt ihn auf. Bei zu wenig gebundenem Biotin kann sie dafür weniger Kohlenstoff übertragen. Auch für die Neubildung von Glukose aus Pyruvat ist dieser Schritt wichtig."
+      ]
+    ],
+    "example": [
+      "Was begrenzt die Bildung von Oxalacetat?",
+      "Im Modell stehen sechs Pyruvat, sechs Hydrogencarbonationen und vier ATP bereit. Für jede Umsetzung braucht es eines von jeder Sorte. Die vier ATP reichen für vier Oxalacetatmoleküle. Diese enthalten 4 × 4 = 16 C-Atome. Zwölf kommen aus Pyruvat, vier aus Hydrogencarbonat. Zwei Pyruvat und zwei Hydrogencarbonationen bleiben übrig."
+    ],
+    "check": [
+      "Vier Pyruvatmoleküle geben über den B₁-abhängigen Weg je ein CO₂ ab. Zwei weitere bilden über den B₇-abhängigen Weg Oxalacetat. Wie viele C-Atome musst du samt Hydrogencarbonat und CO₂ auf beiden Seiten zählen?",
+      "Zu den 6 × 3 = 18 C-Atomen im Pyruvat kommen zwei aus Hydrogencarbonat. Die vier Acetylgruppen, die beiden Oxalacetatmoleküle und die vier CO₂ enthalten 8 + 8 + 4 = 20. Die unveränderten Gerüste der Hilfsmoleküle lassen wir auf beiden Seiten weg."
+    ],
+    "related": [
+      [
+        "Reaktionskopplung",
+        "Die ATP-Spaltung ermöglicht die Übertragung des Kohlenstoffs auf Biotin. An einem Enzym können mehrere chemische Schritte so zusammenwirken, dass ein sonst ungünstiger Aufbau abläuft."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Biotin als Cofaktor von Carboxylasen",
+        "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/"
+      ],
+      [
+        "Wie Pyruvatcarboxylase das Biotin belädt und die Gruppe überträgt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3567212/"
+      ],
+      [
+        "Oxalacetat für den Citratzyklus und die Glukosebildung",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8066905/"
+      ]
+    ]
+  },
+  {
+    "id": "folate",
+    "short": "B₉ · Folat",
+    "title": "Woher kommt das zusätzliche C-Atom für einen DNA-Baustein?",
+    "lead": "Spinat und Bohnen enthalten verschiedene Formen von Vitamin B₉. Der Sammelname dafür ist Folat. Folsäure ist eine bestimmte, besonders stabile Form, die etwa zur Anreicherung von Lebensmitteln verwendet wird. Die Zelle wandelt sie in mehreren Schritten in wirksame Folatformen um.",
+    "body": "Vor einer Zellteilung muss die Zelle ihre Erbinformation kopieren. Der Stoff, in dem sie gespeichert ist, heißt Desoxyribonukleinsäure, kurz DNA nach dem englischen Namen deoxyribonucleic acid. Für einen der vier verschiedenen Bausteine ihrer Kopie braucht die Zelle eine Gruppe mit genau einem C-Atom.",
+    "steps": [
+      [
+        "Ein Träger für einzelne C-Atome",
+        "Eine aktive Grundform des Vitamins heißt Tetrahydrofolat (THF). Sie kann Gruppen mit einem C-Atom in verschiedenen chemischen Formen tragen. Ein Beispiel ist die Übertragung von der Aminosäure Serin mit drei C-Atomen. Ein B₆-abhängiges Enzym überträgt eines davon auf THF. Zurück bleibt die Aminosäure Glycin mit zwei C-Atomen."
+      ],
+      [
+        "Wo das C-Atom am Folat sitzt",
+        "Das übernommene C-Atom bildet mit zwei Wasserstoffatomen eine Methylengruppe (–CH₂–). Diese verbindet zwei Stellen im THF, die mit 5 und 10 nummeriert sind. Deshalb heißt die beladene Form 5,10-Methylen-THF. Die Zahlen sagen, wo die Gruppe gebunden ist. Sie trägt nur ein C-Atom."
+      ],
+      [
+        "Vom U zum T",
+        "Ein DNA-Baustein besteht aus einem Zucker, einem Phosphat und einem variablen Teil, der Base. Die Vorstufe Desoxyuridinmonophosphat (dUMP) enthält die Base Uracil. Das Enzym Thymidylatsynthase nutzt 5,10-Methylen-THF, um an Uracil eine Methylgruppe (–CH₃) anzubringen. Damit wird aus Uracil Thymin und aus dUMP Desoxythymidinmonophosphat (dTMP). Zwei weitere Phosphate bereiten das dTMP für den Einbau in die DNA vor."
+      ],
+      [
+        "Wie THF wieder verfügbar wird",
+        "Das Folat liefert für diesen Umbau auch Elektronen. Dabei entsteht Dihydrofolat. Ein weiteres Enzym, die Dihydrofolatreduktase, nimmt Elektronen von NADPH und stellt THF wieder her. Fehlt Folat, kann die Neubildung von dTMP langsamer werden. Besonders Zellen, die sich häufig teilen, können dann Schwierigkeiten haben, ihre DNA vollständig zu kopieren."
+      ]
+    ],
+    "example": [
+      "Acht Vorstufen und fünf beladene Träger",
+      "Im Modell liegen acht Moleküle dUMP und fünf beladene Folatträger (5,10-Methylen-THF) vor. Ohne Nachladen kann jeder Träger nur ein C-Atom abgeben. Damit entstehen höchstens fünf Moleküle dTMP und drei Moleküle dUMP bleiben übrig. Für diese drei fehlen drei weitere Übertragungen."
+    ],
+    "check": [
+      "Wie viele Serinmoleküle brauchst du mindestens, um die letzten drei dUMP zu dTMP umzusetzen, wenn die Zelle THF wiedergewinnen kann und der gesamte zusätzliche Kohlenstoff aus Serin stammt?",
+      "Jedes Serin liefert ein C-Atom für eine Beladung. Es reichen drei Serinmoleküle, sofern auch Enzyme und NADPH verfügbar sind. Die vorhandenen Folatträger können erneut eingesetzt werden."
+    ],
+    "related": [
+      [
+        "Molekularbiologie · DNA-Synthese",
+        "Beim Kopieren bestimmt die vorhandene DNA die Reihenfolge der Bausteine. Wo die Vorlage die Base Adenin trägt, benötigt die neue Kette einen Baustein mit Thymin."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Folat in Lebensmitteln und die besondere Form Folsäure",
+        "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/"
+      ],
+      [
+        "Wie Folatformen in der Zelle umgesetzt und wiedergewonnen werden",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3125682/"
+      ],
+      [
+        "Thymidylat für die DNA · Die Reaktionsfolge von dUMP zu dTMP",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5253096/"
+      ]
+    ]
+  },
+  {
+    "id": "cobalamin",
+    "short": "B₁₂ · Cobalamin",
+    "title": "Wie kann ein B₁₂-Mangel die Nutzung von Folat blockieren?",
+    "lead": "Milch und Eier enthalten von Natur aus Vitamin B₁₂. Auch Frühstücksflocken oder Hefeflocken können es liefern, wenn sie damit angereichert wurden. Nach der Aufnahme im letzten Dünndarmabschnitt gelangt B₁₂ über das Blut zu den Zellen.",
+    "body": "Die B₁₂-Verbindungen heißen Cobalamine. In ihrer Mitte sitzt ein Cobaltatom. Was daran gebunden ist, unterscheidet zwei aktive Formen. Die eine überträgt eine Gruppe zwischen zwei Molekülen. Die andere ermöglicht eine Umlagerung innerhalb eines Moleküls.",
+    "steps": [
+      [
+        "Wie Folat seine Methylgruppe abgibt",
+        "Aus 5,10-Methylen-THF kann die Zelle 5-Methyl-THF bilden. Jetzt trägt das Folat eine Methylgruppe (–CH₃) an Position 5. Im Zytosol übernimmt das Cobalamin des Enzyms Methioninsynthase diese Gruppe am Cobaltatom. Damit entsteht Methylcobalamin. Das Folat wird als THF wieder frei."
+      ],
+      [
+        "Ein Empfänger und eine mögliche Falle",
+        "Das Methylcobalamin gibt die Gruppe an die Aminosäure Homocystein ab. So entsteht Methionin. Bei zu wenig wirksamem B₁₂ verlangsamt sich die Reaktion. Homocystein kann sich ansammeln. Auch Folat bleibt vermehrt als 5-Methyl-THF gebunden, denn die Reaktion zu dieser Form läuft in der Zelle praktisch nur vorwärts. Diese sogenannte Folatfalle lässt weniger THF für andere Aufgaben wie die dTMP-Bildung übrig."
+      ],
+      [
+        "Eine andere Reaktion im Mitochondrium",
+        "Beim Abbau bestimmter Aminosäuren entsteht über mehrere Schritte Methylmalonyl-CoA. Sein am CoA gebundener Teil besitzt vier C-Atome. Das Enzym Methylmalonyl-CoA-Mutase ordnet sie mit der zweiten aktiven B₁₂-Form, Adenosylcobalamin, neu an. Eine Bindung am Cobalt spaltet sich. Dabei entsteht kurzzeitig ein Teilchen mit einem ungepaarten Elektron, ein Radikal. Es übernimmt vorübergehend ein Wasserstoffatom des Ausgangsstoffs. Das ermöglicht den Umbau des Gerüsts. Nach Rückgabe des Wasserstoffatoms liegt Succinyl-CoA vor, ein Zwischenprodukt des Citratzyklus."
+      ],
+      [
+        "Was sich im Blut zeigen kann",
+        "Stockt diese Umlagerung, kann mehr Methylmalonsäure (MMA) entstehen. Ein solcher Messwert, der indirekt etwas über einen Vorgang im Körper verrät, heißt Biomarker. MMA kann auch bei eingeschränkter Nierenfunktion ansteigen. Ein hoher Homocysteinwert kann ebenso durch zu wenig Folat bedingt sein. Ein einzelner Wert beweist die Ursache daher nicht."
+      ]
+    ],
+    "example": [
+      "Zwei Reaktionen, zwei Kohlenstoffbilanzen",
+      "Die Methioninsynthase überträgt ein C-Atom vom Folat auf Homocystein. Aus dem Gerüst mit vier C-Atomen wird Methionin mit fünf. Die Mutase behält alle vier C-Atome der an CoA gebundenen Gruppe im Produkt. Von ihrem B₁₂ kommt kein zusätzliches C-Atom zum Produkt hinzu."
+    ],
+    "check": [
+      "In einem Zellmodell fällt nur die Methioninsynthase aus. Muss dadurch auch die Umwandlung von Methylmalonyl-CoA zu Succinyl-CoA sofort ausfallen?",
+      "Beide Enzyme brauchen eine Form von B₁₂, führen aber getrennte Reaktionen aus. Wenn die Mutase und ihr Adenosylcobalamin intakt sind, kann die Umlagerung weiterlaufen. Direkt betroffen sind die Bildung von Methionin und die Rückgewinnung von THF aus 5-Methyl-THF."
+    ],
+    "related": [
+      [
+        "Analytik · Direkte und indirekte Messung",
+        "Die Konzentration eines Vitamins und die Konzentration eines Zwischenprodukts seiner Reaktionswege beantworten verschiedene Fragen. Beim Zwischenprodukt beeinflussen sowohl Bildung als auch Weiterverarbeitung und Ausscheidung den Messwert."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Quellen, aktive Formen und Messwerte von Vitamin B₁₂",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ],
+      [
+        "Die beiden menschlichen B₁₂-abhängigen Enzyme und ihre Mechanismen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9420401/"
+      ],
+      [
+        "BOND-Übersicht · Folatfalle und Grenzen von B₁₂-Biomarkern",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6297555/"
+      ]
+    ]
+  }
+]

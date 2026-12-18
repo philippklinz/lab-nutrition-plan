@@ -1,0 +1,353 @@
+[
+  {
+    "id": "release",
+    "short": "Release",
+    "title": "What has to happen before the intestine can absorb β-carotene from a carrot?",
+    "lead": "A carrot gets some of its orange colour from β-carotene. Your body can make vitamin A from this pigment. First, the β-carotene has to travel from inside the plant cells to the surface of an intestinal cell.",
+    "body": "Imagine two portions with exactly the same amount of β-carotene. One consists of coarse pieces of carrot and the other is a smooth purée. The paths of the pigment can diverge even before it reaches the first intestinal cell.",
+    "steps": [
+      [
+        "What holds the pigment in place",
+        "Some of the β-carotene in a carrot forms tiny crystals. Other cell components surround them, all enclosed by a firm cell wall. The way the constituents of a food are arranged and interact is called the food matrix. Chopping can break open cell walls. Heating can soften the tissue. Both can help the pigment escape from the matrix."
+      ],
+      [
+        "How to measure release",
+        "Hedrén and colleagues simulated digestion in the stomach and small intestine in the laboratory. Raw carrot pieces released 3% of their β-carotene, raw purée 21% and cooked purée 27%. These figures apply to the particular samples and method. The experiment contained no intestinal wall that could have absorbed the pigment."
+      ],
+      [
+        "Three different questions",
+        "What fraction is in a form that intestinal cells can take up after digestion? This is called bioaccessibility. For β-carotene the released pigment also needs a way through the watery environment to the cell surface. The actual passage across the intestinal wall is called absorption. Bioavailability describes the fraction that ultimately becomes available to the body for use or storage."
+      ]
+    ],
+    "example": [
+      "Two successive fractions",
+      "Our model starts with 100 units of β-carotene. Of these, 60% are released. Of those 60 units, 50% enter intestinal cells. This gives 100 × 0.60 × 0.50 = 30 units. Half of the released pigment amounts to 30% of the original quantity."
+    ],
+    "check": [
+      "A second sample releases 80% of the same starting amount. A quarter of that enters the cells. Which sample delivers more to the intestinal cells?",
+      "The second delivers 80 × 1/4 = 20 units. The first delivers 30 despite releasing less. The comparison requires both steps."
+    ],
+    "related": [
+      [
+        "Probability · Conditional fractions",
+        "The second fraction counts only molecules that made it through the first step. Because the reference group changes, multiply the fractions for the successive steps."
+      ]
+    ],
+    "sources": [
+      [
+        "Hedrén et al. · Release of carotene from carrots in a digestion model",
+        "https://pubmed.ncbi.nlm.nih.gov/12001013/"
+      ],
+      [
+        "Carotenoids in plant cells · Bioaccessibility and bioavailability",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860184/"
+      ],
+      [
+        "NIH · From carotenoids to vitamin A",
+        "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "micelles",
+    "short": "Micelles and lymph",
+    "title": "How does a fat-soluble vitamin cross the watery gap to the intestinal wall?",
+    "lead": "A β-carotene molecule may have left the plant cell and still be in a fat droplet. Between the droplet and the intestinal wall lies a thin layer of liquid with little mixing. The pigment dissolves poorly in its water.",
+    "body": "The fat-soluble vitamins A, D, E and K face the same problem. For many of their forms the shared route starts with bile, a liquid made by the liver and released into the small intestine.",
+    "steps": [
+      [
+        "How bile salts change the distribution",
+        "Bile salts are components of bile. One face interacts readily with water and the other associates readily with fat. Digestion of fat releases fatty acids among other products. Bile salts combine with these and other lipid components to form tiny mobile clusters called mixed micelles. Water-friendly regions face outwards. Fat-soluble molecules settle in regions with little exposure to water."
+      ],
+      [
+        "What enters the intestinal cell",
+        "Micelles move through the liquid to the vicinity of the cell membrane. Individual molecules leave the cluster and can enter the absorptive intestinal cell, called an enterocyte. Proteins in the cell membrane can help. The micelle itself stays in the gut. The enterocyte can already convert some of the β-carotene into vitamin A compounds."
+      ],
+      [
+        "What happens on the other side",
+        "Inside the enterocyte, the components of fat are assembled into fats again. The cell packages them with proteins and fat-soluble vitamins in larger particles called chylomicrons. It releases these on the side facing away from the gut contents. Small lymph vessels take them up there. The fluid in these vessels is called lymph. It eventually drains through larger vessels into the bloodstream."
+      ]
+    ],
+    "example": [
+      "Three quantities in one sample",
+      "In a new model experiment we follow 80 units of β-carotene already released from food. Of these, 60 enter micelles. This is 60/80 = 75%. Of those 60, 42 enter the cells. That is 42/60 = 70%. As a fraction of all the released units the result is 42/80 = 52.5%."
+    ],
+    "check": [
+      "Why can you not yet count the 42 units in the intestinal cells as 42 units of unchanged β-carotene in the lymph?",
+      "The measurement ends at entry into the cell. The substance can change there or remain there for a while. To track onward transport, you would have to measure the compounds released separately."
+    ],
+    "related": [
+      [
+        "Colloid chemistry",
+        "A cloudy dispersion of fat droplets and a clear solution can hold equal amounts of pigment. How strongly the particles scatter light depends in part on their size."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · Micelles, chylomicrons and lymphatic transport",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      ],
+      [
+        "StatPearls · Absorption and transport of fat-soluble vitamins",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK534869/"
+      ],
+      [
+        "NIH · From carotenoids to vitamin A",
+        "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "saturation",
+    "short": "Vitamin C and SVCT1",
+    "title": "Why does water-soluble vitamin C need a transporter?",
+    "lead": "Vitamin C from a piece of pepper readily enters the watery fluid of the small intestine. Most of it is present there as ascorbate, a negatively charged form. The next step is to cross the cell membrane. Charged particles have difficulty crossing its non-polar interior.",
+    "body": "A protein in the membrane brings ascorbate into the cell together with positively charged sodium ions (Na⁺). It is called sodium-dependent vitamin C transporter 1, or SVCT1.",
+    "steps": [
+      [
+        "Where the driving force comes from",
+        "The sodium concentration is low inside the intestinal cell and the interior is electrically negative. Both favour entry of Na⁺. SVCT1 couples ascorbate uptake to this movement. Ascorbate can therefore enter even when its concentration is already higher inside. A pump uses ATP to move sodium back out. A protein can also simply open a passage for a substance to move down its own gradient. This kind of transport is called facilitated diffusion."
+      ],
+      [
+        "Why there is a limit to the rate",
+        "After binding the particles, the transporter must change shape, release them and return to its starting position. When ascorbate is scarce, it often waits for a molecule. When ascorbate is abundant, almost all the transporters work continuously. This is called saturation. The amount transported per minute, the transport rate J, approaches a maximum."
+      ],
+      [
+        "How the model describes saturation",
+        "A mole represents about 6.022 × 10²³ particles. A micromole (µmol) is a millionth of a mole and contains 1,000 nanomoles (nmol). Here the concentration c gives the micromoles of ascorbate per litre. We use J = Jmax × c/(K + c). We choose a maximum rate Jmax of 12 nmol/min and a reference concentration K of 3 µmol/L. These are illustrative values. K has a different meaning here from its use in the oil and water experiment. At c = K the fraction becomes K/(2K) = 1/2. The rate then reaches half its maximum."
+      ],
+      [
+        "Why the order of calculation matters",
+        "A fixed increase in concentration raises the rate more when few transporters are occupied than it does near saturation. When concentration varies, first work out the rate for each time interval. Averaging the concentrations first and using a single rate can overestimate uptake."
+      ]
+    ],
+    "example": [
+      "Alternating between two concentrations",
+      "At 3 µmol/L we get J = 12 × 3/(3 + 3) = 6 nmol/min. At 9 µmol/L we get 12 × 9/(3 + 9) = 9 nmol/min. The concentration has tripled and the rate has increased by half. For intervals of equal length the mean rate is (6 + 9)/2 = 7.5 nmol/min. Using the mean concentration of 6 µmol/L would give 12 × 6/9 = 8 nmol/min."
+    ],
+    "check": [
+      "Which measurement gives more ascorbate entering the cells, 6 nmol/min for four minutes or 9 nmol/min for two minutes?",
+      "At constant rates the results are 6 × 4 = 24 nmol and 9 × 2 = 18 nmol. The lower rate lasts longer. A single rate therefore tells you little about the total amount taken up."
+    ],
+    "related": [
+      [
+        "Mathematics · Rate curves",
+        "When the rate changes, divide the time into short intervals. Multiply the mean rate for each interval by its duration and add the amounts. This gives the area under the curve of J against time."
+      ]
+    ],
+    "sources": [
+      [
+        "Lykkesfeldt and Tveden-Nyborg · Vitamin C uptake and reabsorption",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6835439/"
+      ],
+      [
+        "OpenStax · The sodium pump and coupled transport",
+        "https://openstax.org/books/biology-2e/pages/5-3-active-transport"
+      ],
+      [
+        "OpenStax · Facilitated diffusion",
+        "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      ]
+    ]
+  },
+  {
+    "id": "ileum",
+    "short": "B₁₂ in the ileum",
+    "title": "Why does vitamin B₁₂ need several partners on its journey through the gut?",
+    "lead": "Vitamin B₁₂ in eggs is bound to proteins. Its binding partners change before an intestinal cell can take up the vitamin. One protects it on its way through the stomach. Another enables recognition near the end of the small intestine.",
+    "body": "The sequence depends on where the proteins are made, where digestive enzymes break them down and which intestinal cells have the right binding site.",
+    "steps": [
+      [
+        "From food protein to the first carrier",
+        "Chewing mixes the egg with saliva. Stomach acid and protein-digesting enzymes then help release B₁₂ from food proteins. Released B₁₂ binds to haptocorrin, a protein from saliva that protects it in the acidic stomach. Specialised cells in the stomach wall, the parietal cells, also release a second binding protein called intrinsic factor."
+      ],
+      [
+        "How the vitamin changes partners",
+        "In the first section of the small intestine, enzymes from the pancreas break down haptocorrin. The released B₁₂ can now bind intrinsic factor. This pair travels to the final section of the small intestine, called the ileum."
+      ],
+      [
+        "What the cell recognises",
+        "Near the end of the ileum, the cell membrane contains a receptor, a binding site for specific molecules. A component called cubilin recognises the combination of intrinsic factor and B₁₂. The membrane folds inwards and pinches off a small sac enclosing the bound pair. This uptake is called endocytosis. Inside the cell, intrinsic factor is broken down. After release into the blood another protein, transcobalamin, delivers B₁₂ to the tissues."
+      ],
+      [
+        "Two routes with different limits",
+        "The number of receptors and the time it takes to reuse them limit uptake by this route. A small fraction can also cross the intestinal wall passively without intrinsic factor. Our calculation artificially splits the routes into two steps. The numbers are invented and cannot be converted into intake amounts."
+      ]
+    ],
+    "example": [
+      "One limited route and a small fraction of the remainder",
+      "In the model, the receptor route takes up at most 2 units. Starting with 10 units leaves 8. The model lets 1% of that remainder pass through passively, giving 8 × 0.01 = 0.08 units. Together the routes deliver 2.08 units."
+    ],
+    "check": [
+      "What changes if the amount presented over the same period rises from 10 to 20 units?",
+      "The receptor route stays at 2. Of the remaining 18 units, 18 × 0.01 = 0.18 units cross passively. Uptake rises from 2.08 to 2.18 units. Doubling the amount presented increases uptake by just 0.10 units."
+    ],
+    "related": [
+      [
+        "Cell biology · Receptor trafficking",
+        "After uptake, a cell can sort the receptor and its cargo into different sacs. If the receptor returns to the surface, it can bind more molecules."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin B₁₂ from food",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ],
+      [
+        "Vitamin B₁₂ uptake · Binding proteins and receptors",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867132/"
+      ],
+      [
+        "Nordic Nutrition Recommendations · Absorption and recycling of vitamin B₁₂",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710864/"
+      ]
+    ]
+  },
+  {
+    "id": "pools",
+    "short": "Blood and tissues",
+    "title": "How much can a blood measurement tell you about the body’s reserves?",
+    "lead": "Imagine that the blood contains twice as many molecules of a vitamin today as yesterday. They might have just arrived from a meal. They might also have come from a store in the liver. Only in the first case are they new to the body.",
+    "body": "To distinguish these possibilities, we divide the body into two compartments for our calculation. One is the fluid part of blood, called plasma. The other combines all remaining tissues. The amount of a particular substance in such a compartment is called a pool.",
+    "steps": [
+      [
+        "Amount and concentration",
+        "A blood sample usually gives you a concentration. It tells you how much of a substance a given volume contains. If the substance is evenly distributed, multiply the measured concentration by the plasma volume to find the total amount in plasma. You still lack any information on the amount in other tissues."
+      ],
+      [
+        "How proteins affect transport",
+        "Molecules in plasma can be freely dissolved or bound to proteins. The liver converts vitamin D into a form called 25-hydroxyvitamin D. In blood, most of this form binds to a specialised vitamin D binding protein. Another fraction travels on albumin, an abundant plasma protein that also binds many other substances. A measurement of the total concentration of this vitamin form counts free and bound molecules together."
+      ],
+      [
+        "Where reserves are held outside blood",
+        "The liver stores a large share of the body’s vitamin A. When needed, it can release retinol, a form of vitamin A, into the bloodstream. There retinol travels bound to a transport protein. This helps keep retinol concentrations similar across a wide range of liver reserves. Fat tissue can also store vitamins, including vitamin E."
+      ]
+    ],
+    "example": [
+      "100 µg shared between two compartments",
+      "Of 100 micrograms (µg) in the model, 10 µg are in 2 litres of plasma and 90 µg in tissue. The concentration is 10 µg / 2 L = 5 µg/L. If 10 µg move from tissue into plasma, the concentration rises to 20 µg / 2 L = 10 µg/L. The total stays at 20 + 80 = 100 µg."
+    ],
+    "check": [
+      "Another sample contains 5 µg/L. How much is in the plasma if its volume is 3 L? Do you now know the total amount in the body?",
+      "5 µg/L × 3 L = 15 µg. To obtain the total you must add the amount in tissue. Only in the model is the sum of 100 µg given in advance."
+    ],
+    "related": [
+      [
+        "Analytical chemistry · What is being measured",
+        "Before comparing measurements, check which molecular form the method detects and whether it counts bound molecules. Different quantities can carry the same unit."
+      ]
+    ],
+    "sources": [
+      [
+        "BOND · Blood retinol and vitamin A reserves in the liver",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4997277/"
+      ],
+      [
+        "Vitamin D in the blood · Binding protein and albumin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405507/"
+      ],
+      [
+        "Vitamin E · Measuring tocopherols in human adipose tissue",
+        "https://pubmed.ncbi.nlm.nih.gov/8172086/"
+      ]
+    ]
+  },
+  {
+    "id": "balance",
+    "short": "Loss and recovery",
+    "title": "When has the body really lost a vitamin?",
+    "lead": "A vitamin C molecule passes from the blood into the kidney’s filter. A molecule of B₁₂ travels from the liver to the intestine in bile. Both molecules can still return to the blood.",
+    "body": "For a daily balance we add up the amounts in blood and tissue. We ask how much enters from food and how much is lost for good. We therefore have to follow the recovery step in both routes.",
+    "steps": [
+      [
+        "Why filtration differs from excretion",
+        "In the kidney some of the fluid in blood passes through a fine filter. Water and small dissolved substances such as ascorbate pass through while blood cells and most proteins stay behind. The filtered fluid flows through tiny kidney tubules. Their cells can reclaim ascorbate using SVCT1, the same transporter we met in the intestine. Only what leaves in urine after this reabsorption counts as a loss by this route."
+      ],
+      [
+        "How B₁₂ makes a circuit",
+        "The liver releases B₁₂ into the small intestine in bile. There it can bind intrinsic factor again and be reabsorbed in the ileum. This route from the liver through the intestine and back into the body is called enterohepatic circulation. The fraction that returns already belonged to the body’s supply."
+      ],
+      [
+        "Which movements cancel out",
+        "If the liver releases 10 units and the body recovers 7, the loss by this route is 10 − 7 = 3 units. You can enter both movements separately or subtract only the net loss. A transfer between blood and tissue cancels out entirely because the same amount leaves one pool and enters the other."
+      ]
+    ],
+    "example": [
+      "A day with unchanged reserves",
+      "In an illustrative model we start with 100 units. The body absorbs 8 from food. Of 10 units released in bile, 70% return, giving 7 units. Other losses account for 5 units. At the end we have 100 + 8 − 10 + 7 − 5 = 100. The balance is zero despite the constant movement of molecules."
+    ],
+    "check": [
+      "What happens if only 40% return and everything else stays the same?",
+      "Of 10 units, 4 return. The loss through bile is 6 and the total loss is 6 + 5 = 11 units. With 8 newly absorbed units the reserve falls by 3 to 97."
+    ],
+    "related": [
+      [
+        "Systems analysis · Boundaries",
+        "When you consider plasma alone, uptake into tissue counts as an outflow. Draw the boundary around both plasma and tissue and the same transfer disappears from the calculation."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenStax · How the kidney filters fluid from blood",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+      ],
+      [
+        "Lykkesfeldt and Tveden-Nyborg · Vitamin C uptake and reabsorption",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6835439/"
+      ],
+      [
+        "Nordic Nutrition Recommendations · Absorption and recycling of vitamin B₁₂",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710864/"
+      ]
+    ]
+  },
+  {
+    "id": "turnover",
+    "short": "Half-life",
+    "title": "How fast are molecules replaced in a pool of constant size?",
+    "lead": "If a pool is the same size in the morning and evening, it might still hold the very same molecules. Or many might have left and been replaced by new ones. To distinguish these possibilities, we need to recognise the original molecules.",
+    "body": "We can replace selected atoms in a molecule with heavier forms of the same element. Such variants are called isotopes. A labelled compound whose path we follow is called a tracer.",
+    "steps": [
+      [
+        "What the label reveals",
+        "Jones and colleagues labelled two forms of 25-hydroxyvitamin D with heavy hydrogen and collected blood samples from 36 men over 33 days. This let them track how quickly the labelled compounds disappeared from plasma. A molecule can have left plasma and still be in tissue."
+      ],
+      [
+        "When the remainder halves repeatedly",
+        "For our model, consider a well-mixed pool. Each labelled molecule has the same chance of leaving during intervals of equal length. No new label enters and none returns from other tissues. The same fraction of the remaining label therefore disappears during each equal interval. The time it takes half of the label to disappear is called the half-life h."
+      ],
+      [
+        "From repeated halving to a formula",
+        "Call the initial labelled amount S₀. After time t the remaining labelled amount is S(t). Divide t by h, both in days. The result counts how many half-lives have elapsed. Multiply by 1/2 for each half-life. We write this as S(t) = S₀ × (1/2)^(t/h). The symbol ^ means ‘raised to the power of’. The formula describes exponential decline and also holds for fractions of a half-life in this model."
+      ],
+      [
+        "What the researchers observed",
+        "The team found a mean plasma half-life of 13.9 days for the labelled compound derived from vitamin D₂ and 15.1 days for the one derived from vitamin D₃. These are averages across the groups studied. They describe neither the total amount of vitamin D nor how long an individual’s reserves will last."
+      ]
+    ],
+    "example": [
+      "Three halvings in twelve days",
+      "We choose S₀ = 80 units and h = 4 days. After 4 days 40 remain, after 8 days 20, and after 12 days 10. The calculation gives the same result, 80 × (1/2)³ = 10. The three intervals saw losses of 40, 20 and 10 labelled units in turn. The four-day half-life is an illustrative value chosen for this calculation."
+    ],
+    "check": [
+      "After eight days the pool still contains 20 of the original 80 labelled units. Could its total amount still be 80 units?",
+      "Yes. The 60 labelled units that left could have been replaced by 60 unlabelled ones. The half-life of the label alone therefore cannot tell you when the reserve will run out."
+    ],
+    "related": [
+      [
+        "Mathematics · Exponential and linear change",
+        "Losing a fixed 10 units per day would also reduce 80 to 40 after four days. After eight days, nothing would remain. It takes the later measurement to distinguish the two models here."
+      ]
+    ],
+    "sources": [
+      [
+        "Jones et al. · Plasma half-lives of two labelled vitamin D compounds",
+        "https://pubmed.ncbi.nlm.nih.gov/24885631/"
+      ],
+      [
+        "StatPearls · Half-life and elimination of fixed fractions or amounts",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK557744/"
+      ]
+    ]
+  }
+]

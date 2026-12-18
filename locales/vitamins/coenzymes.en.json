@@ -1,0 +1,426 @@
+[
+  {
+    "id": "thiamin",
+    "short": "B₁ · Thiamin",
+    "title": "How does thiamin help remove a carbon atom from pyruvate?",
+    "lead": "A slice of wholemeal bread provides starch and vitamin B₁, also called thiamin. Digestion releases glucose from the starch. Inside a cell, a product of glucose breakdown meets the active form of the vitamin.",
+    "body": "A glucose molecule has six carbon atoms. The symbol for carbon is C. A sequence of reactions called glycolysis turns one glucose molecule into two molecules of pyruvate with three carbon atoms each. No carbon has been lost so far.",
+    "steps": [
+      [
+        "Turning thiamin into a coenzyme",
+        "The cell adds two linked phosphate groups to thiamin. The product is thiamin diphosphate, also called thiamin pyrophosphate (TPP). One place this coenzyme works is in the mitochondria. These are compartments enclosed by two membranes where the cell continues to break down many nutrients."
+      ],
+      [
+        "How one carbon leaves the chain",
+        "Several enzymes work together in the mitochondrial pyruvate dehydrogenase complex. The first temporarily attaches pyruvate to TPP. At one end of pyruvate is a carbon with two oxygen atoms attached. It leaves with them as carbon dioxide (CO₂). Removing this group as CO₂ is called decarboxylation. A ring of atoms in TPP spreads the resulting negative charge over several atoms. This stabilises the attached two-carbon fragment."
+      ],
+      [
+        "Making TPP available again",
+        "A moving part of the next enzyme takes over the two-carbon fragment. The fragment gives up electrons in the process. It is eventually transferred as an acetyl group to the carrier coenzyme A (CoA). The product is called acetyl-CoA. TPP stays on the first enzyme and can bind pyruvate again."
+      ],
+      [
+        "What happens when TPP is scarce",
+        "The first enzyme cannot perform this step without bound TPP. A severe thiamin deficiency can therefore reduce the amount of pyruvate converted to acetyl-CoA by this route. If glycolysis keeps supplying pyruvate, the cell may convert more of it to lactate. This molecule also contains three carbon atoms."
+      ]
+    ],
+    "example": [
+      "Six carbons from one glucose molecule",
+      "If both pyruvate molecules pass through the enzyme complex, they yield two CO₂ molecules and two acetyl groups. The CO₂ contains 2 × 1 = 2 carbon atoms and the acetyl groups contain 2 × 2 = 4. Coenzyme A also contains carbon of its own. That carbon was already present in the carrier before the reaction."
+    ],
+    "check": [
+      "Three of four pyruvate molecules pass through the complex. One becomes lactate. Where are the twelve original carbon atoms now?",
+      "Three CO₂ molecules contain three carbon atoms, three acetyl groups contain six and the lactate contains three. Together these give 3 + 6 + 3 = 12. Two different reaction pathways can satisfy the same carbon balance."
+    ],
+    "related": [
+      [
+        "Organic chemistry · Charge distribution",
+        "An electron pair can be spread across several neighbouring atoms. This can make an intermediate more stable than it would be if the excess charge stayed on a single atom."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Thiamin in food and its active form",
+        "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+      ],
+      [
+        "OpenStax · Reactions from pyruvate to acetyl-CoA",
+        "https://openstax.org/books/organic-chemistry/pages/29-6-conversion-of-pyruvate-to-acetyl-coa"
+      ],
+      [
+        "Structure and function of the pyruvate dehydrogenase complex",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059105/"
+      ]
+    ]
+  },
+  {
+    "id": "riboflavin",
+    "short": "B₂ · Riboflavin",
+    "title": "How can an enzyme take up two electrons and pass them on one at a time?",
+    "lead": "Milk and eggs contain riboflavin, vitamin B₂. The cell uses it to make two coenzymes, flavin mononucleotide (FMN) and flavin adenine dinucleotide (FAD). Both contain the same ring system from riboflavin.",
+    "body": "This part of the molecule is called a flavin. It can accept two electrons in all and can also exist in an intermediate state with one extra electron. This allows it to connect reaction partners that give up and accept electrons in different steps.",
+    "steps": [
+      [
+        "Accepting two electrons from succinate",
+        "One product of acetyl group metabolism in mitochondria is succinate, a compound with four carbons. The enzyme succinate dehydrogenase removes two hydrogen atoms from it. The two carbons involved now share two electron pairs. We call this a double bond. The product is fumarate and still has four carbons. The bound FAD accepts two electrons and two positively charged hydrogen ions (H⁺). We write this form as FADH₂."
+      ],
+      [
+        "Passing on one electron at a time",
+        "The same enzyme contains small groups of iron and sulphur atoms. Each can take up and pass on one electron at a time. The flavin passes its two electrons to these groups in succession. This restores FAD in the enzyme. A mobile carrier in the membrane, coenzyme Q, eventually takes up both electrons and two H⁺."
+      ],
+      [
+        "Where FMN works",
+        "The inner mitochondrial membrane contains a series of proteins that ultimately transfer electrons to oxygen. This series is the respiratory chain. Two entry routes lead to Q. At the first, complex I, FMN accepts electrons from the carrier NADH. The second, complex II, is succinate dehydrogenase with its tightly bound FAD."
+      ],
+      [
+        "What a shortage of B₂ interrupts",
+        "If too little riboflavin is available to make FMN and FAD, fewer enzymes can be equipped with working coenzymes. Complex II without its FAD cannot accept electrons from succinate. Supplying more succinate alone cannot restore this transfer."
+      ]
+    ],
+    "example": [
+      "Three turnovers of the same enzyme",
+      "One complex II converts three succinate molecules to fumarate in succession. Its FAD accepts two electrons on each of three occasions. Six electrons pass on to Q in all. A single bound FAD is enough for the calculation as long as it gives up its electrons after each turnover."
+    ],
+    "check": [
+      "In a model, transfer to the iron–sulphur groups is blocked. FAD is already carrying two extra electrons. Can the next succinate be processed as usual?",
+      "FAD would first have to release the two electrons before accepting another pair. If they stay on the flavin, this pathway stops even though the vitamin is present."
+    ],
+    "related": [
+      [
+        "Redox chemistry · Single electrons",
+        "The intermediate with one extra electron is called a semiquinone. Whether it lasts long enough for an electron transfer also depends on the surrounding groups in the protein."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Riboflavin, FMN and FAD",
+        "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/"
+      ],
+      [
+        "Flavins link one-electron and two-electron reactions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5831524/"
+      ],
+      [
+        "Iron–sulphur groups and the two entry routes to the respiratory chain",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4002152/"
+      ]
+    ]
+  },
+  {
+    "id": "niacin",
+    "short": "B₃ · Niacin",
+    "title": "How much glucose can be broken down with six NAD⁺ molecules?",
+    "lead": "Peanuts and potatoes supply niacin, vitamin B₃. Its forms include nicotinic acid and nicotinamide. Nicotinamide is part of the molecule that gives up electrons at complex I of the respiratory chain.",
+    "body": "The full name of this carrier is nicotinamide adenine dinucleotide, or NAD. In the form NAD⁺ it can take up two electrons and one H⁺. It then becomes NADH. Giving up these particles restores NAD⁺.",
+    "steps": [
+      [
+        "Loading two carriers per glucose",
+        "Glycolysis takes place in the watery fluid of the cell, the cytosol. One glucose molecule initially yields two intermediates with three carbons each. As breakdown continues, each passes an electron pair to NAD⁺. By the time both fragments have become pyruvate, two NADH have formed."
+      ],
+      [
+        "How lactate makes another round possible",
+        "In the cytosol pyruvate can accept the electron pair from NADH. The balance is pyruvate + NADH + H⁺ → lactate + NAD⁺. Converting both pyruvate molecules from one glucose to lactate restores exactly the two NAD⁺ used. Alternatively, linked reactions can pass the electrons from the cytosol on to the respiratory chain. NADH itself does not cross the inner mitochondrial membrane in this process."
+      ],
+      [
+        "Why a second carrier has a P in its name",
+        "An extra phosphate on NAD gives nicotinamide adenine dinucleotide phosphate, or NADP. The forms NADP⁺ and NADPH also transfer electron pairs. Enzymes can use the phosphate to tell the carriers apart. NAD⁺ often accepts electrons during nutrient breakdown. NADPH often supplies the electrons needed to build fatty acids."
+      ],
+      [
+        "Two reasons for a shortage of NAD⁺",
+        "If nearly all the NAD has become NADH, passing the electrons on can help. If the starting materials for making new NAD are scarce for a long time, the total pool can shrink. Severe niacin deficiency can then leave fewer carriers able to accept electrons at once."
+      ]
+    ],
+    "example": [
+      "A limited supply",
+      "Our model starts with six NAD⁺ and no NADH. Without any regeneration these are enough for 6 ÷ 2 = 3 complete rounds of glycolysis. At that point there are six NADH. All six carriers are still present, but none can accept another electron pair."
+    ],
+    "check": [
+      "After the three rounds, four of the six pyruvate molecules become lactate. How many more glucose molecules can the restored NAD⁺ support without any further regeneration?",
+      "Forming four lactate restores four NAD⁺. This allows 4 ÷ 2 = 2 more glucose molecules to be broken down. The cell has processed five glucose molecules in all with the same six carriers."
+    ],
+    "related": [
+      [
+        "Nutrition · Niacin equivalents",
+        "The body can also make NAD from the amino acid tryptophan. In nutrient calculations, 60 mg of tryptophan or 1 mg of niacin each count as 1 mg of niacin equivalents. The amount of tryptophan that actually enters this pathway varies."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Niacin, tryptophan and niacin equivalents",
+        "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+      ],
+      [
+        "Chandel · NAD⁺, pyruvate and lactate in glycolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8091952/"
+      ],
+      [
+        "How the roles of NAD and NADP differ",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9236553/"
+      ]
+    ]
+  },
+  {
+    "id": "pantothenate",
+    "short": "B₅ · Pantothenic acid",
+    "title": "How does the two-carbon fragment from pyruvate reach the next molecule?",
+    "lead": "A potato provides pantothenic acid, vitamin B₅, as well as starch. The cell uses the vitamin to build coenzyme A, or CoA. This is the carrier that received two carbon atoms during pyruvate breakdown.",
+    "body": "To find out what a carrier transports, look at what temporarily attaches to it. NAD⁺ accepts an electron pair with one H⁺. CoA can accept entire groups of atoms with a carbon skeleton.",
+    "steps": [
+      [
+        "Where the group attaches",
+        "A flexible part of the coenzyme contains pantothenic acid and ends in a sulphur–hydrogen group. S stands for sulphur and H for hydrogen. We write the free carrier as CoA–SH. Picture an organic acid with a –COOH group at one end. Imagine taking away the OH. What remains is called an acyl group. Such a group can bind to sulphur in place of H."
+      ],
+      [
+        "An acetyl group is one example",
+        "The acetyl group CH₃–CO– contains two carbon atoms. When it binds to CoA it forms CH₃–CO–S–CoA, or acetyl-CoA. The bond between the second carbon and sulphur is part of a group called a thioester. During pyruvate breakdown, the two electrons released pass via enzyme-bound FAD to NAD⁺. The acetyl group goes to CoA. B₁, B₂, B₃ and B₅ thus work together in the same reaction sequence."
+      ],
+      [
+        "Four carbons receive two more",
+        "In the mitochondrion acetyl-CoA meets oxaloacetate, a compound with four carbon atoms. The enzyme citrate synthase joins the acetyl group to oxaloacetate. Water takes part in releasing CoA again. The product is citrate, which contains six carbons. Further reactions eventually restore oxaloacetate. This sequence is called the citric acid cycle."
+      ],
+      [
+        "Why the free carrier matters",
+        "While a CoA holds one group, its sulphur cannot accept another. Pyruvate breakdown therefore depends on CoA being released. If too little pantothenic acid is available to make new CoA, the supply of carriers can shrink. This can limit the transfer of the acetyl group from pyruvate."
+      ]
+    ],
+    "example": [
+      "Two carriers for six transfers",
+      "In the model two CoA molecules each transfer an acetyl group three times. Making six citrate molecules uses six oxaloacetate molecules. They provide 6 × 4 = 24 carbons, and the acetyl groups provide 6 × 2 = 12 more. All 36 are in the six citrate molecules. CoA retains its own carbon atoms."
+    ],
+    "check": [
+      "A model contains five CoA molecules. Three already carry an acyl group. How many additional acetyl groups can bind at once if no groups are released?",
+      "There are 5 − 3 = 2 free binding sites on sulphur atoms. Each CoA already in use must release its group before it can accept another one."
+    ],
+    "related": [
+      [
+        "Fatty acid synthesis · Acyl carrier protein",
+        "A flexible molecular segment containing pantothenic acid and ending in a sulphur group also helps build fatty acids. Here it is attached to a protein. It carries the growing carbon chain between active sites."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Pantothenic acid, coenzyme A and acyl carrier protein",
+        "https://ods.od.nih.gov/factsheets/PantothenicAcid-HealthProfessional/"
+      ],
+      [
+        "Transfer to CoA and the path of electrons via FAD to NAD⁺",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059105/"
+      ],
+      [
+        "Alberts et al. · Entry of the acetyl group into the citric acid cycle",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK26882/"
+      ]
+    ]
+  },
+  {
+    "id": "pyridoxine",
+    "short": "B₆ · Amino groups",
+    "title": "How does nitrogen move from one amino acid to another?",
+    "lead": "Chickpeas provide protein and vitamin B₆. Digestion releases individual units called amino acids from protein. Each has a skeleton of carbon atoms and a group containing nitrogen, the amino group.",
+    "body": "A cell can move the amino group to another carbon skeleton. This produces a different amino acid. The transfer is called transamination. Where does the nitrogen go between leaving one skeleton and joining the other?",
+    "steps": [
+      [
+        "The active form of B₆",
+        "Vitamin B₆ comprises six related forms. These include pyridoxine, pyridoxal and pyridoxamine, and a version of each carrying a phosphate group. The transfer starts with pyridoxal 5′-phosphate, or PLP. The number indicates where the phosphate group is attached. PLP is bound to an enzyme."
+      ],
+      [
+        "Alanine gives up its amino group",
+        "The enzyme alanine aminotransferase binds the amino acid alanine. It has three carbon atoms. In the first half of the reaction PLP accepts its amino group. This converts PLP to a second active form of B₆, pyridoxamine 5′-phosphate (PMP). The three carbons of alanine leave the enzyme together as pyruvate."
+      ],
+      [
+        "Another skeleton accepts the group",
+        "A five-carbon molecule called α-ketoglutarate now binds to the enzyme. It receives the amino group from PMP and becomes the amino acid glutamate. The enzyme holds PLP again. The nitrogen atom has changed carbon skeletons without being released as free ammonia along the way."
+      ],
+      [
+        "What can happen in either direction",
+        "The overall reaction is alanine + α-ketoglutarate ⇌ pyruvate + glutamate. The double arrow means that glutamate can also give its amino group to pyruvate. How much moves in each direction depends in part on the amounts of the four substances in the same volume. A shortage of PLP can leave fewer enzymes able to carry out the exchange."
+      ]
+    ],
+    "example": [
+      "Six alanine molecules, four recipients",
+      "For this model calculation we allow only the reaction from left to right. Six alanine molecules meet four α-ketoglutarate molecules. Each pair can transfer one amino group. At most four complete transfers are possible. We then have four pyruvate, four glutamate and two unchanged alanine molecules."
+    ],
+    "check": [
+      "After the four transfers, where are the six nitrogen atoms of the amino groups and the 38 carbons in the starting materials?",
+      "Four nitrogen atoms are in glutamate and two in the remaining alanine. Pyruvate accounts for 4 × 3 = 12 carbons, glutamate for 4 × 5 = 20 and alanine for 2 × 3 = 6. The total is 38. PLP is back in its starting state."
+    ],
+    "related": [
+      [
+        "Reaction calculations · Limiting reactant",
+        "Each complete cycle needs one molecule of each starting material. The smaller number therefore limits how many cycles are possible. How far a reversible reaction actually proceeds is another question."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · The six forms of vitamin B₆ and their roles",
+        "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/"
+      ],
+      [
+        "Alanine aminotransferase in human pyruvate metabolism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059968/"
+      ],
+      [
+        "The two half-reactions with PLP and PMP in a bacterial enzyme",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4094517/"
+      ]
+    ]
+  },
+  {
+    "id": "biotin",
+    "short": "B₇ · Biotin",
+    "title": "How can pyruvate gain a carbon atom?",
+    "lead": "A cooked egg or sunflower seeds provide biotin, vitamin B₇. In a liver cell biotin helps turn three-carbon pyruvate into four-carbon oxaloacetate. This is the molecule that can accept an acetyl group at the start of the citric acid cycle.",
+    "body": "With vitamin B₁ we saw how pyruvate loses a carbon atom as CO₂. Here it gains one. The enzyme that carries out this different reaction in the mitochondrion is called pyruvate carboxylase.",
+    "steps": [
+      [
+        "Where the extra carbon comes from",
+        "In the watery environment of the cell carbon dioxide can react with water. Via carbonic acid this can also yield bicarbonate (HCO₃⁻) and H⁺. Each bicarbonate ion contains one carbon atom. The enzyme uses this carbon to make a new carboxyl group. This is a group with one carbon atom and two oxygen atoms that carries a negative charge here."
+      ],
+      [
+        "A firmly attached but mobile carrier",
+        "Biotin is chemically attached to an amino acid unit of the enzyme. The part of the protein holding biotin can move between two reaction sites. At the first site ATP transfers a phosphate group to bicarbonate. This produces a short-lived intermediate that breaks down again. Biotin takes up the extra carbon in the form of a bound CO₂ group."
+      ],
+      [
+        "The second reaction site",
+        "At the second site the carbon moves from loaded biotin to pyruvate. This forms oxaloacetate. Biotin stays on the enzyme and can return to the first site. For each oxaloacetate made, the enzyme converts one adenosine triphosphate (ATP) to adenosine diphosphate (ADP) and free phosphate. The next cycle requires fresh ATP and bicarbonate."
+      ],
+      [
+        "Why the cycle needs replenishing",
+        "A complete turn of the citric acid cycle restores the oxaloacetate it used. If the cell takes intermediates out to build other compounds, the supply can fall. Pyruvate carboxylase replenishes it. With too little biotin bound, the enzyme can transfer less carbon for this purpose. This step is also important when making new glucose from pyruvate."
+      ]
+    ],
+    "example": [
+      "What limits oxaloacetate production?",
+      "Our model has six pyruvate molecules, six bicarbonate ions and four ATP. Each reaction requires one of each. The four ATP are enough for four molecules of oxaloacetate. These contain 4 × 4 = 16 carbons. Twelve come from pyruvate and four from bicarbonate. Two pyruvate molecules and two bicarbonate ions remain."
+    ],
+    "check": [
+      "Four pyruvate molecules each release one CO₂ via the B₁-dependent route. Two more form oxaloacetate via the B₇-dependent route. How many carbons do you count on each side including bicarbonate and CO₂?",
+      "Add two carbons from bicarbonate to the 6 × 3 = 18 in pyruvate. The four acetyl groups, two oxaloacetate molecules and four CO₂ contain 8 + 8 + 4 = 20. We leave the unchanged skeletons of the helper molecules out on both sides."
+    ],
+    "related": [
+      [
+        "Reaction coupling",
+        "ATP hydrolysis enables the transfer of carbon to biotin. Several chemical steps on the same enzyme can work together to drive a reaction that would otherwise be unfavourable."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Biotin as a cofactor for carboxylases",
+        "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/"
+      ],
+      [
+        "How pyruvate carboxylase loads biotin and transfers the group",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3567212/"
+      ],
+      [
+        "Oxaloacetate for the citric acid cycle and glucose production",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8066905/"
+      ]
+    ]
+  },
+  {
+    "id": "folate",
+    "short": "B₉ · Folate",
+    "title": "Where does the extra carbon for a DNA building block come from?",
+    "lead": "Spinach and beans contain several forms of vitamin B₉. Folate is the family name. Folic acid is a particular, relatively stable form used to fortify foods. The cell converts it to active forms of folate in several steps.",
+    "body": "Before dividing, a cell needs to copy its genetic information. The material storing it is called deoxyribonucleic acid, or DNA. For one of the four different building blocks in the copy, the cell needs a group containing exactly one carbon atom.",
+    "steps": [
+      [
+        "A carrier for single carbons",
+        "One active form of the vitamin is tetrahydrofolate (THF). It can carry one-carbon groups in different chemical forms. One example is transfer from the amino acid serine, which has three carbons. A B₆-dependent enzyme transfers one of them to THF. This leaves the two-carbon amino acid glycine."
+      ],
+      [
+        "Where the carbon sits on folate",
+        "The transferred carbon forms a methylene group (–CH₂–) with two hydrogen atoms. This group links two sites on THF numbered 5 and 10. The loaded form is therefore called 5,10-methylene-THF. The numbers tell you where the group is attached. It carries just one carbon."
+      ],
+      [
+        "From U to T",
+        "A DNA building block contains a sugar, a phosphate and a variable part called the base. The precursor deoxyuridine monophosphate (dUMP) contains the base uracil. The enzyme thymidylate synthase uses 5,10-methylene-THF to add a methyl group (–CH₃) to uracil. This turns uracil into thymine and dUMP into deoxythymidine monophosphate (dTMP). Adding two more phosphates prepares dTMP for incorporation into DNA."
+      ],
+      [
+        "Making THF available again",
+        "Folate also supplies electrons for this conversion. In doing so it becomes dihydrofolate. Another enzyme, dihydrofolate reductase, takes electrons from NADPH to restore THF. A shortage of folate can slow the production of new dTMP. Cells that divide frequently can then find it particularly difficult to make complete copies of their DNA."
+      ]
+    ],
+    "example": [
+      "Eight precursors and five loaded carriers",
+      "A model sample contains eight dUMP molecules and five loaded folate carriers (5,10-methylene-THF). Without reloading, each carrier can donate just one carbon. At most five dTMP molecules form and three dUMP molecules remain. These three require three more transfers."
+    ],
+    "check": [
+      "What is the minimum number of serine molecules needed to convert the last three dUMP to dTMP if the cell can regenerate THF and all the additional carbon comes from serine?",
+      "Each serine supplies one carbon for one loading step. Three serine molecules are enough if the enzymes and NADPH are also available. The existing folate carriers can be used again."
+    ],
+    "related": [
+      [
+        "Molecular biology · DNA synthesis",
+        "During copying, the existing DNA determines the order of the building blocks. Where the template carries the base adenine, the new chain needs a unit with thymine."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Folate in food and the specific form folic acid",
+        "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/"
+      ],
+      [
+        "How cells convert and regenerate forms of folate",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3125682/"
+      ],
+      [
+        "Thymidylate for DNA · The reactions from dUMP to dTMP",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5253096/"
+      ]
+    ]
+  },
+  {
+    "id": "cobalamin",
+    "short": "B₁₂ · Cobalamin",
+    "title": "How can a shortage of B₁₂ prevent cells from using folate?",
+    "lead": "Milk and eggs naturally contain vitamin B₁₂. Breakfast cereals or nutritional yeast can also supply it when fortified with the vitamin. After absorption in the last part of the small intestine, B₁₂ travels in the blood to the cells.",
+    "body": "The compounds with B₁₂ activity are called cobalamins. They have a cobalt atom at their centre. What attaches to it distinguishes two active forms. One transfers a group between two molecules. The other enables a rearrangement within a molecule.",
+    "steps": [
+      [
+        "How folate gives up its methyl group",
+        "The cell can make 5-methyl-THF from 5,10-methylene-THF. Folate now carries a methyl group (–CH₃) at position 5. In the cytosol the cobalamin in the enzyme methionine synthase accepts this group at its cobalt atom. This forms methylcobalamin. The folate is released as THF."
+      ],
+      [
+        "A recipient and a potential trap",
+        "Methylcobalamin passes the group to the amino acid homocysteine, producing methionine. When too little active B₁₂ is available the reaction slows down. Homocysteine can accumulate. More folate can also remain trapped as 5-methyl-THF because the reaction that makes this form runs almost exclusively forwards in the cell. This folate trap leaves less THF for other tasks such as dTMP synthesis."
+      ],
+      [
+        "A different reaction in mitochondria",
+        "The breakdown of certain amino acids yields methylmalonyl-CoA after several steps. The part attached to CoA contains four carbon atoms. The enzyme methylmalonyl-CoA mutase rearranges them with the help of the second active form of B₁₂, adenosylcobalamin. A bond at cobalt splits. This briefly produces a particle with an unpaired electron, a radical. It temporarily takes a hydrogen atom from the starting molecule, allowing the skeleton to rearrange. Once the hydrogen atom is returned, the product is succinyl-CoA, an intermediate in the citric acid cycle."
+      ],
+      [
+        "What may show up in blood",
+        "If this rearrangement slows, more methylmalonic acid (MMA) can form. A measurement that indirectly tells us about a process in the body is called a biomarker. MMA can also rise when kidney function is reduced. High homocysteine can also result from too little folate. A single reading therefore cannot establish the cause."
+      ]
+    ],
+    "example": [
+      "Two reactions, two carbon balances",
+      "Methionine synthase transfers one carbon from folate to homocysteine. The four-carbon skeleton becomes methionine with five carbons. The mutase retains all four carbons of the group attached to CoA in the product. Its B₁₂ supplies no additional carbon to that product."
+    ],
+    "check": [
+      "In a model cell only methionine synthase stops working. Must the conversion of methylmalonyl-CoA to succinyl-CoA also stop immediately?",
+      "Both enzymes need a form of B₁₂ but carry out separate reactions. If the mutase and its adenosylcobalamin remain intact, rearrangement can continue. The directly affected steps are methionine production and regeneration of THF from 5-methyl-THF."
+    ],
+    "related": [
+      [
+        "Analytical science · Direct and indirect measurements",
+        "The concentration of a vitamin and the concentration of an intermediate on one of its pathways answer different questions. For the intermediate, production, further processing and excretion all affect the reading."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Sources, active forms and measurements of vitamin B₁₂",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ],
+      [
+        "The two human enzymes that depend on B₁₂ and how they work",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9420401/"
+      ],
+      [
+        "BOND review · The folate trap and limits of B₁₂ biomarkers",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6297555/"
+      ]
+    ]
+  }
+]

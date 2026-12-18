@@ -1,0 +1,373 @@
+[
+  {
+    "id": "ascorbate",
+    "short": "C · Ascorbat",
+    "title": "Wie hilft Vitamin C aus einer Paprika beim Bau von Kollagen?",
+    "lead": "Kollagen ist ein Protein, dessen Fasern zum Beispiel Sehnen zugfest machen. Zellen bauen es aus Aminosäuren auf und verändern anschließend bestimmte Bausteine. Für einen dieser Schritte muss ein Eisenatom im Enzym immer wieder einsatzbereit sein.",
+    "body": "Hier kommt die Ascorbinsäure aus der Paprika ins Spiel. In der Zelle hat sie meist ein positiv geladenes Wasserstoffion abgegeben. Diese Form von Vitamin C heißt Ascorbat. Sie kann Elektronen abgeben.",
+    "steps": [
+      [
+        "Drei Ketten bilden eine Tripelhelix",
+        "Beim Aufbau von Kollagen winden sich drei lange Proteinketten umeinander. Diese Form heißt Tripelhelix. Damit sie bei Körpertemperatur stabil bleibt, müssen an vielen Stellen schon vor dem Zusammenwinden einzelne Aminosäuren verändert werden. Eine davon heißt Prolin."
+      ],
+      [
+        "Woher die neue OH-Gruppe kommt",
+        "Ein Enzym namens Prolyl-4-Hydroxylase ersetzt an einem bestimmten Kohlenstoffatom des Prolins ein Wasserstoffatom (H) durch eine OH-Gruppe. Eine solche Reaktion heißt Hydroxylierung. Das neue Sauerstoffatom kommt aus molekularem Sauerstoff (O₂). Es entsteht Hydroxyprolin. Dieser Baustein begünstigt die räumliche Form, die das Kollagen für seine Tripelhelix braucht."
+      ],
+      [
+        "Warum das Enzym Ascorbat braucht",
+        "Das Eisen im Enzym beginnt einen Reaktionsdurchgang als Fe²⁺. Nach einer Nebenreaktion kann es als Fe³⁺ zurückbleiben. Die hochgestellten Zeichen geben die elektrische Ladung an. Fe³⁺ braucht ein Elektron, um wieder zu Fe²⁺ zu werden. Ascorbat kann es liefern. Fehlt Ascorbat, bleiben mehr Enzyme inaktiv. Dann kann neu gebildetes Kollagen zu wenig Hydroxyprolin enthalten und an Stabilität verlieren."
+      ],
+      [
+        "Dieselbe Elektronenabgabe im Darm",
+        "Manche Proteine binden Eisen in einer ringförmigen Struktur namens Häm. In Linsen liegt das Eisen ohne diese Struktur vor. Es heißt Nicht-Häm-Eisen. Ascorbat kann dreiwertiges Eisen auch hier zu Fe²⁺ reduzieren und helfen, es in Lösung zu halten. Ein Transportprotein am Dünndarm kann Fe²⁺ aufnehmen. Wie viel Eisen tatsächlich eintritt, hängt auch von weiteren Bestandteilen der Mahlzeit ab."
+      ]
+    ],
+    "example": [
+      "Was sich an drei Modellketten zählen lässt",
+      "Jede der drei Ketten besitzt im Beispiel zehn untersuchte Prolinstellen. An 24 der 30 Stellen findest du Hydroxyprolin. Der Anteil beträgt 24 / 30 = 0,8 oder 80 %. Die Messung erfasst die Veränderung des Proteins."
+    ],
+    "check": [
+      "Sind für die 24 veränderten Stellen genau 24 Ascorbatmoleküle verbraucht worden?",
+      "Aus dieser Zahl lässt sich der Verbrauch nicht ableiten. Das Enzym kann mehrere reguläre Durchgänge ausführen, bevor sein Eisen nach einer Nebenreaktion wieder ein Elektron von Ascorbat braucht."
+    ],
+    "related": [
+      [
+        "Redoxchemie",
+        "Fe³⁺ + e⁻ → Fe²⁺ beschreibt die Aufnahme eines Elektrons. Die Ladungen auf der linken Seite ergeben zusammen +2. Für die vollständige Reaktion musst du auch den Stoff berücksichtigen, der das Elektron abgibt."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin C in Lebensmitteln und im Bindegewebe",
+        "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+      ],
+      [
+        "Die Prolyl-4-Hydroxylase und ihr Eisenatom",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6344319/"
+      ],
+      [
+        "Eisen aus der Nahrung und seine Aufnahme im Darm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9398995/"
+      ]
+    ]
+  },
+  {
+    "id": "retinol",
+    "short": "A · Retinol und Retinal",
+    "title": "Wie kann ein Bestandteil einer Karotte auf Licht reagieren?",
+    "lead": "Die orange Farbe einer Karotte stammt unter anderem von β-Carotin. Eine Darmzelle kann dieses Molekül in der Mitte spalten. Dabei können zwei Moleküle Retinal entstehen. Eine besondere räumliche Form dieses Vitamin-A-Moleküls macht die Stäbchen im Auge lichtempfindlich.",
+    "body": "Stäbchen sind Sinneszellen der Netzhaut, der lichtempfindlichen Schicht im Auge. Sie ermöglichen uns das Sehen bei schwachem Licht. Um einen Lichtreiz zu erkennen, muss die Zelle eine winzige Formänderung in ein elektrisches Signal übersetzen.",
+    "steps": [
+      [
+        "Drei Formen mit verschiedenen Aufgaben",
+        "Retinol und Retinal unterscheiden sich am Ende der Kohlenstoffkette. Retinol trägt dort –CH₂OH und Retinal –CHO. Enzyme können beide ineinander umwandeln. Als Retinol reist Vitamin A an ein Protein gebunden im Blut. In der Leber lässt es sich mit Fettsäuren verbunden speichern. Ein anderer Weg führt von Retinal zu Retinsäure. Diese bindet im Zellkern an bestimmte Empfängerproteine, die Rezeptoren. Sie beeinflussen, wie stark Zellen einzelne Gene ablesen. Der Körper kann Retinsäure auf diesem Weg nicht wieder in Retinal zurückverwandeln."
+      ],
+      [
+        "Ein Knick an einer bestimmten Stelle",
+        "Eine Doppelbindung zwischen zwei C-Atomen verhindert, dass sich die Kette dort frei dreht. Beim 11-cis-Retinal liegen die beiden weiterführenden Kettenstücke an der Doppelbindung zwischen C11 und C12 auf derselben Seite. Die Kette ist dort geknickt. In dieser Form bindet Retinal im Stäbchen an ein Protein namens Opsin. Zusammen bilden sie den Sehfarbstoff Rhodopsin."
+      ],
+      [
+        "Was ein Lichtteilchen auslöst",
+        "Nimmt das Retinal ein Lichtteilchen, ein Photon, auf, kann die Kette an dieser Stelle ihre Anordnung wechseln. Die Kettenstücke liegen jetzt auf gegenüberliegenden Seiten. Die gestrecktere Form heißt all-trans-Retinal. Auch das Opsin ändert seine Form. Eine Folge von Reaktionen schließt Kanäle für geladene Teilchen in der Zellmembran. Dadurch ändert sich die elektrische Spannung der Sinneszelle."
+      ],
+      [
+        "Den Sehfarbstoff erneuern",
+        "Das veränderte Retinal löst sich vom Opsin. Im Zusammenspiel mit einer benachbarten Zellschicht, dem Pigmentepithel, entsteht über mehrere Schritte wieder 11-cis-Retinal. Dieser Sehzyklus trägt dazu bei, dass die Lichtempfindlichkeit im Dunkeln allmählich zunimmt. Bei zu wenig Vitamin A kann sich zu wenig Rhodopsin neu bilden. Das Sehen in der Dämmerung wird schwieriger."
+      ]
+    ],
+    "example": [
+      "Zwei Formen desselben Moleküls",
+      "Vergleiche 11-cis-Retinal kurz vor dem Lichteinfall mit all-trans-Retinal danach. Beide enthalten dieselben 20 C-Atome. Schon die räumliche Änderung an einer einzigen Doppelbindung genügt, damit sich das gebundene Protein verändert."
+    ],
+    "check": [
+      "Einer Modellzelle fehlt 11-cis-Retinal. Sie hat reichlich Opsin und Retinsäure. Kann sie daraus Rhodopsin aufbauen?",
+      "Dazu braucht sie 11-cis-Retinal. Retinsäure kann zwar Rezeptoren im Zellkern beeinflussen, lässt sich aber nicht in das benötigte Retinal zurückverwandeln. Auch zusätzliches Opsin schließt diese Lücke nicht."
+    ],
+    "related": [
+      [
+        "Stereochemie",
+        "Moleküle mit denselben Atomen und denselben Verknüpfungen können sich in ihrer räumlichen Anordnung unterscheiden. Bei einer cis-trans-Umwandlung reicht die Summenformel deshalb nicht aus, um die beiden Formen zu unterscheiden."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin A und Carotinoide",
+        "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+      ],
+      [
+        "Von der Spaltung des β-Carotins zum Sehzyklus",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172435/"
+      ],
+      [
+        "Retinol, Retinal und die Signalwirkung der Retinsäure",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7565286/"
+      ]
+    ]
+  },
+  {
+    "id": "calciferol",
+    "short": "D · Calciferole",
+    "title": "Wie wird aus Vitamin D ein Signal für die Calciumaufnahme?",
+    "lead": "Vitamin D₃ kann über das Eigelb in den Körper kommen oder in der Haut entstehen. In beiden Fällen muss der Körper das Molekül noch an zwei Stellen verändern, bevor es als Hormon den Darm erreicht.",
+    "body": "Ein Hormon ist ein Botenstoff, der über das Blut andere Zellen erreicht und dort eine Reaktion auslöst. Die aktive Hormonform von Vitamin D₃ heißt Calcitriol. Sie hilft dem Körper, die Aufnahme des Mineralstoffs Calcium zu regulieren.",
+    "steps": [
+      [
+        "Zwei Quellen",
+        "Ein Teil der ultravioletten Strahlung im Sonnenlicht heißt UV-B. Trifft er in der Haut auf eine Vorstufe aus der Verwandtschaft des Cholesterins, öffnet sich ein Ring im Molekül. Durch eine weitere Umlagerung bei Körpertemperatur entsteht Vitamin D₃. In Pilzen bildet sich unter Lichteinwirkung aus einer anderen Vorstufe Vitamin D₂. Der Körper verarbeitet beide Formen über ähnliche Schritte."
+      ],
+      [
+        "Zwei zusätzliche OH-Gruppen",
+        "Verfolge D₃. In der Leber fügt ein Enzym am C-Atom 25 eine OH-Gruppe an. Die Form 25(OH)D₃ heißt Calcidiol und zirkuliert im Blut. Vor allem in der Niere kommt an C1 eine weitere OH-Gruppe hinzu. Das ergibt 1,25(OH)₂D₃, also Calcitriol. Die Zahlen vor der Klammer nennen die Positionen, die tiefgestellte Zwei zählt die dort ergänzten Gruppen."
+      ],
+      [
+        "Wie die Darmzelle antwortet",
+        "Calcitriol bindet in der Darmzelle an den Vitamin-D-Rezeptor. Zusammen mit einem zweiten Protein beeinflusst dieser, wie häufig bestimmte Abschnitte der Erbinformation in Arbeitskopien umgeschrieben werden. Diesen Vorgang nennt man Transkription. Die Zelle kann so mehr Proteine bilden, die Calcium durch die Darmwand befördern. Bei unzureichender Vitamin-D-Wirkung kann die aktive Calciumaufnahme sinken."
+      ],
+      [
+        "Warum zwei Blutwerte Verschiedenes aussagen",
+        "Sinkt die Konzentration freier Calciumionen im Blut, geben die Nebenschilddrüsen mehr Parathormon ab. Dieses Hormon fördert in der Niere die Bildung von Calcitriol. Dadurch kann dessen Konzentration zunächst erhalten bleiben, obwohl weniger Vorstufe verfügbar ist. Für die Versorgung mit Vitamin D betrachtet man deshalb meist 25(OH)D, die Summe der entsprechenden D₂- und D₃-Formen."
+      ]
+    ],
+    "example": [
+      "Drei Einheiten für dieselbe Menge",
+      "Ein Mikrogramm (µg) sind 1 000 Nanogramm (ng). Für Vitamin D₂ und D₃ entspricht ein Mikrogramm außerdem 40 Internationalen Einheiten (IE). Eine fiktive Lebensmittelprobe mit 4 µg Vitamin D enthält also 4 × 1 000 = 4 000 ng oder 4 × 40 = 160 IE. Der Faktor 40 gilt speziell für Vitamin D."
+    ],
+    "check": [
+      "Eine zweite Probe enthält laut Angabe 200 IE Vitamin D₃. Wie viele Mikrogramm sind das? Kannst du daraus die gebildete Menge Calcitriol berechnen?",
+      "200 / 40 = 5 µg Vitamin D₃. Für die Calcitriolmenge fehlen unter anderem Angaben zur Aufnahme und zur hormonell geregelten Umwandlung in der Niere."
+    ],
+    "related": [
+      [
+        "Regelungstechnik",
+        "Sinkendes Calcium löst eine Antwort aus, die dem Absinken entgegenwirkt. Bei einer solchen negativen Rückkopplung kann eine stabil gehaltene Messgröße verdecken, wie stark sich das steuernde Signal verändert hat."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin D, Lebensmittel, Einheiten und Blutwerte",
+        "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+      ],
+      [
+        "Endotext · Bildung und Wirkung von Calcitriol",
+        "https://www.ncbi.nlm.nih.gov/books/NBK278935/"
+      ],
+      [
+        "Endotext · Regelung von Calcium und Phosphat",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279023/"
+      ]
+    ]
+  },
+  {
+    "id": "tocopherol",
+    "short": "E · α-Tocopherol",
+    "title": "Wie unterbricht Vitamin E eine Kettenreaktion in der Zellmembran?",
+    "lead": "Mandeln und Sonnenblumenkerne enthalten Vitamin E. Zu dieser Familie gehören mehrere ähnliche Stoffe. Ein Transportprotein der Leber bindet bevorzugt α-Tocopherol, gesprochen Alpha-Tocopherol. So gelangt vor allem diese Form wieder ins Blut und zu den Geweben.",
+    "body": "Der lange fettlösliche Teil des α-Tocopherols hält das Molekül in der Zellmembran. Sein anderes Ende trägt eine OH-Gruppe. An diesem Ende kann es eine Reaktion unterbrechen, die sich sonst von einem Fettmolekül zum nächsten fortsetzt.",
+    "steps": [
+      [
+        "Wie die Reaktion beginnt",
+        "Fettartige Moleküle heißen Lipide. Viele Membranlipide enthalten Fettsäureketten mit mehreren Doppelbindungen. An bestimmten Stellen dieser Ketten kann ein reaktionsfreudiges Teilchen ein ganzes Wasserstoffatom herauslösen. Dabei bleibt ein Elektron ohne Partner zurück. Ein Teilchen mit einem ungepaarten Elektron nennt man Radikal. Ein Punkt kennzeichnet es in Formeln. Schreiben wir LH für das Lipid mit dem betreffenden H-Atom, bleibt nach dessen Verlust das Lipidradikal L•."
+      ],
+      [
+        "Wie aus einem Radikal das nächste entsteht",
+        "L• reagiert mit Sauerstoff (O₂) zu LOO•, einem Peroxylradikal. Dieses kann dem nächsten Lipid ein Wasserstoffatom entziehen. Die Reaktion LOO• + LH → LOOH + L• liefert ein Lipidhydroperoxid (LOOH) und wieder ein Lipidradikal. Damit kann die Folge von vorn beginnen. Diese Kettenreaktion heißt Lipidperoxidation."
+      ],
+      [
+        "Wo Vitamin E eingreift",
+        "α-Tocopherol kann das Wasserstoffatom seiner OH-Gruppe an LOO• abgeben. Wieder entsteht LOOH. Diesmal bleibt ein Tocopherolradikal zurück. Das ungepaarte Elektron verteilt sich über mehrere Atome eines Rings. Dadurch greift das Radikal benachbarte Lipide viel seltener an. Die Kette kann hier enden. Weil Vitamin E so die Oxidation bremst, bezeichnet man es als Antioxidans. Bei zu wenig Vitamin E breitet sich die Oxidation unter sonst gleichen Bedingungen leichter aus."
+      ],
+      [
+        "Was danach noch zu tun ist",
+        "Das entstandene LOOH kann weiterreagieren. Andere Enzyme können es zu einem weniger reaktiven Stoff umwandeln. An der Grenze zum Wasser kann Ascorbat das Tocopherolradikal wieder zu α-Tocopherol reduzieren. Wie viel auf diesem Weg zurückgewonnen wird, hängt unter anderem von der örtlichen Verfügbarkeit der Reaktionspartner ab."
+      ]
+    ],
+    "example": [
+      "Ein Wasserstoffatom aus zwei möglichen Quellen",
+      "In einem Modell treffen zehn Peroxylradikale auf ihre Reaktionspartner. Sieben erhalten ein H-Atom von α-Tocopherol, drei von benachbarten Lipiden. Es entstehen zehn LOOH, aber nur drei neue Lipidradikale, die diese Kette direkt fortsetzen können."
+    ],
+    "check": [
+      "Du misst nach diesem Schritt zehn LOOH. Kannst du allein daran erkennen, wie oft Vitamin E eingegriffen hat?",
+      "Beide Reaktionen liefern dasselbe Produkt LOOH. Um die beiden Wege zu unterscheiden, könntest du bei diesem einzelnen Schritt zusätzlich die neu entstandenen Tocopherolradikale erfassen, bevor sie weiterreagieren."
+    ],
+    "related": [
+      [
+        "Physikalische Chemie · Delokalisierung",
+        "Elektronen lassen sich in manchen Molekülen mehreren Atomen gemeinsam zuordnen. Diese Verteilung heißt Delokalisierung. Sie kann ein Radikal stabilisieren und damit verändern, welche Reaktion als Nächstes wahrscheinlich ist."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Formen und Lebensmittelquellen von Vitamin E",
+        "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/"
+      ],
+      [
+        "Weshalb die Leber α-Tocopherol bevorzugt",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5654212/"
+      ],
+      [
+        "Lipidperoxidation und das Zusammenspiel der Vitamine E und C",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10526874/"
+      ]
+    ]
+  },
+  {
+    "id": "quinone",
+    "short": "K · Carboxylierung",
+    "title": "Wie macht Vitamin K ein Protein bereit für die Blutgerinnung?",
+    "lead": "Spinat enthält vor allem Phyllochinon, auch Vitamin K₁ genannt. In manchen Käsesorten kommen zusätzlich Menachinone vor, die zur Gruppe Vitamin K₂ gehören. Beide Formen können einem Enzym helfen, bereits gebildete Proteine zu verändern.",
+    "body": "Ein Beispiel ist das Protein Prothrombin. Leberzellen stellen es als Vorstufe eines Enzyms der Blutgerinnung her. Damit sich Prothrombin später an der richtigen Oberfläche anlagern kann, verändert die Leberzelle zuvor mehrere seiner Aminosäuren.",
+    "steps": [
+      [
+        "Eine weitere Bindungsstelle für Calcium",
+        "Die Aminosäure Glutamat trägt in ihrer Seitenkette eine Gruppe aus einem Kohlenstoffatom und zwei Sauerstoffatomen, die im Körper meist negativ geladen ist (–COO⁻). Ein Enzym kann eine weitere solche Gruppe anbringen. Das heißt Carboxylierung. Mehrere der veränderten Bausteine können gemeinsam positiv geladene Calciumionen (Ca²⁺) binden."
+      ],
+      [
+        "Welchen Stoff das Enzym einbaut",
+        "Die zusätzliche Gruppe sitzt an einer bestimmten Stelle der Seitenkette, dem γ-C-Atom. Der Buchstabe γ wird Gamma gesprochen. Das Enzym heißt deshalb γ-Glutamylcarboxylase, kurz GGCX. Für jede neue Gruppe baut es ein Molekül Kohlendioxid (CO₂) ein. Dazu benötigt es Sauerstoff und eine Form von Vitamin K, die zuvor Elektronen aufgenommen hat. Diese reduzierte Form heißt Vitamin-K-Hydrochinon."
+      ],
+      [
+        "Wie Vitamin K erneut einsatzbereit wird",
+        "Während der Reaktion wird das Hydrochinon oxidiert. Es entsteht Vitamin-K-Epoxid. Enzyme wandeln dieses Zwischenprodukt über mehrere Schritte wieder in die reduzierte Form um. Dank dieses Vitamin-K-Zyklus kann dasselbe Vitaminmolekül viele Umbauten unterstützen. Der Kohlenstoff jedes eingebauten CO₂ bleibt Teil des Proteins."
+      ],
+      [
+        "Warum der Umbau zählt",
+        "Calcium hilft dem veränderten Prothrombin, an bestimmte Membranflächen zu binden, etwa an die Oberfläche aktivierter Blutplättchen. Dort treffen die Proteine aufeinander, die Prothrombin zum Enzym Thrombin aktivieren. Bei zu wenig verfügbarem Vitamin K können zu viele Glutamatstellen unverändert bleiben. Dann bindet das Protein schlechter an die Membran und die Gerinnung kann beeinträchtigt sein."
+      ]
+    ],
+    "example": [
+      "Fünf Stellen an einem Modellprotein",
+      "Ein erfundenes Protein besitzt fünf zu verändernde Stellen. Drei solcher Proteine brauchen bei vollständiger Carboxylierung 3 × 5 = 15 CO₂ und 15 Einsätze der reduzierten Vitaminform. Gibt es nach jedem Einsatz genügend Zeit für die Rückgewinnung, kann im Idealfall ein Vitaminmolekül alle 15 Einsätze nacheinander übernehmen."
+    ],
+    "check": [
+      "Zwei Modellproteine haben je fünf Stellen. Vier Moleküle Vitamin-K-Hydrochinon sind vorhanden. Die Rückgewinnung fällt aus. Wie viele Stellen können im ideal gekoppelten Modell höchstens verändert werden?",
+      "Jedes der vier verfügbaren Vitaminmoleküle kann nur einmal reagieren. Bei reichlich CO₂ und Sauerstoff werden höchstens vier der zehn Stellen verändert. Sechs bleiben frei."
+    ],
+    "related": [
+      [
+        "Elektrostatik",
+        "Gegensätzliche Ladungen ziehen sich an. Ob mehrere geladene Gruppen ein Calciumion gemeinsam binden können, hängt zusätzlich von ihren Abständen und ihrer räumlichen Ausrichtung ab."
+      ]
+    ],
+    "sources": [
+      [
+        "NIH · Vitamin-K-Formen und Lebensmittel",
+        "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+      ],
+      [
+        "EFSA · Carboxylierung und Vitamin-K-Zyklus",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010012/"
+      ],
+      [
+        "Vitamin-K-abhängige Veränderungen von Gerinnungsproteinen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7395276/"
+      ]
+    ]
+  },
+  {
+    "id": "network",
+    "short": "C, D und K im Knochen",
+    "title": "Was tragen drei verschiedene Vitamine zu einem Stück Knochen bei?",
+    "lead": "Knochen wird laufend umgebaut. Knochenbildende Zellen heißen Osteoblasten. Sie geben unter anderem Kollagen in ihre Umgebung ab. Zwischen und in den entstehenden Fasern lagern sich kleine Mineralkristalle ein.",
+    "body": "Das Material außerhalb der Zellen heißt Knochenmatrix. An ihr lässt sich verfolgen, wie ein stabiles Proteingerüst entsteht, woher die Mineralstoffe kommen und wie ein weiteres Protein an die Kristalle binden kann.",
+    "steps": [
+      [
+        "Vitamin C und die Fasern",
+        "Den größten Teil des Proteingerüsts bildet ein bestimmter Kollagentyp, das Kollagen vom Typ I. Noch im Osteoblasten hilft Ascorbat, das Eisen der Prolyl-4-Hydroxylase einsatzbereit zu halten. So können genügend Hydroxyprolinbausteine entstehen. Die stabilen Dreifachschrauben des Kollagens lagern sich außerhalb der Zelle zu Fasern zusammen, die Zugkräfte aufnehmen."
+      ],
+      [
+        "Vitamin D und das Mineral",
+        "Die Kristalle enthalten vor allem Calcium und Phosphat. Phosphat besteht aus Phosphor und Sauerstoff. Ihr Aufbau ähnelt dem Mineral Hydroxylapatit. Sie tragen dazu bei, dass der Knochen Druck standhält. Calcitriol fördert im Darm die Aufnahme von Calcium und Phosphat. So beeinflusst Vitamin D die Verfügbarkeit der Baustoffe. Ob sie sich an einer bestimmten Stelle im Knochen ablagern, hängt auch von den örtlichen Bedingungen ab."
+      ],
+      [
+        "Vitamin K und die Bindung an Kristalle",
+        "Osteoblasten bilden außerdem Osteocalcin. Beim Menschen können an diesem Protein drei Glutamatstellen mithilfe von Vitamin K carboxyliert werden. Dadurch kann das Protein über Calcium an das Knochenmineral binden. Im Blut lässt sich untersuchen, welcher Anteil des Osteocalcins unvollständig carboxyliert ist."
+      ],
+      [
+        "Vom Protein zum ganzen Knochen",
+        "Ein geringerer Anteil unvollständig carboxylierter Moleküle spricht für eine veränderte Verarbeitung des Proteins. Eine verbreitete Messung der Knochendichte gibt die Mineralmasse pro Fläche im Röntgenbild an. Ob ein Knochen bricht, hängt außerdem etwa von seiner inneren Struktur und der einwirkenden Kraft ab."
+      ]
+    ],
+    "example": [
+      "Zwei Messungen in derselben Studie",
+      "Booth und ihr Team teilten 452 ältere Erwachsene per Zufall auf zwei Gruppen auf. Beide erhielten Calcium und Vitamin D, eine zusätzlich Vitamin K₁. 401 Personen schlossen die dreijährige Studie ab. Mit zusätzlichem K₁ war der Anteil unvollständig carboxylierten Osteocalcins geringer. Bei der Veränderung der gemessenen Knochendichte ließ sich zwischen den Gruppen kein Unterschied nachweisen."
+    ],
+    "check": [
+      "Kannst du aus dem Unterschied beim Osteocalcin schließen, dass in der Gruppe mit zusätzlichem K₁ weniger Knochenbrüche auftraten?",
+      "Dafür müsstest du tatsächlich aufgetretene Brüche in beiden Gruppen bei vergleichbarer Beobachtungszeit erfassen und die Unsicherheit des Vergleichs angeben. Der gemessene Proteinanteil beantwortet eine andere Frage."
+    ],
+    "related": [
+      [
+        "Werkstoffkunde · Verbundwerkstoffe",
+        "Ein Verbund kann auf Zug und Druck anders reagieren als jeder seiner Bestandteile für sich. Auch die Orientierung der Fasern und ihre Verbindung mit der Mineralphase beeinflussen die Belastbarkeit."
+      ]
+    ],
+    "sources": [
+      [
+        "Endotext · Knochenmatrix, Zellen und Mineral",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279149/"
+      ],
+      [
+        "Vitamin K und die drei Glutamatstellen des Osteocalcins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907489/"
+      ],
+      [
+        "Booth et al. (2008) · Osteocalcin und Knochendichte über drei Jahre",
+        "https://pubmed.ncbi.nlm.nih.gov/18252784/"
+      ]
+    ]
+  },
+  {
+    "id": "reserves",
+    "short": "Vorräte an B₁₂ und K",
+    "title": "Warum kann ein wasserlösliches Vitamin länger reichen als ein fettlösliches?",
+    "lead": "Vitamin B₁₂ ist wasserlöslich. Trotzdem kann der Körper davon einen großen Vorrat im Verhältnis zu seinen täglichen Verlusten halten. Beim fettlöslichen Vitamin K₁ kann dieses Verhältnis deutlich kleiner sein.",
+    "body": "Betrachte einen Vorrat bis zu einer festgelegten Untergrenze. Wie viel steht zu Beginn zur Verfügung? Wie viel geht dem Körper nach Abzug aller Rückflüsse und Zugänge pro Tag verloren?",
+    "steps": [
+      [
+        "Warum B₁₂ im Körper bleibt",
+        "B₁₂ reist im Blut an Proteine wie Transcobalamin und Haptocorrin gebunden. Die Leber kann über Rezeptoren an Haptocorrin gebundenes B₁₂ aufnehmen. Sie hält einen großen Teil des Körpervorrats zurück. Selbst ein Teil des B₁₂, das mit der Galle in den Darm gelangt, kann an den Intrinsic Factor binden und über das Ileum zurückkehren. Nur der endgültige Verlust mindert den Vorrat."
+      ],
+      [
+        "Was beim Vitamin K anders ist",
+        "Der Vitamin-K-Zyklus in den Zellen stellt die aktive Form wieder her. Daneben wird ein Teil des Vitamins abgebaut. Abbauprodukte verlassen den Körper über die Galle oder den Urin. Besonders Phyllochinon wird vergleichsweise rasch umgesetzt und die Gewebe halten nur begrenzte Mengen vor. Für verschiedene Menachinone können die Verweilzeiten anders ausfallen."
+      ],
+      [
+        "Wie lange ein Molekül bleibt",
+        "Die mittlere Verweilzeit beschreibt, wie lange ein neu eingetretenes Molekül im betrachteten Vorrat bleibt. Bei gleichbleibendem Bestand und stetigem Austausch kannst du sie aus Bestand geteilt durch täglichen Abfluss abschätzen. Enthält ein Modellvorrat 100 Einheiten und verlassen ihn täglich fünf, ergibt das 100 / 5 = 20 Tage. Fließen täglich fünf nach, bleibt der Bestand dabei gleich."
+      ],
+      [
+        "Wann der Vorrat eine Grenze erreicht",
+        "Bei gleichbleibendem Nettoverlust ziehst du vom Anfangsbestand den gewünschten Rest ab und teilst die Differenz durch den Verlust pro Tag. Das Modell aus Kapitel 14 verfolgt hingegen markierte Moleküle. Es verliert in gleichen Zeitabschnitten jeweils den gleichen Anteil der verbliebenen Markierung. Die Menge, die pro Tag verschwindet, wird dort also immer kleiner."
+      ]
+    ],
+    "example": [
+      "Zwei erfundene Vorräte",
+      "Vorrat A und Vorrat B beginnen mit je 100 Einheiten. Die Vergleichsgrenze liegt bei 40. Bis dorthin können 60 Einheiten verloren gehen. A verliert netto zwei pro Tag und erreicht die Grenze nach 60 / 2 = 30 Tagen. B verliert sechs pro Tag und braucht 60 / 6 = 10 Tage. Die Zahlen dienen dem Modell und geben keine Zeit bis zu Beschwerden an."
+    ],
+    "check": [
+      "Ein dritter Vorrat enthält ebenfalls 100 Einheiten. Täglich fließen acht hinein und zehn endgültig ab. Wann erreicht er die Grenze von 40, wenn beide Raten gleich bleiben?",
+      "Der Nettoverlust beträgt 10 − 8 = 2 Einheiten pro Tag. Damit sind es wieder 60 / 2 = 30 Tage. Der große tägliche Abfluss allein lässt die Reichweite kürzer erscheinen, wenn du den Zugang übersiehst."
+    ],
+    "related": [
+      [
+        "Stoffbilanzen",
+        "Die Wahl der Grenze entscheidet, welche Wege du zählst. Ein Molekül in der Galle hat den Lebervorrat verlassen. Für eine Bilanz des gesamten Kreislaufs aus Leber und Darm ist es zunächst nur an einem anderen Ort."
+      ]
+    ],
+    "sources": [
+      [
+        "Vitamin B₁₂ · Transportproteine, Leber und Rückaufnahme aus der Galle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710864/"
+      ],
+      [
+        "NIH · Verteilung und Verluste von Vitamin K",
+        "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+      ],
+      [
+        "EFSA · Stoffwechsel von Phyllochinon und Menachinonen",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010012/"
+      ]
+    ]
+  }
+]

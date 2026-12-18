@@ -1,0 +1,283 @@
+{
+  "vitamin": [
+    "β-Carotin",
+    "Oben steht die Paprika für ein Lebensmittel, das Vitamin C enthält. Unten zeigt der zweite Pfeil eine chemische Umwandlung. Der Körper kann aus β-Carotin in der Karotte Vitamin A bilden."
+  ],
+  "families": [
+    "Jeder Eintrag führt zum Kapitel über das Vitamin. Rechts steht die Kapitelnummer. Die Namen stehen für einzelne Formen oder ganze Vitaminfamilien.",
+    "Wasserlöslich",
+    "Fettlöslich"
+  ],
+  "units": [
+    "10 g pro Feld",
+    "80 mg Vitamin C je 100 g",
+    "Jedes gelbe Feld zählt 10 g des erfundenen Lebensmittels. Darin stecken 8 mg Vitamin C. Alle drei Anzeigen unten beschreiben dieselbe Vitaminmenge."
+  ],
+  "polarity": [
+    "Vier OH-Gruppen",
+    "Ascorbinsäure · C₆H₈O₆",
+    "Jeder Strich steht für eine Bindung, zwei parallele Striche für eine Doppelbindung. Zähle die vier türkisen OH-Gruppen und die beiden übrigen Sauerstoffatome. Gezeigt ist die ungeladene Form ohne räumliche Details."
+  ],
+  "partition": [
+    "Öl · 100 mL",
+    "Wasser · 100 mL",
+    "Ein volles Feld entspricht 10 µg",
+    "Die Farbe zeigt die gelöste Menge in zwei gleich großen Flüssigkeitsphasen. Der Verteilungskoeffizient K teilt die Konzentration im Öl durch die im Wasser. Der Modellstoff ändert seine Ladung nicht."
+  ],
+  "enzymes": [
+    "Zwölf Bindungsstellen",
+    "Übrige Cofaktoren",
+    "Jeder Bügel steht für ein Enzym mit einer Bindungsstelle. Die gelben Cofaktoren binden im Modell so fest, dass wir eine Ablösung vernachlässigen. Eine besetzte Stelle allein garantiert noch keinen Umsatz."
+  ],
+  "carriers": [
+    "Vier Träger vor und nach den Runden",
+    "Ein gelbes Paar je Übertragung",
+    "Verfolge jede Zeile von links nach rechts. Ein Träger nimmt pro Runde zwei Elektronen auf und gibt sie wieder ab. Die Paare zählen abgeschlossene Übertragungen. Anfangs und am Ende sind dieselben vier Träger aufnahmebereit."
+  ],
+  "release": [
+    "Im Lebensmittel",
+    "Freigesetzt",
+    "In die Darmzellen gelangt",
+    "Ganze Breite · 100 Einheiten",
+    "Alle Balken beziehen sich auf die Ausgangsmenge. Der zweite Regler bezieht sich nur auf den freigesetzten Teil. Die Zahlen sind ein Rechenbeispiel."
+  ],
+  "micelles": [
+    "Freigesetzt",
+    "In gemischten Mizellen",
+    "In die Zellen gelangt",
+    "Ganze Breite · 80 Einheiten",
+    "Hier beginnt die Rechnung mit 80 freigesetzten Einheiten. Das Vitamin verlässt die Mizelle vor dem Eintritt in die Zelle. Die drei Balken zeigen aufeinanderfolgende Schritte für dieselbe Menge."
+  ],
+  "saturation": [
+    "Rate in nmol/min",
+    "Konzentration in µmol/L",
+    "Der Punkt folgt der berechneten Aufnahmerate. Die hellen Hilfslinien markieren die halbe Maximalrate. Die Zahlen beschreiben einen vereinfachten Transportweg mit frei gewählten Werten."
+  ],
+  "ileum": [
+    "Angebot · Skala bis 20",
+    "Rezeptorweg · Skala bis 2",
+    "Passiver Weg · Skala bis 0,2",
+    "Verschiedene Skalen beachten",
+    "Die Balken haben unterschiedliche Höchstwerte, damit der kleine passive Anteil sichtbar bleibt. Rechne mit frei gewählten Einheiten. Die Rechnung ist keine Dosierungsformel."
+  ],
+  "pools": [
+    "Blut",
+    "Gewebe",
+    "Ein Punkt entspricht 5 µg",
+    "Links begrenzen fünf Teilstriche ein Messvolumen bis 5 L. Rechts zählt nur die Menge im Gewebe. Jeder Punkt, den du ins Blut verschiebst, fehlt rechts. Die Punktgröße ist für die Rechnung ohne Bedeutung."
+  ],
+  "balance": [
+    "Aus der Nahrung aufgenommen",
+    "Verlust über Galle und andere Wege",
+    "Änderung · Null in der Mitte",
+    "Oben je 15 Einheiten · unten −15 bis +15",
+    "Gelb zeigt den Teil der Galleabgabe, der nicht zurückkehrt. Violett zählt fünf weitere verlorene Einheiten. Unten liegt ein Zuwachs rechts und ein Verlust links vom Nullstrich."
+  ],
+  "turnover": [
+    "Markierte Einheiten",
+    "Zeit in Tagen",
+    "Die Kurve verfolgt nur die anfangs markierten Moleküle. Im Modell kommt keine neue Markierung hinzu. Unmarkierte Moleküle könnten den Vorrat gleichzeitig auffüllen."
+  ],
+  "thiamin": [
+    "Pyruvat",
+    "Acetyl",
+    "Ein Kreis pro Kohlenstoffatom",
+    "Jede Zeile zeigt die Kohlenstoffbilanz einer Umsetzung. Zwei C-Atome des Pyruvats bleiben in der Acetylgruppe, das dritte verlässt den Komplex als CO₂. Sauerstoff und weitere Reaktionspartner sind ausgeblendet."
+  ],
+  "riboflavin": [
+    "Verfolge die vier Kohlenstoffatome des Succinats und den Zustand des gebundenen FAD.",
+    [
+      "Succinat",
+      "Fumarat",
+      "Elektronen zum Ubichinon",
+      "FAD bleibt am Enzym"
+    ],
+    [
+      "Vorher",
+      "Die vier hellen Kreise stehen für Kohlenstoffatome. Gelb sind nur die beiden Wasserstoffatome, die im nächsten Schritt abgegeben werden."
+    ],
+    [
+      "Aufnahme",
+      "Zwischen den mittleren C-Atomen entsteht eine Doppelbindung. FAD nimmt zwei Elektronen und zwei Protonen auf. Es liegt nun als FADH₂ vor."
+    ],
+    [
+      "Abgabe",
+      "Die Elektronen gelangen über weitere Zentren des Enzyms zum Ubichinon. FAD kann erneut Elektronen aufnehmen."
+    ]
+  ],
+  "niacin": [
+    "NAD⁺ zu Beginn",
+    "Erneut verfügbares NAD⁺",
+    "Verarbeitete Glukosemoleküle",
+    "Jede Reihe hat sechs Plätze",
+    "Jedes erneut verfügbare NAD⁺ stammt aus einem der sechs anfänglichen Träger. Im Versuch kann jeder davon höchstens einmal zurückgewonnen werden. Am Ende sind alle sechs zu NADH reduziert."
+  ],
+  "pantothenate": [
+    "Kohlenstoffbilanz",
+    "Acetylgruppe",
+    "Oxalacetat",
+    "Citrat · sechs C-Atome",
+    "Die beiden türkisfarbenen C-Atome bringt Acetyl-CoA mit. Coenzym A wird wieder frei. Die Anordnung der Punkte zählt nur die Herkunft der C-Atome und zeigt keine Strukturformel."
+  ],
+  "pyridoxine": [
+    "Alanin gibt eine Aminogruppe ab",
+    "α-Ketoglutarat nimmt sie auf",
+    "Gelb · übertragene Gruppe",
+    "Lies jede Spalte von oben nach unten. Ein gelber Punkt vor und nach dem Pfeil steht für dieselbe Gruppe. Wir zählen den maximalen Umsatz in einer Richtung und blenden die Rückreaktion aus."
+  ],
+  "biotin": [
+    "Pyruvat",
+    "Oxalacetat",
+    "Jede Umsetzung kostet ein ATP",
+    "Sechs Pyruvatmoleküle stehen bereit. Bei jeder Umsetzung ergänzt ein C-Atom aus Hydrogencarbonat die drei gelben C-Atome. Dunkle Dreiergruppen bleiben unverändert."
+  ],
+  "folate": [
+    "dUMP",
+    "Beladene Folatträger",
+    "Gebildetes dTMP",
+    "Gelb · übertragbares C-Atom",
+    "Pro Spalte kann ein Baustein ein C-Atom erhalten. Gezählt wird eine einzelne Runde ohne erneutes Beladen der Träger. Die übrigen Atome sind ausgeblendet."
+  ],
+  "cobalamin": [
+    "Vergleiche, was mit dem Kohlenstoff bei den beiden B₁₂-abhängigen Reaktionen passiert.",
+    [
+      [
+        "5-Methyl-THF gibt CH₃ ab",
+        "B₁₂ trägt die Methylgruppe",
+        "Homocystein übernimmt CH₃",
+        "Methionin entsteht"
+      ],
+      [
+        "Methylmalonyl-CoA",
+        "Adenosylcobalamin hilft",
+        "C-Gerüst wird umgeordnet",
+        "Succinyl-CoA entsteht"
+      ]
+    ],
+    [
+      "Übertragen",
+      "Die Methylgruppe wechselt von einem Folat über B₁₂ auf Homocystein. Das Folat kann als THF wieder andere Kohlenstoffeinheiten aufnehmen."
+    ],
+    [
+      "Umlagern",
+      "Die Kohlenstoffatome der gebundenen Gruppe bleiben erhalten. Sie sind im Produkt anders verknüpft. Hier wird keine Methylgruppe aus dem Folat benötigt."
+    ]
+  ],
+  "ascorbate": [
+    "Ausschnitt einer Kollagenkette",
+    "Ascorbat",
+    "Die gelbe Stelle steht für einen Prolinrest. Ein Enzym ergänzt dort eine OH-Gruppe. Ascorbat kann das Eisen im Enzym wieder in die benötigte Form Fe²⁺ bringen. Der Sauerstoff der OH-Gruppe stammt aus O₂."
+  ],
+  "retinol": [
+    "Vergleiche die beiden Kettenabschnitte links und rechts der Doppelbindung.",
+    [
+      "11-cis-Retinal",
+      "all-trans-Retinal",
+      "Ausschnitt um C11 und C12"
+    ],
+    [
+      "Vor dem Lichtreiz",
+      "Die benachbarten Kettenteile liegen auf derselben Seite der Doppelbindung. Die Farben helfen dir, sie beim Wechsel wiederzufinden."
+    ],
+    [
+      "Nach dem Lichtreiz",
+      "Die Kettenteile liegen nun auf gegenüberliegenden Seiten. Die Zeichnung hebt nur die entscheidende Änderung hervor. Es sind dieselben Atome."
+    ]
+  ],
+  "calciferol": [
+    "Masse · Skala bis 25 µg",
+    "Aktivität · Skala bis 1 000 IE",
+    "1 µg Vitamin D entspricht 40 IE",
+    "Beide Balken zeigen dieselbe Menge Vitamin D in zwei Einheiten. Die Skalen reichen gleich weit. Für andere Vitamine gilt dieser Faktor nicht."
+  ],
+  "tocopherol": [
+    "Das Peroxylradikal LOO• erhält ein H-Atom. Wo bleibt das ungepaarte Elektron?",
+    [
+      "Neues Lipidradikal",
+      "Tocopheroxylradikal"
+    ],
+    [
+      "Vom Lipid",
+      "Das Nachbarlipid LH gibt ein H-Atom ab. Sein Rest L• kann mit Sauerstoff reagieren und die Kette fortsetzen."
+    ],
+    [
+      "Vom Vitamin E",
+      "α-Tocopherol, hier TocOH, gibt das H-Atom ab. Sein Radikal TocO• ist stabiler und setzt die Kettenreaktion weit weniger leicht fort."
+    ]
+  ],
+  "quinone": [
+    "Fünf Stellen je Modellprotein",
+    "Gelb · zusätzlicher Kohlenstoff",
+    "Jede Zeile stellt ein Protein dar. Pro markierter Stelle kommt ein C-Atom aus CO₂ hinzu. Die Anzahl der Einsätze von Vitamin K ist größer als die Zahl der nötigen Moleküle, wenn sie wiederverwendet werden."
+  ],
+  "network": [
+    "Drei Beiträge zum Knochen",
+    "Kollagen verändern",
+    "Calciumaufnahme fördern",
+    "Osteocalcin verändern",
+    "Was misst eine Studie davon?",
+    "Die Pfeile zeigen je einen Wirkweg. Ob sich ein Messwert für Osteocalcin, die Knochendichte oder die Zahl der Knochenbrüche ändert, sind verschiedene Fragen."
+  ],
+  "reserves": [
+    "Einheiten im Vorrat",
+    "Zeit bis zur Grenze in Tagen",
+    "Beide Vorräte starten bei 100. Gelb mit Quadrat zeigt A, Türkis mit Kreis B. Die Linien enden bei 40 Einheiten. Die frei gewählten Verluste sind pro Tag konstant und stehen für keine bestimmten Vitamine."
+  ],
+  "retention": [
+    "Gewicht nach dem Garen · bis 200 g",
+    "Gehalt · bis 80 mg je 100 g",
+    "Ganze gegarte Portion · bis 100 mg",
+    "Zu Beginn · 200 g mit 50 mg je 100 g",
+    "Du untersuchst nur das gegarte Lebensmittel. Ein Verlust an Wasser kann den Wert pro 100 g erhöhen, während die Vitaminmenge in der Portion sinkt."
+  ],
+  "label": [
+    "Getränk",
+    "Anteil am NRV",
+    "Links siehst du die Trinkmenge, rechts den Anteil des EU-Referenzwerts für Vitamin C. Die türkisfarbene Linie rechts steht für 100 %. Die Zahlen unten zeigen jeweils das Skalenende."
+  ],
+  "equivalents": [
+    "Vitamin-A-Aktivität",
+    "Ein Abschnitt · 100 µg RAE",
+    "Hellblau · Retinol",
+    "Gelb · β-Carotin aus Lebensmitteln",
+    "Türkis · α-Carotin aus Lebensmitteln",
+    "Die drei Beiträge werden erst nach der Umrechnung addiert. Beide Carotine stammen hier aus Lebensmitteln. Die Balkenlängen zeigen die berechnete Aktivität."
+  ],
+  "reference": [
+    "Verteilung des Bedarfs im Modell",
+    "Bedarf in mg pro Tag",
+    "Die schattierte Fläche links der gelben Grenze entspricht dem Anteil der Personen, deren Bedarf die eingestellte Zufuhr deckt. Die Modellgruppe hat einen mittleren Bedarf von 50 mg und eine Standardabweichung von 5 mg pro Tag."
+  ],
+  "biomarkers": [
+    "Gesamte Gruppe · 1 000 Personen",
+    "Nur positive Ergebnisse · 100 %",
+    "Türkis · richtig positiv",
+    "Gelb · falsch positiv",
+    "Oben sind außerdem die falsch negativen Ergebnisse violett und die richtig negativen dunkel. Unten bilden nur die positiven Ergebnisse den Nenner. Sensitivität und Spezifität betragen im fiktiven Beispiel je 90 %."
+  ],
+  "limits": [
+    "Vitamin B₆ aus allen Quellen in mg/d",
+    "Hellblau · 2 mg aus Lebensmitteln",
+    "Gelb · Produkt A",
+    "Türkis · Produkt B",
+    "Der Strich markiert die tolerierbare obere Zufuhrmenge der EFSA für Erwachsene. Die Rechnung vergleicht eine langfristige tägliche Zufuhr mit dieser Grenze. Sie bestimmt weder den Bedarf noch eine individuelle Wirkung."
+  ],
+  "evidence": [
+    "Vergleiche die gezählten Personen mit der veröffentlichten Analyse der Zeit bis zum ersten Bruch.",
+    [
+      "Vitamin D₃",
+      "Placebo",
+      "Beide Balken von 0 bis 10 %",
+      "Hazard Ratio · 95-%-Konfidenzintervall",
+      "0,98 · Intervall von 0,89 bis 1,08"
+    ],
+    [
+      "Personen",
+      "Gezählt wird jede Person mit mindestens einem neuen Bruch genau einmal. Diese Anteile berücksichtigen weder die individuelle Beobachtungszeit noch den Zeitpunkt des ersten Bruchs."
+    ],
+    [
+      "Zeit bis zum Bruch",
+      "Der Punkt zeigt die geschätzte Hazard Ratio. Das Intervall schließt 1 ein. Die Studie weist damit keinen statistisch eindeutigen Unterschied nach. Das beweist keine identische Wirkung."
+    ]
+  ]
+}

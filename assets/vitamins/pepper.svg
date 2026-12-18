@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 250">
+  <defs>
+    <linearGradient id="paprika-red" x1="0" y1="0" x2=".82" y2="1">
+      <stop stop-color="#ffb562"/><stop offset=".18" stop-color="#ff6441"/>
+      <stop offset=".55" stop-color="#db362e"/><stop offset=".84" stop-color="#982335"/><stop offset="1" stop-color="#67192b"/>
+    </linearGradient>
+    <radialGradient id="paprika-lobe" cx=".28" cy=".2" r=".92">
+      <stop stop-color="#ff9e59"/><stop offset=".36" stop-color="#fc5834"/>
+      <stop offset=".76" stop-color="#eb322e"/><stop offset="1" stop-color="#a91e32"/>
+    </radialGradient>
+    <linearGradient id="paprika-stem" x1=".2" y1=".1" x2=".9" y2=".7">
+      <stop stop-color="#d8e994"/><stop offset=".44" stop-color="#9cbd56"/><stop offset="1" stop-color="#38683e"/>
+    </linearGradient>
+  </defs>
+  <g id="pepper" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 65C77 39 40 38 20 64C0 90 13 130 23 162C34 200 27 225 55 232Q69 235 78 228C94 249 123 241 132 223C149 232 171 216 173 189C177 144 202 97 185 70C171 45 147 47 127 56Q110 47 92 65Z" fill="url(#paprika-red)" stroke="#ff996c" stroke-width="2"/>
+    <path d="M109 73C128 48 164 47 175 79Q184 114 162 169C155 189 158 218 136 219C122 210 147 126 109 73Z" fill="url(#paprika-lobe)"/>
+    <path d="M46 69C20 87 36 133 45 161Q50 171 49 201Q50 231 75 225C55 197 82 110 46 69Z" fill="#ff7440" opacity=".45"/>
+    <path d="M70 83C96 58 128 76 139 98Q151 124 136 190C133 225 112 247 89 230C74 218 77 191 68 147C61 113 55 98 70 83Z" fill="url(#paprika-lobe)"/>
+    <path d="M65 70Q83 48 91 61C89 29 116 5 139 9L145 23C115 29 114 45 113 59Q132 52 151 73Q128 65 124 74L127 87Q113 71 101 75L85 86L88 72Q76 68 65 70Z" fill="url(#paprika-stem)" stroke="#d1d680" stroke-width="1.7"/>
+    <g fill="none" stroke="#ffe0a2">
+      <path d="M26 112Q16 68 54 57M78 109Q76 92 92 88M141 65Q157 62 165 80" stroke-width="5" opacity=".65"/>
+      <path d="M38 138L34 127M84 160Q80 143 80 125M171 92L171 101M103 60Q100 30 134 16" stroke-width="2.5" opacity=".7"/>
+    </g>
+    <path d="M63 101C60 148 80 185 73 216M145 116C151 142 134 188 135 205" stroke="#831e28" stroke-width="3" opacity=".5" fill="none"/>
+  </g>
+</svg>
