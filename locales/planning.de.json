@@ -237,7 +237,30 @@
       "updated": "Speiseplan, Zutatenliste und Bilanz aktualisiert.",
       "perBasket": "Menge pro Person (g)",
       "eggNote": "55 g je Ei",
-      "day": "Tag"
+      "day": "Tag",
+      "everyday": {
+        "pasta": "Alltagsküche I – Pasta",
+        "potatoes": "Alltagsküche II – Kartoffeln & Fisch",
+        "stew": "Alltagsküche III – Eintopf",
+        "bake": "Alltagsküche IV – Auflauf"
+      },
+      "components": {
+        "sauce": "Sugo",
+        "potatoes": "Kartoffeln",
+        "stew": "Gulasch",
+        "bake": "Auflauf"
+      },
+      "componentStart": "{part} für Tag {days} mitkochen",
+      "componentNext": "{part} für Tag {days} mitkochen",
+      "componentSaved": "{part} von Tag {day}",
+      "dayJoin": " und ",
+      "cookToday": "Heute zubereiten",
+      "included": "Schon vorbereitet",
+      "sharedHelp": "Die rechte Spalte zeigt die gesamte Zubereitungsmenge. Teile das Vorgekochte gleichmäßig auf die Tage auf.",
+      "useHelp": "Die vorgekochten Zutaten sind in der Menge vom ersten Kochtag enthalten. Die Nährwerte zählen für heute.",
+      "everydayText": "3 Tage mit Hafermüsli, einer warmen Mahlzeit, Käsebrot mit Salat und Rohkost mit Kräutertopfen. Die Portionen orientieren sich im Dreitagesmittel an {percent} % der Profilenergie.",
+      "warmPreview": "Mittagessen · 3 Tage",
+      "otherPasta": "Weitere Nudeln"
     }
   },
   "title": "Nahrungsplanung – Labor 13 – Ernährung",
@@ -334,9 +357,9 @@
   "preview": "Vorschau · Tag 1",
   "veganNote": "Die DGE empfiehlt bei veganer Ernährung ein Vitamin-B₁₂-Präparat. Präparate sind in der Bilanz nicht enthalten.",
   "mealHint": "Öffne eine Mahlzeit, um das Rezept anzusehen, Mengen zu ändern oder das Gericht zu tauschen. Alle Nährwerte gelten pro Person.",
-  "batchNote": "Beim Vorkochen die zweite Portion rasch in flachen Behältern abkühlen, gekühlt lagern und am nächsten Tag überall mindestens zwei Minuten auf 70 °C oder mehr erhitzen.",
+  "batchNote": "Vorgekochte Portionen in flachen Behältern rasch abkühlen, möglichst bei 5 °C lagern und innerhalb von zwei bis drei Tagen essen oder einfrieren. Beim Aufwärmen überall mindestens zwei Minuten auf mindestens 70 °C erhitzen. Rohkost und Kräuter erst vor dem Essen untermischen.",
   "mealMethod": "Wie entsteht der Speiseplan?",
-  "menuMethod": "Die Auswahl kombiniert Frühstück, Mittagessen, Abendessen und eine Zwischenmahlzeit. „Wenig Fleisch“ plant je ein Fleisch- und ein Fischgericht ein. Vegetarische Rezepte verzichten auf beides. Bei wenig Zeit oder kleinem Budget kannst du für den nächsten Tag mitkochen. Die Auswahl bevorzugt Zutaten, die du schon für andere Gerichte brauchst. Budgetstufen und Zeiten sind Schätzungen. Prüfe bei Bedarf Allergene und die Zutaten auf der Packung, etwa die Art des Labs bei Käse.",
+  "menuMethod": "Die vier Vorlagen der Alltagsküche kombinieren feste Gerichte für drei Tage. Öffne eine Mahlzeit, um die Mengen für die gemeinsame Zubereitung zu sehen. Bei der eigenen Auswahl plant „Wenig Fleisch“ je ein Fleisch- und ein Fischgericht ein. Vegetarische Rezepte verzichten auf beides. Bei wenig Zeit oder kleinem Budget kannst du für den nächsten Tag mitkochen. Die Auswahl bevorzugt Zutaten, die du schon für andere Gerichte brauchst. Budgetstufen und Zeiten sind Schätzungen. Prüfe bei Bedarf Allergene und die Zutaten auf der Packung, etwa die Art des Labs bei Käse.",
   "menuPortions": "Die Portionen orientieren sich an der Energie im Referenzprofil. Die Beispiele für Abnehmen und Zunehmen verwenden 90 % und 110 % dieses Werts. Beim Erstellen bleiben die Mengen zwischen 65 % und 165 % des Grundrezepts, auf ganze Gramm und ganze Eier gerundet. Das sind Rechenbeispiele für Erwachsene. Sie gewährleisten weder eine Gewichtsänderung noch die Deckung aller Nährstoffe. Die Bilanz vergleicht weiterhin mit dem Referenzprofil. Manuelle Ergänzungen erscheinen nur in der Zutatenliste, der Bilanz und der Einkaufsliste.",
   "mealMassNote": "Die Zutatenliste zeigt den Bedarf des Haushalts. Mengenfelder und Ergänzungen gelten pro Person für den gesamten Zeitraum. Ändere die Rezeptmengen im Speiseplan.",
   "foodColumn": "Lebensmittel",
@@ -349,5 +372,8 @@
   "baseRecipe": "Grundrezept laden",
   "removeMeal": "Mahlzeit entfernen",
   "densitySource": "FAO/INFOODS · Dichte von Lebensmitteln",
-  "drinkSource": "Anton Paar · Pflanzendrinks, Tabelle 2"
+  "drinkSource": "Anton Paar · Pflanzendrinks, Tabelle 2",
+  "presetLabel": "Vorlage · Eigene Auswahl oder Alltagsküche",
+  "flexible": "Eigene Auswahl",
+  "presetGroup": "Alltagsküche · 3 Tage"
 }

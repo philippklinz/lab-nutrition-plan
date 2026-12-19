@@ -237,7 +237,30 @@
       "updated": "Meal plan, ingredient list and balance updated.",
       "perBasket": "Amount per person (g)",
       "eggNote": "55 g per egg",
-      "day": "Day"
+      "day": "Day",
+      "everyday": {
+        "pasta": "Everyday Cooking I – Pasta",
+        "potatoes": "Everyday Cooking II – Potatoes & Fish",
+        "stew": "Everyday Cooking III – Stew",
+        "bake": "Everyday Cooking IV – Casserole"
+      },
+      "components": {
+        "sauce": "Sauce",
+        "potatoes": "Potatoes",
+        "stew": "Stew",
+        "bake": "Pasta bake"
+      },
+      "componentStart": "{part} for today and days {days}",
+      "componentNext": "{part} for today and day {days}",
+      "componentSaved": "{part} from day {day}",
+      "dayJoin": " and ",
+      "cookToday": "Prepare today",
+      "included": "Prepared earlier",
+      "sharedHelp": "The last column shows how much to prepare. Divide the batch evenly between days.",
+      "useHelp": "The batch ingredients were counted on the cooking day. Their nutrients count towards today.",
+      "everydayText": "3 days with muesli, a hot lunch, a cheese sandwich with salad and raw vegetables with herb quark. Over the three days, portions average about {percent}% of the energy in your profile.",
+      "warmPreview": "Lunch · 3 days",
+      "otherPasta": "Other pasta"
     }
   },
   "title": "Food planning – Lab 13 – Nutrition",
@@ -334,9 +357,9 @@
   "preview": "Preview · Day 1",
   "veganNote": "The DGE recommends a vitamin B₁₂ supplement for a vegan diet. The balance excludes supplements.",
   "mealHint": "Open a meal to see the recipe, adjust amounts or swap dishes. All nutrient values are per person.",
-  "batchNote": "For batch cooking, cool the second portion quickly in shallow containers, refrigerate it and reheat it throughout to at least 70 °C for two minutes the next day.",
+  "batchNote": "Cool cooked portions quickly in shallow containers. Refrigerate at about 5 °C and eat within two to three days or freeze. Reheat throughout to at least 70 °C for two minutes. Add raw vegetables and herbs just before eating.",
   "mealMethod": "How are the meals chosen?",
-  "menuMethod": "Each day includes breakfast, lunch, dinner and a snack. “Less meat” includes one meat dish and one fish dish per plan. Vegetarian meals exclude both. For lower budgets or less cooking, some dinners also cover lunch the next day. The planner favours ingredients used in other meals. Budget tiers and times are estimates. Check ingredients for allergens and dietary needs, including the type of rennet in cheese.",
+  "menuMethod": "The four Everyday Cooking templates use set menus for three days. Open a meal to see how much to prepare in advance. With a custom selection, “Less meat” includes one meat dish and one fish dish per plan. Vegetarian meals exclude both. For lower budgets or less cooking, some dinners also cover lunch the next day. The planner favours ingredients used in other meals. Budget tiers and times are estimates. Check ingredients for allergens and dietary needs, including the type of rennet in cheese.",
   "menuPortions": "Portions use the energy value in the reference profile. The weight loss and weight gain examples use 90% and 110% of that value. Automatic sizes stay between 65% and 165% of the base recipe, rounded to whole grams and whole eggs. These examples for adults cannot guarantee a change in weight or adequate intake. The balance still uses your reference profile. Manual additions appear in the ingredient list, balance and shopping list only.",
   "mealMassNote": "The ingredient list shows the quantities needed for the whole household. Enter amounts and additions per person for the full period. Edit the quantities required by recipes in the meal plan.",
   "foodColumn": "Food",
@@ -349,5 +372,8 @@
   "baseRecipe": "Use base recipe",
   "removeMeal": "Remove meal",
   "densitySource": "FAO/INFOODS · Food density",
-  "drinkSource": "Anton Paar · Plant drinks, table 2"
+  "drinkSource": "Anton Paar · Plant drinks, table 2",
+  "presetLabel": "Template · Custom selection or Everyday Cooking",
+  "flexible": "Custom selection",
+  "presetGroup": "Everyday Cooking · 3 days"
 }

@@ -102,7 +102,7 @@ test('household portions and example packs affect purchases only', () => {
 });
 
 test('both basket files and edited generated schedules round-trip with recalculated references', () => {
-  const recipes = ['breakfast', 'snacks', 'vegan', 'mixed'].flatMap(data);
+  const recipes = ['breakfast', 'snacks', 'vegan', 'mixed', 'everyday'].flatMap(data);
   const base = model.create();
   base.profile.kcal = 2150;
   base.name = 'Plan Ä';
@@ -146,4 +146,90 @@ test('v2 imports reject incompatible settings, recipes, ingredients and incomple
   invalid({ ...plan, items: plan.items.slice(1) });
   item(plan, 'C133000').grams--;
   invalid(plan);
+});
+
+const everyday = data('everyday');
+const catalog = new Map(everyday.map(recipe => [recipe.id, recipe]));
+function template(preset, people = 1, goal = 'maintain') {
+  const options = schedule.settings({ people, goal }, preset);
+  return meals.build(model.create(), options, everyday, db, 2200, model.maxGrams);
+}
+
+test('the four three-day templates have a common base, one fish lunch and one turkey lunch per rotation', () => {
+  const rotation = {
+    pasta: ['spaghetti-sugo', 'fusilli-sugo', 'fusilli-sugo'],
+    potatoes: ['trout-spinach-potatoes', 'spinach-potatoes-eggs', 'fried-potatoes-eggs'],
+    stew: Array(3).fill('white-bean-goulash'),
+    bake: ['turkey-pasta-bake', 'broccoli-pasta-bake', 'broccoli-pasta-bake']
+  };
+  assert.deepEqual(Object.keys(schedule.everyday), Object.keys(rotation));
+  const common = template('pasta').menu.meals.map(row => [0, 2, 3].map(i => row[i].recipe));
+  assert.equal(common[0][1], 'cheese-bread-cucumber');
+  for (const [preset, lunches] of Object.entries(rotation)) {
+    for (const [goal, multiplier] of Object.entries(schedule.portions)) {
+      const single = template(preset, 1, goal);
+      for (const people of [1, 2, 3]) {
+        const plan = template(preset, people, goal);
+        assert.equal(plan.days, 3);
+        assert.equal(plan.menu.preset, preset);
+        assert.deepEqual(plan.menu.meals.map(row => row[1].recipe), lunches);
+        assert.deepEqual(plan.menu.meals.map(row => [0, 2, 3].map(i => row[i].recipe)), common);
+        assert.deepEqual(plan.items, single.items);
+        const energy = plan.menu.meals.flat().reduce((sum, meal) => sum + schedule.energy(db, meal.ingredients), 0);
+        assert.ok(Math.abs(energy / 3 - 2200 * multiplier) < 50);
+        assert.ok(Math.abs(energy - model.balance(db, plan)[0].total) < 1e-6);
+        assert.deepEqual(model.decode(model.encode(plan, db, everyday), db, everyday), plan);
+      }
+    }
+  }
+});
+
+test('preparation groups count only shared ingredients and rebuild when a portion changes', () => {
+  for (const [preset, key, fresh] of [
+    ['pasta', 'H730000', 'E401000'], ['potatoes', 'K110100', 'T422112'],
+    ['stew', 'H740902', null], ['bake', 'G312200', 'V486100']
+  ]) {
+    const plan = template(preset);
+    const group = (p, day) => meals.preparation(p.menu, catalog, day, 1);
+    const first = group(plan, 0);
+    assert.deepEqual([first.first, first.last], [0, 2]);
+    assert.deepEqual(group(plan, 2), first);
+    assert.ok(first.codes.has(key));
+    assert.ok(!first.codes.has(fresh));
+    const portion = structuredClone(plan.menu.meals[0][1]);
+    const grams = code => portion.ingredients.find(pair => pair[0] === code);
+    assert.equal(item(plan, key).grams, 3 * grams(key)[1]);
+    if (fresh) {
+      grams(fresh)[1]++;
+      assert.deepEqual(group(edit(plan, 0, 1, portion), 0), first);
+    }
+    grams(key)[1]++;
+    const edited = edit(plan, 0, 1, portion);
+    assert.equal(group(edited, 0), null);
+    assert.equal(group(edited, 2).first, 1);
+    assert.equal(item(edited, key).grams, item(plan, key).grams + 1);
+    const gap = edit(plan, 1, 1, null);
+    assert.equal(group(gap, 0), null);
+    assert.equal(group(gap, 2), null);
+  }
+});
+
+test('dry pasta contributes once to the balance and packs are rounded separately by shape', () => {
+  const plan = template('pasta', 2);
+  const grams = item(plan, 'E401000').grams;
+  const packs = meals.pastaPurchases(plan.menu, catalog, grams, data('packs').E401000);
+  assert.deepEqual(packs.map(p => p.shape), ['Spaghetti', 'Fusilli']);
+  assert.equal(packs[1].needed, packs[0].needed * 2);
+  assert.equal(packs[0].needed + packs[1].needed, 2 * grams);
+  for (const pack of packs) assert.equal(pack.buy, Math.ceil(pack.needed / 500) * 500);
+});
+
+test('a saved template accepts meal edits but rejects forged template names and incompatible settings', () => {
+  const plan = edit(template('stew'), 1, 3, serving(catalog.get('creamy-cucumber-salad')));
+  assert.deepEqual(model.decode(model.encode(plan, db, everyday), db, everyday), plan);
+  for (const preset of ['potatoes', 'unknown', '__proto__', null, ['stew'], '']) {
+    const file = { ...plan, menu: { ...plan.menu, preset } };
+    assert.throws(() => model.decode(JSON.stringify(file), db, everyday), /menu/);
+  }
+  assert.throws(() => schedule.settings({}, 'unknown'), /settings/);
 });

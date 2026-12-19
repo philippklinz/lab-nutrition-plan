@@ -475,13 +475,20 @@ population references discussed in [Lab 11](11_requirements.html).
 
 ### Planning meals
 
-Choose a pattern, goal, duration, household size, budget and cooking effort.
-Review the first day and create the plan. Days are numbered so that a plan
+Choose a custom menu or one of four **Everyday Cooking** templates.
+For a custom menu, choose the pattern, goal, duration, household size, budget
+and cooking effort. Preview the first day and create the plan. Days are numbered so that a plan
 can start on any date. Each day has breakfast, lunch, dinner and a snack.
 Open a dish for its recipe, preparation time, quantities and nutrient estimate.
 Change the grams per person, swap the recipe, remove the meal or fill an empty slot.
 
-- The [scheduler](meal-schedule.js) selects from 75 bilingual recipes.
+- Everyday Cooking previews three lunches. Pasta pairs fresh spaghetti and
+  fusilli with a shared sauce. Potatoes & Fish cooks the potatoes ahead and
+  serves trout on day 1. Stew makes three portions of potato and white bean
+  goulash. Casserole adds turkey separately on day 1. The templates share
+  breakfast, supper and snack recipes. Portions scale together using the
+  three-day energy average. You can edit each serving after generation.
+- The [scheduler](meal-schedule.js) selects from 95 bilingual recipes.
   Mixed menus include meat and fish. Less meat schedules one meal with meat
   and one with fish. Vegetarian menus exclude both. Vegan menus use plant
   recipes only. Check actual products for ingredients and allergens.
@@ -490,6 +497,11 @@ Change the grams per person, swap the recipe, remove the meal or fill an empty s
   the preceding day. Economical or minimal-cooking menus pair a cooked dinner
   with lunch on the following day. The dinner shows the combined quantities.
   Editing either portion independently can split the pair.
+- Consecutive meals in the same slot can share a cooked component for up
+  to three days. The recipe shows how much to cook on the first day and
+  what to prepare fresh on later days. Changing a shared amount splits
+  the batch. Changing a fresh ingredient keeps the batch together.
+  Follow the [BfR guidance on preparation and storage](https://www.bfr.bund.de/presseinformation/vorkochen-fuer-mehrere-tage/).
 - The three goals use 100%, 90% or 110% of the profile energy for example
   portions. Automatic sizing is limited to 65–165% of the base recipe,
   rounded to whole grams and whole eggs. These are illustrative settings.
@@ -503,6 +515,9 @@ The [basket calculation](meal-plan.js) sums each ingredient by BLS code.
 The menu shows only its scheduled meals. The basket and nutrient balance also
 include manual additions. An edit preserves extra amounts and clears a shopping
 check mark when the required quantity changes.
+Spaghetti and fusilli use the same BLS code for dry pasta. The shopping
+list shows each shape and rounds packs separately. The nutrient balance
+uses the summed edible grams.
 
 ### The basket and shopping list
 
@@ -566,6 +581,8 @@ profile and notes too.
 
 Manual baskets keep the original version 1 format. Version 2 includes the
 presets, energy basis at generation, household size and edited servings.
+Everyday Cooking menus add an optional `menu.preset` ID. Preparation groups
+are derived from the current servings on each load and edit.
 Each slot stores the recipe ID and per-person ingredient amounts, or null for
 an empty slot. The difference between basket totals and recipe requirements
 represents manual additions. Both editions resolve the same IDs locally.

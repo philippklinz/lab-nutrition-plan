@@ -12,6 +12,10 @@
   const mass = grams => fmt(grams) + ' g';
   const dayText = days => days + ' ' + (days === 1 ? t.day : t.days);
   const itemName = code => db.foods.get(code)[lang];
+  const recipes = new Map(t.recipes.map(recipe => [recipe.id, recipe]));
+  const varieties = item => item.code === 'E401000'
+    ? MealPlan.pastaPurchases(plan.menu, recipes, item.grams, t.packs[item.code]) : [];
+  const varietyLabel = part => (part.shape || t.meals.otherPasta) + ' ' + mass(part.needed);
   const byCode = code => plan.items.find(item => item.code === code);
   const attention = ['aboveRange', 'aboveLimit', 'safe', 'ul', 'surplus'];
   let db, board, plan = model.create(), rows, pending, dirty = false;
@@ -205,6 +209,7 @@
         remove.disabled = item.grams === minimum;
         subline.textContent = plan.menu
           ? [t.meals.household + ' ' + mass(item.grams * people()),
+             ...varieties(item).map(varietyLabel),
              minimum && item.grams > minimum ? t.meals.fromPlan + ' ' + mass(minimum * people()) : '',
              item.grams > minimum ? t.meals.extra + ' ' + mass((item.grams - minimum) * people()) : '']
             .filter(Boolean).join(' · ')
@@ -491,7 +496,8 @@
 
   function showShopping() {
     const list = $('shop-items');
-    $('shop-name').textContent = [plan.name || $('plan-name').placeholder, dayText(plan.days), household()].join(' · ');
+    const template = t.meals.everyday[plan.menu?.preset];
+    $('shop-name').textContent = [plan.name || template || $('plan-name').placeholder, dayText(plan.days), household()].join(' · ');
     list.replaceChildren();
     function progress() {
       $('shop-count').textContent = plan.items.filter(item => item.checked).length + ' / ' + plan.items.length + ' ' + t.checked;
@@ -510,7 +516,10 @@
         changed();
         progress();
       });
-      check.append(input, el('span', '', itemName(item.code)));
+      const parts = varieties(item);
+      const description = el('span', '', itemName(item.code));
+      for (const part of parts) description.append(el('small', '', varietyLabel(part)));
+      check.append(input, description);
       const note = el('input', 'mo-input');
       const printed = el('span', 'print-note', item.note);
       note.type = 'text';
@@ -527,7 +536,14 @@
       const needed = el('strong', '', mass(purchase.needed));
       const unit = purchase.unit === 'egg' ? t.meals.egg : purchase.unit;
       const buy = el('strong', '', purchase.count ? fmt(purchase.buy) + ' ' + unit : mass(purchase.needed));
-      if (purchase.count) buy.append(el('small', '', purchase.count + ' × ' + fmt(purchase.size) + ' ' + unit));
+      if (parts.length > 1) {
+        buy.textContent = mass(parts.reduce((sum, part) => sum + part.buy, 0));
+        for (const part of parts) {
+          buy.append(el('small', '', (part.shape || t.meals.otherPasta) + ' · ' + part.count + ' × ' + mass(part.size)));
+        }
+      } else if (purchase.count) {
+        buy.append(el('small', '', purchase.count + ' × ' + fmt(purchase.size) + ' ' + unit));
+      }
       needed.prepend(el('span', 'shop-label', t.meals.required));
       buy.prepend(el('span', 'shop-label', t.meals.purchase));
       row.append(check, needed, buy, note, printed);

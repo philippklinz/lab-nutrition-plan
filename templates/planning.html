@@ -41,6 +41,12 @@
         <p id="menu-summary" hidden></p>
         <form id="meal-form">
           <div class="preferences">
+            <label class="meal-template">{{presetLabel}}
+              <select id="meal-preset" class="mo-select">
+                <option value="">{{flexible}}</option>
+                <optgroup label="{{presetGroup}}"></optgroup>
+              </select>
+            </label>
             <div id="meal-options"></div>
             <p class="help" id="goal-note"></p>
             <div class="line">
@@ -49,7 +55,7 @@
             </div>
           </div>
           <div class="summary meal-preview" data-theme="dark">
-            <p class="label">{{preview}}</p>
+            <p class="label" id="preview-title">{{preview}}</p>
             <div id="preview-list"></div>
             <p id="menu-estimate" role="status"></p>
           </div>
@@ -69,7 +75,7 @@
           <summary>{{mealMethod}}</summary>
           <p>{{menuMethod}}</p>
           <p>{{menuPortions}}</p>
-          <p>{{batchNote}} <a href="https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/" target="_blank" rel="noopener">BfR ↗</a></p>
+          <p>{{batchNote}} <a href="https://www.bfr.bund.de/presseinformation/vorkochen-fuer-mehrere-tage/" target="_blank" rel="noopener">BfR ↗</a></p>
         </details>
       </section>
       <div id="workspace" data-view="basket">
