@@ -42,7 +42,7 @@
   "guideAction": "Elsie betrachtet einen Apfel in ihrer Hand.",
   "guideGreeting": "Was steckt da eigentlich drin?",
   "guideRole": "Deine Lebensmittel-Expertin",
-  "toolsNote": "Vergleiche 7.140 Lebensmittel und stelle einen Warenkorb zusammen. Prüfe, welche Nährstoffe er liefert und wie viel bis zu deinen Planwerten fehlt.",
+  "toolsNote": "Vergleiche 7.140 Lebensmittel, plane deine Mahlzeiten und prüfe, welche Nährstoffe dein Warenkorb liefert.",
   "footerLinks": "Weiterführende Links",
   "allLabs": "Alle Learning Labs",
   "allLabsUrl": "https://philipp-klinz.net/learning-labs/",
@@ -97,7 +97,7 @@
     ],
     [
       "Nahrungsplanung",
-      "Was liefert dein Warenkorb für einen Tag oder eine Woche? Welche Lebensmittel ergänzen deinen Plan und was kommt auf die Einkaufsliste?"
+      "Was kommt auf den Tisch? Erstelle einen Speiseplan für drei oder sieben Tage und erhalte deinen Warenkorb, die Nährstoffbilanz und die Einkaufsliste."
     ],
     [
       "Laborhandbuch",

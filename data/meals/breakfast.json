@@ -1,0 +1,258 @@
+[
+  {
+    "id": "banana-peanut-oats",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 5,
+    "ingredients": [["C133000", 60], ["H841400", 200], ["F503100", 120], ["H110800", 25]],
+    "de": [
+      "Bananenmüsli mit Erdnussmus",
+      "Die Hälfte der Banane mit der Gabel zerdrücken. Mit Erdnussmus und Sojadrink glatt rühren, die Haferflocken einrühren und die übrige Banane in Scheiben darauflegen."
+    ],
+    "en": [
+      "Banana and peanut butter muesli",
+      "Mash half the banana with a fork. Stir in the peanut butter and soya drink until smooth, mix in the oats and top with slices of the remaining banana."
+    ]
+  },
+  {
+    "id": "carrot-chickpea-rye",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 10,
+    "ingredients": [["B121000", 130], ["H720902", 100], ["G620100", 70], ["Q180000", 10], ["F601600", 10], ["G081100", 6]],
+    "de": [
+      "Roggenbrot mit Karottenaufstrich",
+      "Karotte fein raspeln und Schnittlauch in Röllchen schneiden. Abgetropfte Kichererbsen mit Zitronensaft und Öl zerdrücken, die Karotte untermischen und den Aufstrich mit Schnittlauch auf dem Brot verteilen."
+    ],
+    "en": [
+      "Rye bread with carrot and chickpea spread",
+      "Finely grate the carrot and snip the chives. Mash the drained chickpeas with the lemon juice and oil, fold in the carrot, spread on the bread and sprinkle with chives."
+    ]
+  },
+  {
+    "id": "pear-sunflower-porridge",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 12,
+    "ingredients": [["C133000", 80], ["H841400", 240], ["F130100", 165], ["H430100", 15]],
+    "de": [
+      "Birnenporridge mit Sonnenblumenkernen",
+      "Die Kerne im trockenen Topf kurz rösten und herausnehmen. Die Birne würfeln und mit Sojadrink und Haferflocken unter Rühren etwa fünf Minuten sanft köcheln. Die Kerne darüberstreuen."
+    ],
+    "en": [
+      "Pear porridge with sunflower seeds",
+      "Toast the seeds briefly in a dry saucepan and set aside. Dice the pear and simmer with the soya drink and oats for about five minutes, stirring regularly. Sprinkle with the seeds."
+    ]
+  },
+  {
+    "id": "apple-soya-muesli",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 5,
+    "ingredients": [["C133000", 65], ["H844000", 200], ["F110100", 150], ["H430100", 20]],
+    "de": [
+      "Apfelmüsli mit gerösteten Kernen",
+      "Sonnenblumenkerne in einer trockenen Pfanne kurz rösten. Den Apfel grob in den Sojajoghurt reiben und die Haferflocken unterheben. Mit den Kernen bestreuen."
+    ],
+    "en": [
+      "Apple muesli with toasted seeds",
+      "Briefly toast the sunflower seeds in a dry pan. Coarsely grate the apple into the soya yoghurt and fold in the oats. Scatter the seeds on top."
+    ]
+  },
+  {
+    "id": "banana-oat-pancakes",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 25,
+    "ingredients": [["C133000", 75], ["F503100", 120], ["H841400", 135], ["F110100", 125], ["Q180000", 8]],
+    "de": [
+      "Bananenküchlein mit Apfelraspeln",
+      "Haferflocken, Banane und Sojadrink fein pürieren und fünf Minuten quellen lassen. Den Teig esslöffelweise in einer geölten Pfanne bei mittlerer Hitze auf beiden Seiten goldbraun ausbacken. Den Apfel grob darüberreiben."
+    ],
+    "en": [
+      "Banana oat pancakes with grated apple",
+      "Blend the oats, banana and soya drink until smooth and let the batter thicken for five minutes. Spoon into an oiled pan and cook over medium heat until golden on both sides. Coarsely grate the apple over the pancakes."
+    ]
+  },
+  {
+    "id": "lentil-cucumber-rye",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 10,
+    "ingredients": [["B121000", 130], ["H730902", 130], ["G520100", 110], ["H310100", 15], ["F601600", 8], ["Q180000", 5], ["G081100", 5]],
+    "de": [
+      "Linsenaufstrich mit Gurke auf Roggenbrot",
+      "Die abgetropften Linsen mit Öl, Zitronensaft und fein geschnittenem Schnittlauch grob zerdrücken. Auf das Brot streichen, mit dünnen Gurkenscheiben belegen und die Kürbiskerne darüberstreuen."
+    ],
+    "en": [
+      "Rye bread with lentils, cucumber and pumpkin seeds",
+      "Roughly mash the drained lentils with the oil, lemon juice and finely chopped chives. Spread on the bread, layer with thin slices of cucumber and scatter over the pumpkin seeds."
+    ]
+  },
+  {
+    "id": "tomato-tofu-scramble",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 15,
+    "ingredients": [["B121000", 110], ["H861000", 160], ["G561100", 100], ["G081100", 5], ["Q180000", 8], ["R114000", 1]],
+    "de": [
+      "Rührtofu mit Tomaten",
+      "Tofu mit den Händen zerbröseln. Im Öl unter Rühren goldbraun anbraten. Die Tomaten würfeln und kurz mitbraten. Salzen, Schnittlauchröllchen daraufgeben und das Roggenbrot dazu servieren."
+    ],
+    "en": [
+      "Tomato and chive tofu scramble",
+      "Crumble the tofu by hand and fry in the oil until golden, stirring regularly. Dice the tomatoes and fry briefly with the tofu. Add salt, sprinkle with chopped chives and serve with the rye bread."
+    ]
+  },
+  {
+    "id": "pear-millet-bowl",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 30,
+    "ingredients": [["C332000", 75], ["H841400", 300], ["F130100", 100], ["H130100", 20]],
+    "de": [
+      "Hirsebrei mit Birne und Haselnüssen",
+      "Hirse heiß abspülen und im Sojadrink aufkochen. Zugedeckt bei kleiner Hitze nach Packungsangabe weich garen, gelegentlich umrühren. In den letzten fünf Minuten die gewürfelte Birne mitgaren. Mit gehackten Haselnüssen bestreuen."
+    ],
+    "en": [
+      "Millet porridge with pear and hazelnuts",
+      "Rinse the millet in hot water and bring to the boil in the soya drink. Cover and simmer according to the packet instructions until tender, stirring occasionally. Add the diced pear for the last five minutes and top with chopped hazelnuts."
+    ]
+  },
+  {
+    "id": "cocoa-orange-oats",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 10,
+    "ingredients": [["C133000", 75], ["H841400", 250], ["S713000", 8], ["F603100", 150], ["H130100", 22]],
+    "de": [
+      "Kakaoporridge mit Orange",
+      "Kakao mit etwas Sojadrink glatt rühren. Übrigen Drink und Haferflocken dazugeben und unter Rühren fünf Minuten sanft köcheln. Die Orange schälen, in Stücke schneiden und zusammen mit gehackten Haselnüssen auf den Brei geben."
+    ],
+    "en": [
+      "Cocoa porridge with orange",
+      "Mix the cocoa with a splash of the soya drink until smooth. Add the remaining drink and oats and simmer for five minutes, stirring regularly. Peel and chop the orange, then spoon over the porridge with the chopped hazelnuts."
+    ]
+  },
+  {
+    "id": "avocado-radish-rye",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 10,
+    "ingredients": [["B121000", 100], ["F502100", 100], ["H720902", 70], ["G691100", 60], ["H310100", 12], ["F601600", 10]],
+    "de": [
+      "Avocadobrot mit Radieschen",
+      "Roggenbrot toasten. Abgetropfte Kichererbsen mit Avocado und Zitronensaft zerdrücken. Auf das Brot streichen und mit dünnen Radieschenscheiben und Kürbiskernen belegen."
+    ],
+    "en": [
+      "Avocado toast with radishes",
+      "Toast the rye bread. Mash the drained chickpeas with the avocado and lemon juice. Spread on the toast and top with thinly sliced radishes and pumpkin seeds."
+    ]
+  },
+  {
+    "id": "blueberry-almond-crunch",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 12,
+    "ingredients": [["C133000", 60], ["H210100", 25], ["H844000", 200], ["F304100", 120], ["F503100", 60]],
+    "de": [
+      "Heidelbeermüsli mit Mandelknusper",
+      "Mandeln hacken und mit den Haferflocken in einer trockenen Pfanne goldbraun rösten. Banane zerdrücken und unter den Sojajoghurt rühren. Mit Heidelbeeren und der knusprigen Mischung anrichten."
+    ],
+    "en": [
+      "Blueberry muesli with almond crunch",
+      "Chop the almonds and toast with the oats in a dry pan until golden. Mash the banana, stir it into the soya yoghurt and top with blueberries and the toasted mixture."
+    ]
+  },
+  {
+    "id": "baked-pear-crumble",
+    "slot": "breakfast",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 35,
+    "ingredients": [["C133000", 55], ["H120100", 25], ["F130100", 150], ["F840100", 15], ["H844000", 120], ["F503100", 70]],
+    "de": [
+      "Birnenauflauf mit Walnussstreuseln",
+      "Backofen auf 190 °C Ober- und Unterhitze vorheizen. Gewürfelte Birne und Rosinen in eine kleine Form geben. Banane zerdrücken, mit Haferflocken und gehackten Walnüssen mischen und darüberkrümeln. Etwa 20 Minuten goldbraun backen und mit Sojajoghurt servieren."
+    ],
+    "en": [
+      "Baked pear and walnut crumble",
+      "Preheat a conventional oven to 190 °C. Place the diced pear and raisins in a small baking dish. Mash the banana and mix with the oats and chopped walnuts. Crumble over the fruit, bake for about 20 minutes until golden and serve with soya yoghurt."
+    ]
+  },
+  {
+    "id": "apple-walnut-porridge",
+    "slot": "breakfast",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 10,
+    "ingredients": [["C133000", 60], ["M111300", 200], ["F110100", 150], ["H120100", 15]],
+    "de": [
+      "Haferbrei mit Apfel und Walnüssen",
+      "Milch und Haferflocken unter Rühren aufkochen. Den Apfel grob reiben, die Hälfte einrühren und alles fünf Minuten sanft köcheln. Restlichen Apfel und gehackte Walnüsse daraufgeben."
+    ],
+    "en": [
+      "Apple and walnut porridge",
+      "Bring the milk and oats to the boil, stirring regularly. Coarsely grate the apple, stir in half and simmer for five minutes. Top with the rest of the apple and chopped walnuts."
+    ]
+  },
+  {
+    "id": "chive-quark-rye",
+    "slot": "breakfast",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 8,
+    "ingredients": [["B121000", 130], ["M713100", 160], ["G691100", 100], ["G081100", 8], ["H310100", 20]],
+    "de": [
+      "Schnittlauchtopfen auf Roggenbrot",
+      "Schnittlauch fein schneiden und mit dem Topfen cremig rühren. Das Brot damit bestreichen. Radieschen in dünne Scheiben schneiden und mit den Kürbiskernen auf dem Topfen verteilen."
+    ],
+    "en": [
+      "Rye bread with chive quark",
+      "Finely chop the chives and stir into the quark until creamy. Spread on the bread, thinly slice the radishes and arrange on top with the pumpkin seeds."
+    ]
+  },
+  {
+    "id": "raspberry-yoghurt-muesli",
+    "slot": "breakfast",
+    "diet": "vegetarian",
+    "budget": 3,
+    "minutes": 5,
+    "ingredients": [["C133000", 70], ["M141300", 180], ["F302100", 100], ["H130100", 15]],
+    "de": [
+      "Himbeerjoghurt mit Haselnüssen",
+      "Einige Himbeeren mit der Gabel zerdrücken und mit Joghurt und Haferflocken verrühren. Restliche Beeren und grob gehackte Haselnüsse darübergeben."
+    ],
+    "en": [
+      "Raspberry yoghurt with hazelnuts",
+      "Mash a few raspberries with a fork and mix with the yoghurt and oats. Top with the remaining berries and roughly chopped hazelnuts."
+    ]
+  },
+  {
+    "id": "pear-quark-toast",
+    "slot": "breakfast",
+    "diet": "vegetarian",
+    "budget": 2,
+    "minutes": 20,
+    "ingredients": [["B121000", 120], ["M713100", 150], ["F130100", 120], ["H120100", 18], ["Q180000", 5]],
+    "de": [
+      "Warmes Birnenbrot mit Topfen",
+      "Brot toasten und mit dem cremig gerührten Topfen bestreichen. Die Birne in Spalten schneiden und im Öl beidseitig goldbraun anbraten. Walnüsse grob hacken und kurz mitrösten. Beides noch warm auf dem Brot verteilen."
+    ],
+    "en": [
+      "Warm pear toast with quark",
+      "Toast the bread, beat the quark until smooth and spread on the toast. Slice the pear into wedges and fry in the oil until golden on both sides. Roughly chop the walnuts, add to the pan and toast briefly. Spoon over the toast while warm."
+    ]
+  }
+]

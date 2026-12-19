@@ -14,7 +14,10 @@
   const itemName = code => db.foods.get(code)[lang];
   const byCode = code => plan.items.find(item => item.code === code);
   const attention = ['aboveRange', 'aboveLimit', 'safe', 'ul', 'surplus'];
-  let db, plan = model.create(), rows, pending, dirty = false;
+  let db, board, plan = model.create(), rows, pending, dirty = false;
+  const people = () => plan.menu?.people || 1;
+  const household = () => t.meals.people[people() - 1];
+  const wide = matchMedia('(min-width: 56.01rem)');
   let matches = [], visible = 0;
 
   function el(tag, cls = '', text = '') {
@@ -45,13 +48,48 @@
 
   function show(view) {
     const shopping = view === 'shopping';
+    const meals = view === 'meals';
+    const current = wide.matches && view === 'balance' ? 'basket' : view;
     $('workspace').dataset.view = view;
-    $('workspace').hidden = shopping;
+    $('workspace').hidden = shopping || meals;
+    $('meals').hidden = !meals;
     $('shopping').hidden = !shopping;
+    $('manual-days').hidden = meals || !!plan.menu;
+    $('days').disabled = $('manual-days').hidden;
     for (const control of document.querySelectorAll('.nav-plan button')) {
-      control.setAttribute('aria-pressed', String(control.dataset.view === view));
+      control.setAttribute('aria-pressed', String(control.dataset.view === current));
     }
     if (shopping) showShopping();
+  }
+
+  function navigate(view) {
+    show(view);
+    $(view).scrollIntoView({ block: 'start' });
+  }
+
+  function commitMenu(next, action) {
+    function apply() {
+      plan = next;
+      $('days').value = plan.days;
+      $('group').value = 'all';
+      $('nutrient-query').value = $('food-query').value = '';
+      changed();
+      hideResults();
+      showBasket();
+      recalculate();
+      $('menu-status').textContent = action === 'build' ? t.meals.starting : t.meals.updated;
+      if (action === 'edit') board.refresh();
+      else {
+        board.load();
+        navigate('meals');
+        $('change-presets').focus({ preventScroll: true });
+      }
+    }
+    if (action === 'build' && (plan.items.length || plan.menu)) {
+      pending = apply;
+      $('confirm-copy').textContent = t.meals.replace;
+      $('confirm').showModal();
+    } else apply();
   }
 
   function gramsInput(code, value, max = model.maxGrams, title = t.grams) {
@@ -131,32 +169,46 @@
   }
 
   function showBasket() {
+    const required = MealPlan.totals(plan.menu);
+    $('mass-note').hidden = !!plan.menu;
+    $('meal-mass-note').hidden = !plan.menu;
     $('item-count').textContent = '· ' + plan.items.length;
-    $('empty-basket').hidden = !!plan.items.length;
-    $('basket-help').hidden = !plan.items.length;
+    $('empty-basket').hidden = !!plan.items.length || !!plan.menu;
+    $('basket-help').hidden = !plan.items.length || !!plan.menu;
     const target = $('basket-items');
     target.replaceChildren();
     for (const item of plan.items) {
       const { code, grams } = item;
+      const minimum = required.get(code) || 0;
       const row = el('div', 'basket-row');
       row.dataset.code = code;
       const name = el('strong', '', itemName(code));
       const subline = el('small');
       name.append(subline);
-      const input = gramsInput(code, grams);
+      const input = gramsInput(code, grams, model.maxGrams, plan.menu ? t.meals.perBasket : t.grams);
+      input.min = minimum || 1;
       const remove = button('×', 'remove', () => {
-        plan.items = plan.items.filter(entry => entry.code !== code);
+        if (minimum) {
+          item.grams = minimum;
+          item.checked = false;
+        } else plan.items = plan.items.filter(entry => entry.code !== code);
         changed();
         hideResults();
         showBasket();
         recalculate();
         $('food-query').focus({ preventScroll: true });
       });
-      remove.setAttribute('aria-label', t.remove + ' · ' + itemName(code));
-      remove.title = t.remove;
+      remove.title = minimum ? t.remove + ' · ' + t.meals.extra : t.remove;
+      remove.setAttribute('aria-label', remove.title + ' · ' + itemName(code));
       const update = () => {
         const kcal = db.foods.get(code).values[db.energy] * item.grams / 100;
-        subline.textContent = code + ' · ' + fmt(kcal) + ' kcal';
+        remove.disabled = item.grams === minimum;
+        subline.textContent = plan.menu
+          ? [t.meals.household + ' ' + mass(item.grams * people()),
+             minimum && item.grams > minimum ? t.meals.fromPlan + ' ' + mass(minimum * people()) : '',
+             item.grams > minimum ? t.meals.extra + ' ' + mass((item.grams - minimum) * people()) : '']
+            .filter(Boolean).join(' · ')
+          : code + ' · ' + fmt(kcal) + ' kcal';
       };
       input.addEventListener('input', () => {
         if (!input.validity.valid) return;
@@ -221,11 +273,12 @@
     rows = model.balance(db, plan);
     const daily = plan.options.daily;
     const energy = rows[0];
-    $('setup-summary').textContent = dayText(plan.days) + ' · ' + fmt(energy.ref.low) + ' ' + t.kcalDay;
+    $('setup-summary').textContent = fmt(energy.ref.low) + ' ' + t.kcalDay;
     for (const control of $('period').children) {
       control.setAttribute('aria-pressed', String(control.dataset.daily === String(daily)));
     }
-    $('summary-period').textContent = (daily ? t.average : t.period) + ' ' + dayText(plan.days);
+    $('summary-period').textContent = (daily ? t.average : t.period) + ' ' + dayText(plan.days) +
+      (plan.menu ? ' · ' + t.meals.perPerson : '');
     $('energy').replaceChildren(balanceButton(energy));
     const open = rows.filter(row => row.status === 'open').length;
     const count = rows.filter(row => attention.includes(row.status)).length;
@@ -317,7 +370,8 @@
     if (high || ref.ul || ref.safe) targetNode.append(el('p', 'help', t.threshold));
     const total = row.total === null ? '—' : (row.partial ? '≥ ' : '') + fmt(row.total) + ' ' + ref.unit;
     const current = el('div', 'reading-panel');
-    current.append(el('span', '', dayText(plan.days) + ' · ' + t.known + ' ' + total));
+    current.append(el('span', '', dayText(plan.days) + ' · ' + t.known + ' ' + total +
+      (plan.menu ? ' ' + t.meals.perPerson : '')));
     const note = row.gap > 0 ? t.status.open + ' · ' + fmt(row.gap) + ' ' + ref.unit : t.status[status];
     if (goal || high) current.append(el('strong', '', note));
     targetNode.append(current);
@@ -437,7 +491,7 @@
 
   function showShopping() {
     const list = $('shop-items');
-    $('shop-name').textContent = (plan.name || $('plan-name').placeholder) + ' · ' + dayText(plan.days);
+    $('shop-name').textContent = [plan.name || $('plan-name').placeholder, dayText(plan.days), household()].join(' · ');
     list.replaceChildren();
     function progress() {
       $('shop-count').textContent = plan.items.filter(item => item.checked).length + ' / ' + plan.items.length + ' ' + t.checked;
@@ -469,7 +523,14 @@
         printed.textContent = item.note;
         changed();
       });
-      row.append(check, el('strong', '', mass(item.grams)), note, printed);
+      const purchase = MealPlan.purchase(item.grams, people(), t.packs[item.code]);
+      const needed = el('strong', '', mass(purchase.needed));
+      const unit = purchase.unit === 'egg' ? t.meals.egg : purchase.unit;
+      const buy = el('strong', '', purchase.count ? fmt(purchase.buy) + ' ' + unit : mass(purchase.needed));
+      if (purchase.count) buy.append(el('small', '', purchase.count + ' × ' + fmt(purchase.size) + ' ' + unit));
+      needed.prepend(el('span', 'shop-label', t.meals.required));
+      buy.prepend(el('span', 'shop-label', t.meals.purchase));
+      row.append(check, needed, buy, note, printed);
       list.append(row);
     }
   }
@@ -480,6 +541,7 @@
     $('toggle-setup').setAttribute('aria-expanded', 'false');
     for (const input of $('starters').querySelectorAll('input')) input.value = 100;
     $('plan-name').value = plan.name;
+    $('menu-status').textContent = '';
     $('days').value = plan.days;
     $('food-query').value = $('nutrient-query').value = '';
     $('basket-status').textContent = '';
@@ -488,12 +550,13 @@
     renderBasis();
     showBasket();
     recalculate();
-    show('basket');
+    board.load();
+    show(imported && !plan.menu ? 'basket' : 'meals');
     message(imported ? t.loaded : '');
   }
 
   function requestReplacement(next, imported) {
-    if (!dirty && !plan.items.length && !plan.name) return replace(next, imported);
+    if (!dirty && !plan.items.length && !plan.name && !plan.menu) return replace(next, imported);
     pending = () => replace(next, imported);
     $('confirm-copy').textContent = t.ask + ' ' + (next.name || $('plan-name').placeholder) +
       ' · ' + dayText(next.days) + ' · ' + next.items.length + ' ' + $('basket-title').firstChild.textContent.trim();
@@ -503,7 +566,7 @@
   function exportFile() {
     if (!validPlan()) return;
     try {
-      const raw = model.encode(plan, db);
+      const raw = model.encode(plan, db, t.recipes);
       const url = URL.createObjectURL(new Blob([raw], { type: 'application/json' }));
       const anchor = el('a');
       anchor.download = (normalize(plan.name).replaceAll(' ', '-') || 'nutrition-plan') + '.json';
@@ -526,7 +589,7 @@
     $('import').disabled = true;
     try {
       if (file.size > model.maxBytes) throw Error('size');
-      const next = model.decode(await file.text(), db);
+      const next = model.decode(await file.text(), db, t.recipes);
       requestReplacement(next, true);
     } catch (error) {
       message(t.errors[error.message] || t.errors.format, true);
@@ -544,6 +607,7 @@
       changed();
       renderBasis();
       recalculate();
+      board.refresh();
     });
     $('settings').addEventListener('click', openProfile);
     $('toggle-setup').addEventListener('click', event => {
@@ -558,6 +622,7 @@
     $('days').addEventListener('input', () => {
       if (!$('days').validity.valid) return;
       plan.days = +$('days').value;
+      if (!plan.menu && [3, 7].includes(plan.days)) board.load();
       changed();
       recalculate();
       if (!$('shopping').hidden) showShopping();
@@ -574,8 +639,9 @@
         }
       });
     }
-    $('list-button').addEventListener('click', () => show('shopping'));
-    $('return').addEventListener('click', () => show('basket'));
+    wide.addEventListener('change', () => show($('workspace').dataset.view));
+    $('list-button').addEventListener('click', () => navigate('shopping'));
+    $('return').addEventListener('click', () => navigate(plan.menu ? 'meals' : 'basket'));
     $('jump').addEventListener('click', () => {
       show('balance');
       $('balance').scrollIntoView();
@@ -645,7 +711,7 @@
   function followSection() {
     const [id, nutrient] = location.hash.slice(1).split('-');
     if (id === 'setup') $('toggle-setup').setAttribute('aria-expanded', 'true');
-    else if (['balance', 'basket', 'shopping'].includes(id)) show(id);
+    else if (['meals', 'balance', 'basket', 'shopping'].includes(id)) show(id);
     else return;
     if (id === 'balance') {
       $('group').value = 'all';
@@ -659,6 +725,7 @@
     $('status').hidden = false;
     try {
       db = await FoodExplorer.load(globalThis.BLS4);
+      board = MealBoard.create({ db, t, lang, el, button, fmt, read: () => plan, commit: commitMenu, go: navigate });
       bind();
       replace(plan);
       $('files').hidden = $('planner').hidden = false;

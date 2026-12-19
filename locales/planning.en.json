@@ -59,7 +59,8 @@
       "settings": "Invalid plan settings. Your current plan is unchanged.",
       "items": "Unknown or duplicate food, invalid quantity or shopping note.",
       "size": "The JSON file must be at most 2 MB.",
-      "quantity": "The total must be between 1 and 1,000,000 whole grams."
+      "quantity": "The total must be between 1 and 1,000,000 whole grams.",
+      "menu": "Invalid meals or amounts. The current plan is unchanged."
     },
     "groups": {
       "main": "Energy and nutrients",
@@ -156,13 +157,94 @@
       "SUGAR": "BLS reports total sugars. This cannot reliably quantify free sugars.",
       "ALC": "This is the quantity of ethanol. There is no intake goal."
     },
-    "useAmount": "Use this amount"
+    "useAmount": "Use this amount",
+    "meals": {
+      "labels": [
+        "Eating pattern",
+        "Goal",
+        "Duration",
+        "Household",
+        "Budget",
+        "Cooking effort"
+      ],
+      "pattern": [
+        "Mixed diet",
+        "Less meat",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "goal": [
+        "Maintain weight",
+        "Lose weight",
+        "Gain weight"
+      ],
+      "people": [
+        "1 person",
+        "2 people",
+        "3 people"
+      ],
+      "days": [
+        "3 days",
+        "7 days"
+      ],
+      "budget": [
+        "Economical",
+        "Standard",
+        "Premium"
+      ],
+      "effort": [
+        "Minimal cooking",
+        "Everyday",
+        "Elaborate"
+      ],
+      "slots": [
+        "Breakfast",
+        "Lunch",
+        "Dinner",
+        "Snack"
+      ],
+      "diet": {
+        "vegan": "Vegan",
+        "vegetarian": "Vegetarian",
+        "meat": "Meat",
+        "fish": "Fish"
+      },
+      "perPerson": "per person",
+      "household": "Household",
+      "perDay": "Daily mean per person",
+      "costNote": "Budget guides recipe selection. Store prices are unavailable.",
+      "goalText": "Example adult portions at about {percent}% of the profile energy.",
+      "replace": "The new plan replaces meals, basket and shopping notes. Your name and reference profile stay the same.",
+      "again": "Regenerate plan",
+      "resize": "Resize household",
+      "add": "Choose meal",
+      "next": "Also cook for day",
+      "saved": "From day",
+      "make": "Prepare for",
+      "servings": "servings",
+      "leftover": "This serving is included in the previous evening’s cooking quantities. The nutrients count towards today.",
+      "extra": "Extra",
+      "fromPlan": "From meals",
+      "required": "Needed",
+      "purchase": "Buy",
+      "egg": "eggs",
+      "each": "per person",
+      "recipeOnly": "Meals only",
+      "editedProfile": "Reference profile changed. Regenerate to update portions.",
+      "safe": "Cool tomorrow’s servings quickly and refrigerate. Reheat throughout to at least 70 °C for two minutes before serving.",
+      "portionTitle": "Serving per person",
+      "starting": "Meal plan ready. Basket and balance calculated.",
+      "updated": "Meal plan, basket and balance updated.",
+      "perBasket": "Amount per person (g)",
+      "eggNote": "55 g per egg",
+      "day": "Day"
+    }
   },
   "title": "Food planning – Lab 13 – Nutrition",
   "label": "Lab 13 / Application",
   "headline": "Food planning",
   "back": "Back to overview",
-  "intro": "Build a basket and see how much it contributes to your daily targets.",
+  "intro": "Plan your meals or build a basket yourself. Check the nutrients and take your shopping list with you.",
   "importPlan": "Import JSON",
   "exportPlan": "Export JSON",
   "noScript": "Calculations require JavaScript. The method and sources are available below.",
@@ -204,7 +286,7 @@
   "clickHint": "Select a value to see its sources in the basket and possible additions.",
   "returnPlan": "Back to plan",
   "print": "Print",
-  "shopHelp": "Weights refer to the preparation in the plan. Add a shopping quantity such as “2 cans” if needed. Checking items off leaves the nutrient totals unchanged.",
+  "shopHelp": "Needed shows edible quantities for the household. Buy rounds up to example packs. Canned foods use drained weights and eggs count as 55 g each without the shell. Volumes are approximate. Check the pack and allow for peeling or trimming loose produce.",
   "cancel": "Cancel",
   "population": "The preset is an example for a healthy adult. These EFSA group values cover ages 18 to 79, excluding pregnancy and lactation.",
   "sex": "Reference group",
@@ -232,9 +314,9 @@
   "uncertainty": "“≥” marks a known subtotal. Traces, measurement limits and missing data leave the exact amount unknown. Daily averages can hide individual peaks. Supplements are excluded. An upper level is not a goal. Some nutrients have no applicable upper level for foods.",
   "calculation": "How are amounts calculated?",
   "formula": "Values per 100 g are multiplied by edible grams and divided by 100. The plan sums contributions across all days. For example, 200 g of cooked lentils at 9.083 g of protein per 100 g contribute 18.166 g. Over seven days this averages about 2.60 g of protein per day.",
-  "howMuch": "Fat and carbohydrate planning amounts use target energy. The shopping list carries the foods and weights from the basket. Conversions to raw weight, packages or millilitres depend on the product. Suggested quantities are arithmetic comparisons for the whole period. You can split a gap across several foods.",
+  "howMuch": "Fat and carbohydrate ranges use the reference energy value. The balance uses edible amounts per person before rounding up to packs. Recipe estimates use the listed ingredients. Cooking losses, added water and unlisted seasonings can change the actual values.",
   "filesTitle": "What does the JSON file store?",
-  "filesNote": "The file includes the plan name, duration, profile, daily references, calculation model, preferences, BLS codes, quantities, notes and check marks. Import recalculates the references and balance from the inputs. The file stays with you. Anyone who receives it can read the profile.",
+  "filesNote": "The file contains the name, duration, profile, daily references, calculation basis, options, BLS codes, quantities, shopping notes and check marks. Meal plans also include presets, household size and edited meals. Import the file to reuse your personal preset. Daily references and balances are recalculated. Anyone with the file can read the profile.",
   "lab11": "Lab 11 · Nutrient requirements",
   "lab12": "Lab 12 · Food explorer",
   "sources": "Sources and calculations",
@@ -244,5 +326,28 @@
   "chloride": "EFSA · Chloride (2019)",
   "upper": "EFSA · Upper levels and safe levels of intake (2025)",
   "who": "WHO · Healthy diet",
-  "planSettings": "Edit plan"
+  "planSettings": "Edit plan",
+  "mealPlan": "Meal plan",
+  "andBalance": " & balance",
+  "changePresets": "Change presets",
+  "generate": "Create meal plan",
+  "preview": "Preview · Day 1",
+  "veganNote": "The DGE recommends a vitamin B₁₂ supplement for a vegan diet. The balance excludes supplements.",
+  "mealHint": "Open a meal to see the recipe, adjust amounts or swap dishes. All nutrient values are per person.",
+  "batchNote": "For batch cooking, cool the second portion quickly in shallow containers, refrigerate it and reheat it throughout to at least 70 °C for two minutes the next day.",
+  "mealMethod": "How are the meals chosen?",
+  "menuMethod": "Each day includes breakfast, lunch, dinner and a snack. “Less meat” includes one meat dish and one fish dish per plan. Vegetarian meals exclude both. For lower budgets or less cooking, some dinners also cover lunch the next day. The planner favours ingredients used in other meals. Budget tiers and times are estimates. Check ingredients for allergens and dietary needs, including the type of rennet in cheese.",
+  "menuPortions": "Portions use the energy value in the reference profile. The weight loss and weight gain examples use 90% and 110% of that value. Automatic sizes stay between 65% and 165% of the base recipe, rounded to whole grams and whole eggs. These examples for adults cannot guarantee a change in weight or adequate intake. The balance still uses your reference profile. Manual additions count towards the basket and balance, outside individual meals.",
+  "mealMassNote": "Basket totals cover the household. Enter amounts and additions per person for the full period. Edit the quantities required by recipes in the meal plan.",
+  "foodColumn": "Food",
+  "needed": "Needed",
+  "buy": "Buy",
+  "shopNote": "Note",
+  "chooseRecipe": "Choose or swap a recipe",
+  "preparation": "Preparation",
+  "ingredients": "Ingredients",
+  "baseRecipe": "Use base recipe",
+  "removeMeal": "Remove meal",
+  "densitySource": "FAO/INFOODS · Food density",
+  "drinkSource": "Anton Paar · Plant drinks, table 2"
 }
