@@ -12,7 +12,28 @@ const MealSchedule = (() => {
     pattern: Object.keys(patterns), goal: Object.keys(portions),
     days: [3, 7], people: [1, 2, 3], budget: [1, 2, 3], effort: [1, 2, 3]
   };
-  const valid = options => Object.entries(presets).every(([key, choices]) => choices.includes(options[key]));
+  // The three-day menus share breakfast, supper and snack. Their fixed
+  // selections leave only household size and portion goal to the planner.
+  const everyday = {
+    pasta: { pattern: 'vegetarian', lunches: ['spaghetti-sugo', 'fusilli-sugo', 'fusilli-sugo'] },
+    potatoes: { pattern: 'mixed', lunches: ['trout-spinach-potatoes', 'spinach-potatoes-eggs', 'fried-potatoes-eggs'] },
+    stew: { pattern: 'vegetarian', lunches: Array(3).fill('white-bean-goulash') },
+    bake: { pattern: 'mixed', lunches: ['turkey-pasta-bake', 'broccoli-pasta-bake', 'broccoli-pasta-bake'] }
+  };
+
+  function settings(options, preset) {
+    if (!preset) return options;
+    if (!Object.hasOwn(everyday, preset)) throw Error('settings');
+    return { ...options, preset, days: 3, pattern: everyday[preset].pattern, budget: 2, effort: 1 };
+  }
+
+  function valid(options) {
+    if (!Object.entries(presets).every(([key, choices]) => choices.includes(options[key]))) return false;
+    if (!Object.hasOwn(options, 'preset')) return true;
+    if (typeof options.preset !== 'string' || !Object.hasOwn(everyday, options.preset)) return false;
+    const fixed = settings(options, options.preset);
+    return ['pattern', 'days', 'budget', 'effort'].every(key => fixed[key] === options[key]);
+  }
   const portionFactor = factor => Math.max(0.65, Math.min(1.65, factor));
   const gramStep = code => code === 'E111100' ? 55 : 1;
   const substantialGrams = 70;
@@ -104,11 +125,27 @@ const MealSchedule = (() => {
     return best;
   }
 
+  function everydayMeals(recipes, options, db, kcal) {
+    const index = new Map(recipes.map(r => [r.id, r]));
+    const meals = everyday[options.preset].lunches.map((lunch, i) => [
+      'orange-almond-muesli', lunch, i === 1 ? 'cheese-bread-peppers' : 'cheese-bread-cucumber', 'chive-dip-crispbread'
+    ].map((id, slot) => {
+      const recipe = index.get(id);
+      if (!recipe || !allowed(recipe, options.pattern, slot)) throw Error('recipe');
+      return recipe;
+    }));
+    // Scale once across the cycle so that shared components divide evenly.
+    const total = meals.flat().reduce((sum, r) => sum + energy(db, r.ingredients), 0);
+    const factor = portionFactor(kcal * portions[options.goal] * meals.length / total);
+    return meals.map(row => row.map(recipe => scale(recipe, factor)));
+  }
+
   function generate(recipes, options, db, kcal) {
     const { goal, days, budget, effort } = options;
     if (!valid(options) || !Number.isFinite(kcal) || kcal <= 0) {
       throw Error('settings');
     }
+    if (options.preset) return everydayMeals(recipes, options, db, kcal);
     const batchDay = day => (budget === 1 || effort === 1) && (day === 0 || day === 3);
     const uses = new Map();
     const schedule = [];
@@ -148,7 +185,7 @@ const MealSchedule = (() => {
     return schedule;
   }
 
-  return { presets, valid, portions, portionFactor, gramStep, allowed, canBatch, energy, scale, generate };
+  return { presets, everyday, settings, valid, portions, portionFactor, gramStep, allowed, canBatch, energy, scale, generate };
 })();
 
 if (typeof module !== 'undefined') module.exports = MealSchedule;

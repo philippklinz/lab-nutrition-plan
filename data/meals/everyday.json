@@ -1,0 +1,367 @@
+[
+  {
+    "id": "orange-almond-muesli",
+    "slot": "breakfast",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 5,
+    "ingredients": [["C133000", 80], ["M111300", 220], ["H210100", 30], ["F603100", 130]],
+    "de": [
+      "Hafermüsli mit Mandeln und Orange",
+      "Haferflocken mit Milch übergießen. Mandeln grob hacken und darüberstreuen. Die Orange schälen und die Spalten dazu essen. Wer es weicher mag, lässt die Flocken kurz ziehen."
+    ],
+    "en": [
+      "Oat muesli with almonds and orange",
+      "Pour milk over the oats and scatter chopped almonds on top. Peel the orange and serve the segments alongside. For softer oats, let them soak for a few minutes."
+    ]
+  },
+  {
+    "id": "chive-dip-crispbread",
+    "slot": "snack",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 8,
+    "ingredients": [["B6A2100", 45], ["M713100", 85], ["M141300", 55], ["G081100", 5], ["G691100", 45], ["G620100", 120], ["G543100", 70], ["Q120000", 5]],
+    "de": [
+      "Knäckebrot und Rohkost mit Kräutertopfen",
+      "Topfen mit Joghurt und Olivenöl glatt rühren. Schnittlauch waschen und erst vor dem Essen mit der Schere hineinschneiden. Radieschen fein würfeln und unterheben. Karotten und Paprika in Stifte schneiden und mit Knäckebrot zum Dip reichen."
+    ],
+    "en": [
+      "Crispbread and raw vegetables with herb quark",
+      "Stir the quark, yoghurt and olive oil until smooth. Wash the chives and snip them into the dip just before serving. Fold in finely diced radishes. Cut the carrots and peppers into sticks and serve with the dip and crispbread."
+    ]
+  },
+  {
+    "id": "creamy-cucumber-salad",
+    "slot": "snack",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 5,
+    "ingredients": [["G520100", 220], ["M172500", 50], ["R123100", 6], ["G081100", 5], ["R114000", 1]],
+    "de": [
+      "Gurkensalat mit Rahmdressing",
+      "Gurke dünn hobeln. Sauerrahm, Apfelessig, Salz und frisch geschnittenen Schnittlauch verrühren. Die Gurkenscheiben erst vor dem Essen unterheben."
+    ],
+    "en": [
+      "Cucumber salad with sour cream dressing",
+      "Thinly slice the cucumber. Mix sour cream with cider vinegar, salt and freshly snipped chives. Toss with the cucumber just before serving."
+    ]
+  },
+  {
+    "id": "cheese-bread-cucumber",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 8,
+    "ingredients": [["B111000", 140], ["M402600", 50], ["G520100", 220], ["M172500", 50], ["R123100", 6], ["G081100", 5], ["R114000", 1]],
+    "de": [
+      "Gurkensalat mit Rahmdressing und Käsebrot",
+      "Gurke dünn hobeln. Sauerrahm, Apfelessig, Salz und frisch geschnittenen Schnittlauch verrühren. Die Gurkenscheiben erst vor dem Essen unterheben. Vollkornbrot mit Gouda belegen und dazu servieren."
+    ],
+    "en": [
+      "Creamy cucumber salad with a cheese sandwich",
+      "Thinly slice the cucumber. Mix sour cream with cider vinegar, salt and freshly snipped chives. Toss with the cucumber just before serving. Serve with Gouda on wholemeal bread."
+    ]
+  },
+  {
+    "id": "cheese-bread-peppers",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 7,
+    "ingredients": [["B111000", 140], ["M402600", 50], ["G520100", 140], ["G543100", 120], ["Q120000", 10], ["R123100", 6], ["G081100", 4]],
+    "de": [
+      "Käsebrot mit Paprika-Gurken-Salat",
+      "Gurke und Paprika würfeln. Mit Olivenöl, Apfelessig und gehacktem Schnittlauch vermischen. Vollkornbrot mit Gouda belegen und dazu essen."
+    ],
+    "en": [
+      "Cheese sandwich with pepper and cucumber salad",
+      "Dice the cucumber and pepper. Toss with olive oil, cider vinegar and chopped chives. Serve with Gouda on wholemeal bread."
+    ]
+  },
+  {
+    "id": "spaghetti-sugo",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 30,
+    "component": "sauce",
+    "fresh": ["E401000"],
+    "quick": 12,
+    "pasta": "Spaghetti",
+    "ingredients": [["E401000", 125], ["H730000", 50], ["R161200", 220], ["G480100", 50], ["G490100", 3], ["Q120000", 14], ["R114000", 1]],
+    "de": [
+      "Spaghetti mit Linsen-Tomaten-Sugo",
+      "Zwiebel und Knoblauch hacken und in Öl anschwitzen. Rote Linsen waschen, mit passierten Tomaten, Salz und etwa der dreifachen Linsenmenge an Wasser zugeben. 15–20 Minuten weich köcheln. Bei Bedarf Wasser nachgießen. Nur die Spaghetti für heute frisch kochen und mit der heutigen Portion Sugo servieren.",
+      "Spaghetti frisch kochen. Nur die heutige Portion Sugo mit einem Schluck Wasser gründlich erhitzen und mit den Nudeln mischen."
+    ],
+    "en": [
+      "Spaghetti with tomato and red lentil sauce",
+      "Soften the chopped onion and garlic in oil. Add rinsed red lentils, passata, salt and about three times the weight of the lentils in water. Simmer for 15–20 minutes until tender, adding water if needed. Cook only today's spaghetti and serve with today's share of sauce.",
+      "Cook fresh spaghetti. Reheat today's share of sauce thoroughly with a splash of water and toss with the pasta."
+    ]
+  },
+  {
+    "id": "fusilli-sugo",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 30,
+    "component": "sauce",
+    "fresh": ["E401000"],
+    "quick": 12,
+    "pasta": "Fusilli",
+    "ingredients": [["E401000", 125], ["H730000", 50], ["R161200", 220], ["G480100", 50], ["G490100", 3], ["Q120000", 14], ["R114000", 1]],
+    "de": [
+      "Fusilli mit Linsen-Tomaten-Sugo",
+      "Zwiebel und Knoblauch hacken und in Öl anschwitzen. Rote Linsen waschen, mit passierten Tomaten, Salz und etwa der dreifachen Linsenmenge an Wasser zugeben. 15–20 Minuten weich köcheln. Bei Bedarf Wasser nachgießen. Nur die Fusilli für heute frisch kochen und mit der heutigen Portion Sugo servieren.",
+      "Fusilli frisch kochen. Nur die heutige Portion Sugo mit einem Schluck Wasser gründlich erhitzen und mit den Nudeln mischen."
+    ],
+    "en": [
+      "Fusilli with tomato and red lentil sauce",
+      "Soften the chopped onion and garlic in oil. Add rinsed red lentils, passata, salt and about three times the weight of the lentils in water. Simmer for 15–20 minutes until tender, adding water if needed. Cook only today's fusilli and serve with today's share of sauce.",
+      "Cook fresh fusilli. Reheat today's share of sauce thoroughly with a splash of water and toss with the pasta."
+    ]
+  },
+  {
+    "id": "trout-spinach-potatoes",
+    "slot": "main",
+    "diet": "fish",
+    "budget": 2,
+    "minutes": 30,
+    "component": "potatoes",
+    "fresh": ["G211200", "T422112", "Q180000", "R114000"],
+    "quick": 15,
+    "ingredients": [["K110100", 400], ["G211200", 225], ["T422112", 160], ["Q180000", 15], ["R114000", 1]],
+    "de": [
+      "Forelle mit Kartoffeln und Spinat",
+      "Kartoffeln in Stücke schneiden und etwa 20 Minuten gar kochen. Kartoffeln für spätere Mahlzeiten vor dem Anrichten abteilen. Spinat nach Packungsangabe garen. Forellenfilet im Öl auf beiden Seiten vollständig durchbraten. Mit Salz abschmecken und mit Spinat und Kartoffeln servieren.",
+      "Die Kartoffelportion gründlich erhitzen. Spinat nach Packungsangabe garen, Forelle in Öl durchbraten und alles mit Salz abschmecken."
+    ],
+    "en": [
+      "Trout with potatoes and spinach",
+      "Cut potatoes into chunks and boil until tender, about 20 minutes. Set aside potatoes for later meals before serving. Cook spinach as directed on the packet. Pan-fry the trout in oil on both sides until cooked through. Season with salt and serve with spinach and potatoes.",
+      "Reheat today's potatoes thoroughly. Cook the spinach as directed on the packet and pan-fry the trout in oil until cooked through. Season with salt."
+    ]
+  },
+  {
+    "id": "spinach-potatoes-eggs",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 30,
+    "component": "potatoes",
+    "fresh": ["G211200", "E111100", "Q180000", "R114000"],
+    "quick": 12,
+    "ingredients": [["K110100", 400], ["G211200", 225], ["E111100", 110], ["Q180000", 16], ["R114000", 1]],
+    "de": [
+      "Kartoffeln mit Spinat und Spiegelei",
+      "Kartoffeln würfeln und in etwa 20 Minuten gar kochen. Spinat nach Packungsangabe erhitzen. Eier im Öl braten, bis Eiweiß und Eigelb fest sind. Mit Salz abschmecken und zu den Kartoffeln servieren.",
+      "Kartoffeln mit wenig Wasser gründlich erhitzen. Spinat nach Packungsangabe garen. Eier im Öl braten, bis sie gestockt sind. Mit Salz abschmecken."
+    ],
+    "en": [
+      "Potatoes with spinach and fried eggs",
+      "Dice the potatoes and boil until tender, about 20 minutes. Cook the spinach as directed on the packet. Fry the eggs in oil until set throughout. Season with salt and serve with the potatoes.",
+      "Reheat the potatoes thoroughly with a splash of water. Cook the spinach according to the packet. Fry the eggs in oil until set throughout. Season with salt."
+    ]
+  },
+  {
+    "id": "fried-potatoes-eggs",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 35,
+    "component": "potatoes",
+    "fresh": ["G480100", "E111100", "Q180000", "R114000"],
+    "quick": 15,
+    "ingredients": [["K110100", 400], ["G480100", 70], ["E111100", 110], ["Q180000", 20], ["R114000", 1]],
+    "de": [
+      "Bratkartoffeln mit Spiegelei",
+      "Kartoffeln gar kochen, abgießen und in Scheiben schneiden. In Öl knusprig braten, klein geschnittene Zwiebel mitbraten. Eier daneben aufschlagen, vollständig stocken lassen und salzen.",
+      "Gekochte Kartoffeln in Scheiben schneiden, mit Zwiebelwürfeln in Öl rundum heiß und knusprig braten. Eier in der Pfanne vollständig stocken lassen und salzen."
+    ],
+    "en": [
+      "Pan-fried potatoes and eggs",
+      "Boil and drain the potatoes, then slice them. Fry in oil until crisp, adding chopped onion towards the end. Crack the eggs into the pan and cook until set throughout. Season with salt.",
+      "Slice the cooked potatoes and fry in oil with chopped onion until hot throughout and crisp. Add the eggs and fry until fully set. Season with salt."
+    ]
+  },
+  {
+    "id": "white-bean-goulash",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 35,
+    "component": "stew",
+    "fresh": [],
+    "quick": 8,
+    "ingredients": [["K110100", 400], ["H740902", 160], ["G543100", 120], ["G480100", 75], ["R160000", 25], ["R821000", 4], ["Q180000", 18]],
+    "de": [
+      "Kartoffelgulasch mit weißen Bohnen",
+      "Zwiebel und Paprika in Öl anschwitzen. Tomatenmark kurz mitrösten. Kartoffeln würfeln, zugeben und knapp mit Wasser bedecken. Gemüsebrühe einrühren und etwa 20 Minuten köcheln. Abgetropfte weiße Bohnen zugeben und gründlich erhitzen. Einige Kartoffelstücke zum Binden zerdrücken.",
+      "Die heutige Portion mit etwas Wasser bei mittlerer Hitze gründlich aufwärmen. Dabei immer wieder umrühren."
+    ],
+    "en": [
+      "Potato goulash with white beans",
+      "Soften the onion and pepper in oil. Stir in tomato paste and fry briefly. Add diced potatoes, cover with water and add vegetable stock powder. Simmer for about 20 minutes. Add drained white beans and heat through. Mash a few potato pieces to thicken the stew.",
+      "Heat today's portion thoroughly over medium heat with a splash of water, stirring often."
+    ]
+  },
+  {
+    "id": "broccoli-pasta-bake",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 45,
+    "component": "bake",
+    "fresh": [],
+    "quick": 10,
+    "pasta": "Fusilli",
+    "ingredients": [["E401000", 110], ["G312200", 160], ["G760200", 85], ["M111300", 85], ["E111100", 55], ["M402600", 35]],
+    "de": [
+      "Brokkoli-Nudelauflauf",
+      "Nudeln knapp bissfest kochen. Brokkoli und Erbsen nach Packungsangabe garen. Alles abgießen und in eine Auflaufform füllen. Milch mit Ei verquirlen und darübergießen. Mit geriebenem Gouda bei 200 °C Ober-/Unterhitze etwa 25 Minuten backen, bis die Eiermilch gestockt ist.",
+      "Die heutige Portion Auflauf abgedeckt im Ofen oder in der Mikrowelle vollständig durchwärmen."
+    ],
+    "en": [
+      "Broccoli pasta bake",
+      "Cook the pasta until just firm. Cook broccoli and peas as directed on the packet. Drain everything and put in a baking dish. Whisk egg with milk and pour over the pasta. Top with grated Gouda and bake at 200 °C in a conventional oven for about 25 minutes until set.",
+      "Reheat today's portion of pasta bake thoroughly, covered, in the oven or microwave."
+    ]
+  },
+  {
+    "id": "turkey-pasta-bake",
+    "slot": "main",
+    "diet": "meat",
+    "budget": 2,
+    "minutes": 45,
+    "component": "bake",
+    "fresh": ["V486100", "Q180000"],
+    "quick": 15,
+    "pasta": "Fusilli",
+    "ingredients": [["E401000", 110], ["G312200", 160], ["G760200", 85], ["M111300", 85], ["E111100", 55], ["M402600", 35], ["V486100", 130], ["Q180000", 6]],
+    "de": [
+      "Brokkoli-Nudelauflauf mit Putenstreifen",
+      "Nudeln knapp bissfest kochen. Brokkoli und Erbsen nach Packungsangabe garen. Alles abgießen und in eine Auflaufform füllen. Milch mit Ei verquirlen und darübergießen. Mit geriebenem Gouda bei 200 °C Ober-/Unterhitze etwa 25 Minuten backen, bis die Eiermilch gestockt ist. Nur für heute die Pute in Streifen schneiden und separat in Öl vollständig durchbraten. Auf die heutige Portion legen.",
+      "Die heutige Portion Auflauf abgedeckt im Ofen oder in der Mikrowelle vollständig durchwärmen. Nur für heute die Pute in Streifen schneiden und separat in Öl vollständig durchbraten. Auf die heutige Portion legen."
+    ],
+    "en": [
+      "Broccoli pasta bake with turkey strips",
+      "Cook the pasta until just firm. Cook broccoli and peas as directed on the packet. Drain everything and put in a baking dish. Whisk egg with milk and pour over the pasta. Top with grated Gouda and bake at 200 °C in a conventional oven for about 25 minutes until set. Slice the turkey and cook it separately in oil until cooked through. Serve it on today's portion only.",
+      "Reheat today's portion of pasta bake thoroughly, covered, in the oven or microwave. Slice the turkey and cook it separately in oil until cooked through. Serve it on today's portion only."
+    ]
+  },
+  {
+    "id": "spaghetti-tomato",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 20,
+    "pasta": "Spaghetti",
+    "ingredients": [["E401000", 140], ["R161200", 240], ["G480100", 50], ["G490100", 4], ["Q120000", 18], ["R114000", 1]],
+    "de": [
+      "Spaghetti mit Tomatensoße",
+      "Zwiebel und Knoblauch fein hacken und in Olivenöl anschwitzen. Passierte Tomaten einrühren, salzen und 15 Minuten köcheln. Währenddessen die Spaghetti kochen und mit der Soße vermengen."
+    ],
+    "en": [
+      "Spaghetti with tomato sauce",
+      "Soften chopped onion and garlic in olive oil. Stir in passata, season with salt and simmer for 15 minutes. Meanwhile cook the spaghetti and toss with the sauce."
+    ]
+  },
+  {
+    "id": "spinach-mash-eggs",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 30,
+    "ingredients": [["K110100", 420], ["M111300", 100], ["G211200", 200], ["E111100", 110], ["Q180000", 15], ["R114000", 1]],
+    "de": [
+      "Kartoffelbrei mit Spinat und Spiegelei",
+      "Kartoffeln in Stücke schneiden und weich kochen. Abgießen, mit warmer Milch und Salz stampfen. Spinat nach Packungsangabe garen. Eier in Öl vollständig stocken lassen und auf dem Püree anrichten."
+    ],
+    "en": [
+      "Mashed potatoes with spinach and fried eggs",
+      "Boil the potatoes in chunks until soft. Drain and mash with warm milk and salt. Cook spinach as directed on the packet. Fry the eggs in oil until set throughout and serve over the mash."
+    ]
+  },
+  {
+    "id": "vegetable-rice",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 25,
+    "ingredients": [["C352000", 110], ["G620100", 100], ["G543100", 100], ["G760200", 125], ["G480100", 50], ["Q180000", 15], ["R821000", 3]],
+    "de": [
+      "Gemüsereis",
+      "Zwiebel, Karotte und Paprika würfeln und in Öl anbraten. Reis zugeben, mit Wasser nach Packungsangabe aufgießen und Gemüsebrühe einrühren. Zugedeckt garen. Die Erbsen so rechtzeitig zugeben, dass sie die volle Garzeit laut Packung erreichen."
+    ],
+    "en": [
+      "Vegetable rice",
+      "Dice and sauté the onion, carrot and pepper in oil. Add rice, vegetable stock powder and the amount of water indicated on the rice packet. Cover and simmer. Add the peas in time to cook them for the full time on their packet."
+    ]
+  },
+  {
+    "id": "lentil-stew",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 30,
+    "ingredients": [["H730000", 95], ["K110100", 210], ["G620100", 130], ["G480100", 55], ["R821000", 5], ["Q180000", 15], ["R123100", 6]],
+    "de": [
+      "Linseneintopf mit Kartoffeln",
+      "Zwiebel würfeln und in Öl anschwitzen. Kartoffeln und Karotten klein schneiden und zugeben. Mit Wasser bedecken und Gemüsebrühe einrühren. Nach fünf Minuten gewaschene rote Linsen zugeben. Etwa 15 Minuten weich kochen, bei Bedarf Wasser ergänzen und mit Apfelessig abschmecken."
+    ],
+    "en": [
+      "Lentil and potato stew",
+      "Soften diced onion in oil. Add diced potatoes and carrots, cover with water and add vegetable stock powder. After five minutes add rinsed red lentils. Simmer for about 15 minutes until soft, adding water if needed. Finish with cider vinegar."
+    ]
+  },
+  {
+    "id": "oven-potatoes-quark",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 40,
+    "ingredients": [["K110100", 450], ["Q180000", 18], ["M713100", 160], ["M141300", 65], ["G081100", 6], ["G691100", 60], ["R114000", 1]],
+    "de": [
+      "Ofenkartoffeln mit Kräutertopfen",
+      "Kartoffeln in Spalten schneiden und mit Öl und Salz mischen. Auf einem Blech bei 210 °C Ober-/Unterhitze etwa 30 Minuten goldbraun backen. Topfen mit Joghurt, frischem Schnittlauch und gewürfelten Radieschen verrühren und dazu reichen."
+    ],
+    "en": [
+      "Potato wedges with herb quark",
+      "Cut the potatoes into wedges and toss with oil and salt. Roast on a tray at 210 °C in a conventional oven for about 30 minutes until golden. Mix quark with yoghurt, fresh chives and diced radishes and serve alongside."
+    ]
+  },
+  {
+    "id": "vegetable-soup-bread",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 30,
+    "ingredients": [["K110100", 200], ["G620100", 120], ["G760200", 105], ["G480100", 50], ["Q180000", 15], ["R821000", 5], ["B111000", 115]],
+    "de": [
+      "Gemüsesuppe mit Vollkornbrot",
+      "Zwiebel, Kartoffeln und Karotten würfeln und in Öl andünsten. Mit Wasser bedecken und Gemüsebrühe einrühren. In etwa 20 Minuten weich kochen. Erbsen entsprechend ihrer Garzeit mitkochen und das Brot zur Suppe reichen."
+    ],
+    "en": [
+      "Vegetable soup with wholemeal bread",
+      "Dice the onion, potatoes and carrots and soften in oil. Cover with water and add vegetable stock powder. Simmer until tender, about 20 minutes. Add the peas for the cooking time on their packet. Serve with bread."
+    ]
+  },
+  {
+    "id": "pepper-pizza",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 2,
+    "minutes": 30,
+    "ingredients": [["D079000", 200], ["R161200", 85], ["M032100", 95], ["G543100", 95], ["G480100", 35], ["Q120000", 5]],
+    "de": [
+      "Pizza mit Paprika und Mozzarella",
+      "Backofen mit Blech auf 230 °C Ober-/Unterhitze vorheizen. Pizzateig ausrollen und dünn mit passierten Tomaten bestreichen. Mit Paprikastreifen, Zwiebelringen und abgetropftem Mozzarella belegen. Mit Olivenöl beträufeln und etwa 12–16 Minuten knusprig durchbacken."
+    ],
+    "en": [
+      "Pepper and mozzarella pizza",
+      "Preheat a conventional oven and tray to 230 °C. Roll out the pizza dough and spread with a thin layer of passata. Add sliced pepper, onion rings and drained mozzarella. Drizzle with olive oil and bake until cooked through and crisp, about 12–16 minutes."
+    ]
+  }
+]

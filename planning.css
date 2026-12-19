@@ -138,7 +138,7 @@
 }
 .shop-head { padding: .5rem 0; font-size: .875rem; font-weight: 700; }
 .shop-row strong { align-self: start; padding-top: .25rem; }
-.shop-row strong small { display: block; margin-top: .25rem; font-size: .8125rem; }
+.shop-row small { display: block; margin-top: .25rem; font-size: .8125rem; }
 .shop-row label { font-size: 1rem; }
 .shop-row:has(:checked) label span { color: var(--mo-muted); text-decoration: line-through; }
 .shop-row strong { font-family: var(--mo-mono); font-size: .9375rem; }
@@ -187,7 +187,11 @@ body:has(.planning dialog[open]) { overflow: hidden; }
   margin-top: 1rem;
 }
 .preferences { background: var(--mo-surface); border: 1px solid var(--mo-border-strong); padding: 1.5rem; }
+.meal-template { margin-bottom: 1rem; }
+#meal-preset { width: 100%; }
 #meal-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+#meal-options.fixed-menu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#meal-options label[hidden] { display: none; }
 #meal-options .mo-select { width: 100%; }
 .preferences .line, #meals > .section-head, .meal-stats { flex-wrap: wrap; }
 .preferences .line { margin-top: 1.25rem; }
@@ -347,7 +351,8 @@ body:has(.planning dialog[open]) { overflow: hidden; }
 @media (max-width: 30rem) {
   .nav-plan { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #balance, #shopping, #basket, #meals, .basket-row { scroll-margin-top: 5.75rem; }
-  #meal-options { grid-template-columns: minmax(0, 1fr); }
+  #meal-options, #meal-options.fixed-menu { grid-template-columns: minmax(0, 1fr); }
+  #meal-preset { font-size: .9375rem; padding-inline: .5rem; }
   #meal-options label { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; }
   #meal-options .mo-select { font-size: .9375rem; }
   .meal-day { grid-template-columns: minmax(0, 1fr); }

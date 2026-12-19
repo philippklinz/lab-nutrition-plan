@@ -12,7 +12,7 @@ for (const [, file] of read('13_planning.html').matchAll(/src="(data\/bls\/\w+\.
   runInNewContext(read(file), context);
 }
 const db = await explorer.load(context.BLS4);
-const recipes = ['breakfast', 'snacks', 'vegan', 'mixed'].flatMap(file =>
+const recipes = ['breakfast', 'snacks', 'vegan', 'mixed', 'everyday'].flatMap(file =>
   JSON.parse(read('data/meals/' + file + '.json')));
 const byId = new Map(recipes.map(recipe => [recipe.id, recipe]));
 const kcal = plan.dailyEnergy(plan.create().profile);
@@ -32,9 +32,9 @@ test('both offline pages contain the same recipes, translated day labels and com
     }
     assert.deepEqual(ui.packs, JSON.parse(read('data/meals/packs.json')));
     assert.equal(ui.recipes.length, byId.size);
-    for (const { id, title, steps, ingredients } of ui.recipes) {
+    for (const { id, title, steps, reheat, ingredients } of ui.recipes) {
       const source = byId.get(id);
-      assert.deepEqual([title, steps], source[lang]);
+      assert.deepEqual(reheat ? [title, steps, reheat] : [title, steps], source[lang]);
       assert.deepEqual(ingredients, source.ingredients);
     }
     assert.doesNotMatch(html, /\b(Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/i);

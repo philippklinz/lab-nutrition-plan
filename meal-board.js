@@ -11,6 +11,11 @@ const MealBoard = (() => {
     const index = new Map(recipes.map(r => [r.id, r]));
     const controls = {};
     const form = $('meal-form');
+    const preset = $('meal-preset');
+    const previewTitle = $('preview-title').textContent;
+    for (const id of Object.keys(MealSchedule.everyday)) {
+      preset.querySelector('optgroup').append(new Option(m.everyday[id], id));
+    }
     const createLabel = $('generate').textContent;
     const dialog = $('recipe-dialog');
     const choice = $('recipe-choice');
@@ -41,29 +46,39 @@ const MealBoard = (() => {
     function prepare() {
       const plan = read();
       const { menu } = plan;
-      const selected = options();
+      const selected = MealSchedule.settings(options(), preset.value);
+      const fixed = !!selected.preset;
+      $('meal-options').classList.toggle('fixed-menu', fixed);
+      for (const key of ['pattern', 'days', 'budget', 'effort']) controls[key].parentElement.hidden = fixed;
       resizing = menu && menu.people !== selected.people && plan.days === selected.days &&
-        ['pattern', 'goal', 'budget', 'effort'].every(key => menu[key] === selected[key]);
+        ['preset', 'pattern', 'goal', 'budget', 'effort'].every(key => menu[key] === selected[key]);
       proposed = resizing
         ? MealPlan.reconcile(plan, { ...menu, people: selected.people }, NutritionPlan.maxGrams)
         : MealPlan.build(plan, selected, recipes, db, currentEnergy(), NutritionPlan.maxGrams);
       $('generate').textContent = resizing ? m.resize : menu ? m.again : createLabel;
       $('vegan-note').hidden = selected.pattern !== 'vegan';
       const percent = Math.round(MealSchedule.portions[selected.goal] * 100);
-      $('goal-note').textContent = m.goalText.replace('{percent}', percent) + ' ' + m.costNote;
-      const first = proposed.menu.meals[0];
-      $('preview-list').replaceChildren(...first.map((meal, i) => {
+      $('goal-note').textContent = fixed ? m.everydayText.replace('{percent}', percent) :
+        m.goalText.replace('{percent}', percent) + ' ' + m.costNote;
+      const days = proposed.menu.meals;
+      $('preview-title').textContent = fixed ? m.warmPreview : previewTitle;
+      const preview = fixed ? days.map(row => row[1]) : days[0];
+      $('preview-list').replaceChildren(...preview.map((meal, i) => {
         const row = el('div');
-        row.append(el('span', '', m.slots[i]), el('strong', '', meal ? index.get(meal.recipe).title : '—'));
+        row.append(el('span', '', fixed ? dayLabel(i) : m.slots[i]), el('strong', '', meal ? index.get(meal.recipe).title : '—'));
         return row;
       }));
-      const grams = first.flatMap(meal => meal?.ingredients || []);
-      $('menu-estimate').textContent = kcal(grams) + ' ' + m.perPerson +
+      const grams = (fixed ? days.flat() : days[0]).flatMap(meal => meal?.ingredients || []);
+      const estimate = fixed
+        ? m.perDay + ' · ' + fmt(Math.round(MealSchedule.energy(db, grams) / days.length)) + ' kcal'
+        : kcal(grams) + ' ' + m.perPerson;
+      $('menu-estimate').textContent = estimate +
         (selected.people > 1 ? ' · ' + selected.people + ' ' + m.servings : '');
     }
 
     function configure(open) {
       const { menu, days } = read();
+      preset.value = menu?.preset || '';
       const values = menu ? { ...menu, days } : { ...defaults, days: days === 3 ? 3 : 7 };
       for (const key of Object.keys(controls)) controls[key].value = values[key];
       form.hidden = !open;
@@ -89,10 +104,23 @@ const MealBoard = (() => {
       return result.join(' · ');
     }
 
+    function componentNote(group, day) {
+      const part = m.components[group.component];
+      if (group.first !== day) {
+        return m.componentSaved.replace('{part}', part).replace('{day}', group.first + 1);
+      }
+      const days = Array.from({ length: group.last - day }, (_, i) => day + i + 2);
+      const start = days.length === 1 ? m.componentNext : m.componentStart;
+      return start.replace('{part}', part)
+        .replace('{days}', days.join(m.dayJoin));
+    }
+
     function render() {
       const { menu, days } = read();
       if (!menu) return;
-      const summary = Object.keys(fields).map(key => label(key, key === 'days' ? days : menu[key]));
+      const summary = menu.preset
+        ? [m.everyday[menu.preset], label('days', days), label('people', menu.people), label('goal', menu.goal)]
+        : Object.keys(fields).map(key => label(key, key === 'days' ? days : menu[key]));
       $('menu-summary').textContent = summary.join('  ·  ') +
         (menu.kcal === currentEnergy() ? '' : ' — ' + m.editedProfile);
       const all = menu.meals.flat().flatMap(meal => meal?.ingredients || []);
@@ -120,11 +148,15 @@ const MealBoard = (() => {
           cell.append(el('span', 'meal-slot', m.slots[slot]), el('strong', '', title));
           if (meal) {
             const batch = MealPlan.batch(menu, day, slot);
-            const time = batch < 0 ? '' : ' · ' + recipe.minutes + ' min';
+            const group = MealPlan.preparation(menu, index, day, slot);
+            const minutes = group && group.first !== day ? recipe.quick : recipe.minutes;
+            const time = batch < 0 ? '' : ' · ' + minutes + ' min';
             cell.append(el('small', '', kcal(meal.ingredients) + time));
-            if (batch) {
+            if (batch || group) {
               $('batch-note').hidden = false;
-              cell.append(el('span', 'batch', (batch > 0 ? m.next : m.saved) + ' ' + (day + 1 + batch)));
+              const note = group ? componentNote(group, day) : (batch > 0 ? m.next : m.saved) + ' ' + (day + 1 + batch);
+              cell.append(el('span', 'batch', note));
+              cell.setAttribute('aria-label', cell.getAttribute('aria-label') + ' · ' + note);
             }
           }
           row.append(cell);
@@ -153,16 +185,28 @@ const MealBoard = (() => {
       const meals = menu.meals.map(row => row.slice());
       meals[day][slot] = meal;
       const batch = valid ? MealPlan.batch({ meals }, day, slot) : 0;
+      const group = valid && MealPlan.preparation({ meals }, index, day, slot);
+      const saved = group && group.first !== day;
+      const recipe = index.get(meal.recipe);
+      const minutes = saved ? recipe.quick : recipe.minutes;
+      $('recipe-meta').textContent = [m.diet[recipe.diet], label('budget', recipe.budget), minutes + ' min'].join(' · ');
+      $('recipe-steps').textContent = saved ? recipe.reheat : recipe.steps;
       const servings = menu.people * (batch === 1 ? 2 : 1);
       const batchNote = $('recipe-batch');
-      batchNote.hidden = !batch;
-      batchNote.textContent = batch < 0 ? m.leftover :
+      batchNote.hidden = !batch && !group;
+      batchNote.textContent = group ? componentNote(group, day) + '. ' + (saved ? m.useHelp : m.sharedHelp) :
+        batch < 0 ? m.leftover :
         m.make + ' ' + servings + ' ' + m.servings + '. ' + m.safe;
       $('recipe-nutrients').textContent = valid
         ? m.portionTitle + ' · ' + nutrientText(meal.ingredients) : t.invalid;
-      $('prep-total').textContent = batch === 1 ? m.make + ' ' + servings : m.household;
+      $('prep-total').textContent = group ? m.cookToday : batch === 1 ? m.make + ' ' + servings : m.household;
       for (const { code, input, total } of inputs) {
-        const grams = input.valueAsNumber * servings;
+        const shared = group && group.codes.has(code);
+        if (shared && saved) {
+          total.textContent = m.included;
+          continue;
+        }
+        const grams = input.valueAsNumber * servings * (shared ? group.last - group.first + 1 : 1);
         const pack = t.packs[code];
         const equivalent = pack?.[0] === 'egg' ? ' · ' + grams / pack[2] + ' ' + m.egg :
           pack?.[0] === 'ml' ? ' · ≈ ' + fmt(Math.round(grams / pack[2])) + ' ml' : '';
@@ -173,9 +217,6 @@ const MealBoard = (() => {
     function fillRecipe(meal) {
       const recipe = index.get(meal.recipe);
       choice.value = recipe.id;
-      $('recipe-meta').textContent = [m.diet[recipe.diet], label('budget', recipe.budget),
-        recipe.minutes + ' min'].join(' · ');
-      $('recipe-steps').textContent = recipe.steps;
       $('recipe-error').textContent = '';
       const list = $('recipe-ingredients');
       const header = el('div', 'recipe-row recipe-labels');
@@ -185,7 +226,8 @@ const MealBoard = (() => {
       list.replaceChildren(header);
       editor.inputs = meal.ingredients.map(([code, grams]) => {
         const row = el('div', 'recipe-row');
-        const name = db.foods.get(code)[lang] + (code === 'E111100' ? ' · ' + m.eggNote : '');
+        const name = (code === 'E401000' && recipe.pasta ? recipe.pasta + ' · ' : '') +
+          db.foods.get(code)[lang] + (code === 'E111100' ? ' · ' + m.eggNote : '');
         const input = el('input', 'mo-input grams');
         input.type = 'number';
         input.inputMode = 'numeric';
@@ -242,7 +284,7 @@ const MealBoard = (() => {
     $('recipe-form').addEventListener('submit', event => { event.preventDefault(); save(draft()); });
     $('remove-meal').addEventListener('click', () => save(null));
     $('open-basket').addEventListener('click', () => go('basket'));
-    $('change-presets').addEventListener('click', () => { configure(true); controls.pattern.focus(); });
+    $('change-presets').addEventListener('click', () => { configure(true); preset.focus(); });
     $('cancel-presets').addEventListener('click', () => { configure(false); $('change-presets').focus(); });
     form.addEventListener('change', prepare);
     form.addEventListener('submit', event => {

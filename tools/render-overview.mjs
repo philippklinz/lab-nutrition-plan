@@ -118,9 +118,9 @@ function foodFields(fields, edition, { ui }, page) {
   let content = { ...ui, pages };
   if (page === 'planning') {
     const load = name => JSON.parse(read('data/meals/' + name + '.json'));
-    const recipes = ['breakfast', 'vegan', 'mixed', 'snacks'].flatMap(load).map(({ de, en, ...data }) => {
-      const [title, steps] = edition.lang === 'de' ? de : en;
-      return { ...data, title, steps };
+    const recipes = ['breakfast', 'vegan', 'mixed', 'snacks', 'everyday'].flatMap(load).map(({ de, en, ...data }) => {
+      const [title, steps, reheat] = edition.lang === 'de' ? de : en;
+      return { ...data, title, steps, reheat };
     });
     content = { ...ui, recipes, packs: load('packs') };
   }
