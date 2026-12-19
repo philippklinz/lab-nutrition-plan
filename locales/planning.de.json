@@ -59,7 +59,8 @@
       "settings": "Ungültige Planeinstellungen. Der aktuelle Plan bleibt erhalten.",
       "items": "Unbekanntes oder doppeltes Lebensmittel, ungültige Menge oder Einkaufsnotiz.",
       "size": "Die JSON-Datei darf höchstens 2 MB groß sein.",
-      "quantity": "Die Gesamtmenge muss zwischen 1 und 1.000.000 ganzen Gramm liegen."
+      "quantity": "Die Gesamtmenge muss zwischen 1 und 1.000.000 ganzen Gramm liegen.",
+      "menu": "Der Speiseplan enthält ungültige Mahlzeiten oder Mengen. Der bisherige Plan bleibt erhalten."
     },
     "groups": {
       "main": "Energie und Nährstoffe",
@@ -156,13 +157,94 @@
       "SUGAR": "Der BLS weist Gesamtzucker aus. Daraus lässt sich die Menge freier Zucker nicht zuverlässig bestimmen.",
       "ALC": "Angezeigt wird die Menge Ethanol. Es gibt kein Zufuhrziel."
     },
-    "useAmount": "Menge einsetzen"
+    "useAmount": "Menge einsetzen",
+    "meals": {
+      "labels": [
+        "Ernährungsform",
+        "Ernährungsziel",
+        "Zeitraum",
+        "Haushalt",
+        "Budget",
+        "Kochaufwand"
+      ],
+      "pattern": [
+        "Mischkost",
+        "Wenig Fleisch",
+        "Vegetarisch",
+        "Vegan"
+      ],
+      "goal": [
+        "Gewicht halten",
+        "Abnehmen",
+        "Zunehmen"
+      ],
+      "people": [
+        "1 Person",
+        "2 Personen",
+        "3 Personen"
+      ],
+      "days": [
+        "3 Tage",
+        "7 Tage"
+      ],
+      "budget": [
+        "Preisbewusst",
+        "Standard",
+        "Gehobene Auswahl"
+      ],
+      "effort": [
+        "Wenig kochen",
+        "Alltagstauglich",
+        "Aufwendig kochen"
+      ],
+      "slots": [
+        "Frühstück",
+        "Mittagessen",
+        "Abendessen",
+        "Zwischenmahlzeit"
+      ],
+      "diet": {
+        "vegan": "Vegan",
+        "vegetarian": "Vegetarisch",
+        "meat": "Fleisch",
+        "fish": "Fisch"
+      },
+      "perPerson": "pro Person",
+      "household": "Haushalt",
+      "perDay": "Ø pro Person und Tag",
+      "costNote": "Das Budget steuert die Rezeptauswahl. Es liegen keine Ladenpreise vor.",
+      "goalText": "Beispielportionen für Erwachsene mit etwa {percent} % der Profilenergie.",
+      "replace": "Der neue Vorschlag ersetzt Mahlzeiten, Warenkorb und Einkaufsnotizen. Planname und Referenzprofil bleiben erhalten.",
+      "again": "Neu planen",
+      "resize": "Haushalt anpassen",
+      "add": "Mahlzeit wählen",
+      "next": "Mitkochen für Tag",
+      "saved": "Von Tag",
+      "make": "Zubereiten für",
+      "servings": "Portionen",
+      "leftover": "Diese Portion ist in der Zubereitungsmenge vom Vorabend enthalten. Die Nährwerte zählen für diesen Tag.",
+      "extra": "Zusätzlich",
+      "fromPlan": "Aus Rezepten",
+      "required": "Benötigt",
+      "purchase": "Einkaufen",
+      "egg": "Stk.",
+      "each": "je Person",
+      "recipeOnly": "Nur Mahlzeiten",
+      "editedProfile": "Referenzprofil geändert. Neu planen passt die Portionen an.",
+      "safe": "Die Portionen für den nächsten Tag rasch abkühlen und kalt stellen. Vor dem Essen überall für mindestens zwei Minuten auf mindestens 70 °C erhitzen.",
+      "portionTitle": "Portion pro Person",
+      "starting": "Speiseplan bereit. Warenkorb und Bilanz wurden berechnet.",
+      "updated": "Speiseplan, Warenkorb und Bilanz aktualisiert.",
+      "perBasket": "Menge pro Person (g)",
+      "eggNote": "55 g je Ei",
+      "day": "Tag"
+    }
   },
   "title": "Nahrungsplanung – Labor 13 – Ernährung",
   "label": "Labor 13 / Anwendung",
   "headline": "Nahrungsplanung",
   "back": "Zur Übersicht",
-  "intro": "Stelle deinen Warenkorb zusammen und sieh, wie viel er zu deinen Tageszielen beiträgt.",
+  "intro": "Plane deine Mahlzeiten oder fülle den Warenkorb selbst. Prüfe die Nährwerte und nimm die Einkaufsliste mit.",
   "importPlan": "JSON importieren",
   "exportPlan": "JSON exportieren",
   "noScript": "Die Berechnung braucht JavaScript. Die Methode und die Datenquellen stehen unten.",
@@ -204,7 +286,7 @@
   "clickHint": "Wähle einen Wert, um seine Quellen im Warenkorb und passende Ergänzungen zu sehen.",
   "returnPlan": "Zum Plan",
   "print": "Drucken",
-  "shopHelp": "Die Grammangaben beziehen sich auf die geplante Zubereitung. Notiere bei Bedarf die Einkaufsmenge, etwa „2 Dosen“. Abhaken ändert die Nährwerte nicht.",
+  "shopHelp": "„Benötigt“ zeigt die essbare Menge für alle Personen. „Einkaufen“ rundet auf Beispielpackungen auf. Bei Konserven zählt das Abtropfgewicht, bei Eiern rechnen wir mit 55 g ohne Schale. Milliliter sind Näherungen. Prüfe die Packung und rechne bei loser Ware gegebenenfalls Schälverluste dazu.",
   "cancel": "Abbrechen",
   "population": "Die Vorgabe ist ein Beispiel für eine gesunde erwachsene Person. Die EFSA-Gruppenwerte gelten hier für 18 bis 79 Jahre, außerhalb von Schwangerschaft und Stillzeit.",
   "sex": "Referenzgruppe",
@@ -232,9 +314,9 @@
   "uncertainty": "Ein „≥“ markiert die bekannte Teilsumme. Bei Spuren, Messgrenzen und fehlenden Daten bleibt die genaue Menge offen. Tagesmittel können einzelne Spitzen verdecken. Präparate sind nicht erfasst. Eine Obergrenze ist kein Ziel. Für manche Nährstoffe gibt es keine passende Obergrenze für Lebensmittel.",
   "calculation": "Wie wird gerechnet?",
   "formula": "Die Werte pro 100 g werden mit der essbaren Menge in Gramm multipliziert und durch 100 geteilt. Der Plan summiert die Beiträge über alle Tage. Bei 200 g gekochten Linsen ergeben 9,083 g Protein pro 100 g zum Beispiel 18,166 g. Bei sieben Tagen sind das im Mittel etwa 2,60 g Protein pro Tag.",
-  "howMuch": "Die Planmengen für Fett und Kohlenhydrate beziehen sich auf die Zielenergie. Die Einkaufsliste führt dieselben Lebensmittel und Gewichte wie der Warenkorb. Umrechnungen in Rohgewicht, Packungen oder Milliliter hängen vom Produkt ab. Ergänzungen zeigen rechnerische Mengen für die ganze Laufzeit. Teile die Lücke auf mehrere Lebensmittel auf.",
+  "howMuch": "Die Planmengen für Fett und Kohlenhydrate beziehen sich auf die Zielenergie. Die Bilanz nutzt die essbaren Mengen pro Person vor dem Aufrunden auf Packungen. Die Rezeptwerte ergeben sich aus den erfassten Zutaten. Garverluste, zusätzliches Wasser und nicht eingetragene Gewürze können die tatsächlichen Werte verändern.",
   "filesTitle": "Was speichert die JSON-Datei?",
-  "filesNote": "Die Datei enthält Name, Tage, Referenzprofil, Tageswerte, Rechenbasis, Einstellungen, BLS-Codes, Mengen, Einkaufsnotizen und Häkchen. Beim Import berechnet das Labor die Tageswerte und die Bilanz aus den Eingaben neu. Die Datei bleibt bei dir. Wer sie erhält, kann auch die Profilangaben lesen.",
+  "filesNote": "Die Datei enthält Name, Tage, Referenzprofil, Tageswerte, Rechenbasis, Einstellungen, BLS-Codes, Mengen, Einkaufsnotizen und Häkchen. Bei Speiseplänen speichert sie auch Voreinstellungen, Haushaltsgröße und bearbeitete Mahlzeiten. Du kannst sie später als persönliche Vorlage importieren. Die Tageswerte und die Bilanz werden neu berechnet. Wer die Datei erhält, kann auch die Profilangaben lesen.",
   "lab11": "Labor 11 · Nährstoffbedarf",
   "lab12": "Labor 12 · Lebensmittel-Explorer",
   "sources": "Quellen und Rechenbasis",
@@ -244,5 +326,28 @@
   "chloride": "EFSA · Chlorid (2019)",
   "upper": "EFSA · Tolerierbare Höchstmengen und sichere Zufuhrmengen (2025)",
   "who": "WHO · Gesunde Ernährung",
-  "planSettings": "Plan ändern"
+  "planSettings": "Plan ändern",
+  "mealPlan": "Speiseplan",
+  "andBalance": " & Bilanz",
+  "changePresets": "Voreinstellungen ändern",
+  "generate": "Speiseplan erstellen",
+  "preview": "Vorschau · Tag 1",
+  "veganNote": "Die DGE empfiehlt bei veganer Ernährung ein Vitamin-B₁₂-Präparat. Präparate sind in der Bilanz nicht enthalten.",
+  "mealHint": "Öffne eine Mahlzeit, um das Rezept anzusehen, Mengen zu ändern oder das Gericht zu tauschen. Alle Nährwerte gelten pro Person.",
+  "batchNote": "Beim Vorkochen die zweite Portion rasch in flachen Behältern abkühlen, gekühlt lagern und am nächsten Tag überall mindestens zwei Minuten auf 70 °C oder mehr erhitzen.",
+  "mealMethod": "Wie entsteht der Speiseplan?",
+  "menuMethod": "Die Auswahl kombiniert Frühstück, Mittagessen, Abendessen und eine Zwischenmahlzeit. „Wenig Fleisch“ plant je ein Fleisch- und ein Fischgericht ein. Vegetarische Rezepte verzichten auf beides. Bei wenig Zeit oder kleinem Budget kannst du für den nächsten Tag mitkochen. Die Auswahl bevorzugt Zutaten, die du schon für andere Gerichte brauchst. Budgetstufen und Zeiten sind Schätzungen. Prüfe bei Bedarf Allergene und die Zutaten auf der Packung, etwa die Art des Labs bei Käse.",
+  "menuPortions": "Die Portionen orientieren sich an der Energie im Referenzprofil. Die Beispiele für Abnehmen und Zunehmen verwenden 90 % und 110 % dieses Werts. Beim Erstellen bleiben die Mengen zwischen 65 % und 165 % des Grundrezepts, auf ganze Gramm und ganze Eier gerundet. Das sind Rechenbeispiele für Erwachsene. Sie gewährleisten weder eine Gewichtsänderung noch die Deckung aller Nährstoffe. Die Bilanz vergleicht weiterhin mit dem Referenzprofil. Manuelle Ergänzungen zählen nur zum Warenkorb und zur Bilanz.",
+  "mealMassNote": "Der Warenkorb zeigt den Bedarf des Haushalts. Mengenfelder und Ergänzungen gelten pro Person für den gesamten Zeitraum. Ändere die Rezeptmengen im Speiseplan.",
+  "foodColumn": "Lebensmittel",
+  "needed": "Benötigt",
+  "buy": "Einkaufen",
+  "shopNote": "Notiz",
+  "chooseRecipe": "Rezept wählen oder tauschen",
+  "preparation": "Zubereitung",
+  "ingredients": "Zutaten",
+  "baseRecipe": "Grundrezept laden",
+  "removeMeal": "Mahlzeit entfernen",
+  "densitySource": "FAO/INFOODS · Dichte von Lebensmitteln",
+  "drinkSource": "Anton Paar · Pflanzendrinks, Tabelle 2"
 }

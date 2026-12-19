@@ -19,7 +19,7 @@
       </button>
       <section id="setup" class="setup" aria-label="{{settings}}">
         <label>{{planName}}<input class="mo-input" type="text" id="plan-name" maxlength="80" placeholder="{{placeholder}}" autocomplete="off"></label>
-        <label>{{days}}<input class="mo-input" type="number" inputmode="numeric" id="days" required min="1" max="365"></label>
+        <label id="manual-days">{{days}}<input class="mo-input" type="number" inputmode="numeric" id="days" required min="1" max="365"></label>
         <div class="basis">
           <span>{{basis}}</span>
           <button type="button" class="mo-btn" id="settings"><span id="basis-summary"></span><span>{{edit}} →</span></button>
@@ -28,10 +28,50 @@
       </section>
       <p class="local-note">{{local}}</p>
       <div class="nav-plan" aria-label="{{headline}}" role="group">
-        <button aria-pressed="true" data-view="basket" aria-controls="basket">{{basket}}</button>
+        <button aria-pressed="true" data-view="meals" aria-controls="meals">{{mealPlan}}</button>
+        <button aria-pressed="false" data-view="basket" aria-controls="basket">{{basket}}<span>{{andBalance}}</span></button>
         <button aria-pressed="false" data-view="balance" aria-controls="balance">{{balance}}</button>
         <button aria-pressed="false" data-view="shopping" aria-controls="shopping">{{shopping}}</button>
       </div>
+      <section id="meals" aria-labelledby="meals-title">
+        <div class="section-head">
+          <h2 id="meals-title">{{mealPlan}}</h2>
+          <button type="button" class="mo-btn" id="change-presets" aria-controls="meal-form" hidden>{{changePresets}}</button>
+        </div>
+        <p id="menu-summary" hidden></p>
+        <form id="meal-form">
+          <div class="preferences">
+            <div id="meal-options"></div>
+            <p class="help" id="goal-note"></p>
+            <div class="line">
+              <button type="submit" class="mo-btn mo-btn-primary" id="generate">{{generate}}</button>
+              <button type="button" class="plain" id="cancel-presets" hidden>{{cancel}}</button>
+            </div>
+          </div>
+          <div class="summary meal-preview" data-theme="dark">
+            <p class="label">{{preview}}</p>
+            <div id="preview-list"></div>
+            <p id="menu-estimate" role="status"></p>
+          </div>
+        </form>
+        <p class="help" id="vegan-note" hidden>{{veganNote}} <a href="https://www.dge.de/wissenschaft/referenzwerte/vitamin-b12/" target="_blank" rel="noopener">DGE ↗</a></p>
+        <p id="menu-status" class="mo-sr-only" role="status"></p>
+        <div id="meal-output" hidden>
+          <div class="line meal-stats">
+            <div id="menu-average"></div>
+            <button type="button" class="mo-btn mo-btn-primary" id="open-basket">{{basket}} →</button>
+          </div>
+          <p class="help">{{mealHint}}</p>
+          <div id="menu-grid"></div>
+          <p class="help" id="batch-note" hidden>{{batchNote}}</p>
+        </div>
+        <details class="meal-notes">
+          <summary>{{mealMethod}}</summary>
+          <p>{{menuMethod}}</p>
+          <p>{{menuPortions}}</p>
+          <p>{{batchNote}} <a href="https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/" target="_blank" rel="noopener">BfR ↗</a></p>
+        </details>
+      </section>
       <div id="workspace" data-view="basket">
         <section id="basket" aria-labelledby="basket-title">
           <div class="section-head">
@@ -39,6 +79,7 @@
             <button type="button" class="mo-btn" id="list-button">{{shopping}} →</button>
           </div>
           <p class="help" id="mass-note">{{massNote}}</p>
+          <p class="help" id="meal-mass-note" hidden>{{mealMassNote}}</p>
           <div class="search-panel" role="search" aria-label="{{find}}">
             <label>{{find}}<input id="food-query" type="search" class="mo-input" placeholder="{{findExample}}" maxlength="100" autocomplete="off"></label>
             <button type="button" class="mo-btn" id="browse" aria-controls="food-results" aria-expanded="false">{{browse}}</button>
@@ -101,10 +142,35 @@
         <p id="shop-name"></p>
         <p class="help">{{shopHelp}}</p>
         <p class="label" id="shop-count" role="status"></p>
+        <div class="shop-head"><span>{{foodColumn}}</span><span>{{needed}}</span><span>{{buy}}</span><span>{{shopNote}}</span></div>
         <div id="shop-items"></div>
       </section>
     </div>
 
+    <dialog id="recipe-dialog" aria-labelledby="recipe-title">
+      <form id="recipe-form">
+        <div class="section-head">
+          <h2 id="recipe-title"></h2>
+          <button type="button" class="mo-btn" data-close>{{cancel}}</button>
+        </div>
+        <label>{{chooseRecipe}}<select class="mo-select" id="recipe-choice"></select></label>
+        <p class="help" id="recipe-meta"></p>
+        <p class="reading-panel" id="recipe-nutrients" aria-live="polite"></p>
+        <h3>{{preparation}}</h3>
+        <p id="recipe-steps"></p>
+        <p id="recipe-batch" class="help" hidden></p>
+        <div class="line ingredient-title">
+          <h3>{{ingredients}}</h3>
+          <button type="button" id="recipe-defaults" class="plain">{{baseRecipe}}</button>
+        </div>
+        <div id="recipe-ingredients"></div>
+        <p class="notice" role="alert" id="recipe-error"></p>
+        <div class="line recipe-actions">
+          <button type="button" class="plain" id="remove-meal">{{removeMeal}}</button>
+          <button type="submit" class="mo-btn mo-btn-primary">{{apply}}</button>
+        </div>
+      </form>
+    </dialog>
     <dialog id="profile-dialog" aria-labelledby="profile-title">
       <form id="profile-form">
         <div class="section-head"><h2 id="profile-title">{{settings}}</h2><button class="mo-btn" type="button" data-close>{{cancel}}</button></div>
@@ -174,6 +240,8 @@
           <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7009052/" target="_blank" rel="noopener">{{chloride}}</a></li>
           <li><a href="https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf" target="_blank" rel="noopener">{{upper}}</a></li>
           <li><a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener">{{who}}</a></li>
+          <li><a href="https://www.fao.org/4/ap815e/ap815e.pdf" target="_blank" rel="noopener">{{densitySource}}</a></li>
+          <li><a href="https://vegconomist.com/wp-content/uploads/sites/3/Anton-Paar_E-book_Future-of-Plant-based-Food-Analysis_January-2024.pdf" target="_blank" rel="noopener">{{drinkSource}}</a></li>
         </ul>
       </details>
     </div>

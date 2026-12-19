@@ -1,0 +1,258 @@
+[
+  {
+    "id": "apple-peanuts",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 3,
+    "ingredients": [["F110100", 160], ["H110600", 25]],
+    "de": [
+      "Apfelspalten mit Erdnüssen",
+      "Den Apfel entkernen, in Spalten schneiden und mit den gerösteten Erdnüssen servieren."
+    ],
+    "en": [
+      "Apple wedges with peanuts",
+      "Core the apple, cut it into wedges and serve with the roasted peanuts."
+    ]
+  },
+  {
+    "id": "banana-peanut-rye",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 5,
+    "ingredients": [["B121000", 55], ["F503100", 80], ["H110800", 15]],
+    "de": [
+      "Roggentoast mit Banane und Erdnussmus",
+      "Das Roggenbrot toasten und noch warm mit dem Erdnussmus bestreichen. Die Banane in dünne Scheiben schneiden und darauflegen."
+    ],
+    "en": [
+      "Peanut butter and banana toast",
+      "Toast the rye bread and spread with peanut butter while still warm. Thinly slice the banana and arrange on top."
+    ]
+  },
+  {
+    "id": "chickpea-dip",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 10,
+    "ingredients": [["H720902", 85], ["G620100", 120], ["G520100", 80], ["Q180000", 7], ["F601600", 10], ["G081100", 5]],
+    "de": [
+      "Gemüsestifte mit Kichererbsendip",
+      "Die abgetropften Kichererbsen mit Öl und Zitronensaft fein zerdrücken. Schnittlauch klein schneiden und unterrühren. Karotte und Gurke in Stifte schneiden und zum Dip reichen."
+    ],
+    "en": [
+      "Vegetable sticks with chickpea dip",
+      "Mash the drained chickpeas with the oil and lemon juice until smooth and stir in the finely chopped chives. Cut the carrot and cucumber into sticks and serve with the dip."
+    ]
+  },
+  {
+    "id": "tomato-seed-toast",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 7,
+    "ingredients": [["B121000", 80], ["G561100", 100], ["H430100", 15]],
+    "de": [
+      "Tomatenbrot mit Sonnenblumenkernen",
+      "Die Kerne in einer trockenen Pfanne kurz rösten. Brot toasten, die Tomaten würfeln und mit ihrem Saft auf dem Brot verteilen. Mit den Kernen bestreuen."
+    ],
+    "en": [
+      "Tomato toast with sunflower seeds",
+      "Toast the seeds briefly in a dry pan. Toast the bread, dice the tomatoes and spoon them onto the toast with their juices. Scatter the seeds over the top."
+    ]
+  },
+  {
+    "id": "banana-oat-cookies",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 30,
+    "ingredients": [["F503100", 100], ["C133000", 40], ["H430100", 10]],
+    "de": [
+      "Bananen-Hafer-Taler",
+      "Backofen auf 180 °C Ober- und Unterhitze vorheizen. Die Banane zerdrücken, mit Haferflocken und Kernen mischen und als kleine flache Taler auf Backpapier setzen. Etwa 15 Minuten goldbraun backen."
+    ],
+    "en": [
+      "Banana oat cookies",
+      "Preheat a conventional oven to 180 °C. Mash the banana, mix with the oats and seeds and shape into small flat cookies on baking paper. Bake for about 15 minutes until golden."
+    ]
+  },
+  {
+    "id": "pear-hazelnuts",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 5,
+    "ingredients": [["F130100", 160], ["H130100", 25]],
+    "de": [
+      "Birne mit gerösteten Haselnüssen",
+      "Haselnüsse grob hacken und in einer trockenen Pfanne kurz rösten. Die Birne entkernen, in Spalten schneiden und mit den noch warmen Nüssen bestreuen."
+    ],
+    "en": [
+      "Pear with toasted hazelnuts",
+      "Roughly chop the hazelnuts and toast briefly in a dry pan. Core the pear, cut it into wedges and sprinkle with the warm nuts."
+    ]
+  },
+  {
+    "id": "strawberry-oat-smoothie",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 5,
+    "ingredients": [["H841400", 200], ["F301100", 120], ["F503100", 100], ["C133000", 20]],
+    "de": [
+      "Erdbeer-Hafer-Smoothie",
+      "Die Erdbeeren vom Grün befreien. Mit Banane, Sojadrink und Haferflocken im Mixer fein pürieren und gleich servieren."
+    ],
+    "en": [
+      "Strawberry oat smoothie",
+      "Hull the strawberries. Blend with the banana, soya drink and oats until smooth and serve immediately."
+    ]
+  },
+  {
+    "id": "lentil-pumpkin-salad",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 10,
+    "ingredients": [["H730902", 90], ["G520100", 100], ["G561100", 55], ["H310100", 20], ["F601600", 8]],
+    "de": [
+      "Linsensalat mit Kürbiskernen",
+      "Die abgetropften Linsen mit fein gewürfelter Gurke und Tomate mischen. Zitronensaft unterrühren, die Kürbiskerne in der Pfanne kurz rösten und über den Salat streuen."
+    ],
+    "en": [
+      "Lentil salad with pumpkin seeds",
+      "Mix the drained lentils with finely diced cucumber and tomato. Stir in the lemon juice. Toast the pumpkin seeds briefly in a pan and scatter over the salad."
+    ]
+  },
+  {
+    "id": "cocoa-hazelnut-bites",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 15,
+    "ingredients": [["F840100", 35], ["C133000", 15], ["H130100", 12], ["S713000", 4]],
+    "de": [
+      "Kakao-Haselnuss-Kugeln",
+      "Haferflocken und Haselnüsse im Zerkleinerer fein mahlen. Weiche Rosinen und Kakao dazugeben und zu einer klebrigen Masse zerkleinern. Mit angefeuchteten Händen kleine Kugeln rollen."
+    ],
+    "en": [
+      "Cocoa and hazelnut bites",
+      "Finely grind the oats and hazelnuts in a food processor. Add the soft raisins and cocoa, then pulse until the mixture sticks together. Roll into small balls with damp hands."
+    ]
+  },
+  {
+    "id": "avocado-chive-toast",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 6,
+    "ingredients": [["B121000", 75], ["F502100", 80], ["F601600", 10], ["G081100", 5]],
+    "de": [
+      "Avocadotoast mit Schnittlauch",
+      "Brot toasten. Die Avocado mit Zitronensaft grob zerdrücken, auf dem noch warmen Brot verteilen und mit fein geschnittenem Schnittlauch bestreuen."
+    ],
+    "en": [
+      "Avocado toast with chives",
+      "Toast the bread. Roughly mash the avocado with lemon juice, spoon onto the warm toast and sprinkle with finely chopped chives."
+    ]
+  },
+  {
+    "id": "blueberry-soya-yoghurt",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 5,
+    "ingredients": [["H844000", 180], ["F304100", 90], ["H210100", 20]],
+    "de": [
+      "Sojajoghurt mit Heidelbeeren",
+      "Die Hälfte der Heidelbeeren mit einer Gabel zerdrücken und locker unter den Sojajoghurt ziehen. Mit den übrigen Beeren und gehackten Mandeln bestreuen."
+    ],
+    "en": [
+      "Blueberry soya yoghurt",
+      "Crush half the blueberries with a fork and swirl into the soya yoghurt. Top with the remaining berries and chopped almonds."
+    ]
+  },
+  {
+    "id": "baked-apple-almonds",
+    "slot": "snack",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 35,
+    "ingredients": [["F110100", 170], ["H210100", 17], ["F840100", 20]],
+    "de": [
+      "Bratapfel mit Mandel-Rosinen-Füllung",
+      "Backofen auf 180 °C Ober- und Unterhitze vorheizen. Den Apfel halbieren und das Kerngehäuse entfernen. Die Schnittflächen mit einer Mischung aus gehackten Mandeln und Rosinen belegen. Zugedeckt etwa 25 Minuten weich backen."
+    ],
+    "en": [
+      "Baked apple with almonds and raisins",
+      "Preheat a conventional oven to 180 °C. Halve and core the apple. Mix the chopped almonds and raisins and spoon onto the cut sides. Cover and bake for about 25 minutes until tender."
+    ]
+  },
+  {
+    "id": "apple-oat-quark",
+    "slot": "snack",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 5,
+    "ingredients": [["M713100", 150], ["F110100", 135], ["C133000", 20]],
+    "de": [
+      "Apfel-Hafer-Topfen",
+      "Den Apfel grob raspeln und samt Saft unter den Topfen rühren. Die Haferflocken in einer trockenen Pfanne kurz rösten und darüberstreuen."
+    ],
+    "en": [
+      "Apple quark with toasted oats",
+      "Coarsely grate the apple and stir it into the quark along with its juice. Toast the oats briefly in a dry pan and sprinkle over the top."
+    ]
+  },
+  {
+    "id": "radish-quark-dip",
+    "slot": "snack",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 8,
+    "ingredients": [["M713100", 100], ["G691100", 60], ["G081100", 5], ["B121000", 85]],
+    "de": [
+      "Radieschentopfen mit Brotstreifen",
+      "Die Radieschen fein raspeln und den Schnittlauch in Röllchen schneiden. Beides mit dem Topfen verrühren. Das Brot toasten und zum Dippen in Streifen schneiden."
+    ],
+    "en": [
+      "Radish quark with rye toast fingers",
+      "Finely grate the radishes and snip the chives. Stir both into the quark. Toast the rye bread and cut it into strips for dipping."
+    ]
+  },
+  {
+    "id": "banana-cocoa-milk",
+    "slot": "snack",
+    "diet": "vegetarian",
+    "budget": 2,
+    "minutes": 5,
+    "ingredients": [["M111300", 220], ["F503100", 120], ["S713000", 6]],
+    "de": [
+      "Bananenmilch mit Kakao",
+      "Kakao mit einem Schuss Milch glatt rühren. Die Banane in Stücke schneiden und mit der Kakaomischung und der übrigen Milch schaumig mixen."
+    ],
+    "en": [
+      "Banana cocoa shake",
+      "Mix the cocoa with a splash of milk until smooth. Chop the banana and blend with the cocoa mixture and remaining milk until frothy."
+    ]
+  },
+  {
+    "id": "raspberry-yoghurt-crunch",
+    "slot": "snack",
+    "diet": "vegetarian",
+    "budget": 3,
+    "minutes": 12,
+    "ingredients": [["F302100", 100], ["M141300", 120], ["C133000", 25], ["H130100", 12]],
+    "de": [
+      "Himbeerjoghurt im Glas",
+      "Gehackte Haselnüsse mit den Haferflocken in einer trockenen Pfanne goldbraun rösten und kurz abkühlen lassen. Joghurt, Himbeeren und Knuspermischung abwechselnd in ein Glas schichten."
+    ],
+    "en": [
+      "Raspberry yoghurt parfait",
+      "Toast the chopped hazelnuts and oats in a dry pan until golden, then leave to cool briefly. Layer the yoghurt, raspberries and toasted mixture in a glass."
+    ]
+  }
+]

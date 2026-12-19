@@ -113,13 +113,23 @@ function render(edition, page, chapters) {
 function foodFields(fields, edition, { ui }, page) {
   const routes = Object.keys(courses).concat('explorer').map(key => edition[key]);
   const pages = Object.fromEntries(routes.map(path => [path.slice(0, 2), path]));
-  const application = page === 'explorer' ? ['explorer'] : ['planning-model', 'planning'];
+  const application = page === 'explorer' ? ['explorer'] :
+    ['planning-model', 'meal-schedule', 'meal-plan', 'meal-board', 'planning'];
+  let content = { ...ui, pages };
+  if (page === 'planning') {
+    const load = name => JSON.parse(read('data/meals/' + name + '.json'));
+    const recipes = ['breakfast', 'vegan', 'mixed', 'snacks'].flatMap(load).map(({ de, en, ...data }) => {
+      const [title, steps] = edition.lang === 'de' ? de : en;
+      return { ...data, title, steps };
+    });
+    content = { ...ui, recipes, packs: load('packs') };
+  }
   const scripts = ['catalog', 'bcde', 'fgh', 'kmnp', 'qrst', 'uvw', 'x', 'y']
     .map(name => `data/bls/${name}`).concat('explorer-model', application);
   return {
     requirementsPage: edition.requirements,
     explorerPage: edition.explorer,
-    [page + 'Copy']: JSON.stringify(page === 'explorer' ? { ...ui, pages } : ui).replaceAll('<', '\\u003c'),
+    [page + 'Copy']: JSON.stringify(content).replaceAll('<', '\\u003c'),
     extras: `
   <link rel="stylesheet" href="lab.css">
   <link rel="stylesheet" href="${page}.css">

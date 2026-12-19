@@ -1,0 +1,386 @@
+[
+  {
+    "id": "apple-lentil-salad",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 12,
+    "ingredients": [["H730902", 120], ["F110100", 100], ["G620100", 100], ["H430100", 20], ["Q180000", 10], ["R123100", 15], ["B121000", 120]],
+    "de": [
+      "Apfel-Linsen-Salat mit gerösteten Kernen",
+      "Karotte grob raspeln und Apfel würfeln. Beides mit den abgetropften Linsen, Apfelessig und Öl mischen. Sonnenblumenkerne in einer trockenen Pfanne rösten und über den Salat streuen. Das Brot dazu reichen."
+    ],
+    "en": [
+      "Apple and lentil salad with toasted seeds",
+      "Coarsely grate the carrot and dice the apple. Toss with the drained lentils, cider vinegar and oil. Toast the sunflower seeds in a dry pan and scatter over the salad. Serve with the bread."
+    ]
+  },
+  {
+    "id": "chickpea-cucumber-rye",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 10,
+    "ingredients": [["B121000", 150], ["H720902", 120], ["Q180000", 12], ["F601600", 15], ["G490100", 3], ["G520100", 120], ["H430100", 15]],
+    "de": [
+      "Roggenbrot mit Kichererbsencreme und Gurke",
+      "Knoblauch fein reiben. Die abgetropften Kichererbsen mit Knoblauch, Öl und Zitronensaft zerdrücken. Bei Bedarf etwas Wasser unterrühren. Aufs Brot streichen und mit dünnen Gurkenscheiben und Sonnenblumenkernen belegen."
+    ],
+    "en": [
+      "Rye bread with chickpea spread and cucumber",
+      "Finely grate the garlic. Mash the drained chickpeas with the garlic, oil and lemon juice. Loosen with a splash of water if needed. Spread on the bread and top with thin cucumber slices and sunflower seeds."
+    ]
+  },
+  {
+    "id": "bean-couscous",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 15,
+    "ingredients": [["C119200", 90], ["H742902", 120], ["G543100", 120], ["G520100", 100], ["Q180000", 14], ["F601600", 15], ["G250100", 10]],
+    "de": [
+      "Couscoussalat mit Paprika und Kidneybohnen",
+      "Instant-Couscous nach Packungsangabe mit kochendem Wasser übergießen und zugedeckt quellen lassen. Paprika und Gurke würfeln, Petersilie hacken. Couscous mit einer Gabel auflockern und mit Gemüse, abgetropften Bohnen, Öl, Zitronensaft und Petersilie mischen."
+    ],
+    "en": [
+      "Couscous salad with sweet pepper and kidney beans",
+      "Pour boiling water over the instant couscous as directed on the packet. Cover and leave to swell. Dice the pepper and cucumber and chop the parsley. Fluff the couscous with a fork and mix with the vegetables, drained beans, oil, lemon juice and parsley."
+    ]
+  },
+  {
+    "id": "green-pea-pasta",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 20,
+    "ingredients": [["E510000", 100], ["G760200", 180], ["G490100", 4], ["Q180000", 12], ["F601600", 15], ["H430100", 20], ["R114000", 1]],
+    "de": [
+      "Vollkornnudeln mit Erbsencreme",
+      "Nudeln nach Packungsangabe kochen. Erbsen separat in sprudelndem Wasser nach Packungsangabe durchgaren. Beides abgießen, etwas Nudelwasser auffangen. Erbsen mit Knoblauch, Öl, Salz, Zitronensaft und etwas Nudelwasser pürieren. Mit den Nudeln mischen und mit Sonnenblumenkernen bestreuen."
+    ],
+    "en": [
+      "Wholemeal pasta with creamy peas",
+      "Cook the pasta as directed on the packet. In a separate pan, boil the peas until fully cooked according to the packet. Drain both, reserving some pasta water. Blend the peas with garlic, oil, salt, lemon juice and a little pasta water. Toss with the pasta and sprinkle with sunflower seeds."
+    ]
+  },
+  {
+    "id": "cabbage-noodles",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 20,
+    "ingredients": [["E510000", 110], ["G342100", 180], ["G480100", 60], ["Q180000", 15], ["R123100", 10], ["H430100", 20], ["R114000", 1]],
+    "de": [
+      "Krautnudeln mit Sonnenblumenkernen",
+      "Nudeln nach Packungsangabe kochen. Zwiebel und Weißkraut sehr fein schneiden. Zwiebel im Öl bräunen, Kraut und Salz zugeben und unter Rühren etwa 8 Minuten braten. Die abgetropften Nudeln und Kerne kurz mitrösten. Mit Apfelessig abschmecken."
+    ],
+    "en": [
+      "Cabbage noodles with sunflower seeds",
+      "Cook the pasta as directed on the packet. Finely slice the onion and cabbage. Brown the onion in oil, add the cabbage and salt and stir-fry for about 8 minutes. Toss in the drained pasta and seeds, fry briefly and finish with cider vinegar."
+    ]
+  },
+  {
+    "id": "lentil-pasta",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 20,
+    "ingredients": [["E510000", 95], ["H730902", 120], ["R161200", 200], ["G620100", 75], ["G480100", 50], ["Q180000", 12], ["G490100", 5]],
+    "de": [
+      "Vollkornnudeln mit Linsenragout",
+      "Nudeln nach Packungsangabe kochen. Zwiebel und Knoblauch hacken, Karotte fein raspeln. Gemüse im Öl 4 Minuten anschwitzen. Passierte Tomaten und abgetropfte Linsen zugeben, 8 Minuten köcheln lassen und mit den abgegossenen Nudeln mischen."
+    ],
+    "en": [
+      "Wholemeal pasta with lentil ragù",
+      "Cook the pasta as directed on the packet. Chop the onion and garlic and finely grate the carrot. Soften the vegetables in oil for 4 minutes. Add the tomato passata and drained lentils, simmer for 8 minutes and toss with the drained pasta."
+    ]
+  },
+  {
+    "id": "corn-bean-pan",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 15,
+    "ingredients": [["H742902", 120], ["G570902", 140], ["G561100", 150], ["G480100", 50], ["Q180000", 12], ["B121000", 130], ["G490100", 3]],
+    "de": [
+      "Bohnen-Mais-Pfanne mit Roggenbrot",
+      "Zwiebel und Knoblauch hacken, Tomate würfeln. Zwiebel im Öl anschwitzen, Knoblauch kurz mitbraten. Tomate, abgetropfte Bohnen und Mais zugeben und 7 Minuten köcheln lassen. Einige Bohnen mit der Gabel zerdrücken, damit die Sauce bindet. Mit Roggenbrot servieren."
+    ],
+    "en": [
+      "Kidney bean and sweetcorn skillet with rye bread",
+      "Chop the onion and garlic and dice the tomato. Soften the onion in oil and fry the garlic briefly. Add the tomato, drained beans and drained sweetcorn. Simmer for 7 minutes. Mash a few beans with a fork to thicken the sauce. Serve with rye bread."
+    ]
+  },
+  {
+    "id": "peanut-cabbage-pasta",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 20,
+    "ingredients": [["E510000", 95], ["G342100", 120], ["G620100", 100], ["H110800", 35], ["R143000", 10], ["F601600", 15]],
+    "de": [
+      "Erdnussnudeln mit Kraut und Karotten",
+      "Nudeln nach Packungsangabe kochen. Weißkraut fein schneiden, Karotte grob raspeln. Beides die letzten 4 Minuten mitkochen. Mit etwas Kochwasser Erdnussmus, Sojasauce und Zitronensaft glatt rühren. Nudeln und Gemüse abgießen und mit der Sauce mischen."
+    ],
+    "en": [
+      "Peanut noodles with cabbage and carrot",
+      "Cook the pasta as directed on the packet. Shred the cabbage and coarsely grate the carrot. Add both to the pasta for the last 4 minutes. Whisk the peanut butter, soy sauce and lemon juice with a splash of cooking water. Drain the pasta and vegetables and toss with the sauce."
+    ]
+  },
+  {
+    "id": "potato-lentil-goulash",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 40,
+    "ingredients": [["K110100", 260], ["H730000", 70], ["R161200", 200], ["G543100", 120], ["G480100", 60], ["Q180000", 12], ["G490100", 5], ["R114000", 1]],
+    "de": [
+      "Erdäpfelgulasch mit roten Linsen",
+      "Zwiebel, Paprika und geschälte Erdäpfel klein würfeln. Zwiebel und Paprika im Öl anrösten, gehackten Knoblauch zugeben. Erdäpfel und gespülte Linsen mit Wasser bedecken, aufkochen und nach Packungsangabe vollständig gar kochen. Bei Bedarf Wasser nachgießen. Passierte Tomaten und Salz einrühren und 5 Minuten einkochen."
+    ],
+    "en": [
+      "Potato and red lentil stew",
+      "Dice the onion, pepper and peeled potatoes. Brown the onion and pepper in oil, then add chopped garlic. Add the potatoes and rinsed lentils, cover with water and bring to the boil. Cook fully according to the lentil packet, adding water as needed. Stir in the passata and salt and simmer for 5 minutes."
+    ]
+  },
+  {
+    "id": "onion-rice-pilaf",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 35,
+    "ingredients": [["C352000", 90], ["H730902", 120], ["G480100", 120], ["G620100", 100], ["Q180000", 14], ["G250100", 10], ["F601600", 15]],
+    "de": [
+      "Linsenreis mit Röstzwiebeln und Petersilie",
+      "Zwiebel in dünne Ringe schneiden und im Öl bei mittlerer Hitze langsam goldbraun braten. Inzwischen den Reis mit klein gewürfelter Karotte nach Packungsangabe garen. Abgetropfte Linsen unter den Reis heben und erhitzen. Mit Zitronensaft, gehackter Petersilie und den Zwiebeln servieren."
+    ],
+    "en": [
+      "Lentil rice with golden onions and parsley",
+      "Thinly slice the onion and slowly brown it in oil over medium heat. Meanwhile cook the rice with finely diced carrot following the rice packet directions. Fold in the drained lentils and heat through. Finish with lemon juice, chopped parsley and the golden onions."
+    ]
+  },
+  {
+    "id": "carrot-oat-patties",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 1,
+    "minutes": 40,
+    "ingredients": [["C133000", 70], ["H742902", 120], ["G620100", 100], ["G480100", 50], ["Q180000", 15], ["G561100", 150], ["G520100", 100], ["R123100", 15], ["R114000", 1]],
+    "de": [
+      "Bohnen-Hafer-Laibchen mit Gurkensalat",
+      "Abgetropfte Bohnen zerdrücken. Karotte fein raspeln und Zwiebel hacken. Beides mit Bohnen, Haferflocken, Salz und einem Schuss Wasser verkneten. 10 Minuten quellen lassen. Flache Laibchen formen und im Großteil des Öls von jeder Seite etwa 5 Minuten braten. Gurke und Tomate würfeln, mit restlichem Öl und Essig mischen."
+    ],
+    "en": [
+      "Bean and oat patties with cucumber salad",
+      "Mash the drained beans. Finely grate the carrot and chop the onion. Combine with beans, oats, salt and a splash of water. Rest for 10 minutes. Shape into flat patties and fry in most of the oil for about 5 minutes on each side. Dice the cucumber and tomato and dress with the remaining oil and vinegar."
+    ]
+  },
+  {
+    "id": "tofu-spinach-rye",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 15,
+    "ingredients": [["H861000", 200], ["G211100", 100], ["G561100", 150], ["Q180000", 12], ["G490100", 3], ["B121000", 150], ["R143000", 8]],
+    "de": [
+      "Rührtofu mit Spinat und Tomaten",
+      "Tofu mit einer Gabel grob zerdrücken und im Öl 5 Minuten anbraten. Gehackten Knoblauch, gewürfelte Tomate und gewaschenen Spinat zugeben und unter Rühren garen, bis der Spinat zusammengefallen ist. Mit Sojasauce würzen und auf geröstetem Roggenbrot anrichten."
+    ],
+    "en": [
+      "Scrambled tofu with spinach and tomato",
+      "Crumble the tofu with a fork and fry in oil for 5 minutes. Add chopped garlic, diced tomato and washed spinach. Stir until the spinach has wilted and everything is hot. Season with soy sauce and spoon onto toasted rye bread."
+    ]
+  },
+  {
+    "id": "broccoli-sesame-noodles",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 20,
+    "ingredients": [["C559000", 90], ["G312100", 180], ["H861000", 100], ["Q180000", 10], ["R143000", 10], ["H420100", 15], ["R211200", 6]],
+    "de": [
+      "Sesam-Reisnudeln mit Brokkoli und Tofu",
+      "Reisnudeln nach Packungsangabe garen. Tofu würfeln und im Öl goldbraun braten. Brokkoli in kleinen Röschen und geriebenen Ingwer zugeben. Mit einem Schuss Wasser zugedeckt 5 Minuten dünsten. Abgetropfte Nudeln, Sojasauce und Sesam untermischen und kurz durchschwenken."
+    ],
+    "en": [
+      "Sesame rice noodles with broccoli and tofu",
+      "Prepare the rice noodles as directed on the packet. Dice the tofu and fry in oil until golden. Add small broccoli florets and grated ginger. Add a splash of water, cover and steam for 5 minutes. Toss with the drained noodles, soy sauce and sesame seeds."
+    ]
+  },
+  {
+    "id": "carrot-tahini-couscous",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 15,
+    "ingredients": [["C119200", 70], ["H720902", 120], ["G620100", 120], ["F601600", 20], ["Q901000", 30], ["G250100", 10], ["H420100", 10]],
+    "de": [
+      "Karotten-Couscous mit Zitronen-Tahin",
+      "Instant-Couscous nach Packungsangabe mit kochendem Wasser übergießen und zugedeckt quellen lassen. Tahin mit Zitronensaft und etwas Wasser cremig rühren. Karotte raspeln und Petersilie hacken. Beides mit Couscous und abgetropften Kichererbsen mischen. Mit der Sauce und Sesam anrichten."
+    ],
+    "en": [
+      "Carrot couscous with lemon tahini",
+      "Pour boiling water over the instant couscous as directed on the packet. Cover and leave to swell. Whisk tahini, lemon juice and a little water until creamy. Grate the carrot and chop the parsley. Toss both with couscous and drained chickpeas. Finish with the dressing and sesame seeds."
+    ]
+  },
+  {
+    "id": "pea-tofu-soup",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 25,
+    "ingredients": [["G760200", 200], ["K110100", 170], ["G470100", 100], ["H861000", 100], ["Q180000", 10], ["B121000", 90], ["R114000", 1]],
+    "de": [
+      "Erbsencremesuppe mit knusprigem Tofu",
+      "Lauch in Ringe und geschälte Erdäpfel in kleine Würfel schneiden. Salzen, knapp mit Wasser bedecken und 10 Minuten kochen. Erbsen zugeben und nach Packungsangabe vollständig durchgaren. Inzwischen Tofuwürfel im Öl knusprig braten. Suppe pürieren, mit Tofu bestreuen und Brot dazu reichen."
+    ],
+    "en": [
+      "Pea soup with crispy tofu",
+      "Slice the leek into rings and cut the peeled potatoes into small cubes. Add salt and just enough water to cover. Boil for 10 minutes. Add the peas and cook thoroughly as directed on the packet. Meanwhile fry diced tofu in oil until crisp. Blend the soup, top with tofu and serve with bread."
+    ]
+  },
+  {
+    "id": "mushroom-potato-bake",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 45,
+    "ingredients": [["K110100", 300], ["K701100", 150], ["G211100", 100], ["H861000", 100], ["Q180000", 12], ["H844000", 100], ["G490100", 4], ["H310100", 20], ["R114000", 1]],
+    "de": [
+      "Erdäpfelauflauf mit Champignons und Spinat",
+      "Ofen auf 200 °C Ober- und Unterhitze vorheizen. Geschälte Erdäpfel dünn schneiden und 8 Minuten vorkochen. Pilze in Scheiben im Öl braten, gewaschenen Spinat zusammenfallen lassen. Tofu mit Sojajoghurt, Knoblauch und Salz pürieren. Alles in eine Form schichten, mit Kürbiskernen bestreuen und etwa 25 Minuten backen, bis die Erdäpfel weich sind."
+    ],
+    "en": [
+      "Potato bake with mushrooms and spinach",
+      "Heat a conventional oven to 200 °C. Thinly slice the peeled potatoes and parboil for 8 minutes. Fry the sliced mushrooms in oil and wilt the washed spinach in the pan. Blend tofu with soya yogurt, garlic and salt. Layer everything in a baking dish, sprinkle with pumpkin seeds and bake for about 25 minutes until the potatoes are tender."
+    ]
+  },
+  {
+    "id": "red-lentil-rice",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 30,
+    "ingredients": [["C352000", 75], ["H730000", 60], ["R211200", 10], ["G490100", 3], ["G211100", 100], ["R161200", 200], ["Q180000", 12], ["H844000", 100], ["R114000", 1]],
+    "de": [
+      "Rote Linsen mit Ingwer, Spinat und Reis",
+      "Reis nach Packungsangabe garen. Ingwer und Knoblauch hacken und im Öl kurz anschwitzen. Gespülte Linsen mit Wasser nach Packungsangabe zugeben und vollständig gar kochen. Passierte Tomaten, Salz und gewaschenen Spinat einrühren. 5 Minuten köcheln lassen und mit Reis und Sojajoghurt servieren."
+    ],
+    "en": [
+      "Red lentils with ginger, spinach and rice",
+      "Cook the rice as directed on the packet. Chop the ginger and garlic and soften briefly in oil. Add rinsed lentils and water as directed on the packet and boil until fully cooked. Stir in passata, salt and washed spinach. Simmer for 5 minutes and serve with rice and soya yogurt."
+    ]
+  },
+  {
+    "id": "aubergine-chickpea-tray",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 2,
+    "minutes": 45,
+    "ingredients": [["G510100", 220], ["H720902", 120], ["Q120000", 15], ["G490100", 4], ["F601600", 20], ["H844000", 100], ["C119200", 80], ["R114000", 1]],
+    "de": [
+      "Ofenmelanzani mit Kichererbsen und Couscous",
+      "Ofen auf 200 °C Ober- und Unterhitze vorheizen. Melanzani würfeln, mit Öl und Salz mischen und 30 Minuten auf einem Blech rösten. Abgetropfte Kichererbsen nach der Hälfte der Zeit dazugeben. Couscous nach Packungsangabe zubereiten. Mit dem Ofengemüse und einem Dip aus Sojajoghurt, geriebenem Knoblauch und Zitronensaft servieren."
+    ],
+    "en": [
+      "Roasted aubergine and chickpea couscous",
+      "Heat a conventional oven to 200 °C. Dice the aubergine, toss with oil and salt and roast on a tray for 30 minutes. Add the drained chickpeas halfway through. Prepare couscous as directed on the packet. Serve with the roasted vegetables and a dip of soya yogurt, grated garlic and lemon juice."
+    ]
+  },
+  {
+    "id": "edamame-avocado-toast",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 10,
+    "ingredients": [["B121000", 150], ["F502100", 100], ["G750902", 130], ["G561100", 120], ["F601600", 15], ["H310100", 20]],
+    "de": [
+      "Avocado-Röstbrot mit Edamame",
+      "Roggenbrot rösten. Abgetropfte Edamame mit Avocado und Zitronensaft grob zerdrücken. Auf die Brotscheiben streichen. Tomate würfeln und mit den Kürbiskernen darüberstreuen."
+    ],
+    "en": [
+      "Avocado and edamame toast",
+      "Toast the rye bread. Roughly mash the drained canned edamame with the avocado and lemon juice. Spread on the toast. Dice the tomato and scatter over the top with the pumpkin seeds."
+    ]
+  },
+  {
+    "id": "oyster-mushroom-pasta",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 20,
+    "ingredients": [["E510000", 105], ["K740100", 150], ["G490100", 4], ["G211100", 80], ["Q120000", 15], ["H120100", 20], ["F601600", 10], ["R114000", 1]],
+    "de": [
+      "Vollkornnudeln mit Austernpilzen und Walnüssen",
+      "Nudeln nach Packungsangabe kochen. Austernpilze in Streifen zupfen und im Öl rundum braun und gar braten. Gehackten Knoblauch und gewaschenen Spinat unterrühren und mitgaren. Abgetropfte Nudeln mit etwas Kochwasser dazugeben. Mit Zitronensaft, Salz und gehackten Walnüssen vollenden."
+    ],
+    "en": [
+      "Oyster mushroom and walnut pasta",
+      "Cook the pasta as directed on the packet. Tear the oyster mushrooms into strips and fry in oil until browned and cooked through. Stir in chopped garlic and washed spinach and cook until wilted. Toss with the drained pasta and a little cooking water. Finish with lemon juice, salt and chopped walnuts."
+    ]
+  },
+  {
+    "id": "cashew-rice-noodles",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 20,
+    "ingredients": [["C559000", 80], ["H861000", 100], ["G520100", 120], ["G620100", 100], ["H170100", 30], ["R143000", 12], ["R211200", 8], ["F601600", 15], ["Q180000", 8]],
+    "de": [
+      "Reisnudelsalat mit Ingwer-Tofu und Cashews",
+      "Reisnudeln nach Packungsangabe garen und abgießen. Tofu würfeln und im Öl knusprig braten. Geriebenen Ingwer und Sojasauce zugeben und kurz einkochen. Gurke und Karotte in feine Streifen schneiden. Mit Nudeln und Zitronensaft mischen. Tofu und grob gehackte Cashews darauf verteilen."
+    ],
+    "en": [
+      "Rice noodle salad with ginger tofu and cashews",
+      "Prepare the rice noodles as directed on the packet and drain. Dice the tofu and fry in oil until crisp. Add grated ginger and soy sauce and reduce briefly. Cut cucumber and carrot into thin strips. Toss with the noodles and lemon juice. Top with the tofu and roughly chopped cashews."
+    ]
+  },
+  {
+    "id": "quinoa-peppers",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 50,
+    "ingredients": [["C118000", 75], ["G543100", 220], ["H742902", 120], ["R161200", 200], ["H170100", 15], ["Q120000", 10], ["G490100", 4], ["G250100", 8]],
+    "de": [
+      "Gefüllte Paprika mit Quinoa und Cashews",
+      "Ofen auf 200 °C Ober- und Unterhitze vorheizen. Quinoa heiß abspülen und nach Packungsangabe garen. Mit abgetropften Bohnen, Öl, gehacktem Knoblauch, Petersilie und Cashews mischen. Paprika längs halbieren und entkernen. Mit der Mischung füllen. Passierte Tomaten und übrige Füllung in eine Form geben, Paprika daraufsetzen und etwa 30 Minuten weich backen."
+    ],
+    "en": [
+      "Quinoa and cashew stuffed peppers",
+      "Heat a conventional oven to 200 °C. Rinse quinoa in hot water and cook as directed on the packet. Mix with drained beans, oil, chopped garlic, parsley and cashews. Halve and deseed the peppers and fill with the mixture. Put passata and any extra filling in a baking dish, set the peppers on top and bake for about 30 minutes until tender."
+    ]
+  },
+  {
+    "id": "pumpkin-quinoa-tahini",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 40,
+    "ingredients": [["C118000", 75], ["G581000", 200], ["H720902", 120], ["Q120000", 8], ["Q901000", 25], ["F601600", 20], ["H310100", 12]],
+    "de": [
+      "Ofenkürbis mit Quinoa und Zitronen-Tahin",
+      "Ofen auf 200 °C Ober- und Unterhitze vorheizen. Hokkaido entkernen, klein würfeln und mit Öl vermengen. Auf einem Blech etwa 25 Minuten rösten. Abgetropfte Kichererbsen und Kürbiskerne die letzten 10 Minuten mitrösten. Quinoa heiß abspülen und nach Packungsangabe garen. Tahin mit Zitronensaft und Wasser glatt rühren. Alles zusammen anrichten."
+    ],
+    "en": [
+      "Roast pumpkin with quinoa and lemon tahini",
+      "Heat a conventional oven to 200 °C. Deseed and dice the pumpkin. Toss in oil and roast on a tray for about 25 minutes. Add drained chickpeas and pumpkin seeds for the last 10 minutes. Rinse quinoa in hot water and cook as directed on the packet. Whisk tahini with lemon juice and water. Serve the roast vegetables over quinoa with the dressing."
+    ]
+  },
+  {
+    "id": "ginger-glazed-aubergine",
+    "slot": "main",
+    "diet": "vegan",
+    "budget": 3,
+    "minutes": 45,
+    "ingredients": [["G510100", 220], ["C352000", 85], ["H861000", 100], ["R143000", 12], ["R211200", 10], ["G490100", 4], ["Q180000", 12], ["H170100", 20], ["F601600", 15]],
+    "de": [
+      "Glasierte Melanzani mit Tofu und Cashewreis",
+      "Ofen auf 200 °C Ober- und Unterhitze vorheizen. Melanzani und Tofu würfeln, mit Öl mischen und 25 Minuten auf einem Blech rösten. Sojasauce mit geriebenem Ingwer und Knoblauch verrühren. Über Gemüse und Tofu geben und 5 Minuten weiterbacken. Reis nach Packungsangabe garen, mit gehackten Cashews und Zitronensaft mischen und dazu servieren."
+    ],
+    "en": [
+      "Glazed aubergine and tofu with cashew rice",
+      "Heat a conventional oven to 200 °C. Dice the aubergine and tofu, toss with oil and roast on a tray for 25 minutes. Mix the soy sauce with grated ginger and garlic. Toss with aubergine and tofu and roast for another 5 minutes. Cook the rice as directed on the packet, mix with chopped cashews and lemon juice and serve alongside."
+    ]
+  }
+]

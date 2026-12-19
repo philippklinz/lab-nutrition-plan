@@ -468,20 +468,53 @@ node --test tests/explorer.test.mjs
 
 ## Lab 13 · Food planning
 
-[Food planning](13_planning.html) compares a basket for one person over 1–365
-days with the population references discussed in [Lab 11](11_requirements.html).
-It uses the same [BLS 4.0 data and licence](#lab-12--food-explorer) as Lab 12.
-The initial profile and optional five-food basket are examples. The basket is
-deliberately incomplete so that changes to the balance are easy to see.
+[Food planning](13_planning.html) starts with a meal planner. You can also
+[fill a basket manually](13_planning.html#basket) for 1–365 days. Both paths use
+the [BLS 4.0 data and licence](#lab-12--food-explorer) from Lab 12 and the
+population references discussed in [Lab 11](11_requirements.html).
 
-1. Choose a duration and reference profile. The automatic energy estimate is
+### Planning meals
+
+Choose a pattern, goal, duration, household size, budget and cooking effort.
+Review the first day and create the plan. Days are numbered so that a plan
+can start on any date. Each day has breakfast, lunch, dinner and a snack.
+Open a dish for its recipe, preparation time, quantities and nutrient estimate.
+Change the grams per person, swap the recipe, remove the meal or fill an empty slot.
+
+- The [scheduler](meal-schedule.js) selects from 75 bilingual recipes.
+  Mixed menus include meat and fish. Less meat schedules one meal with meat
+  and one with fish. Vegetarian menus exclude both. Vegan menus use plant
+  recipes only. Check actual products for ingredients and allergens.
+- Budget and effort rank recipes by editorial cost tiers and preparation time.
+  Prices and product availability vary. The planner favours ingredients from
+  the preceding day. Economical or minimal-cooking menus pair a cooked dinner
+  with lunch on the following day. The dinner shows the combined quantities.
+  Editing either portion independently can split the pair.
+- The three goals use 100%, 90% or 110% of the profile energy for example
+  portions. Automatic sizing is limited to 65–165% of the base recipe,
+  rounded to whole grams and whole eggs. These are illustrative settings.
+  The balance still compares intake with the original profile. Changing a
+  profile updates the comparison. Regenerate to resize the recipes.
+- For one to three equal portions, each person's balance stays the same.
+  Changing only the household size preserves the edited menu and notes.
+  Replacing the whole plan requires confirmation if there are existing items.
+
+The [basket calculation](meal-plan.js) sums each ingredient by BLS code.
+The menu shows only its scheduled meals. The basket and nutrient balance also
+include manual additions. An edit preserves extra amounts and clears a shopping
+check mark when the required quantity changes.
+
+### The basket and shopping list
+
+1. Choose a reference profile. The automatic energy estimate is
    the EFSA group mean for age, sex and activity. A manual kcal value overrides it.
    Weight sets the protein reference. Estimated phytate intake selects a zinc
    scenario. These comparisons cover healthy adults aged 18–79 outside pregnancy
    and lactation.
-2. Search by food name or BLS code. Enter edible grams for the **whole period**
+2. Search by food name or BLS code. Enter edible grams per person for the **whole period**
    in the preparation state shown. Two entries for the same code add together.
-   Changing the number of days leaves the basket intact.
+   The manual basket keeps its quantities when the duration changes.
+   Recipe amounts are the minimum for each ingredient in a generated basket.
 3. Switch between totals and daily averages. For example, 200 g of cooked
    lentils (`H730132`) supply 2 × 9.083 g of protein. In a seven-day basket,
    that contributes about 2.60 g to the daily average.
@@ -492,8 +525,14 @@ deliberately incomplete so that changes to the balance are easy to see.
    of everyday foods. The full-gap calculation rounds up to whole grams for
    the period. Review the amount and its effect before adding it. A calculated
    quantity is not a serving recommendation.
-5. The printable list uses the planned weights. Add a note for packs, drained
-   weights or raw equivalents. Ticking items off leaves the calculation unchanged.
+5. The printable list compares the household's requirement with an illustrative
+   purchase. [Pack sizes](data/meals/packs.json) use a unit, units per pack
+   and edible grams per unit. For example, 420 g of oats gives one 500 g pack.
+   Loose foods stay in grams, eggs use 55 g without the shell and canned foods
+   use drained weights. Approximate volume conversions use the
+   [FAO/INFOODS density database](https://www.fao.org/4/ap815e/ap815e.pdf)
+   and [sample plant drinks](https://vegconomist.com/wp-content/uploads/sites/3/Anton-Paar_E-book_Future-of-Plant-based-Food-Analysis_January-2024.pdf).
+   Only the planned quantities affect the balance.
 
 ### Reading a balance
 
@@ -525,7 +564,14 @@ recalculate all values from the local data and profile. An invalid file
 leaves the current plan intact. Share a file only if you intend to share its
 profile and notes too.
 
-Run `node --test tests/planning.test.mjs` to check the model against the actual BLS data.
+Manual baskets keep the original version 1 format. Version 2 includes the
+presets, energy basis at generation, household size and edited servings.
+Each slot stores the recipe ID and per-person ingredient amounts, or null for
+an empty slot. The difference between basket totals and recipe requirements
+represents manual additions. Both editions resolve the same IDs locally.
+
+Run `node --test tests/planning.test.mjs tests/meal-*.test.mjs` to check the
+models, preset combinations and file formats against the actual BLS data.
 
 ## Lab 14 · Lab handbook
 
@@ -817,6 +863,10 @@ breaks down, find the earliest missing step and improve the teaching there.
   [requirements-charts.js](requirements-charts.js) draws the variable parts of the diagrams.
   Run `node --test tests/requirements.test.mjs` to check the reference values,
   distributions, model settings, cross-references and assessment keys.
+- Keep the bilingual [recipes](data/meals/) aligned with the preparation
+  state of each BLS code. Existing recipe IDs and their ingredient order are
+  part of the portable plan format. The renderer embeds the localised recipes
+  and example packs into each edition for [offline editing](meal-board.js).
 - Keep the bilingual entries in [locales/handbook](locales/handbook/) aligned by ID.
   The [handbook renderer](tools/handbook.mjs) resolves chapter IDs against the course menus.
   The [reference tables](tools/handbook-tables.mjs) reuse the planner’s reference model.

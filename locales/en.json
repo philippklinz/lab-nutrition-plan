@@ -42,7 +42,7 @@
   "guideAction": "Elsie examines an apple in her hand.",
   "guideGreeting": "What’s really in it?",
   "guideRole": "Your food expert",
-  "toolsNote": "Compare 7,140 foods and put together a basket. See which nutrients it provides and how much remains to reach your plan targets.",
+  "toolsNote": "Compare 7,140 foods, plan your meals and see which nutrients your basket provides.",
   "footerLinks": "Further links",
   "allLabs": "All Learning Labs",
   "allLabsUrl": "https://philipp-klinz.net/learning-labs/en.html",
@@ -97,7 +97,7 @@
     ],
     [
       "Food planning",
-      "What does your basket provide over a day or a week? Which foods could close the gaps and what goes on your shopping list?"
+      "What’s for dinner? Create a three- or seven-day meal plan and get the basket, nutrient balance and shopping list."
     ],
     [
       "Lab handbook",

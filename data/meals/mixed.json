@@ -1,0 +1,306 @@
+[
+  {
+    "id": "pumpkin-seed-quark",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 10,
+    "ingredients": [["B121000", 125], ["M713100", 200], ["H310100", 30], ["G520100", 130], ["G561100", 150], ["G081100", 8], ["Q180000", 10]],
+    "de": [
+      "Kürbiskerntopfen mit Roggenbrot",
+      "Kürbiskerne in einer trockenen Pfanne rösten und die Hälfte davon hacken. Gehackte Kerne, Rapsöl und fein geschnittenen Schnittlauch unter den Topfen rühren und aufs Brot streichen. Gurke und Tomate dazu aufschneiden und die übrigen Kerne darüberstreuen."
+    ],
+    "en": [
+      "Pumpkin seed quark on rye",
+      "Toast the pumpkin seeds in a dry pan and chop half of them. Mix the chopped seeds, rapeseed oil and snipped chives into the quark. Spread it on the bread. Serve with sliced cucumber and tomato and scatter the remaining seeds over the top."
+    ]
+  },
+  {
+    "id": "spinach-mushroom-omelette",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 20,
+    "ingredients": [["E111100", 110], ["B121000", 110], ["K701100", 180], ["G211100", 100], ["M402600", 30], ["G490100", 4], ["Q180000", 12]],
+    "de": [
+      "Champignonomelett mit Spinat",
+      "Pilze in Scheiben schneiden und im Rapsöl kräftig anbraten. Gehackten Knoblauch und Spinat zugeben und die Flüssigkeit verdampfen lassen. Eier verquirlen, darübergießen und mit geriebenem Gouda mit mikrobiellem Lab bestreuen. Zugedeckt bei kleiner Hitze vollständig stocken lassen und mit Roggenbrot servieren."
+    ],
+    "en": [
+      "Mushroom and spinach omelette",
+      "Brown the sliced mushrooms in rapeseed oil. Add chopped garlic and spinach and cook off the moisture. Beat the eggs, pour them over the vegetables and sprinkle with grated Gouda made with microbial rennet. Cover and cook over low heat until the eggs are fully set throughout. Serve with rye bread."
+    ]
+  },
+  {
+    "id": "apple-lentil-yoghurt",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 15,
+    "ingredients": [["H730902", 240], ["F110100", 120], ["G620100", 100], ["B121000", 50], ["M141300", 80], ["H430100", 15], ["R132000", 6], ["R123100", 10], ["Q180000", 8]],
+    "de": [
+      "Linsensalat mit Apfel und Senfjoghurt",
+      "Joghurt, Senf, Apfelessig und Rapsöl verrühren. Karotte raspeln und Apfel fein würfeln. Beides mit den abgetropften Linsen und dem Dressing mischen. Sonnenblumenkerne trocken anrösten, über den Salat streuen und das Brot dazu reichen."
+    ],
+    "en": [
+      "Apple and lentil salad with mustard yogurt",
+      "Whisk the yogurt, mustard, cider vinegar and rapeseed oil. Grate the carrot and dice the apple. Toss both with the drained lentils and dressing. Toast the sunflower seeds in a dry pan and scatter over the salad. Serve with the bread."
+    ]
+  },
+  {
+    "id": "polenta-roast-tomato",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 2,
+    "minutes": 40,
+    "ingredients": [["C346000", 85], ["M111300", 150], ["G561100", 220], ["G582100", 150], ["H120100", 25], ["G490100", 5], ["Q120000", 12], ["G061000", 6], ["R114000", 1]],
+    "de": [
+      "Polenta mit Ofentomaten und Walnüssen",
+      "Ofen auf 210 °C vorheizen. Tomaten und Zucchini in Spalten schneiden, mit gehacktem Knoblauch, Olivenöl und etwas vom Salz mischen und etwa 25 Minuten rösten. Für die Polenta die Milch mit Wasser auf die Flüssigkeitsmenge laut Packung auffüllen. Den Maisgrieß darin mit dem übrigen Salz unter Rühren cremig kochen. Gemüse und Bratensaft auf der Polenta verteilen, gehackte Walnüsse und Basilikum daraufgeben."
+    ],
+    "en": [
+      "Polenta with roasted tomatoes and walnuts",
+      "Preheat the oven to 210 °C. Cut tomatoes and courgettes into wedges, toss with chopped garlic, olive oil and part of the salt, and roast for about 25 minutes. Meanwhile, cook the maize semolina as directed, using the milk topped up with water to the stated liquid volume and the remaining salt. Stir until creamy. Spoon the vegetables and pan juices over the polenta and finish with chopped walnuts and basil."
+    ]
+  },
+  {
+    "id": "leek-potato-tray",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 1,
+    "minutes": 45,
+    "ingredients": [["K110100", 340], ["G470100", 120], ["G620100", 150], ["M713100", 125], ["M172500", 60], ["G081100", 8], ["Q180000", 15], ["R114000", 1]],
+    "de": [
+      "Erdäpfel vom Blech mit Schnittlauchtopfen",
+      "Ofen auf 210 °C vorheizen. Geschälte Erdäpfel und Karotten in kleine Spalten schneiden, mit Öl und Salz mischen und 20 Minuten backen. Lauch in breite Ringe schneiden, gründlich waschen und auf dem Blech mit dem Gemüse wenden. Noch etwa 12 Minuten backen, bis die Erdäpfel weich sind. Topfen, Sauerrahm und geschnittenen Schnittlauch zum Dip verrühren."
+    ],
+    "en": [
+      "Roast potatoes with chive quark",
+      "Preheat the oven to 210 °C. Cut the peeled potatoes and carrots into small wedges. Toss with oil and salt and roast for 20 minutes. Cut the leek into thick rings, rinse well and toss with the roasting vegetables. Roast for about 12 minutes more until the potatoes are tender. Mix the quark, sour cream and snipped chives for the dip."
+    ]
+  },
+  {
+    "id": "bulgur-peppers",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 2,
+    "minutes": 50,
+    "ingredients": [["G543100", 220], ["C119100", 90], ["G211100", 100], ["R161200", 130], ["M032100", 65], ["G490100", 5], ["Q120000", 10], ["R114000", 1]],
+    "de": [
+      "Gefüllte Paprika mit Bulgur und Spinat",
+      "Ofen auf 200 °C vorheizen und Bulgur nach Packungsangabe kochen. Paprika längs halbieren und entkernen. Knoblauch und Spinat in Olivenöl dünsten und mit Bulgur und Salz mischen. Passierte Tomaten in eine Ofenform geben. Gefüllte Hälften hineinsetzen und übrige Füllung daneben verteilen. Mit vegetarischem Mozzarella belegen und 25 bis 30 Minuten backen, bis die Paprika weich sind."
+    ],
+    "en": [
+      "Bulgur and spinach stuffed peppers",
+      "Preheat the oven to 200 °C and cook the bulgur as directed. Halve the peppers lengthways and remove the seeds. Soften the garlic and spinach in olive oil and stir in the bulgur and salt. Pour the passata into a baking dish. Set the filled peppers on top and tuck any extra filling alongside. Top with mozzarella made with microbial rennet and bake for 25 to 30 minutes until the peppers are tender."
+    ]
+  },
+  {
+    "id": "tomato-mozzarella-chickpeas",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 2,
+    "minutes": 12,
+    "ingredients": [["M032100", 65], ["G561100", 200], ["H720902", 120], ["B121000", 95], ["G061000", 8], ["F601600", 15], ["Q120000", 12]],
+    "de": [
+      "Tomaten-Brotsalat mit Mozzarella",
+      "Roggenbrot würfeln und in der Pfanne in etwas Olivenöl knusprig rösten. Vegetarischen Mozzarella in Stücke zupfen. Mit Tomatenspalten, abgetropften Kichererbsen, Zitronensaft und dem übrigen Öl mischen. Brotwürfel und Basilikum kurz vor dem Servieren unterheben."
+    ],
+    "en": [
+      "Tomato and mozzarella bread salad",
+      "Cube the rye bread and crisp it in a pan with a little olive oil. Tear vegetarian mozzarella into pieces. Toss it with tomato wedges, drained chickpeas, lemon juice and the remaining oil. Fold in the croutons and basil just before serving."
+    ]
+  },
+  {
+    "id": "hazelnut-mushroom-pasta",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 3,
+    "minutes": 28,
+    "ingredients": [["E510000", 95], ["K701100", 180], ["G470100", 110], ["H130100", 25], ["M172500", 65], ["G490100", 4], ["Q180000", 8], ["R114000", 1]],
+    "de": [
+      "Lauch-Pilz-Pasta mit Haselnüssen",
+      "Gehackte Haselnüsse in einer trockenen Pfanne rösten und beiseitestellen. Vollkornnudeln nach Packungsangabe kochen und eine Tasse Kochwasser aufheben. Pilze in Scheiben schneiden und in Rapsöl anbraten. Fein geschnittenen Lauch und Knoblauch mitdünsten. Pfanne vom Herd nehmen, Sauerrahm, etwas Kochwasser und Salz einrühren. Nudeln darin schwenken und die Nüsse darüberstreuen."
+    ],
+    "en": [
+      "Mushroom and leek pasta with hazelnuts",
+      "Toast the chopped hazelnuts in a dry pan and set aside. Cook the wholemeal pasta as directed and reserve a cup of cooking water. Brown the sliced mushrooms in rapeseed oil. Add thinly sliced leek and garlic and soften. Remove from the heat, stir in the sour cream, a splash of pasta water and salt, then toss with the pasta. Scatter the nuts on top."
+    ]
+  },
+  {
+    "id": "pear-beet-salad",
+    "slot": "main",
+    "diet": "vegetarian",
+    "budget": 3,
+    "minutes": 15,
+    "ingredients": [["G613100", 120], ["F130100", 130], ["G211100", 60], ["M711300", 200], ["H120100", 25], ["B121000", 75], ["R123100", 15], ["Q180000", 7]],
+    "de": [
+      "Rote Rüben mit Birne und Hüttenkäse",
+      "Rote Rüben schälen und fein raspeln. Birne in dünne Spalten schneiden und beides mit Apfelessig und Rapsöl mischen. Den Salat auf gewaschenem jungem Spinat verteilen. Vegetarischen Hüttenkäse und gehackte Walnüsse daraufgeben und mit geröstetem Roggenbrot servieren."
+    ],
+    "en": [
+      "Beetroot, pear and cottage cheese salad",
+      "Peel and finely grate the beetroot. Cut the pear into thin wedges and toss both with cider vinegar and rapeseed oil. Arrange the salad on washed baby spinach. Spoon over cottage cheese made with microbial rennet, scatter with chopped walnuts and serve with toasted rye bread."
+    ]
+  },
+  {
+    "id": "chicken-pepper-couscous",
+    "slot": "main",
+    "diet": "meat",
+    "budget": 1,
+    "minutes": 20,
+    "ingredients": [["V416100", 130], ["C119200", 95], ["G543100", 150], ["G480100", 50], ["M141300", 75], ["G490100", 4], ["F601600", 15], ["Q180000", 10], ["R114000", 1]],
+    "de": [
+      "Paprikahendl mit Couscous und Joghurt",
+      "Couscous nach Packungsangabe in heißem Wasser quellen lassen. Joghurt mit Zitronensaft und zerdrücktem Knoblauch verrühren. Paprika und Zwiebel in Streifen schneiden und im Rapsöl anbraten. Das Hühnerfilet auf einem eigenen Brett in dünne Streifen schneiden. Mit dem Salz in die Pfanne geben und vollständig durchgaren, im Kern mindestens 2 Minuten bei 70 °C oder heißer. Auf dem Couscous mit dem Joghurt servieren."
+    ],
+    "en": [
+      "Chicken and pepper couscous with yogurt",
+      "Soak the couscous in hot water as directed. Mix the yogurt with lemon juice and crushed garlic. Slice the pepper and onion and sauté in rapeseed oil. On a separate board, cut the chicken into thin strips. Add to the pan with the salt and cook through, keeping the centre of the chicken at 70 °C or above for at least 2 minutes. Serve over the couscous with the yogurt."
+    ]
+  },
+  {
+    "id": "turkey-cabbage-rice",
+    "slot": "main",
+    "diet": "meat",
+    "budget": 2,
+    "minutes": 30,
+    "ingredients": [["V486100", 140], ["C352000", 85], ["G342100", 180], ["G620100", 90], ["H420100", 15], ["R211200", 10], ["G490100", 5], ["Q180000", 12], ["R114000", 1]],
+    "de": [
+      "Kraut-Reis-Pfanne mit Pute und Ingwer",
+      "Reis nach Packungsangabe kochen. Kraut fein schneiden, Karotte raspeln und Ingwer und Knoblauch hacken. Putenbrust auf einem eigenen Brett in Streifen schneiden und im Rapsöl anbraten. Gemüse, Ingwer, Knoblauch und Salz zugeben. Unter Wenden garen, bis die Pute im Kern mindestens 2 Minuten lang 70 °C oder mehr erreicht hat. Reis unterheben und Sesam darüberstreuen."
+    ],
+    "en": [
+      "Ginger turkey rice with cabbage",
+      "Cook the rice as directed. Shred the cabbage, grate the carrot and chop the ginger and garlic. Slice the turkey into strips on a separate board and brown them in rapeseed oil. Add the vegetables, ginger, garlic and salt. Stir-fry until the centre of the turkey has stayed at 70 °C or above for at least 2 minutes. Fold in the rice and sprinkle with sesame seeds."
+    ]
+  },
+  {
+    "id": "beef-bean-stew",
+    "slot": "main",
+    "diet": "meat",
+    "budget": 1,
+    "minutes": 40,
+    "ingredients": [["U010100", 100], ["H742902", 120], ["R161200", 200], ["G543100", 100], ["G480100", 60], ["G490100", 5], ["B121000", 70], ["M172500", 50], ["Q180000", 5]],
+    "de": [
+      "Bohnentopf mit Rindsfaschiertem",
+      "Zwiebel und Paprika würfeln, Knoblauch hacken. Das Faschierte im Öl krümelig anbraten und das Gemüse mit dem Knoblauch kurz mitdünsten. Passierte Tomaten, abgetropfte Bohnen und etwas Wasser zugeben. Unter Rühren etwa 20 Minuten köcheln lassen. Das Fleisch muss auch innen mindestens 2 Minuten lang 70 °C oder mehr erreichen. Mit Sauerrahm und Roggenbrot servieren."
+    ],
+    "en": [
+      "Beef and kidney bean stew",
+      "Dice the onion and pepper and chop the garlic. Brown the mince in the oil, breaking it up, then briefly sauté the vegetables and garlic with it. Stir in the passata, drained beans and a splash of water. Simmer for about 20 minutes, stirring occasionally. Make sure the meat reaches at least 70 °C throughout for at least 2 minutes. Serve with sour cream and rye bread."
+    ]
+  },
+  {
+    "id": "smoked-turkey-apple-couscous",
+    "slot": "main",
+    "diet": "meat",
+    "budget": 2,
+    "minutes": 15,
+    "ingredients": [["W561000", 50], ["C119200", 85], ["M713100", 100], ["F110100", 120], ["G520100", 130], ["H120100", 25], ["R132000", 8], ["G081100", 5], ["F601600", 15]],
+    "de": [
+      "Apfel-Couscous mit geräucherter Pute",
+      "Couscous nach Packungsangabe in heißem Wasser quellen lassen. Topfen, Senf, Zitronensaft und einen Schuss Wasser glatt rühren. Putenaufschnitt in Streifen schneiden, Gurke und Apfel würfeln und den Couscous mit einer Gabel auflockern. Alles mit dem Dressing mischen und mit gehackten Walnüssen und Schnittlauch bestreuen."
+    ],
+    "en": [
+      "Smoked turkey and apple couscous",
+      "Soak the couscous in hot water as directed. Mix the quark, mustard, lemon juice and a splash of water until smooth. Cut the cooked turkey slices into strips, dice the cucumber and apple and fluff the couscous with a fork. Toss everything with the dressing and finish with chopped walnuts and chives."
+    ]
+  },
+  {
+    "id": "pork-roast-roots",
+    "slot": "main",
+    "diet": "meat",
+    "budget": 3,
+    "minutes": 45,
+    "ingredients": [["U611100", 140], ["K110100", 280], ["G620100", 140], ["G480100", 60], ["M172500", 65], ["R132000", 10], ["Q180000", 15], ["R114000", 1]],
+    "de": [
+      "Schweinsmedaillons mit Senfrahm",
+      "Ofen auf 210 °C vorheizen. Geschälte Erdäpfel, Karotten und Zwiebeln in dünne Spalten schneiden. Mit einem Teil des Öls und dem Salz mischen und in etwa 30 Minuten weich rösten. Filet in Medaillons schneiden, im restlichen Öl auf beiden Seiten anbraten und bei kleiner Hitze fertig garen. Die Kerntemperatur mindestens 2 Minuten bei 70 °C oder höher halten. Fleisch herausnehmen, Bratensatz mit etwas Wasser lösen und abseits der Hitze Senf und Sauerrahm einrühren."
+    ],
+    "en": [
+      "Pork medallions with mustard cream",
+      "Preheat the oven to 210 °C. Cut the peeled potatoes, carrots and onions into thin wedges. Toss with part of the oil and the salt and roast for about 30 minutes until tender. Slice the pork into medallions, brown on both sides in the remaining oil, then lower the heat and cook through. Keep the centre at 70 °C or above for at least 2 minutes. Remove the meat and loosen the pan juices with a splash of water. Off the heat, stir in the mustard and sour cream."
+    ]
+  },
+  {
+    "id": "beef-courgette-pasta",
+    "slot": "main",
+    "diet": "meat",
+    "budget": 3,
+    "minutes": 20,
+    "ingredients": [["U211100", 130], ["E510000", 95], ["G582100", 180], ["G561100", 140], ["G490100", 4], ["G061000", 8], ["Q120000", 15], ["R114000", 1]],
+    "de": [
+      "Vollkornnudeln mit Rind und Zucchini",
+      "Vollkornnudeln nach Packungsangabe kochen. Zucchini in dünne Scheiben schneiden, Tomaten würfeln und Knoblauch hacken. Rindsfilet auf einem eigenen Brett in feine Streifen schneiden und in Olivenöl anbraten. Zucchini zugeben, dann Knoblauch, Tomaten und Salz. Köcheln lassen, bis das Fleisch im Kern mindestens 2 Minuten lang 70 °C oder mehr erreicht hat. Nudeln und gezupftes Basilikum untermischen."
+    ],
+    "en": [
+      "Wholemeal pasta with beef and courgettes",
+      "Cook the wholemeal pasta as directed. Thinly slice the courgette, dice the tomatoes and chop the garlic. Cut the beef into thin strips on a separate board and brown in olive oil. Add the courgette, then the garlic, tomatoes and salt. Simmer until the meat has reached at least 70 °C in the centre for at least 2 minutes. Toss with the pasta and torn basil."
+    ]
+  },
+  {
+    "id": "tuna-kidney-salad",
+    "slot": "main",
+    "diet": "fish",
+    "budget": 1,
+    "minutes": 12,
+    "ingredients": [["T121902", 130], ["H742902", 120], ["G520100", 130], ["G561100", 150], ["G480100", 30], ["B121000", 80], ["Q120000", 18], ["F601600", 20], ["G250100", 8]],
+    "de": [
+      "Thunfisch-Bohnensalat mit Petersilie",
+      "Bohnen und Thunfisch abtropfen lassen. Zwiebel in feine Ringe schneiden und kurz im Zitronensaft ziehen lassen. Gurke und Tomaten würfeln. Mit Bohnen, Zwiebeln, Zitronensaft, Olivenöl und gehackter Petersilie vermengen. Den Thunfisch darüberzupfen und Roggenbrot dazu reichen."
+    ],
+    "en": [
+      "Tuna and kidney bean salad with parsley",
+      "Drain the beans and tuna. Thinly slice the onion and let it mellow in the lemon juice while you dice the cucumber and tomatoes. Toss the vegetables with the beans, onion, lemon juice, olive oil and chopped parsley. Flake the tuna over the top and serve with rye bread."
+    ]
+  },
+  {
+    "id": "sardine-tomato-pasta",
+    "slot": "main",
+    "diet": "fish",
+    "budget": 1,
+    "minutes": 20,
+    "ingredients": [["T105702", 90], ["E510000", 100], ["R161200", 200], ["G211100", 90], ["G490100", 4], ["Q120000", 10], ["F601600", 15]],
+    "de": [
+      "Sardinenpasta mit Spinat und Zitrone",
+      "Vollkornnudeln nach Packungsangabe kochen. Knoblauch in dünnen Scheiben im Olivenöl andünsten, die passierten Tomaten dazugeben und etwa 5 Minuten köcheln lassen. Gewaschenen Spinat zugeben und zusammenfallen lassen. Die abgetropften Sardinen grob zerteilen und in der Sauce erwärmen. Nudeln darin schwenken und mit Zitronensaft abschmecken."
+    ],
+    "en": [
+      "Sardine pasta with spinach and lemon",
+      "Cook the wholemeal pasta as directed. Soften the thinly sliced garlic in olive oil, add the passata and simmer for about 5 minutes. Stir in the washed spinach and let it wilt. Break the drained sardines into large pieces and warm through in the sauce. Toss with the pasta and finish with lemon juice."
+    ]
+  },
+  {
+    "id": "trout-chive-potatoes",
+    "slot": "main",
+    "diet": "fish",
+    "budget": 2,
+    "minutes": 40,
+    "ingredients": [["T422112", 160], ["K110100", 300], ["G520100", 180], ["M141300", 100], ["G081100", 8], ["Q180000", 15], ["F601600", 15], ["R114000", 1]],
+    "de": [
+      "Forelle mit Schnittlaucherdäpfeln",
+      "Geschälte Erdäpfel in gleich große Stücke schneiden und in Wasser weich kochen. Gurke hobeln und mit Joghurt und Zitronensaft mischen. Das Forellenfilet salzen und in einem Teil des Öls zuerst auf der Hautseite anbraten. Wenden und durchgaren, im Kern mindestens 2 Minuten bei 70 °C oder heißer. Erdäpfel abgießen, im restlichen Öl mit Schnittlauch schwenken und mit Forelle und Gurkensalat servieren."
+    ],
+    "en": [
+      "Trout with chive potatoes",
+      "Cut the peeled potatoes into even pieces and boil until tender. Thinly slice the cucumber and toss with yogurt and lemon juice. Season the trout fillet with salt and fry it skin side down in part of the oil. Turn and cook through, keeping the centre at 70 °C or above for at least 2 minutes. Drain the potatoes and toss with the remaining oil and chopped chives. Serve with the trout and cucumber salad."
+    ]
+  },
+  {
+    "id": "ginger-salmon-rice",
+    "slot": "main",
+    "diet": "fish",
+    "budget": 3,
+    "minutes": 30,
+    "ingredients": [["T410100", 140], ["C352000", 75], ["G312100", 180], ["R211200", 10], ["H420100", 12], ["Q180000", 8], ["F601600", 20], ["R114000", 1]],
+    "de": [
+      "Ingwerlachs mit Brokkoli und Reis",
+      "Reis nach Packungsangabe kochen. Brokkoli in kleine Röschen teilen, den Strunk schälen und würfeln. Beides mit wenig Wasser etwa 6 Minuten zugedeckt dünsten. Geriebenen Ingwer mit Zitronensaft und Salz verrühren. Lachs auf einem eigenen Brett würfeln, im Öl rundum anbraten und die Ingwermischung zugeben. Durchgaren, im Kern mindestens 2 Minuten bei 70 °C oder heißer. Mit Reis und Brokkoli servieren und mit Sesam bestreuen."
+    ],
+    "en": [
+      "Ginger salmon with broccoli and rice",
+      "Cook the rice as directed. Cut the broccoli into small florets and peel and dice the stalk. Steam both in a covered pan with a little water for about 6 minutes. Mix the grated ginger with lemon juice and salt. Cube the salmon on a separate board, brown it on all sides in the oil and add the ginger mixture. Cook through, keeping the centre at 70 °C or above for at least 2 minutes. Serve with the rice and broccoli and scatter sesame seeds over the top."
+    ]
+  }
+]

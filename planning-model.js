@@ -193,10 +193,15 @@ const NutritionPlan = (() => {
   const integer = (n, min, max) => Number.isInteger(n) && n >= min && n <= max;
   const text = (s, max) => typeof s === 'string' && s.length <= max && !/[\u0000-\u001f\u007f]/.test(s);
 
-  function validate(plan, db) {
+  function validate(plan, db, recipes) {
     const base = create();
+    // Keep the original basket format for files without a meal schedule.
+    if (plan?.version === 2) {
+      base.version = 2;
+      base.menu = null;
+    }
     if (!record(plan, Object.keys(base)) || plan.format !== format) throw Error('format');
-    if (plan.version !== version || plan.database !== database || plan.reference !== reference) throw Error('version');
+    if (plan.version !== base.version || plan.database !== database || plan.reference !== reference) throw Error('version');
     if (!text(plan.name, 80) || !integer(plan.days, 1, 365)) throw Error('settings');
     const p = plan.profile, o = plan.options;
     if (!record(p, Object.keys(base.profile)) || !['men', 'pre', 'post'].includes(p.group) ||
@@ -213,20 +218,24 @@ const NutritionPlan = (() => {
           typeof item.checked !== 'boolean' || !text(item.note, 120)) throw Error('items');
       seen.add(item.code);
     }
+    if (plan.version === 2) {
+      const meals = typeof module !== 'undefined' ? require('./meal-plan.js') : MealPlan;
+      meals.validate(plan, db, recipes);
+    }
     return plan;
   }
 
-  function decode(raw, db) {
+  function decode(raw, db, recipes) {
     if (typeof raw !== 'string' || new TextEncoder().encode(raw).length > maxBytes) throw Error('size');
     let parsed;
     try { parsed = JSON.parse(raw.replace(/^\uFEFF/, '')); } catch { throw Error('format'); }
     // The exported snapshot is for readers. Never use file-supplied targets in the calculation.
     if (parsed && Object.hasOwn(parsed, 'dailyReferences')) delete parsed.dailyReferences;
-    return validate(parsed, db);
+    return validate(parsed, db, recipes);
   }
 
-  function encode(plan, db) {
-    validate(plan, db);
+  function encode(plan, db, recipes) {
+    validate(plan, db, recipes);
     const dailyReferences = references(plan.profile).map(({ code, type, unit, low, high, strict, ul, safe }) =>
       ({ code, type, unit, low, high, strict, ul, safe }));
     const raw = JSON.stringify({ ...plan, dailyReferences }, null, 2) + '\n';
