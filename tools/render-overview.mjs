@@ -12,6 +12,7 @@ import { mineralFields } from './minerals.mjs';
 import { vitaminFields } from './vitamins.mjs';
 import { energyFields } from './energy.mjs';
 import { handbookFields, sections } from './handbook.mjs';
+import { quartetFields } from './quartet.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
@@ -20,7 +21,7 @@ const labs = {
   digestion: digestionFields, metabolism: metabolismFields, energy: energyFields,
   carbohydrates: carbohydrateFields, fats: fatFields, protein: proteinFields,
   vitamins: vitaminFields, minerals: mineralFields, fibre: fibreFields, water: waterFields,
-  requirements: requirementsFields, explorer: foodFields, planning: foodFields, handbook: handbookFields
+  requirements: requirementsFields, explorer: foodFields, planning: foodFields, handbook: handbookFields, quartet: quartetFields
 };
 // Preserve the reading order of each course independently of its subject names.
 const modules = (third, fourth) => ['foundations','structure',third,fourth,'nutrition'];
@@ -41,8 +42,8 @@ const pages = ['overview', ...Object.keys(labs)];
 const symbols = read('assets/topics.svg');
 const illustrations = [...symbols.matchAll(/<symbol id="([a-z]+)"[^>]*>([\s\S]*?)<\/symbol>/g)];
 const editions = [
-  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html', fats: '05_fette.html', protein: '06_proteine.html', vitamins: '07_vitamine.html', minerals: '08_mineralstoffe.html', fibre: '09_ballaststoffe.html', water: '10_wasser.html', requirements: '11_naehrstoffbedarf.html', explorer: '12_lebensmittel.html', planning: '13_nahrungsplanung.html', handbook: '14_handbuch.html' },
-  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html', fats: '05_fats.html', protein: '06_proteins.html', vitamins: '07_vitamins.html', minerals: '08_minerals.html', fibre: '09_fibre.html', water: '10_water.html', requirements: '11_requirements.html', explorer: '12_foods.html', planning: '13_planning.html', handbook: '14_handbook.html' }
+  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html', fats: '05_fette.html', protein: '06_proteine.html', vitamins: '07_vitamine.html', minerals: '08_mineralstoffe.html', fibre: '09_ballaststoffe.html', water: '10_wasser.html', requirements: '11_naehrstoffbedarf.html', explorer: '12_lebensmittel.html', planning: '13_nahrungsplanung.html', handbook: '14_handbuch.html', quartet: '15_gemuesequartett.html' },
+  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html', fats: '05_fats.html', protein: '06_proteins.html', vitamins: '07_vitamins.html', minerals: '08_minerals.html', fibre: '09_fibre.html', water: '10_water.html', requirements: '11_requirements.html', explorer: '12_foods.html', planning: '13_planning.html', handbook: '14_handbook.html', quartet: '15_quartet.html' }
 ];
 
 function escape(value) {
@@ -161,7 +162,7 @@ function overviewFields(edition, fields, topics) {
     tools: fields.tools.replace('\n', ' <br>'),
     guidePortrait: read('assets/elsie-widdowson.svg').trimEnd(),
     topics: entries.slice(0, 11).join('\n          '),
-    applications: entries.slice(11, 13).join('\n          '),
+    applications: [...entries.slice(11, 13), entries[14]].join('\n          '),
     handbookPage: edition.handbook,
     handbookLinks: sections.map((id, index) =>
       `<a data-local href="${edition.handbook}#${id}">${fields.directories[index]} <span aria-hidden="true">→</span></a>`

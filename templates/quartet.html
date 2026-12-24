@@ -1,0 +1,48 @@
+  <main id="main" class="quartet" tabindex="-1">
+    <section id="lobby" class="q-lobby" data-theme="dark">
+      <div class="wrap q-intro">
+        <div class="q-lead">
+          <div class="q-kicker">{{edition}}</div>
+          <h1>{{heading}}<span>.</span></h1>
+          <p>{{intro}}</p>
+          <noscript>{{noScript}}</noscript>
+          <div id="modes" hidden>
+            <button type="button" data-mode="trump">
+              <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 28h28M8 23V13h7v10M21 23V5h7v18"/></svg>
+              <span><b>{{trump}}</b><small>{{trumpNote}}</small></span>
+            </button>
+            <button type="button" data-mode="classic">
+              <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M6 4h9v11H6zM21 4h9v11h-9zM6 21h9v11H6zM21 21h9v11h-9z"/></svg>
+              <span><b>{{classic}}</b><small>{{classicNote}}</small></span>
+            </button>
+            <button type="button" data-mode="collection">
+              <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 6h9l6 3 6-3h9v22h-9l-6 3-6-3H3zM18 9v22"/></svg>
+              <span><b>{{collection}}</b><small>{{collectionNote}}</small></span>
+            </button>
+          </div>
+        </div>
+        <div id="fan"></div>
+      </div>
+    </section>
+    <section id="table" class="wrap q-table" hidden>
+      <div class="q-nav">
+        <button type="button" data-action="home">← {{menu}}</button>
+        <h1 id="mode" tabindex="-1"></h1>
+        <button type="button" data-action="rules">{{rules}}</button>
+      </div>
+      <div id="board"></div>
+    </section>
+    <aside class="wrap q-imprint">
+      <p>{{basis}} {{rounding}}</p>
+      <p>Max Rubner-Institut · <a href="https://doi.org/10.25826/Data20251217-134202-0">BLS 4.0</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </aside>
+    <dialog id="detail" aria-labelledby="detail-title">
+      <div class="q-dialog-nav">
+        <strong id="detail-title"></strong>
+        <button type="button" data-action="close" autofocus>{{close}} ×</button>
+      </div>
+      <div id="detail-body"></div>
+    </dialog>
+    <div id="announcement" class="mo-sr-only" role="status"></div>
+    <script type="application/json" id="quartet-copy">{{quartetCopy}}</script>
+  </main>
