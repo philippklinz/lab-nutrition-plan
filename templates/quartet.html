@@ -3,6 +3,7 @@
       <div class="wrap q-intro">
         <div class="q-lead">
           <div class="q-kicker">{{edition}}</div>
+          <nav class="q-decks" aria-label="{{deckMenu}}">{{deckLinks}}</nav>
           <h1>{{heading}}<span>.</span></h1>
           <p>{{intro}}</p>
           <noscript>{{noScript}}</noscript>
@@ -33,7 +34,7 @@
       <div id="board"></div>
     </section>
     <aside class="wrap q-imprint">
-      <p>{{basis}} {{rounding}}</p>
+      <p>{{basis}} {{rounding}}{{legend}}</p>
       <p>Max Rubner-Institut · <a href="https://doi.org/10.25826/Data20251217-134202-0">BLS 4.0</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
     </aside>
     <dialog id="detail" aria-labelledby="detail-title">

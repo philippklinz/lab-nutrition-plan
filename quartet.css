@@ -22,6 +22,20 @@
   text-transform: uppercase;
 }
 .q-kicker, .q-lead h1 span { color: var(--mint); }
+.q-decks { display: flex; flex-wrap: wrap; margin-top: 1.15rem; }
+.q-decks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .5rem 1rem;
+  border: 1px solid #619393;
+  color: var(--mo-rail-text);
+  font-weight: bold;
+  font-size: .95rem;
+  text-decoration: none;
+}
+.q-decks a:not([aria-current]):hover { background: #18343c; }
+.q-decks [aria-current] { color: var(--ink); background: var(--mint); border-color: var(--mint); }
 .q-lead h1 {
   margin: 1rem 0;
   color: var(--mo-rail-text);
@@ -142,6 +156,31 @@
 .q-picture[data-id="D1"] .q-plate { inset: 4% 1.5% 4% auto; width: 64%; transform: rotate(9deg); }
 .q-picture[data-id="D1"] :is(strong,i,small) { position: relative; z-index: 1; background: var(--paper); width: fit-content; }
 .q-picture[data-id="D1"] small { position: absolute; }
+/* Use the same portion of each historical plate in the album and on a card. */
+.q-plate:has(.q-window) { container-type: size; }
+.q-window {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: min(100%, 100cqh * var(--ratio));
+  aspect-ratio: var(--ratio);
+}
+.q-window img {
+  position: absolute;
+  width: var(--full);
+  max-width: none;
+  max-height: none;
+  left: var(--x);
+  top: var(--y);
+}
+.q-picture[data-id="fruit/C1"] .q-plate {
+  inset: 5% 0 4% auto;
+  width: 57%;
+  transform: rotate(3deg);
+}
+.q-picture[data-id="fruit/C1"] :is(strong,i) { position: relative; z-index: 1; background: var(--paper); width: fit-content; }
+.q-plate[data-plate="fruit/C1"] { filter: brightness(1.27) contrast(1.08); }
+.q-plate:is([data-plate="fruit/A2"], [data-plate="fruit/G3"], [data-plate="fruit/F1"]) { filter: brightness(1.18); }
 .q-units { height: 7cqi; }
 .q-units b { font-size: 4.4cqi; letter-spacing: .5cqi; }
 .q-units span { font: 3.2cqi var(--mo-mono); }
@@ -156,6 +195,7 @@
 .q-values b { font: 700 4.55cqi var(--mo-mono); }
 .q-values .selected, .quartet .q-values button:is(:hover, :focus-visible) { background: var(--mint); }
 .quartet .q-values button { background: #e1f6eb; }
+.quartet .q-values button:disabled { background: #e4e6e5; color: #536062; }
 .quartet .q-values button:focus-visible { outline-offset: -3px; --mo-focus: var(--ink); }
 
 /* Playing surface. */
@@ -350,6 +390,7 @@
   .q-profile { gap: 1rem; }
 }
 @media (max-width: 38rem) {
+  .q-decks a { padding-inline: .55rem; font-size: .87rem; }
   .q-table { padding-top: .2rem; }
   .q-table #board { margin-top: .55rem; }
   .q-message { min-height: 3.25rem; }

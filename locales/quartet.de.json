@@ -1,7 +1,4 @@
 {
-  "title": "Gemüsequartett · Lab 15 – Ernährung",
-  "edition": "Lab 15 / Lebensmittelquartett · Edition 01",
-  "heading": "Gemüsequartett",
   "intro": "32 Karten, acht Quartette. Spiel gegen den Computer oder blättere durch die Sammlung.",
   "noScript": "Aktiviere JavaScript, um die Karten zu sehen und zu spielen.",
   "trump": "Supertrumpf",
@@ -9,18 +6,52 @@
   "classic": "Klassisches Quartett",
   "classicNote": "Frag nach Karten und sammle Vierergruppen.",
   "collection": "Kartensammlung",
-  "collectionNote": "Entdecke alle 32 Gemüse und ihre Nährwerte.",
   "menu": "Spielauswahl",
   "rules": "Spielregeln",
   "close": "Schließen",
-  "basis": "Alle Werte gelten für 100 g rohes Gemüse.",
   "rounding": "Die Karten zeigen bis zu zwei Nachkommastellen.",
-  "ui": {
-    "groups": {
-      "A": "Wurzelgemüse", "B": "Kopfkohl", "C": "Blattgemüse", "D": "Fruchtgemüse",
-      "E": "Lauchgewächse", "F": "Knollengemüse", "G": "Stiel- und Sprossgemüse", "H": "Blüten und Knospen"
+  "deckMenu": "Wähle die Edition",
+  "decks": {
+    "quartet": {
+      "title": "Gemüsequartett · Lab 15 – Ernährung",
+      "edition": "Lab 15 / Lebensmittelquartett · Edition 01",
+      "heading": "Gemüsequartett",
+      "collectionNote": "Entdecke alle 32 Gemüse und ihre Nährwerte.",
+      "basis": "Alle Werte gelten für 100 g rohes Gemüse.",
+      "legend": "",
+      "groups": {
+        "A": "Wurzelgemüse",
+        "B": "Kopfkohl",
+        "C": "Blattgemüse",
+        "D": "Fruchtgemüse",
+        "E": "Lauchgewächse",
+        "F": "Knollengemüse",
+        "G": "Stiel- und Sprossgemüse",
+        "H": "Blüten und Knospen"
+      },
+      "nutrients": ["Wasser", "Energie", "Eiweiß", "Ballaststoffe", "Vitamin C", "Folat", "Kalium", "Eisen"]
     },
-    "nutrients": ["Wasser", "Energie", "Eiweiß", "Ballaststoffe", "Vitamin C", "Folat", "Kalium", "Eisen"],
+    "fruit": {
+      "title": "Obstquartett · Lab 15 – Ernährung",
+      "edition": "Lab 15 / Lebensmittelquartett · Edition 02",
+      "heading": "Obstquartett",
+      "collectionNote": "Entdecke alle 32 Früchte und ihre Nährwerte.",
+      "basis": "Alle Werte gelten für 100 g rohes Obst.",
+      "legend": " Ein Strich (–) steht für eine fehlende Angabe, „< NWG“ für einen Gehalt unter der Nachweisgrenze.",
+      "groups": {
+        "A": "Kernobst",
+        "B": "Steinobst",
+        "C": "Beerenobst",
+        "D": "Zitrusfrüchte",
+        "E": "Wildobst",
+        "F": "Südfrüchte",
+        "G": "Tropenfrüchte",
+        "H": "Kletter- und Rankpflanzen"
+      },
+      "nutrients": ["Wasser", "Energie", "Zucker", "Ballaststoffe", "Vitamin C", "Folat", "Kalium", "Vitamin E"]
+    }
+  },
+  "ui": {
     "values": "Nährwerte",
     "raw": "Pro 100 g · roh",
     "profile": "Steckbrief",
@@ -67,5 +98,17 @@
     "book": ["Deine Quartette", "Quartette des Computers"],
     "empty": "Noch keine",
     "yourHand": "Deine Hand"
+  },
+  "fruitCopy": {
+    "missing": "Keine Angabe",
+    "detection": "Unter der Nachweisgrenze",
+    "lod": "NWG",
+    "publicDomain": "Gemeinfrei",
+    "blocked": "Für diesen Vergleich fehlt auf mindestens einer Karte ein Zahlenwert.",
+    "limited": "Wähle einen Nährwert. Graue Zeilen lassen sich in dieser Runde nicht vergleichen.",
+    "comparison": "Du und der Computer könnt nur Werte wählen, für die auf beiden Karten eine Zahl steht. Graue Zeilen sind in dieser Runde gesperrt. Ein Strich (–) bedeutet, dass die Angabe fehlt. Bei „< NWG“ lag der Gehalt unter der Nachweisgrenze.",
+    "pool": "Platz {rank} von {count} vergleichbaren Karten",
+    "changes": "WebP, Ausschnitt",
+    "openLicense": "Bildlizenz"
   }
 }

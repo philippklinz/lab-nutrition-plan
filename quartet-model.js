@@ -16,14 +16,24 @@ const Quartet = (() => {
 
   // Rank against the public collection, never the other player's hand.
   function ranks(card, cards) {
-    return card.values.map((value, i) =>
-      1 + cards.filter(other => other.values[i] > value).length);
+    return card.values.map((value, i) => Number.isFinite(value)
+      ? 1 + cards.filter(other => Number.isFinite(other.values[i]) && other.values[i] > value).length
+      : null);
   }
 
-  function bestField(card, cards, random = Math.random) {
+  // Only the availability of the two measurements matters here. An unreported
+  // value or a result below detection must never participate as a zero.
+  function available(game, cards) {
+    const [left, right] = game.hands.map(hand => cards.find(card => card.id === hand[0]));
+    return left.values.flatMap((value, index) =>
+      Number.isFinite(value) && Number.isFinite(right.values[index]) ? [index] : []);
+  }
+
+  function bestField(card, cards, random = Math.random, fields = card.values.map((_, i) => i)) {
     const order = ranks(card, cards);
-    const best = Math.min(...order);
-    return pick(order.flatMap((rank, index) => rank === best ? [index] : []), random);
+    const valid = fields.filter(i => order[i] !== null);
+    const best = Math.min(...valid.map(i => order[i]));
+    return pick(valid.filter(i => order[i] === best), random);
   }
 
   function trump(deck) {
@@ -33,8 +43,8 @@ const Quartet = (() => {
 
   function reveal(game, cards, field) {
     if (game.done || game.result || (game.turn === 1 && field !== game.field)) return;
+    if (!available(game, cards).includes(field)) return;
     const pair = game.hands.map(hand => cards.find(card => card.id === hand[0]));
-    if (!Number.isInteger(field) || field < 0 || field >= pair[0].values.length) return;
     const won = winner(pair.map(card => card.values[field]));
     if (won === null) {
       game.score[0]++;
@@ -53,7 +63,7 @@ const Quartet = (() => {
     for (const hand of game.hands) hand.shift();
     game.result = null;
     const computer = cards.find(card => card.id === game.hands[1][0]);
-    game.field = game.turn ? bestField(computer, cards, random) : null;
+    game.field = game.turn ? bestField(computer, cards, random, available(game, cards)) : null;
   }
 
   function classic(deck) {
@@ -115,7 +125,7 @@ const Quartet = (() => {
     settle(game);
   }
 
-  return { shuffle, winner, ranks, bestField, trump, reveal, advance,
+  return { shuffle, winner, ranks, available, bestField, trump, reveal, advance,
     classic, requests, computerRequest, ask };
 })();
 

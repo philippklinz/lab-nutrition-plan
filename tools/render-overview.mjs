@@ -42,8 +42,8 @@ const pages = ['overview', ...Object.keys(labs)];
 const symbols = read('assets/topics.svg');
 const illustrations = [...symbols.matchAll(/<symbol id="([a-z]+)"[^>]*>([\s\S]*?)<\/symbol>/g)];
 const editions = [
-  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html', fats: '05_fette.html', protein: '06_proteine.html', vitamins: '07_vitamine.html', minerals: '08_mineralstoffe.html', fibre: '09_ballaststoffe.html', water: '10_wasser.html', requirements: '11_naehrstoffbedarf.html', explorer: '12_lebensmittel.html', planning: '13_nahrungsplanung.html', handbook: '14_handbuch.html', quartet: '15_gemuesequartett.html' },
-  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html', fats: '05_fats.html', protein: '06_proteins.html', vitamins: '07_vitamins.html', minerals: '08_minerals.html', fibre: '09_fibre.html', water: '10_water.html', requirements: '11_requirements.html', explorer: '12_foods.html', planning: '13_planning.html', handbook: '14_handbook.html', quartet: '15_quartet.html' }
+  { lang: 'de', label: 'Deutsch', overview: 'index.html', digestion: '01_verdauung.html', metabolism: '02_stoffwechsel.html', energy: '03_energiehaushalt.html', carbohydrates: '04_kohlenhydrate.html', fats: '05_fette.html', protein: '06_proteine.html', vitamins: '07_vitamine.html', minerals: '08_mineralstoffe.html', fibre: '09_ballaststoffe.html', water: '10_wasser.html', requirements: '11_naehrstoffbedarf.html', explorer: '12_lebensmittel.html', planning: '13_nahrungsplanung.html', handbook: '14_handbuch.html', quartet: '15_gemuesequartett.html', fruit: '15_obstquartett.html' },
+  { lang: 'en', label: 'English', overview: 'en.html', digestion: '01_digestion.html', metabolism: '02_metabolism.html', energy: '03_energy.html', carbohydrates: '04_carbohydrates.html', fats: '05_fats.html', protein: '06_proteins.html', vitamins: '07_vitamins.html', minerals: '08_minerals.html', fibre: '09_fibre.html', water: '10_water.html', requirements: '11_requirements.html', explorer: '12_foods.html', planning: '13_planning.html', handbook: '14_handbook.html', quartet: '15_quartet.html', fruit: '15_fruit_quartet.html' }
 ];
 
 function escape(value) {
@@ -55,7 +55,9 @@ function escape(value) {
   return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 }
 
-function render(edition, page, chapters) {
+function render(edition, route, chapters) {
+  // Both card decks share Lab 15's template, menu and overview anchor.
+  const page = route === 'fruit' ? 'quartet' : route;
   const { topics, ...copy } = JSON.parse(read(`locales/${edition.lang}.json`));
   if (copy.lang !== edition.lang || topics.length !== illustrations.length ||
       illustrations.some(([, id], index) => id !== pages[index + 1])) {
@@ -63,6 +65,7 @@ function render(edition, page, chapters) {
   }
   const lab = Object.hasOwn(labs, page);
   const extra = lab ? JSON.parse(read(`locales/${page}.${edition.lang}.json`)) : {};
+  if (page === 'quartet') Object.assign(extra, extra.decks[route]);
   const course = courses[page];
   if (course) {
     const folder = page === 'protein' ? 'proteins' : page;
@@ -84,8 +87,8 @@ function render(edition, page, chapters) {
   fields.home = lab ? edition.overview + '#' + page : '#top';
   fields.brandLabel = lab ? fields.name + ' · ' + fields.back : fields.name;
   fields.chapterMenu = '';
-  fields.dePage = editions[0][page];
-  fields.enPage = editions[1][page];
+  fields.dePage = editions[0][route];
+  fields.enPage = editions[1][route];
   const experiments = ['metabolism','digestion','vitamins','minerals','fibre','water','requirements'].includes(page);
   const chart = experiments || page === 'energy';
   fields.extras = course ? `
@@ -101,10 +104,10 @@ function render(edition, page, chapters) {
   fields.currentLanguage = edition.label;
   fields.languages = editions.map(item => {
     const current = item === edition ? ' aria-current="page"' : '';
-    return `<a href="${item[page]}" lang="${item.lang}" hreflang="${item.lang}"${current}>${item.label}</a>`;
+    return `<a href="${item[route]}" lang="${item.lang}" hreflang="${item.lang}"${current}>${item.label}</a>`;
   }).join('\n          ');
 
-  Object.assign(fields, lab ? labs[page](fields, edition, extra, page, { chapters, topics }) : overviewFields(edition, fields, topics));
+  Object.assign(fields, lab ? labs[page](fields, edition, extra, route, { chapters, topics }) : overviewFields(edition, fields, topics));
   return shell.replace('{{content}}', read(`templates/${page}.html`)).replace(/{{(\w+)}}/g, (_, key) => {
     if (typeof fields[key] !== 'string') throw new Error(`Missing translation for ${key}`);
     return fields[key];
@@ -143,9 +146,10 @@ function overviewFields(edition, fields, topics) {
     const [, id, artwork] = illustrations[index];
     const number = String(index + 1).padStart(2, '0');
     const lab = Object.hasOwn(labs, id);
-    const link = lab
-      ? `<a class="open-lab" data-local href="${edition[id]}">${fields.openLab}</a>`
-      : '';
+    const open = (path, label) => `<a class="open-lab" data-local href="${path}">${label}</a>`;
+    const link = id === 'quartet'
+      ? `<div class="deck-links">${open(edition.quartet, fields.vegetableDeck)}${open(edition.fruit, fields.fruitDeck)}</div>`
+      : lab ? open(edition[id], fields.openLab) : '';
     return `<article class="topic" id="${id}">
             <div class="meta">Lab ${number}<span>${lab ? fields.available : fields.status}</span></div>
             <div class="drawing" aria-hidden="true">
@@ -173,7 +177,7 @@ function overviewFields(edition, fields, topics) {
 
 for (const edition of editions) {
   const chapters = new Map();
-  for (const page of pages) {
+  for (const page of [...pages, 'fruit']) {
     const html = render(edition, page, chapters);
     const file = edition[page];
     if (process.argv.includes('--check')) {
