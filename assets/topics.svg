@@ -102,4 +102,11 @@
     <path d="M135 65V30m0 35h46m-40-8 13-14 9 5 15-19" stroke-width="2.5"/>
     <path d="M105 16v19l-5-4-5 4V16" fill="currentColor" fill-opacity=".22"/>
   </symbol>
+
+  <symbol id="quartet" viewBox="0 0 240 104">
+    <path d="M92 88 71 30l21-8m56 66 21-58-21-8M82 34l10-4m66 4-10-4M87 73l5-2m61 2-5-2"/>
+    <path d="M95 10h50v83H95z" fill="currentColor" fill-opacity=".08"/>
+    <path d="M95 20h50M95 69h50m-43 7h20m10 0h6m-36 8h20m10 0h6"/>
+    <path d="M108 62q4-17 11-24c7-6 15 2 10 8q-8 9-21 16Zm16-26-1-8m5 9 6-10m-3 14 8-3m-22 4 4 4m-9 5 3 2"/>
+  </symbol>
 </svg>

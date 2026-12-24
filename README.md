@@ -25,8 +25,9 @@ work without JavaScript.
 | 12 | [Lebensmittel-Explorer](12_lebensmittel.html) | [Food explorer](12_foods.html) |
 | 13 | [Nahrungsplanung](13_nahrungsplanung.html) | [Food planning](13_planning.html) |
 | 14 | [Laborhandbuch](14_handbuch.html) | [Lab handbook](14_handbook.html) |
+| 15 | [Gemüsequartett](15_gemuesequartett.html) | [Vegetable quartet](15_quartet.html) |
 
-Both editions include eleven science labs, two tools and a handbook. The site uses no analytics,
+Both editions include eleven science labs, two tools, a handbook and a card game. The site uses no analytics,
 accounts or persistent browser storage. Plans stay in the tab until you export a file.
 
 The nutrition mark returns to the current lab’s entry in the overview.
@@ -610,6 +611,40 @@ The handbook, examples and chapter links work offline. With JavaScript disabled,
 use the browser’s Find command to search the complete page. Calculators,
 interactive filters and the two planning tools require JavaScript.
 
+## Lab 15 · Vegetable quartet
+
+[Play against the computer or browse the collection](15_quartet.html).
+The 32 cards form eight culinary groups. The letters identify game sets.
+The card details give the botanical family separately, link to the original
+illustration and open the exact raw food record in Lab 12.
+
+- **Top trumps** deals 16 cards apiece. The higher displayed value wins both
+  cards and the next choice. A tie splits the points and keeps the chooser.
+  The computer judges its own card against the public deck.
+- **Classic quartet** deals seven cards apiece. Ask for a missing member of
+  a group you hold. A hit grants another request. A miss draws one card and
+  passes play. The game sets completed quartets aside and refills empty hands
+  while the draw pile lasts. The computer remembers public transfers.
+- **Collection** shows all eight groups. Filter by group and use the arrow
+  keys or the buttons in a card profile to browse.
+
+The [deck](data/quartet/vegetables.json) records the card ID, raw BLS code,
+scientific name, family and names in German and English. The [renderer](tools/quartet.mjs)
+extracts eight values per 100 g from the [BLS 4.0 data](#data-and-reproduction)
+and rounds them to at most two decimal places. Both editions use those same
+numbers for display and scoring. No database or image fetch from an external
+service is required during play. JavaScript is required.
+
+The [illustration index](data/quartet/artwork.json) records the work, credit
+and source URL for every [local WebP](assets/quartet/). Most plates come from
+Vilmorin-Andrieux’s *Les plantes potagères* (1883 and 1904). D1 comes from
+Wellcome Collection, E4 from Thomé’s flora. B4, C4, D3 and D4 are details
+from historical seed catalogues. Page references count from the first PDF
+page. The [1928 catalogue record](https://www.biodiversitylibrary.org/item/237246)
+also documents the holding institution’s rights assessment. These historical
+images retain their own source notices. The plates illustrate the vegetables,
+while the nutrient data describe generic foods, independent of the cultivars shown.
+
 ## How we build a learning lab
 
 Two foods each provide 8 g of protein. Do they contain the same proteins?
@@ -795,7 +830,8 @@ breaks down, find the earliest missing step and improve the teaching there.
   [proteins](templates/protein.html), [vitamins](templates/vitamins.html),
   [minerals](templates/minerals.html), [fibre](templates/fibre.html), [water](templates/water.html),
   [nutrient requirements](templates/requirements.html), [food explorer](templates/explorer.html),
-  [food planning](templates/planning.html) and [handbook](templates/handbook.html)
+  [food planning](templates/planning.html), [handbook](templates/handbook.html) and
+  [vegetable quartet](templates/quartet.html)
   templates share a [page shell](templates/page.html).
   Text for both languages lives in [locales](locales/).
 - [tools/chapters.mjs](tools/chapters.mjs) renders both the menu and the
@@ -890,7 +926,7 @@ breaks down, find the earliest missing step and improve the teaching there.
   The static examples and the browser share [formulas](handbook-model.js) and
   [unit factors](handbook-units.js). Run `node --test tests/handbook*.test.mjs`
   to verify the entries, links, search, calculations and tables.
-- Run `node tools/render-overview.mjs` to refresh all thirty HTML files and
+- Run `node tools/render-overview.mjs` to refresh all thirty-two HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 
