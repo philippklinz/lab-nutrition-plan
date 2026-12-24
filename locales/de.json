@@ -42,7 +42,9 @@
   "guideAction": "Elsie betrachtet einen Apfel in ihrer Hand.",
   "guideGreeting": "Was steckt da eigentlich drin?",
   "guideRole": "Deine Lebensmittel-Expertin",
-  "toolsNote": "Vergleiche 7.140 Lebensmittel, plane deine Mahlzeiten oder spiele eine Runde Gemüsequartett.",
+  "vegetableDeck": "Gemüsequartett",
+  "fruitDeck": "Obstquartett",
+  "toolsNote": "Vergleiche 7.140 Lebensmittel, plane deine Mahlzeiten oder spiele eine Runde Quartett mit Obst oder Gemüse.",
   "footerLinks": "Weiterführende Links",
   "allLabs": "Alle Learning Labs",
   "allLabsUrl": "https://philipp-klinz.net/learning-labs/",
@@ -104,8 +106,8 @@
       "Was unterscheidet Folsäure von Folat? Wie viel ist ein Mikrogramm? Finde die Erklärung und spring direkt zum passenden Kapitel."
     ],
     [
-      "Gemüsequartett",
-      "Was enthält mehr Vitamin C, Brokkoli oder roter Paprika? Vergleiche Nährwerte oder sammle acht Quartette im Spiel gegen den Computer."
+      "Lebensmittelquartett",
+      "Was hat mehr Vitamin C, die Erdbeere oder die Orange? Wähle dein Kartenset, vergleiche Nährwerte oder sammle Quartette."
     ]
   ],
   "available": "Interaktiv",

@@ -1,7 +1,4 @@
 {
-  "title": "Vegetable quartet · Lab 15 – Nutrition",
-  "edition": "Lab 15 / Food quartets · Edition 01",
-  "heading": "Vegetable quartet",
   "intro": "32 cards, eight quartets. Play against the computer or browse the collection.",
   "noScript": "Enable JavaScript to see the cards and play.",
   "trump": "Top trumps",
@@ -9,18 +6,52 @@
   "classic": "Classic quartet",
   "classicNote": "Ask for cards and collect sets of four.",
   "collection": "Card collection",
-  "collectionNote": "Explore all 32 vegetables and their nutrients.",
   "menu": "Game menu",
   "rules": "How to play",
   "close": "Close",
-  "basis": "All values are per 100 g of raw vegetables.",
   "rounding": "The cards show up to two decimal places.",
-  "ui": {
-    "groups": {
-      "A": "Root vegetables", "B": "Head cabbages", "C": "Leafy greens", "D": "Fruiting vegetables",
-      "E": "Alliums", "F": "Tubers and bulbs", "G": "Stems and shoots", "H": "Flowers and buds"
+  "deckMenu": "Choose a deck",
+  "decks": {
+    "quartet": {
+      "title": "Vegetable quartet · Lab 15 – Nutrition",
+      "edition": "Lab 15 / Food quartets · Edition 01",
+      "heading": "Vegetable quartet",
+      "collectionNote": "Explore all 32 vegetables and their nutrients.",
+      "basis": "All values are per 100 g of raw vegetables.",
+      "legend": "",
+      "groups": {
+        "A": "Root vegetables",
+        "B": "Head cabbages",
+        "C": "Leafy greens",
+        "D": "Fruiting vegetables",
+        "E": "Alliums",
+        "F": "Tubers and bulbs",
+        "G": "Stems and shoots",
+        "H": "Flowers and buds"
+      },
+      "nutrients": ["Water", "Energy", "Protein", "Fibre", "Vitamin C", "Folate", "Potassium", "Iron"]
     },
-    "nutrients": ["Water", "Energy", "Protein", "Fibre", "Vitamin C", "Folate", "Potassium", "Iron"],
+    "fruit": {
+      "title": "Fruit quartet · Lab 15 – Nutrition",
+      "edition": "Lab 15 / Food quartets · Edition 02",
+      "heading": "Fruit quartet",
+      "collectionNote": "Explore all 32 fruits and their nutrients.",
+      "basis": "All values are per 100 g of raw fruit.",
+      "legend": " A dash (–) means no data. “< LOD” means below the limit of detection.",
+      "groups": {
+        "A": "Pome fruits",
+        "B": "Stone fruits",
+        "C": "Berries",
+        "D": "Citrus fruits",
+        "E": "Wild fruits",
+        "F": "Subtropical fruits",
+        "G": "Tropical fruits",
+        "H": "Climbers and vines"
+      },
+      "nutrients": ["Water", "Energy", "Sugars", "Fibre", "Vitamin C", "Folate", "Potassium", "Vitamin E"]
+    }
+  },
+  "ui": {
     "values": "Nutrients",
     "raw": "Per 100 g · raw",
     "profile": "Card details",
@@ -67,5 +98,17 @@
     "book": ["Your quartets", "Computer’s quartets"],
     "empty": "None yet",
     "yourHand": "Your hand"
+  },
+  "fruitCopy": {
+    "missing": "No data",
+    "detection": "Below the limit of detection",
+    "lod": "LOD",
+    "publicDomain": "Public domain",
+    "blocked": "At least one card has no numeric value for this comparison.",
+    "limited": "Pick a nutrient. Grey rows cannot be compared in this round.",
+    "comparison": "You and the computer can only choose rows with a number on both cards. Grey rows are unavailable for this round. A dash (–) means no data. “< LOD” means below the limit of detection.",
+    "pool": "Rank {rank} out of {count} comparable cards",
+    "changes": "WebP, cropped",
+    "openLicense": "Image licence"
   }
 }

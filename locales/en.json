@@ -42,7 +42,9 @@
   "guideAction": "Elsie examines an apple in her hand.",
   "guideGreeting": "What’s really in it?",
   "guideRole": "Your food expert",
-  "toolsNote": "Compare 7,140 foods, plan your meals or play a round of vegetable quartet.",
+  "vegetableDeck": "Vegetable quartet",
+  "fruitDeck": "Fruit quartet",
+  "toolsNote": "Compare 7,140 foods, plan your meals or play a round of fruit or vegetable quartet.",
   "footerLinks": "Further links",
   "allLabs": "All Learning Labs",
   "allLabsUrl": "https://philipp-klinz.net/learning-labs/en.html",
@@ -104,8 +106,8 @@
       "How does folic acid differ from folate? How much is a microgram? Look up the answer and jump straight to the relevant chapter."
     ],
     [
-      "Vegetable quartet",
-      "Which has more vitamin C, broccoli or red pepper? Compare nutrients or collect eight quartets in a game against the computer."
+      "Food quartets",
+      "Which has more vitamin C, a strawberry or an orange? Choose a deck and compare nutrients or collect quartets."
     ]
   ],
   "available": "Interactive",
