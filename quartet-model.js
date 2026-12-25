@@ -25,8 +25,12 @@ const Quartet = (() => {
   // value or a result below detection must never participate as a zero.
   function available(game, cards) {
     const [left, right] = game.hands.map(hand => cards.find(card => card.id === hand[0]));
-    return left.values.flatMap((value, index) =>
+    const shared = left.values.flatMap((value, index) =>
       Number.isFinite(value) && Number.isFinite(right.values[index]) ? [index] : []);
+    if (!left.growth) return shared;
+    // Keep a choice of at least two fields, even for herbs without food data.
+    const nutrients = shared.filter(i => i < left.growth.offset);
+    return nutrients.length >= 2 ? nutrients : shared.filter(i => i >= left.growth.offset);
   }
 
   function bestField(card, cards, random = Math.random, fields = card.values.map((_, i) => i)) {

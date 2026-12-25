@@ -11,6 +11,7 @@
   "close": "Close",
   "rounding": "The cards show up to two decimal places.",
   "deckMenu": "Choose a deck",
+  "shortDecks": { "quartet": "Vegetables", "fruit": "Fruit", "herbs": "Herbs" },
   "decks": {
     "quartet": {
       "title": "Vegetable quartet · Lab 15 – Nutrition",
@@ -49,6 +50,35 @@
         "H": "Climbers and vines"
       },
       "nutrients": ["Water", "Energy", "Sugars", "Fibre", "Vitamin C", "Folate", "Potassium", "Vitamin E"]
+    },
+    "herbs": {
+      "title": "Herb quartet · Lab 15 – Nutrition",
+      "edition": "Lab 15 / Food quartets · Edition 03",
+      "heading": "Herb quartet",
+      "trumpNote": "Compare nutrients or plant characteristics.",
+      "collectionNote": "Explore 32 herbs from dill to shiso.",
+      "basis": "All 32 herbs have botanical scores. For 19 of them, the cards also include nutrients per 100 g of fresh herb.",
+      "legend": " A dash (–) means no data. See the card profiles for nutrient and plant sources.",
+      "groups": {
+        "A": "Kitchen classics",
+        "B": "Mediterranean herbs",
+        "C": "Seasoning herbs",
+        "D": "Wild herbs",
+        "E": "Salad herbs",
+        "F": "Tea herbs",
+        "G": "Flowering herbs",
+        "H": "World cuisine"
+      },
+      "nutrients": [
+        "Water",
+        "Energy",
+        "Fibre",
+        "Vitamin C",
+        "Vitamin K",
+        "Folate",
+        "Calcium",
+        "Iron"
+      ]
     }
   },
   "ui": {
@@ -99,7 +129,29 @@
     "empty": "None yet",
     "yourHand": "Your hand"
   },
-  "fruitCopy": {
+  "herbCopy": {
+    "browse": "Open a card to see plant size, family, available nutrients and illustration sources.",
+    "plantFields": [
+      "Height",
+      "Spread",
+      "Family in deck"
+    ],
+    "plantTitle": "Botany",
+    "plantLabel": "Size · up to",
+    "plantPlay": "Botany round · Too few shared nutrients. Pick a plant characteristic.",
+    "plantTurn": "Botany round · The computer picks {field}.",
+    "sizeNote": "Height and spread use the upper end of each source’s range, rounded to the nearest centimetre. Variety and location affect plant size. “Family in deck” counts every card in the same plant family, including this card.",
+    "noData": "No comparable nutrient figures are included for this fresh herb.",
+    "startRules": [
+      "Each player gets 16 cards. You start by choosing a value on your top card. The computer then reveals its card.",
+      "When the cards have at least two nutrients in common, choose among them. Grey rows are unavailable. Otherwise compare height, spread or the number of cards in the same plant family."
+    ],
+    "artNotes": {
+      "H4": "The plate shows “Basilic grand”, a different variety of the same species."
+    },
+    "changes": "WebP, cropped and brightness adjusted"
+  },
+  "comparisonCopy": {
     "missing": "No data",
     "detection": "Below the limit of detection",
     "lod": "LOD",

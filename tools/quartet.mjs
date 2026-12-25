@@ -17,6 +17,11 @@ const definitions = {
     file: 'fruit', artwork: 'fruit-artwork', folder: 'fruit/',
     metrics: ['WATER', 'ENERCC', 'SUGAR', 'FIBT', 'VITC', 'FOLFD', 'K', 'VITE'],
     fan: ['G2', 'D1', 'C1'], highlight: 5
+  },
+  herbs: {
+    file: 'herbs', artwork: 'herb-artwork', folder: 'herbs/',
+    metrics: ['WATER', 'ENERCC', 'FIBT', 'VITC', 'VITK', 'FOLFD', 'CA', 'FE'],
+    fan: ['G2', 'G1', 'A2'], highlight: 4
   }
 };
 
@@ -33,41 +38,63 @@ function database() {
 
 function loadDeck({ file, artwork, folder, metrics, fan, highlight }, { components, foods }) {
   const fields = metrics.map(code => components.findIndex(item => item.code === code));
+  const units = fields.map(index => components[index].unit);
   const art = JSON.parse(read('data/quartet/' + artwork + '.json'));
+  const supplements = file === 'herbs' ? JSON.parse(read('data/quartet/herb-nutrients.json')) : {};
   const cards = JSON.parse(read('data/quartet/' + file + '.json')).map(
     ([id, code, latin, family, de, en]) => {
       const row = foods.get(code);
-      if (!row || !row[1].includes('roh') || !art[id]) throw new Error('Check ' + file + ' card ' + id);
+      const [extra, source, url] = supplements[id] || [];
+      const outsideBls = file === 'herbs' && code === null;
+      if (!art[id] || (!outsideBls && !row?.[1].includes('roh')) ||
+          (extra && (!outsideBls || extra.length !== fields.length || !source || !url))) {
+        throw new Error('Check ' + file + ' card ' + id);
+      }
       accessSync(new URL('assets/quartet/' + folder + id + '.webp', root));
-      const values = fields.map(index => {
-        const value = row[4][index];
+      const raw = outsideBls ? extra || fields.map(() => '-') : fields.map(index => row[4][index]);
+      const values = raw.map(value => {
         if (value === '-' || value === '<LOD') return value;
         if (!Number.isFinite(value)) throw new Error('Unknown nutrient value for ' + file + ' ' + id);
         return Math.round(value * 100) / 100;
       });
-      return { id, code, latin, family, de, en, values, ...art[id] };
+      return { id, code, latin, family, de, en, values, ...art[id], ...(extra && { nutrition: { source, url } }) };
     }
   );
-  return { cards, folder, fan, highlight, units: fields.map(index => components[index].unit) };
+  if (file === 'herbs') {
+    const sizes = JSON.parse(read('data/quartet/herb-growth.json'));
+    for (const card of cards) {
+      const [height, spread, source, url] = sizes[card.id];
+      const familySize = cards.filter(item => item.family === card.family).length;
+      card.growth = { source, url, offset: fields.length };
+      card.values.push(height, spread, familySize);
+    }
+    units.push('cm', 'cm', '');
+  }
+  return { cards, folder, fan, highlight, units };
 }
 
 const db = database();
 const decks = Object.fromEntries(Object.entries(definitions).map(([key, config]) => [key, loadDeck(config, db)]));
 
-export function quartetFields(fields, edition, { ui, groups, nutrients, fruitCopy }, route) {
+export function quartetFields(fields, edition, { ui, groups, nutrients, comparisonCopy, herbCopy }, route) {
   const deck = decks[route];
   const cards = deck.cards.map(({ de, en, ...card }) => ({
     ...card, name: edition.lang === 'de' ? de : en
   }));
   const copy = { ...ui, ...deck, cards, groups, nutrients, explorer: edition.explorer };
-  if (route === 'fruit') {
-    Object.assign(copy, fruitCopy);
-    copy.trumpRules = [ui.trumpRules[0], fruitCopy.comparison, ...ui.trumpRules.slice(1)];
+  if (route === 'fruit' || route === 'herbs') {
+    Object.assign(copy, comparisonCopy);
+    copy.trumpRules = [ui.trumpRules[0], comparisonCopy.comparison, ...ui.trumpRules.slice(1)];
+  }
+  if (route === 'herbs') {
+    Object.assign(copy, herbCopy);
+    copy.trumpRules = [...herbCopy.startRules, herbCopy.sizeNote, ...ui.trumpRules.slice(1)];
   }
   const link = (key, label) => '<a data-local href="' + edition[key] + '"' +
-    (key === route ? ' aria-current="page"' : '') + '>' + label + '</a>';
+    (key === route ? ' aria-current="page"' : '') + ' aria-label="' + label + '">' +
+    '<span>' + label + '</span><span class="q-short">' + fields.shortDecks[key] + '</span></a>';
   return {
-    deckLinks: link('quartet', fields.vegetableDeck) + link('fruit', fields.fruitDeck),
+    deckLinks: link('quartet', fields.vegetableDeck) + link('fruit', fields.fruitDeck) + link('herbs', fields.herbDeck),
     extras: '\n  <link rel="stylesheet" href="quartet.css">\n  <script defer src="quartet-model.js"></script>\n  <script defer src="quartet.js"></script>',
     quartetCopy: JSON.stringify(copy).replaceAll('<', '\\u003c')
   };

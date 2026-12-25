@@ -23,6 +23,7 @@
 }
 .q-kicker, .q-lead h1 span { color: var(--mint); }
 .q-decks { display: flex; flex-wrap: wrap; margin-top: 1.15rem; }
+.q-decks .q-short { display: none; }
 .q-decks a {
   display: inline-flex;
   align-items: center;
@@ -181,6 +182,18 @@
 .q-picture[data-id="fruit/C1"] :is(strong,i) { position: relative; z-index: 1; background: var(--paper); width: fit-content; }
 .q-plate[data-plate="fruit/C1"] { filter: brightness(1.27) contrast(1.08); }
 .q-plate:is([data-plate="fruit/A2"], [data-plate="fruit/G3"], [data-plate="fruit/F1"]) { filter: brightness(1.18); }
+.q-plate[data-plate^="herbs/"] { filter: brightness(1.1); }
+.q-plate[data-plate="herbs/G4"] { filter: brightness(1.34) contrast(1.1); }
+.q-plate[data-plate="herbs/H2"] { filter: contrast(1.5); }
+.q-plate:is([data-plate="herbs/C1"], [data-plate="herbs/H3"], [data-plate="herbs/E1"], [data-plate="herbs/C4"]) { filter: brightness(1.26); }
+.q-picture[data-id="herbs/A2"] .q-plate {
+  inset: 3% 13% 3% auto;
+  width: 37%;
+  transform: rotate(14deg);
+}
+.q-picture[data-id="herbs/A2"] :is(strong,i) { position: relative; z-index: 1; background: var(--paper); width: fit-content; }
+.q-botanical .q-picture { height: 101.6cqi; }
+.q-botanical .q-values > *, .quartet .q-botanical .q-values button { height: 10cqi; }
 .q-units { height: 7cqi; }
 .q-units b { font-size: 4.4cqi; letter-spacing: .5cqi; }
 .q-units span { font: 3.2cqi var(--mo-mono); }
@@ -368,6 +381,9 @@
   .q-duel { margin-top: 0; }
 }
 @media (max-width: 62rem) {
+  .q-decks a { justify-content: center; flex: 1; padding-inline: .5rem; }
+  .q-decks a span:first-child { display: none; }
+  .q-decks .q-short { display: inline; }
   #modes small { font-size: .875rem; }
   #modes button { padding: .8rem 0; gap: .7rem; }
   #modes b { font-size: 1.1rem; }

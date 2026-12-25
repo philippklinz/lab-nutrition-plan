@@ -25,7 +25,7 @@ work without JavaScript.
 | 12 | [Lebensmittel-Explorer](12_lebensmittel.html) | [Food explorer](12_foods.html) |
 | 13 | [Nahrungsplanung](13_nahrungsplanung.html) | [Food planning](13_planning.html) |
 | 14 | [Laborhandbuch](14_handbuch.html) | [Lab handbook](14_handbook.html) |
-| 15 | [Gemüsequartett](15_gemuesequartett.html) · [Obstquartett](15_obstquartett.html) | [Vegetable quartet](15_quartet.html) · [Fruit quartet](15_fruit_quartet.html) |
+| 15 | [Gemüsequartett](15_gemuesequartett.html) · [Obstquartett](15_obstquartett.html) · [Kräuterquartett](15_kraeuterquartett.html) | [Vegetable quartet](15_quartet.html) · [Fruit quartet](15_fruit_quartet.html) · [Herb quartet](15_herb_quartet.html) |
 
 Both editions include eleven science labs, two tools, a handbook and a card game. The site uses no analytics,
 accounts or persistent browser storage. Plans stay in the tab until you export a file.
@@ -613,11 +613,12 @@ interactive filters and the two planning tools require JavaScript.
 
 ## Lab 15 · Food quartets
 
-Pick [vegetables](15_quartet.html) or [fruit](15_fruit_quartet.html) to play
+Pick [vegetables](15_quartet.html), [fruit](15_fruit_quartet.html) or
+[herbs](15_herb_quartet.html) to play
 against the computer or browse the collection. Each deck has 32 cards
 in eight groups. The letters identify sets within the selected deck.
 The card details give the botanical family separately, link to the original
-illustration and open the exact raw food record in Lab 12.
+illustration and link to the raw food record in Lab 12 when available.
 
 - **Top trumps** deals 16 cards apiece. The higher displayed value wins both
   cards and the next choice. A tie splits the points and keeps the chooser.
@@ -644,7 +645,51 @@ entries, seven have no reported value (`-`) and one is below the limit of
 detection (`<LOD`). The cards preserve both distinctions. The rankings count
 only quantified entries for each nutrient. The two players always have at
 least five comparable rows. Run `node --test tests/quartet.test.mjs` to check
-all 992 ordered fruit matchups and both decks against Lab 12.
+all 992 ordered matchups in each of the fruit and herb decks and every BLS
+record across the three decks against Lab 12.
+
+### Herbs
+
+The [herb list](data/quartet/herbs.json) uses the same columns. Eight cards
+use raw BLS records. A null code means that there is no corresponding
+record in the explorer. The [supplementary table](data/quartet/herb-nutrients.json)
+adds figures for eleven more herbs. Each entry contains an array of values,
+the source name and the record link. The columns per 100 g of fresh herb are
+water (g), energy (kcal), fibre (g), vitamin C (mg), vitamin K (µg), food
+folate (µg), calcium (mg) and iron (mg). A dash is unscored. Dried herbs,
+infusions and figures for different varieties are excluded.
+
+- Seven entries come from [USDA FoodData Central, SR Legacy, April 2018](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip).
+  They use nutrient IDs 1051, 1008, 1079, 1162, 1187, 1087 and 1089.
+  The vitamin K column stays blank where the source only lists K1.
+- Chervil and tarragon use [Anses Ciqual 2025](https://doi.org/10.57745/RDMHWY)
+  (Licence Ouverte), as published by ReviseDiet. The profile shows
+  tarragon’s single reported value, fibre, even though it cannot offer a
+  choice of nutrients in play.
+- Ground elder uses table 1 of Sarah Schocke’s [Wildkräuter](https://ernaehrungs-umschau.de/wp-content/uploads/2026/free_pdfs/EU05_2013_S19_S22.qxd.pdf#page=3)
+  (Ernährungs Umschau, May 2013). Iron was converted from µg to mg.
+- Shiso uses raw leaves from [MEXT, Standard Tables of Food Composition in Japan](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06095_7),
+  2023 supplement, item 06095.
+
+Both players compare nutrients when at least two are shared. Otherwise they
+choose among height, spread and the number of cards in the same botanical
+family, including the card itself. This keeps all 32 herbs playable, including
+the 13 without matching nutrient data. The [size table](data/quartet/herb-growth.json)
+gives the upper ends of the published height and spread ranges in whole
+centimetres, followed by the source name and link. Imperial measurements
+use 2.54 cm per inch, rounded after conversion. The figures describe the
+plants in each reference and can vary by location and cultivar.
+
+### Illustration sources
+
+The [herb illustration index](data/quartet/herb-artwork.json) records the
+originals of all [32 local WebP plates](assets/quartet/herbs/). C1 (Wellcome
+Library, London) and H3 (Leiden University Library) are used under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The cards display
+details with brightness adjustments. The other plates are public domain.
+Mary Vaux Walcott’s cover uses the [synonym Allium sibiricum](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A528865-1).
+The Thai basil profile identifies the historic plate as a different variety
+of the same species.
 
 The [vegetable illustration index](data/quartet/artwork.json) records the work,
 credit and source URL for each image. Most vegetable plates come from
@@ -952,7 +997,7 @@ breaks down, find the earliest missing step and improve the teaching there.
   The static examples and the browser share [formulas](handbook-model.js) and
   [unit factors](handbook-units.js). Run `node --test tests/handbook*.test.mjs`
   to verify the entries, links, search, calculations and tables.
-- Run `node tools/render-overview.mjs` to refresh all thirty-four HTML files and
+- Run `node tools/render-overview.mjs` to refresh all thirty-six HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 
