@@ -1,0 +1,13 @@
+{
+  "A3": [[85.95,43,2.1,85,"-",150,208,6.59],"USDA FoodData Central · 172233","https://fdc.nal.usda.gov/food-details/172233/nutrients"],
+  "A4": [[86.8,48,2.6,48.5,"-","-",273,0.8],"Anses · Ciqual 2025 · 11002 (ReviseDiet)","https://revisediet.fr/outils/ciqual/11002-cerfeuil-frais"],
+  "B2": [[67.77,131,14.1,21.8,"-",109,317,6.65],"USDA FoodData Central · 173473","https://fdc.nal.usda.gov/food-details/173473/nutrients"],
+  "B3": [[65.11,101,14,160.1,"-",45,405,17.45],"USDA FoodData Central · 173470","https://fdc.nal.usda.gov/food-details/173470/nutrients"],
+  "C4": [["-","-",6.2,"-","-","-","-","-"],"Anses · Ciqual 2025 · 11092 (ReviseDiet)","https://revisediet.fr/outils/ciqual/11092-estragon-frais"],
+  "D4": [["-","-","-",142,"-","-",132,2.9],"S. Schocke · Ernährungs Umschau 5/2013 · Tab. 1","https://ernaehrungs-umschau.de/wp-content/uploads/2026/free_pdfs/EU05_2013_S19_S22.qxd.pdf#page=3"],
+  "E2": [[95.11,11,0.5,43,"-",9,120,0.2],"USDA FoodData Central · 170068","https://fdc.nal.usda.gov/food-details/170068/nutrients"],
+  "F1": [[78.65,70,8,31.8,"-",114,243,5.08],"USDA FoodData Central · 173474","https://fdc.nal.usda.gov/food-details/173474/nutrients"],
+  "H1": [[92.21,23,2.8,27,"-",62,67,1.77],"USDA FoodData Central · 169997","https://fdc.nal.usda.gov/food-details/169997/nutrients"],
+  "H2": [[70.58,99,"-",2.6,"-",75,65,8.17],"USDA FoodData Central · 168573","https://fdc.nal.usda.gov/food-details/168573/nutrients"],
+  "H3": [[86.7,32,7.3,26,690,110,230,1.7],"MEXT · Japan · 06095","https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06095_7"]
+}

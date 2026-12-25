@@ -11,6 +11,7 @@
   "close": "Schließen",
   "rounding": "Die Karten zeigen bis zu zwei Nachkommastellen.",
   "deckMenu": "Wähle die Edition",
+  "shortDecks": { "quartet": "Gemüse", "fruit": "Obst", "herbs": "Kräuter" },
   "decks": {
     "quartet": {
       "title": "Gemüsequartett · Lab 15 – Ernährung",
@@ -49,6 +50,35 @@
         "H": "Kletter- und Rankpflanzen"
       },
       "nutrients": ["Wasser", "Energie", "Zucker", "Ballaststoffe", "Vitamin C", "Folat", "Kalium", "Vitamin E"]
+    },
+    "herbs": {
+      "title": "Kräuterquartett · Lab 15 – Ernährung",
+      "edition": "Lab 15 / Lebensmittelquartett · Edition 03",
+      "heading": "Kräuterquartett",
+      "trumpNote": "Vergleiche Nährwerte oder Pflanzenmerkmale.",
+      "collectionNote": "Entdecke 32 Kräuter von Dill bis Shiso.",
+      "basis": "Alle 32 Kräuter haben botanische Spielwerte. Für 19 gibt es auch Nährwerte je 100 g frisches Kraut.",
+      "legend": " Ein Strich (–) steht für eine fehlende Angabe. Die Steckbriefe verlinken die Quellen für Nährwerte und Wuchs.",
+      "groups": {
+        "A": "Küchenklassiker",
+        "B": "Mittelmeerkräuter",
+        "C": "Würzkräuter",
+        "D": "Wildkräuter",
+        "E": "Salatkräuter",
+        "F": "Teekräuter",
+        "G": "Blütenkräuter",
+        "H": "Internationale Küche"
+      },
+      "nutrients": [
+        "Wasser",
+        "Energie",
+        "Ballaststoffe",
+        "Vitamin C",
+        "Vitamin K",
+        "Folat",
+        "Calcium",
+        "Eisen"
+      ]
     }
   },
   "ui": {
@@ -99,7 +129,29 @@
     "empty": "Noch keine",
     "yourHand": "Deine Hand"
   },
-  "fruitCopy": {
+  "herbCopy": {
+    "browse": "Öffne eine Karte, um Wuchs, Pflanzenfamilie, verfügbare Nährwerte und die Bildquelle zu sehen.",
+    "plantFields": [
+      "Wuchshöhe",
+      "Wuchsbreite",
+      "Familie im Set"
+    ],
+    "plantTitle": "Botanik",
+    "plantLabel": "Wuchs · bis zu",
+    "plantPlay": "Botanikrunde · Zu wenige gemeinsame Nährwerte. Wähle ein Pflanzenmerkmal.",
+    "plantTurn": "Botanikrunde · Der Computer wählt {field}.",
+    "sizeNote": "Höhe und Breite sind die oberen Werte der jeweiligen Quelle, auf ganze Zentimeter gerundet. Sorte und Standort beeinflussen den Wuchs. „Familie im Set“ zählt alle Karten derselben Pflanzenfamilie inklusive dieser Karte.",
+    "noData": "Für das frische Kraut liegen hier keine vergleichbaren Nährwerte vor.",
+    "startRules": [
+      "Jeder bekommt 16 Karten. Du beginnst und wählst auf deiner obersten Karte einen Wert. Dann wird die Karte des Computers aufgedeckt.",
+      "Gibt es mindestens zwei gemeinsame Nährwerte, könnt ihr unter diesen wählen. Graue Zeilen sind gesperrt. Bei weniger als zwei gemeinsamen Nährwerten vergleicht ihr Höhe, Breite oder die Zahl der Karten aus derselben Pflanzenfamilie."
+    ],
+    "artNotes": {
+      "H4": "Die Abbildung zeigt eine andere Sorte derselben Art, „Basilic grand“."
+    },
+    "changes": "WebP, Ausschnitt und Helligkeit angepasst"
+  },
+  "comparisonCopy": {
     "missing": "Keine Angabe",
     "detection": "Unter der Nachweisgrenze",
     "lod": "NWG",

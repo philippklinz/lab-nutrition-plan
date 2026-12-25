@@ -11,10 +11,13 @@ const de = parse('15_gemuesequartett.html');
 const en = parse('15_quartet.html');
 const fruit = parse('15_obstquartett.html');
 const englishFruit = parse('15_fruit_quartet.html');
+const herbs = parse('15_kraeuterquartett.html');
+const englishHerbs = parse('15_herb_quartet.html');
 const cards = de.cards;
 const ids = cards.map(card => card.id);
 const metrics = ['WATER', 'ENERCC', 'PROT625', 'FIBT', 'VITC', 'FOLFD', 'K', 'FE'];
 const fruitMetrics = ['WATER', 'ENERCC', 'SUGAR', 'FIBT', 'VITC', 'FOLFD', 'K', 'VITE'];
+const herbMetrics = ['WATER', 'ENERCC', 'FIBT', 'VITC', 'VITK', 'FOLFD', 'CA', 'FE'];
 
 test('both editions link to a complete, local deck with attributed illustrations', () => {
   assert.match(read('index.html'), /href="15_gemuesequartett.html"/);
@@ -37,30 +40,29 @@ test('both editions link to a complete, local deck with attributed illustrations
   }
 });
 
-test('both overview links and the language and edition menus lead to the right deck', () => {
-  for (const [home, vegPath, fruitPath, translation] of [
-    ['index.html', '15_gemuesequartett.html', '15_obstquartett.html', '15_fruit_quartet.html'],
-    ['en.html', '15_quartet.html', '15_fruit_quartet.html', '15_obstquartett.html']
-  ]) {
-    for (const file of [home, vegPath, fruitPath]) {
+test('overview links and language and edition menus lead to the right deck', () => {
+  const german = ['15_gemuesequartett.html', '15_obstquartett.html', '15_kraeuterquartett.html'];
+  const english = ['15_quartet.html', '15_fruit_quartet.html', '15_herb_quartet.html'];
+  for (const [home, decks, translations] of [['index.html', german, english], ['en.html', english, german]]) {
+    for (const file of [home, ...decks]) {
       const html = read(file);
-      for (const link of [vegPath, fruitPath]) assert.ok(html.includes('href="' + link + '"'));
-      if (file !== home) assert.ok(html.includes('href="' + file + '" aria-current="page"'));
+      for (const link of decks) assert.ok(html.includes('href="' + link + '"'));
+      if (file === home) continue;
+      assert.ok(html.includes('href="' + file + '" aria-current="page"'));
+      assert.ok(html.includes('href="' + translations[decks.indexOf(file)] + '" lang='));
     }
-    assert.ok(read(fruitPath).includes('href="' + translation + '" lang='));
   }
 });
 
-test('fruit · a distinct bilingual deck with 32 complete illustration records', () => {
-  assert.deepEqual(fruit.cards.map(card => card.id), ids);
-  assert.equal(new Set(fruit.cards.map(card => card.code)).size, 32);
-  assert.equal(new Set(fruit.cards.map(card => card.url)).size, 32);
-  assert.deepEqual(Object.keys(fruit.groups), [...'ABCDEFGH']);
-  assert.deepEqual(Object.keys(fruit), Object.keys(englishFruit));
-  assert.deepEqual(fruit.units, englishFruit.units);
-  assert.equal(fruit.fan[2], 'C1');
-  for (const [i, { name, ...item }] of fruit.cards.entries()) {
-    const { name: translated, ...english } = englishFruit.cards[i];
+function checkCollection(deck, translation, cover) {
+  assert.deepEqual(deck.cards.map(card => card.id), ids);
+  assert.equal(new Set(deck.cards.map(card => card.url)).size, 32);
+  assert.deepEqual(Object.keys(deck.groups), [...'ABCDEFGH']);
+  assert.deepEqual(Object.keys(deck), Object.keys(translation));
+  assert.deepEqual(deck.units, translation.units);
+  assert.equal(deck.fan[2], cover);
+  for (const [i, { name, ...item }] of deck.cards.entries()) {
+    const { name: translated, ...english } = translation.cards[i];
     assert.deepEqual(english, item);
     assert.ok(name && translated && item.latin && item.family && item.work && item.credit);
     assert.ok(item.url.startsWith('https://commons.wikimedia.org/wiki/File:'));
@@ -68,17 +70,52 @@ test('fruit · a distinct bilingual deck with 32 complete illustration records',
     const [x, y, w, h, fullWidth, fullHeight] = item.view;
     assert.ok(x >= 0 && y >= 0 && w > 0 && h > 0);
     assert.ok(x + w <= fullWidth && y + h <= fullHeight);
-    const image = readFileSync(new URL('../assets/quartet/fruit/' + item.id + '.webp', import.meta.url));
+    const image = readFileSync(new URL('../assets/quartet/' + deck.folder + item.id + '.webp', import.meta.url));
     assert.equal(image.toString('ascii', 8, 12), 'WEBP');
+  }
+}
+
+test('fruit · a distinct bilingual deck with 32 complete illustration records', () => {
+  checkCollection(fruit, englishFruit, 'C1');
+  assert.equal(new Set(fruit.cards.map(card => card.code)).size, 32);
+});
+
+test('herbs · all 32 cards have local illustrations, sourced sizes and explicit food coverage', () => {
+  checkCollection(herbs, englishHerbs, 'A2');
+  const deck = herbs.cards;
+  assert.equal(deck.filter(card => card.code).length, 8);
+  assert.equal(deck.filter(card => card.nutrition).length, 11);
+  assert.equal(deck.find(card => card.id === 'A2').values[herbs.highlight], 375);
+  assert.deepEqual(deck.find(card => card.id === 'D4').values.slice(0, 8), ['-', '-', '-', 142, '-', '-', 132, 2.9]);
+  for (const card of deck) {
+    assert.equal(card.growth.offset, 8);
+    assert.equal(card.values.length, 11);
+    assert.ok(card.values.slice(8).every(n => Number.isInteger(n) && n > 0));
+    assert.equal(card.values[10], deck.filter(other => other.family === card.family).length);
+    assert.ok(card.growth.source && card.growth.url.startsWith('https://'));
+    if (card.nutrition) {
+      assert.equal(card.code, null);
+      assert.ok(card.nutrition.source && card.nutrition.url.startsWith('https://'));
+    }
+    const food = card.values.slice(0, 8);
+    assert.equal(food.some(Number.isFinite), Boolean(card.code || card.nutrition));
+    assert.ok(food.every(n => Number.isFinite(n) || n === '-' || n === '<LOD'));
   }
 });
 
-test('both decks match Lab 12, including every non-numeric result', async () => {
+test('all BLS records match Lab 12, including every non-numeric result', async () => {
   const context = {};
   for (const block of ['catalog', 'bcde', 'fgh', 'kmnp', 'qrst', 'uvw', 'x', 'y']) {
     runInNewContext(read('data/bls/' + block + '.js'), context);
   }
   const db = await explorer.load(context.BLS4);
+  assert.deepEqual(herbs.units, [...herbMetrics.map(code => db.nutrients.get(code).unit), 'cm', 'cm', '']);
+  for (const { id, code, values } of herbs.cards.filter(card => card.code)) {
+    const food = db.foods.get(code);
+    assert.match(food.de, /roh/);
+    const raw = herbMetrics.map(key => food.values[db.nutrients.get(key).index]);
+    assert.deepEqual(values.slice(0, 8), raw.map(n => Number.isFinite(n) ? Math.round(n * 100) / 100 : n), id);
+  }
   assert.deepEqual(fruit.units, fruitMetrics.map(code => db.nutrients.get(code).unit));
   for (const { id, code, values } of fruit.cards) {
     const food = db.foods.get(code);
@@ -134,21 +171,51 @@ test('fruit · all 992 ordered pairs allow only shared measurements for either p
   }
 });
 
-test('fruit · 100 full matches score all 16 rounds even with missing values', () => {
+test('herbs · all 992 ordered pairs give both players the same choice of nutrients or botany', () => {
+  const deck = herbs.cards;
+  let nutritionRounds = 0;
+  for (const left of deck) {
+    for (const right of deck) {
+      if (left === right) continue;
+      const rest = ids.filter(id => id !== left.id && id !== right.id);
+      const game = model.trump([left.id, ...rest.slice(0, 15), right.id, ...rest.slice(15)]);
+      const common = herbMetrics.flatMap((_, i) =>
+        Number.isFinite(left.values[i]) && Number.isFinite(right.values[i]) ? [i] : []);
+      if (common.length >= 2) nutritionRounds++;
+      const choices = model.available(game, deck);
+      assert.deepEqual(choices, common.length >= 2 ? common : [8, 9, 10]);
+      for (const i of left.values.keys()) {
+        if (choices.includes(i)) continue;
+        model.reveal(game, deck, i);
+        assert.equal(game.result, null);
+      }
+      const selected = model.bestField(right, deck, () => 0, choices);
+      assert.ok(choices.includes(selected));
+      model.reveal(game, deck, selected);
+      assert.equal(game.result.won, model.winner([left.values[selected], right.values[selected]]));
+    }
+  }
+  assert.equal(nutritionRounds, 18 * 17);
+});
+
+function checkMatches(deck) {
   const random = seeded();
   for (let match = 0; match < 100; match++) {
     const game = model.trump(model.shuffle(ids, random));
     for (let round = 0; round < 16; round++) {
-      const choices = model.available(game, fruit.cards);
+      const choices = model.available(game, deck);
       const field = game.turn ? game.field : choices[round % choices.length];
       assert.ok(choices.includes(field));
-      model.reveal(game, fruit.cards, field);
+      model.reveal(game, deck, field);
       assert.equal(game.done, round === 15);
-      model.advance(game, fruit.cards, random);
+      model.advance(game, deck, random);
     }
     assert.equal(game.score[0] + game.score[1], 32);
   }
-});
+}
+
+test('fruit · 100 full matches score all 16 rounds', () => checkMatches(fruit.cards));
+test('herbs · 100 full matches score all 16 rounds', () => checkMatches(herbs.cards));
 
 test('trumps · ties split the pair, repeat clicks cannot score twice, the chooser stays', () => {
   const deck = cards.map(card => ({ ...card, values: [17] }));

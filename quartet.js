@@ -4,6 +4,7 @@
   const byId = id => document.getElementById(id);
   const t = JSON.parse(byId('quartet-copy').textContent);
   const { cards, groups } = t;
+  const fields = t.nutrients.concat(t.plantFields || []);
   const ids = cards.map(card => card.id);
   const byCard = new Map(cards.map(card => [card.id, card]));
   const groupCards = letter => cards.filter(card => card.id[0] === letter);
@@ -12,7 +13,7 @@
     const raw = card.values[i];
     if (raw === '-') return `<abbr title="${t.missing}">–</abbr>`;
     if (raw === '<LOD') return `<abbr title="${t.detection}">&lt; ${t.lod}</abbr>`;
-    return number.format(raw) + ' ' + t.units[i];
+    return number.format(raw) + (t.units[i] ? ' ' + t.units[i] : '');
   }
   const label = id => id + ' · ' + byCard.get(id).name;
   const board = byId('board');
@@ -37,24 +38,31 @@
   }
 
   // Container units keep the lettering and plate in proportion at every size.
-  function face(card, field = null, available = null) {
+  function plantFace(card) {
+    return card.growth && card.values.slice(0, card.growth.offset).filter(Number.isFinite).length < 2;
+  }
+
+  function face(card, field = null, available = null, botanical = plantFace(card)) {
     const group = groups[card.id[0]];
     const featured = card.id === t.fan[2];
-    const size = Math.min(13.2, (featured ? 79 : 162) / card.name.length);
-    const rows = t.nutrients.map((name, i) => {
+    const coverSize = card.growth ? 99 : 79;
+    const size = Math.min(13.2, (featured ? coverSize : 162) / card.name.length);
+    const labels = botanical ? t.plantFields : t.nutrients;
+    const rows = labels.map((name, index) => {
+      const i = botanical ? card.growth.offset + index : index;
       const row = `<span>${name}</span><b>${value(card, i)}</b>`;
       if (!available) return `<div${i === field ? ' class="selected"' : ''}>${row}</div>`;
       const disabled = available.includes(i) ? '' : ` disabled title="${t.blocked}"`;
       return `<button type="button" data-field="${i}"${disabled}>${row}</button>`;
     }).join('');
-    return `<div class="q-card">
+    return `<div class="q-card${botanical ? ' q-botanical' : ''}">
       <div class="q-band"><b>${card.id}</b><strong style="font-size:${Math.min(5.0, 84 / group.length)}cqi">${group}</strong><span>LAB 15</span></div>
       <div class="q-picture" data-id="${t.folder + card.id}">
         <strong style="font-size:${size}cqi">${card.name}<span>.</span></strong>
         <i lang="la">${card.latin}</i>
         ${illustration(card)}<small>${card.credit}</small>
       </div>
-      <div class="q-units"><b>${t.values}</b><span>${t.raw}</span></div>
+      <div class="q-units"><b>${botanical ? t.plantTitle : t.values}</b><span>${botanical ? t.plantLabel : t.raw}</span></div>
       <div class="q-values">${rows}</div>
     </div>`;
   }
@@ -81,24 +89,43 @@
     const license = card.license === 'CC BY 4.0'
       ? '<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0 ↗</a>'
       : t.publicDomain;
-    return `<br><small>${t.openLicense} · ${license} · ${t.changes}</small>`;
+    const note = t.artNotes?.[card.id];
+    return `<br><small>${t.openLicense} · ${license} · ${t.changes}${note ? '<br>' + note : ''}</small>`;
+  }
+
+  function dataSources(card) {
+    const link = ({ url, source }) => `<a href="${url}" target="_blank" rel="noopener">${source} ↗</a>`;
+    let food;
+    if (card.code) {
+      const url = t.explorer + location.search + '#scope=all&query=' + card.code + '&food=' + card.code;
+      food = `<dt>BLS 4.0 · ${card.code}</dt><dd><a href="${url}" data-local target="_blank" rel="noopener">${t.source} ↗</a></dd>`;
+    } else {
+      // A single reported nutrient still belongs in the profile.
+      const numbers = plantFace(card) ? t.nutrients.flatMap((name, i) =>
+        Number.isFinite(card.values[i]) ? [name + ' · ' + value(card, i) + '<br>'] : []).join('') : '';
+      food = `<dt>${t.values} · ${t.raw}</dt><dd>${numbers}${card.nutrition ? link(card.nutrition) : t.noData}</dd>`;
+    }
+    if (!card.growth) return food;
+    const sizes = plantFace(card) ? '' : t.plantFields.map((name, i) =>
+      name + ' · ' + value(card, card.growth.offset + i) + '<br>').join('');
+    return `<dt>${t.plantTitle}</dt><dd>${sizes}${link(card.growth)}<br><small>${t.sizeNote}</small></dd>` + food;
   }
 
   function profile(id) {
     current = id;
     const card = byCard.get(id);
     const ranks = Quartet.ranks(card, cards);
-    const best = Math.min(...ranks.filter(Number.isFinite));
+    const first = plantFace(card) ? card.growth.offset : 0;
+    const best = Math.min(...ranks.slice(first).filter(Number.isFinite));
     const notes = [];
-    if (card.values.includes('-')) notes.push('– · ' + t.missing);
+    if (!plantFace(card) && card.values.includes('-')) notes.push('– · ' + t.missing);
     if (card.values.includes('<LOD')) notes.push('&lt; ' + t.lod + ' · ' + t.detection);
-    const places = t.nutrients.flatMap((name, i) => {
-      if (ranks[i] !== best) return [];
+    const places = fields.flatMap((name, i) => {
+      if (i < first || ranks[i] !== best) return [];
       const count = cards.filter(item => Number.isFinite(item.values[i])).length;
       const rank = (count === cards.length ? t.rank : t.pool).replace('{rank}', best).replace('{count}', count);
       return [name + ' · ' + rank];
     });
-    const url = t.explorer + location.search + '#scope=all&query=' + card.code + '&food=' + card.code;
     const browse = !game ? `<div class="q-switch">${action('prev', '← ' + t.previous)}
       ${action('next', t.next + ' →')}</div>` : '';
     showDialog(t.profile + ' · ' + label(id), `<div class="q-profile">${face(card)}
@@ -106,7 +133,7 @@
         <dt>${t.family}</dt><dd lang="la">${card.family}</dd>
         <dt>${t.best}</dt><dd>${places.join('<br>')}</dd>
         <dt>${t.art}</dt><dd>${card.credit}<br><a href="${card.url}" target="_blank" rel="noopener">${card.work} ↗</a>${attribution(card)}</dd>
-        <dt>BLS 4.0 · ${card.code}</dt><dd><a href="${url}" data-local target="_blank" rel="noopener">${t.source} ↗</a></dd>
+        ${dataSources(card)}
       </dl></div></div>`);
   }
 
@@ -152,19 +179,21 @@
     const { hands, field, result, score, turn } = game;
     const [mine, theirs] = hands.map(hand => byCard.get(hand[0]));
     const available = Quartet.available(game, cards);
-    let status = available.length === t.nutrients.length ? t.play : t.limited, button = '';
+    const botanical = available[0] >= t.nutrients.length;
+    let status = botanical ? t.plantPlay : available.length === t.nutrients.length ? t.play : t.limited;
+    let button = '';
     if (result) {
-      status = `${t.nutrients[field]} · ${value(mine, field)} / ${value(theirs, field)} · ${t.point[result.won ?? 2]}`;
+      status = `${fields[field]} · ${value(mine, field)} / ${value(theirs, field)} · ${t.point[result.won ?? 2]}`;
       button = action('advance', t.turn + ' →', true);
     } else if (turn) {
-      status = t.declared.replace('{field}', t.nutrients[field]);
+      status = (botanical ? t.plantTurn : t.declared).replace('{field}', fields[field]);
       button = action('reveal', t.reveal, true);
     }
     const back = `<div class="q-back" role="img" aria-label="${t.hidden}">
       <img src="assets/nutrition-mark.svg" width="82" height="82" alt=""><b>LAB 15</b></div>`;
     const cardView = (card, owner, playable) => `<div class="q-player">
       <div class="q-owner">${owner}<button type="button" data-card="${card.id}">${t.profile} ↗</button></div>
-      ${face(card, field, playable ? available : null)}</div>`;
+      ${face(card, field, playable ? available : null, botanical)}</div>`;
     board.innerHTML = scoreline(score, t.cardCount, t.round + ' ' + (17 - hands[0].length) + ' / 16') +
       message(score, status, button) +
       `<div class="q-duel">${cardView(mine, t.you, !result && !turn)}
