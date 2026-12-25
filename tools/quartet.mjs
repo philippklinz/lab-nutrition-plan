@@ -94,7 +94,12 @@ export function quartetFields(fields, edition, { ui, groups, nutrients, comparis
     (key === route ? ' aria-current="page"' : '') + ' aria-label="' + label + '">' +
     '<span>' + label + '</span><span class="q-short">' + fields.shortDecks[key] + '</span></a>';
   return {
-    deckLinks: link('quartet', fields.vegetableDeck) + link('fruit', fields.fruitDeck) + link('herbs', fields.herbDeck),
+    deckLinks: link('quartet', fields.vegetableDeck) + link('fruit', fields.fruitDeck),
+    printLink: fields.printFile ? `
+          <a class="q-print" href="assets/quartet/${fields.printFile}" download>
+            <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 3v19m-8-8 8 8 8-8M5 22v8h26v-8"/></svg>
+            <span><b>${fields.printLabel}</b><small>${fields.printHint}</small></span>
+          </a>` : '',
     extras: '\n  <link rel="stylesheet" href="quartet.css">\n  <script defer src="quartet-model.js"></script>\n  <script defer src="quartet.js"></script>',
     quartetCopy: JSON.stringify(copy).replaceAll('<', '\\u003c')
   };

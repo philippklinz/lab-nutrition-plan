@@ -64,6 +64,22 @@
 #modes button::after { content: '→'; font-size: 1.65rem; color: var(--mint); }
 #modes button:is(:hover, :focus-visible) { background: #18343c; }
 #modes button:hover b { color: var(--mint); }
+.q-print {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  max-width: 31rem;
+  padding: .8rem .7rem;
+  color: var(--mint);
+  border: 1px solid currentColor;
+  text-decoration: none;
+  line-height: 1.3;
+}
+.q-print svg { flex: 0 0 2.2rem; width: 2.2rem; fill: none; stroke: currentColor; stroke-width: 2; }
+.q-print b { font-size: 1.1rem; }
+.q-print small { display: block; color: var(--mo-rail-text); margin-top: .2rem; font-size: .88rem; }
+.q-print:is(:hover, :focus-visible) { background: #18343c; color: var(--mint); }
 #fan { position: relative; width: min(25vw, 23rem); margin: 0 auto; }
 #fan > div { box-shadow: 0 1.1rem 2.4rem #0007; }
 .fan-side { position: absolute; inset: 0; }

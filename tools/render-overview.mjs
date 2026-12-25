@@ -148,7 +148,7 @@ function overviewFields(edition, fields, topics) {
     const lab = Object.hasOwn(labs, id);
     const open = (path, label) => `<a class="open-lab" data-local href="${path}">${label}</a>`;
     const link = id === 'quartet'
-      ? `<div class="deck-links">${open(edition.quartet, fields.vegetableDeck)}${open(edition.fruit, fields.fruitDeck)}${open(edition.herbs, fields.herbDeck)}</div>`
+      ? `<div class="deck-links">${open(edition.quartet, fields.vegetableDeck)}${open(edition.fruit, fields.fruitDeck)}</div>`
       : lab ? open(edition[id], fields.openLab) : '';
     return `<article class="topic" id="${id}">
             <div class="meta">Lab ${number}<span>${lab ? fields.available : fields.status}</span></div>
