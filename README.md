@@ -25,7 +25,7 @@ work without JavaScript.
 | 12 | [Lebensmittel-Explorer](12_lebensmittel.html) | [Food explorer](12_foods.html) |
 | 13 | [Nahrungsplanung](13_nahrungsplanung.html) | [Food planning](13_planning.html) |
 | 14 | [Laborhandbuch](14_handbuch.html) | [Lab handbook](14_handbook.html) |
-| 15 | [Gemüsequartett](15_gemuesequartett.html) · [Obstquartett](15_obstquartett.html) · [Kräuterquartett](15_kraeuterquartett.html) | [Vegetable quartet](15_quartet.html) · [Fruit quartet](15_fruit_quartet.html) · [Herb quartet](15_herb_quartet.html) |
+| 15 | [Gemüsequartett](15_gemuesequartett.html) · [Obstquartett](15_obstquartett.html) | [Vegetable quartet](15_quartet.html) · [Fruit quartet](15_fruit_quartet.html) |
 
 Both editions include eleven science labs, two tools, a handbook and a card game. The site uses no analytics,
 accounts or persistent browser storage. Plans stay in the tab until you export a file.
@@ -613,9 +613,8 @@ interactive filters and the two planning tools require JavaScript.
 
 ## Lab 15 · Food quartets
 
-Pick [vegetables](15_quartet.html), [fruit](15_fruit_quartet.html) or
-[herbs](15_herb_quartet.html) to play
-against the computer or browse the collection. Each deck has 32 cards
+Pick [vegetables](15_quartet.html) or [fruit](15_fruit_quartet.html) to play
+against the computer, browse the collection or print the cards. Each deck has 32 cards
 in eight groups. The letters identify sets within the selected deck.
 The card details give the botanical family separately, link to the original
 illustration and link to the raw food record in Lab 12 when available.
@@ -648,7 +647,28 @@ least five comparable rows. Run `node --test tests/quartet.test.mjs` to check
 all 992 ordered matchups in each of the fruit and herb decks and every BLS
 record across the three decks against Lab 12.
 
-### Herbs
+### Print at home
+
+| Deck | Deutsch | English |
+| --- | --- | --- |
+| Vegetables | [Gemüsequartett](assets/quartet/Gemuesequartett.pdf) | [Vegetable quartet](assets/quartet/VegetableQuartet.pdf) |
+| Fruit | [Obstquartett](assets/quartet/Obstquartett.pdf) | [Fruit quartet](assets/quartet/FruitQuartet.pdf) |
+
+Print each deck single-sided on two portrait A4 sheets at 100% (actual size).
+Each row forms a quartet. Cut along the marked grid to get 16 cards per
+sheet, each 46 × 69 mm. The illustrations link to their original sources.
+
+After updating the cards run `node tools/render-overview.mjs`, then
+`python3 tools/print-quartets.py`. The latter reads the generated pages
+and uses Python 3, ReportLab, ImageMagick and the Liberation TrueType fonts
+(`--font-dir` selects their directory). The optional `--check` flag compares
+the PDFs byte for byte with a rebuild using the same dependency versions.
+The website serves the checked-in files directly, including offline.
+
+### Herbs (unlisted)
+
+The herb pages and their data remain available for development. The public
+overview and deck menus omit this edition.
 
 The [herb list](data/quartet/herbs.json) uses the same columns. Eight cards
 use raw BLS records. A null code means that there is no corresponding

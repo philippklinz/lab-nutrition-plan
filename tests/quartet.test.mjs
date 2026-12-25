@@ -40,17 +40,48 @@ test('both editions link to a complete, local deck with attributed illustrations
   }
 });
 
-test('overview links and language and edition menus lead to the right deck', () => {
-  const german = ['15_gemuesequartett.html', '15_obstquartett.html', '15_kraeuterquartett.html'];
-  const english = ['15_quartet.html', '15_fruit_quartet.html', '15_herb_quartet.html'];
+test('overview and edition menus only list vegetables and fruit in the selected language', () => {
+  const german = ['15_gemuesequartett.html', '15_obstquartett.html'];
+  const english = ['15_quartet.html', '15_fruit_quartet.html'];
   for (const [home, decks, translations] of [['index.html', german, english], ['en.html', english, german]]) {
     for (const file of [home, ...decks]) {
       const html = read(file);
+      assert.doesNotMatch(html, /href="15_(?:kraeuterquartett|herb_quartet)\.html"/);
       for (const link of decks) assert.ok(html.includes('href="' + link + '"'));
       if (file === home) continue;
       assert.ok(html.includes('href="' + file + '" aria-current="page"'));
       assert.ok(html.includes('href="' + translations[decks.indexOf(file)] + '" lang='));
     }
+  }
+  for (const hidden of ['15_kraeuterquartett.html', '15_herb_quartet.html']) {
+    const html = read(hidden);
+    const menu = html.match(/<nav class="q-decks"[^>]*>(.+?)<\/nav>/)[1];
+    assert.doesNotMatch(menu, /15_(?:kraeuterquartett|herb_quartet)/);
+    assert.doesNotMatch(html, /class="q-print"/);
+  }
+});
+
+test('each listed deck offers its own local two-page A4 print file without JavaScript', () => {
+  for (const [page, filename] of [
+    ['15_gemuesequartett.html', 'Gemuesequartett.pdf'],
+    ['15_obstquartett.html', 'Obstquartett.pdf'],
+    ['15_quartet.html', 'VegetableQuartet.pdf'],
+    ['15_fruit_quartet.html', 'FruitQuartet.pdf']
+  ]) {
+    const html = read(page);
+    const path = 'assets/quartet/' + filename;
+    assert.ok(html.includes('href="' + path + '" download'));
+    const pdf = readFileSync(new URL('../' + path, import.meta.url), 'latin1');
+    assert.ok(pdf.startsWith('%PDF-'));
+    assert.equal(pdf.match(/\/Type\s*\/Page\b/g)?.length, 2);
+    const boxes = [...pdf.matchAll(/\/MediaBox\s*\[\s*0 0 ([\d.]+) ([\d.]+)\s*\]/g)];
+    assert.equal(boxes.length, 2);
+    for (const [, width, height] of boxes) {
+      assert.ok(Math.abs(width * 25.4 / 72 - 210) < .01);
+      assert.ok(Math.abs(height * 25.4 / 72 - 297) < .01);
+    }
+    assert.match(pdf, /\/PrintScaling\s*\/None/);
+    assert.equal(pdf.match(/\/Subtype\s*\/Image\b/g)?.length, 32);
   }
 });
 
