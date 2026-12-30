@@ -1,0 +1,87 @@
+{
+  "m-herbs": {
+    "title": "EMA · Herbal substances",
+    "url": "https://www.ema.europa.eu/en/glossary-terms/herbal-substances",
+    "year": ""
+  },
+  "m-ulm": {
+    "title": "Universität Ulm · Apothekergarten – Fachbegriffe",
+    "url": "https://www.uni-ulm.de/einrichtungen/garten/garten/freiland/apothekergarten/fachbegriffe/",
+    "year": ""
+  },
+  "m-glossary": {
+    "title": "EMA · Glossary on herbal teas",
+    "url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/glossary-herbal-teas_en.pdf",
+    "year": "2010"
+  },
+  "m-bfr": {
+    "title": "BfR · Kräutertees unbedingt mit kochendem Wasser aufgießen",
+    "url": "https://www.bfr.bund.de/presseinformation/kraeutertees-unbedingt-mit-kochendem-wasser-aufgiessen/",
+    "year": "2005"
+  },
+  "m-solvent": {
+    "title": "Techniques for extraction and isolation of natural products: a comprehensive review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5905184/",
+    "year": "2018"
+  },
+  "m-moisture": {
+    "title": "Effect of drying methods on the moisture sorption isotherms and thermodynamic properties of mint leaves",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3550902/",
+    "year": "2012"
+  },
+  "m-sage-time": {
+    "title": "Determination of the biologically active flavour substances thujone and camphor in foods and medicines containing sage (Salvia officinalis L.)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3155476/",
+    "year": "2011"
+  },
+  "m-sage-samples": {
+    "title": "Antioxidant Capacity and Polyphenolic Composition as Quality Indicators for Aqueous Infusions of Salvia officinalis L. (Sage Tea)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3242359/",
+    "year": "2011"
+  },
+  "m-phenolics": {
+    "title": "Lemon balm and sage herbal teas: Quantity and infusion time on the benefit of the content",
+    "url": "https://www.scielo.br/j/cagro/a/xfXGFKfbXFyrg5MXHB6QZvH/?lang=en",
+    "year": "2020"
+  },
+  "m-flavones": {
+    "title": "Determination of Luteolin and Apigenin in Herbal Teas by Online In-Tube Solid-Phase Microextraction Coupled with LC–MS/MS",
+    "url": "https://www.mdpi.com/2304-8158/13/11/1687",
+    "year": "2024"
+  },
+  "m-kinetics": {
+    "title": "MSD Manual · Overview of Pharmacokinetics",
+    "url": "https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/overview-of-pharmacokinetics",
+    "year": "2026"
+  },
+  "m-availability": {
+    "title": "MSD Manual · Drug Bioavailability",
+    "url": "https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/drug-bioavailability",
+    "year": "2026"
+  },
+  "m-dynamics": {
+    "title": "MSD Manual · Overview of Pharmacodynamics",
+    "url": "https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacodynamics/overview-of-pharmacodynamics",
+    "year": "2025"
+  },
+  "m-monographs": {
+    "title": "EMA · European Union monographs and list entries",
+    "url": "https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries",
+    "year": ""
+  },
+  "m-review": {
+    "title": "Herbal Teas and their Health Benefits: A Scoping Review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31243622/",
+    "year": "2019"
+  },
+  "m-graz": {
+    "title": "Universität Graz · Institut für Pharmazeutische Wissenschaften – Im Gespräch mit …",
+    "year": "",
+    "url": "https://pharmazie.uni-graz.at/de/persoenlichkeiten/im-gespraech-mit-.../"
+  },
+  "m-oil": {
+    "title": "EMA · Menthae piperitae aetheroleum",
+    "year": "",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/menthae-piperitae-aetheroleum"
+  }
+}

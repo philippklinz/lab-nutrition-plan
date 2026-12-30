@@ -1,0 +1,55 @@
+{
+  "peppermint": {
+    "card": "F1"
+  },
+  "melissa": {
+    "card": "F2"
+  },
+  "chamomile": {
+    "card": "F3"
+  },
+  "verbena": {
+    "card": "F4"
+  },
+  "lavender": {
+    "card": "G1"
+  },
+  "thyme": {
+    "card": "B3"
+  },
+  "rosemary": {
+    "card": "B2",
+    "latin": "Salvia rosmarinus (Rosmarinus officinalis)"
+  },
+  "nettle": {
+    "card": "D3"
+  },
+  "sage": {
+    "name": {
+      "de": "Salbei",
+      "en": "Sage"
+    },
+    "latin": "Salvia officinalis",
+    "family": "Lamiaceae",
+    "art": {
+      "credit": "F. E. Köhler · 1897",
+      "work": "Köhler’s Medizinal-Pflanzen · 126",
+      "url": "https://commons.wikimedia.org/wiki/File:Salvia_officinalis_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-126.jpg",
+      "license": "Public domain"
+    }
+  },
+  "fennel": {
+    "name": {
+      "de": "Süßfenchel",
+      "en": "Sweet fennel"
+    },
+    "latin": "Foeniculum vulgare subsp. vulgare var. dulce",
+    "family": "Apiaceae",
+    "art": {
+      "credit": "F. E. Köhler · 1897",
+      "work": "Köhler’s Medizinal-Pflanzen · 148",
+      "url": "https://commons.wikimedia.org/wiki/File:Foeniculum_vulgare_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-148.jpg",
+      "license": "Public domain"
+    }
+  }
+}

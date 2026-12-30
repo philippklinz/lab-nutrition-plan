@@ -26,8 +26,10 @@ work without JavaScript.
 | 13 | [Nahrungsplanung](13_nahrungsplanung.html) | [Food planning](13_planning.html) |
 | 14 | [Laborhandbuch](14_handbuch.html) | [Lab handbook](14_handbook.html) |
 | 15 | [Gemüsequartett](15_gemuesequartett.html) · [Obstquartett](15_obstquartett.html) | [Vegetable quartet](15_quartet.html) · [Fruit quartet](15_fruit_quartet.html) |
+| 16 | [Kräutertees](16_kraeutertees.html) | [Herbal teas](16_herbal_teas.html) |
 
-Both editions include eleven science labs, two tools, a handbook and a card game. The site uses no analytics,
+Both editions include eleven science labs, two planning and exploration tools,
+a handbook, a card game and a herbal tea lab. The site uses no analytics,
 accounts or persistent browser storage. Plans stay in the tab until you export a file.
 
 The nutrition mark returns to the current lab’s entry in the overview.
@@ -736,6 +738,30 @@ Other fruit plates include the USDA Pomological Watercolor Collection,
 Rare and Special Collections, National Agricultural Library, Beltsville, MD,
 and public domain works by Thomé, Lindman and other botanical illustrators.
 
+## Lab 16 · Herbal teas
+
+[Herbal teas](16_herbal_teas.html) covers ten plants and ten selected compounds.
+The [plant index](16_herbal_teas.html#plants) filters by organ system,
+preparation and evidence. All active filters apply to the same finding.
+The [anatomical index](16_herbal_teas.html#systems) groups findings by the
+function studied. A compound's presence in a plant does not establish a
+clinical effect of the infusion.
+
+The [preparation experiment](16_herbal_teas.html#preparation) divides plant
+mass by initial water volume. The measured series for six plants retain their
+published protocols and units regardless of the input settings.
+The [comparison](16_herbal_teas.html#compare) accepts two or three plants.
+The [sources](16_herbal_teas.html#sources) link back to the records that cite them.
+
+Edit the bilingual records and reference tables in [data/tea](data/tea).
+[tools/tea.mjs](tools/tea.mjs) joins them with the herb catalogue, embeds the
+shared anatomical shapes from Lab 01 and includes only the selected language
+in each page. Eight historical plates reuse the herb deck's public domain
+illustrations. [taxonomy.json](data/tea/taxonomy.json) credits the additional
+public domain sage and fennel plates from Köhler’s *Medizinal-Pflanzen*.
+The local structure diagrams were drawn with RDKit from the PubChem structures
+linked in each entry.
+
 ## How we build a learning lab
 
 Two foods each provide 8 g of protein. Do they contain the same proteins?
@@ -1017,7 +1043,7 @@ breaks down, find the earliest missing step and improve the teaching there.
   The static examples and the browser share [formulas](handbook-model.js) and
   [unit factors](handbook-units.js). Run `node --test tests/handbook*.test.mjs`
   to verify the entries, links, search, calculations and tables.
-- Run `node tools/render-overview.mjs` to refresh all thirty-six HTML files and
+- Run `node tools/render-overview.mjs` to refresh all thirty-eight HTML files and
   `node tools/render-overview.mjs --check` to check them. Node is only an editorial tool.
 - The appearance and layout controls share their current choices via URL parameters.
 

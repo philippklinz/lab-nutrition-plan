@@ -1,0 +1,244 @@
+[
+  {
+    "plant": "peppermint",
+    "analyte": {
+      "de": "Flavone nach Hydrolyse",
+      "en": "Flavones after hydrolysis"
+    },
+    "unit": "µg/ml",
+    "protocol": {
+      "de": "1,5 g getrocknetes Pflanzenmaterial, 150 ml kochendes Wasser, 3 min im geschlossenen Gefäß. Die kurze Ziehzeit gehört zum Versuchsprotokoll. Für Kräutertee empfiehlt das BfR mindestens 5 min.",
+      "en": "1.5 g dried plant material, 150 ml boiling water, 3 min in a closed flask. The short steep is a study condition. Germany’s Federal Institute for Risk Assessment (BfR) advises at least 5 min for herbal tea."
+    },
+    "note": {
+      "de": "Mittelwerte aus drei Bestimmungen (Tabelle 4). Die Säurebehandlung vor der Messung setzt auch gebundene Flavone frei. Die Werte geben daher keinen Aufschluss über die Menge an freien Flavonen im Getränk.",
+      "en": "Means of three determinations (Table 4). Acid treatment before analysis also releases bound flavones. These values cannot tell us how much free luteolin or apigenin the untreated tea contained."
+    },
+    "sources": [
+      "m-flavones",
+      "m-bfr"
+    ],
+    "measurements": [
+      {
+        "label": {
+          "de": "Luteolin",
+          "en": "Luteolin"
+        },
+        "value": 375.4
+      },
+      {
+        "label": {
+          "de": "Apigenin",
+          "en": "Apigenin"
+        },
+        "value": 30.4
+      }
+    ]
+  },
+  {
+    "plant": "rosemary",
+    "analyte": {
+      "de": "Flavone nach Hydrolyse",
+      "en": "Flavones after hydrolysis"
+    },
+    "unit": "µg/ml",
+    "protocol": {
+      "de": "1,5 g getrocknetes Pflanzenmaterial, 150 ml kochendes Wasser, 3 min im geschlossenen Gefäß. Die kurze Ziehzeit gehört zum Versuchsprotokoll. Für Kräutertee empfiehlt das BfR mindestens 5 min.",
+      "en": "1.5 g dried plant material, 150 ml boiling water, 3 min in a closed flask. The short steep is a study condition. Germany’s Federal Institute for Risk Assessment (BfR) advises at least 5 min for herbal tea."
+    },
+    "note": {
+      "de": "Mittelwerte aus drei Bestimmungen (Tabelle 4). Die Säurebehandlung vor der Messung setzt auch gebundene Flavone frei. Die Werte geben daher keinen Aufschluss über die Menge an freien Flavonen im Getränk.",
+      "en": "Means of three determinations (Table 4). Acid treatment before analysis also releases bound flavones. These values cannot tell us how much free luteolin or apigenin the untreated tea contained."
+    },
+    "sources": [
+      "m-flavones",
+      "m-bfr"
+    ],
+    "measurements": [
+      {
+        "label": {
+          "de": "Luteolin",
+          "en": "Luteolin"
+        },
+        "value": 0.2
+      },
+      {
+        "label": {
+          "de": "Apigenin",
+          "en": "Apigenin"
+        },
+        "value": 0.4
+      }
+    ]
+  },
+  {
+    "plant": "chamomile",
+    "analyte": {
+      "de": "Flavone nach Hydrolyse",
+      "en": "Flavones after hydrolysis"
+    },
+    "unit": "µg/ml",
+    "protocol": {
+      "de": "1,5 g getrocknetes Pflanzenmaterial, 150 ml kochendes Wasser, 3 min im geschlossenen Gefäß. Die kurze Ziehzeit gehört zum Versuchsprotokoll. Für Kräutertee empfiehlt das BfR mindestens 5 min.",
+      "en": "1.5 g dried plant material, 150 ml boiling water, 3 min in a closed flask. The short steep is a study condition. Germany’s Federal Institute for Risk Assessment (BfR) advises at least 5 min for herbal tea."
+    },
+    "note": {
+      "de": "Mittelwerte aus drei Bestimmungen (Tabelle 4). Die Säurebehandlung vor der Messung setzt auch gebundene Flavone frei. Die Werte geben daher keinen Aufschluss über die Menge an freien Flavonen im Getränk.",
+      "en": "Means of three determinations (Table 4). Acid treatment before analysis also releases bound flavones. These values cannot tell us how much free luteolin or apigenin the untreated tea contained."
+    },
+    "sources": [
+      "m-flavones",
+      "m-bfr"
+    ],
+    "measurements": [
+      {
+        "label": {
+          "de": "Luteolin",
+          "en": "Luteolin"
+        },
+        "value": 8.4
+      },
+      {
+        "label": {
+          "de": "Apigenin",
+          "en": "Apigenin"
+        },
+        "value": 110
+      }
+    ]
+  },
+  {
+    "plant": "nettle",
+    "analyte": {
+      "de": "Flavone nach Hydrolyse",
+      "en": "Flavones after hydrolysis"
+    },
+    "unit": "µg/ml",
+    "protocol": {
+      "de": "1,5 g getrocknetes Pflanzenmaterial, 150 ml kochendes Wasser, 3 min im geschlossenen Gefäß. Die kurze Ziehzeit gehört zum Versuchsprotokoll. Für Kräutertee empfiehlt das BfR mindestens 5 min.",
+      "en": "1.5 g dried plant material, 150 ml boiling water, 3 min in a closed flask. The short steep is a study condition. Germany’s Federal Institute for Risk Assessment (BfR) advises at least 5 min for herbal tea."
+    },
+    "note": {
+      "de": "Mittelwerte aus drei Bestimmungen (Tabelle 4). Die Säurebehandlung vor der Messung setzt auch gebundene Flavone frei. Die Werte geben daher keinen Aufschluss über die Menge an freien Flavonen im Getränk.",
+      "en": "Means of three determinations (Table 4). Acid treatment before analysis also releases bound flavones. These values cannot tell us how much free luteolin or apigenin the untreated tea contained."
+    },
+    "sources": [
+      "m-flavones",
+      "m-bfr"
+    ],
+    "measurements": [
+      {
+        "label": {
+          "de": "Luteolin",
+          "en": "Luteolin"
+        },
+        "value": 0.9
+      },
+      {
+        "label": {
+          "de": "Apigenin",
+          "en": "Apigenin"
+        },
+        "value": 0.4
+      }
+    ]
+  },
+  {
+    "plant": "melissa",
+    "analyte": {
+      "de": "Gesamtphenole",
+      "en": "Total phenolics"
+    },
+    "unit": "mg GAE/150 ml",
+    "protocol": {
+      "de": "Getrocknete, pulverisierte Blätter in 100 ml kochendem Wasser (98–100 °C). Die Proben zogen bei Raumtemperatur. Die Studie rechnet die Messwerte auf 150 ml um.",
+      "en": "Dried, powdered leaves in 100 ml boiling water (98–100 °C). Samples steeped at room temperature. The study reports results normalised to 150 ml."
+    },
+    "note": {
+      "de": "Mittelwerte aus vier Versuchen (Tabelle 1). GAE steht für Gallussäureäquivalente. Der Wert beschreibt die Farbreaktion im Folin-Ciocalteu-Test. Er gibt weder die Menge einzelner Stoffe noch deren Wirkung im Körper an.",
+      "en": "Means of four replicates (Table 1). GAE stands for gallic acid equivalents. This measure of the colour response in the Folin–Ciocalteu assay does not identify individual compounds or their effects in the body."
+    },
+    "sources": [
+      "m-phenolics"
+    ],
+    "measurements": [
+      {
+        "label": {
+          "de": "2 g · 5 min",
+          "en": "2 g · 5 min"
+        },
+        "value": 156
+      },
+      {
+        "label": {
+          "de": "2 g · 10 min",
+          "en": "2 g · 10 min"
+        },
+        "value": 159.8
+      },
+      {
+        "label": {
+          "de": "3 g · 5 min",
+          "en": "3 g · 5 min"
+        },
+        "value": 198.6
+      },
+      {
+        "label": {
+          "de": "3 g · 10 min",
+          "en": "3 g · 10 min"
+        },
+        "value": 215.4
+      }
+    ]
+  },
+  {
+    "plant": "sage",
+    "analyte": {
+      "de": "Gesamtphenole",
+      "en": "Total phenolics"
+    },
+    "unit": "mg GAE/150 ml",
+    "protocol": {
+      "de": "Getrocknete, pulverisierte Blätter in 100 ml kochendem Wasser (98–100 °C). Die Proben zogen bei Raumtemperatur. Die Studie rechnet die Messwerte auf 150 ml um.",
+      "en": "Dried, powdered leaves in 100 ml boiling water (98–100 °C). Samples steeped at room temperature. The study reports results normalised to 150 ml."
+    },
+    "note": {
+      "de": "Mittelwerte aus vier Versuchen (Tabelle 1). GAE steht für Gallussäureäquivalente. Der Wert beschreibt die Farbreaktion im Folin-Ciocalteu-Test. Er gibt weder die Menge einzelner Stoffe noch deren Wirkung im Körper an.",
+      "en": "Means of four replicates (Table 1). GAE stands for gallic acid equivalents. This measure of the colour response in the Folin–Ciocalteu assay does not identify individual compounds or their effects in the body."
+    },
+    "sources": [
+      "m-phenolics"
+    ],
+    "measurements": [
+      {
+        "label": {
+          "de": "2 g · 5 min",
+          "en": "2 g · 5 min"
+        },
+        "value": 76.4
+      },
+      {
+        "label": {
+          "de": "2 g · 10 min",
+          "en": "2 g · 10 min"
+        },
+        "value": 86.6
+      },
+      {
+        "label": {
+          "de": "3 g · 5 min",
+          "en": "3 g · 5 min"
+        },
+        "value": 110.1
+      },
+      {
+        "label": {
+          "de": "3 g · 10 min",
+          "en": "3 g · 10 min"
+        },
+        "value": 132.5
+      }
+    ]
+  }
+]

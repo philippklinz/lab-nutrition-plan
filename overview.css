@@ -357,6 +357,7 @@ footer { border-top: 1px solid var(--mo-border); }
 .footer-links a:is(:hover, :focus-visible) { text-decoration: underline; color: var(--mo-accent-active); }
 
 @media (min-width: 68rem) {
+  .application .catalog { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .learning .catalog:not(.compact) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .learning .topic { grid-column: span 2; }
   .learning .topic:nth-last-child(-n+2) { grid-column: span 3; }
@@ -364,7 +365,7 @@ footer { border-top: 1px solid var(--mo-border); }
 }
 @media (max-width: 67.99rem) {
   .catalog:not(.compact) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .catalog:not(.compact) .topic:last-child { grid-column: 1 / -1; }
+  .learning .catalog:not(.compact) .topic:last-child { grid-column: 1 / -1; }
   .compact .blurb { grid-template-columns: 1fr; gap: .5rem; }
 }
 @media (max-width: 55rem) {

@@ -1,0 +1,306 @@
+[
+  {
+    "id": "menthol",
+    "name": {
+      "de": "(−)-Menthol",
+      "en": "(−)-Menthol"
+    },
+    "formula": "C10H20O",
+    "mass": 156.26,
+    "plants": [
+      "peppermint"
+    ],
+    "properties": {
+      "de": "Cyclischer Monoterpenalkohol im ätherischen Öl der Pfefferminzblätter. Berechneter log P (Octanol/Wasser) 3,0.",
+      "en": "Cyclic monoterpene alcohol in the essential oil of peppermint leaves. Computed log P (octanol/water) 3.0."
+    },
+    "mechanism": {
+      "de": "Menthol öffnet den kälteempfindlichen Ionenkanal TRPM8. Das erklärt den Kühleindruck. Die Zellversuche geben keinen Aufschluss über die Wirksamkeit von Pfefferminztee bei Beschwerden.",
+      "en": "Menthol opens the cold-sensitive ion channel TRPM8, accounting for the cooling sensation. The cell experiments do not establish whether peppermint tea relieves symptoms."
+    },
+    "metabolism": {
+      "de": "In einer Studie mit zwölf Erwachsenen war Menthol nach oraler Aufnahme in Plasma und Urin nur als Mentholglucuronid nachweisbar.",
+      "en": "In a study of twelve adults, menthol was detectable in plasma and urine only as menthol glucuronide after oral intake."
+    },
+    "sources": [
+      "c-pubchem-16666",
+      "c-pmid-16767798",
+      "c-pmid-15950184",
+      "c-pmid-10460066"
+    ]
+  },
+  {
+    "id": "apigenin",
+    "name": {
+      "de": "Apigenin",
+      "en": "Apigenin"
+    },
+    "formula": "C15H10O5",
+    "mass": 270.24,
+    "plants": [
+      "chamomile"
+    ],
+    "properties": {
+      "de": "Flavon aus Kamillenblüten. Im Tee kommt auch das zuckergebundene Apigenin-7-O-glucosid vor. Berechneter log P (Octanol/Wasser) 1,7.",
+      "en": "Flavone from chamomile flowers. The tea also contains a sugar-bound form, apigenin 7-O-glucoside. Computed log P (octanol/water) 1.7."
+    },
+    "mechanism": {
+      "de": "Isoliertes Apigenin band im Labor an die Benzodiazepin-Bindungsstelle des GABA-A-Rezeptors. Das belegt keine beruhigende Wirkung von Kamillentee.",
+      "en": "Isolated apigenin bound to the benzodiazepine site of the GABA-A receptor in laboratory tests. This does not establish a sedative effect of chamomile tea."
+    },
+    "metabolism": {
+      "de": "In einer Humanstudie erreichte Apigenin-4′-glucuronid zwei Stunden nach Kamillentee seine höchste Plasmakonzentration. Apigenin-Metaboliten waren auch im Urin nachweisbar.",
+      "en": "In a human study, plasma apigenin 4′-glucuronide peaked two hours after chamomile tea. Apigenin metabolites were also detectable in urine."
+    },
+    "sources": [
+      "c-pubchem-5280443",
+      "c-pmid-10751547",
+      "c-pmid-35452808"
+    ]
+  },
+  {
+    "id": "bisabolol",
+    "name": {
+      "de": "(−)-α-Bisabolol",
+      "en": "(−)-α-Bisabolol"
+    },
+    "formula": "C15H26O",
+    "mass": 222.37,
+    "plants": [
+      "chamomile"
+    ],
+    "properties": {
+      "de": "Monocyclischer Sesquiterpenalkohol im ätherischen Öl der Kamillenblüten. Berechneter log P (Octanol/Wasser) 3,8.",
+      "en": "Monocyclic sesquiterpene alcohol in the essential oil of chamomile flowers. Computed log P (octanol/water) 3.8."
+    },
+    "mechanism": {
+      "de": "Unter α-Bisabolol bildeten aktivierte Makrophagen in Zellkultur weniger TNF-α und IL-6. Die Studie untersuchte keine entzündungshemmende Wirkung von Kamillentee beim Menschen.",
+      "en": "Activated macrophages in culture produced less TNF-α and IL-6 in the presence of α-bisabolol. The study did not test chamomile tea for anti-inflammatory effects in humans."
+    },
+    "metabolism": {
+      "de": "Eine Pilotstudie erfasste den zeitlichen Verlauf der Plasmakonzentration nach intravenöser Gabe bei Ratten. Wie Menschen α-Bisabolol nach Kamillentee verstoffwechseln und ausscheiden, bleibt damit offen.",
+      "en": "A pilot study tracked plasma concentrations over time after intravenous dosing in rats. It leaves human metabolism and excretion after chamomile tea unresolved."
+    },
+    "sources": [
+      "c-pubchem-442343",
+      "c-pmid-24894548",
+      "c-pmid-38956820"
+    ]
+  },
+  {
+    "id": "thymol",
+    "name": {
+      "de": "Thymol",
+      "en": "Thymol"
+    },
+    "formula": "C10H14O",
+    "mass": 150.22,
+    "plants": [
+      "thyme"
+    ],
+    "properties": {
+      "de": "Phenolisches Monoterpen im ätherischen Öl des Thymiankrauts. Berechneter log P (Octanol/Wasser) 3,3.",
+      "en": "Phenolic monoterpene in the essential oil of thyme herb. Computed log P (octanol/water) 3.3."
+    },
+    "mechanism": {
+      "de": "Im Labor traten unter Thymol Stoffe aus Bakterienzellen aus. Das spricht für eine erhöhte Membrandurchlässigkeit. Eine antibakterielle Wirkung von Thymiantee beim Menschen ist damit nicht belegt.",
+      "en": "In laboratory experiments, bacterial cells exposed to thymol leaked their contents, suggesting increased membrane permeability. This does not establish an antibacterial effect of thyme tea in humans."
+    },
+    "metabolism": {
+      "de": "Nach Einnahme einer Tablette mit Thymianextrakt fand sich bei zwölf Erwachsenen Thymolsulfat im Plasma. Im Urin waren Thymolsulfat und Thymolglucuronid nachweisbar.",
+      "en": "After twelve adults took a tablet containing thyme extract, researchers detected thymol sulfate in plasma and both thymol sulfate and thymol glucuronide in urine."
+    },
+    "sources": [
+      "c-pubchem-6989",
+      "c-pmid-8602337",
+      "c-pmid-12092740"
+    ]
+  },
+  {
+    "id": "rosmarinic-acid",
+    "name": {
+      "de": "Rosmarinsäure",
+      "en": "Rosmarinic acid"
+    },
+    "formula": "C18H16O8",
+    "mass": 360.3,
+    "plants": [
+      "melissa",
+      "rosemary",
+      "peppermint",
+      "lavender",
+      "thyme",
+      "sage"
+    ],
+    "properties": {
+      "de": "Ester der Kaffeesäure in vielen Lippenblütlern, darunter Melisse und Rosmarin. Berechneter log P (Octanol/Wasser) 2,4.",
+      "en": "Caffeic acid ester found in many members of the mint family, including lemon balm and rosemary. Computed log P (octanol/water) 2.4."
+    },
+    "mechanism": {
+      "de": "In Zellversuchen schwächte Rosmarinsäure die Calciumantwort nach Aktivierung des T-Zell-Rezeptors ab. Die Versuche belegen keine Wirkung von Melissen- oder Rosmarintee auf das Immunsystem.",
+      "en": "In cell studies, rosmarinic acid reduced the calcium response to T-cell receptor activation. These experiments do not establish an immune effect of lemon balm or rosemary tea."
+    },
+    "metabolism": {
+      "de": "Nach Rosmarintee fand man beim Menschen im Plasma Abkömmlinge der Kaffeesäure. Ihr zeitlicher Verlauf spricht für eine Spaltung der Rosmarinsäure im Dünn- und Dickdarm.",
+      "en": "Researchers detected caffeic acid derivatives in human plasma after rosemary tea. Their time course suggests cleavage of rosmarinic acid in both the small intestine and the colon."
+    },
+    "sources": [
+      "c-pubchem-5281792",
+      "c-pmid-25978046",
+      "c-pmid-12511421",
+      "c-pmid-33509454",
+      "c-pmid-16767798"
+    ]
+  },
+  {
+    "id": "verbascoside",
+    "name": {
+      "de": "Verbascosid (Acteosid)",
+      "en": "Verbascoside (acteoside)"
+    },
+    "formula": "C29H36O15",
+    "mass": 624.6,
+    "plants": [
+      "verbena"
+    ],
+    "properties": {
+      "de": "Phenylethanoid-Glycosid. In untersuchten Aufgüssen der Zitronenverbene war es das häufigste Phenylpropanoid. Berechneter log P (Octanol/Wasser) −0,5.",
+      "en": "Phenylethanoid glycoside. It was the most abundant phenylpropanoid in the lemon verbena infusions analysed. Computed log P (octanol/water) −0.5."
+    },
+    "mechanism": {
+      "de": "In aktivierten THP-1-Zellen verringerte Verbascosid die Bildung und Aktivität der induzierbaren Stickstoffmonoxid-Synthase. Ob der Aufguss diesen Effekt beim Menschen hat, ist damit ungeklärt.",
+      "en": "In stimulated THP-1 cells, verbascoside reduced the expression and activity of inducible nitric oxide synthase. Whether the infusion has this effect in humans remains unclear."
+    },
+    "metabolism": {
+      "de": "Analysen von Rattenurin sprechen für eine Spaltung unter anderem zu Kaffeesäure und Hydroxytyrosol. Zu den weiteren Reaktionen gehörten Sulfatierung und Glucuronidierung.",
+      "en": "Analysis of rat urine suggests cleavage into products including caffeic acid and hydroxytyrosol. Subsequent reactions included sulfation and glucuronidation."
+    },
+    "sources": [
+      "c-pubchem-5281800",
+      "c-pmid-18155378",
+      "c-pmid-20812283",
+      "c-pmid-24141042"
+    ]
+  },
+  {
+    "id": "linalool",
+    "name": {
+      "de": "(R)-(−)-Linalool",
+      "en": "(R)-(−)-Linalool"
+    },
+    "formula": "C10H18O",
+    "mass": 154.25,
+    "plants": [
+      "lavender"
+    ],
+    "properties": {
+      "de": "Linalool ist ein offenkettiger Monoterpenalkohol im Lavendelöl. Dargestellt ist das R-Enantiomer. Berechneter log P (Octanol/Wasser) 2,7.",
+      "en": "Linalool is an acyclic monoterpene alcohol in lavender oil. The structure shows the R enantiomer. Computed log P (octanol/water) 2.7."
+    },
+    "mechanism": {
+      "de": "In sensorischen Nervenzellen von Mäusen hemmte Linalool TRPA1-vermittelte Signale und spannungsabhängige Calciumströme. Die Studie erlaubt keine Aussage zur Schmerzlinderung durch Lavendeltee.",
+      "en": "In mouse sensory neurons, linalool inhibited TRPA1-mediated signals and voltage-gated calcium currents. The study does not show whether lavender tea relieves pain."
+    },
+    "metabolism": {
+      "de": "Im Labor bildeten die menschlichen Enzyme CYP2C19 und CYP2D6 aus einem Gemisch beider Linalool-Enantiomere 8-Hydroxylinalool.",
+      "en": "In vitro, the human enzymes CYP2C19 and CYP2D6 formed 8-hydroxylinalool from a mixture of both linalool enantiomers."
+    },
+    "sources": [
+      "c-pubchem-443158",
+      "c-pmid-36677813",
+      "c-pmid-37102121",
+      "c-pmid-17614007"
+    ]
+  },
+  {
+    "id": "anethole",
+    "name": {
+      "de": "trans-Anethol",
+      "en": "trans-Anethole"
+    },
+    "formula": "C10H12O",
+    "mass": 148.2,
+    "plants": [
+      "fennel"
+    ],
+    "properties": {
+      "de": "Phenylpropanoid im ätherischen Öl der Süßfenchelfrüchte. Berechneter log P (Octanol/Wasser) 3,3.",
+      "en": "Phenylpropanoid in the essential oil of sweet fennel fruits. Computed log P (octanol/water) 3.3."
+    },
+    "mechanism": {
+      "de": "In isolierten glatten Muskelzellen der Rattenluftröhre hemmte Anethol den Strom durch Calciumkanäle vom L-Typ. Daraus lässt sich keine krampflösende Wirkung von Fencheltee beim Menschen ableiten.",
+      "en": "Anethole inhibited currents through L-type calcium channels in isolated rat tracheal smooth muscle cells. This does not establish an antispasmodic effect of fennel tea in humans."
+    },
+    "metabolism": {
+      "de": "Nach Fencheltee war der Metabolit AMPAC im menschlichen Urin nachweisbar. Er kann sowohl aus trans-Anethol als auch aus Estragol entstehen.",
+      "en": "The metabolite AMPAC was detected in human urine after fennel tea. Both trans-anethole and estragole can give rise to AMPAC."
+    },
+    "sources": [
+      "c-pubchem-637563",
+      "c-pmid-24502057",
+      "c-pmid-42727765",
+      "c-pmid-31565931"
+    ]
+  },
+  {
+    "id": "quercetin",
+    "name": {
+      "de": "Quercetin",
+      "en": "Quercetin"
+    },
+    "formula": "C15H10O7",
+    "mass": 302.23,
+    "plants": [
+      "nettle"
+    ],
+    "properties": {
+      "de": "Flavonol. Zu seinen zuckergebundenen Formen in der Brennnessel gehören Rutin und Isoquercitrin. Berechneter log P (Octanol/Wasser) 1,5.",
+      "en": "Flavonol. Its sugar-bound forms in stinging nettle include rutin and isoquercitrin. Computed log P (octanol/water) 1.5."
+    },
+    "mechanism": {
+      "de": "Quercetin senkte in Blutproben im Labor die angeregte TNF-α-Bildung. Bei gesunden Erwachsenen blieb dieser Effekt nach vierwöchiger Einnahme aus. Brennnesseltee wurde nicht untersucht.",
+      "en": "Quercetin reduced stimulated TNF-α production in blood samples in vitro. Healthy adults did not show this response after four weeks of supplementation. The study did not test nettle tea."
+    },
+    "metabolism": {
+      "de": "Nach einer Zwiebelmahlzeit fanden sich bei vier Personen Glucuronide und ein Sulfat des Quercetins im Plasma. Die Studie liefert keine Mengenangaben für Brennnesseltee.",
+      "en": "After a meal containing onions, four participants had quercetin glucuronides and a sulfate in plasma. The study provides no quantitative data for nettle tea."
+    },
+    "sources": [
+      "c-pubchem-5280343",
+      "c-pmid-24054211",
+      "c-pmid-18549926",
+      "c-pmid-11811545"
+    ]
+  },
+  {
+    "id": "cineole",
+    "name": {
+      "de": "1,8-Cineol (Eucalyptol)",
+      "en": "1,8-Cineole (eucalyptol)"
+    },
+    "formula": "C10H18O",
+    "mass": 154.25,
+    "plants": [
+      "sage",
+      "rosemary"
+    ],
+    "properties": {
+      "de": "Bicyclischer Monoterpenether aus Salbei- und Rosmarinblättern. Berechneter log P (Octanol/Wasser) 2,5.",
+      "en": "Bicyclic monoterpene ether from sage and rosemary leaves. Computed log P (octanol/water) 2.5."
+    },
+    "mechanism": {
+      "de": "In isolierten menschlichen Monozyten hemmte 1,8-Cineol die Bildung der Botenstoffe TNF-α und IL-1β. Die Wirkung von Salbeitee bei Entzündungen wurde dabei nicht untersucht.",
+      "en": "In isolated human monocytes, 1,8-cineole inhibited production of the signalling molecules TNF-α and IL-1β. The study did not test the effect of sage tea on inflammation."
+    },
+    "metabolism": {
+      "de": "Bei einer Person wurden nach Salbeitee vier hydroxylierte Metaboliten im Urin nachgewiesen. In Plasma und Urin überwog nach Abspaltung der Glucuronsäure das 2-Hydroxycineol.",
+      "en": "In one volunteer, four hydroxylated metabolites were detected in urine after sage tea. After removal of glucuronic acid, 2-hydroxycineole predominated in plasma and urine."
+    },
+    "sources": [
+      "c-pubchem-2758",
+      "c-pmid-9810029",
+      "c-pmid-20425757",
+      "c-pmid-29043994"
+    ]
+  }
+]

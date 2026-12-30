@@ -1,0 +1,17 @@
+  <main class="tea wrap" id="main" tabindex="-1">
+    <div class="tea-title">
+      <div>
+        <p class="label">Lab 16</p>
+        <h1>{{heading}}<span>.</span></h1>
+      </div>
+      <a href="{{home}}" data-local>← {{back}}</a>
+    </div>
+    <nav class="tea-tabs" aria-label="{{sections}}">
+        {{teaNav}}
+    </nav>
+    <div id="tea-view" tabindex="-1">
+      <noscript><p>{{intro}}</p><p>{{noScript}}</p></noscript>
+    </div>
+    <template id="tea-anatomy">{{anatomy}}</template>
+    <script type="application/json" id="tea-data">{{teaData}}</script>
+  </main>

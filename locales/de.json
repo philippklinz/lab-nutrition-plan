@@ -44,7 +44,7 @@
   "guideRole": "Deine Lebensmittel-Expertin",
   "vegetableDeck": "Gemüsequartett",
   "fruitDeck": "Obstquartett",
-  "toolsNote": "Vergleiche 7.140 Lebensmittel, plane deine Mahlzeiten oder spiele eine Runde Quartett mit Gemüse oder Obst.",
+  "toolsNote": "Lebensmittel-Explorer, Nahrungsplanung, Lebensmittelquartett und Kräutertees.",
   "footerLinks": "Weiterführende Links",
   "allLabs": "Alle Learning Labs",
   "allLabsUrl": "https://philipp-klinz.net/learning-labs/",
@@ -108,6 +108,10 @@
     [
       "Lebensmittelquartett",
       "Was hat mehr Vitamin C, die Erdbeere oder die Orange? Wähle dein Kartenset, vergleiche Nährwerte oder sammle Quartette."
+    ],
+    [
+      "Kräutertees",
+      "Pflanzenteile, Inhaltsstoffe und Zubereitung. Traditionelle Anwendungen und Studienbefunde nach Organsystem."
     ]
   ],
   "available": "Interaktiv",

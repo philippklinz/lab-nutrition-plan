@@ -1,0 +1,82 @@
+{
+  "state": {
+    "dry": {
+      "text": {
+        "de": "Auch getrocknete Pflanzenteile enthalten Restwasser. Wie viel, hängt unter anderem von Trocknung und Lagerung ab.",
+        "en": "Dried plant material retains some moisture. Its water content depends in part on drying and storage conditions."
+      },
+      "sources": [
+        "m-moisture"
+      ]
+    },
+    "fresh": {
+      "text": {
+        "de": "Bei gleicher Einwaage enthält frisches Material mehr Wasser und weniger Trockensubstanz. Eine Umrechnung erfordert die Wassergehalte beider Proben.",
+        "en": "At the same weight, fresh material contains more water and less dry matter. Converting between the two requires the moisture content of both samples."
+      },
+      "sources": [
+        "m-moisture"
+      ]
+    }
+  },
+  "cut": {
+    "whole": {
+      "text": {
+        "de": "Bei ganzen Pflanzenteilen muss Wasser oft längere Wege ins Gewebe zurücklegen. Das kann die Extraktion verlangsamen.",
+        "en": "Water often has to travel further into the tissue of intact plant parts. This can slow extraction."
+      },
+      "sources": [
+        "m-solvent"
+      ]
+    },
+    "cut": {
+      "text": {
+        "de": "Schneiden legt zusätzliches Gewebe frei. Wasser kann leichter eindringen und gelöste Stoffe haben kürzere Wege ins umgebende Wasser.",
+        "en": "Cutting exposes more tissue. Water can enter more readily and dissolved compounds have shorter paths into the surrounding water."
+      },
+      "sources": [
+        "m-solvent"
+      ]
+    },
+    "powder": {
+      "text": {
+        "de": "Feines Pulver bietet viel Kontaktfläche. Sehr kleine Partikel lassen sich nach der Extraktion schwerer abfiltrieren.",
+        "en": "Fine powder exposes a large surface area. Very small particles are harder to filter out after extraction."
+      },
+      "sources": [
+        "m-solvent"
+      ]
+    }
+  },
+  "temperature": {
+    "boiling": {
+      "text": {
+        "de": "Die Temperatur gilt zum Zeitpunkt des Aufgießens. Aus hygienischen Gründen empfiehlt das BfR für Kräutertee sprudelnd kochendes Wasser und mindestens fünf Minuten Ziehzeit.",
+        "en": "The temperature refers to the start of steeping. For food safety, the BfR recommends pouring water at a rolling boil over the herbs and steeping for at least five minutes."
+      },
+      "sources": [
+        "m-bfr"
+      ]
+    },
+    "lower": {
+      "text": {
+        "de": "Niedrigere Temperaturen dienen hier dem Vergleich. Zur Verringerung der Keimzahl empfiehlt das BfR für Kräutertee sprudelnd kochendes Wasser und mindestens fünf Minuten Ziehzeit.",
+        "en": "Lower temperatures are for comparison only. To reduce microbial contamination, the BfR recommends pouring water at a rolling boil over the herbs and steeping for at least five minutes."
+      },
+      "sources": [
+        "m-bfr"
+      ]
+    }
+  },
+  "time": {
+    "general": {
+      "text": {
+        "de": "Eine doppelte Ziehzeit verdoppelt den Gehalt eines Stoffes nicht zwangsläufig. Bei untersuchten Salbeitees stiegen die Gehalte an Thujon und Campher nach etwa fünf Minuten kaum noch an.",
+        "en": "Doubling the steeping time need not double the amount extracted. In a study of sage teas, thujone and camphor levels changed little after about five minutes."
+      },
+      "sources": [
+        "m-sage-time"
+      ]
+    }
+  }
+}

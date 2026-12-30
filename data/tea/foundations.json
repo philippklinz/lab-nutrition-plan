@@ -1,0 +1,166 @@
+[
+  {
+    "id": "botany",
+    "title": {
+      "de": "Botanik und Pharmakognosie",
+      "en": "Botany and pharmacognosy"
+    },
+    "paragraphs": [
+      {
+        "de": "Die Pharmakognosie untersucht unter anderem die Identität, die Inhaltsstoffe und die Qualität pflanzlicher Arzneirohstoffe.",
+        "en": "Pharmacognosy studies the identity, constituents and quality of medicinal materials from natural sources."
+      },
+      {
+        "de": "Eine pflanzliche Droge ist der meist getrocknete Ausgangsstoff für eine Arzneizubereitung. Zur eindeutigen Bezeichnung gehören der botanische Name und der verwendete Teil, etwa Blatt, Blüte, Frucht oder Wurzel.",
+        "en": "A herbal substance is the usually dried starting material for a medicinal preparation. Its identity includes the botanical name and the part used, such as a leaf, flower, fruit or root."
+      },
+      {
+        "de": "Bei Pfefferminze (Mentha × piperita) dienen die Blätter als Teedroge. Für das ätherische Öl werden die frischen oberirdischen Teile der blühenden Pflanze mit Wasserdampf destilliert.",
+        "en": "Peppermint leaves (Mentha × piperita) are used for tea. Peppermint essential oil is obtained by steam distillation of the fresh above-ground parts of the flowering plant."
+      }
+    ],
+    "sources": [
+      "m-herbs",
+      "m-ulm",
+      "m-graz",
+      "m-oil"
+    ]
+  },
+  {
+    "id": "preparation",
+    "title": {
+      "de": "Wässrige Zubereitungen",
+      "en": "Aqueous preparations"
+    },
+    "paragraphs": [
+      {
+        "de": "Beim Aufguss (Infus) zieht das Pflanzenmaterial nach dem Übergießen mit kochendem Wasser. Bei der Abkochung (Dekokt) wird es mit kaltem Wasser angesetzt, erhitzt und eine Zeit lang geköchelt. Dabei können flüchtige Bestandteile entweichen.",
+        "en": "For an infusion, boiling water is poured over the plant material and the mixture is left to steep. A decoction starts with cold water, which is brought to the boil and then simmered. Volatile constituents can escape during boiling."
+      },
+      {
+        "de": "Beim wässrigen Kaltauszug (Mazerat) bleibt das Material für eine festgelegte Zeit in Wasser bei Raumtemperatur. Dieses pharmazeutische Verfahren setzt eine dafür geeignete Droge voraus.",
+        "en": "In cold maceration, the plant material soaks in water at room temperature for a specified time. This pharmaceutical method requires material suitable for cold extraction."
+      },
+      {
+        "de": "Für Kräutertee empfiehlt das Bundesinstitut für Risikobewertung (BfR) aus hygienischen Gründen sprudelnd kochendes Wasser und mindestens fünf Minuten Ziehzeit. Die Angaben auf der Packung sind zu beachten.",
+        "en": "For herbal tea, Germany’s Federal Institute for Risk Assessment (BfR) recommends using water at a rolling boil and steeping for at least five minutes to reduce microbial contamination. Follow the instructions on the packaging."
+      }
+    ],
+    "sources": [
+      "m-glossary",
+      "m-bfr"
+    ]
+  },
+  {
+    "id": "extraction",
+    "title": {
+      "de": "Löslichkeit und Extraktion",
+      "en": "Solubility and extraction"
+    },
+    "paragraphs": [
+      {
+        "de": "Wasser dringt in das Pflanzengewebe ein. Lösliche Stoffe gehen in das Wasser über und verteilen sich durch Diffusion. Polare Stoffe lösen sich in Wasser meist besser als unpolare.",
+        "en": "Water enters the plant tissue. Soluble compounds dissolve and spread by diffusion. Polar compounds generally dissolve in water more readily than nonpolar ones."
+      },
+      {
+        "de": "Beim Zerkleinern entstehen zusätzliche Kontaktflächen. Eine höhere Temperatur kann die Extraktion beschleunigen, aber auch den Abbau wärmeempfindlicher Stoffe fördern. Die Temperatur beim Aufgießen beschreibt nur den Anfang des Vorgangs.",
+        "en": "Cutting increases the area exposed to water. A higher temperature can speed up extraction and can also accelerate the breakdown of heat-sensitive compounds. The initial water temperature describes only the start of the process."
+      }
+    ],
+    "sources": [
+      "m-solvent"
+    ]
+  },
+  {
+    "id": "concentration",
+    "title": {
+      "de": "Einwaage, Konzentration und Dosis",
+      "en": "Starting mass, concentration and dose"
+    },
+    "paragraphs": [
+      {
+        "de": "2 g Blätter auf 200 ml Wasser entsprechen 1 g Pflanzenmaterial pro 100 ml eingesetztem Wasser. Für die Konzentration eines Inhaltsstoffs braucht man die gelöste Menge und das Endvolumen des Aufgusses.",
+        "en": "With 2 g of leaves and 200 ml of water, the starting ratio is 1 g of plant material per 100 ml of water. The concentration of a constituent depends on the amount dissolved and the final volume of the infusion."
+      },
+      {
+        "de": "In einer Studie zu handelsüblichen Salbeitees lag die Konzentration an Rosmarinsäure zwischen 12,2 und 296 mg/l. Alle Proben zogen 15 Minuten mit 1,5 g Salbei auf 150 ml Wasser.",
+        "en": "In a study of commercially available sage teas, rosmarinic acid concentrations ranged from 12.2 to 296 mg/l. Each sample used 1.5 g of sage in 150 ml of water and steeped for 15 minutes."
+      },
+      {
+        "de": "Die geschluckte Menge eines gelösten Stoffs in Milligramm ergibt sich aus seiner Konzentration in mg/l mal dem getrunkenen Volumen in Litern. Welcher Anteil davon in den Blutkreislauf gelangt, bleibt dabei offen.",
+        "en": "The amount swallowed in milligrams equals the concentration in mg/l multiplied by the volume consumed in litres. This calculation leaves open how much enters the bloodstream."
+      }
+    ],
+    "sources": [
+      "m-sage-samples",
+      "m-availability"
+    ]
+  },
+  {
+    "id": "kinetics",
+    "title": {
+      "de": "Pharmakokinetik und Bioverfügbarkeit",
+      "en": "Pharmacokinetics and bioavailability"
+    },
+    "paragraphs": [
+      {
+        "de": "Die Pharmakokinetik erfasst, wie der Körper einen Stoff aufnimmt, verteilt, umwandelt und ausscheidet. Die orale Bioverfügbarkeit beschreibt, wie schnell und in welchem Ausmaß der Stoff nach dem Schlucken unverändert den systemischen Kreislauf erreicht.",
+        "en": "Pharmacokinetics tracks the absorption, distribution, metabolism and excretion of a substance. Oral bioavailability describes how fast and to what extent it reaches the systemic circulation unchanged after swallowing."
+      },
+      {
+        "de": "Schon in der Darmwand und in der Leber können Enzyme den Stoff umwandeln. Dieser frühe Stoffwechsel heißt First-Pass-Effekt. Für die Umwandlungsprodukte ist der Fachbegriff Metaboliten üblich.",
+        "en": "Enzymes in the intestinal wall and liver can transform a substance before it reaches the systemic circulation. This is called first-pass metabolism. The products of these reactions are metabolites."
+      }
+    ],
+    "sources": [
+      "m-kinetics",
+      "m-availability"
+    ]
+  },
+  {
+    "id": "dynamics",
+    "title": {
+      "de": "Pharmakodynamik",
+      "en": "Pharmacodynamics"
+    },
+    "paragraphs": [
+      {
+        "de": "Die Pharmakodynamik untersucht die Wirkung eines Stoffes auf den Körper. Dazu gehören die Bindung an Rezeptoren und die Beziehung zwischen der Konzentration am Wirkort und der Stärke einer Reaktion.",
+        "en": "Pharmacodynamics studies how a substance affects the body. This includes binding to receptors and the relationship between the concentration at the site of action and the magnitude of the response."
+      },
+      {
+        "de": "Ein Zellversuch kann einen Mechanismus zeigen. Ob die betreffende Konzentration nach dem Trinken eines Aufgusses am Wirkort erreicht wird, ist eine pharmakokinetische Frage.",
+        "en": "A cell study may reveal a mechanism. Whether drinking an infusion produces the concentration used in that study at the site of action is a pharmacokinetic question."
+      }
+    ],
+    "sources": [
+      "m-dynamics",
+      "m-kinetics"
+    ]
+  },
+  {
+    "id": "evidence",
+    "title": {
+      "de": "Klinische Evidenz und traditionelle Anwendung",
+      "en": "Clinical evidence and traditional use"
+    },
+    "paragraphs": [
+      {
+        "de": "Die Europäische Arzneimittel-Agentur (EMA) bewertet jede pflanzliche Zubereitung gesondert. Ergebnisse für ein ätherisches Öl oder einen konzentrierten Extrakt lassen sich daher nur bei belegter Vergleichbarkeit auf einen Tee übertragen.",
+        "en": "The European Medicines Agency (EMA) assesses each herbal preparation separately. Applying results for an essential oil or a concentrated extract to an infusion requires evidence that the preparations are comparable."
+      },
+      {
+        "de": "Bei der traditionellen Anwendung gilt die Wirksamkeit aufgrund langjähriger Erfahrung als plausibel. Für die allgemein anerkannte medizinische Anwendung verlangt die EMA Literaturbelege zu Wirksamkeit und Sicherheit.",
+        "en": "For traditional use, long-standing experience makes efficacy plausible. For well-established use, the EMA requires published evidence of efficacy and safety."
+      },
+      {
+        "de": "Für einen klinischen Befund sind die untersuchte Personengruppe, die Zubereitung und der gemessene Endpunkt entscheidend. Eine Laboranalyse von Pflanzenstoffen beantwortet beispielsweise nicht, ob Beschwerden nachlassen.",
+        "en": "A clinical finding depends on the population, preparation and outcome studied. A chemical analysis of an infusion alone cannot establish whether it relieves symptoms."
+      }
+    ],
+    "sources": [
+      "m-monographs",
+      "m-review"
+    ]
+  }
+]
