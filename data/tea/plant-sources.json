@@ -1,0 +1,187 @@
+{
+  "p-kew-peppermint": {
+    "title": "Kew · Plants of the World Online · Mentha × piperita",
+    "year": "",
+    "url": "https://powo.science.kew.org/taxon/450969-1"
+  },
+  "p-kew-chamomile": {
+    "title": "Kew · Plants of the World Online · Matricaria chamomilla",
+    "year": "",
+    "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A154715-2"
+  },
+  "p-kew-melissa": {
+    "title": "Kew · Plants of the World Online · Melissa officinalis",
+    "year": "",
+    "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A450084-1"
+  },
+  "p-kew-verbena": {
+    "title": "Kew · Plants of the World Online · Aloysia citrodora",
+    "year": "",
+    "url": "https://powo.science.kew.org/taxon/1015994-1"
+  },
+  "p-kew-lavender": {
+    "title": "Kew · Plants of the World Online · Lavandula angustifolia",
+    "year": "",
+    "url": "https://powo.science.kew.org/taxon/449008-1"
+  },
+  "p-kew-thyme": {
+    "title": "Kew · Plants of the World Online · Thymus vulgaris",
+    "year": "",
+    "url": "https://powo.science.kew.org/taxon/461765-1"
+  },
+  "p-kew-rosemary": {
+    "title": "Kew · Plants of the World Online · Salvia rosmarinus",
+    "year": "",
+    "url": "https://powo.science.kew.org/taxon/457138-1"
+  },
+  "p-kew-nettle": {
+    "title": "Kew · Plants of the World Online · Urtica dioica",
+    "year": "",
+    "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A260630-2"
+  },
+  "p-kew-sage": {
+    "title": "Kew · Plants of the World Online · Salvia officinalis",
+    "year": "",
+    "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A456833-1"
+  },
+  "p-kew-fennel": {
+    "title": "Kew · Plants of the World Online · Foeniculum vulgare",
+    "year": "",
+    "url": "https://powo.science.kew.org/taxon/842680-1"
+  },
+  "p-ema-peppermint": {
+    "title": "EMA/HMPC · Herbal monograph · Mentha × piperita, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-mentha-x-piperita-l-folium-revision-1_en.pdf",
+    "year": "2020"
+  },
+  "p-ar-peppermint": {
+    "title": "EMA/HMPC · Assessment report · Mentha × piperita, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-mentha-x-piperita-l-folium-and-aetheroleum-revision-1_en.pdf",
+    "year": "2020"
+  },
+  "p-ema-chamomile": {
+    "title": "EMA/HMPC · Herbal monograph · Matricaria recutita, flos",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-matricaria-recutita-l-flos-first-version_en.pdf",
+    "year": "2015"
+  },
+  "p-ar-chamomile": {
+    "title": "EMA/HMPC · Assessment report · Matricaria recutita, flos",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-matricaria-recutita-l-flos-and-matricaria-recutita-l-aetheroleum-first-version_en.pdf",
+    "year": "2015"
+  },
+  "p-ema-melissa": {
+    "title": "EMA/HMPC · Herbal monograph · Melissa officinalis, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-melissa-officinalis-l-folium_en.pdf",
+    "year": "2013"
+  },
+  "p-ar-melissa": {
+    "title": "EMA/HMPC · Assessment report · Melissa officinalis, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-melissa-officinalis-l-folium_en.pdf",
+    "year": "2013"
+  },
+  "p-ema-verbena": {
+    "title": "EMA/HMPC · Herbal monograph · Aloysia citrodora, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aloysia-citrodora-palau-syn-aloysia-triphylla-lher-kuntze-verbena-triphylla-lher-lippia-citriodora-kunth-folium_en.pdf",
+    "year": "2021"
+  },
+  "p-ar-verbena": {
+    "title": "EMA/HMPC · Assessment report · Aloysia citrodora, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-aloysia-citrodora-palau-syn-aloysia-triphylla-lher-kuntze-verbena-triphylla-lher-lippia-citriodora-kunth-folium_en.pdf",
+    "year": "2021"
+  },
+  "p-ema-lavender": {
+    "title": "EMA/HMPC · Herbal monograph · Lavandula angustifolia, flos",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-lavandula-angustifolia-p-mill-flos_en.pdf",
+    "year": "2012"
+  },
+  "p-ar-lavender": {
+    "title": "EMA/HMPC · Assessment report · Lavandula angustifolia, flos",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-lavandula-angustifolia-miller-aetheroleum-and-lavandula-angustifolia-miller-flos_en.pdf",
+    "year": "2012"
+  },
+  "p-ema-thyme": {
+    "title": "EMA/HMPC · Herbal monograph · Thymus vulgaris / T. zygis, herba",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-thymus-vulgaris-l-and-thymus-zygis-l-herba_en.pdf",
+    "year": "2013"
+  },
+  "p-ar-thyme": {
+    "title": "EMA/HMPC · Assessment report · Thymus vulgaris / T. zygis, herba",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-thymus-vulgaris-l-vulgaris-zygis-l-herba_en.pdf",
+    "year": "2013"
+  },
+  "p-ema-rosemary": {
+    "title": "EMA/HMPC · Herbal monograph · Rosmarinus officinalis, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-rosmarinus-officinalis-l-folium-revision-1_en.pdf",
+    "year": "2024"
+  },
+  "p-ar-rosemary": {
+    "title": "EMA/HMPC · Assessment report · Rosmarinus officinalis, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-rosmarinus-officinalis-l-aetheroleum-rosmarinus-officinalis-l-folium-revision-1_en.pdf",
+    "year": "2024"
+  },
+  "p-ema-nettle": {
+    "title": "EMA/HMPC · Herbal monograph · Urtica dioica / U. urens, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf",
+    "year": "2010"
+  },
+  "p-ar-nettle": {
+    "title": "EMA/HMPC · Assessment report · Urtica dioica / U. urens, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-urtica-dioica-l-urtica-urens-l-folium_en.pdf",
+    "year": "2010"
+  },
+  "p-ema-sage": {
+    "title": "EMA/HMPC · Herbal monograph · Salvia officinalis, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-salvia-officinalis-l-folium-revision-1_en.pdf",
+    "year": "2016"
+  },
+  "p-ar-sage": {
+    "title": "EMA/HMPC · Assessment report · Salvia officinalis, folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-salvia-officinalis-l-folium-and-salvia-officinalis-l-aetheroleum-revision-1_en.pdf",
+    "year": "2016"
+  },
+  "p-ema-fennel": {
+    "title": "EMA/HMPC · Herbal monograph · Foeniculum vulgare var. dulce, fructus",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-dulce-mill-batt-trab-fructus-revision-1_en.pdf",
+    "year": "2024"
+  },
+  "p-ar-fennel": {
+    "title": "EMA/HMPC · Assessment report · Foeniculum vulgare var. dulce, fructus",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-foeniculum-vulgare-miller-subsp-vulgare-var-dulce-mill-batt-trab-fructus-revision-1_en.pdf-0",
+    "year": "2024"
+  },
+  "p-pmid-40189738": {
+    "title": "Peppermint tea, cognition and cerebral haemodynamics · Hum Psychopharmacol",
+    "year": "2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40189738/"
+  },
+  "p-pmid-35942669": {
+    "title": "Peppermint oil in irritable bowel syndrome · Aliment Pharmacol Ther",
+    "year": "2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35942669/"
+  },
+  "p-pmid-26483209": {
+    "title": "Chang & Chen · Chamomile tea and postpartum sleep · J Adv Nurs",
+    "year": "2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26483209/"
+  },
+  "p-pmid-25194428": {
+    "title": "Rafraf et al. · Chamomile tea in type 2 diabetes · J Endocrinol Invest",
+    "year": "2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25194428/"
+  },
+  "p-pmid-26523950": {
+    "title": "Lavender tea and postpartum fatigue · Worldviews Evid Based Nurs",
+    "year": "2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26523950/"
+  },
+  "p-pmid-19865527": {
+    "title": "Sá et al. · Sage tea and blood lipids · Int J Mol Sci",
+    "year": "2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19865527/"
+  },
+  "p-pmid-38794761": {
+    "title": "Pérez-Piñero et al. · Lemon verbena extract and sleep quality · Nutrients",
+    "year": "2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38794761/"
+  }
+}

@@ -1,0 +1,795 @@
+[
+  {
+    "id": "peppermint",
+    "part": {
+      "de": "Getrocknete Blätter",
+      "en": "Dried leaves"
+    },
+    "origin": {
+      "de": "Europa bis Zentralasien. Hybride aus Mentha aquatica und M. spicata.",
+      "en": "Europe to Central Asia. Hybrid of Mentha aquatica and M. spicata."
+    },
+    "constituents": {
+      "de": "Eriocitrin und Rosmarinsäure. Das ätherische Öl enthält Menthol und Menthon.",
+      "en": "Eriocitrin and rosmarinic acid. The essential oil contains menthol and menthone."
+    },
+    "preparation": {
+      "de": "1,5–3 g Blätter in 100–150 ml kochendem Wasser. Die Monografie nennt keine Ziehzeit.",
+      "en": "1.5–3 g of leaves in 100–150 ml of boiling water. The monograph specifies no steeping time."
+    },
+    "safety": {
+      "de": "Bei Allergie gegen Pfefferminze oder Menthol sowie bei Reflux meiden. Sodbrennen kann sich verstärken. Vorsicht bei Gallensteinen und anderen Gallenwegserkrankungen. Die EMA empfiehlt die arzneiliche Anwendung in Schwangerschaft und Stillzeit mangels Daten nicht.",
+      "en": "Avoid in peppermint or menthol allergy and in reflux. Heartburn may worsen. Use caution in gallstones and other biliary disorders. The EMA advises against medicinal use during pregnancy and breastfeeding due to limited data."
+    },
+    "interactions": {
+      "de": "Die EMA-Monografie nennt keine gemeldeten Wechselwirkungen. Das schließt sie nicht aus.",
+      "en": "The EMA monograph reports no interactions. This does not rule them out."
+    },
+    "sources": [
+      "p-ema-peppermint",
+      "p-ar-peppermint",
+      "p-kew-peppermint"
+    ],
+    "effects": [
+      {
+        "systems": [
+          "digestive"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Verdauungsbeschwerden",
+          "en": "Indigestion"
+        },
+        "detail": {
+          "de": "Traditionelle Anwendung bei Völlegefühl und Blähungen. Die Monografie stützt sich auf die langjährige Anwendung.",
+          "en": "Traditional use for indigestion and flatulence. The monograph relies on long-standing use."
+        },
+        "sources": [
+          "p-ema-peppermint"
+        ]
+      },
+      {
+        "systems": [
+          "nervous",
+          "cardiovascular"
+        ],
+        "form": "infusion",
+        "evidence": "human",
+        "title": {
+          "de": "Kognitive Leistung und Hirndurchblutung",
+          "en": "Cognitive performance and cerebral blood flow"
+        },
+        "detail": {
+          "de": "In einer randomisierten Studie mit 25 Erwachsenen verbesserten sich die Testergebnisse nach 200 ml Tee kurzfristig stärker als unter Placebo. Die gemessenen Veränderungen der Hirndurchblutung erklärten diesen Unterschied nicht.",
+          "en": "In a randomised study of 25 adults, test performance improved more after 200 ml of tea than after placebo in the short term. Changes in cerebral blood flow did not explain this difference."
+        },
+        "sources": [
+          "p-pmid-40189738"
+        ]
+      },
+      {
+        "systems": [
+          "digestive"
+        ],
+        "form": "oil",
+        "evidence": "human",
+        "title": {
+          "de": "Reizdarmsyndrom",
+          "en": "Irritable bowel syndrome"
+        },
+        "detail": {
+          "de": "Eine Metaanalyse von zehn Studien fand unter Pfefferminzöl weniger Bauchschmerzen und mehr Nebenwirkungen als unter Placebo. Die Evidenzqualität war sehr gering. Die Studien prüften kein Teegetränk.",
+          "en": "A meta-analysis of ten trials found less abdominal pain and more adverse events with peppermint oil than with placebo. Evidence quality was very low. These trials did not test tea."
+        },
+        "sources": [
+          "p-pmid-35942669"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chamomile",
+    "part": {
+      "de": "Getrocknete Blütenköpfchen",
+      "en": "Dried flower heads"
+    },
+    "origin": {
+      "de": "Makaronesien, Nordafrika und gemäßigtes Eurasien bis Indochina.",
+      "en": "Macaronesia, North Africa and temperate Eurasia to Indochina."
+    },
+    "constituents": {
+      "de": "Flavonoide, darunter Apigenin-7-glucosid. Das ätherische Öl enthält unter anderem α-Bisabolol und seine Oxide.",
+      "en": "Flavonoids including apigenin 7-glucoside. Essential oil constituents include α-bisabolol and its oxides."
+    },
+    "preparation": {
+      "de": "Bei Verdauungsbeschwerden 1,5–4 g Blüten in 150 ml kochendem Wasser. Die Monografie nennt keine Ziehzeit.",
+      "en": "For digestive complaints, 1.5–4 g of flowers in 150 ml of boiling water. The monograph specifies no steeping time."
+    },
+    "safety": {
+      "de": "Bei Allergie gegen Kamille oder andere Korbblütler meiden. Nach Schleimhautkontakt sind auch schwere allergische Reaktionen beschrieben.",
+      "en": "Avoid in allergy to chamomile or other Asteraceae. Severe allergic reactions have occurred after contact with mucous membranes."
+    },
+    "interactions": {
+      "de": "Nach Nierentransplantationen wurden bei hoher oraler Dosis über etwa zwei Monate Wechselwirkungen über CYP450-Enzyme berichtet. Das Risiko bei üblichem Teekonsum ist daraus nicht ableitbar.",
+      "en": "Interactions involving CYP450 enzymes were reported in kidney transplant recipients after high oral doses for about two months. The risk at usual tea intakes is unclear."
+    },
+    "sources": [
+      "p-ema-chamomile",
+      "p-ar-chamomile",
+      "p-kew-chamomile"
+    ],
+    "effects": [
+      {
+        "systems": [
+          "digestive"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Blähungen und Krämpfe",
+          "en": "Bloating and cramps"
+        },
+        "detail": {
+          "de": "Die EMA führt den getrunkenen Aufguss zur traditionellen Linderung leichter Magen-Darm-Beschwerden wie Blähungen und Krämpfen auf.",
+          "en": "The EMA lists traditional use of the oral infusion for mild digestive complaints such as bloating and cramping."
+        },
+        "sources": [
+          "p-ema-chamomile"
+        ]
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "form": "infusion",
+        "evidence": "human",
+        "title": {
+          "de": "Schlaf nach der Geburt",
+          "en": "Postpartum sleep"
+        },
+        "detail": {
+          "de": "Studie mit 80 Frauen mit Schlafproblemen nach der Geburt. Nach zwei Wochen berichtete die Teegruppe weniger Schlafprobleme durch körperliche Beschwerden als die Kontrollgruppe. Nach vier Wochen waren die Werte vergleichbar.",
+          "en": "A study enrolled 80 postpartum women with poor sleep. After two weeks the tea group reported less sleep disruption due to physical symptoms than the control group. Scores were similar at four weeks."
+        },
+        "sources": [
+          "p-pmid-26483209"
+        ]
+      },
+      {
+        "systems": [
+          "endocrine",
+          "cardiovascular"
+        ],
+        "form": "infusion",
+        "evidence": "human",
+        "title": {
+          "de": "Blutzucker und Blutfette",
+          "en": "Blood glucose and lipids"
+        },
+        "detail": {
+          "de": "In einer randomisierten Studie mit 64 Personen mit Typ-2-Diabetes sanken HbA1c und Triglyzeride unter Kamillentee im Vergleich zu Wasser. Die achtwöchige Studie erlaubt keine Aussage über Folgeerkrankungen.",
+          "en": "In a randomised study of 64 people with type 2 diabetes, HbA1c and triglycerides fell with chamomile tea compared with water. The eight-week trial cannot establish an effect on complications."
+        },
+        "sources": [
+          "p-pmid-25194428"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "melissa",
+    "part": {
+      "de": "Getrocknete Blätter",
+      "en": "Dried leaves"
+    },
+    "origin": {
+      "de": "Mittelmeerraum bis Zentralasien.",
+      "en": "Mediterranean region to Central Asia."
+    },
+    "constituents": {
+      "de": "Rosmarinsäure und Flavonoidglykoside. Im ätherischen Öl finden sich Citral und Citronellal.",
+      "en": "Rosmarinic acid and flavonoid glycosides. The essential oil contains citral and citronellal."
+    },
+    "preparation": {
+      "de": "1,5–4,5 g zerkleinerte Blätter in 150 ml kochendem Wasser. Die Monografie nennt keine Ziehzeit.",
+      "en": "1.5–4.5 g of cut leaves in 150 ml of boiling water. The monograph specifies no steeping time."
+    },
+    "safety": {
+      "de": "Bei Allergie gegen Melisse meiden. Die Fahrtüchtigkeit und das Bedienen von Maschinen können beeinträchtigt sein. Die EMA empfiehlt die arzneiliche Anwendung in Schwangerschaft und Stillzeit mangels Daten nicht.",
+      "en": "Avoid in lemon balm allergy. Driving and the ability to operate machinery may be impaired. The EMA advises against medicinal use during pregnancy and breastfeeding due to limited data."
+    },
+    "interactions": {
+      "de": "Laut EMA liegen keine Daten zu Wechselwirkungen vor.",
+      "en": "The EMA reports that interaction data are lacking."
+    },
+    "sources": [
+      "p-ema-melissa",
+      "p-ar-melissa",
+      "p-kew-melissa"
+    ],
+    "effects": [
+      {
+        "systems": [
+          "nervous"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Stress und Schlaf",
+          "en": "Stress and sleep"
+        },
+        "detail": {
+          "de": "Traditionelle Anwendung bei leichten Stresssymptomen und zur Unterstützung des Schlafs. Die Monografie beziffert keinen Effekt auf die Schlafdauer.",
+          "en": "Traditional use for mild symptoms of stress and as a sleep aid. The monograph does not quantify any effect on sleep duration."
+        },
+        "sources": [
+          "p-ema-melissa"
+        ]
+      },
+      {
+        "systems": [
+          "digestive"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Blähungen und Völlegefühl",
+          "en": "Flatulence and bloating"
+        },
+        "detail": {
+          "de": "Traditionelle Anwendung zur Linderung leichter Verdauungsbeschwerden mit Gasbildung und Blähbauch.",
+          "en": "Traditional use for mild digestive discomfort with gas and abdominal bloating."
+        },
+        "sources": [
+          "p-ema-melissa"
+        ]
+      },
+      {
+        "systems": [
+          "endocrine"
+        ],
+        "form": "extract",
+        "evidence": "preclinical",
+        "title": {
+          "de": "Schilddrüsenstimulation",
+          "en": "Thyroid stimulation"
+        },
+        "detail": {
+          "de": "Labor- und Tierstudien deuten darauf hin, dass ein wässriger Extrakt die Wirkung des schilddrüsenstimulierenden Hormons TSH hemmen kann. Die Bedeutung für Menschen ist ungeklärt.",
+          "en": "Laboratory and animal studies suggest that an aqueous extract may inhibit the action of thyroid-stimulating hormone (TSH). The relevance to humans is unknown."
+        },
+        "sources": [
+          "p-ar-melissa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "verbena",
+    "part": {
+      "de": "Getrocknete Blätter",
+      "en": "Dried leaves"
+    },
+    "origin": {
+      "de": "Südliches Bolivien bis Nordwestargentinien.",
+      "en": "Southern Bolivia to north-western Argentina."
+    },
+    "constituents": {
+      "de": "Verbascosid und Flavonoide. Je nach Chemotyp enthält das ätherische Öl unter anderem Citral und Limonen.",
+      "en": "Verbascoside and flavonoids. Essential oil constituents vary by chemotype and include citral and limonene."
+    },
+    "preparation": {
+      "de": "Als Schlafhilfe 1–2 g Blätter in 200 ml kochendem Wasser. Bei Verdauungsbeschwerden nennt die EMA unter anderem 2–3 g in 200 ml. Keine Ziehzeit angegeben.",
+      "en": "As a sleep aid, 1–2 g of leaves in 200 ml of boiling water. For digestive symptoms one EMA preparation uses 2–3 g in 200 ml. No steeping time specified."
+    },
+    "safety": {
+      "de": "Bei Allergie gegen Eisenkrautgewächse meiden. Die Fahrtüchtigkeit und das Bedienen von Maschinen können beeinträchtigt sein. Die EMA empfiehlt die arzneiliche Anwendung in Schwangerschaft und Stillzeit mangels Daten nicht.",
+      "en": "Avoid in allergy to the verbena family. Driving and the ability to operate machinery may be impaired. The EMA advises against medicinal use during pregnancy and breastfeeding due to limited data."
+    },
+    "interactions": {
+      "de": "Die EMA-Monografie nennt keine gemeldeten Wechselwirkungen. Das schließt sie nicht aus.",
+      "en": "The EMA monograph reports no interactions. This does not rule them out."
+    },
+    "sources": [
+      "p-ema-verbena",
+      "p-ar-verbena",
+      "p-kew-verbena"
+    ],
+    "effects": [
+      {
+        "systems": [
+          "nervous"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Schlaf",
+          "en": "Sleep"
+        },
+        "detail": {
+          "de": "Die EMA führt den Aufguss als traditionelle Schlafhilfe auf. Für leichte Stresssymptome beschreibt sie eine gesonderte Zubereitung als Abkochung.",
+          "en": "The EMA lists the infusion as a traditional sleep aid. For mild stress symptoms it describes a separate preparation made by boiling the leaves as a decoction."
+        },
+        "sources": [
+          "p-ema-verbena"
+        ]
+      },
+      {
+        "systems": [
+          "digestive"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Krämpfe und Blähungen",
+          "en": "Cramps and flatulence"
+        },
+        "detail": {
+          "de": "Traditionelle Anwendung bei leichten krampfartigen Verdauungsbeschwerden mit Völlegefühl und Blähungen.",
+          "en": "Traditional use for mild digestive cramps with bloating and flatulence."
+        },
+        "sources": [
+          "p-ema-verbena"
+        ]
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "form": "extract",
+        "evidence": "human",
+        "title": {
+          "de": "Schlafqualität unter Extrakt",
+          "en": "Sleep quality with extract"
+        },
+        "detail": {
+          "de": "In einer Doppelblindstudie mit 71 Personen mit Schlafproblemen schnitt der Extrakt nach 90 Tagen bei Schlafqualität und Schlafeffizienz besser ab als Placebo. Die Ergebnisse lassen sich nicht auf den Aufguss übertragen.",
+          "en": "In a double-blind trial of 71 people with sleep disturbances, sleep quality and efficiency were better with the extract than with placebo after 90 days. The findings cannot be extrapolated to the infusion."
+        },
+        "sources": [
+          "p-pmid-38794761"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lavender",
+    "part": {
+      "de": "Getrocknete Blüten",
+      "en": "Dried flowers"
+    },
+    "origin": {
+      "de": "Nordostspanien bis Italien.",
+      "en": "North-eastern Spain to Italy."
+    },
+    "constituents": {
+      "de": "Flavonoide und Rosmarinsäure. Linalool und Linalylacetat sind Hauptbestandteile des ätherischen Öls.",
+      "en": "Flavonoids and rosmarinic acid. Linalool and linalyl acetate are major constituents of the essential oil."
+    },
+    "preparation": {
+      "de": "1–2 g Blüten in 150 ml kochendem Wasser. Die Monografie nennt keine Ziehzeit.",
+      "en": "1–2 g of flowers in 150 ml of boiling water. The monograph specifies no steeping time."
+    },
+    "safety": {
+      "de": "Bei Allergie gegen Lavendel meiden. Die Fahrtüchtigkeit und das Bedienen von Maschinen können beeinträchtigt sein. Die EMA empfiehlt die arzneiliche Anwendung in Schwangerschaft und Stillzeit mangels Daten nicht.",
+      "en": "Avoid in lavender allergy. Driving and the ability to operate machinery may be impaired. The EMA advises against medicinal use during pregnancy and breastfeeding due to limited data."
+    },
+    "interactions": {
+      "de": "Die EMA-Monografie nennt keine gemeldeten Wechselwirkungen. Das schließt sie nicht aus.",
+      "en": "The EMA monograph reports no interactions. This does not rule them out."
+    },
+    "sources": [
+      "p-ema-lavender",
+      "p-ar-lavender",
+      "p-kew-lavender"
+    ],
+    "effects": [
+      {
+        "systems": [
+          "nervous"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Stress, Erschöpfung und Schlaf",
+          "en": "Stress, exhaustion and sleep"
+        },
+        "detail": {
+          "de": "Traditionelle Anwendung bei leichten Stresssymptomen und Erschöpfung sowie zur Unterstützung des Schlafs.",
+          "en": "Traditional use for mild symptoms of stress and exhaustion and as a sleep aid."
+        },
+        "sources": [
+          "p-ema-lavender"
+        ]
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "form": "infusion",
+        "evidence": "human",
+        "title": {
+          "de": "Erschöpfung nach der Geburt",
+          "en": "Postpartum fatigue"
+        },
+        "detail": {
+          "de": "In einer Studie mit 80 Frauen nach der Geburt berichtete die Teegruppe nach zwei Wochen weniger Erschöpfung. Nach vier Wochen waren die Werte vergleichbar. Die Teilnehmerinnen rochen vor dem Trinken am Tee, sodass der Beitrag des Dufts offenbleibt.",
+          "en": "In a study of 80 postpartum women, the tea group reported less fatigue after two weeks. Scores were similar at four weeks. Participants smelled the tea before drinking it, so the contribution of the aroma is unclear."
+        },
+        "sources": [
+          "p-pmid-26523950"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thyme",
+    "part": {
+      "de": "Getrocknete Blätter und Blüten, von den Stängeln getrennt",
+      "en": "Dried leaves and flowers separated from the stems"
+    },
+    "origin": {
+      "de": "Südwesteuropa und Südostitalien.",
+      "en": "South-western Europe and south-eastern Italy."
+    },
+    "constituents": {
+      "de": "Rosmarinsäure und Flavonoide. Die Anteile von Thymol und Carvacrol im ätherischen Öl variieren je nach Chemotyp.",
+      "en": "Rosmarinic acid and flavonoids. The proportions of thymol and carvacrol in the essential oil vary by chemotype."
+    },
+    "preparation": {
+      "de": "1–2 g zerkleinertes Kraut in 150 ml kochendem Wasser. Die Monografie nennt keine Ziehzeit.",
+      "en": "1–2 g of cut herb in 150 ml of boiling water. The monograph specifies no steeping time."
+    },
+    "safety": {
+      "de": "Bei Allergie gegen Lippenblütler meiden. Magenbeschwerden sind möglich. Atemnot, Fieber oder eitriger Auswurf erfordern ärztliche Abklärung. Die EMA empfiehlt die arzneiliche Anwendung in Schwangerschaft und Stillzeit mangels Daten nicht.",
+      "en": "Avoid in allergy to the mint family. Stomach upset can occur. Shortness of breath, fever or purulent sputum require medical assessment. The EMA advises against medicinal use during pregnancy and breastfeeding due to limited data."
+    },
+    "interactions": {
+      "de": "Die EMA-Monografie nennt keine gemeldeten Wechselwirkungen. Das schließt sie nicht aus.",
+      "en": "The EMA monograph reports no interactions. This does not rule them out."
+    },
+    "sources": [
+      "p-ema-thyme",
+      "p-ar-thyme",
+      "p-kew-thyme"
+    ],
+    "effects": [
+      {
+        "systems": [
+          "respiratory"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Husten mit Auswurf",
+          "en": "Productive cough"
+        },
+        "detail": {
+          "de": "Traditionelle Anwendung bei erkältungsbedingtem Husten mit Auswurf. Die EMA-Monografie umfasst Thymus vulgaris und Thymus zygis.",
+          "en": "Traditional use for a productive cough associated with a cold. The EMA monograph covers Thymus vulgaris and Thymus zygis."
+        },
+        "sources": [
+          "p-ema-thyme"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rosemary",
+    "part": {
+      "de": "Getrocknete Blätter",
+      "en": "Dried leaves"
+    },
+    "origin": {
+      "de": "Mittelmeerraum.",
+      "en": "Mediterranean region."
+    },
+    "constituents": {
+      "de": "Rosmarinsäure, Carnosolsäure und Carnosol. Das ätherische Öl enthält unter anderem Campher und 1,8-Cineol.",
+      "en": "Rosmarinic acid, carnosic acid and carnosol. Essential oil constituents include camphor and 1,8-cineole."
+    },
+    "preparation": {
+      "de": "1–2 g Blätter in 150–250 ml kochendem Wasser. Die Monografie nennt keine Ziehzeit.",
+      "en": "1–2 g of leaves in 150–250 ml of boiling water. The monograph specifies no steeping time."
+    },
+    "safety": {
+      "de": "Bei Allergie gegen Rosmarin meiden. Bei Gallensteinen, Verschluss oder Entzündung der Gallenwege und Lebererkrankungen ist ärztliche Aufsicht erforderlich. Die EMA empfiehlt die arzneiliche Anwendung in Schwangerschaft und Stillzeit mangels Daten nicht.",
+      "en": "Avoid in rosemary allergy. Gallstones, bile duct obstruction, cholangitis and liver disease require medical supervision. The EMA advises against medicinal use during pregnancy and breastfeeding due to limited data."
+    },
+    "interactions": {
+      "de": "Die EMA-Monografie nennt keine gemeldeten Wechselwirkungen. Das schließt sie nicht aus.",
+      "en": "The EMA monograph reports no interactions. This does not rule them out."
+    },
+    "sources": [
+      "p-ema-rosemary",
+      "p-ar-rosemary",
+      "p-kew-rosemary"
+    ],
+    "effects": [
+      {
+        "systems": [
+          "digestive"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Verdauungsbeschwerden und Krämpfe",
+          "en": "Indigestion and cramps"
+        },
+        "detail": {
+          "de": "Traditionelle Anwendung des getrunkenen Aufgusses bei Verdauungsbeschwerden und leichten Krämpfen im Magen-Darm-Trakt.",
+          "en": "Traditional use of the oral infusion for indigestion and mild gastrointestinal cramps."
+        },
+        "sources": [
+          "p-ema-rosemary"
+        ]
+      },
+      {
+        "systems": [
+          "cardiovascular"
+        ],
+        "form": "other",
+        "evidence": "traditional",
+        "title": {
+          "de": "Periphere Durchblutung",
+          "en": "Peripheral circulation"
+        },
+        "detail": {
+          "de": "Die EMA nennt leichte periphere Durchblutungsstörungen nur für die traditionelle Anwendung als Badezusatz. Daraus folgt keine Wirkung des getrunkenen Tees.",
+          "en": "The EMA lists minor peripheral circulatory complaints only for traditional use as a bath additive. This does not establish an effect from drinking the tea."
+        },
+        "sources": [
+          "p-ema-rosemary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nettle",
+    "part": {
+      "de": "Getrocknete Blätter",
+      "en": "Dried leaves"
+    },
+    "origin": {
+      "de": "Europa bis Sibirien und Westchina sowie Nordwestafrika.",
+      "en": "Europe to Siberia and western China, and north-western Africa."
+    },
+    "constituents": {
+      "de": "Flavonoide, darunter Rutin, und Kaffeesäurederivate wie Caffeoyläpfelsäure.",
+      "en": "Flavonoids including rutin and caffeic acid derivatives such as caffeoylmalic acid."
+    },
+    "preparation": {
+      "de": "2–4 g Blätter pro Aufguss. Die Blattmonografie nennt weder Wassermenge noch Temperatur oder Ziehzeit.",
+      "en": "2–4 g of leaves per infusion. The leaf monograph specifies no water volume, temperature or steeping time."
+    },
+    "safety": {
+      "de": "Bei Allergie oder vorgeschriebener Flüssigkeitsbegrenzung, etwa bei schweren Herz- oder Nierenerkrankungen, kontraindiziert. Fieber, Schmerzen beim Wasserlassen oder Blut im Urin ärztlich abklären. Die EMA empfiehlt die arzneiliche Anwendung in Schwangerschaft und Stillzeit mangels Daten nicht.",
+      "en": "Contraindicated in allergy or when fluid intake must be restricted, e.g. in severe heart or kidney disease. Fever, painful urination or blood in the urine require medical assessment. The EMA advises against medicinal use during pregnancy and breastfeeding due to limited data."
+    },
+    "interactions": {
+      "de": "Die EMA-Monografie nennt keine gemeldeten Wechselwirkungen. Das schließt sie nicht aus.",
+      "en": "The EMA monograph reports no interactions. This does not rule them out."
+    },
+    "sources": [
+      "p-ema-nettle",
+      "p-ar-nettle",
+      "p-kew-nettle"
+    ],
+    "effects": [
+      {
+        "systems": [
+          "urinary"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Durchspülung der Harnwege",
+          "en": "Urinary tract flushing"
+        },
+        "detail": {
+          "de": "Traditionelle Begleitanwendung bei leichten Harnwegsbeschwerden. Eine erhöhte Urinmenge soll die Harnwege durchspülen. Eine Behandlung bakterieller Infektionen ist damit nicht belegt.",
+          "en": "Traditional adjunct for minor urinary complaints. The aim is to increase urine production to flush the urinary tract. This does not establish efficacy against bacterial infections."
+        },
+        "sources": [
+          "p-ema-nettle"
+        ]
+      },
+      {
+        "systems": [
+          "immune"
+        ],
+        "form": "extract",
+        "evidence": "preclinical",
+        "title": {
+          "de": "Entzündungsbotenstoffe im Labor",
+          "en": "Inflammatory signals in the laboratory"
+        },
+        "detail": {
+          "de": "Ein Ethanol-Wasser-Extrakt aus Blättern verringerte in stimulierten Blutproben die Freisetzung von TNF-α und IL-1β. Die Wirkung von getrunkenem Tee wurde dabei nicht untersucht.",
+          "en": "A hydroethanolic leaf extract reduced release of TNF-α and IL-1β in stimulated blood samples. The experiment did not test the effects of drinking tea."
+        },
+        "sources": [
+          "p-ar-nettle"
+        ]
+      },
+      {
+        "systems": [
+          "immune"
+        ],
+        "form": "isolated",
+        "evidence": "preclinical",
+        "title": {
+          "de": "Leukotrienbildung in Zellkultur",
+          "en": "Leukotriene production in cell culture"
+        },
+        "detail": {
+          "de": "Isolierte Caffeoyläpfelsäure hemmte in einer Rattenzelllinie die Bildung von Leukotrien B₄. Das Experiment liefert keine klinischen Daten zum Aufguss.",
+          "en": "Isolated caffeoylmalic acid inhibited leukotriene B₄ production in a rat cell line. The experiment provides no clinical data on the infusion."
+        },
+        "sources": [
+          "p-ar-nettle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sage",
+    "part": {
+      "de": "Getrocknete Blätter",
+      "en": "Dried leaves"
+    },
+    "origin": {
+      "de": "Südwestdeutschland bis Südeuropa.",
+      "en": "South-western Germany to southern Europe."
+    },
+    "constituents": {
+      "de": "Rosmarinsäure. Das ätherische Öl enthält unter anderem Thujon, Campher und 1,8-Cineol.",
+      "en": "Rosmarinic acid. Essential oil constituents include thujone, camphor and 1,8-cineole."
+    },
+    "preparation": {
+      "de": "Bei Verdauungsbeschwerden 1–2 g, bei übermäßigem Schwitzen 2 g Blätter in jeweils 150 ml kochendem Wasser. Die Monografie nennt keine Ziehzeit.",
+      "en": "For indigestion, 1–2 g of leaves, or for excessive sweating, 2 g, in 150 ml of boiling water. The monograph specifies no steeping time."
+    },
+    "safety": {
+      "de": "Bei Allergie gegen Salbei meiden. Thujon wirkt in hoher Dosis neurotoxisch. Nach Einnahme großer Mengen Salbeiöl sind Krampfanfälle beschrieben. Die EMA empfiehlt die arzneiliche Anwendung in Schwangerschaft und Stillzeit mangels Daten nicht.",
+      "en": "Avoid in sage allergy. Thujone is neurotoxic at high doses. Seizures have been reported after ingestion of large amounts of sage oil. The EMA advises against medicinal use during pregnancy and breastfeeding due to limited data."
+    },
+    "interactions": {
+      "de": "Die EMA-Monografie nennt keine gemeldeten Wechselwirkungen. Das schließt sie nicht aus.",
+      "en": "The EMA monograph reports no interactions. This does not rule them out."
+    },
+    "sources": [
+      "p-ema-sage",
+      "p-ar-sage",
+      "p-kew-sage"
+    ],
+    "effects": [
+      {
+        "systems": [
+          "digestive"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Sodbrennen und Völlegefühl",
+          "en": "Heartburn and bloating"
+        },
+        "detail": {
+          "de": "Traditionelle Anwendung des getrunkenen Aufgusses bei leichten Verdauungsbeschwerden wie Sodbrennen und Völlegefühl.",
+          "en": "Traditional use of the oral infusion for mild digestive symptoms such as heartburn and bloating."
+        },
+        "sources": [
+          "p-ema-sage"
+        ]
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Übermäßiges Schwitzen",
+          "en": "Excessive sweating"
+        },
+        "detail": {
+          "de": "Die EMA nennt übermäßiges Schwitzen als traditionelle Anwendung. Eine spezifische Wirkung auf die vegetative Steuerung des Schwitzens ist damit nicht nachgewiesen.",
+          "en": "The EMA lists excessive sweating as a traditional indication. This does not establish a specific effect on autonomic control of sweating."
+        },
+        "sources": [
+          "p-ema-sage"
+        ]
+      },
+      {
+        "systems": [
+          "cardiovascular",
+          "endocrine"
+        ],
+        "form": "infusion",
+        "evidence": "human",
+        "title": {
+          "de": "Blutfette und Blutzucker",
+          "en": "Blood lipids and glucose"
+        },
+        "detail": {
+          "de": "In einer nicht randomisierten Pilotstudie tranken sechs gesunde Frauen vier Wochen lang Salbeitee. LDL-Cholesterin sank, HDL-Cholesterin stieg. Der Blutzucker blieb unverändert. Die kleine Stichprobe begrenzt die Aussagekraft.",
+          "en": "In a non-randomised pilot study, six healthy women drank sage tea for four weeks. LDL cholesterol fell and HDL cholesterol rose. Blood glucose did not change. The small sample limits interpretation."
+        },
+        "sources": [
+          "p-pmid-19865527"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fennel",
+    "part": {
+      "de": "Getrocknete Früchte des Süßfenchels",
+      "en": "Dried sweet fennel fruits"
+    },
+    "origin": {
+      "de": "Die Art Foeniculum vulgare ist vom Mittelmeerraum bis Äthiopien und Westnepal heimisch.",
+      "en": "The species Foeniculum vulgare is native to the Mediterranean region extending to Ethiopia and western Nepal."
+    },
+    "constituents": {
+      "de": "Hauptbestandteil des ätherischen Öls ist trans-Anethol. Auch Estragol kommt darin vor.",
+      "en": "The main constituent of the essential oil is trans-anethole. Estragole is also present."
+    },
+    "preparation": {
+      "de": "1,5 g Früchte in 250 ml kochendem Wasser, 15 Minuten Ziehzeit. Die Monografie begrenzt die arzneiliche Anwendung auf zwei Wochen.",
+      "en": "1.5 g of fruit in 250 ml of boiling water, steeped for 15 minutes. The monograph limits medicinal use to two weeks."
+    },
+    "safety": {
+      "de": "Bei Allergie gegen Doldenblütler, Anethol oder Beifußpollen meiden. Allergische Reaktionen können Haut und Atemwege betreffen. Laut EMA soll die Estragolaufnahme möglichst gering bleiben. Die EMA empfiehlt die arzneiliche Anwendung in Schwangerschaft und Stillzeit mangels Daten nicht.",
+      "en": "Avoid in allergy to the carrot family, anethole or mugwort pollen. Allergic reactions may affect the skin and airways. The EMA advises keeping estragole exposure as low as practicable. The EMA advises against medicinal use during pregnancy and breastfeeding due to limited data."
+    },
+    "interactions": {
+      "de": "Die EMA-Monografie nennt keine gemeldeten Wechselwirkungen. Das schließt sie nicht aus.",
+      "en": "The EMA monograph reports no interactions. This does not rule them out."
+    },
+    "sources": [
+      "p-ema-fennel",
+      "p-ar-fennel",
+      "p-kew-fennel"
+    ],
+    "effects": [
+      {
+        "systems": [
+          "digestive"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Krämpfe und Blähungen",
+          "en": "Cramps and flatulence"
+        },
+        "detail": {
+          "de": "Traditionelle Anwendung bei leichten krampfartigen Magen-Darm-Beschwerden mit Völlegefühl und Blähungen.",
+          "en": "Traditional use for mild gastrointestinal cramps with bloating and flatulence."
+        },
+        "sources": [
+          "p-ema-fennel"
+        ]
+      },
+      {
+        "systems": [
+          "respiratory"
+        ],
+        "form": "infusion",
+        "evidence": "traditional",
+        "title": {
+          "de": "Erkältungshusten",
+          "en": "Cough associated with a cold"
+        },
+        "detail": {
+          "de": "Traditionelle Anwendung zum erleichterten Abhusten von Schleim bei Erkältungen. Die Monografie macht keine Aussage zur Verkürzung der Erkältungsdauer.",
+          "en": "Traditional use to help clear mucus in coughs associated with a cold. The monograph does not establish that it shortens the cold."
+        },
+        "sources": [
+          "p-ema-fennel"
+        ]
+      }
+    ]
+  }
+]

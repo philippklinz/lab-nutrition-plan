@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' width="720" height="320" viewBox='0 0 720 320'>
+<title>PubChem CID 6989 · C10H14O</title>
+<path d='M 138.9,131.1 L 236.1,125.6' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 236.1,125.6 L 289.4,207.1' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 252.9,124.7 L 297.0,192.0' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 289.4,207.1 L 386.6,201.6' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 386.6,201.6 L 430.4,114.7' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 377.3,187.5 L 413.6,115.7' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 430.4,114.7 L 377.1,33.3' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 377.1,33.3 L 279.9,38.7' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 369.5,48.3 L 289.2,52.8' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 430.4,114.7 L 527.6,109.3' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 527.6,109.3 L 580.9,190.7' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 527.6,109.3 L 571.5,22.4' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 386.6,201.6 L 407.6,233.7' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 407.6,233.7 L 428.6,265.9' fill='none' stroke='#00665C' stroke-width='3' />
+<path d='M 279.9,38.7 L 236.1,125.6' fill='none' stroke='#081C23' stroke-width='3' />
+<path d='M 286.7,203.0 L 289.4,207.1 L 294.2,206.8' style='fill:none;stroke:#081C23;stroke-width:3.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 379.8,37.4 L 377.1,33.3 L 372.3,33.6' style='fill:none;stroke:#081C23;stroke-width:3.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 284.8,38.5 L 279.9,38.7 L 277.8,43.1' style='fill:none;stroke:#081C23;stroke-width:3.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 427.2 283.1
+Q 427.2 276.5, 430.5 272.8
+Q 433.7 269.1, 439.9 269.1
+Q 446.0 269.1, 449.2 272.8
+Q 452.5 276.5, 452.5 283.1
+Q 452.5 289.8, 449.2 293.6
+Q 445.9 297.4, 439.9 297.4
+Q 433.8 297.4, 430.5 293.6
+Q 427.2 289.8, 427.2 283.1
+M 439.9 294.3
+Q 444.1 294.3, 446.3 291.5
+Q 448.6 288.6, 448.6 283.1
+Q 448.6 277.7, 446.3 275.0
+Q 444.1 272.2, 439.9 272.2
+Q 435.7 272.2, 433.4 274.9
+Q 431.1 277.7, 431.1 283.1
+Q 431.1 288.7, 433.4 291.5
+Q 435.7 294.3, 439.9 294.3
+' fill='#00665C'/>
+<path d='M 456.8 269.4
+L 460.5 269.4
+L 460.5 281.1
+L 474.6 281.1
+L 474.6 269.4
+L 478.4 269.4
+L 478.4 297.0
+L 474.6 297.0
+L 474.6 284.2
+L 460.5 284.2
+L 460.5 297.0
+L 456.8 297.0
+L 456.8 269.4
+' fill='#00665C'/>
+</svg>

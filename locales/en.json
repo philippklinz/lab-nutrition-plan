@@ -44,7 +44,7 @@
   "guideRole": "Your food expert",
   "vegetableDeck": "Vegetable quartet",
   "fruitDeck": "Fruit quartet",
-  "toolsNote": "Compare 7,140 foods, plan your meals or play a round of vegetable or fruit quartet.",
+  "toolsNote": "Food explorer, food planning, food quartets and herbal teas.",
   "footerLinks": "Further links",
   "allLabs": "All Learning Labs",
   "allLabsUrl": "https://philipp-klinz.net/learning-labs/en.html",
@@ -108,6 +108,10 @@
     [
       "Food quartets",
       "Which has more vitamin C, a strawberry or an orange? Choose a deck and compare nutrients or collect quartets."
+    ],
+    [
+      "Herbal teas",
+      "Plant parts, constituents and preparation. Traditional uses and study findings by organ system."
     ]
   ],
   "available": "Interactive",
